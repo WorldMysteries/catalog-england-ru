@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Каталог английской литературы</title>
+<style>
+  :root{
+    --bg:#f4f5f8; --paper:#ffffff; --ink:#1d2230; --muted:#6c7285;
+    --accent:#1c3a78; --accent2:#b3202d; --line:#dde1ea; --hero:#15264d;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{--bg:#12151d;--paper:#1b202c;--ink:#eceef4;--muted:#9ba2b6;--accent:#8fb0f2;--accent2:#ef7c87;--line:#2f3647;--hero:#0b1020;}
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.55}
+  header{text-align:center;padding:64px 20px 40px;color:#f2f4fa;position:relative;
+    background:linear-gradient(135deg,var(--hero),#24407f)}
+  header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;
+    background:linear-gradient(90deg,#b3202d 0 33.3%,#fff 33.3% 66.6%,#1c3a78 66.6% 100%)}
+  header h1{margin:0 0 8px;font-size:clamp(2rem,5vw,3.4rem);letter-spacing:.02em}
+  header h1 span{color:#ff9aa4}
+  header p{margin:0;color:#c3cbe0;font-style:italic;font-size:1.1rem}
+  .ornament{color:#ff9aa4;letter-spacing:.6em;margin-top:14px}
+  nav{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line);
+    padding:12px 16px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center}
+  nav a{color:var(--ink);text-decoration:none;padding:6px 14px;border:1px solid var(--line);
+    border-radius:999px;font-size:.95rem;transition:.2s;background:var(--paper)}
+  nav a:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
+  #search{padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--paper);
+    color:var(--ink);font:inherit;min-width:220px}
+  #search:focus{outline:2px solid var(--accent)}
+  main{max-width:1150px;margin:0 auto;padding:30px 20px 60px}
+  section{margin-top:56px;scroll-margin-top:80px}
+  section h2{font-size:2rem;margin:0 0 6px;display:flex;align-items:center;gap:14px}
+  section h2 .ico{font-size:1.6rem}
+  section h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--accent2),transparent)}
+  .desc{color:var(--muted);margin:0 0 22px;font-style:italic}
+  .authors{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:20px}
+  .author{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--accent);
+    border-radius:12px;padding:20px 22px;box-shadow:0 2px 8px rgba(0,0,0,.05);transition:.25s}
+  .author:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(0,0,0,.14);border-top-color:var(--accent2)}
+  .author h3{margin:0 0 2px;font-size:1.35rem;color:var(--accent)}
+  .years{font-size:.85rem;color:var(--muted);margin-bottom:10px;display:block}
+  .author ul{list-style:none;margin:0;padding:0}
+  .author li{border-top:1px dashed var(--line)}
+  .author li a{display:block;padding:8px 2px;color:var(--ink);text-decoration:none;transition:.2s}
+  .author li a:hover{color:var(--accent2);padding-left:8px}
+  .hidden{display:none!important}
+  #empty{text-align:center;color:var(--muted);margin-top:40px;display:none}
+  footer{text-align:center;padding:30px;color:var(--muted);border-top:1px solid var(--line);font-size:.9rem}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Каталог <span>английской литературы</span></h1>
+  <p>Разделы · писатели · произведения</p>
+  <div class="ornament">❦ ❦ ❦</div>
+</header>
+
+<nav>
+  <a href="#romany">Романы</a>
+  <a href="#povesti">Повести и приключения</a>
+  <a href="#poeziya">Поэзия</a>
+  <a href="#drama">Драматургия</a>
+  <a href="#fantastika">Готика и фантастика</a>
+  <a href="#xx">Литература XX века</a>
+  <input id="search" type="search" placeholder="🔍 Поиск писателя или книги…">
+</nav>
+
+<main>
+
+<section id="romany">
+  <h2><span class="ico">📖</span>Романы</h2>
+  <p class="desc">Классический английский роман XVIII–XIX веков.</p>
+  <div class="authors">
+    <article class="author"><h3>Даниэль Дефо</h3><span class="years">1660 – 1731</span>
+      <ul>
+        <li><a href="robinzon-kruzo/">Робинзон Крузо</a></li>
+        <li><a href="moll-flanders/">Молль Флендерс</a></li>
+      </ul></article>
+    <article class="author"><h3>Джонатан Свифт</h3><span class="years">1667 – 1745</span>
+      <ul>
+        <li><a href="puteshestviya-gullivera/">Путешествия Гулливера</a></li>
+      </ul></article>
+    <article class="author"><h3>Джейн Остин</h3><span class="years">1775 – 1817</span>
+      <ul>
+        <li><a href="gordost-i-predubezhdenie/">Гордость и предубеждение</a></li>
+        <li><a href="razum-i-chuvstvitelnost/">Разум и чувствительность</a></li>
+        <li><a href="emma/">Эмма</a></li>
+      </ul></article>
+    <article class="author"><h3>Чарльз Диккенс</h3><span class="years">1812 – 1870</span>
+      <ul>
+        <li><a href="bolshie-nadezhdy/">Большие надежды</a></li>
+        <li><a href="oliver-tvist/">Оливер Твист</a></li>
+        <li><a href="devid-kopperfild/">Дэвид Копперфилд</a></li>
+        <li><a href="rozhdestvenskaya-pesn/">Рождественская песнь</a></li>
+      </ul></article>
+    <article class="author"><h3>Шарлотта Бронте</h3><span class="years">1816 – 1855</span>
+      <ul>
+        <li><a href="dzhein-eyr/">Джейн Эйр</a></li>
+      </ul></article>
+    <article class="author"><h3>Эмили Бронте</h3><span class="years">1818 – 1848</span>
+      <ul>
+        <li><a href="grozovoy-pereval/">Грозовой перевал</a></li>
+      </ul></article>
+    <article class="author"><h3>Уильям Теккерей</h3><span class="years">1811 – 1863</span>
+      <ul>
+        <li><a href="yarmarka-tshcheslaviya/">Ярмарка тщеславия</a></li>
+      </ul></article>
+    <article class="author"><h3>Джордж Элиот</h3><span class="years">1819 – 1880</span>
+      <ul>
+        <li><a href="midlmarch/">Мидлмарч</a></li>
+        <li><a href="mlin-na-flosse/">Мельница на Флоссе</a></li>
+      </ul></article>
+    <article class="author"><h3>Томас Харди</h3><span class="years">1840 – 1928</span>
+      <ul>
+        <li><a href="tess-iz-roda-derbervilley/">Тэсс из рода д'Эрбервиллей</a></li>
+        <li><a href="dzhud-neizvestnyy/">Джуд Незаметный</a></li>
+      </ul></article>
+  </div>
+</section>
+
+<section id="povesti">
+  <h2><span class="ico">🗺️</span>Повести и приключения</h2>
+  <p class="desc">Детективы, морские истории и рассказы о далёких странах.</p>
+  <div class="authors">
+    <article class="author"><h3>Артур Конан Дойл</h3><span class="years">1859 – 1930</span>
+      <ul>
+        <li><a href="etyud-v-bagrovykh-tonakh/">Этюд в багровых тонах</a></li>
+        <li><a href="sobaka-baskerviley/">Собака Баскервилей</a></li>
+        <li><a href="priklyucheniya-sherloka-kholmsa/">Приключения Шерлока Холмса</a></li>
+      </ul></article>
+    <article class="author"><h3>Роберт Льюис Стивенсон</h3><span class="years">1850 – 1894</span>
+      <ul>
+        <li><a href="ostrov-sokrovishch/">Остров сокровищ</a></li>
+        <li><a href="dzhekil-i-khayd/">Странная история доктора Джекила и мистера Хайда</a></li>
+        <li><a href="pokhishchennyy/">Похищенный</a></li>
+      </ul></article>
+    <article class="author"><h3>Редьярд Киплинг</h3><span class="years">1865 – 1936</span>
+      <ul>
+        <li><a href="kniga-dzhunglej/">Книга джунглей</a></li>
+        <li><a href="kim/">Ким</a></li>
+      </ul></article>
+    <article class="author"><h3>Джозеф Конрад</h3><span class="years">1857 – 1924</span>
+      <ul>
+        <li><a href="serdtse-tmy/">Сердце тьмы</a></li>
+        <li><a href="lord-dzhim/">Лорд Джим</a></li>
+      </ul></article>
+    <article class="author"><h3>Сомерсет Моэм</h3><span class="years">1874 – 1965</span>
+      <ul>
+        <li><a href="luna-i-grosh/">Луна и грош</a></li>
+        <li><a href="bremya-strastey-chelovecheskikh/">Бремя страстей человеческих</a></li>
+        <li><a href="teatr/">Театр</a></li>
+      </ul></article>
+  </div>
+</section>
+
+<section id="poeziya">
+  <h2><span class="ico">🪶</span>Поэзия</h2>
+  <p class="desc">От Шекспира и Мильтона до романтиков и модернистов.</p>
+  <div class="authors">
+    <article class="author"><h3>Уильям Шекспир</h3><span class="years">1564 – 1616</span>
+      <ul>
+        <li><a href="sonety-shekspira/">Сонеты</a></li>
+        <li><a href="venera-i-adonis/">Венера и Адонис</a></li>
+      </ul></article>
+    <article class="author"><h3>Джон Мильтон</h3><span class="years">1608 – 1674</span>
+      <ul>
+        <li><a href="poteryannyy-ray/">Потерянный рай</a></li>
+        <li><a href="vozvrashchennyy-ray/">Возвращённый рай</a></li>
+      </ul></article>
+    <article class="author"><h3>Уильям Блейк</h3><span class="years">1757 – 1827</span>
+      <ul>
+        <li><a href="pesni-nevinnosti-i-opyta/">Песни невинности и опыта</a></li>
+        <li><a href="brak-neba-i-ada/">Бракосочетание Рая и Ада</a></li>
+      </ul></article>
+    <article class="author"><h3>Джордж Гордон Байрон</h3><span class="years">1788 – 1824</span>
+      <ul>
+        <li><a href="don-zhuan/">Дон Жуан</a></li>
+        <li><a href="palomnichestvo-chayld-garolda/">Паломничество Чайльд-Гарольда</a></li>
+      </ul></article>
+    <article class="author"><h3>Перси Биш Шелли</h3><span class="years">1792 – 1822</span>
+      <ul>
+        <li><a href="oda-zapadnomu-vetru/">Ода западному ветру</a></li>
+        <li><a href="ozimandiya/">Озимандия</a></li>
+      </ul></article>
+    <article class="author"><h3>Джон Китс</h3><span class="years">1795 – 1821</span>
+      <ul>
+        <li><a href="oda-solovyu/">Ода соловью</a></li>
+        <li><a href="oda-grecheskoy-vaze/">Ода греческой вазе</a></li>
+      </ul></article>
+    <article class="author"><h3>Т. С. Элиот</h3><span class="years">1888 – 1965</span>
+      <ul>
+        <li><a href="besplodnaya-zemlya/">Бесплодная земля</a></li>
+        <li><a href="pesn-lyubvi-pruffroka/">Любовная песнь Дж. Альфреда Пруфрока</a></li>
+      </ul></article>
+  </div>
+</section>
+
+<section id="drama">
+  <h2><span class="ico">🎭</span>Драматургия</h2>
+  <p class="desc">Театр «Глобус», комедии нравов и современная пьеса.</p>
+  <div class="authors">
+    <article class="author"><h3>Уильям Шекспир</h3><span class="years">1564 – 1616</span>
+      <ul>
+        <li><a href="gamlet/">Гамлет</a></li>
+        <li><a href="makbet/">Макбет</a></li>
+        <li><a href="otello/">Отелло</a></li>
+        <li><a href="korol-lir/">Король Лир</a></li>
+        <li><a href="romeo-i-dzhulietta/">Ромео и Джульетта</a></li>
+      </ul></article>
+    <article class="author"><h3>Кристофер Марло</h3><span class="years">1564 – 1593</span>
+      <ul>
+        <li><a href="doktor-faust-marlo/">Трагическая история доктора Фауста</a></li>
+        <li><a href="tamerlan-velikiy/">Тамерлан Великий</a></li>
+      </ul></article>
+    <article class="author"><h3>Ричард Бринсли Шеридан</h3><span class="years">1751 – 1816</span>
+      <ul>
+        <li><a href="shkola-zlosloviya/">Школа злословия</a></li>
+        <li><a href="sopernitsy/">Соперники</a></li>
+      </ul></article>
+    <article class="author"><h3>Оскар Уайльд</h3><span class="years">1854 – 1900</span>
+      <ul>
+        <li><a href="kak-vazhno-byt-ser-eznym/">Как важно быть серьёзным</a></li>
+        <li><a href="idealnyy-muzh/">Идеальный муж</a></li>
+        <li><a href="salomeya/">Саломея</a></li>
+      </ul></article>
+    <article class="author"><h3>Бернард Шоу</h3><span class="years">1856 – 1950</span>
+      <ul>
+        <li><a href="pigmalion/">Пигмалион</a></li>
+        <li><a href="svyataya-ioanna/">Святая Иоанна</a></li>
+      </ul></article>
+    <article class="author"><h3>Гарольд Пинтер</h3><span class="years">1930 – 2008</span>
+      <ul>
+        <li><a href="storozh/">Сторож</a></li>
+        <li><a href="vozvrashchenie-domoy/">Возвращение домой</a></li>
+      </ul></article>
+  </div>
+</section>
+
+<section id="fantastika">
+  <h2><span class="ico">🦇</span>Готика и фантастика</h2>
+  <p class="desc">Чудовища, машины времени и вымышленные миры.</p>
+  <div class="authors">
+    <article class="author"><h3>Мэри Шелли</h3><span class="years">1797 – 1851</span>
+      <ul>
+        <li><a href="frankenshteyn/">Франкенштейн, или Современный Прометей</a></li>
+      </ul></article>
+    <article class="author"><h3>Брэм Стокер</h3><span class="years">1847 – 1912</span>
+      <ul>
+        <li><a href="drakula/">Дракула</a></li>
+      </ul></article>
+    <article class="author"><h3>Оскар Уайльд</h3><span class="years">1854 – 1900</span>
+      <ul>
+        <li><a href="portret-doriana-greya/">Портрет Дориана Грея</a></li>
+        <li><a href="kenterviskoe-prividenie/">Кентервильское привидение</a></li>
+      </ul></article>
+    <article class="author"><h3>Герберт Уэллс</h3><span class="years">1866 – 1946</span>
+      <ul>
+        <li><a href="mashina-vremeni/">Машина времени</a></li>
+        <li><a href="voyna-mirov/">Война миров</a></li>
+        <li><a href="chelovek-nevidimka/">Человек-невидимка</a></li>
+      </ul></article>
+    <article class="author"><h3>Льюис Кэрролл</h3><span class="years">1832 – 1898</span>
+      <ul>
+        <li><a href="alisa-v-strane-chudes/">Алиса в Стране чудес</a></li>
+        <li><a href="alisa-v-zazerkale/">Алиса в Зазеркалье</a></li>
+      </ul></article>
+    <article class="author"><h3>Дж. Р. Р. Толкин</h3><span class="years">1892 – 1973</span>
+      <ul>
+        <li><a href="khobbit/">Хоббит</a></li>
+        <li><a href="vlastelin-kolets/">Властелин колец</a></li>
+      </ul></article>
+    <article class="author"><h3>К. С. Льюис</h3><span class="years">1898 – 1963</span>
+      <ul>
+        <li><a href="khroniki-narnii/">Хроники Нарнии</a></li>
+      </ul></article>
+  </div>
+</section>
+
+<section id="xx">
+  <h2><span class="ico">⭐</span>Литература XX века</h2>
+  <p class="desc">Модернизм, антиутопии и современный психологический роман.</p>
+  <div class="authors">
+    <article class="author"><h3>Вирджиния Вулф</h3><span class="years">1882 – 1941</span>
+      <ul>
+        <li><a href="missis-dellouey/">Миссис Дэллоуэй</a></li>
+        <li><a href="na-mayak/">На маяк</a></li>
+        <li><a href="orlando/">Орландо</a></li>
+      </ul></article>
+    <article class="author"><h3>Олдос Хаксли</h3><span class="years">1894 – 1963</span>
+      <ul>
+        <li><a href="o-divnyy-novyy-mir/">О дивный новый мир</a></li>
+      </ul></article>
+    <article class="author"><h3>Джордж Оруэлл</h3><span class="years">1903 – 1950</span>
+      <ul>
+        <li><a href="1984/">1984</a></li>
+        <li><a href="skotnyy-dvor/">Скотный двор</a></li>
+      </ul></article>
+    <article class="author"><h3>Ивлин Во</h3><span class="years">1903 – 1966</span>
+      <ul>
+        <li><a href="vozvrashchenie-v-braydskhed/">Возвращение в Брайдсхед</a></li>
+      </ul></article>
+    <article class="author"><h3>Грэм Грин</h3><span class="years">1904 – 1991</span>
+      <ul>
+        <li><a href="tikhiy-amerikanets/">Тихий американец</a></li>
+        <li><a href="nash-chelovek-v-gavane/">Наш человек в Гаване</a></li>
+      </ul></article>
+    <article class="author"><h3>Уильям Голдинг</h3><span class="years">1911 – 1993</span>
+      <ul>
+        <li><a href="povelitel-mukh/">Повелитель мух</a></li>
+      </ul></article>
+    <article class="author"><h3>Иэн Макьюэн</h3><span class="years">р. 1948</span>
+      <ul>
+        <li><a href="iskuplenie/">Искупление</a></li>
+      </ul></article>
+    <article class="author"><h3>Кадзуо Исигуро</h3><span class="years">р. 1954</span>
+      <ul>
+        <li><a href="ostatok-dnya/">Остаток дня</a></li>
+        <li><a href="ne-otpuskay-menya/">Не отпускай меня</a></li>
+      </ul></article>
+  </div>
+</section>
+
+<p id="empty">Ничего не найдено 📚</p>
+</main>
+
+<footer>© Каталог английской литературы</footer>
+
+<script>
+  const input = document.getElementById('search');
+  input.addEventListener('input', () => {
+    const q = input.value.trim().toLowerCase();
+    let total = 0;
+    document.querySelectorAll('section').forEach(sec => {
+      let shown = 0;
+      sec.querySelectorAll('.author').forEach(card => {
+        const authorMatch = card.querySelector('h3').textContent.toLowerCase().includes(q);
+        let any = false;
+        card.querySelectorAll('li').forEach(li => {
+          const ok = !q || authorMatch || li.textContent.toLowerCase().includes(q);
+          li.classList.toggle('hidden', !ok);
+          if (ok) any = true;
+        });
+        card.classList.toggle('hidden', !any);
+        if (any) shown++;
+      });
+      sec.classList.toggle('hidden', shown === 0);
+      total += shown;
+    });
+    document.getElementById('empty').style.display = total ? 'none' : 'block';
+  });
+</script>
+</body>
+</html>
