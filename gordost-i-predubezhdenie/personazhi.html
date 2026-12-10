@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Герои и поместья — Гордость и предубеждение — Джейн Остин</title>
+  <meta name="description" content="Справочник действующих лиц и поместий романа «Гордость и предубеждение» с поиском и географической схемой.">
+  <script>(function(){try{var g=function(k){var v=localStorage.getItem('austen_pp_'+k);return v===null?null:JSON.parse(v);};var r=document.documentElement;var t=g('theme');if(t)r.setAttribute('data-theme',t);var f=g('fontFamily');if(f)r.setAttribute('data-font',f);var a=g('align');if(a)r.setAttribute('data-align',a);var s=g('fontSize');if(s)r.style.setProperty('--reading-size',s+'px');var l=g('lineHeight');if(l)r.style.setProperty('--reading-leading',String(l));}catch(e){}})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=PT+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reader.css">
+</head>
+<body data-page-id="personazhi" data-page-file="personazhi.html" data-page-kind="info" data-page-title="Герои и поместья" data-page-meta="" data-prev="" data-next="">
+  <a class="skip-link" href="#main-content">Перейти к тексту</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-monogram" aria-hidden="true">Г·П</span>
+        <span class="brand-title">Гордость и предубеждение</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+          <a href="index.html">Оглавление</a>
+          <a href="pisma.html">Письма</a>
+          <a href="personazhi.html" aria-current="page">Герои и поместья</a>
+          <a href="o-knige.html">О романе</a>
+      </nav>
+
+      <div class="header-tools">
+        <button type="button" class="tool-btn" id="header-bookmark-toggle" aria-pressed="false" aria-label="Поставить закладку" title="Закладка на текущей странице" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
+          </svg>
+        </button>
+
+        <button type="button" class="tool-btn" id="bookmarks-open" aria-label="Открыть список закладок" title="Закладки">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+          </svg>
+          <span class="tool-label">Закладки</span>
+          <span class="badge-count" id="bookmarks-count" data-count="0"></span>
+        </button>
+
+        <button type="button" class="tool-btn" id="settings-toggle" aria-expanded="false" aria-controls="reader-popover" aria-label="Настройки чтения" title="Шрифт и тема">
+          <span class="tool-font-glyph" aria-hidden="true">Аа</span>
+        </button>
+
+        <button type="button" class="tool-btn menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Меню разделов">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Мобильное меню">
+        <a href="index.html">Оглавление</a>
+        <a href="pisma.html">Письма</a>
+        <a href="personazhi.html" aria-current="page">Герои и поместья</a>
+        <a href="o-knige.html">О романе</a>
+    </nav>
+
+    <div class="progress-track" aria-hidden="true">
+      <div class="progress-bar" id="reading-progress-bar"></div>
+    </div>
+  </header>
+
+  <div class="reader-popover" id="reader-popover" role="dialog" aria-label="Оформление чтения">
+    <div class="popover-group">
+      <div class="popover-label"><span>Тема бумаги</span></div>
+      <div class="theme-grid">
+        <button type="button" class="theme-choice" data-set-theme="light" aria-pressed="true">Дневная</button>
+        <button type="button" class="theme-choice" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+        <button type="button" class="theme-choice" data-set-theme="dark" aria-pressed="false">Ночная</button>
+      </div>
+    </div>
+
+    <div class="popover-group">
+      <div class="popover-label"><span>Размер шрифта</span></div>
+      <div class="size-row">
+        <button type="button" class="size-step" data-size-step="-1" aria-label="Уменьшить шрифт">А−</button>
+        <span class="size-readout" id="font-size-readout">19 пт</span>
+        <button type="button" class="size-step" data-size-step="1" aria-label="Увеличить шрифт">А+</button>
+      </div>
+    </div>
+
+    <div class="popover-group">
+      <div class="popover-label"><span>Гарнитура</span></div>
+      <div class="seg-row">
+        <button type="button" class="seg-btn" data-set-font="serif" aria-pressed="true">Книжная</button>
+        <button type="button" class="seg-btn" data-set-font="classic" aria-pressed="false">Антиква</button>
+        <button type="button" class="seg-btn" data-set-font="sans" aria-pressed="false">Гротеск</button>
+      </div>
+    </div>
+
+    <div class="popover-group">
+      <div class="popover-label"><span>Интервал строк</span></div>
+      <div class="seg-row">
+        <button type="button" class="seg-btn" data-set-leading="1.58" aria-pressed="false">Плотнее</button>
+        <button type="button" class="seg-btn" data-set-leading="1.78" aria-pressed="true">Средне</button>
+        <button type="button" class="seg-btn" data-set-leading="1.98" aria-pressed="false">Просторно</button>
+      </div>
+    </div>
+
+    <div class="popover-group">
+      <div class="popover-label"><span>Выравнивание</span></div>
+      <div class="seg-row">
+        <button type="button" class="seg-btn" data-set-align="left" aria-pressed="true">По левому</button>
+        <button type="button" class="seg-btn" data-set-align="justify" aria-pressed="false">По ширине</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="bookmarks-drawer" id="bookmarks-drawer" role="dialog" aria-modal="true" aria-label="Закладки и содержание">
+    <div class="drawer-head">
+      <div class="drawer-tabs" role="tablist" aria-label="Раздел панели">
+        <button type="button" class="drawer-tab" role="tab" data-drawer-tab="bookmarks" aria-selected="true">Закладки</button>
+        <button type="button" class="drawer-tab" role="tab" data-drawer-tab="toc" aria-selected="false">Содержание</button>
+      </div>
+      <button type="button" class="drawer-close" data-close-drawer aria-label="Закрыть панель">&times;</button>
+    </div>
+    <div class="drawer-body" id="bookmarks-content"></div>
+    <div class="drawer-foot">
+      <span id="drawer-read-tally">Прочитано: 0 из 19</span>
+      <button type="button" class="text-link-btn" id="reset-progress-btn">Сбросить</button>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <div class="container-wide" id="characters-page">
+      <header class="page-intro">
+        <p class="kicker">Справочник издания</p>
+        <h1>Герои и поместья</h1>
+        <p>
+          Портреты главных действующих лиц, семейные связи, доходы и ключевые усадьбы романа. Нажмите на точку на карте или воспользуйтесь быстрым поиском.
+        </p>
+      </header>
+
+      <section class="map-panel" aria-label="Карта мест действия">
+        <h2>География романа</h2>
+        <p>Пунктиром показаны главные поездки Элизабет весной и летом 1812 года; красной линией — дорога беглецов из Брайтона к столице. Названия на схеме ведут к описаниям ниже.</p>
+        <svg viewBox="0 0 760 310" role="img" aria-label="Схема ключевых мест действия романа в Англии: Дербишир, Хартфордшир, Лондон, Кент и Суссекс">
+  <rect width="760" height="310" fill="var(--art-sky)"/>
+  <!-- Мягкий силуэт берега южной и средней Англии -->
+  <path d="M120 0 H540 L578 58 L628 118 L602 184 L648 214 L620 264 L486 286 L316 280 L194 294 L110 258 L148 188 L112 114 Z" fill="var(--bg)" stroke="var(--rule-strong)" stroke-width="1.2"/>
+  <text x="668" y="138" font-family="var(--font-display)" font-style="italic" font-size="14" fill="var(--ink-muted)" text-anchor="middle">Северное</text>
+  <text x="668" y="155" font-family="var(--font-display)" font-style="italic" font-size="14" fill="var(--ink-muted)" text-anchor="middle">море</text>
+  <text x="430" y="301" font-family="var(--font-display)" font-style="italic" font-size="13.5" fill="var(--ink-muted)" text-anchor="middle">Ла-Манш</text>
+
+  <!-- Роза ветров -->
+  <g transform="translate(76 68)" stroke="var(--ink-muted)" stroke-width="0.9" fill="none" opacity="0.72">
+    <circle cx="0" cy="0" r="22"/>
+    <line x1="0" y1="-28" x2="0" y2="28"/>
+    <line x1="-22" y1="0" x2="22" y2="0"/>
+    <polygon points="0,-24 -4,-10 4,-10" fill="var(--accent)" stroke="none"/>
+    <text x="0" y="-32" font-size="11" fill="var(--ink-muted)" stroke="none" text-anchor="middle">С</text>
+  </g>
+
+  <!-- Дорожные маршруты Элизабет -->
+  <g fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-dasharray="5 5" opacity="0.7">
+    <!-- Лонгборн -> Пемберли (август) -->
+    <path d="M442 154 C396 122 362 94 336 60"/>
+    <!-- Лонгборн -> Лондон -> Хансфорд (март) -->
+    <path d="M442 154 Q456 174 462 192 Q494 210 532 222"/>
+    <!-- Лондон -> Брайтон (побег) -->
+    <path d="M462 192 Q462 232 456 266" stroke="var(--wax)"/>
+  </g>
+
+  <!-- Точки-ссылки -->
+  <a href="#pemberley">
+    <circle cx="336" cy="60" r="7" fill="var(--accent)"/>
+    <circle cx="336" cy="60" r="12" fill="none" stroke="var(--accent)" stroke-width="1" opacity="0.45"/>
+    <text x="355" y="56" font-family="var(--font-display)" font-size="20" font-weight="600" fill="var(--ink)">Пемберли и Лэмбтон</text>
+    <text x="355" y="72" font-size="11.5" fill="var(--ink-muted)">Дербишир · ~150 миль к северу от Лондона</text>
+  </a>
+
+  <a href="#longbourn">
+    <circle cx="442" cy="154" r="6.5" fill="var(--accent)"/>
+    <text x="424" y="148" font-family="var(--font-display)" font-size="19" font-weight="600" fill="var(--ink)" text-anchor="end">Лонгборн · Незерфилд</text>
+    <text x="424" y="164" font-size="11.5" fill="var(--ink-muted)" text-anchor="end">и Меритон (Хартфордшир)</text>
+  </a>
+
+  <a href="#london">
+    <circle cx="462" cy="192" r="6" fill="var(--ink)"/>
+    <text x="478" y="191" font-family="var(--font-display)" font-size="18.5" font-weight="600" fill="var(--ink)">Лондон</text>
+    <text x="478" y="206" font-size="11" fill="var(--ink-muted)">Гросвенор-стрит и Грейсчерч-стрит</text>
+  </a>
+
+  <a href="#hunsford">
+    <circle cx="532" cy="222" r="5.5" fill="var(--accent)"/>
+    <text x="546" y="226" font-family="var(--font-display)" font-size="17.5" font-weight="600" fill="var(--ink)">Хансфорд и Розингс</text>
+    <text x="546" y="241" font-size="11" fill="var(--ink-muted)">Графство Кент</text>
+  </a>
+
+  <a href="#brighton">
+    <circle cx="456" cy="266" r="5.5" fill="var(--wax)"/>
+    <text x="438" y="268" font-family="var(--font-display)" font-size="17.5" font-weight="600" fill="var(--ink)" text-anchor="end">Брайтон</text>
+    <text x="438" y="281" font-size="11" fill="var(--ink-muted)" text-anchor="end">Суссекс · лагерь полка</text>
+  </a>
+</svg>
+      </section>
+
+      <div class="controls-bar">
+        <div class="filter-pills" role="group" aria-label="Фильтр по семействам и местам">
+          <button type="button" class="filter-pill" data-char-filter="all" aria-pressed="true">Все</button>
+          <button type="button" class="filter-pill" data-char-filter="longbourn-family" aria-pressed="false">Беннеты</button>
+          <button type="button" class="filter-pill" data-char-filter="netherfield-pemberley" aria-pressed="false">Пемберли и Незерфилд</button>
+          <button type="button" class="filter-pill" data-char-filter="rosings-kent" aria-pressed="false">Розингс</button>
+          <button type="button" class="filter-pill" data-char-filter="meryton-london" aria-pressed="false">Меритон и Лондон</button>
+          <button type="button" class="filter-pill" data-char-filter="estates" aria-pressed="false">Поместья</button>
+        </div>
+        <label class="sr-only" for="character-search">Поиск по имени или поместью</label>
+        <input class="search-field" id="character-search" type="search" placeholder="Найти героя или место…" autocomplete="off"/>
+      </div>
+
+      <section class="glossary-section" data-group="longbourn-family">
+        <h2>Семейство Беннет (Лонгборн)</h2>
+        <div class="character-grid">
+          <article class="character-card" id="elizabeth">
+            <div class="character-top">
+              <h3>Элизабет Беннет (Лиззи)</h3>
+              <span class="character-role">Вторая дочь · 20 лет</span>
+            </div>
+            <p>Сердце и зоркие глаза романа. Умная, насмешливая, любящая одинокие пешие прогулки и смелая перед лицом знатности. Её единственная слабость — слишком скорое доверие собственной проницательности, которое заставляет её долго принимать маску Уикема за благородство, а сдержанность Дарси — за жестокость.</p>
+            <p class="character-quote">«Он — джентльмен; я — дочь джентльмена. В этом отношении мы равны».</p>
+          </article>
+          <article class="character-card" id="jane">
+            <div class="character-top">
+              <h3>Джейн Беннет</h3>
+              <span class="character-role">Старшая дочь · 22 года</span>
+            </div>
+            <p>Первая красавица графства, наделённая редкой мягкостью, деликатностью и упорным стремлением оправдывать каждого человека. Именно её скромная сдержанность вводит Дарси в заблуждение, заставив принять глубину чувства за вежливое равнодушие.</p>
+            <p class="character-quote">«Мне всегда хочется думать о людях как можно лучше — пока факты не заставят замолчать».</p>
+          </article>
+          <article class="character-card" id="mr-bennet">
+            <div class="character-top">
+              <h3>Мистер Беннет</h3>
+              <span class="character-role">Владелец Лонгборна · £2 000 в год</span>
+            </div>
+            <p>Остроумный, начитанный и уставший от собственного неудачного брака дворянин. Укрывшись в библиотеке за броней сухого сарказма, он горячо любит Элизабет, но в решающую минуту допускает слабость, отпустив юную Лидию в Брайтон.</p>
+            <p class="character-quote">«Зачем мы живём на свете, как не для того, чтобы потешать соседей — и самим смеяться над ними в ответ?»</p>
+          </article>
+          <article class="character-card" id="mrs-bennet">
+            <div class="character-top">
+              <h3>Миссис Беннет</h3>
+              <span class="character-role">Мать пятерых дочерей</span>
+            </div>
+            <p>Шумная, поверхностная, лишённая светского такта женщина, чья единственная цель в жизни — выдать дочерей замуж, прежде чем майорат оставит их без крыши над головой. При всей своей комичности именно она озвучивает самую реальную экономическую тревогу эпохи.</p>
+            <p class="character-quote">«Вы не знаете, как страдают мои бедные нервы!»</p>
+          </article>
+          <article class="character-card" id="mary">
+            <div class="character-top">
+              <h3>Мэри Беннет</h3>
+              <span class="character-role">Третья дочь · 19 лет</span>
+            </div>
+            <p>Единственная некрасивая из сестёр; ищет утешение в толстых нравоучительных книгах, сухих цитатах и упорном музицировании, в котором больше старания, чем слуха.</p>
+            <p class="character-quote">«Гордость связана с тем, какого мы мнения о себе; тщеславие — с тем, что о нас думают другие».</p>
+          </article>
+          <article class="character-card" id="lydia">
+            <div class="character-top">
+              <h3>Лидия и Китти Беннет</h3>
+              <span class="character-role">Младшие дочери · 15 и 17 лет</span>
+            </div>
+            <p>Неразлучные поклонницы офицерских мундиров, шляпок и сплетен. Своенравная, бесстыдная любимица матери Лидия сбегает с Джорджем Уикемом и ставит на край гибели доброе имя всей семьи; более мягкая и ведомая Китти после отъезда сестры постепенно взрослеет.</p>
+            <p class="character-quote">«Ох, какая досада — у меня нет ни одного лишнего банта к субботнему балу!»</p>
+          </article>
+        </div>
+      </section>
+      <section class="glossary-section" data-group="netherfield-pemberley">
+        <h2>Пемберли и Незерфилд</h2>
+        <div class="character-grid">
+          <article class="character-card" id="darcy">
+            <div class="character-top">
+              <h3>Фицуильям Дарси</h3>
+              <span class="character-role">Хозяин Пемберли · £10 000 в год</span>
+            </div>
+            <p>Статный, состоятельный и глубоко порядочный дворянин, с детства приученный беречь честь рода — и свысока смотреть на тех, кто стоит ниже его по воспитанию и кругу. Отказ Элизабет в Хансфорде заставляет его переосмыслить собственную гордость и доказать любовь тихими поступками без ожидания награды.</p>
+            <p class="character-quote">«Я был уже на полпути, прежде чем понял, что начал».</p>
+          </article>
+          <article class="character-card" id="bingley">
+            <div class="character-top">
+              <h3>Чарльз Бингли</h3>
+              <span class="character-role">Арендатор Незерфилда · £4–5 000 в год</span>
+            </div>
+            <p>Открытый, весёлый, лишённый малейшего высокомерия молодой человек, состояние которого унаследовано от успешного отца-торговца. Его главная слабость — чрезмерная доверчивость к чужому мнению, из-за которой он почти теряет Джейн.</p>
+            <p class="character-quote">«Клянусь честью, я давно не встречал столько милых и приятных лиц!»</p>
+          </article>
+          <article class="character-card" id="caroline">
+            <div class="character-top">
+              <h3>Кэролайн Бингли</h3>
+              <span class="character-role">Сестра Чарльза · приданое £20 000</span>
+            </div>
+            <p>Изысканно одетая, остроязычная светская дама, мечтающая стать хозяйкой Пемберли и стереть всякое напоминание о торговом происхождении своей семьи. Её притворная дружба с Джейн и мелкие колкости в адрес Элизабет неизменно оборачиваются против неё самой.</p>
+            <p class="character-quote">«Истинно совершенная женщина должна безукоризненно владеть музыкой, языками и изяществом походки».</p>
+          </article>
+          <article class="character-card" id="georgiana">
+            <div class="character-top">
+              <h3>Джорджиана Дарси</h3>
+              <span class="character-role">Младшая сестра Дарси · 16 лет</span>
+            </div>
+            <p>Богатая наследница (£30 000), одарённая музыкантша, спасённая братом от хищного побега с Джорджем Уикемом в Рамсгейте. Внешняя застенчивость скрывает доверчивое, любящее сердце; в финале она искренне привязывается к Элизабет.</p>
+            <p class="character-quote">Её брат был для неё не только опекуном, но и самой надёжной опорой в жизни.</p>
+          </article>
+          <article class="character-card" id="fitzwilliam">
+            <div class="character-top">
+              <h3>Полковник Фицуильям</h3>
+              <span class="character-role">Кузен Дарси · младший сын графа</span>
+            </div>
+            <p>Умный, лёгкий в общении офицер, разделяющий с Дарси опеку над Джорджианой. Случайно раскрывает Элизабет роль кузена в разлуке Джейн и Бингли, а заодно откровенно объясняет, почему младшие сыновья аристократов не могут позволить себе брак без приданого.</p>
+            <p class="character-quote">«Младшие сыновья не привыкли полагаться на одну лишь склонность сердца».</p>
+          </article>
+        </div>
+      </section>
+      <section class="glossary-section" data-group="rosings-kent">
+        <h2>Хансфорд и Розингс-парк</h2>
+        <div class="character-grid">
+          <article class="character-card" id="collins">
+            <div class="character-top">
+              <h3>Уильям Коллинз</h3>
+              <span class="character-role">Приходской священник · наследник Лонгборна</span>
+            </div>
+            <p>Двоюродный брат мистера Беннета — шедевр комической сатиры. Сочетает напыщенное самолюбование с раболепием перед покровительницей леди Кэтрин де Бёр. После отказа Элизабет за три дня переносит предложение на её лучшую подругу Шарлотту.</p>
+            <p class="character-quote">«Позвольте мне, как священнослужителю и будущему владельцу вашего поместья, предложить вам ветвь мира».</p>
+          </article>
+          <article class="character-card" id="charlotte">
+            <div class="character-top">
+              <h3>Шарлотта Лукас (миссис Коллинз)</h3>
+              <span class="character-role">Подруга Элизабет · 27 лет</span>
+            </div>
+            <p>Умная, наблюдательная, некрасивая девушка без большого состояния. Трезво оценив узость выбора для незамужней женщины в Англии Регентства, сознательно выходит за нелепого Коллинза ради собственного дома и устраивает в Хансфорде спокойную, достойную жизнь.</p>
+            <p class="character-quote">«Я никогда не была романтичной. Я прошу лишь об уютном и независимом доме».</p>
+          </article>
+          <article class="character-card" id="lady-catherine">
+            <div class="character-top">
+              <h3>Леди Кэтрин де Бёр</h3>
+              <span class="character-role">Тётка Дарси · хозяйка Розингс-парка</span>
+            </div>
+            <p>Властная вдова баронета, привыкшая командовать приходом, соседями и родственниками как собственной вотчиной. Её сословное высокомерие — карикатурное зеркало былой гордости Дарси; именно её яростный визит в Лонгборн нечаянно соединяет влюблённых.</p>
+            <p class="character-quote">«Вы высказываете свои мнения с поразительной смелостью для столь юной особы!»</p>
+          </article>
+        </div>
+      </section>
+      <section class="glossary-section" data-group="meryton-london">
+        <h2>Меритон и Лондон</h2>
+        <div class="character-grid">
+          <article class="character-card" id="wickham">
+            <div class="character-top">
+              <h3>Джордж Уикем</h3>
+              <span class="character-role">Офицер ополчения · сын управляющего Пемберли</span>
+            </div>
+            <p>Обольстительный красавец с бархатным голосом, лживым обаянием и пустой совестью. Промотал щедрое наследство от старого мистера Дарси, пытался похитить юную Джорджиану ради её состояния, обольстил Элизабет выдуманной обидой и едва не погубил шестнадцатилетнюю Лидию.</p>
+            <p class="character-quote">Мастер первых впечатлений, который никогда не задерживается там, где пора платить по счетам.</p>
+          </article>
+          <article class="character-card" id="gardiners">
+            <div class="character-top">
+              <h3>Эдвард и миссис Гардинер</h3>
+              <span class="character-role">Брат миссис Беннет и его супруга · Лондон</span>
+            </div>
+            <p>Истинное нравственное мерило романа. Несмотря на то что мистер Гардинер занимается торговлей в квартале Грейсчерч-стрит, оба супруга превосходят вкусом, тактом и добротой многих титулованных дворян. Их поездка в Дербишир и поддержка во время кризиса с Лидией приводят книгу к счастливому финалу.</p>
+            <p class="character-quote">Самые близкие и неизменно желанные гости в Пемберли.</p>
+          </article>
+        </div>
+      </section>
+      <section class="glossary-section" data-group="estates">
+        <h2>Поместья и города романа</h2>
+        <div class="character-grid">
+          <article class="character-card" id="longbourn">
+            <div class="character-top">
+              <h3>Лонгборн</h3>
+              <span class="character-role">Хартфордшир · ок. 24 миль к северу от Лондона</span>
+            </div>
+            <p>Родовой дом семейства Беннет, приносящий две тысячи фунтов годового дохода. Скромен, уютен, окружён рощей и дорожками, ведущими к соседнему Лукас-лоджу. Закреплён майоратом по мужской линии за мистером Коллинзом.</p>
+            
+          </article>
+          <article class="character-card" id="netherfield">
+            <div class="character-top">
+              <h3>Незерфилд-парк</h3>
+              <span class="character-role">Хартфордшир · в 3 милях от Лонгборна</span>
+            </div>
+            <p>Просторная съёмная усадьба, которую арендует Чарльз Бингли. Место памятной осенней простуды Джейн, пешего перехода Элизабет по размокшим полям и напряжённого ноябрьского бала.</p>
+            
+          </article>
+          <article class="character-card" id="meryton">
+            <div class="character-top">
+              <h3>Меритон</h3>
+              <span class="character-role">Хартфордшир · в 1 миле от Лонгборна</span>
+            </div>
+            <p>Небольшой торговый городок, где живёт тётушка Филлипс, работает зал городских собраний и на зиму встаёт полк ополчения. Точка, где прозвучали обидные слова Дарси и состоялся первый разговор с Уикемом.</p>
+            
+          </article>
+          <article class="character-card" id="london">
+            <div class="character-top">
+              <h3>Лондон</h3>
+              <span class="character-role">Вест-Энд и Сити</span>
+            </div>
+            <p>Два разных мира в одном городе: аристократическая Гросвенор-стрит, где живут Бингли, и деловая Грейсчерч-стрит у Гардинеров. В безымянных меблированных комнатах огромной столицы прячутся бежавшие Лидия и Уикем.</p>
+            
+          </article>
+          <article class="character-card" id="hunsford">
+            <div class="character-top">
+              <h3>Хансфорд и Розингс-парк</h3>
+              <span class="character-role">Графство Кент · к югу от Лондона</span>
+            </div>
+            <p>Скромный приходской дом мистера Коллинза и стоящий напротив величественный, тяжеловесно-пышный дворец леди Кэтрин де Бёр. Место первого, бурного объяснения Дарси и утреннего письма в парке.</p>
+            
+          </article>
+          <article class="character-card" id="brighton">
+            <div class="character-top">
+              <h3>Брайтон</h3>
+              <span class="character-role">Графство Суссекс · южное побережье</span>
+            </div>
+            <p>Модный морской курорт и летний лагерь полка милиции, славившийся шумными балами и вольными нравами. Отсюда Лидия бежит с Уикемом в августе 1812 года.</p>
+            
+          </article>
+          <article class="character-card" id="pemberley">
+            <div class="character-top">
+              <h3>Пемберли</h3>
+              <span class="character-role">Графство Дербишир · близ Лэмбтона</span>
+            </div>
+            <p>Древняя каменная усадьба среди дубовых холмов и широкой спокойной реки — образ естественной гармонии, меры и благородства. Побывав здесь, Элизабет впервые видит подлинную душу его хозяина.</p>
+            
+          </article>
+        </div>
+      </section>
+      <p class="empty-search" id="characters-empty" hidden>По вашему запросу ничего не найдено. Попробуйте очистить строку поиска или выбрать раздел «Все».</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-wide footer-inner">
+      <p><strong>«Гордость и предубеждение»</strong> (Pride and Prejudice) — Джейн Остин, 1813. Многостраничное читальное издание: три тома, восемнадцать глав с ключевыми сценами, послесловие, письма романа и словарь героев.</p>
+      <p>Английский оригинал находится в общественном достоянии; страницы издания содержат редакционное литературное изложение, письма и исторические комментарии. Темы оформления, размер шрифта и закладки сохраняются локально и работают без подключения к сети.</p>
+      <nav class="footer-nav" aria-label="Навигация в подвале">
+        <a href="index.html">Оглавление</a>
+        <a href="01-longborn.html">Начало чтения</a>
+        <a href="posleslovie.html">Послесловие</a>
+        <a href="pisma.html">Письма</a>
+        <a href="personazhi.html">Герои и поместья</a>
+        <a href="o-knige.html">О романе</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="reader-toast" id="reader-toast" role="status" aria-live="polite"></div>
+  <script src="js/reader.js" defer></script>
+</body>
+</html>

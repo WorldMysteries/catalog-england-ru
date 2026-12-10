@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Мистер Коллинз и рассказ Джорджа Уикема — Гордость и предубеждение — Джейн Остин</title>
+  <meta name="description" content="В дом приезжает напыщенный наследник Лонгборна, а на улице Меритона сёстры знакомятся с обаятельным офицером, чья исповедь окончательно очерняет Дарси.">
+  <script>(function(){try{var g=function(k){var v=localStorage.getItem('austen_pp_'+k);return v===null?null:JSON.parse(v);};var r=document.documentElement;var t=g('theme');if(t)r.setAttribute('data-theme',t);var f=g('fontFamily');if(f)r.setAttribute('data-font',f);var a=g('align');if(a)r.setAttribute('data-align',a);var s=g('fontSize');if(s)r.style.setProperty('--reading-size',s+'px');var l=g('lineHeight');if(l)r.style.setProperty('--reading-leading',String(l));}catch(e){}})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=PT+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reader.css">
+</head>
+<body data-page-id="05-kollinz-i-uikem" data-page-file="05-kollinz-i-uikem.html" data-page-kind="chapter" data-page-title="Мистер Коллинз и рассказ Джорджа Уикема" data-page-meta="Том I · гл. 13–17" data-prev="04-nezerfild.html" data-next="06-bal-v-nezerfilde.html">
+  <a class="skip-link" href="#main-content">Перейти к тексту</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-monogram" aria-hidden="true">Г·П</span>
+        <span class="brand-title">Гордость и предубеждение</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+          <a href="index.html" aria-current="page">Оглавление</a>
+          <a href="pisma.html">Письма</a>
+          <a href="personazhi.html">Герои и поместья</a>
+          <a href="o-knige.html">О романе</a>
+      </nav>
+
+      <div class="header-tools">
+        <button type="button" class="tool-btn" id="header-bookmark-toggle" aria-pressed="false" aria-label="Поставить закладку" title="Закладка на текущей странице">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
+          </svg>
+        </button>
+
+        <button type="button" class="tool-btn" id="bookmarks-open" aria-label="Открыть список закладок" title="Закладки">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+          </svg>
+          <span class="tool-label">Закладки</span>
+          <span class="badge-count" id="bookmarks-count" data-count="0"></span>
+        </button>
+
+        <button type="button" class="tool-btn" id="settings-toggle" aria-expanded="false" aria-controls="reader-popover" aria-label="Настройки чтения" title="Шрифт и тема">
+          <span class="tool-font-glyph" aria-hidden="true">Аа</span>
+        </button>
+
+        <button type="button" class="tool-btn menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Меню разделов">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Мобильное меню">
+        <a href="index.html" aria-current="page">Оглавление</a>
+        <a href="pisma.html">Письма</a>
+        <a href="personazhi.html">Герои и поместья</a>
+        <a href="o-knige.html">О романе</a>
+    </nav>
+
+    <div class="progress-track" aria-hidden="true">
+      <div class="progress-bar" id="reading-progress-bar"></div>
+    </div>
+  </header>
+
+  <div class="reader-popover" id="reader-popover" role="dialog" aria-label="Оформление чтения">
+    <div class="popover-group">
+      <div class="popover-label"><span>Тема бумаги</span></div>
+      <div class="theme-grid">
+        <button type="button" class="theme-choice" data-set-theme="light" aria-pressed="true">Дневная</button>
+        <button type="button" class="theme-choice" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+        <button type="button" class="theme-choice" data-set-theme="dark" aria-pressed="false">Ночная</button>
+      </div>
+    </div>
+
+    <div class="popover-group">
+      <div class="popover-label"><span>Размер шрифта</span></div>
+      <div class="size-row">
+        <button type="button" class="size-step" data-size-step="-1" aria-label="Уменьшить шрифт">А−</button>
+        <span class="size-readout" id="font-size-readout">19 пт</span>
+        <button type="button" class="size-step" data-size-step="1" aria-label="Увеличить шрифт">А+</button>
+      </div>
+    </div>
+
+    <div class="popover-group">
+      <div class="popover-label"><span>Гарнитура</span></div>
+      <div class="seg-row">
+        <button type="button" class="seg-btn" data-set-font="serif" aria-pressed="true">Книжная</button>
+        <button type="button" class="seg-btn" data-set-font="classic" aria-pressed="false">Антиква</button>
+        <button type="button" class="seg-btn" data-set-font="sans" aria-pressed="false">Гротеск</button>
+      </div>
+    </div>
+
+    <div class="popover-group">
+      <div class="popover-label"><span>Интервал строк</span></div>
+      <div class="seg-row">
+        <button type="button" class="seg-btn" data-set-leading="1.58" aria-pressed="false">Плотнее</button>
+        <button type="button" class="seg-btn" data-set-leading="1.78" aria-pressed="true">Средне</button>
+        <button type="button" class="seg-btn" data-set-leading="1.98" aria-pressed="false">Просторно</button>
+      </div>
+    </div>
+
+    <div class="popover-group">
+      <div class="popover-label"><span>Выравнивание</span></div>
+      <div class="seg-row">
+        <button type="button" class="seg-btn" data-set-align="left" aria-pressed="true">По левому</button>
+        <button type="button" class="seg-btn" data-set-align="justify" aria-pressed="false">По ширине</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="bookmarks-drawer" id="bookmarks-drawer" role="dialog" aria-modal="true" aria-label="Закладки и содержание">
+    <div class="drawer-head">
+      <div class="drawer-tabs" role="tablist" aria-label="Раздел панели">
+        <button type="button" class="drawer-tab" role="tab" data-drawer-tab="bookmarks" aria-selected="true">Закладки</button>
+        <button type="button" class="drawer-tab" role="tab" data-drawer-tab="toc" aria-selected="false">Содержание</button>
+      </div>
+      <button type="button" class="drawer-close" data-close-drawer aria-label="Закрыть панель">&times;</button>
+    </div>
+    <div class="drawer-body" id="bookmarks-content"></div>
+    <div class="drawer-foot">
+      <span id="drawer-read-tally">Прочитано: 0 из 19</span>
+      <button type="button" class="text-link-btn" id="reset-progress-btn">Сбросить</button>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <article class="reading-shell">
+      <div class="chapter-crumbs">
+        <nav aria-label="Навигация по разделам">
+          <a href="index.html">Оглавление</a>
+          <span aria-hidden="true">/</span>
+          <span>Том I</span>
+          <span aria-hidden="true">·</span>
+          <span>гл. 13–17</span>
+        </nav>
+        <span>5 из 19 · ~6 мин</span>
+      </div>
+
+      <header class="chapter-header">
+        <p class="chapter-label">Том I · Глава 5 (гл. 13–17)</p>
+        <h1>Мистер Коллинз и рассказ Джорджа Уикема</h1>
+        <p class="chapter-setting">Лонгборн и Меритон · вторая половина ноября 1811 года</p>
+        <svg class="fleuron" viewBox="0 0 124 20" aria-hidden="true">
+  <line x1="4" y1="10" x2="46" y2="10" stroke="currentColor" stroke-width="0.9" opacity="0.5"/>
+  <path d="M62 4 C58 8 58 12 62 16 C66 12 66 8 62 4 Z" fill="none" stroke="currentColor" stroke-width="1.1"/>
+  <path d="M51 10 C54 7 57 7 60 10 C57 13 54 13 51 10 Z" fill="none" stroke="currentColor" stroke-width="0.95"/>
+  <path d="M64 10 C67 7 70 7 73 10 C70 13 67 13 64 10 Z" fill="none" stroke="currentColor" stroke-width="0.95"/>
+  <line x1="78" y1="10" x2="120" y2="10" stroke="currentColor" stroke-width="0.9" opacity="0.5"/>
+</svg>
+      </header>
+
+      <blockquote class="chapter-epigraph">«По всему его облику угадывалась безупречная правдивость — по крайней мере, так казалось тому, кто хотел ему верить».</blockquote>
+
+      <div class="prose" lang="ru">
+        <p class="lead-para">Едва сёстры возвращаются из Незерфилда, как за завтраком мистер Беннет объявляет о новом госте. Прибывает его двоюродный брат, священник Уильям Коллинз — человек, которому по закону о майорате после смерти мистера Беннета отойдёт всё поместье Лонгборн, оставив вдову и пятерых дочерей на скромную ренту. При одном упоминании майората миссис Беннет вспыхивает привычным гневом на «бессердечные законы», но письмо самого Коллинза оказывается столь напыщенно-примирительным и исполненным витиеватых извинений, что смягчает даже её: кузен прямо намекает на желание «загладить несправедливость» и присмотреться к юным родственницам.</p>
+        <p>Появление мистера Коллинза превосходит самые смелые надежды ироничного хозяина дома. Двадцати пяти лет от роду, тучный, торжественный и до нелепости самоуверенный, он соединяет в себе раболепное преклонение перед знатностью и смехотворную важность собственного сана. Каждое второе его предложение украшено именем его покровительницы — леди Кэтрин де Бёр, вдовы баронета, пожаловавшей ему приход Хансфорд в Кенте. Он с одинаковым благоговением пересказывает количество окон в её гостиной, стоимость камина в летнем салоне и её «снисходительные советы» обзавестись женой. Когда после ужина ему предлагают почитать дамам вслух и подают роман, он в ужасе отшатывается и с монотонным пафосом принимается за нравоучительные проповеди Фордайса, пока нетерпеливая Лидия не перебивает его полковой новостью.</p>
+        <p>На следующий день, прогуливаясь в Меритон в сопровождении торжественного кузена, девицы встречают офицера Денни и его нового товарища, недавно вступившего в полк, — мистера Джорджа Уикема. Контраст с Коллинзом и хмурым Дарси ошеломляет: Уикем безупречно строен, красив, говорит мягко, свободно и с той мгновенной теплотой, от которой собеседник чувствует себя особенным. Едва завязывается оживлённый разговор, как по улице проезжают верхом Бингли и Дарси. Взгляды Дарси и Уикема встречаются — и происходит немая, леденящая сцена: один заливается густым румянцем, другой мертвенно бледнеет. Оба ограничиваются еле заметным поклоном, после чего Дарси резко пришпоривает коня.</p>
+        <p>Любопытство Элизабет вспыхивает мгновенно. На следующий вечер тётушка Филлипс собирает шумное карточное общество, и Уикем без труда занимает место рядом с Элизабет. За мягкой беседой, под шелест карт и шутки офицеров, он с тщательно выверенной скромностью поверяет ей свою «тайну». Его покойный отец много лет служил управляющим в поместье Пемберли; старый мистер Дарси был крёстным Джорджа, любил его почти как родного сына и предназначал ему лучший церковный приход имения. Однако после смерти отца молодой Дарси — якобы из застарелой ревности и чёрствой гордыни — нарушил предсмертную волю и отдал доходное место постороннему, оставив друга детства без средств к существованию.</p>
+        <p>Рассказ падает на идеально подготовленную почву. Элизабет даже не замечает его внутренней несообразности — например, того, почему безупречно благородный человек доверяет интимную семейную обиду едва знакомой девушке при второй встрече. Его мягкий голос, открытая улыбка и точное совпадение с её собственной обидой после меритонского бала превращают догадку в твёрдую уверенность. Уикем попутно упоминает, что леди Кэтрин де Бёр — родная тётка Дарси, а её болезненную дочь с детства прочат ему в жёны; и хотя кроткая Джейн утром робко напоминает, что здесь могла вкрасться ошибка и другу мистера Бингли трудно приписать столь низкую подлость, Элизабет твёрдо отвергает любые оправдания.</p>
+
+        <aside class="epistle" aria-label="Отрывок письма">
+          <span class="epistle-seal" aria-hidden="true">К</span>
+          <p class="block-eyebrow">Отрывок письма</p>
+          <p class="epistle-dateline">Хансфорд, близ Уэстерхема, Кент · 15 октября 1811 года</p>
+          <p class="epistle-salutation">Милостивый государь,</p>
+          <p>Размолвка, существовавшая между вами и моим покойным достойным отцом, всегда причиняла мне величайшее беспокойство. Приняв недавно духовный сан и удостоившись покровительства достопочтенной леди Кэтрин де Бёр, чьё великодушие даровало мне прекрасный приход Хансфорд, я почитаю своим священным долгом залечить всякий разлад.</p>
+          <p>Как священнослужитель и как лицо, коему предстоит унаследовать поместье Лонгборн после вашей кончины (которая, смею надеяться, произойдёт ещё весьма не скоро), я готов предложить вам ветвь мира и, ежели не встречу возражений, явиться в ваш дом в понедельник 18 ноября в четыре часа пополудни.</p>
+          <p class="epistle-sign">Ваш покорнейший слуга и любящий родственник, Уильям Коллинз</p>
+        </aside>
+      </div>
+
+      <details class="marginalia">
+        <summary>На полях · Майорат и «проповеди для юных особ»</summary>
+        <div class="marginalia-body">
+          <p>Майорат (entail, или fee tail) — юридическое ограничение наследования, не позволявшее владельцу дробить родовое имение или завещать его кому угодно. Лонгборн был закреплён по мужской линии: поскольку у мистера Беннета родились пять дочерей и ни одного сына, поместье переходило к ближайшему родственнику-мужчине.</p>
+          <p>Сборник «Проповеди для юных женщин» Джеймса Фордайса (1766) был реальным и страшно популярным пособием по покорности и благонравию. Джейн Остин вложила его именно в руки смешного Коллинза как язвительную шутку над плоской морализаторской литературой своего времени.</p>
+          <p>Облик Джорджа Уикема раскрывает вторую половину заглавия романа: если Дарси воплощает слепящую гордость, то Элизабет сама поддаётся обольстительному предубеждению, принимая приятную наружность за благородство души.</p>
+        </div>
+      </details>
+
+      <section class="cast-strip" aria-label="Действующие лица и места">
+        <h2>В этой главе</h2>
+        <div class="cast-chips">
+          <a class="cast-chip" href="personazhi.html#collins">Уильям Коллинз</a>
+          <a class="cast-chip" href="personazhi.html#wickham">Джордж Уикем</a>
+          <a class="cast-chip" href="personazhi.html#elizabeth">Элизабет Беннет</a>
+          <a class="cast-chip" href="personazhi.html#darcy">Фицуильям Дарси</a>
+          <a class="cast-chip" href="personazhi.html#lady-catherine">Леди Кэтрин де Бёр</a>
+          <a class="cast-chip" href="personazhi.html#mrs-bennet">Миссис Беннет</a>
+          <a class="cast-chip" href="personazhi.html#longbourn">Лонгборн</a>
+        </div>
+      </section>
+
+      <div class="chapter-actions">
+        <button type="button" class="action-toggle" data-toggle-read aria-pressed="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="20 6 9 17 4 12"/>
+          </svg>
+          <span>Отметить прочитанным</span>
+        </button>
+        <button type="button" class="action-toggle" data-toggle-bookmark aria-pressed="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
+          </svg>
+          <span>Поставить закладку</span>
+        </button>
+      </div>
+
+      <nav class="pager" aria-label="Переход между главами">
+        <a class="pager-link" href="04-nezerfild.html">
+          <span class="pager-dir">← Предыдущая</span>
+          <span class="pager-title">Гостиная Незерфилда: гордость под прицелом</span>
+        </a>
+        <a class="pager-link pager-center" href="index.html">Оглавление</a>
+        <a class="pager-link pager-next" href="06-bal-v-nezerfilde.html">
+          <span class="pager-dir">Следующая →</span>
+          <span class="pager-title">Бал в Незерфилде, отказ Коллинзу и отъезд</span>
+        </a>
+      </nav>
+      <p class="kbd-hint">Для перелистывания глав можно пользоваться клавишами ← и →</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-wide footer-inner">
+      <p><strong>«Гордость и предубеждение»</strong> (Pride and Prejudice) — Джейн Остин, 1813. Многостраничное читальное издание: три тома, восемнадцать глав с ключевыми сценами, послесловие, письма романа и словарь героев.</p>
+      <p>Английский оригинал находится в общественном достоянии; страницы издания содержат редакционное литературное изложение, письма и исторические комментарии. Темы оформления, размер шрифта и закладки сохраняются локально и работают без подключения к сети.</p>
+      <nav class="footer-nav" aria-label="Навигация в подвале">
+        <a href="index.html">Оглавление</a>
+        <a href="01-longborn.html">Начало чтения</a>
+        <a href="posleslovie.html">Послесловие</a>
+        <a href="pisma.html">Письма</a>
+        <a href="personazhi.html">Герои и поместья</a>
+        <a href="o-knige.html">О романе</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="reader-toast" id="reader-toast" role="status" aria-live="polite"></div>
+  <script src="js/reader.js" defer></script>
+</body>
+</html>

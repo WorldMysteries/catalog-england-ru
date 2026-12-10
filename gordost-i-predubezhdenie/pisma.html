@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Письма романа — Гордость и предубеждение — Джейн Остин</title>
+  <meta name="description" content="Восемь поворотных писем из романа Джейн Остин «Гордость и предубеждение» с комментариями и ссылками на главы.">
+  <script>(function(){try{var g=function(k){var v=localStorage.getItem('austen_pp_'+k);return v===null?null:JSON.parse(v);};var r=document.documentElement;var t=g('theme');if(t)r.setAttribute('data-theme',t);var f=g('fontFamily');if(f)r.setAttribute('data-font',f);var a=g('align');if(a)r.setAttribute('data-align',a);var s=g('fontSize');if(s)r.style.setProperty('--reading-size',s+'px');var l=g('lineHeight');if(l)r.style.setProperty('--reading-leading',String(l));}catch(e){}})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=PT+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reader.css">
+</head>
+<body data-page-id="pisma" data-page-file="pisma.html" data-page-kind="info" data-page-title="Письма романа" data-page-meta="" data-prev="" data-next="">
+  <a class="skip-link" href="#main-content">Перейти к тексту</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-monogram" aria-hidden="true">Г·П</span>
+        <span class="brand-title">Гордость и предубеждение</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+          <a href="index.html">Оглавление</a>
+          <a href="pisma.html" aria-current="page">Письма</a>
+          <a href="personazhi.html">Герои и поместья</a>
+          <a href="o-knige.html">О романе</a>
+      </nav>
+
+      <div class="header-tools">
+        <button type="button" class="tool-btn" id="header-bookmark-toggle" aria-pressed="false" aria-label="Поставить закладку" title="Закладка на текущей странице" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
+          </svg>
+        </button>
+
+        <button type="button" class="tool-btn" id="bookmarks-open" aria-label="Открыть список закладок" title="Закладки">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+          </svg>
+          <span class="tool-label">Закладки</span>
+          <span class="badge-count" id="bookmarks-count" data-count="0"></span>
+        </button>
+
+        <button type="button" class="tool-btn" id="settings-toggle" aria-expanded="false" aria-controls="reader-popover" aria-label="Настройки чтения" title="Шрифт и тема">
+          <span class="tool-font-glyph" aria-hidden="true">Аа</span>
+        </button>
+
+        <button type="button" class="tool-btn menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Меню разделов">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Мобильное меню">
+        <a href="index.html">Оглавление</a>
+        <a href="pisma.html" aria-current="page">Письма</a>
+        <a href="personazhi.html">Герои и поместья</a>
+        <a href="o-knige.html">О романе</a>
+    </nav>
+
+    <div class="progress-track" aria-hidden="true">
+      <div class="progress-bar" id="reading-progress-bar"></div>
+    </div>
+  </header>
+
+  <div class="reader-popover" id="reader-popover" role="dialog" aria-label="Оформление чтения">
+    <div class="popover-group">
+      <div class="popover-label"><span>Тема бумаги</span></div>
+      <div class="theme-grid">
+        <button type="button" class="theme-choice" data-set-theme="light" aria-pressed="true">Дневная</button>
+        <button type="button" class="theme-choice" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+        <button type="button" class="theme-choice" data-set-theme="dark" aria-pressed="false">Ночная</button>
+      </div>
+    </div>
+
+    <div class="popover-group">
+      <div class="popover-label"><span>Размер шрифта</span></div>
+      <div class="size-row">
+        <button type="button" class="size-step" data-size-step="-1" aria-label="Уменьшить шрифт">А−</button>
+        <span class="size-readout" id="font-size-readout">19 пт</span>
+        <button type="button" class="size-step" data-size-step="1" aria-label="Увеличить шрифт">А+</button>
+      </div>
+    </div>
+
+    <div class="popover-group">
+      <div class="popover-label"><span>Гарнитура</span></div>
+      <div class="seg-row">
+        <button type="button" class="seg-btn" data-set-font="serif" aria-pressed="true">Книжная</button>
+        <button type="button" class="seg-btn" data-set-font="classic" aria-pressed="false">Антиква</button>
+        <button type="button" class="seg-btn" data-set-font="sans" aria-pressed="false">Гротеск</button>
+      </div>
+    </div>
+
+    <div class="popover-group">
+      <div class="popover-label"><span>Интервал строк</span></div>
+      <div class="seg-row">
+        <button type="button" class="seg-btn" data-set-leading="1.58" aria-pressed="false">Плотнее</button>
+        <button type="button" class="seg-btn" data-set-leading="1.78" aria-pressed="true">Средне</button>
+        <button type="button" class="seg-btn" data-set-leading="1.98" aria-pressed="false">Просторно</button>
+      </div>
+    </div>
+
+    <div class="popover-group">
+      <div class="popover-label"><span>Выравнивание</span></div>
+      <div class="seg-row">
+        <button type="button" class="seg-btn" data-set-align="left" aria-pressed="true">По левому</button>
+        <button type="button" class="seg-btn" data-set-align="justify" aria-pressed="false">По ширине</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="bookmarks-drawer" id="bookmarks-drawer" role="dialog" aria-modal="true" aria-label="Закладки и содержание">
+    <div class="drawer-head">
+      <div class="drawer-tabs" role="tablist" aria-label="Раздел панели">
+        <button type="button" class="drawer-tab" role="tab" data-drawer-tab="bookmarks" aria-selected="true">Закладки</button>
+        <button type="button" class="drawer-tab" role="tab" data-drawer-tab="toc" aria-selected="false">Содержание</button>
+      </div>
+      <button type="button" class="drawer-close" data-close-drawer aria-label="Закрыть панель">&times;</button>
+    </div>
+    <div class="drawer-body" id="bookmarks-content"></div>
+    <div class="drawer-foot">
+      <span id="drawer-read-tally">Прочитано: 0 из 19</span>
+      <button type="button" class="text-link-btn" id="reset-progress-btn">Сбросить</button>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <div class="container-wide" id="letters-page">
+      <header class="page-intro">
+        <p class="kicker">Эпистолярный архив</p>
+        <h1>Письма романа</h1>
+        <p>
+          В «Гордости и предубеждении» герои обмениваются более чем сорока письмами — след первоначального замысла, когда книга писалась как роман в переписке. Здесь собраны восемь ключевых посланий, меняющих ход судьбы, с сохранением характерного голоса каждого отправителя.
+        </p>
+      </header>
+
+      <div class="controls-bar">
+        <div class="filter-pills" role="group" aria-label="Фильтр писем по томам">
+          <button type="button" class="filter-pill" data-letter-filter="all" aria-pressed="true">Все письма (8)</button>
+          <button type="button" class="filter-pill" data-letter-filter="vol1" aria-pressed="false">Том I</button>
+          <button type="button" class="filter-pill" data-letter-filter="vol2" aria-pressed="false">Том II</button>
+          <button type="button" class="filter-pill" data-letter-filter="vol3" aria-pressed="false">Том III</button>
+        </div>
+        <a class="btn-secondary" href="index.html">← Оглавление</a>
+      </div>
+
+      <div class="letters-stack prose" lang="ru">
+        <article class="letter-entry" id="letter-collins-1" data-volume="vol1">
+          <div class="epistle">
+            <span class="epistle-seal" aria-hidden="true">К</span>
+            <p class="block-eyebrow">Том I · Письмо мистера Коллинза о первом визите</p>
+            <p class="epistle-dateline">Хансфорд, близ Уэстерхема, Кент · 15 октября 1811 года</p>
+            <p class="epistle-salutation">Милостивый государь,</p>
+            <p>Размолвка, существовавшая между вами и моим покойным достойным отцом, всегда причиняла мне величайшее беспокойство; и с тех пор, как я лишился его, я часто помышлял залечить сей разлад, однако удерживался из опасения проявить непочтение к его памяти.</p>
+            <p>Приняв на минувшей Пасхе духовный сан и удостоившись столь высокого отличия, как покровительство достопочтенной леди Кэтрин де Бёр, чья щедрость и милость даровали мне выгодный приход Хансфорд, я почитаю своим священным долгом содействовать миру во всяком семействе.</p>
+            <p>Как лицо, коему по закону о майорате предстоит унаследовать ваше имение Лонгборн после вашей кончины (которая, смею надеяться, произойдёт ещё весьма не скоро), я готов предложить всякое возможное возмещение и, ежели не встречу возражений, явиться к вам в понедельник 18 ноября в четыре часа пополудни.</p>
+            <p class="epistle-sign">Ваш покорнейший слуга и доброжелатель, Уильям Коллинз</p>
+            <div class="letter-foot">
+              <span>Первое заочное появление кузена мгновенно раскрывает весь его характер: торжественная важность, подобострастие перед леди Кэтрин и удивительная бестактность.</span>
+              <a href="05-kollinz-i-uikem.html">Глава 5. Мистер Коллинз и рассказ Уикема →</a>
+            </div>
+          </div>
+        </article>
+        <article class="letter-entry" id="letter-caroline" data-volume="vol1">
+          <div class="epistle">
+            <span class="epistle-seal" aria-hidden="true">Б</span>
+            <p class="block-eyebrow">Том I · Прощальная записка Кэролайн Бингли</p>
+            <p class="epistle-dateline">Незерфилд-парк · вторник, 26 ноября 1811 года</p>
+            <p class="epistle-salutation">Моя бесценная подруга,</p>
+            <p>Ежели вы не обнаружите меня сегодня дома, не сочтите меня беглянкой без сердца: вся наша компания неожиданно отправляется в Лондон, и, по правде говоря, я не думаю, чтобы мы вернулись в Незерфилд нынешней зимой.</p>
+            <p>Брат мой вчера уехал по неотложному делу, и теперь мы все спешим присоединиться к нему. Мистер Дарси с нетерпением желает вновь увидеть свою очаровательную сестру — а признаюсь вам по секрету, милая Джейн, нет на свете существа, более достойного стать украшением нашей собственной семьи. Чарльз восхищён ею, и моё самое заветное желание состоит в том, чтобы два наших дома соединились самыми тесными узами.</p>
+            <p>Прощайте, драгоценнейшая. Надеюсь на скорую встречу будущим летом!</p>
+            <p class="epistle-sign">Неизменно любящая вас, Кэролайн Бингли</p>
+            <div class="letter-foot">
+              <span>Образец светского яда, спрятанного в бархатную обёртку женской дружбы: одним росчерком пера Кэролайн отсекает надежды Джейн.</span>
+              <a href="06-bal-v-nezerfilde.html">Глава 6. Бал в Незерфилде, отказ и отъезд →</a>
+            </div>
+          </div>
+        </article>
+        <article class="letter-entry" id="letter-jane-london" data-volume="vol2">
+          <div class="epistle">
+            <span class="epistle-seal" aria-hidden="true">Дж</span>
+            <p class="block-eyebrow">Том II · Признание Джейн из Лондона</p>
+            <p class="epistle-dateline">Грейсчерч-стрит, Лондон · февраль 1812 года</p>
+            <p class="epistle-salutation">Дорогая Лиззи,</p>
+            <p>Я обещала писать тебе всю правду, и сегодня, как мне ни грустно, я должна признать: ты лучше меня разглядела мисс Бингли. Вчера я наконец нанесла ей ответный визит. Она приняла меня холодно, рассеянно и почти не скрывала, что моё присутствие её тяготит.</p>
+            <p>Хуже всего не это. Из нескольких её обмолвок я с полной ясностью поняла, что мистер Бингли действительно находится в городе — и при этом совершенно не знает о том, что я уже месяц живу у дядюшки. Мне трудно поверить в преднамеренный обман, и всё же сама видимость не оставляет сомнений.</p>
+            <p>Не тревожься за меня, родная. Если он действительно равнодушен, я сумею справиться со своим сердцем; пусть никто из них не знает, сколько грусти мне стоила эта зима.</p>
+            <p class="epistle-sign">Твоя любящая Джейн</p>
+            <div class="letter-foot">
+              <span>Единственный раз за весь роман мягкая, всепрощающая Джейн признаёт, что человек обманул её доверие.</span>
+              <a href="07-zima-i-razluka.html">Глава 7. Зима в Лондоне →</a>
+            </div>
+          </div>
+        </article>
+        <article class="letter-entry" id="letter-darcy" data-volume="vol2">
+          <div class="epistle">
+            <span class="epistle-seal" aria-hidden="true">Д</span>
+            <p class="block-eyebrow">Том II · Главное письмо Фицуильяма Дарси</p>
+            <p class="epistle-dateline">Розингс-парк, восемь часов утра · апрель 1812 года</p>
+            <p class="epistle-salutation">Не тревожьтесь, сударыня,</p>
+            <p>получив этот конверт, что он содержит повторение тех чувств или того предложения, которые вчера вечером оказались для вас столь тягостны. Я пишу лишь потому, что мой характер требует ответа на два обвинения, брошенных мне вами.</p>
+            <p>Первое касается вашего семейства и моего друга мистера Бингли. Пристально наблюдая за вашей старшей сестрой в Незерфилде, я убедился в её кротости и доброте, но не увидел в ней ни малейшей особой привязанности к другу — её спокойствие показалось мне равнодушием. К тому же отсутствие сдержанности, слишком заметное у ваших родных (исключая всегда вас и вашу сестру), делало такой союз опасным. Убеждая Чарльза остаться в Лондоне, я действительно скрыл от него приезд мисс Беннет; если в глубине её сердца я ошибся, я искренне сожалею о причинённой ей боли.</p>
+            <p>Второе обвинение куда серьёзнее — оно касается мистера Джорджа Уикема. Мой покойный отец любил его и завещал ему доходный приход при условии, что тот примет сан. Однако после смерти отца Уикем отказался от духовной карьеры, предпочёл жизнь в праздности и взял взамен три тысячи фунтов наличными. Растратив всё за три года за картами и в долгах, он вновь потребовал приход и получил заслуженный отказ.</p>
+            <p>Минувшим летом в Рамсгейте он попытался отомстить, обольстив мою пятнадцатилетнюю сестру Джорджиану через подкупленную компаньонку миссис Янг. Невинная девочка, наследница тридцати тысяч фунтов, уже согласилась на тайное бегство; лишь мой внезапный приезд за два дня до побега спас её честь. Каждое слово может подтвердить полковник Фицуильям. Я не прошу вашего расположения — я лишь вверяю вам правду. Да благословит вас Бог.</p>
+            <p class="epistle-sign">Фицуильям Дарси</p>
+            <div class="letter-foot">
+              <span>Поворотная ось всего романа. Дважды перечитав эти страницы в весеннем парке, Элизабет навсегда расстаётся с предубеждением.</span>
+              <a href="11-pismo-darsi.html">Глава 11. Утреннее письмо →</a>
+            </div>
+          </div>
+        </article>
+        <article class="letter-entry" id="letter-lydia" data-volume="vol3">
+          <div class="epistle">
+            <span class="epistle-seal" aria-hidden="true">Л</span>
+            <p class="block-eyebrow">Том III · Прощальная записка беглой Лидии</p>
+            <p class="epistle-dateline">Брайтон · субботняя ночь, август 1812 года</p>
+            <p class="epistle-salutation">Дорогая моя Харриет!</p>
+            <p>Вы умрёте со смеху, когда узнаете, куда я отправилась, — я и сама едва удерживаюсь от хохота, пока пишу эти строки! Мы с милым Уикемом едем в Гретна-Грин, и когда вы прочтёте эту записку, я, пожалуй, уже стану замужней дамой!</p>
+            <p>Передайте полковнику, чтобы не сердился, и шепните на ушко, какой сюрприз я приготовила батюшке с матушкой! Ох, ради бога, велите горничной зашить большую прореху на моём белом муслиновом платье — я разорвала его вчера на прогулке и совсем забыла починить перед отъездом.</p>
+            <p>Прощайте! Посылаю письмо с горничной — ох, до чего смешно будет подписаться в первый раз новой фамилией!</p>
+            <p class="epistle-sign">Навеки ваша, Лидия Уикем</p>
+            <div class="letter-foot">
+              <span>Жутковатый комизм этой записки сильнее любых трагических монологов: шестнадцатилетняя девочка даже не понимает, что губит свою жизнь и честь семьи.</span>
+              <a href="15-begstvo-lidii.html">Глава 15. Два письма из Лонгборна →</a>
+            </div>
+          </div>
+        </article>
+        <article class="letter-entry" id="letter-collins-2" data-volume="vol3">
+          <div class="epistle">
+            <span class="epistle-seal" aria-hidden="true">К</span>
+            <p class="block-eyebrow">Том III · «Утешение» мистера Коллинза после бегства Лидии</p>
+            <p class="epistle-dateline">Хансфорд · август 1812 года</p>
+            <p class="epistle-salutation">Глубокоуважаемый милостивый государь,</p>
+            <p>Ужасное известие о падении вашей младшей дочери достигло нашего мирного дома, и мы с дорогой Шарлоттой искренне скорбим о вашем горе. Позвольте заметить, что смерть дочери была бы куда большим благословением по сравнению с подобным распутством.</p>
+            <p>Леди Кэтрин де Бёр, которой я счёл долгом поведать о постигшем вас несчастье, разделяет моё убеждение: сей ложный шаг повредит всем вашим прочим дочерям, ибо кто из достойных людей пожелает породниться с таким семейством? Тем более я благодарю Провидение за то, что минувшей осенью оно отвело от меня опасный выбор.</p>
+            <p>Простите несчастную грешницу как христианин — но никогда больше не пускайте её на порог и не позволяйте произносить её имя в вашем доме.</p>
+            <p class="epistle-sign">Ваш сочувствующий родственник, Уильям Коллинз</p>
+            <div class="letter-foot">
+              <span>Хрестоматийный образец фарисейского лицемерия, контрастирующий с тихим, деятельным милосердием мистера Дарси.</span>
+              <a href="15-begstvo-lidii.html">Глава 15. Два письма из Лонгборна →</a>
+            </div>
+          </div>
+        </article>
+        <article class="letter-entry" id="letter-gardiner" data-volume="vol3">
+          <div class="epistle">
+            <span class="epistle-seal" aria-hidden="true">Г</span>
+            <p class="block-eyebrow">Том III · Откровенное письмо миссис Гардинер о тайне свадьбы</p>
+            <p class="epistle-dateline">Грейсчерч-стрит, Лондон · 6 сентября 1812 года</p>
+            <p class="epistle-salutation">Моя милая Лиззи,</p>
+            <p>Мне право жаль, что неосторожность Лидии вынудила меня нарушить данное слово, однако, раз ты уже знаешь о присутствии мистера Дарси в церкви, скрывать остальное было бы несправедливо.</p>
+            <p>Заслуга принадлежит одному ему — твой дядюшка почти ничего не тратил. Едва вы уехали из Лэмбтона, Дарси бросил всех в Пемберли и примчался в Лондон. Через бывшую компаньонку миссис Янг он отыскал убежище беглецов, напрасно уговаривал Лидию вернуться к родным, а затем взял на себя все переговоры с Уикемом: уплатил его огромные долги, выделил дополнительную тысячу фунтов и купил ему офицерский чин в регулярном полку на севере.</p>
+            <p>Он упрямо настаивал, чтобы имя его осталось в тайне, повторяя, что считает себя виноватым: скрой он характер Уикема раньше, беды могло бы не случиться. Но прости тётушке её проницательность — мне кажется, им двигал не один лишь долг чести. Существует на свете ещё одна девушка, ради улыбки которой он готов на всё.</p>
+            <p class="epistle-sign">Нежно любящая тебя, М. Гардинер</p>
+            <div class="letter-foot">
+              <span>Это письмо окончательно снимает последние сомнения Элизабет: гордый аристократ доказал глубину своего чувства молчаливым подвигом.</span>
+              <a href="16-spasenie.html">Глава 16. Сделка в тени →</a>
+            </div>
+          </div>
+        </article>
+        <article class="letter-entry" id="letter-collins-3" data-volume="vol3">
+          <div class="epistle">
+            <span class="epistle-seal" aria-hidden="true">К</span>
+            <p class="block-eyebrow">Том III · Предупреждение о «нелепой сплетне» в Розингсе</p>
+            <p class="epistle-dateline">Хансфорд · октябрь 1812 года</p>
+            <p class="epistle-salutation">Милостивый государь,</p>
+            <p>Спешу поздравить ваше семейство с ожидаемым браком старшей мисс Беннет и богатого мистера Бингли. Вместе с тем долг родства обязывает меня передать вам тревожный слух, омрачивший покой в Розингс-парке: молва утверждает, будто ваша вторая дочь Элизабет вскоре станет супругой мистера Дарси!</p>
+            <p>Не сомневаюсь, что сей слух порождён пустым домыслом, но предостерегаю мою юную кузину против поспешной надежды: леди Кэтрин де Бёр ни за что не одобрит столь неравного союза, а без благословения столь высокой особы никто не может рассчитывать на счастье.</p>
+            <p class="epistle-sign">Всегда преданный вам, Уильям Коллинз</p>
+            <div class="letter-foot">
+              <span>Последняя шутка судьбы: мистер Беннет до слёз смеётся над «самым абсурдным письмом в мире» за два дня до того, как Элизабет попросит его благословения на брак с Дарси.</span>
+              <a href="18-primirenie.html">Глава 18. Прогулка вдвоём и финал →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-wide footer-inner">
+      <p><strong>«Гордость и предубеждение»</strong> (Pride and Prejudice) — Джейн Остин, 1813. Многостраничное читальное издание: три тома, восемнадцать глав с ключевыми сценами, послесловие, письма романа и словарь героев.</p>
+      <p>Английский оригинал находится в общественном достоянии; страницы издания содержат редакционное литературное изложение, письма и исторические комментарии. Темы оформления, размер шрифта и закладки сохраняются локально и работают без подключения к сети.</p>
+      <nav class="footer-nav" aria-label="Навигация в подвале">
+        <a href="index.html">Оглавление</a>
+        <a href="01-longborn.html">Начало чтения</a>
+        <a href="posleslovie.html">Послесловие</a>
+        <a href="pisma.html">Письма</a>
+        <a href="personazhi.html">Герои и поместья</a>
+        <a href="o-knige.html">О романе</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="reader-toast" id="reader-toast" role="status" aria-live="polite"></div>
+  <script src="js/reader.js" defer></script>
+</body>
+</html>
