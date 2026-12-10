@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ru" data-theme="paper" data-fs="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Маршрут Робинзона Крузо — карта и хронология путешествий</title>
+<meta name="description" content="Карта и хронология пути Робинзона Крузо: Йорк и Халл, шторм у Ярмута, Гвинея, плен в Сале, побег с Ксури, Бразилия, Остров отчаяния у Ориноко, Лиссабон и Пиренеи.">
+<meta name="theme-color" content="#16324f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316324f'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%23c9a24b' stroke-width='2.5'/%3E%3Cpath d='M32 21l4.5 11L32 43l-4.5-11z' fill='%23c9a24b'/%3E%3C/svg%3E">
+<script>(function(){try{var t=localStorage.getItem('rb:theme');if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'night':'paper'}document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('rb:fs');if(f)document.documentElement.setAttribute('data-fs',f);}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Manrope:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/css/book.css">
+</head>
+<body data-page="marshrut" data-base="">
+<div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+
+<header class="site-header" id="site-header">
+  <div class="header-inner">
+    <button class="icon-btn menu-btn" id="drawer-open" type="button" aria-label="Открыть содержание" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="25" stroke="currentColor" stroke-width="2.4"/><path d="M32 20l6 12-6 12-6-12z" fill="currentColor"/></svg></span><span class="brand-text"><strong>Робинзон Крузо</strong><small>Даниэль Дефо · 1719</small></span></a>
+    <nav class="header-nav" aria-label="Основная навигация">
+      <a href="soderzhanie.html">Главы</a><a href="marshrut.html">Маршрут</a><a href="geroi.html">Герои</a><a href="o-knige.html">О книге</a><a href="author.html">Дефо</a>
+    </nav>
+    <div class="header-tools">
+      <a class="icon-btn" href="poisk.html" aria-label="Поиск по книге"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg></a>
+      <div class="theme-seg" role="group" aria-label="Тема оформления"><button type="button" data-set-theme="paper" aria-label="Бумажная тема"><span class="dot dot-paper"></span></button><button type="button" data-set-theme="sepia" aria-label="Сепия"><span class="dot dot-sepia"></span></button><button type="button" data-set-theme="night" aria-label="Ночная тема"><span class="dot dot-night"></span></button></div>
+      <div class="fs-seg" role="group" aria-label="Размер шрифта"><button type="button" id="fs-down">А−</button><button type="button" id="fs-up">А+</button></div>
+    </div>
+  </div>
+</header>
+
+<div class="drawer-overlay" id="drawer-overlay" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Содержание издания" aria-hidden="true">
+  <div class="drawer-head"><span class="brand-text"><strong>Содержание</strong><small>30 глав и эпилоги</small></span><button class="icon-btn" id="drawer-close" type="button" aria-label="Закрыть"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="drawer-progress"><div class="dp-track"><i id="drawer-progress-fill"></i></div><span id="drawer-progress-text">0 / 30 прочитано</span></div>
+  <div class="drawer-filter"><input id="drawer-filter-input" type="search" placeholder="Найти главу…" aria-label="Фильтр глав"></div>
+  <nav class="drawer-nav" id="drawer-nav"></nav>
+  <div class="drawer-foot"><a href="zakladki.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 4h12v16l-6-4-6 4z"/></svg><span>Мои закладки</span></a><a href="poisk.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg><span>Поиск по тексту</span></a></div>
+</aside>
+
+<main id="main" class="content-page" data-page="marshrut" data-base="">
+  <section class="page-hero centered">
+    <p class="hero-overline" style="justify-content:center">География романа</p>
+    <h1>Маршрут Робинзона</h1>
+    <p class="page-lead">От туманного Йорка до экваториального острова у Ориноко и обратно через Лиссабон и заснеженные Пиренеи — тридцать пять лет странствий в одной жизни.</p>
+  </section>
+
+  <div class="wrap">
+    <figure class="route-map reveal">
+      <img src="assets/img/map.jpg" alt="Старинная карта Острова отчаяния: компасная роза, рифы, бухты, холмы, пещера, палисад и маршрутный пунктир галеона" width="1400" height="1000" fetchpriority="high">
+      <figcaption>Остров отчаяния у берегов Америки, близ устья реки Ориноко. Карта-художественная реконструкция по описаниям романа; реальный прообраз — остров Мас-а-Тьерра (сегодня Робинзон-Крусо) в архипелаге Хуан-Фернандес у Чили.</figcaption>
+    </figure>
+
+    <div class="reveal">
+      <h2 class="section-title" style="font-size:clamp(1.9rem,4.4vw,2.6rem);text-align:center;margin-bottom:.4rem">Хронология пути</h2>
+      <div class="route-timeline">
+        <div class="tl-item"><span class="tl-date">1632 · Йорк, Англия</span><h3>Рождение в купеческой семье</h3><p>Отец — бременец Крейцнер, мать — из йоркской фамилии Робинзонов; мальчика называют Робинзоном, а фамилию коверкают в Крузо. Дом, школа и прочение в юристы, о которых он не хочет слышать.</p></div>
+
+        <div class="tl-item"><span class="tl-date">1 сентября 1651 · Халл → Лондон</span><h3>Первый побег и первый шторм</h3><p>Не спросясь родителей, Робинзон всходит на корабль приятеля, идущий в Лондон. У Ярмутского рейда разыгрывается жестокий шторм; корабль тонет, но команда спасается в шлюпке. Обет исправиться забыт на следующий день.</p></div>
+
+        <div class="tl-item"><span class="tl-date">1652–1653 · Лондон → Гвинея</span><h3>Удачливое торговое плавание</h3><p>Добрый капитан берёт юношу с собой к берегам Гвинеи; Робинзон учится моряцкому делу и возвращается с выгодным грузом — это его первый успех как купца.</p></div>
+
+        <div class="tl-item"><span class="tl-date">~1654 · Сале, Марокко</span><h3>Плен у мавров</h3><p>Во время второго гвинейского рейса корабль захватывают сальские корсары. Робинзон два года служит рабом у мавра-хозяина: пасёт сад, ловит рыбу и мечтает о побеге.</p></div>
+
+        <div class="tl-item"><span class="tl-date">Побег · Атлантический берег</span><h3>Лодка, Ксури и португальский капитан</h3><p>На рыбацкой лодке с провизией, оружием, парусом и мальчиком Ксури он вырывается в море. Долгое плавание вдоль незнакомого берега, львы и дикари; наконец их подбирает португальский капитан, который везёт Робинзона в Бразилию и честно распоряжается его имуществом.</p></div>
+
+        <div class="tl-item"><span class="tl-date">~1657–1659 · Бразилия</span><h3>Плантация и новая мечта</h3><p>Робинзон становится плантатором, сосед-португалец помогает освоить хозяйство; богатство растёт, но его зовёт море. Вместе с компаньонами он снаряжает корабль для тайной торговли и покупки рабочих в Гвинее.</p></div>
+
+        <div class="tl-item"><span class="tl-date">30 сентября 1659 · Остров отчаяния</span><h3>Крушение и единственное спасение</h3><p>Двенадцать дней шторма у берегов Америки; корабль садится на мель у неведомого острова, вся команда гибнет, а волна выносит Робинзона на камни. Он ночует на дереве и нарекает землю Островом отчаяния.</p></div>
+
+        <div class="tl-item"><span class="tl-date">1659–1660 · Первые месяцы</span><h3>Плот, крепость и календарь</h3><p>Одиннадцать рейсов к севшему кораблю на самодельном плоту: ружья, порох, инструменты, парус, одежда и деньги. На скате холма вырастает палатка с двойной оградой и пещерой; на большой столб Робинзон наносит зарубки, ведущие счёт дням.</p></div>
+
+        <div class="tl-item"><span class="tl-date">1660–1665 · Дневник, болезнь, походы</span><h3>Обустройство и обращение</h3><p>Дневник с подробностями быта, таблица «Зло и Добро», июньская лихорадка с табаком и страшным сном, покаяние; исследование острова, плодородная долина и лесная «дача», виноград и изюм, черепахи.</p></div>
+
+        <div class="tl-item"><span class="tl-date">~1665–1670 · Ремёсла и флот</span><h3>Хлеб, горшки, челны и стадо</h3><p>Гончарные опыты, ступка и сито, печь и первый хлеб; огромный челн, который не спустить к воде; кожаный костюм и зонтик; неудачное плавание вокруг острова на маленькой лодке; ямы и загон для диких коз, молоко и сыр.</p></div>
+
+        <div class="tl-item"><span class="tl-date">~1674–1684 · След и людоеды</span><h3>Страх, укрепления и грот</h3><p>Человеческий след на песке меняет всё: вторая стена, роща перед крепостью, скрытые загоны. Робинзон находит берег пиров людоедов с кострищем и костями и открывает сухой глубокий грот-убежище. На остров вновь высаживаются дикари, а у рифов разбивается испанский корабль — выживших нет.</p></div>
+
+        <div class="tl-item"><span class="tl-date">~1684 · Спасение Пятницы</span><h3>Друг за двадцать пять лет</h3><p>После сна о спасённом дикаре Робинзон нападает на преследователей и спасает юношу, которого нарекает Пятницей. Они строят лодку, учат друг друга языкам, беседуют о Боге; у костра новой партии людоедов они освобождают испанца и отца Пятницы.</p></div>
+
+        <div class="tl-item"><span class="tl-date">Декабрь 1686 · Английский корабль</span><h3>Мятежники и капитан</h3><p>К острову подходит захваченный мятежниками английский корабль; на берег высажены капитан и двое верных. Робинзон является им «губернатором», ведёт ночную схватку с бунтовщиками, возвращает капитану корабль и решает покинуть остров.</p></div>
+
+        <div class="tl-item"><span class="tl-date">19 декабря 1686 · Отплытие</span><h3>Двадцать восемь лет позади</h3><p>После 28 лет, двух месяцев и 19 дней Робинзон с Пятницей поднимаются на борт. Он увозит с собой большой календарный столб, козью шапку, зонтик и деньги, найденные на кораблях.</p></div>
+
+        <div class="tl-item"><span class="tl-date">11 июня 1687 · Англия</span><h3>Возвращение к чужим</h3><p>После тридцати пяти лет отсутствия Робинзон прибывает в Англию; родители давно умерли, от семьи остались лишь две сестры и дети брата. Его считают погибшим, и даже в Йоркшире его не узнают.</p></div>
+
+        <div class="tl-item"><span class="tl-date">Апрель 1688 · Лиссабон</span><h3>Бразильское состояние</h3><p>Старый друг-капитан и его вдова помогают найти нотариальные отчёты: плантация принесла более пяти тысяч фунтов стерлингов и ежегодные доходы. Робинзон становится богатым человеком и берёт на попечение племянников.</p></div>
+
+        <div class="tl-item"><span class="tl-date">Зима 1688–1689 · Пиренеи</span><h3>Последнее приключение: волки и медведь</h3><p>Сухопутный путь из Лиссабона через Испанию и Памплону; снежный перевал, стая волков и схватка, в которой Пятница спасает проводника и забавляет отряд, дразня огромного пиренейского медведя. В Англии Робинзон женится; впереди — новые странствия, описанные в продолжении романа.</p></div>
+      </div>
+    </div>
+
+    <div class="split reveal" style="margin-top:3.5rem;align-items:center">
+      <div class="prose">
+        <h2 style="margin-top:0">Реальный прообраз</h2>
+        <p>Прототипом Робинзона считается шотландский моряк <strong>Александр Селькирк</strong>: в 1704 году после ссоры с капитаном он остался на острове Мас-а-Тьерра и провёл там <strong>4 года и 4 месяца</strong>, пока в 1709 году его не спасла экспедиция Вудса Роджерса. История была описана в корабельных отчётах и эссе Ричарда Стила — и, вероятно, попалась на глаза Дефо.</p>
+        <p>География романа при этом собирательная: название реки Ориноко указывает на побережье Венесуэлы, а быт острова и флора ближе к Карибскому морю и островам Хуан-Фернандес. Сегодня остров Мас-а-Тьерра официально называется <strong>Робинзон-Крусо</strong> — в честь героя книги, пережившего свой век.</p>
+        <div class="hero-cta"><a class="btn-primary" href="glavy/glava-29.html">Как роман кончается</a><a class="btn-ghost" href="author.html">Об авторе</a></div>
+      </div>
+      <div class="split-media"><img src="assets/img/part-5.jpg" alt="Английский корабль у острова Робинзона" loading="lazy" width="900" height="700"></div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="25" stroke="currentColor" stroke-width="2.4"/><path d="M32 20l6 12-6 12-6-12z" fill="currentColor"/></svg></span><div><p class="footer-title">Робинзон Крузо</p><p class="footer-sub">Многостраничное читательское издание романа Даниэля Дефо</p></div></div>
+    <nav class="footer-col" aria-label="Чтение"><h4>Чтение</h4><a href="soderzhanie.html">Оглавление · 30 глав</a><a href="glavy/glava-01.html">Начать с первой главы</a><a href="zakladki.html">Закладки и прогресс</a><a href="poisk.html">Поиск по книге</a></nav>
+    <nav class="footer-col" aria-label="Материалы"><h4>Материалы</h4><a href="marshrut.html">Маршрут Робинзона</a><a href="geroi.html">Герои и места</a><a href="citaty.html">Цитаты</a><a href="slovar.html">Словарь эпохи</a><a href="author.html">Даниэль Дефо</a><a href="o-knige.html">Об издании</a></nav>
+  </div>
+  <div class="footer-bottom"><p>Текст романа — перевод М. А. Шишмарёвой (1935), общественное достояние; сверено с изданием Викитеки. Разделение на главы редакционное.</p><p class="footer-note">Тема, размер шрифта, закладки и отметки о чтении хранятся только в вашем браузере.</p></div>
+</footer>
+<button class="to-top" id="to-top" type="button" aria-label="Наверх"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<script src="assets/js/book-data.js" defer></script>
+<script src="assets/js/book.js" defer></script>
+</body>
+</html>
