@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="ru" data-theme="paper" data-font="lora" data-width="normal" data-indent="modern">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Путешествия Гулливера — Джонатан Свифт — многостраничное издание</title>
+  <meta name="description" content="Иллюстрированное многостраничное издание романа Джонатана Свифта «Путешествия Гулливера» (1726): все четыре части, 18 глав для чтения, словарь героев и мест, атлас плаваний, закладки и три темы оформления.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23FAF6EE' stroke='%238B3A2B' stroke-width='2'/%3E%3Cpolygon points='16,5 19.5,16 16,27 12.5,16' fill='%231D4963'/%3E%3Ccircle cx='16' cy='16' r='2.2' fill='%23FAF6EE'/%3E%3C/svg%3E">
+  <script>(function(){try{var p=JSON.parse(localStorage.getItem('gulliver_prefs_v1')||'{}'),r=document.documentElement;if(p.theme)r.setAttribute('data-theme',p.theme);if(p.font)r.setAttribute('data-font',p.font);if(p.width)r.setAttribute('data-width',p.width);if(p.indent)r.setAttribute('data-indent',p.indent);if(p.size)r.style.setProperty('--reader-size',p.size+'px');if(p.lh)r.style.setProperty('--reader-lh',String(p.lh));}catch(e){}})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body data-page-id="index" data-page-type="index" data-page-title="Оглавление" data-page-href="index.html">
+  <a href="#main" class="skip-link">Перейти к тексту</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-left">
+        <button type="button" class="icon-btn" data-open-toc aria-expanded="false" aria-controls="toc-drawer" aria-label="Открыть оглавление" title="Оглавление">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h11"/>
+          </svg>
+        </button>
+        <a href="index.html" class="brand-link">
+          <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <polygon points="12,5 14.3,12 12,19 9.7,12" fill="currentColor" opacity="0.25"/>
+            <polygon points="12,5 14.3,12 12,19 9.7,12"/>
+            <circle cx="12" cy="12" r="1.4" fill="currentColor"/>
+          </svg>
+          <span class="brand-title">Путешествия Гулливера</span>
+        </a>
+      </div>
+
+      <nav class="header-nav" aria-label="Основные разделы">
+        <a href="index.html" class="nav-link" aria-current="page">Оглавление</a>
+        <a href="personazhi.html" class="nav-link">Герои и места</a>
+        <a href="atlas.html" class="nav-link">Атлас</a>
+        <a href="o-knige.html" class="nav-link">О книге</a>
+      </nav>
+
+      <div class="header-tools">
+        <button type="button" class="icon-btn" data-open-search aria-expanded="false" aria-label="Поиск по книге (клавиша /)" title="Поиск (/)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/>
+            <path d="m20 20-3.5-3.5"/>
+          </svg>
+        </button>
+        <button type="button" class="icon-btn" data-open-bm aria-expanded="false" aria-label="Открыть закладки" title="Закладки">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v17l-6-3.5L6 21V4z"/>
+          </svg>
+          <span class="badge-count" data-bm-badge hidden>0</span>
+        </button>
+        <button type="button" class="icon-btn btn-aa" data-open-settings aria-expanded="false" aria-label="Настройки шрифта и темы" title="Шрифт и тема">Aa</button>
+        <div class="theme-quick" role="group" aria-label="Быстрый выбор темы">
+          <button type="button" class="theme-dot" data-set-theme="paper" aria-label="Тема: бумага" title="Бумага"></button>
+          <button type="button" class="theme-dot" data-set-theme="sepia" aria-label="Тема: сепия" title="Сепия"></button>
+          <button type="button" class="theme-dot" data-set-theme="night" aria-label="Тема: ночь" title="Ночь"></button>
+        </div>
+      </div>
+    </div>
+    <div class="reading-progress-track" aria-hidden="true">
+      <div class="reading-progress-fill" id="reading-progress-fill"></div>
+    </div>
+  </header>
+
+  <main id="main" class="page-wrap">
+    <section class="hero">
+      <div>
+        <p class="hero-eyebrow">Джонатан Свифт · 1726</p>
+        <h1 class="hero-title">Путешествия Гулливера</h1>
+        <p class="hero-subtitle">В четырёх частях, сочинение Лемюэля Гулливера, сначала хирурга, а затем капитана нескольких кораблей</p>
+        <p class="hero-desc">Многостраничное иллюстрированное издание знаменитой сатиры: от берегов Лилипутии и сорокафутовых полей Бробдингнега до парящей Лапуты, бессмертных струльдбругов и страны разумных коней. Восемнадцать страниц чтения, словарь героев и вымышленных слов, атлас маршрутов, лента прогресса, закладки с заметками и три темы оформления.</p>
+        <blockquote class="hero-quote">
+          «Нет ничего великого или малого иначе, как по сравнению…»
+          <cite>— Лемюэль Гулливер, Часть II, глава I</cite>
+        </blockquote>
+        <div class="hero-actions">
+          <a href="liliput-1.html" class="btn btn--primary">Начать чтение →</a>
+          <a href="predislovie.html" class="btn btn--ghost">Предисловие 1726 г.</a>
+          <a href="#toc" class="btn btn--ghost">К оглавлению</a>
+        </div>
+        <div class="resume-banner" id="resume-banner" hidden>
+          <div>
+            <span class="resume-label">Вы остановились здесь</span>
+            <span class="resume-title" id="resume-title"></span>
+          </div>
+          <a href="liliput-1.html" id="resume-link" class="btn btn--primary btn--small">Продолжить →</a>
+        </div>
+      </div>
+
+      <figure class="bookplate">
+        <div class="bookplate-frame" title="Нажмите, чтобы увеличить гравюру">
+          <img src="./images/cover-voyages.jpg" alt="Старинная гравюра: трёхмачтовый парусник в океане, компас, подзорная труба, морская карта и парящий остров на горизонте" width="1200" height="800">
+        </div>
+        <figcaption>Фронтиспис издания: маршруты четырёх плаваний, 1699–1715</figcaption>
+      </figure>
+    </section>
+
+    <section class="ribbon-section" aria-label="Лента прогресса чтения">
+      <div class="ribbon-head">
+        <h2 class="ribbon-title">Лента прогресса чтения</h2>
+        <div class="ribbon-stats">
+          <span>Прочитано: <strong id="index-read-count">0 из 18</strong> (<span id="index-read-pct">0%</span>)</span>
+          <span>Закладок: <strong id="index-bm-count">0</strong></span>
+        </div>
+      </div>
+      <div class="ribbon-grid">
+          <a href="predislovie.html" class="ribbon-cell" data-id="predislovie" title="1. Предисловие и письмо к Симпсону" aria-label="Издатель к читателю и письмо капитана Гулливера"></a>
+          <a href="liliput-1.html" class="ribbon-cell" data-id="liliput-1" title="2. Крушение «Антилопы» и плен" aria-label="Крушение «Антилопы» и пробуждение в плену"></a>
+          <a href="liliput-2.html" class="ribbon-cell" data-id="liliput-2" title="3. Игры при дворе и партии" aria-label="Игры при дворе и освобождение Человека-Горы"></a>
+          <a href="liliput-3.html" class="ribbon-cell" data-id="liliput-3" title="4. Захват флота и законы страны" aria-label="Захват флота Блефуску и законы Лилипутии"></a>
+          <a href="liliput-4.html" class="ribbon-cell" data-id="liliput-4" title="5. Обвинение, бегство и возвращение" aria-label="Обвинительный акт, бегство и возвращение"></a>
+          <a href="brobdingnag-1.html" class="ribbon-cell" data-id="brobdingnag-1" title="6. Земля великанов и фермер" aria-label="Земля великанов и дом фермера"></a>
+          <a href="brobdingnag-2.html" class="ribbon-cell" data-id="brobdingnag-2" title="7. При дворе в Лорбрульгруде" aria-label="При дворе королевы в Лорбрульгруде"></a>
+          <a href="brobdingnag-3.html" class="ribbon-cell" data-id="brobdingnag-3" title="8. Опасности и беседы с королём" aria-label="Опасности дворца и беседы с королём"></a>
+          <a href="brobdingnag-4.html" class="ribbon-cell" data-id="brobdingnag-4" title="9. Отказ от пороха и спасение" aria-label="Отказ от пороха и похищение орлом"></a>
+          <a href="laputa-1.html" class="ribbon-cell" data-id="laputa-1" title="10. Летающий остров Лапута" aria-label="Летающий остров Лапута и его мудрецы"></a>
+          <a href="laputa-2.html" class="ribbon-cell" data-id="laputa-2" title="11. Лорд Муноди и Академия в Лагадо" aria-label="Лорд Муноди и Академия прожектёров в Лагадо"></a>
+          <a href="laputa-3.html" class="ribbon-cell" data-id="laputa-3" title="12. Глаббдобдриб: тени прошлого" aria-label="Глаббдобдриб: остров чародеев и тени прошлого"></a>
+          <a href="laputa-4.html" class="ribbon-cell" data-id="laputa-4" title="13. Струльдбруги и путь через Японию" aria-label="Лаггнегг, бессмертные струльдбруги и путь через Японию"></a>
+          <a href="houyhnhnms-1.html" class="ribbon-cell" data-id="houyhnhnms-1" title="14. Мятеж, йеху и разумные кони" aria-label="Мятеж команды, встреча с йеху и разумные кони"></a>
+          <a href="houyhnhnms-2.html" class="ribbon-cell" data-id="houyhnhnms-2" title="15. «То, чего нет»: рассказ о Европе" aria-label="«То, чего нет»: рассказ о Европе и её пороках"></a>
+          <a href="houyhnhnms-3.html" class="ribbon-cell" data-id="houyhnhnms-3" title="16. Природа йеху и нравы коней" aria-label="Природа йеху и нравы гуигнгнмов"></a>
+          <a href="houyhnhnms-4.html" class="ribbon-cell" data-id="houyhnhnms-4" title="17. Изгнание и возвращение домой" aria-label="Изгнание, дон Педро де Мендес и дом в Редриффе"></a>
+          <a href="posleslovie.html" class="ribbon-cell" data-id="posleslovie" title="18. Послесловие: судьба книги" aria-label="Судьба книги: от тайной рукописи до мировой классики"></a>
+      </div>
+      <div class="ribbon-legend">
+        <span>Вступление · Лилипутия (1–4)</span>
+        <span>Бробдингнег (5–8)</span>
+        <span>Лапута и страны (9–12)</span>
+        <span>Гуигнгнмы (13–16) · Послесловие</span>
+      </div>
+    </section>
+
+    <section class="parts-strip" aria-label="Четыре плавания">
+      <div class="section-heading">
+        <h2>Четыре плавания</h2>
+        <p>Четыре зеркала, в которых Свифт отразил Европу XVIII века</p>
+      </div>
+      <div class="voyages-grid">
+        <a href="liliput-1.html" class="voyage-card">
+          <img src="./images/part1-lilliput.jpg" alt="Гулливер в плену у лилипутов" loading="lazy">
+          <div class="voyage-card-body">
+            <span class="voyage-card-num">Часть I · 1699–1702</span>
+            <h3 class="voyage-card-title">Лилипутия</h3>
+            <span class="voyage-card-meta">Бриг «Антилопа» · масштаб 1:12</span>
+          </div>
+        </a>
+        <a href="brobdingnag-1.html" class="voyage-card">
+          <img src="./images/part2-brobdingnag.jpg" alt="Гулливер среди гигантских колосьев в Бробдингнеге" loading="lazy">
+          <div class="voyage-card-body">
+            <span class="voyage-card-num">Часть II · 1702–1706</span>
+            <h3 class="voyage-card-title">Бробдингнег</h3>
+            <span class="voyage-card-meta">«Приключение» · масштаб 12:1</span>
+          </div>
+        </a>
+        <a href="laputa-1.html" class="voyage-card">
+          <img src="./images/part3-laputa.jpg" alt="Летающий остров Лапута над заливом" loading="lazy">
+          <div class="voyage-card-body">
+            <span class="voyage-card-num">Часть III · 1706–1710</span>
+            <h3 class="voyage-card-title">Лапута и Лаггнегг</h3>
+            <span class="voyage-card-meta">«Гопуэлл» · мир прожектёров</span>
+          </div>
+        </a>
+        <a href="houyhnhnms-1.html" class="voyage-card">
+          <img src="./images/part4-houyhnhnms.jpg" alt="Разумные лошади в стране гуигнгнмов" loading="lazy">
+          <div class="voyage-card-body">
+            <span class="voyage-card-num">Часть IV · 1710–1715</span>
+            <h3 class="voyage-card-title">Страна гуигнгнмов</h3>
+            <span class="voyage-card-meta">«Приключение» · разум и природа</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="toc-section" id="toc">
+      <div class="section-heading">
+        <h2>Оглавление</h2>
+        <p>18 страниц чтения · ~2 часа спокойного чтения · клавиша <strong>/</strong> для поиска</p>
+      </div>
+
+      <section class="toc-group" id="group-intro">
+        <div class="toc-group-head">
+          <h3 class="toc-group-title">Вступление — обрамление и мистификация</h3>
+          <span class="toc-group-meta">1726 / 1735</span>
+        </div>
+        <ol class="toc-list">
+          <li class="toc-row">
+            <a href="predislovie.html" class="toc-link">
+              <span class="toc-num">Вст.</span>
+              <span class="toc-main">
+                <span class="toc-title">Издатель к читателю и письмо капитана Гулливера</span>
+                <span class="toc-desc">Как Ричард Симпсон «сократил» морской дневник своего кузена — и почему спустя полгода после выхода книги капитан Гулливер пожалел о её публикации.</span>
+              </span>
+              <span class="toc-side">
+                <span>Предисловия к изд. 1726 и 1735 гг. · 5 мин</span>
+                <span class="toc-status" data-toc-status="predislovie"></span>
+              </span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <section class="toc-group" id="group-p1">
+        <div class="toc-group-head">
+          <h3 class="toc-group-title"><span>Часть I.</span>Путешествие в Лилипутию</h3>
+          <span class="toc-group-meta">1699–1702 · «Антилопа» · главы I–VIII</span>
+        </div>
+        <ol class="toc-list">
+          <li class="toc-row">
+            <a href="liliput-1.html" class="toc-link">
+              <span class="toc-num">1</span>
+              <span class="toc-main">
+                <span class="toc-title">Крушение «Антилопы» и пробуждение в плену</span>
+                <span class="toc-desc">4 мая 1699 года «Антилопа» выходит из Бристоля. После кораблекрушения Гулливер просыпается связанным крошечным народом и предстаёт перед императором Лилипутии.</span>
+              </span>
+              <span class="toc-side">
+                <span>Часть I, главы I–II · 7 мин</span>
+                <span class="toc-status" data-toc-status="liliput-1"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row">
+            <a href="liliput-2.html" class="toc-link">
+              <span class="toc-num">2</span>
+              <span class="toc-main">
+                <span class="toc-title">Игры при дворе и освобождение Человека-Горы</span>
+                <span class="toc-desc">Как в Лилипутии получают должности и шёлковые нитки, что такое партии высоких и низких каблуков и почему из-за куриного яйца разразилась война с Блефуску.</span>
+              </span>
+              <span class="toc-side">
+                <span>Часть I, главы III–IV · 7 мин</span>
+                <span class="toc-status" data-toc-status="liliput-2"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row">
+            <a href="liliput-3.html" class="toc-link">
+              <span class="toc-num">3</span>
+              <span class="toc-main">
+                <span class="toc-title">Захват флота Блефуску и законы Лилипутии</span>
+                <span class="toc-desc">Гулливер переходит пролив и привозит пятьдесят вражеских кораблей, тушит пожар во дворце и описывает суды, школы и нравы империи — пока Флимнап готовит его падение.</span>
+              </span>
+              <span class="toc-side">
+                <span>Часть I, главы V–VI · 7 мин</span>
+                <span class="toc-status" data-toc-status="liliput-3"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row">
+            <a href="liliput-4.html" class="toc-link">
+              <span class="toc-num">4</span>
+              <span class="toc-main">
+                <span class="toc-title">Обвинительный акт, бегство и возвращение</span>
+                <span class="toc-desc">Флимнап и Болголам обвиняют Гулливера в государственной измене. Не желая лишиться глаз, он уходит в Блефуску, находит в море настоящую шлюпку и возвращается в Англию.</span>
+              </span>
+              <span class="toc-side">
+                <span>Часть I, главы VII–VIII · 6 мин</span>
+                <span class="toc-status" data-toc-status="liliput-4"></span>
+              </span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <section class="toc-group" id="group-p2">
+        <div class="toc-group-head">
+          <h3 class="toc-group-title"><span>Часть II.</span>Путешествие в Бробдингнег</h3>
+          <span class="toc-group-meta">1702–1706 · «Приключение» · главы I–VIII</span>
+        </div>
+        <ol class="toc-list">
+          <li class="toc-row">
+            <a href="brobdingnag-1.html" class="toc-link">
+              <span class="toc-num">5</span>
+              <span class="toc-main">
+                <span class="toc-title">Земля великанов и дом фермера</span>
+                <span class="toc-desc">Шторм уносит «Приключение» к неведомому полуострову. Гулливера находят жнецы-великаны, его берёт под опеку девочка Глюмдальклич, а скупой фермер возит его по ярмаркам.</span>
+              </span>
+              <span class="toc-side">
+                <span>Часть II, главы I–II · 7 мин</span>
+                <span class="toc-status" data-toc-status="brobdingnag-1"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row">
+            <a href="brobdingnag-2.html" class="toc-link">
+              <span class="toc-num">6</span>
+              <span class="toc-main">
+                <span class="toc-title">При дворе королевы в Лорбрульгруде</span>
+                <span class="toc-desc">Королева выкупает измождённого Гулливера и оставляет при нём Глюмдальклич. Три мудреца объявляют его «relplum scalcath», а Гулливер знакомится со столицей «Гордость Вселенной».</span>
+              </span>
+              <span class="toc-side">
+                <span>Часть II, главы III–IV · 6 мин</span>
+                <span class="toc-status" data-toc-status="brobdingnag-2"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row">
+            <a href="brobdingnag-3.html" class="toc-link">
+              <span class="toc-num">7</span>
+              <span class="toc-main">
+                <span class="toc-title">Опасности дворца и беседы с королём</span>
+                <span class="toc-desc">Маленький рост делает каждый день Гулливера смертельно опасным. В шести беседах он пытается прославить Англию — и выслушивает беспощадный суд короля Бробдингнега.</span>
+              </span>
+              <span class="toc-side">
+                <span>Часть II, главы V–VI · 7 мин</span>
+                <span class="toc-status" data-toc-status="brobdingnag-3"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row">
+            <a href="brobdingnag-4.html" class="toc-link">
+              <span class="toc-num">8</span>
+              <span class="toc-main">
+                <span class="toc-title">Отказ от пороха и похищение орлом</span>
+                <span class="toc-desc">Желая угодить королю, Гулливер предлагает ему секрет пороха — и встречает гневный отказ. Во время поездки к морю его ящик уносит огромный орёл и роняет в океан.</span>
+              </span>
+              <span class="toc-side">
+                <span>Часть II, главы VII–VIII · 6 мин</span>
+                <span class="toc-status" data-toc-status="brobdingnag-4"></span>
+              </span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <section class="toc-group" id="group-p3">
+        <div class="toc-group-head">
+          <h3 class="toc-group-title"><span>Часть III.</span>Лапута, Бальнибарби, Глаббдобдриб, Лаггнегг и Япония</h3>
+          <span class="toc-group-meta">1706–1710 · «Гопуэлл» · главы I–XI</span>
+        </div>
+        <ol class="toc-list">
+          <li class="toc-row">
+            <a href="laputa-1.html" class="toc-link">
+              <span class="toc-num">9</span>
+              <span class="toc-main">
+                <span class="toc-title">Летающий остров Лапута и его мудрецы</span>
+                <span class="toc-desc">Высаженный пиратами на скалистый остров, Гулливер поднимается на парящую в облаках Лапуту, где все живут лишь математикой, музыкой и страхом перед кометами.</span>
+              </span>
+              <span class="toc-side">
+                <span>Часть III, главы I–III · 7 мин</span>
+                <span class="toc-status" data-toc-status="laputa-1"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row">
+            <a href="laputa-2.html" class="toc-link">
+              <span class="toc-num">10</span>
+              <span class="toc-main">
+                <span class="toc-title">Лорд Муноди и Академия прожектёров в Лагадо</span>
+                <span class="toc-desc">Спустившись в Бальнибарби, Гулливер гостит у благоразумного лорда Муноди и осматривает Великую академию в Лагадо — галерею самых знаменитых научных абсурдов.</span>
+              </span>
+              <span class="toc-side">
+                <span>Часть III, главы IV–VI · 7 мин</span>
+                <span class="toc-status" data-toc-status="laputa-2"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row">
+            <a href="laputa-3.html" class="toc-link">
+              <span class="toc-num">11</span>
+              <span class="toc-main">
+                <span class="toc-title">Глаббдобдриб: остров чародеев и тени прошлого</span>
+                <span class="toc-desc">Александр Македонский, Цезарь, Брут, Гомер и Аристотель являются перед Гулливером. Разговоры с мёртвыми открывают, как сильно книжная история расходится с правдой.</span>
+              </span>
+              <span class="toc-side">
+                <span>Часть III, главы VII–VIII · 6 мин</span>
+                <span class="toc-status" data-toc-status="laputa-3"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row">
+            <a href="laputa-4.html" class="toc-link">
+              <span class="toc-num">12</span>
+              <span class="toc-main">
+                <span class="toc-title">Лаггнегг, бессмертные струльдбруги и путь через Японию</span>
+                <span class="toc-desc">В Лаггнегге Гулливер слышит о бессмертных людях — струльдбругах — и рисует идиллию вечной мудрости, но встреча с ними оказывается самым мрачным потрясением третьего плавания.</span>
+              </span>
+              <span class="toc-side">
+                <span>Часть III, главы IX–XI · 7 мин</span>
+                <span class="toc-status" data-toc-status="laputa-4"></span>
+              </span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <section class="toc-group" id="group-p4">
+        <div class="toc-group-head">
+          <h3 class="toc-group-title"><span>Часть IV.</span>Путешествие в страну гуигнгнмов</h3>
+          <span class="toc-group-meta">1710–1715 · «Приключение» · главы I–XII</span>
+        </div>
+        <ol class="toc-list">
+          <li class="toc-row">
+            <a href="houyhnhnms-1.html" class="toc-link">
+              <span class="toc-num">13</span>
+              <span class="toc-main">
+                <span class="toc-title">Мятеж команды, встреча с йеху и разумные кони</span>
+                <span class="toc-desc">Бунтовщики высаживают Гулливера на неведомый берег. От нападения мерзких обезьяноподобных йеху его спасают благородные говорящие лошади — гуигнгнмы.</span>
+              </span>
+              <span class="toc-side">
+                <span>Часть IV, главы I–III · 7 мин</span>
+                <span class="toc-status" data-toc-status="houyhnhnms-1"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row">
+            <a href="houyhnhnms-2.html" class="toc-link">
+              <span class="toc-num">14</span>
+              <span class="toc-main">
+                <span class="toc-title">«То, чего нет»: рассказ о Европе и её пороках</span>
+                <span class="toc-desc">В долгих беседах с Хозяином Гулливер раскрывает устройство Европы: войны, суды, деньги, роскошь, медицину, знать и первых министров — и сам приходит в ужас от услышанного.</span>
+              </span>
+              <span class="toc-side">
+                <span>Часть IV, главы IV–VI · 7 мин</span>
+                <span class="toc-status" data-toc-status="houyhnhnms-2"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row">
+            <a href="houyhnhnms-3.html" class="toc-link">
+              <span class="toc-num">15</span>
+              <span class="toc-main">
+                <span class="toc-title">Природа йеху и нравы гуигнгнмов</span>
+                <span class="toc-desc">Хозяин сравнивает европейцев с дикими йеху и находит пугающее сходство. Гулливер описывает добродетели гуигнгнмов, их поэзию и страшный вопрос об истреблении йеху.</span>
+              </span>
+              <span class="toc-side">
+                <span>Часть IV, главы VII–IX · 7 мин</span>
+                <span class="toc-status" data-toc-status="houyhnhnms-3"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row">
+            <a href="houyhnhnms-4.html" class="toc-link">
+              <span class="toc-num">16</span>
+              <span class="toc-main">
+                <span class="toc-title">Изгнание, дон Педро де Мендес и дом в Редриффе</span>
+                <span class="toc-desc">Гуигнгнмы изгоняют Гулливера как опасного йеху. Его спасает благородный дон Педро, но, вернувшись в Англию, капитан больше не в силах выносить общество людей.</span>
+              </span>
+              <span class="toc-side">
+                <span>Часть IV, главы X–XII · 7 мин</span>
+                <span class="toc-status" data-toc-status="houyhnhnms-4"></span>
+              </span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <section class="toc-group" id="group-fin">
+        <div class="toc-group-head">
+          <h3 class="toc-group-title">Послесловие издания</h3>
+          <span class="toc-group-meta">История текста и наследие</span>
+        </div>
+        <ol class="toc-list">
+          <li class="toc-row">
+            <a href="posleslovie.html" class="toc-link">
+              <span class="toc-num">Псл.</span>
+              <span class="toc-main">
+                <span class="toc-title">Судьба книги: от тайной рукописи до мировой классики</span>
+                <span class="toc-desc">Анонимная публикация 1726 года, цензура Мотта и дублинское издание Фолкнера 1735 года, русские переводы от Каржавина до Франковского и наследие Свифта.</span>
+              </span>
+              <span class="toc-side">
+                <span>Послесловие и история текста · 6 мин</span>
+                <span class="toc-status" data-toc-status="posleslovie"></span>
+              </span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <section class="toc-group" id="group-app">
+        <div class="toc-group-head">
+          <h3 class="toc-group-title">Приложения и справочник</h3>
+          <span class="toc-group-meta">Словарь, карта, биография, дневник</span>
+        </div>
+        <div class="companion-grid">
+          <a href="personazhi.html" class="companion-card">
+            <strong>Герои, места и словарь</strong>
+            <span>35 статей: персонажи, народы, столицы и вымышленные слова Свифта.</span>
+          </a>
+          <a href="atlas.html" class="companion-card">
+            <strong>Атлас плаваний</strong>
+            <span>Карта четырёх маршрутов, хронология судов и линейка масштаба 1:12 — 12:1.</span>
+          </a>
+          <a href="o-knige.html" class="companion-card">
+            <strong>О книге и авторе</strong>
+            <span>Джонатан Свифт, эпоха Георга I, ключ к сатире и принципы издания.</span>
+          </a>
+          <a href="zakladki.html" class="companion-card">
+            <strong>Закладки и прогресс</strong>
+            <span>Сохранённые главы, отмеченные цитаты, личные заметки и экспорт.</span>
+          </a>
+        </div>
+      </section>
+
+      <p class="editorial-note">
+        <strong>Об устройстве издания:</strong> в оригинале роман Свифта состоит из четырёх частей и 39 глав с двумя вступительными письмами. Для удобного последовательного чтения все 39 глав объединены в 16 подробных повествовательных разделов (по 4 на каждое плавание), дополненных вступлением и послесловием. Каждая страница содержит связное литературное изложение событий, ключевые сцены и цитаты (по классическому переводу А. А. Франковского и дублинскому изданию 1735 года), всплывающие примечания и комментарий о сатирических подтекстах.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <p><strong>«Путешествия Гулливера»</strong> (<em>Travels into Several Remote Nations of the World</em>) — Джонатан Свифт, 1726. Многостраничное иллюстрированное издание-путеводитель по всем четырём частям романа с ключевыми сценами, цитатами, примечаниями и словарём.</p>
+        <p>Темы оформления, размер шрифта, прогресс чтения и закладки сохраняются локально на вашем устройстве. Оригинал (1726/1735) и классический русский перевод А. А. Франковского (1928/1935) находятся в общественном достоянии.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Оглавление</a>
+        <a href="predislovie.html">Предисловие</a>
+        <a href="liliput-1.html">Начало чтения</a>
+        <a href="personazhi.html">Герои и места</a>
+        <a href="atlas.html">Атлас плаваний</a>
+        <a href="o-knige.html">О книге</a>
+        <a href="zakladki.html">Закладки</a>
+      </div>
+    </div>
+  </footer>
+  <script src="./search-data.js" defer></script>
+  <script src="./reader.js" defer></script>
+</body>
+</html>

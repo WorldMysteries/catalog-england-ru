@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ru" data-theme="paper" data-font="lora" data-width="normal" data-indent="modern">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Закладки и прогресс чтения — Путешествия Гулливера — Свифт</title>
+  <meta name="description" content="Личный дневник чтения: сохранённые главы, отмеченные цитаты, заметки читателя и прогресс по всем четырём частям «Путешествий Гулливера».">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23FAF6EE' stroke='%238B3A2B' stroke-width='2'/%3E%3Cpolygon points='16,5 19.5,16 16,27 12.5,16' fill='%231D4963'/%3E%3Ccircle cx='16' cy='16' r='2.2' fill='%23FAF6EE'/%3E%3C/svg%3E">
+  <script>(function(){try{var p=JSON.parse(localStorage.getItem('gulliver_prefs_v1')||'{}'),r=document.documentElement;if(p.theme)r.setAttribute('data-theme',p.theme);if(p.font)r.setAttribute('data-font',p.font);if(p.width)r.setAttribute('data-width',p.width);if(p.indent)r.setAttribute('data-indent',p.indent);if(p.size)r.style.setProperty('--reader-size',p.size+'px');if(p.lh)r.style.setProperty('--reader-lh',String(p.lh));}catch(e){}})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page-id="zakladki" data-page-type="bookmarks" data-page-title="Закладки и прогресс" data-page-href="zakladki.html">
+  <a href="#main" class="skip-link">Перейти к тексту</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-left">
+        <button type="button" class="icon-btn" data-open-toc aria-expanded="false" aria-controls="toc-drawer" aria-label="Открыть оглавление" title="Оглавление">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h11"/>
+          </svg>
+        </button>
+        <a href="index.html" class="brand-link">
+          <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <polygon points="12,5 14.3,12 12,19 9.7,12" fill="currentColor" opacity="0.25"/>
+            <polygon points="12,5 14.3,12 12,19 9.7,12"/>
+            <circle cx="12" cy="12" r="1.4" fill="currentColor"/>
+          </svg>
+          <span class="brand-title">Путешествия Гулливера</span>
+        </a>
+        <span class="header-divider" aria-hidden="true">/</span>
+        <span class="header-context">Дневник читателя</span>
+      </div>
+
+      <nav class="header-nav" aria-label="Основные разделы">
+        <a href="index.html" class="nav-link">Оглавление</a>
+        <a href="personazhi.html" class="nav-link">Герои и места</a>
+        <a href="atlas.html" class="nav-link">Атлас</a>
+        <a href="o-knige.html" class="nav-link">О книге</a>
+      </nav>
+
+      <div class="header-tools">
+        <button type="button" class="icon-btn" data-open-search aria-expanded="false" aria-label="Поиск по книге (клавиша /)" title="Поиск (/)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/>
+            <path d="m20 20-3.5-3.5"/>
+          </svg>
+        </button>
+        <button type="button" class="icon-btn" data-open-bm aria-expanded="false" aria-label="Открыть закладки" title="Закладки">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v17l-6-3.5L6 21V4z"/>
+          </svg>
+          <span class="badge-count" data-bm-badge hidden>0</span>
+        </button>
+        <button type="button" class="icon-btn btn-aa" data-open-settings aria-expanded="false" aria-label="Настройки шрифта и темы" title="Шрифт и тема">Aa</button>
+        <div class="theme-quick" role="group" aria-label="Быстрый выбор темы">
+          <button type="button" class="theme-dot" data-set-theme="paper" aria-label="Тема: бумага" title="Бумага"></button>
+          <button type="button" class="theme-dot" data-set-theme="sepia" aria-label="Тема: сепия" title="Сепия"></button>
+          <button type="button" class="theme-dot" data-set-theme="night" aria-label="Тема: ночь" title="Ночь"></button>
+        </div>
+      </div>
+    </div>
+    <div class="reading-progress-track" aria-hidden="true">
+      <div class="reading-progress-fill" id="reading-progress-fill"></div>
+    </div>
+  </header>
+
+  <main id="main" class="page-wrap" style="padding-bottom:56px;">
+    <header class="sub-hero">
+      <p class="hero-eyebrow">Личный дневник читателя</p>
+      <h1>Закладки и прогресс чтения</h1>
+      <p>Здесь собраны все отмеченные вами главы, отдельные абзацы и цитаты. К каждой закладке можно добавить собственную заметку — все записи сохраняются автоматически и не покидают ваше устройство.</p>
+    </header>
+
+    <div class="stats-cards">
+      <div class="stat-card">
+        <div class="stat-num" id="stat-read">0 / 18</div>
+        <div class="stat-label">Прочитано страниц издания</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" id="stat-pct">0%</div>
+        <div class="stat-label">Общий прогресс чтения</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" id="stat-bm">0</div>
+        <div class="stat-label">Сохранено закладок и цитат</div>
+      </div>
+    </div>
+
+    <div class="filter-bar">
+      <div class="filter-tabs" role="group" aria-label="Фильтр закладок">
+        <button type="button" class="filter-tab is-active" data-bm-filter="all">Все закладки</button>
+        <button type="button" class="filter-tab" data-bm-filter="chapter">Главы</button>
+        <button type="button" class="filter-tab" data-bm-filter="passage">Фрагменты и цитаты</button>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;">
+        <button type="button" class="btn btn--ghost btn--small" id="bm-export-btn">Скачать заметки (.txt)</button>
+        <button type="button" class="btn btn--ghost btn--small" id="bm-reset-btn">Очистить прогресс и закладки</button>
+      </div>
+    </div>
+
+    <section id="bm-page-list" aria-label="Список закладок"></section>
+
+    <section style="margin-top:40px;" aria-label="Прогресс по частям">
+      <div class="section-heading">
+        <h2>Прогресс по частям книги</h2>
+        <p>Зелёным отмечены прочитанные страницы</p>
+      </div>
+      <div id="bm-progress-list"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <p><strong>«Путешествия Гулливера»</strong> (<em>Travels into Several Remote Nations of the World</em>) — Джонатан Свифт, 1726. Многостраничное иллюстрированное издание-путеводитель по всем четырём частям романа с ключевыми сценами, цитатами, примечаниями и словарём.</p>
+        <p>Темы оформления, размер шрифта, прогресс чтения и закладки сохраняются локально на вашем устройстве. Оригинал (1726/1735) и классический русский перевод А. А. Франковского (1928/1935) находятся в общественном достоянии.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Оглавление</a>
+        <a href="predislovie.html">Предисловие</a>
+        <a href="liliput-1.html">Начало чтения</a>
+        <a href="personazhi.html">Герои и места</a>
+        <a href="atlas.html">Атлас плаваний</a>
+        <a href="o-knige.html">О книге</a>
+        <a href="zakladki.html">Закладки</a>
+      </div>
+    </div>
+  </footer>
+  <script src="search-data.js" defer></script>
+  <script src="reader.js" defer></script>
+</body>
+</html>
