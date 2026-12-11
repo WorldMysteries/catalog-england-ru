@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Глава II. Машина — Машина времени — Герберт Уэллс</title>
+  <meta name="description" content="Следующий четверг в Ричмонде. Гости садятся за стол без хозяина — пока на пороге не появляется измученный, хромающий человек в пыли и засохшей грязи.">
+  <script>(function(){try{var r=localStorage.getItem('tm1895_prefs_v1');if(!r)return;var p=JSON.parse(r),d=document.documentElement;if(p.theme&&p.theme!=='paper')d.setAttribute('data-theme',p.theme);if(p.font&&p.font!=='serif')d.setAttribute('data-font',p.font);if(p.leading&&p.leading!=='normal')d.setAttribute('data-leading',p.leading);if(p.measure&&p.measure!=='normal')d.setAttribute('data-measure',p.measure);if(p.scale)d.style.setProperty('--reading-scale',(Math.min(135,Math.max(85,Number(p.scale)))/100).toFixed(2));}catch(e){}})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page-id="glava-02-mashina.html" data-page-kind="chapter" data-page-title="Глава II. Машина" data-prev="glava-01-vvedenie.html" data-next="glava-03-polet.html">
+  <a class="skip-link" href="#content">Перейти к тексту</a>
+  <div class="progress-track" id="progress-track" role="progressbar" aria-label="Прогресс чтения" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+    <div class="progress-fill" id="progress-fill"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-group">
+        <a class="brand-link" href="index.html">
+          <svg class="brand-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+  <circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.5"/>
+  <circle cx="12" cy="12" r="1.6" fill="currentColor"/>
+  <path d="M12 6.2V12L16.1 14.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
+          <span>Машина времени</span>
+        </a>
+        <span class="header-crumb"><span>II. Машина</span></span>
+      </div>
+
+      <nav class="header-nav" aria-label="Основная навигация">
+        <a href="index.html">Оглавление</a><a href="geroi-i-mesta.html">Герои и места</a><a href="hronologiya.html">Шкала времени</a><a href="o-knige.html">О книге</a>
+      </nav>
+
+      <div class="header-tools">
+        <button type="button" class="tool-btn" id="btn-bookmark-quick" aria-pressed="false" aria-label="Поставить закладку" title="Поставить закладку здесь (B)"><svg class="icon-bookmark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+  <path d="M6.5 4.2h11a1 1 0 0 1 1 1v15.1l-6.5-4.1-6.5 4.1V5.2a1 1 0 0 1 1-1Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+</svg></button>
+        <button type="button" class="tool-btn" id="btn-bookmarks" aria-expanded="false" aria-controls="popover-bookmarks" aria-label="Сохранённые закладки" title="Закладки">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+  <path d="M5 6.5h14M5 12h14M5 17.5h9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+</svg>
+          <span class="bookmark-count" id="bookmark-count" hidden>0</span>
+        </button>
+        <button type="button" class="tool-btn" id="btn-settings" aria-expanded="false" aria-controls="popover-settings" aria-label="Настройки чтения" title="Вид текста и тема (T)">
+          <span class="tool-aa">Аа</span>
+        </button>
+        <button type="button" class="tool-btn menu-btn" id="btn-menu" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Открыть меню и оглавление">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+  <path d="M4.5 7h15M4.5 12h15M4.5 17h15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+</svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="popover" id="popover-settings" role="dialog" aria-label="Настройки чтения" hidden>
+    <div class="popover-head">
+      <h2 class="popover-title">Оформление текста</h2>
+      <button type="button" class="popover-close" data-close-popover aria-label="Закрыть настройки">×</button>
+    </div>
+
+    <div class="setting-group">
+      <div class="setting-label"><span>Тема страницы</span></div>
+      <div class="seg-row" role="group" aria-label="Выбор темы">
+        <button type="button" class="seg-btn" data-set-theme="paper" aria-pressed="true"><span class="theme-dot theme-dot--paper"></span>Бумага</button>
+        <button type="button" class="seg-btn" data-set-theme="sepia" aria-pressed="false"><span class="theme-dot theme-dot--sepia"></span>Сепия</button>
+        <button type="button" class="seg-btn" data-set-theme="night" aria-pressed="false"><span class="theme-dot theme-dot--night"></span>Ночь</button>
+      </div>
+    </div>
+
+    <div class="setting-group">
+      <div class="setting-label"><span>Размер шрифта</span></div>
+      <div class="scale-row">
+        <button type="button" class="seg-btn" data-scale-step="-1" aria-label="Уменьшить шрифт">А−</button>
+        <span class="scale-value" id="scale-value">100%</span>
+        <button type="button" class="seg-btn" data-scale-step="1" aria-label="Увеличить шрифт">А+</button>
+      </div>
+    </div>
+
+    <div class="setting-group">
+      <div class="setting-label"><span>Шрифт</span></div>
+      <div class="seg-row seg-row--two" role="group" aria-label="Выбор шрифта">
+        <button type="button" class="seg-btn" data-set-font="serif" aria-pressed="true">Книжный</button>
+        <button type="button" class="seg-btn" data-set-font="sans" aria-pressed="false">Гладкий</button>
+      </div>
+    </div>
+
+    <div class="setting-group">
+      <div class="setting-label"><span>Межстрочный интервал</span></div>
+      <div class="seg-row" role="group" aria-label="Межстрочный интервал">
+        <button type="button" class="seg-btn" data-set-leading="compact" aria-pressed="false">Плотный</button>
+        <button type="button" class="seg-btn" data-set-leading="normal" aria-pressed="true">Обычный</button>
+        <button type="button" class="seg-btn" data-set-leading="airy" aria-pressed="false">Широкий</button>
+      </div>
+    </div>
+
+    <div class="setting-group">
+      <div class="setting-label"><span>Ширина строки</span></div>
+      <div class="seg-row" role="group" aria-label="Ширина колонки">
+        <button type="button" class="seg-btn" data-set-measure="narrow" aria-pressed="false">Узкая</button>
+        <button type="button" class="seg-btn" data-set-measure="normal" aria-pressed="true">Книжная</button>
+        <button type="button" class="seg-btn" data-set-measure="wide" aria-pressed="false">Широкая</button>
+      </div>
+    </div>
+
+    <div class="setting-footer">
+      <button type="button" class="link-btn" id="btn-reset-prefs">Сбросить по умолчанию</button>
+    </div>
+  </section>
+
+  <section class="popover" id="popover-bookmarks" role="dialog" aria-label="Закладки" hidden>
+    <div class="popover-head">
+      <h2 class="popover-title">Закладки</h2>
+      <button type="button" class="popover-close" data-close-popover aria-label="Закрыть закладки">×</button>
+    </div>
+    <div class="bookmarks-actions"><button type="button" class="btn btn-secondary btn-small" id="btn-bookmark-add-here" style="width:100%">Сохранить текущее место</button></div>
+    <ul class="bookmarks-list" id="bookmarks-list"></ul>
+    <p class="bookmarks-empty" id="bookmarks-empty">Закладок пока нет. Откройте любую главу и нажмите на значок флажка — место чтения сохранится в памяти вашего браузера.</p>
+    <div class="setting-footer">
+      <button type="button" class="link-btn link-btn--danger" id="btn-clear-bookmarks">Очистить список</button>
+    </div>
+  </section>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="mobile-drawer" id="mobile-drawer" role="dialog" aria-label="Навигация по книге" hidden>
+    <div class="popover-head">
+      <h2 class="popover-title">Разделы книги</h2>
+      <button type="button" class="popover-close" id="btn-drawer-close" aria-label="Закрыть меню">×</button>
+    </div>
+    <ul class="drawer-links">
+      <li><a href="index.html">Оглавление</a></li><li><a href="geroi-i-mesta.html">Герои и места</a></li><li><a href="hronologiya.html">Шкала времени</a></li><li><a href="o-knige.html">О книге</a></li>
+    </ul>
+    <p class="drawer-subhead">Главы</p>
+    <ol class="drawer-chapters">
+      <li><a href="glava-01-vvedenie.html">I. Введение</a></li><li><a href="glava-02-mashina.html" aria-current="page">II. Машина</a></li><li><a href="glava-03-polet.html">III. Полёт сквозь века</a></li><li><a href="glava-04-zolotoi-vek.html">IV. В Золотом веке</a></li><li><a href="glava-05-propazha.html">V. Закат и исчезновение</a></li><li><a href="glava-06-uina.html">VI. Уина и два вида</a></li><li><a href="glava-07-morloki.html">VII. Морлоки</a></li><li><a href="glava-08-ozarenie.html">VIII. Внезапное озарение</a></li><li><a href="glava-09-dvorets.html">IX. Дворец зелёного фарфора</a></li><li><a href="glava-10-v-nochi.html">X. В ночи</a></li><li><a href="glava-11-lovushka.html">XI. Ловушка Белого Сфинкса</a></li><li><a href="glava-12-krai-vremeni.html">XII. Дальнейшее видение</a></li><li><a href="epilog.html">Эпилог</a></li><li><a href="posleslovie.html">Послесловие</a></li>
+    </ol>
+  </aside>
+
+  <main class="page-main" id="content" tabindex="-1">
+    <article class="reading-shell">
+    <header class="chapter-header">
+      <div class="chapter-vignette"><svg viewBox="0 0 280 54" role="img" aria-label="Карманные часы" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <line x1="6" y1="27" x2="94" y2="27" stroke="var(--rule)" stroke-width="1"/>
+  <line x1="186" y1="27" x2="274" y2="27" stroke="var(--rule)" stroke-width="1"/>
+  <circle cx="94" cy="27" r="2" fill="var(--accent)"/>
+  <circle cx="186" cy="27" r="2" fill="var(--accent)"/>
+  <circle cx="140" cy="28" r="18" stroke="var(--art-stone)" stroke-width="1.3"/>
+     <circle cx="140" cy="28" r="14" stroke="var(--accent)" stroke-opacity="0.55" stroke-width="0.9"/>
+     <rect x="136" y="6" width="8" height="4" rx="1" stroke="var(--art-stone)" stroke-width="1.1"/>
+     <line x1="140" y1="28" x2="140" y2="17" stroke="var(--art-stone)" stroke-width="1.4"/>
+     <line x1="140" y1="28" x2="149" y2="33" stroke="var(--accent)" stroke-width="1.4"/>
+     <circle cx="140" cy="28" r="2" fill="var(--accent)"/>
+</svg></div>
+      <p class="chapter-kicker">Глава II</p>
+      <h1 class="chapter-title">Машина</h1>
+      <p class="chapter-lead">Следующий четверг в Ричмонде. Гости садятся за стол без хозяина — пока на пороге не появляется измученный, хромающий человек в пыли и засохшей грязи.</p>
+      <div class="chapter-meta-line">
+        <span>1895 · Лондон</span>
+        <span class="meta-sep" aria-hidden="true">·</span>
+        <span>6 мин чтения</span>
+        <span class="meta-sep" aria-hidden="true">·</span>
+        <span>Страница 2 из 14</span>
+      </div>
+    </header>
+
+    <div class="chapter-prose chapter-prose--narrative">
+      <p id="p-1">Думаю, в тот вечер ни один из нас не верил в Машину времени по-настоящему. Сама привычная ткань жизни противится чуду: утром снова стучит молочник, почтальон приносит газеты со скучными прениями в парламенте, из-за Темзы тянется знакомый угольный дымок. Всё же в следующий четверг ровно без четверти семь я снова постучал в дверь <button type="button" class="note-ref" aria-expanded="false" data-note-term="Ричмонд" data-note-text="Ричмонд — живописный юго-западный пригород Лондона на берегу Темзы, известный королевским парком и старинными усадьбами. Уэллс сознательно выбрал его: даже спустя восемьсот тысячелетий читатель узнаёт изгибы долины." data-note-ref="richmond">ричмондского дома</button>. Поводом служил превосходный обед, а истинной причиной — жгучее, хоть и скрываемое любопытство.</p>
+<p id="p-2">В гостиной уже находились Доктор с листом свежей записки в руках и Психолог. Позже подтянулись ещё трое: Редактор известной ежедневной газеты, бойкий Журналист с вечной привычкой превращать любую беседу в фельетон и тихий бородатый человек, имени которого я так и не запомнил. Он почти не произносил слов, лишь щурился сквозь дым и поглаживал колено.</p>
+<p id="p-3">— Семь часов, — заметил Доктор, щёлкнув крышкой золотых часов. — Хозяин оставил нам предписание: если он не выйдет к семи, садиться без него. Пишет, что занят делом и всё объяснит, как только освободится.</p>
+<p id="p-4">— Надеюсь, дело касается той самой машинки, — насмешливо протянул Редактор. — У меня в пятничном номере пустуют полколонки, а публика обожает учёные чудачества.</p>
+<p id="p-5">Мы перешли в столовую, где мерцали хрустальные графины и дымился прозрачный бульон. Пока разносили рыбу, Доктор вкратце пересказал новичкам историю с исчезнувшей моделью. Редактор вежливо кивал, скрывая усмешку, а Журналист мгновенно принялся сочинять заголовок вроде «Перелёт в следующую среду для обхода налогового инспектора». Даже Психолог, чьим собственным пальцем был нажат роковой рычажок, теперь говорил чуть сдержаннее, словно дневной свет смыл с его воспоминания прежнюю остроту.</p>
+<p id="p-6">— Надо признать, вещь была сработана удивительно тонко, — сказал он. — Если это и обман, то я до сих пор не понимаю его механизма.</p>
+<p id="p-7">В эту самую секунду тихо щёлкнула дверная ручка, ведущая из бокового коридора, — именно оттуда, где находилась мастерская. Мы невольно повернули головы, ожидая увидеть хозяина во фраке, с виноватой шуткой на губах.</p>
+<p id="p-8">Я вздрогнул. Доктор медленно опустил бокал на скатерть.</p>
+<hr class="scene-break" aria-hidden="true">
+<p id="p-9">На пороге стоял Путешественник во времени — и едва держался на ногах. Сюртук его был страшно измят, в серых разводах засохшей грязи и странной зеленоватой плесени на рукаве; длинные спутанные волосы заметно поседели у висков — или были густо присыпаны мелким пеплом. Мертвенно-бледное лицо казалось осунувшимся на десять лет, на подбородке темнел полузаживший рваный порез. Но сильнее всего поразили меня его ноги: ботинок на них не было, лишь изодранные, насквозь пропитанные запекшейся кровью шерстяные носки.</p>
+<p id="p-10">Несколько мгновений он стоял, щурясь от мягкого света ламп, словно человек, долгие недели не выходивший из подземелья. Потом, сильно прихрамывая, сделал два шага к буфету, дрожащей рукой схватил графин с шампанским, плеснул в высокий фужер и осушил его залпом.</p>
+<p id="p-11">— Хорошо… — выдохнул он хриплым, надтреснутым голосом. — Господи, как хорошо вновь почувствовать прохладное вино!</p>
+<p id="p-12">Доктор вскочил и бросился к нему. — Что с вами ради бога случилось? Вы упали? Ограбили?</p>
+<p id="p-13">Путешественник слабо отстранил его ладонью и посмотрел на нас блуждающим, горячечным взглядом, будто с трудом узнавал саму столовую, тяжёлые шторы и белизну скатерти.</p>
+<p id="p-14">— Нет, ничего опасного… просто очень устал, — проговорил он с паузами. — Не спрашивайте сейчас. Я ни слова не скажу, пока не поем и не переоденусь. Благодарю вас, друг мой… нет, перелома нет. Только оставьте мне, пожалуйста, баранины. Я неделю… восемь дней не видел ни куска мяса.</p>
+<p id="p-15">Он поставил пустой фужер, с трудом развернулся и, опираясь плечом о косяк, медленно вышел в прихожую. Я слышал его неровные, тяжёлые шаги на деревянной лестнице — каждый шаг отдавался сдержанным шипением боли. Редактор присвистнул, потянувшись за салфеткой.</p>
+<p id="p-16">— Однако! Какова постановка! Он ещё и грим успел наложить?</p>
+<p id="p-17">— Это не грим, — сухо отрезал Доктор. — У него свежая ссадина на костяшках пальцев, ожог на запястье и пульс человека, пережившего сильнейшее потрясение.</p>
+<p id="p-18">Психолог поднялся со стула и вышел в коридор. Когда он вернулся через две минуты, лицо его было совершенно серьёзным.</p>
+<p id="p-19">— Я заглянул в мастерскую, — тихо сказал он. — Машина стоит на месте. Только латунь на ней потемнела и поцарапана, один слоновокостный поручень надломлен, а на нижней раме застрял клок какой-то жёлто-зелёной травы, совершенно высохшей. И в комнате пахнет озоном и гарью.</p>
+<p id="p-20">Шутки за столом сразу стихли. Мы допивали кофе в неловком, напряжённом молчании, поглядывая на дверь. Наконец, минут через двадцать, хозяин вернулся — чисто выбритый, причёсанный, в домашней шёлковой куртке и мягких туфлях. Только глубокие тени под глазами, повязка на ладони и резкий порез на подбородке не давали забыть его страшного появления.</p>
+<p id="p-21">Он не стал говорить ни слова, пока не расправился с добрым ломтем жареной баранины и не выпил ещё два бокала красного вина. Лишь тогда на его щеках проступил слабый румянец. Он откинулся на стуле, обвёл нас спокойным, чуть печальным взглядом и попросил перейти в курительную комнату.</p>
+<p id="p-22">— Мне нужно рассказать вам о том, что случилось со мной с десяти часов сегодняшнего утра, — сказал он, когда огонь в камине осветил наш тесный круг. — Я знаю заранее: большинство сочтёт это горячечной ложью или вымыслом. Не спорьте со мной и не перебивайте, пока я не закончу. Я слишком устал для прений. Просто примите мой рассказ как сказку — или как правду, если хватит мужества.</p>
+<p id="p-23">Мы обещали молчать. Даже Журналист послушно убрал карандаш в карман жилета. Откинувшись в глубокое кресло и сцепив обожжённые пальцы на коленях, Путешественник во времени глядел прямо в пламя — и начал свою повесть.</p>
+    </div>
+
+    <aside class="chapter-end" aria-label="Материалы к главе">
+      <figure class="chapter-quote-box">
+        <span class="chapter-quote-label">Строка главы</span>
+        <blockquote class="chapter-quote-text">«Погодите немного. Дайте мне умыться и одеться, а потом спустимся вниз, и я всё объясню. Ради бога, оставьте мне немного баранины — я умираю от желания почувствовать вкус мяса».</blockquote>
+      </figure>
+
+      <div class="chapter-cast">
+        <span class="chapter-cast-label">Упомянуто в разделе</span>
+        <div class="cast-chips"><a class="cast-chip" href="geroi-i-mesta.html#puteshestvennik">Путешественник во времени</a><a class="cast-chip" href="geroi-i-mesta.html#rasskazchik">Рассказчик</a><a class="cast-chip" href="geroi-i-mesta.html#doktor">Доктор</a><a class="cast-chip" href="geroi-i-mesta.html#psiholog">Психолог</a><a class="cast-chip" href="geroi-i-mesta.html#redaktor">Редактор</a><a class="cast-chip" href="geroi-i-mesta.html#zhurnalist">Журналист</a><a class="cast-chip" href="geroi-i-mesta.html#richmond">Дом в Ричмонде</a></div>
+      </div>
+
+      <div class="chapter-end-actions">
+        <button type="button" class="btn btn-secondary btn-small chapter-read-btn" id="btn-mark-read" aria-pressed="false">Отметить как прочитанную</button>
+        <button type="button" class="btn btn-secondary btn-small" id="btn-chapter-bookmark">Сохранить закладку</button>
+      </div>
+
+      <nav class="pager" aria-label="Переход между главами">
+    <a class="pager-link pager-link--prev" href="glava-01-vvedenie.html">
+            <span class="pager-dir">← Предыдущая</span>
+            <span class="pager-name">Глава I. Введение</span>
+          </a>
+    <a class="pager-link pager-link--next" href="glava-03-polet.html">
+            <span class="pager-dir">Следующая →</span>
+            <span class="pager-name">Глава III. Полёт сквозь века</span>
+          </a>
+  </nav>
+  <p class="pager-index-wrap"><a href="index.html#toc">Все главы и разделы</a></p>
+    </aside>
+  </article>
+  </main>
+
+  <div class="note-popover" id="note-popover" role="dialog" aria-labelledby="note-popover-term" hidden>
+    <div class="note-popover-head">
+      <h3 class="note-popover-term" id="note-popover-term"></h3>
+      <button type="button" class="popover-close" id="btn-note-close" aria-label="Закрыть примечание">×</button>
+    </div>
+    <p class="note-popover-body" id="note-popover-body"></p>
+    <a class="note-popover-link" id="note-popover-link" href="geroi-i-mesta.html" hidden>Подробнее в словаре →</a>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>«Машина времени»</strong> (<em>The Time Machine</em>) — Герберт Джордж Уэллс, 1895. Многостраничное издание романа: двенадцать глав, эпилог и послесловие о замысле и научном контексте книги.</p>
+      <p>Оригинальное произведение находится в общественном достоянии; издание содержит современную литературную редакцию на русском языке с примечаниями, словарём и хронологией. Тема оформления, шрифт, прогресс чтения и закладки сохраняются локально в вашем браузере.</p>
+      <nav class="footer-links" aria-label="Ссылки в подвале">
+        <a href="index.html">Оглавление</a>
+        <a href="glava-01-vvedenie.html">Начало чтения</a>
+        <a href="geroi-i-mesta.html">Герои и места</a>
+        <a href="hronologiya.html">Шкала времени</a>
+        <a href="posleslovie.html">Послесловие</a>
+        <a href="o-knige.html">О книге</a>
+      </nav>
+    </div>
+  </footer>
+
+  <button type="button" class="to-top" id="btn-to-top" aria-label="Вернуться к началу страницы" title="Наверх">
+    <svg viewBox="0 0 24 24" fill="none" width="18" height="18" aria-hidden="true">
+  <path d="M12 18V6M6.5 11.5 12 6l5.5 5.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+  </button>
+  <div class="toast" id="reader-toast" role="status" aria-live="polite"></div>
+  <script src="reader.js" defer></script>
+</body>
+</html>
