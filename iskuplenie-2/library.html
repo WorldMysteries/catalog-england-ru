@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Моя полка: прогресс чтения, отмеченные эпизоды и закладки издания «Искупление».">
+  <title>Моя полка — Искупление — Переплёт</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="library">
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="inner-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <a href="index.html">Издание</a><span class="sep">/</span><span class="current">Моя полка</span>
+        </nav>
+        <div class="inner-hero-grid">
+          <div>
+            <p class="eyebrow">Личный экземпляр</p>
+            <h1>Моя полка</h1>
+            <p>Здесь остаётся ваш путь по книге. Прогресс и закладки сохраняются в этом браузере, поэтому к чтению можно вернуться в любой момент — с того места, где вы остановились.</p>
+          </div>
+          <aside class="inner-hero-aside">
+            <strong>Тихо и по делу</strong>
+            <p>Читайте в удобном темпе. Все настройки — тема, размер шрифта и место остановки — переносятся на каждую страницу.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="library-layout">
+        <div class="library-main">
+          <a class="continue-panel library-continue" href="chapter-01.html" data-continue-link>
+            <span class="continue-monogram" aria-hidden="true">П</span>
+            <span>
+              <span class="continue-kicker" data-continue-kicker>Начните с первого эпизода</span>
+              <span class="continue-title" data-continue-title>Дом в конце лета</span>
+              <span class="continue-progress"><span data-progress-bar style="width:0%"></span></span>
+              <span class="continue-meta"><span data-progress-label>Вы ещё не начали читать</span><span data-progress-percent>0%</span></span>
+            </span>
+            <span class="btn btn-cream">
+              <span data-continue-label>Начать чтение</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.7"><path d="M4 12h15M13 5l7 7-7 7"/></svg>
+            </span>
+          </a>
+
+          <div class="section-head library-head">
+            <div>
+              <p class="eyebrow">История чтения</p>
+              <h2 class="section-title">Восемь остановок</h2>
+            </div>
+            <span class="library-count"><strong data-completed-count>0</strong> из 8 прочитано</span>
+          </div>
+
+          <div class="library-list" id="library-list"></div>
+          <noscript><p class="muted" style="font-size:13px;">Для отображения прогресса нужен JavaScript.</p></noscript>
+
+          <div class="library-actions">
+            <button class="clear-btn" type="button" data-clear-progress>Сбросить прогресс чтения</button>
+            <a class="text-link" href="contents.html">Перейти к оглавлению
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <aside class="library-side">
+          <div class="side-card">
+            <div class="side-head-row">
+              <h2>Закладки <span class="bookmark-count" data-bookmark-count>0</span></h2>
+              <svg class="side-bookmark-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4V4z"/></svg>
+            </div>
+            <div id="library-bookmarks" class="bookmarks-list"></div>
+            <button class="clear-btn clear-btn-small" type="button" data-clear-bookmarks disabled>Очистить закладки</button>
+          </div>
+
+          <div class="side-card">
+            <h2 style="font-size:23px;">Продолжить знакомство</h2>
+            <div class="toc-rail-foot">
+              <a href="characters.html">Герои и места <span>→</span></a>
+              <a href="themes.html">Темы и мотивы <span>→</span></a>
+              <a href="about.html">О романе и авторе <span>→</span></a>
+              <a href="chapter-08.html">Епилог <span>→</span></a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="app.js"></script>
+</body>
+</html>
