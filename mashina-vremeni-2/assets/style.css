@@ -1,0 +1,104 @@
+:root {
+  --bg: #f7f2e7;
+  --paper: #fffdf7;
+  --text: #2b2822;
+  --muted: #7a7265;
+  --accent: #8a4b2a;
+  --line: #e6dccb;
+  --fs: 19px;
+}
+body.dark {
+  --bg: #1d1b18;
+  --paper: #25221e;
+  --text: #e8e1d3;
+  --muted: #9d958a;
+  --accent: #e0a170;
+  --line: #3a352e;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Georgia, "Times New Roman", "PT Serif", serif;
+  line-height: 1.8;
+  transition: background .3s, color .3s;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.progress { position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 10; background: transparent; }
+.progress div { height: 100%; width: 0; background: var(--accent); transition: width .1s; }
+
+.topbar {
+  position: sticky; top: 0; z-index: 5;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 12px 20px;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 14px;
+}
+.tools button {
+  background: var(--paper); color: var(--text);
+  border: 1px solid var(--line); border-radius: 6px;
+  padding: 4px 10px; margin-left: 6px; cursor: pointer; font-size: 14px;
+}
+.tools button:hover { border-color: var(--accent); }
+
+.reader { max-width: 680px; margin: 0 auto; padding: 56px 24px 40px; }
+.kicker {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  text-transform: uppercase; letter-spacing: .15em; font-size: 12px;
+  color: var(--muted); margin: 0 0 8px;
+}
+h1 { font-size: 2.2em; font-weight: normal; line-height: 1.2; margin: 0 0 40px; color: var(--text); }
+article { font-size: var(--fs); }
+article p { margin: 0 0 1.1em; text-align: justify; hyphens: auto; text-indent: 1.5em; }
+article p.first::first-letter {
+  float: left; font-size: 3.6em; line-height: .9; padding: 6px 8px 0 0; color: var(--accent);
+}
+article p.lead { text-indent: 0; font-style: italic; color: var(--muted); }
+article em { color: var(--accent); }
+
+.pager {
+  display: flex; justify-content: space-between; gap: 12px;
+  margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--line);
+  font-family: "Helvetica Neue", Arial, sans-serif; font-size: 15px;
+}
+.pager a {
+  padding: 10px 16px; border: 1px solid var(--line); border-radius: 8px;
+  background: var(--paper);
+}
+.pager a:hover { border-color: var(--accent); text-decoration: none; }
+.pager .spacer { flex: 1; }
+
+/* index page */
+.cover { text-align: center; padding: 80px 24px 40px; }
+.cover .author { font-family: "Helvetica Neue", Arial, sans-serif; letter-spacing: .2em; text-transform: uppercase; font-size: 13px; color: var(--muted); }
+.cover h1 { font-size: 3.4em; margin: 16px 0 12px; }
+.cover .sub { font-style: italic; color: var(--muted); font-size: 1.1em; }
+.cover .orn { color: var(--accent); font-size: 26px; margin: 28px 0; letter-spacing: .5em; }
+.toc { max-width: 620px; margin: 0 auto; padding: 0 24px 60px; }
+.toc h2 { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 13px; text-transform: uppercase; letter-spacing: .15em; color: var(--muted); font-weight: normal; border-bottom: 1px solid var(--line); padding-bottom: 8px; }
+.toc ol { list-style: none; padding: 0; margin: 0; counter-reset: ch; }
+.toc li { border-bottom: 1px dashed var(--line); }
+.toc li a { display: flex; gap: 16px; align-items: baseline; padding: 14px 6px; color: var(--text); font-size: 18px; }
+.toc li a:hover { color: var(--accent); text-decoration: none; background: var(--paper); }
+.toc .num { font-family: "Helvetica Neue", Arial, sans-serif; color: var(--accent); min-width: 2.2em; font-size: 14px; }
+.toc .desc { display: block; font-size: 14px; color: var(--muted); font-style: italic; }
+.about { max-width: 620px; margin: 0 auto 40px; padding: 0 24px; font-size: 17px; color: var(--muted); text-align: justify; }
+.start-btn {
+  display: inline-block; margin-top: 16px; padding: 12px 26px; border-radius: 999px;
+  background: var(--accent); color: #fff; font-family: "Helvetica Neue", Arial, sans-serif; font-size: 15px;
+}
+.start-btn:hover { text-decoration: none; opacity: .9; }
+
+@media (max-width: 600px) {
+  :root { --fs: 17px; }
+  .reader { padding: 36px 18px; }
+  h1 { font-size: 1.8em; }
+  .cover h1 { font-size: 2.5em; }
+  article p { text-align: left; hyphens: manual; }
+}
