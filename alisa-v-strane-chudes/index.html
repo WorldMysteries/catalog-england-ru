@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="ru" data-theme="paper" data-font="serif" data-indent="airy">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Алиса в Стране чудес — Льюис Кэрролл</title>
+  <meta name="description" content="Льюис Кэрролл. «Алиса в Стране чудес» — удобное многостраничное издание с двенадцатью главами, послесловием, словарём героев, примечаниями и тремя темами для чтения.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f7f3eb'/%3E%3Cpath d='M16 6a6 6 0 0 0-3.3 11L11 26h10l-1.7-9A6 6 0 0 0 16 6Z' fill='%23862d2c'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+  <script>(function(){try{var p=JSON.parse(localStorage.getItem('alice_book_prefs_v1')||'{}');var r=document.documentElement;if(p.theme==='sepia'||p.theme==='night'||p.theme==='paper')r.setAttribute('data-theme',p.theme);if(p.font==='classic'||p.font==='sans'||p.font==='serif')r.setAttribute('data-font',p.font);if(p.indent==='book'||p.indent==='airy')r.setAttribute('data-indent',p.indent);if(typeof p.size==='number')r.style.setProperty('--font-size',Math.min(25,Math.max(15,p.size))+'px');if(p.leading)r.style.setProperty('--line-height',String(p.leading));if(p.measure)r.style.setProperty('--measure',p.measure+'ch');}catch(e){}})();</script>
+  <link rel="stylesheet" href="src/vanilla-book.css">
+  <script type="module" src="src/vanilla-book.js"></script>
+  <link rel="stylesheet" href="./assets/book.css">
+  <script src="./assets/reader.js" defer></script>
+</head>
+<body data-page="index" data-kind="cover" data-short-title="Оглавление">
+  <a class="skip-link" href="#main-content">Перейти к тексту</a>
+
+  <div class="progress-rail" aria-hidden="true">
+    <div class="progress-fill" id="progress-fill"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 3a5.2 5.2 0 0 0-2.9 9.5L7.6 21h8.8l-1.5-8.5A5.2 5.2 0 0 0 12 3Z" fill="currentColor"/>
+        </svg>
+        <span>Алиса</span>
+      </a>
+
+      <div class="header-location" id="header-location">Льюис Кэрролл · 1865</div>
+
+      <div class="header-actions">
+        <button type="button" class="tool-btn" id="toc-btn" aria-expanded="false" aria-controls="book-drawer" aria-label="Открыть оглавление">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="6.5" x2="20" y2="6.5"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17.5" x2="15" y2="17.5"/>
+          </svg>
+          <span class="tool-label">Оглавление</span>
+        </button>
+
+        <button type="button" class="tool-btn" id="bookmark-btn" aria-label="Закладка">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6.5 4.5h11a1 1 0 0 1 1 1v14.8l-6.5-4.1-6.5 4.1V5.5a1 1 0 0 1 1-1Z"/>
+          </svg>
+          <span class="tool-label">Закладка</span>
+          <span class="bookmark-dot" id="bookmark-count"></span>
+        </button>
+
+        <div class="popover-wrap">
+          <button type="button" class="tool-btn tool-btn--serif" id="settings-btn" aria-expanded="false" aria-controls="settings-popover" aria-label="Настройки чтения">Аа</button>
+          <div class="settings-popover" id="settings-popover" role="dialog" aria-label="Оформление текста" hidden>
+            <div class="setting-group">
+              <div class="setting-label">Тема страницы</div>
+              <div class="theme-grid">
+                <button type="button" class="theme-chip" data-set-theme="paper" aria-pressed="true">
+                  <span class="theme-swatch theme-swatch--paper"></span>
+                  <span>Бумага</span>
+                </button>
+                <button type="button" class="theme-chip" data-set-theme="sepia" aria-pressed="false">
+                  <span class="theme-swatch theme-swatch--sepia"></span>
+                  <span>Сепия</span>
+                </button>
+                <button type="button" class="theme-chip" data-set-theme="night" aria-pressed="false">
+                  <span class="theme-swatch theme-swatch--night"></span>
+                  <span>Ночь</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="setting-group">
+              <div class="setting-label">
+                <span>Размер шрифта</span>
+                <span class="setting-value" data-size-value>19 пт</span>
+              </div>
+              <div class="size-row">
+                <button type="button" class="step-btn" data-size-step="-1" aria-label="Уменьшить шрифт">А−</button>
+                <div class="size-meter"><div class="size-meter-fill" data-size-fill style="width:40%"></div></div>
+                <button type="button" class="step-btn" data-size-step="1" aria-label="Увеличить шрифт">А+</button>
+              </div>
+            </div>
+
+            <div class="setting-group">
+              <div class="setting-label">Гарнитура</div>
+              <div class="segmented">
+                <button type="button" class="seg-btn" data-set-font="serif" aria-pressed="true">Антиква</button>
+                <button type="button" class="seg-btn" data-set-font="classic" aria-pressed="false">Книжная</button>
+                <button type="button" class="seg-btn" data-set-font="sans" aria-pressed="false">Гротеск</button>
+              </div>
+            </div>
+
+            <div class="setting-group">
+              <div class="setting-label">Межстрочный интервал</div>
+              <div class="segmented">
+                <button type="button" class="seg-btn" data-set-leading="1.56" aria-pressed="false">Плотный</button>
+                <button type="button" class="seg-btn" data-set-leading="1.74" aria-pressed="true">Книжный</button>
+                <button type="button" class="seg-btn" data-set-leading="1.94" aria-pressed="false">Широкий</button>
+              </div>
+            </div>
+
+            <div class="setting-group">
+              <div class="setting-label">Ширина строки</div>
+              <div class="segmented">
+                <button type="button" class="seg-btn" data-set-measure="56" aria-pressed="false">Узкая</button>
+                <button type="button" class="seg-btn" data-set-measure="64" aria-pressed="true">Обычная</button>
+                <button type="button" class="seg-btn" data-set-measure="74" aria-pressed="false">Широкая</button>
+              </div>
+            </div>
+
+            <div class="setting-group">
+              <div class="setting-label">Абзацы</div>
+              <div class="segmented segmented--two">
+                <button type="button" class="seg-btn" data-set-indent="airy" aria-pressed="true">С отступом</button>
+                <button type="button" class="seg-btn" data-set-indent="book" aria-pressed="false">Красная строка</button>
+              </div>
+            </div>
+
+            <button type="button" class="reset-settings" id="reset-settings">Вернуть исходные настройки</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="book-drawer" id="book-drawer" role="dialog" aria-modal="true" aria-label="Оглавление и закладки" hidden>
+    <div class="drawer-head">
+      <div class="drawer-tabs" role="tablist">
+        <button type="button" class="drawer-tab is-active" role="tab" aria-selected="true" data-drawer-tab="toc">Оглавление</button>
+        <button type="button" class="drawer-tab" role="tab" aria-selected="false" data-drawer-tab="bookmarks">Закладки<span id="drawer-bm-count"></span></button>
+      </div>
+      <button type="button" class="drawer-close" id="drawer-close" aria-label="Закрыть панель">&times;</button>
+    </div>
+
+    <div class="drawer-body">
+      <nav id="drawer-panel-toc" role="tabpanel" aria-label="Разделы книги">
+        <ul class="drawer-list">
+          <li>
+            <a class="drawer-link is-current" href="index.html" data-nav-id="index" aria-current="page">
+              <span class="drawer-num">❦</span>
+              <span class="drawer-title">Титульный лист</span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="drawer-section-label">Двенадцать глав</div>
+        <ul class="drawer-list">
+          <li>
+            <a class="drawer-link" href="glava-01.html" data-nav-id="glava-01">
+              <span class="drawer-num">I</span>
+              <span class="drawer-title">Вниз по кроличьей норе</span>
+              <span class="drawer-status" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link" href="glava-02.html" data-nav-id="glava-02">
+              <span class="drawer-num">II</span>
+              <span class="drawer-title">Море слёз</span>
+              <span class="drawer-status" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link" href="glava-03.html" data-nav-id="glava-03">
+              <span class="drawer-num">III</span>
+              <span class="drawer-title">Бег по кругу и длинная история</span>
+              <span class="drawer-status" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link" href="glava-04.html" data-nav-id="glava-04">
+              <span class="drawer-num">IV</span>
+              <span class="drawer-title">Билль вылетает в трубу</span>
+              <span class="drawer-status" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link" href="glava-05.html" data-nav-id="glava-05">
+              <span class="drawer-num">V</span>
+              <span class="drawer-title">Совет Синей Гусеницы</span>
+              <span class="drawer-status" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link" href="glava-06.html" data-nav-id="glava-06">
+              <span class="drawer-num">VI</span>
+              <span class="drawer-title">Поросёнок и перец</span>
+              <span class="drawer-status" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link" href="glava-07.html" data-nav-id="glava-07">
+              <span class="drawer-num">VII</span>
+              <span class="drawer-title">Безумное чаепитие</span>
+              <span class="drawer-status" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link" href="glava-08.html" data-nav-id="glava-08">
+              <span class="drawer-num">VIII</span>
+              <span class="drawer-title">Королевский крокет</span>
+              <span class="drawer-status" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link" href="glava-09.html" data-nav-id="glava-09">
+              <span class="drawer-num">IX</span>
+              <span class="drawer-title">Рассказ Черепахи Квази</span>
+              <span class="drawer-status" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link" href="glava-10.html" data-nav-id="glava-10">
+              <span class="drawer-num">X</span>
+              <span class="drawer-title">Морская кадриль</span>
+              <span class="drawer-status" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link" href="glava-11.html" data-nav-id="glava-11">
+              <span class="drawer-num">XI</span>
+              <span class="drawer-title">Кто украл крендели?</span>
+              <span class="drawer-status" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link" href="glava-12.html" data-nav-id="glava-12">
+              <span class="drawer-num">XII</span>
+              <span class="drawer-title">Свидетельствует Алиса</span>
+              <span class="drawer-status" aria-hidden="true"></span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="drawer-section-label">Дополнения</div>
+        <ul class="drawer-list">
+          <li>
+            <a class="drawer-link" href="posleslovie.html" data-nav-id="posleslovie">
+              <span class="drawer-num">·</span>
+              <span class="drawer-title">Послесловие. Золотой полдень</span>
+              <span class="drawer-status" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link" href="personazhi.html" data-nav-id="personazhi">
+              <span class="drawer-num">·</span>
+              <span class="drawer-title">Герои и места</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link" href="o-knige.html" data-nav-id="o-knige">
+              <span class="drawer-num">·</span>
+              <span class="drawer-title">О книге и игре слов</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div id="drawer-panel-bookmarks" role="tabpanel" hidden></div>
+    </div>
+
+    <div class="drawer-progress-note">
+      <div id="drawer-progress-text">Прочитано 0 из 13 разделов</div>
+      <div class="drawer-progress-bar"><span id="drawer-progress-fill" style="width:0%"></span></div>
+    </div>
+  </aside>
+
+  <main class="page-main" id="main-content">
+    <div class="cover-shell">
+      <section class="cover-hero" aria-labelledby="book-title">
+        <div>
+          <p class="cover-author">Льюис Кэрролл · 1865</p>
+          <h1 class="cover-title" id="book-title">Алиса в Стране чудес</h1>
+          <p class="cover-lead">
+            Полное многостраничное издание знаменитой сказки: двенадцать глав — от кроличьей норы и Безумного чаепития до суда над Валетом Червей — послесловие о золотом полдне на Темзе, словарь героев и пояснения к игре слов.
+          </p>
+          <blockquote class="cover-epigraph">
+            <p>«Что толку в книжке, — подумала Алиса, — если в ней нет ни картинок, ни разговоров?»</p>
+          </blockquote>
+          <div class="cover-actions">
+            <a class="btn-primary" href="glava-01.html">Начать чтение</a>
+            <a class="btn-secondary" href="personazhi.html">Герои и места</a>
+          </div>
+        </div>
+
+        <figure class="cover-plate">
+          <svg viewBox="0 0 380 280" role="img" aria-label="Замочная скважина, ведущая в розовый сад, карманные часы и золотой ключ">
+  <rect x="10" y="10" width="360" height="260" rx="4" class="art-bg art-muted-stroke" stroke-width="1" stroke-opacity="0.45"/>
+  <rect x="18" y="18" width="344" height="244" rx="2" fill="none" class="art-gold-stroke" stroke-width="0.9" stroke-opacity="0.55"/>
+
+  <!-- Soft backdrop halo -->
+  <circle cx="190" cy="126" r="88" class="art-tint"/>
+
+  <!-- Victorian arched keyhole portal revealing rose garden -->
+  <path d="M190 56 C154 56 130 82 130 116 C130 137 141 155 157 165 L142 222 H238 L223 165 C239 155 250 137 250 116 C250 82 226 56 190 56 Z" class="art-paper art-ink-stroke" stroke-width="1.8"/>
+
+  <!-- Inside portal: sun disc, garden horizon, winding path, rose -->
+  <circle cx="212" cy="96" r="14" class="art-gold" opacity="0.34"/>
+  <path d="M150 186 Q190 174 230 186 L237 221 H143 Z" class="art-tint"/>
+  <path d="M178 221 C182 204 188 194 191 182 C194 194 201 205 206 221 Z" class="art-paper"/>
+  <line x1="176" y1="184" x2="176" y2="128" class="art-ink-stroke" stroke-width="1.6"/>
+  <path d="M176 158 C163 153 160 144 167 141 C172 140 175 148 176 155 Z" class="art-ink" opacity="0.72"/>
+  <path d="M176 149 C188 143 192 135 186 132 C180 131 177 139 176 146 Z" class="art-ink" opacity="0.72"/>
+  <circle cx="176" cy="121" r="13" class="art-accent"/>
+  <path d="M168 120 C170 113 182 113 183 121 C184 127 174 129 171 124 C169 120 175 117 178 120" fill="none" stroke="#fcf9f3" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- Left suspended pocket watch -->
+  <line x1="76" y1="18" x2="76" y2="96" class="art-gold-stroke" stroke-width="1.3" stroke-dasharray="3 2.5"/>
+  <circle cx="76" cy="102" r="5" class="art-gold-stroke" stroke-width="1.5"/>
+  <rect x="72" y="106" width="8" height="5" rx="1" class="art-gold"/>
+  <circle cx="76" cy="136" r="25" class="art-paper art-gold-stroke" stroke-width="2"/>
+  <circle cx="76" cy="136" r="20" class="art-gold-stroke" stroke-width="0.8" stroke-opacity="0.7"/>
+  <line x1="76" y1="120" x2="76" y2="123" class="art-ink-stroke" stroke-width="1.3"/>
+  <line x1="76" y1="149" x2="76" y2="152" class="art-ink-stroke" stroke-width="1.3"/>
+  <line x1="60" y1="136" x2="63" y2="136" class="art-ink-stroke" stroke-width="1.3"/>
+  <line x1="89" y1="136" x2="92" y2="136" class="art-ink-stroke" stroke-width="1.3"/>
+  <line x1="76" y1="136" x2="76" y2="124" class="art-ink-stroke" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="76" y1="136" x2="86" y2="140" class="art-accent-stroke" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="76" cy="136" r="2.2" class="art-ink"/>
+
+  <!-- Right ornate diamond & heart flourish -->
+  <g transform="translate(304 114)">
+    <path d="M0 -18 C-7 -27 -20 -21 -18 -9 C-16 2 0 13 0 13 C0 13 16 2 18 -9 C20 -21 7 -27 0 -18 Z" class="art-accent" opacity="0.88"/>
+    <path d="M0 32 L10 46 L0 60 L-10 46 Z" class="art-gold-stroke" stroke-width="1.5"/>
+    <circle cx="0" cy="46" r="2.5" class="art-gold"/>
+  </g>
+
+  <!-- Resting golden key beneath portal -->
+  <g transform="translate(190 242)">
+    <circle cx="-48" cy="0" r="9.5" class="art-paper art-gold-stroke" stroke-width="2.1"/>
+    <circle cx="-48" cy="0" r="3.5" class="art-gold-stroke" stroke-width="1.2"/>
+    <line x1="-38" y1="0" x2="54" y2="0" class="art-gold-stroke" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="36" y1="0" x2="36" y2="9" class="art-gold-stroke" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="46" y1="0" x2="46" y2="11" class="art-gold-stroke" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="41" y1="0" x2="41" y2="6" class="art-gold-stroke" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+</svg>
+          <figcaption>Фронтиспис · Сад за маленькой дверцей</figcaption>
+        </figure>
+      </section>
+
+      <div class="resume-banner" id="resume-banner" hidden>
+        <div class="resume-meta"></div>
+        <a class="resume-cta" href="glava-01.html">Продолжить чтение →</a>
+      </div>
+
+      <section class="toc-block" id="toc" aria-label="Оглавление">
+        <div class="toc-group">
+          <div class="toc-group-head">
+            <h2 class="toc-heading">Сказка в двенадцати главах</h2>
+            <span class="toc-counter" id="toc-read-counter">12 глав и послесловие</span>
+          </div>
+          <ol class="toc-list">
+          <li class="toc-item">
+            <a class="toc-link" href="glava-01.html" data-chapter-id="glava-01">
+              <span class="toc-roman">I</span>
+              <span class="toc-item-body">
+                <span class="toc-item-title">Вниз по кроличьей норе</span>
+                <span class="toc-item-desc">Знойный день у реки, спешащий Белый Кролик с карманными часами, бесконечно долгое падение, зал с запертыми дверями, золотой ключик, пузырёк и загадочный пирожок.</span>
+              </span>
+              <span class="toc-item-meta">
+                <span>6 мин</span>
+                <span class="toc-dynamic"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item">
+            <a class="toc-link" href="glava-02.html" data-chapter-id="glava-02">
+              <span class="toc-roman">II</span>
+              <span class="toc-item-body">
+                <span class="toc-item-title">Море слёз</span>
+                <span class="toc-item-desc">Небывалый рост, посылка собственным ногам, перепуганный Кролик с лайковыми перчатками и веером, солёное море слёз, сомнения в себе и первое знакомство с Мышью.</span>
+              </span>
+              <span class="toc-item-meta">
+                <span>6 мин</span>
+                <span class="toc-dynamic"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item">
+            <a class="toc-link" href="glava-03.html" data-chapter-id="glava-03">
+              <span class="toc-roman">III</span>
+              <span class="toc-item-body">
+                <span class="toc-item-title">Бег по кругу и длинная история</span>
+                <span class="toc-item-desc">Сухая лекция о Вильгельме Завоевателе, удивительный бег без старта и финиша, раздача призов, хвостатый рассказ Мыши и новая оплошность с кошкой Диной.</span>
+              </span>
+              <span class="toc-item-meta">
+                <span>6 мин</span>
+                <span class="toc-dynamic"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item">
+            <a class="toc-link" href="glava-04.html" data-chapter-id="glava-04">
+              <span class="toc-roman">IV</span>
+              <span class="toc-item-body">
+                <span class="toc-item-title">Билль вылетает в трубу</span>
+                <span class="toc-item-desc">Домик Белого Кролика, новый загадочный пузырёк, великанша в тесной комнате, отважная ящерица Билль в дымоходе, дождь из камешков-пирожков и встреча с огромным щенком.</span>
+              </span>
+              <span class="toc-item-meta">
+                <span>6 мин</span>
+                <span class="toc-dynamic"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item">
+            <a class="toc-link" href="glava-05.html" data-chapter-id="glava-05">
+              <span class="toc-roman">V</span>
+              <span class="toc-item-body">
+                <span class="toc-item-title">Совет Синей Гусеницы</span>
+                <span class="toc-item-desc">Невозмутимый допрос на шляпке гриба, баллада о старом папе Вильяме, загадка двух сторон гриба, встреча с перепуганной Горлицей в кронах деревьев и возвращение к прежнему росту.</span>
+              </span>
+              <span class="toc-item-meta">
+                <span>6 мин</span>
+                <span class="toc-dynamic"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item">
+            <a class="toc-link" href="glava-06.html" data-chapter-id="glava-06">
+              <span class="toc-roman">VI</span>
+              <span class="toc-item-body">
+                <span class="toc-item-title">Поросёнок и перец</span>
+                <span class="toc-item-desc">Церемонные лакеи Лещ и Лягушонок, задымлённая кухня Герцогини с перцем и летящими сковородами, странный младенец и первая встреча с загадочным Чеширским Котом.</span>
+              </span>
+              <span class="toc-item-meta">
+                <span>7 мин</span>
+                <span class="toc-dynamic"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item">
+            <a class="toc-link" href="glava-07.html" data-chapter-id="glava-07">
+              <span class="toc-roman">VII</span>
+              <span class="toc-item-body">
+                <span class="toc-item-title">Безумное чаепитие</span>
+                <span class="toc-item-desc">Бесконечный стол в саду, загадка о вороне и письменном столе, часы без часов, вечные шесть вечера из-за ссоры со Временем, сонная сказка о патоковом колодце и дверца в стволе дерева.</span>
+              </span>
+              <span class="toc-item-meta">
+                <span>7 мин</span>
+                <span class="toc-dynamic"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item">
+            <a class="toc-link" href="glava-08.html" data-chapter-id="glava-08">
+              <span class="toc-roman">VIII</span>
+              <span class="toc-item-body">
+                <span class="toc-item-title">Королевский крокет</span>
+                <span class="toc-item-desc">Перекрашенные алые розы, пышное шествие карточной колоды, грозная Королева Червей, крокет с живыми фламинго и ежами, явление улыбающейся головы Чеширского Кота и спор с палачом.</span>
+              </span>
+              <span class="toc-item-meta">
+                <span>7 мин</span>
+                <span class="toc-dynamic"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item">
+            <a class="toc-link" href="glava-09.html" data-chapter-id="glava-09">
+              <span class="toc-roman">IX</span>
+              <span class="toc-item-body">
+                <span class="toc-item-title">Рассказ Черепахи Квази</span>
+                <span class="toc-item-desc">Неожиданное дружелюбие Герцогини и её страсть к моралям, знакомство с Грифоном, скорбная исповедь Черепахи Квази и диковинные уроки в старинной морской школе.</span>
+              </span>
+              <span class="toc-item-meta">
+                <span>6 мин</span>
+                <span class="toc-dynamic"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item">
+            <a class="toc-link" href="glava-10.html" data-chapter-id="glava-10">
+              <span class="toc-roman">X</span>
+              <span class="toc-item-body">
+                <span class="toc-item-title">Морская кадриль</span>
+                <span class="toc-item-desc">Великолепный танец с омарами на песчаном берегу, песня мерланга и улитки, запутанный рассказ Алисы о её сегодняшних приключениях, гимн вечернему супу и зов на суд.</span>
+              </span>
+              <span class="toc-item-meta">
+                <span>6 мин</span>
+                <span class="toc-dynamic"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item">
+            <a class="toc-link" href="glava-11.html" data-chapter-id="glava-11">
+              <span class="toc-roman">XI</span>
+              <span class="toc-item-body">
+                <span class="toc-item-title">Кто украл крендели?</span>
+                <span class="toc-item-desc">Зал королевского суда, присяжные со скрипучими досками, обвинительный свиток против Валета Червей, паника Шляпника с чашкой чая, показания Кухарки и внезапный вызов Алисы.</span>
+              </span>
+              <span class="toc-item-meta">
+                <span>6 мин</span>
+                <span class="toc-dynamic"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item">
+            <a class="toc-link" href="glava-12.html" data-chapter-id="glava-12">
+              <span class="toc-roman">XII</span>
+              <span class="toc-item-body">
+                <span class="toc-item-title">Свидетельствует Алиса</span>
+                <span class="toc-item-desc">Опрокинутая скамья присяжных, Правило Сорок Два, загадочное письмо в стихах, «сначала приговор — потом вердикт», бесстрашный бунт против карточной колоды и пробуждение на берегу реки.</span>
+              </span>
+              <span class="toc-item-meta">
+                <span>6 мин</span>
+                <span class="toc-dynamic"></span>
+              </span>
+            </a>
+          </li>
+          </ol>
+        </div>
+
+        <div class="toc-group">
+          <div class="toc-group-head">
+            <h2 class="toc-heading">Послесловие</h2>
+          </div>
+          <ol class="toc-list">
+            <li class="toc-item">
+              <a class="toc-link" href="posleslovie.html" data-chapter-id="posleslovie">
+                <span class="toc-roman">❦</span>
+                <span class="toc-item-body">
+                  <span class="toc-item-title">Золотой полдень и судьба книги</span>
+                  <span class="toc-item-desc">Лодочная прогулка 4 июля 1862 года по Темзе, рукописная тетрадь для Алисы Лидделл, строгий автор и гравюры Джона Тенниела, логика нонсенса и долгая жизнь книги по-русски.</span>
+                </span>
+                <span class="toc-item-meta">
+                  <span>5 мин</span>
+                  <span class="toc-dynamic"></span>
+                </span>
+              </a>
+            </li>
+          </ol>
+        </div>
+
+        <div class="toc-group">
+          <div class="toc-group-head">
+            <h2 class="toc-heading">Справочник читателя</h2>
+          </div>
+          <div class="toc-ref-grid">
+            <a class="ref-card" href="personazhi.html">
+              <span class="ref-card-title">Герои и места</span>
+              <span class="ref-card-desc">Указатель всех персонажей и уголков Страны чудес с быстрым поиском и переходами в нужные главы.</span>
+            </a>
+            <a class="ref-card" href="o-knige.html">
+              <span class="ref-card-title">О книге и игре слов</span>
+              <span class="ref-card-desc">Жизнь Чарльза Доджсона, хронология 1862–1898 годов, таблица английских каламбуров и клавиши для чтения.</span>
+            </a>
+          </div>
+        </div>
+
+        <p class="toc-editorial-note">
+          Внутри каждой главы встречаются номерные отметки примечаний — нажмите на цифру, чтобы раскрыть пояснение к кэрролловскому каламбуру или викторианскому обычаю прямо в тексте, не теряя строки. В верхней панели можно выбрать тему («Бумага», «Сепия» или «Ночь»), гарнитуру, размер шрифта и поставить закладку на текущий абзац.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>«Алиса в Стране чудес»</strong> (<em>Alice’s Adventures in Wonderland</em>) — Льюис Кэрролл, 1865. Полное двенадцатиглавое издание с послесловием, примечаниями к игре слов и словарём героев.</p>
+      <p>Английский оригинал 1865 года находится в общественном достоянии; для настоящего издания подготовлено самостоятельное литературное переложение на русском языке. Выбранная тема, настройки шрифта, прогресс и закладки хранятся только в вашем браузере.</p>
+      <nav class="footer-nav" aria-label="Нижняя навигация">
+        <a href="index.html">Оглавление</a>
+        <a href="glava-01.html">Начать чтение</a>
+        <a href="posleslovie.html">Послесловие</a>
+        <a href="personazhi.html">Герои и места</a>
+        <a href="o-knige.html">О книге</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="reader-toast" id="reader-toast" role="status" aria-live="polite"></div>
+</body>
+</html>

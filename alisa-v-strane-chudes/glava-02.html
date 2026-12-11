@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="ru" data-theme="paper" data-font="serif" data-indent="airy">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Глава II. Море слёз — Алиса в Стране чудес</title>
+  <meta name="description" content="Небывалый рост, посылка собственным ногам, перепуганный Кролик с лайковыми перчатками и веером, солёное море слёз, сомнения в себе и первое знакомство с Мышью.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f7f3eb'/%3E%3Cpath d='M16 6a6 6 0 0 0-3.3 11L11 26h10l-1.7-9A6 6 0 0 0 16 6Z' fill='%23862d2c'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+  <script>(function(){try{var p=JSON.parse(localStorage.getItem('alice_book_prefs_v1')||'{}');var r=document.documentElement;if(p.theme==='sepia'||p.theme==='night'||p.theme==='paper')r.setAttribute('data-theme',p.theme);if(p.font==='classic'||p.font==='sans'||p.font==='serif')r.setAttribute('data-font',p.font);if(p.indent==='book'||p.indent==='airy')r.setAttribute('data-indent',p.indent);if(typeof p.size==='number')r.style.setProperty('--font-size',Math.min(25,Math.max(15,p.size))+'px');if(p.leading)r.style.setProperty('--line-height',String(p.leading));if(p.measure)r.style.setProperty('--measure',p.measure+'ch');}catch(e){}})();</script>
+  <link rel="stylesheet" href="./assets/book.css">
+  <script src="./assets/reader.js" defer></script>
+</head>
+<body data-page="glava-02" data-kind="reading" data-short-title="Глава II. Море слёз">
+  <a class="skip-link" href="#main-content">Перейти к тексту</a>
+
+  <div class="progress-rail" aria-hidden="true">
+    <div class="progress-fill" id="progress-fill"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 3a5.2 5.2 0 0 0-2.9 9.5L7.6 21h8.8l-1.5-8.5A5.2 5.2 0 0 0 12 3Z" fill="currentColor"/>
+        </svg>
+        <span>Алиса</span>
+      </a>
+
+      <div class="header-location" id="header-location">Глава II · Море слёз</div>
+
+      <div class="header-actions">
+        <button type="button" class="tool-btn" id="toc-btn" aria-expanded="false" aria-controls="book-drawer" aria-label="Открыть оглавление">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="6.5" x2="20" y2="6.5"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17.5" x2="15" y2="17.5"/>
+          </svg>
+          <span class="tool-label">Оглавление</span>
+        </button>
+
+        <button type="button" class="tool-btn" id="bookmark-btn" aria-label="Закладка">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6.5 4.5h11a1 1 0 0 1 1 1v14.8l-6.5-4.1-6.5 4.1V5.5a1 1 0 0 1 1-1Z"/>
+          </svg>
+          <span class="tool-label">Закладка</span>
+          <span class="bookmark-dot" id="bookmark-count"></span>
+        </button>
+
+        <div class="popover-wrap">
+          <button type="button" class="tool-btn tool-btn--serif" id="settings-btn" aria-expanded="false" aria-controls="settings-popover" aria-label="Настройки чтения">Аа</button>
+          <div class="settings-popover" id="settings-popover" role="dialog" aria-label="Оформление текста" hidden>
+            <div class="setting-group">
+              <div class="setting-label">Тема страницы</div>
+              <div class="theme-grid">
+                <button type="button" class="theme-chip" data-set-theme="paper" aria-pressed="true">
+                  <span class="theme-swatch theme-swatch--paper"></span>
+                  <span>Бумага</span>
+                </button>
+                <button type="button" class="theme-chip" data-set-theme="sepia" aria-pressed="false">
+                  <span class="theme-swatch theme-swatch--sepia"></span>
+                  <span>Сепия</span>
+                </button>
+                <button type="button" class="theme-chip" data-set-theme="night" aria-pressed="false">
+                  <span class="theme-swatch theme-swatch--night"></span>
+                  <span>Ночь</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="setting-group">
+              <div class="setting-label">
+                <span>Размер шрифта</span>
+                <span class="setting-value" data-size-value>19 пт</span>
+              </div>
+              <div class="size-row">
+                <button type="button" class="step-btn" data-size-step="-1" aria-label="Уменьшить шрифт">А−</button>
+                <div class="size-meter"><div class="size-meter-fill" data-size-fill style="width:40%"></div></div>
+                <button type="button" class="step-btn" data-size-step="1" aria-label="Увеличить шрифт">А+</button>
+              </div>
+            </div>
+
+            <div class="setting-group">
+              <div class="setting-label">Гарнитура</div>
+              <div class="segmented">
+                <button type="button" class="seg-btn" data-set-font="serif" aria-pressed="true">Антиква</button>
+                <button type="button" class="seg-btn" data-set-font="classic" aria-pressed="false">Книжная</button>
+                <button type="button" class="seg-btn" data-set-font="sans" aria-pressed="false">Гротеск</button>
+              </div>
+            </div>
+
+            <div class="setting-group">
+              <div class="setting-label">Межстрочный интервал</div>
+              <div class="segmented">
+                <button type="button" class="seg-btn" data-set-leading="1.56" aria-pressed="false">Плотный</button>
+                <button type="button" class="seg-btn" data-set-leading="1.74" aria-pressed="true">Книжный</button>
+                <button type="button" class="seg-btn" data-set-leading="1.94" aria-pressed="false">Широкий</button>
+              </div>
+            </div>
+
+            <div class="setting-group">
+              <div class="setting-label">Ширина строки</div>
+              <div class="segmented">
+                <button type="button" class="seg-btn" data-set-measure="56" aria-pressed="false">Узкая</button>
+                <button type="button" class="seg-btn" data-set-measure="64" aria-pressed="true">Обычная</button>
+                <button type="button" class="seg-btn" data-set-measure="74" aria-pressed="false">Широкая</button>
+              </div>
+            </div>
+
+            <div class="setting-group">
+              <div class="setting-label">Абзацы</div>
+              <div class="segmented segmented--two">
+                <button type="button" class="seg-btn" data-set-indent="airy" aria-pressed="true">С отступом</button>
+                <button type="button" class="seg-btn" data-set-indent="book" aria-pressed="false">Красная строка</button>
+              </div>
+            </div>
+
+            <button type="button" class="reset-settings" id="reset-settings">Вернуть исходные настройки</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="book-drawer" id="book-drawer" role="dialog" aria-modal="true" aria-label="Оглавление и закладки" hidden>
+    <div class="drawer-head">
+      <div class="drawer-tabs" role="tablist">
+        <button type="button" class="drawer-tab is-active" role="tab" aria-selected="true" data-drawer-tab="toc">Оглавление</button>
+        <button type="button" class="drawer-tab" role="tab" aria-selected="false" data-drawer-tab="bookmarks">Закладки<span id="drawer-bm-count"></span></button>
+      </div>
+      <button type="button" class="drawer-close" id="drawer-close" aria-label="Закрыть панель">&times;</button>
+    </div>
+
+    <div class="drawer-body">
+      <nav id="drawer-panel-toc" role="tabpanel" aria-label="Разделы книги">
+        <ul class="drawer-list">
+          <li>
+            <a class="drawer-link" href="index.html" data-nav-id="index">
+              <span class="drawer-num">❦</span>
+              <span class="drawer-title">Титульный лист</span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="drawer-section-label">Двенадцать глав</div>
+        <ul class="drawer-list">
+          <li>
+            <a class="drawer-link" href="glava-01.html" data-nav-id="glava-01">
+              <span class="drawer-num">I</span>
+              <span class="drawer-title">Вниз по кроличьей норе</span>
+              <span class="drawer-status" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link is-current" href="glava-02.html" data-nav-id="glava-02" aria-current="page">
+              <span class="drawer-num">II</span>
+              <span class="drawer-title">Море слёз</span>
+              <span class="drawer-status" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link" href="glava-03.html" data-nav-id="glava-03">
+              <span class="drawer-num">III</span>
+              <span class="drawer-title">Бег по кругу и длинная история</span>
+              <span class="drawer-status" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link" href="glava-04.html" data-nav-id="glava-04">
+              <span class="drawer-num">IV</span>
+              <span class="drawer-title">Билль вылетает в трубу</span>
+              <span class="drawer-status" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link" href="glava-05.html" data-nav-id="glava-05">
+              <span class="drawer-num">V</span>
+              <span class="drawer-title">Совет Синей Гусеницы</span>
+              <span class="drawer-status" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link" href="glava-06.html" data-nav-id="glava-06">
+              <span class="drawer-num">VI</span>
+              <span class="drawer-title">Поросёнок и перец</span>
+              <span class="drawer-status" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link" href="glava-07.html" data-nav-id="glava-07">
+              <span class="drawer-num">VII</span>
+              <span class="drawer-title">Безумное чаепитие</span>
+              <span class="drawer-status" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link" href="glava-08.html" data-nav-id="glava-08">
+              <span class="drawer-num">VIII</span>
+              <span class="drawer-title">Королевский крокет</span>
+              <span class="drawer-status" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link" href="glava-09.html" data-nav-id="glava-09">
+              <span class="drawer-num">IX</span>
+              <span class="drawer-title">Рассказ Черепахи Квази</span>
+              <span class="drawer-status" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link" href="glava-10.html" data-nav-id="glava-10">
+              <span class="drawer-num">X</span>
+              <span class="drawer-title">Морская кадриль</span>
+              <span class="drawer-status" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link" href="glava-11.html" data-nav-id="glava-11">
+              <span class="drawer-num">XI</span>
+              <span class="drawer-title">Кто украл крендели?</span>
+              <span class="drawer-status" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link" href="glava-12.html" data-nav-id="glava-12">
+              <span class="drawer-num">XII</span>
+              <span class="drawer-title">Свидетельствует Алиса</span>
+              <span class="drawer-status" aria-hidden="true"></span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="drawer-section-label">Дополнения</div>
+        <ul class="drawer-list">
+          <li>
+            <a class="drawer-link" href="posleslovie.html" data-nav-id="posleslovie">
+              <span class="drawer-num">·</span>
+              <span class="drawer-title">Послесловие. Золотой полдень</span>
+              <span class="drawer-status" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link" href="personazhi.html" data-nav-id="personazhi">
+              <span class="drawer-num">·</span>
+              <span class="drawer-title">Герои и места</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link" href="o-knige.html" data-nav-id="o-knige">
+              <span class="drawer-num">·</span>
+              <span class="drawer-title">О книге и игре слов</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div id="drawer-panel-bookmarks" role="tabpanel" hidden></div>
+    </div>
+
+    <div class="drawer-progress-note">
+      <div id="drawer-progress-text">Прочитано 0 из 13 разделов</div>
+      <div class="drawer-progress-bar"><span id="drawer-progress-fill" style="width:0%"></span></div>
+    </div>
+  </aside>
+
+  <main class="page-main" id="main-content">
+    <article class="article-shell">
+      <nav class="breadcrumbs" aria-label="Путь">
+        <a href="index.html">Оглавление</a>
+        <span aria-hidden="true">/</span>
+        <span>Глава II</span>
+      </nav>
+
+      <header class="chapter-header">
+        <div class="chapter-vignette">
+          <svg viewBox="0 0 320 130" role="img" aria-label="Волны моря слёз, падающие капли и веер">
+  <!-- Tears falling -->
+  <path d="M160 16 C160 16 168 29 168 35 A8 8 0 0 1 152 35 C152 29 160 16 160 16 Z" class="art-gold" opacity="0.55"/>
+  <path d="M126 30 C126 30 131 39 131 43 A5 5 0 0 1 121 43 C121 39 126 30 126 30 Z" class="art-ink" opacity="0.32"/>
+  <path d="M194 28 C194 28 199 37 199 41 A5 5 0 0 1 189 41 C189 37 194 28 194 28 Z" class="art-accent" opacity="0.45"/>
+  <!-- Folding fan -->
+  <path d="M160 88 L112 58 A58 58 0 0 1 208 58 Z" class="art-tint art-ink-stroke" stroke-width="1.5"/>
+  <line x1="160" y1="88" x2="128" y2="49" class="art-muted-stroke" stroke-width="0.9"/>
+  <line x1="160" y1="88" x2="144" y2="43" class="art-muted-stroke" stroke-width="0.9"/>
+  <line x1="160" y1="88" x2="160" y2="40" class="art-gold-stroke" stroke-width="1"/>
+  <line x1="160" y1="88" x2="176" y2="43" class="art-muted-stroke" stroke-width="0.9"/>
+  <line x1="160" y1="88" x2="192" y2="49" class="art-muted-stroke" stroke-width="0.9"/>
+  <!-- Rippling sea waves -->
+  <path d="M24 90 Q58 76 92 90 T160 90 T228 90 T296 90" class="art-ink-stroke" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M40 103 Q74 91 108 103 T176 103 T244 103 T284 103" class="art-gold-stroke" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M68 115 Q114 106 160 115 T252 115" class="art-muted-stroke" stroke-width="1" stroke-linecap="round"/>
+</svg>
+        </div>
+        <p class="chapter-kicker">Глава II из XII</p>
+        <h1 class="chapter-title">Море слёз</h1>
+        <p class="chapter-original">The Pool of Tears</p>
+        <div class="chapter-meta">
+          <span>Время чтения: 6 мин</span>
+          <span aria-hidden="true">·</span>
+          <span>Примечаний: 4</span>
+        </div>
+        <div class="chapter-divider" aria-hidden="true"></div>
+      </header>
+
+      <blockquote class="chapter-epigraph">
+        <p>«Всё чудесатее и чудесатее!» — воскликнула Алиса, от изумления совсем позабыв, как правильно говорить.</p>
+      </blockquote>
+
+      <div class="prose">
+        <p id="p-1" class="no-indent">— Всё чудесатее и чудесатее!<button type="button" class="fn-ref" data-fn="1" aria-expanded="false" aria-label="Примечание 1">1</button> — воскликнула Алиса, от великого изумления напрочь забыв, как правильно строить фразы. — Я растягиваюсь, словно самая большая в мире подзорная труба! Прощайте, ножки! — Взглянув вниз, она едва смогла их разглядеть, так стремительно они удалялись. — Бедные мои ножки, кто же теперь станет натягивать на вас чулки и застёгивать башмачки? Уж точно не я — мне до вас нипочём не дотянуться! Пожалуй, надо быть с ними поласковее, а не то они ещё откажутся идти, куда мне нужно. Вот что: на каждое Рождество стану дарить им по новой паре сапожек!</p>
+        <p id="p-2">И она принялась сочинять в уме адрес на посылку: <em>«Её Милости Правой Ноге Алисы, Коврик у Камина, возле Решётки (с любовью от Алисы)»</em>. «Боже правый, какую чепуху я несу!» — опомнилась она, когда её макушка пребольно стукнулась о потолок. Росту в ней теперь было больше девяти футов!</p>
+        <p id="p-3">Она поспешно схватила со стеклянного столика золотой ключик и бросилась к маленькой дверце. Но увы — всё, на что она была теперь способна, это лечь на бок и одним глазком заглянуть в чудесный сад. Пройти туда стало безнадёжнее прежнего. Алиса села и снова принялась плакать — только теперь из её глаз катились галлонные слёзы, и вскоре посреди зала разлилась глубокая лужа, покрывшая почти половину пола.</p>
+        <p id="p-4">Спустя немного времени вдалеке послышался торопливый топоток маленьких лапок. Алиса поспешно утёрла слёзы. Это возвращался Белый Кролик — разодетый в пух и прах, в одной лапке с парой белых лайковых перчаток, в другой — с большим веером. Он бежал в страшной спешке и приговаривал:</p>
+        <p id="p-5">— Ах, Герцогиня, Герцогиня! Как она разъярится, если я заставлю её ждать!</p>
+        <p id="p-6">От отчаяния Алиса готова была просить помощи у кого угодно. Когда Кролик поравнялся с ней, она тихо и застенчиво произнесла:</p>
+        <p id="p-7">— Простите, пожалуйста, сэр…</p>
+        <p id="p-8">Кролик подпрыгнул от ужаса, выронил и белые перчатки, и веер, и бросился наутёк во тьму так быстро, как только несли его ноги.</p>
+        <p id="p-9">Алиса подняла веер и перчатки. В зале было душно, она принялась легонько обмахиваться и рассуждать вслух:</p>
+        <p id="p-10">— Боже мой, до чего же всё нынче странно! А ещё вчера всё шло как обычно. Неужели меня подменили ночью? Дай-ка вспомнить: была ли я сама собой, когда проснулась утром? Будто бы немного другой… Но если я не та, то следующий вопрос вот какой: <em>кто же я тогда на свете?</em> Ах, вот это настоящая загадка!</p>
+        <p id="p-11">Она принялась перебирать всех знакомых сверстниц. Адой она быть не могла — у Ады волосы вьются длинными локонами, а у Алисы совсем прямые. Мейбл? Нет, Мейбл почти ничего не знает, а Алиса помнит столько всякой всячины! «Ну-ка, проверим! — сказала она себе. — Четырежды пять — двенадцать, четырежды шесть — тринадцать, четырежды семь… ох, так я до двадцати никогда не доберусь! Ну ладно, таблица умножения не в счёт. Возьмём географию: Лондон — столица Парижа, а Париж — столица Рима, а Рим… нет, всё шиворот-навыворот! Кажется, я и впрямь превратилась в Мейбл! Попробую прочесть про прилежную пчёлку».</p>
+        <p id="p-12">Она чинно сложила руки на коленях и начала — но голос её прозвучал глухо и чудно, а слова выходили совсем не те:<button type="button" class="fn-ref" data-fn="2" aria-expanded="false" aria-label="Примечание 2">2</button></p>
+        <div class="verse">
+          <div class="verse-stanza">
+            <span class="verse-line">Как ловко крокодил малюсенький</span>
+            <span class="verse-line verse-line--indent">Свой полирует пышный хвост,</span>
+            <span class="verse-line">Сверкающей водою Нила</span>
+            <span class="verse-line verse-line--indent">Омыв чешуек золотой нарост!</span>
+          </div>
+          <div class="verse-stanza">
+            <span class="verse-line">Как весело он скалит пасть,</span>
+            <span class="verse-line verse-line--indent">Как мягко тянет коготки —</span>
+            <span class="verse-line">И рыбкам, улыбаясь сладко,</span>
+            <span class="verse-line verse-line--indent">Открыты добрые клыки!</span>
+          </div>
+        </div>
+        <p id="p-13">— Уверена, слова должны быть другие! — всхлипнула бедняжка. — Всё-таки я точно Мейбл, и придётся мне жить в этом крошечном домишке почти без игрушек и зубрить бесконечные уроки! Ну уж нет! Если я Мейбл, останусь лучше здесь! Напрасно они будут кричать сверху: «Поднимайся, душенька!» — я только погляжу вверх и спрошу: «А кем я там буду? Скажите сперва! Если мне понравится — вылезу, а нет — останусь под землёй, пока не стану кем-нибудь другим!»</p>
+        <p id="p-14">Произнося это, она случайно глянула на свои руки — и остолбенела: пока она говорила, на её ладонь сама собой наделась одна из крошечных белых перчаток Кролика! Как же это могло случиться? «Верно, я снова уменьшаюсь!» — догадалась Алиса. Она подбежала к стеклянному столику измериться: росту в ней осталось около двух футов, и она продолжала стремительно таять. Догадавшись, что виной всему веер, она поспешно отбросила его — и как раз вовремя, иначе исчезла бы вовсе!</p>
+        <p id="p-15">— Едва уцелела! — перевела дух Алиса, немного испуганная, но счастливая, что вообще существует. — А теперь — бегом в сад!</p>
+        <p id="p-16">Она бросилась к заветной дверце — но, о горе, дверца снова оказалась заперта, а золотой ключик по-прежнему лежал наверху, на стеклянном столике! «Хуже и придумать нельзя, — вздохнула она. — Такой крошкой я ещё не была!» В тот же миг нога её поскользнулась — и с громким всплеском Алиса по самый подбородок погрузилась в солёную воду.</p>
+        <div class="scene-break" aria-hidden="true">· · ·</div>
+        <p id="p-17">Первой мыслью было, что она свалилась в настоящее море. Но вскоре она поняла, что барахтается в море собственных слёз, которые выплакала, когда была девяти футов ростом.</p>
+        <p id="p-18">— Вот зачем было столько реветь! — корила она себя, отфыркиваясь. — Вот и наказание: утону в собственных слезах! Чудеса, да и только… хотя сегодня всё одно к одному.</p>
+        <p id="p-19">Вдруг неподалёку что-то заплескалось. Алиса поплыла туда посмотреть: сперва ей показалось, что это морж или гиппопотам, но, вспомнив, какая она сама сейчас крошка, она узнала обыкновенную мышь, тоже соскользнувшую в воду.</p>
+        <p id="p-20">«Стоит ли заговорить с ней? — подумала Алиса. — Здесь всё так необычно, что она наверняка умеет разговаривать. Попытка не пытка!» И она учтиво обратилась к плывущей зверюшке:</p>
+        <p id="p-21">— О Мышь, не знаете ли вы, как выбраться из этого озера? Я ужасно устала плавать, о Мышь!</p>
+        <p id="p-22">(Вспомнилась отчего-то братова латинская грамматика: <em>Мышь — Мыши — Мышью — о Мышь!</em>) Мышь внимательно поглядела на неё своими глазками-бусинками и будто бы подмигнула, но не проронила ни слова.</p>
+        <p id="p-23">«А вдруг она не понимает по-нашему? — осенило Алису. — Может, она француженка, приплыла ещё с Вильгельмом Завоевателем?» И девочка торжественно выпалила первую строчку своего французского учебника:</p>
+        <p id="p-24">— <em>Où est ma chatte?</em><button type="button" class="fn-ref" data-fn="3" aria-expanded="false" aria-label="Примечание 3">3</button></p>
+        <p id="p-25">Мышь подпрыгнула над водой чуть ли не целиком и затряслась всем телом от смертельного ужаса.</p>
+        <p id="p-26">— Ах, простите меня! — закричала Алиса, поняв свою оплошность. — Я совсем забыла, что вы не любите кошек!</p>
+        <p id="p-27">— Не люблю кошек?! — тонким пронзительным голосом взвизгнула Мышь. — А <em>вы</em> бы любили кошек на моём месте?</p>
+        <p id="p-28">— Пожалуй, нет, — миролюбиво согласилась Алиса. — Только не сердитесь! Хотя, право же, если бы вы увидели нашу Дину, вы бы полюбили кошек! Она такая тихая, ласковая: сидит у огня, мурлычет, умывается лапкой… и уж такая мастерица ловить мышей… ох, простите ради бога!</p>
+        <p id="p-29">Шёрстка на Мыши встала дыбом. Алиса поспешно сменила тему и принялась расхваливать знакомого соседского терьера, который умеет приносить палку, служить на задних лапках и, как уверяет хозяин, «истребляет всех крыс и…» — тут она осеклась, но было поздно: Мышь изо всех сил заработала лапками прочь, поднимая за собой настоящую бурю.</p>
+        <p id="p-30">— Милая Мышь! Вернитесь! — жалобно позвала Алиса. — Обещаю, мы больше ни словечка не скажем ни о кошках, ни о собаках!</p>
+        <p id="p-31">Мышь медленно развернулась и поплыла обратно; мордочка её была бледна от негодования.</p>
+        <p id="p-32">— Плывём к берегу, — продрогшим голосом проговорила она. — Там я расскажу вам свою историю, и вы поймёте, почему я терпеть не могу ни кошек, ни собак.</p>
+        <p id="p-33">Пора было и вправду выбираться: в море становилось всё теснее от промокших зверей и птиц, успевших туда попадать. Здесь плескались Утка и Додо, попугай Лори, Орлёнок и ещё несколько диковинных созданий.<button type="button" class="fn-ref" data-fn="4" aria-expanded="false" aria-label="Примечание 4">4</button> Алиса поплыла впереди, и вся разношёрстная компания дружно потянулась за ней к берегу.</p>
+      </div>
+
+      <div class="chapter-fin" aria-hidden="true">◇ ♥ ◇</div>
+
+      <section class="chapter-notes" aria-labelledby="notes-heading">
+        <h2 class="apparatus-title" id="notes-heading">Примечания к главе</h2>
+        <ol class="notes-list">
+          <li id="fn-1"><strong>«Всё чудесатее и чудесатее!» (Curiouser and curiouser!).</strong> Намеренная грамматическая ошибка в оригинале — Кэрролл передаёт, как язык растерявшейся девочки сам начинает сбиваться вслед за нарушением законов природы.</li>
+          <li id="fn-2"><strong>Стишок о крокодиле.</strong> Пародия на известнейшее викторианское нравоучительное стихотворение Исаака Уоттса «О прилежной пчеле» (1715), которое английские дети заучивали наизусть. Место трудолюбивой пчёлки занимает ласково улыбающийся хищник.</li>
+          <li id="fn-3"><strong>Фраза по-французски «Où est ma chatte?».</strong> «Где моя кошка?» — самая первая строчка из французского учебника, которую только сумела вспомнить Алиса. Именно она приводит Мышь в панический ужас.</li>
+          <li id="fn-4"><strong>Спутники в море слёз.</strong> За птицами скрываются реальные участники той самой лодочной прогулки: Утка (Duck) — каноник Робинсон Дакворт, Лори (Lory) — старшая сестра Лорина, Орлёнок (Eaglet) — младшая Эдит, а Додо — сам Доджсон, который, заикаясь, произносил свою фамилию как «До-До-Доджсон».</li>
+        </ol>
+      </section>
+
+      <section class="chapter-cast" aria-labelledby="cast-heading">
+        <h2 class="apparatus-title" id="cast-heading">Упомянутые герои и места</h2>
+        <div class="cast-chips">
+          <a class="cast-chip" href="personazhi.html#alisa">Алиса</a>
+          <a class="cast-chip" href="personazhi.html#belyj-krolik">Белый Кролик</a>
+          <a class="cast-chip" href="personazhi.html#mysh">Мышь</a>
+          <a class="cast-chip" href="personazhi.html#dodo">Додо</a>
+          <a class="cast-chip" href="personazhi.html#pticy-morya">Утка, Лори и Орлёнок</a>
+          <a class="cast-chip" href="personazhi.html#dina">Кошка Дина</a>
+        </div>
+      </section>
+
+      <div class="read-toggle-row">
+        <button type="button" class="read-toggle-btn" id="read-toggle-btn" aria-pressed="false">Отметить страницу прочитанной</button>
+      </div>
+
+      <nav class="pager" aria-label="Переход между главами">
+        <a class="pager-link pager-link--prev" href="glava-01.html">
+          <span class="pager-dir">← Глава I</span>
+          <span class="pager-name">Вниз по кроличьей норе</span>
+        </a>
+        <a class="pager-link pager-link--next" href="glava-03.html">
+          <span class="pager-dir">Глава III →</span>
+          <span class="pager-name">Бег по кругу и длинная история</span>
+        </a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>«Алиса в Стране чудес»</strong> (<em>Alice’s Adventures in Wonderland</em>) — Льюис Кэрролл, 1865. Полное двенадцатиглавое издание с послесловием, примечаниями к игре слов и словарём героев.</p>
+      <p>Английский оригинал 1865 года находится в общественном достоянии; для настоящего издания подготовлено самостоятельное литературное переложение на русском языке. Выбранная тема, настройки шрифта, прогресс и закладки хранятся только в вашем браузере.</p>
+      <nav class="footer-nav" aria-label="Нижняя навигация">
+        <a href="index.html">Оглавление</a>
+        <a href="glava-01.html">Начать чтение</a>
+        <a href="posleslovie.html">Послесловие</a>
+        <a href="personazhi.html">Герои и места</a>
+        <a href="o-knige.html">О книге</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="reader-toast" id="reader-toast" role="status" aria-live="polite"></div>
+</body>
+</html>
