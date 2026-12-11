@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>О романе и маршруте — Остаток дня — Кадзуо Исигуро</title>
+  <link rel="stylesheet" href="reader.css">
+  <script>(function(){try{var p=JSON.parse(localStorage.getItem('ostatok_dnya_prefs_v1'));if(p){var r=document.documentElement;if(p.theme)r.setAttribute('data-theme',p.theme);if(p.font)r.setAttribute('data-font',p.font);if(p.spacing)r.setAttribute('data-spacing',p.spacing);if(p.size)r.style.setProperty('--reader-size',p.size+'px');}}catch(e){}})();</script>
+</head>
+<body data-page="o-knige">
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-title">Остаток дня</span>
+        <span class="brand-author">Кадзуо Исигуро</span>
+      </a>
+      <nav class="topbar-nav" aria-label="Разделы издания">
+        <a href="index.html">Оглавление</a>
+        <a href="personazhi.html">Герои</a>
+        <a href="o-knige.html" aria-current="page">Маршрут</a>
+      </nav>
+      <div class="topbar-tools">
+        <button type="button" class="tool-btn" id="btn-settings" aria-expanded="false" aria-controls="settings-popover" aria-label="Настройки текста">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 20L10.5 4h3L20 20"/><path d="M6.8 14h10.4"/></svg>
+          <span class="tool-label-hide">Вид</span>
+        </button>
+        <button type="button" class="tool-btn" id="btn-bookmark" aria-label="Закладки">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4V4z"/></svg>
+        </button>
+        <button type="button" class="tool-btn" id="btn-toc" aria-expanded="false" aria-controls="reader-drawer" aria-label="Содержание">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h11"/></svg>
+          <span class="tool-label-hide">Главы</span>
+        </button>
+      </div>
+    </div>
+    <div class="progress-rail" aria-hidden="true"><div class="progress-fill" id="progress-fill"></div></div>
+  </header>
+
+  <main id="main" class="reading-wrap">
+    <nav class="breadcrumbs" aria-label="Навигация">
+      <a href="index.html">Остаток дня</a>
+      <span aria-hidden="true">/</span>
+      <span>О романе и маршруте</span>
+    </nav>
+
+    <header class="chapter-head">
+      <p class="chapter-eyebrow">Путевой лист и хроника</p>
+      <h1 class="chapter-title">О романе, маршруте и времени</h1>
+      <p class="chapter-subtitle">Шесть дней дороги из Оксфордшира к западному побережью и двойная хронология воспоминаний (1922–1956).</p>
+    </header>
+
+    <div class="prose">
+      <p>«Остаток дня» (<em>The Remains of the Day</em>, 1989) выстроен как путевой дневник. На первый взгляд Стивенс движется в пространстве — от спокойного Оксфордшира через Уилтшир, Дорсет, Сомерсет и Девон к дождливому Корнуоллу и обратно на берег в Уэймут. Но чем дальше «Форд» уходит от Дарлингтон-холла, тем глубже рассказчик опускается во времени: к ключевым эпизодам межвоенного двадцатилетия. Выберите любую точку на схеме ниже, чтобы прочесть заметку об остановке и перейти к главе.</p>
+    </div>
+
+    <section class="route-card" aria-label="Схема шестидневного маршрута">
+      <svg class="route-svg" viewBox="0 0 640 310" role="img" aria-label="Схематическая карта южной и юго-западной Англии с семью остановками маршрута Стивенса">
+        <path class="route-land" d="M22,262 L78,225 L126,188 L175,146 L236,126 L296,102 L348,66 L418,22 L620,22 L620,176 L562,190 L504,198 L452,216 L396,216 L342,208 L286,218 L228,246 L168,258 L108,278 L48,288 Z"/>
+        <text class="route-county" x="490" y="64">Оксфордшир</text>
+        <text class="route-county" x="424" y="132">Уилтшир</text>
+        <text class="route-county" x="285" y="142">Сомерсет</text>
+        <text class="route-county" x="352" y="182">Дорсет</text>
+        <text class="route-county" x="210" y="192">Девон</text>
+        <text class="route-county" x="108" y="236">Корнуолл</text>
+        <text class="route-sea-label" x="330" y="268">Пролив Ла-Манш</text>
+
+        <path class="route-path" d="M542,84 C505,112 480,136 456,154 C432,172 414,178 394,186 C362,188 334,172 308,162 C272,178 242,198 214,214 C180,228 152,240 124,250 C198,252 294,234 382,214"/>
+
+        <g class="route-node is-active" data-stop="darlington" tabindex="0" role="button" aria-pressed="true" aria-label="Дарлингтон-холл">
+          <circle class="dot-outer" cx="542" cy="84" r="9"/>
+          <circle class="dot-inner" cx="542" cy="84" r="3.6"/>
+          <text x="542" y="66" text-anchor="middle">Дарлингтон-холл</text>
+        </g>
+
+        <g class="route-node" data-stop="salisbury" tabindex="0" role="button" aria-pressed="false" aria-label="Солсбери">
+          <circle class="dot-outer" cx="456" cy="154" r="8"/>
+          <circle class="dot-inner" cx="456" cy="154" r="3.2"/>
+          <text x="472" y="158">Солсбери</text>
+        </g>
+
+        <g class="route-node" data-stop="mortimer" tabindex="0" role="button" aria-pressed="false" aria-label="Мортимерс-Понд">
+          <circle class="dot-outer" cx="394" cy="186" r="8"/>
+          <circle class="dot-inner" cx="394" cy="186" r="3.2"/>
+          <text x="410" y="191">Мортимерс-Понд</text>
+        </g>
+
+        <g class="route-node" data-stop="taunton" tabindex="0" role="button" aria-pressed="false" aria-label="Тонтон">
+          <circle class="dot-outer" cx="308" cy="162" r="8"/>
+          <circle class="dot-inner" cx="308" cy="162" r="3.2"/>
+          <text x="308" y="146" text-anchor="middle">Тонтон</text>
+        </g>
+
+        <g class="route-node" data-stop="moscombe" tabindex="0" role="button" aria-pressed="false" aria-label="Москомб">
+          <circle class="dot-outer" cx="214" cy="214" r="8"/>
+          <circle class="dot-inner" cx="214" cy="214" r="3.2"/>
+          <text x="200" y="206" text-anchor="end">Москомб</text>
+        </g>
+
+        <g class="route-node" data-stop="compton" tabindex="0" role="button" aria-pressed="false" aria-label="Литл-Комптон">
+          <circle class="dot-outer" cx="124" cy="250" r="8"/>
+          <circle class="dot-inner" cx="124" cy="250" r="3.2"/>
+          <text x="124" y="274" text-anchor="middle">Литл-Комптон</text>
+        </g>
+
+        <g class="route-node" data-stop="weymouth" tabindex="0" role="button" aria-pressed="false" aria-label="Уэймут">
+          <circle class="dot-outer" cx="382" cy="214" r="8.5"/>
+          <circle class="dot-inner" cx="382" cy="214" r="3.4"/>
+          <text x="382" y="236" text-anchor="middle">Уэймут</text>
+        </g>
+      </svg>
+
+      <div class="route-detail" aria-live="polite">
+        <div class="route-detail-copy">
+          <p class="route-detail-day" id="route-day">Пролог · июль 1956 · Оксфордшир</p>
+          <h2 class="route-detail-title" id="route-title">Дарлингтон-холл</h2>
+          <p class="route-detail-desc" id="route-desc">Отправная точка пути. Полупустое старинное поместье, перешедшее к американцу мистеру Фаррадею. Здесь Стивенс получает письмо от мисс Кентон и решается взять «Форд» на шесть дней.</p>
+        </div>
+        <a class="link-quiet" id="route-link" href="prolog.html">Открыть пролог →</a>
+      </div>
+    </section>
+
+    <section aria-labelledby="chrono-title">
+      <h2 class="toc-heading" id="chrono-title">Двойная хронология</h2>
+      <ul class="timeline">
+        <li>
+          <span class="timeline-year">1900-е</span>
+          <span class="timeline-text">Гибель старшего брата Стивенса, Леонарда, в англо-бурской войне. Позже отец Стивенса безупречно прислуживает виновному в этой трагедии генералу.</span>
+        </li>
+        <li>
+          <span class="timeline-year">1920-е</span>
+          <span class="timeline-text">После Первой мировой войны друг лорда Дарлингтона, немецкий офицер Бремман, разоряется и кончает с собой. Дарлингтон решает добиваться пересмотра Версальского мира.</span>
+        </li>
+        <li>
+          <span class="timeline-year">1922</span>
+          <span class="timeline-text">На службу в Дарлингтон-холл одновременно поступают молодая экономка мисс Кентон и престарелый отец Стивенса. Эпизод с падением у садовой беседки.</span>
+        </li>
+        <li>
+          <span class="timeline-year">Март 1923</span>
+          <span class="timeline-text">Неофициальная международная конференция в Дарлингтон-холле. В ночь решающего ужина отец Стивенса умирает на чердаке; сын не покидает гостей.</span>
+        </li>
+        <li>
+          <span class="timeline-year">1930-е</span>
+          <span class="timeline-text">Сближение лорда Дарлингтона с кружком Освальда Мосли и немецкой дипломатией. Увольнение двух еврейских горничных — Рут и Сары.</span>
+        </li>
+        <li>
+          <span class="timeline-year">1936</span>
+          <span class="timeline-text">Тайная встреча британского премьер-министра и посла Риббентропа. В тот же вечер мисс Кентон объявляет о помолвке с мистером Бенном и вскоре покидает усадьбу.</span>
+        </li>
+        <li>
+          <span class="timeline-year">1939–1953</span>
+          <span class="timeline-text">Вторая мировая война, гибель Реджинальда Кардинала в Бельгии, проигранный Дарлингтоном судебный иск о клевете, его уход из жизни и продажа поместья мистеру Фаррадею.</span>
+        </li>
+        <li>
+          <span class="timeline-year">Июль 1956</span>
+          <span class="timeline-text">Шесть дней путешествия Стивенса на «Форде» в Корнуолл и Уэймут. На этом же историческом фоне в мире разворачивается Суэцкий кризис.</span>
+        </li>
+        <li>
+          <span class="timeline-year">1989 / 1993</span>
+          <span class="timeline-text">Выход романа и Букеровская премия (1989). Экранизация Джеймса Айвори с Энтони Хопкинсом и Эммой Томпсон (1993).</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="notes-block" aria-label="Об этом издании">
+      <h2 class="notes-title">Об этом издании</h2>
+      <p class="edition-note" style="margin-top:0">Данное многостраничное издание-путеводитель представляет собой авторский редакционный пересказ романа Кадзуо Исигуро «Остаток дня» по оригинальному делению на пролог и дневниковые записи, дополненный разбором ключевых сцен, примечаниями, словарём героев и схемой маршрута. Оно не содержит полного текста романа и не воспроизводит опубликованный русский перевод, охраняемые авторским правом.</p>
+      <p class="edition-note">Все читательские удобства — выбор темы бумаги (Бумага, Сепия, Ночь), размер и начертание шрифта, межстрочный интервал, отметки о прочитанных главах и закладки с точным местом на странице — сохраняются локально в вашем браузере и не передаются на внешние серверы.</p>
+    </section>
+
+    <nav class="pager" aria-label="Переход между страницами">
+      <a class="pager-link" href="personazhi.html">
+        <span class="pager-dir">← Справочник</span>
+        <span class="pager-name">Герои, места и реалии</span>
+      </a>
+      <a class="pager-link pager-next" href="prolog.html">
+        <span class="pager-dir">К книге →</span>
+        <span class="pager-name">Начать с пролога</span>
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>«Остаток дня» — Кадзуо Исигуро, 1989. Редакционное изложение по главам, ключевые сцены и примечания к роману.</p>
+    <p>Навигация: <a href="index.html">оглавление</a>, <a href="prolog.html">начало чтения</a>, <a href="personazhi.html">герои и места</a>.</p>
+  </footer>
+
+  <script src="reader.js"></script>
+</body>
+</html>

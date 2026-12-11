@@ -1,0 +1,1503 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Остаток дня — Кадзуо Исигуро — книга для чтения</title>
+  <meta name="description" content="Многостраничное издание-путеводитель по роману Кадзуо Исигуро «Остаток дня»: пролог, семь записей шестидневного путешествия, послесловие, словарь героев и мест, схема маршрута и настройки чтения.">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap');
+
+    :root {
+      --bg: #f7f3eb;
+      --bg-elevated: #fcf9f3;
+      --bg-wash: #efe9dd;
+      --bg-topbar: rgba(247, 243, 235, 0.9);
+      --ink: #201c17;
+      --ink-soft: #433c34;
+      --ink-muted: #6c6357;
+      --rule: #ded6c7;
+      --rule-strong: #c8bda9;
+      --accent: #2c463d;
+      --accent-warm: #8c6533;
+      --accent-tint: rgba(44, 70, 61, 0.07);
+      --plate-filter: sepia(0.18) contrast(0.95) brightness(0.96) saturate(0.8);
+      --shadow-soft: 0 12px 32px rgba(32, 28, 23, 0.09);
+
+      --font-display: 'Cormorant Garamond', 'Georgia', 'Times New Roman', serif;
+      --font-body: 'Lora', 'Georgia', 'PT Serif', serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+      --reader-font: var(--font-body);
+      --reader-size: 18.5px;
+      --reader-leading: 1.82;
+      --measure: 41.5rem;
+      --container: 60rem;
+      --topbar-h: 54px;
+    }
+
+    html[data-theme="sepia"] {
+      --bg: #efe5d2;
+      --bg-elevated: #f5ecd9;
+      --bg-wash: #e5d8bf;
+      --bg-topbar: rgba(239, 229, 210, 0.92);
+      --ink: #2b2117;
+      --ink-soft: #4a3b2c;
+      --ink-muted: #725e4a;
+      --rule: #d6c6aa;
+      --rule-strong: #bca886;
+      --accent: #684122;
+      --accent-warm: #875526;
+      --accent-tint: rgba(104, 65, 34, 0.08);
+      --plate-filter: sepia(0.36) contrast(0.94) brightness(0.93) saturate(0.72);
+      --shadow-soft: 0 12px 32px rgba(43, 33, 23, 0.12);
+    }
+
+    html[data-theme="night"] {
+      --bg: #161513;
+      --bg-elevated: #1e1c19;
+      --bg-wash: #25221e;
+      --bg-topbar: rgba(22, 21, 19, 0.9);
+      --ink: #ded7ca;
+      --ink-soft: #c5bdb0;
+      --ink-muted: #92897c;
+      --rule: #2d2924;
+      --rule-strong: #433d35;
+      --accent: #c59f67;
+      --accent-warm: #d4b079;
+      --accent-tint: rgba(197, 159, 103, 0.1);
+      --plate-filter: sepia(0.22) contrast(0.96) brightness(0.76) saturate(0.7);
+      --shadow-soft: 0 16px 40px rgba(0, 0, 0, 0.45);
+    }
+
+    html[data-font="sans"] { --reader-font: var(--font-sans); }
+    html[data-spacing="airy"] { --reader-leading: 2.02; }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; background: var(--bg); }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.65;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+    button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+    img, svg { display: block; max-width: 100%; }
+
+    .skip-link {
+      position: fixed; top: -100px; left: 1rem; z-index: 200;
+      background: var(--ink); color: var(--bg);
+      font-family: var(--font-sans); font-size: 0.82rem;
+      padding: 0.55rem 0.9rem; border-radius: 3px; transition: top 0.15s ease;
+    }
+    .skip-link:focus { top: 0.75rem; }
+
+    .topbar {
+      position: sticky; top: 0; z-index: 60; height: var(--topbar-h);
+      background: var(--bg-topbar); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--rule);
+      transition: background-color 0.25s ease, border-color 0.25s ease;
+    }
+    .topbar-inner {
+      max-width: var(--container); height: 100%; margin: 0 auto;
+      padding: 0 clamp(1rem, 3vw, 2rem);
+      display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+    }
+    .brand { display: inline-flex; align-items: baseline; gap: 0.55rem; min-width: 0; white-space: nowrap; }
+    .brand-title { font-family: var(--font-display); font-size: 1.32rem; font-weight: 600; letter-spacing: 0.01em; color: var(--ink); }
+    .brand-author { font-family: var(--font-sans); font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--ink-muted); }
+
+    .topbar-nav { display: flex; align-items: center; gap: 1.45rem; font-family: var(--font-sans); font-size: 0.79rem; color: var(--ink-muted); }
+    .topbar-nav a { padding: 0.25rem 0; border-bottom: 1px solid transparent; transition: color 0.18s ease, border-color 0.18s ease; }
+    .topbar-nav a:hover, .topbar-nav a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--accent-warm); }
+
+    .topbar-tools { display: flex; align-items: center; gap: 0.25rem; }
+    .tool-btn {
+      display: inline-flex; align-items: center; gap: 0.36rem;
+      height: 34px; padding: 0 0.62rem; border-radius: 3px;
+      font-family: var(--font-sans); font-size: 0.78rem; color: var(--ink-muted);
+      transition: background-color 0.16s ease, color 0.16s ease;
+    }
+    .tool-btn:hover, .tool-btn[aria-expanded="true"] { background: var(--bg-wash); color: var(--ink); }
+    .tool-btn.is-active { color: var(--accent-warm); }
+    .tool-btn svg { width: 15px; height: 15px; flex-shrink: 0; }
+
+    .progress-rail { position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: transparent; pointer-events: none; }
+    .progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--accent), var(--accent-warm)); transition: width 0.08s linear; }
+
+    .settings-popover {
+      position: fixed; top: calc(var(--topbar-h) + 8px);
+      right: max(1rem, calc((100vw - var(--container)) / 2 + 1rem));
+      z-index: 80; width: min(296px, calc(100vw - 2rem));
+      padding: 1.05rem 1.1rem 1.15rem;
+      background: var(--bg-elevated); border: 1px solid var(--rule-strong);
+      border-radius: 4px; box-shadow: var(--shadow-soft); font-family: var(--font-sans);
+    }
+    .settings-popover[hidden] { display: none; }
+    .setting-group + .setting-group { margin-top: 0.95rem; padding-top: 0.9rem; border-top: 1px solid var(--rule); }
+    .setting-label { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem; font-size: 0.69rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--ink-muted); }
+    .theme-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.45rem; }
+    .theme-chip { display: flex; flex-direction: column; align-items: center; gap: 0.34rem; padding: 0.5rem 0.35rem; border: 1px solid var(--rule); border-radius: 3px; font-size: 0.74rem; color: var(--ink-soft); transition: border-color 0.16s ease; }
+    .theme-chip:hover { border-color: var(--rule-strong); }
+    .theme-chip[aria-pressed="true"] { border-color: var(--accent); color: var(--ink); font-weight: 500; }
+    .theme-swatch { width: 24px; height: 15px; border-radius: 2px; border: 1px solid rgba(0, 0, 0, 0.16); }
+    .swatch-paper { background: #f7f3eb; }
+    .swatch-sepia { background: #efe5d2; }
+    .swatch-night { background: #191816; border-color: rgba(255, 255, 255, 0.22); }
+    .stepper-row { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 0.5rem; }
+    .seg-btn { padding: 0.44rem 0.65rem; border: 1px solid var(--rule); border-radius: 3px; font-size: 0.8rem; color: var(--ink-soft); text-align: center; transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease; }
+    .seg-btn:hover { background: var(--bg-wash); color: var(--ink); }
+    .seg-btn[aria-pressed="true"] { background: var(--accent-tint); border-color: var(--accent); color: var(--ink); font-weight: 500; }
+    .seg-two { display: grid; grid-template-columns: 1fr 1fr; gap: 0.45rem; }
+    .size-readout { min-width: 3.1rem; text-align: center; font-size: 0.8rem; color: var(--ink-muted); font-variant-numeric: tabular-nums; }
+
+    .drawer-backdrop { position: fixed; inset: 0; z-index: 90; background: rgba(18, 15, 11, 0.42); opacity: 0; transition: opacity 0.2s ease; }
+    .drawer-backdrop.is-open { opacity: 1; }
+    .drawer-backdrop[hidden] { display: none; }
+    .drawer {
+      position: fixed; top: 0; right: 0; bottom: 0; z-index: 95;
+      width: min(370px, 92vw); display: flex; flex-direction: column;
+      background: var(--bg-elevated); border-left: 1px solid var(--rule-strong);
+      box-shadow: var(--shadow-soft); transform: translateX(100%);
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .drawer.is-open { transform: translateX(0); }
+    .drawer[hidden] { display: none; }
+    .drawer-head { display: flex; align-items: center; justify-content: space-between; padding: 0.9rem 1.25rem; border-bottom: 1px solid var(--rule); }
+    .drawer-tabs { display: flex; gap: 1.15rem; font-family: var(--font-sans); font-size: 0.8rem; }
+    .drawer-tab { padding: 0.25rem 0; color: var(--ink-muted); border-bottom: 1.5px solid transparent; }
+    .drawer-tab[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--accent-warm); font-weight: 500; }
+    .drawer-close { width: 32px; height: 32px; display: grid; place-items: center; border-radius: 3px; color: var(--ink-muted); }
+    .drawer-close:hover { background: var(--bg-wash); color: var(--ink); }
+    .drawer-body { flex: 1; overflow-y: auto; padding: 0.8rem 1.25rem 2rem; }
+    .drawer-group-title { margin: 1.1rem 0 0.45rem; font-family: var(--font-sans); font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-muted); }
+    .drawer-group-title:first-child { margin-top: 0.25rem; }
+    .drawer-list { list-style: none; margin: 0; padding: 0; }
+    .drawer-list li { border-bottom: 1px solid var(--rule); }
+    .drawer-link { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.75rem; padding: 0.68rem 0.25rem; transition: color 0.15s ease; }
+    .drawer-link:hover { color: var(--accent); }
+    .drawer-link.is-current .drawer-link-title { color: var(--accent); font-weight: 600; }
+    .drawer-link-title { display: block; font-family: var(--font-body); font-size: 0.92rem; line-height: 1.38; }
+    .drawer-link-meta { display: block; margin-top: 0.16rem; font-family: var(--font-sans); font-size: 0.71rem; color: var(--ink-muted); }
+    .read-mark { flex-shrink: 0; margin-top: 0.35rem; width: 7px; height: 7px; border-radius: 50%; background: var(--accent-warm); }
+    .bookmark-item { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.7rem; padding: 0.75rem 0; border-bottom: 1px solid var(--rule); }
+    .bookmark-item-link { flex: 1; min-width: 0; }
+    .bookmark-remove { font-family: var(--font-sans); font-size: 0.72rem; color: var(--ink-muted); padding: 0.2rem 0.4rem; border-radius: 2px; }
+    .bookmark-remove:hover { background: var(--bg-wash); color: var(--ink); }
+    .empty-note { margin: 1.5rem 0; font-size: 0.92rem; line-height: 1.65; color: var(--ink-muted); }
+    .drawer-action { width: 100%; margin-bottom: 0.75rem; padding: 0.58rem 0.85rem; border: 1px solid var(--rule-strong); border-radius: 3px; font-family: var(--font-sans); font-size: 0.79rem; color: var(--ink); text-align: center; transition: background-color 0.15s ease, border-color 0.15s ease; }
+    .drawer-action:hover { background: var(--bg-wash); border-color: var(--accent); }
+
+    .sheet { max-width: var(--container); margin: 0 auto; padding: clamp(2.4rem, 5.5vw, 4.4rem) clamp(1.1rem, 3.2vw, 2rem) 4rem; }
+    .hero { display: grid; grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr); gap: clamp(2rem, 5vw, 3.8rem); align-items: center; padding-bottom: clamp(2.2rem, 5vw, 3.4rem); border-bottom: 1px solid var(--rule); }
+    .hero-kicker { margin: 0 0 0.75rem; font-family: var(--font-sans); font-size: 0.74rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-warm); }
+    .hero-title { margin: 0 0 1.05rem; font-family: var(--font-display); font-size: clamp(2.85rem, 6vw, 4.35rem); font-weight: 500; line-height: 1.02; letter-spacing: -0.01em; color: var(--ink); }
+    .hero-lead { margin: 0 0 1.4rem; max-width: 34rem; font-size: 1.02rem; line-height: 1.72; color: var(--ink-soft); }
+    .hero-epigraph { margin: 0 0 1.75rem; padding: 0.15rem 0 0.15rem 1.05rem; border-left: 2px solid var(--accent-warm); font-style: italic; font-size: 0.96rem; line-height: 1.64; color: var(--ink-muted); }
+    .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.85rem 1.45rem; font-family: var(--font-sans); }
+    .btn-primary { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.68rem 1.25rem; background: var(--accent); color: #f9f6f0; border-radius: 3px; font-size: 0.84rem; font-weight: 500; letter-spacing: 0.01em; transition: opacity 0.18s ease, transform 0.18s ease; }
+    html[data-theme="night"] .btn-primary { color: #161513; }
+    .btn-primary:hover { opacity: 0.9; transform: translateY(-1px); }
+    .link-quiet { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.84rem; color: var(--ink-soft); border-bottom: 1px solid var(--rule-strong); padding-bottom: 0.18rem; transition: color 0.16s ease, border-color 0.16s ease; }
+    .link-quiet:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+    .frontispiece { margin: 0; }
+    .plate-frame { padding: 0.65rem; background: var(--bg-elevated); border: 1px solid var(--rule-strong); }
+    .plate-inner { position: relative; overflow: hidden; border: 1px solid var(--rule); aspect-ratio: 4 / 3; background: var(--bg-wash); }
+    .plate-inner img { width: 100%; height: 100%; object-fit: cover; filter: var(--plate-filter); transition: filter 0.3s ease; }
+    .plate-caption { margin-top: 0.62rem; font-style: italic; font-size: 0.81rem; color: var(--ink-muted); text-align: center; }
+
+    .resume-strip { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 1.2rem; margin-top: 1.8rem; padding: 0.88rem 1.15rem; background: var(--bg-elevated); border: 1px solid var(--rule); border-left: 3px solid var(--accent-warm); font-family: var(--font-sans); font-size: 0.83rem; }
+    .resume-strip[hidden] { display: none; }
+    .resume-strip strong { font-family: var(--font-body); font-size: 0.95rem; font-weight: 500; color: var(--ink); display: block; }
+    .resume-strip-meta { color: var(--ink-muted); font-size: 0.75rem; }
+
+    .toc-section { padding-top: clamp(2.1rem, 4.5vw, 3.1rem); }
+    .toc-header-row { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
+    .toc-heading { margin: 0; font-family: var(--font-display); font-size: clamp(1.7rem, 3vw, 2.15rem); font-weight: 500; }
+    .toc-counter { font-family: var(--font-sans); font-size: 0.77rem; color: var(--ink-muted); font-variant-numeric: tabular-nums; }
+    .toc-group + .toc-group { margin-top: 2.35rem; }
+    .toc-group-label { margin: 0 0 0.55rem; font-family: var(--font-sans); font-size: 0.71rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent-warm); }
+    .toc-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule-strong); }
+    .toc-item { border-bottom: 1px solid var(--rule); }
+    .toc-link { display: grid; grid-template-columns: 2.5rem minmax(0, 1fr) auto; gap: 0.35rem 1.25rem; align-items: baseline; padding: 1.15rem 0.65rem; margin: 0 -0.65rem; border-radius: 2px; transition: background-color 0.18s ease; }
+    .toc-link:hover { background: var(--bg-wash); }
+    .toc-num { font-family: var(--font-display); font-size: 1.22rem; font-style: italic; color: var(--ink-muted); font-variant-numeric: lining-nums; }
+    .toc-title { display: block; font-family: var(--font-display); font-size: 1.44rem; font-weight: 600; line-height: 1.24; color: var(--ink); transition: color 0.16s ease; }
+    .toc-link:hover .toc-title { color: var(--accent); }
+    .toc-desc { display: block; margin-top: 0.36rem; max-width: 44rem; font-size: 0.93rem; line-height: 1.62; color: var(--ink-muted); }
+    .toc-side { display: flex; flex-direction: column; align-items: flex-end; gap: 0.25rem; padding-top: 0.2rem; font-family: var(--font-sans); font-size: 0.72rem; color: var(--ink-muted); white-space: nowrap; }
+    .toc-read-tag { color: var(--accent-warm); font-weight: 500; }
+
+    .companions-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.15rem; margin-top: 2.75rem; padding-top: 2.2rem; border-top: 1px solid var(--rule); }
+    .companion-link { display: block; padding: 1.25rem 1.35rem; background: var(--bg-elevated); border: 1px solid var(--rule); transition: border-color 0.18s ease, background-color 0.18s ease; }
+    .companion-link:hover { border-color: var(--accent-warm); background: var(--bg-wash); }
+    .companion-kicker { display: block; font-family: var(--font-sans); font-size: 0.69rem; letter-spacing: 0.11em; text-transform: uppercase; color: var(--accent-warm); margin-bottom: 0.4rem; }
+    .companion-title { display: block; font-family: var(--font-display); font-size: 1.48rem; font-weight: 600; color: var(--ink); margin-bottom: 0.35rem; }
+    .companion-desc { display: block; font-size: 0.9rem; line-height: 1.58; color: var(--ink-muted); }
+    .edition-note { margin: 2rem 0 0; font-size: 0.87rem; line-height: 1.66; color: var(--ink-muted); max-width: 48rem; }
+
+    /* Внутренние страницы чтения */
+    .reading-wrap { max-width: var(--measure); margin: 0 auto; padding: clamp(2.2rem, 5.5vw, 4.2rem) clamp(1.1rem, 3.6vw, 1.8rem) 4.2rem; }
+    .breadcrumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; margin-bottom: 1.8rem; font-family: var(--font-sans); font-size: 0.76rem; color: var(--ink-muted); }
+    .breadcrumbs a:hover { color: var(--ink); }
+    .chapter-head { margin-bottom: 2.1rem; padding-bottom: 1.65rem; border-bottom: 1px solid var(--rule); }
+    .chapter-eyebrow { margin: 0 0 0.6rem; font-family: var(--font-sans); font-size: 0.72rem; letter-spacing: 0.13em; text-transform: uppercase; color: var(--accent-warm); }
+    .chapter-title { margin: 0 0 0.7rem; font-family: var(--font-display); font-size: clamp(2.15rem, 5vw, 3.15rem); font-weight: 500; line-height: 1.1; color: var(--ink); }
+    .chapter-subtitle { margin: 0 0 1.2rem; font-style: italic; font-size: 1.04rem; line-height: 1.6; color: var(--ink-muted); }
+    .chapter-meta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.65rem 1rem; font-family: var(--font-sans); font-size: 0.76rem; color: var(--ink-muted); }
+    .inline-bookmark { display: inline-flex; align-items: center; gap: 0.38rem; padding: 0.28rem 0.62rem; border: 1px solid var(--rule); border-radius: 3px; font-size: 0.74rem; color: var(--ink-soft); transition: border-color 0.16s ease, background-color 0.16s ease, color 0.16s ease; }
+    .inline-bookmark:hover { background: var(--bg-wash); border-color: var(--rule-strong); }
+    .inline-bookmark.is-active { border-color: var(--accent-warm); color: var(--accent-warm); background: var(--accent-tint); }
+    .chapter-plate { margin: 0 0 2.3rem; }
+    .chapter-plate .plate-inner { aspect-ratio: 16 / 9; }
+
+    .prose { font-family: var(--reader-font); font-size: var(--reader-size); line-height: var(--reader-leading); color: var(--ink); hyphens: auto; -webkit-hyphens: auto; }
+    .prose p { margin: 0 0 1.32em; text-wrap: pretty; }
+    .prose p.lead-drop::first-letter { float: left; font-family: var(--font-display); font-size: 3.7em; line-height: 0.79; font-weight: 500; padding: 0.08em 0.16em 0 0; color: var(--accent); }
+    .prose h2 { margin: 2.35em 0 0.85em; font-family: var(--font-display); font-size: 1.56em; font-weight: 600; line-height: 1.24; color: var(--ink); hyphens: none; }
+    .prose a:not(.fn-ref) { color: var(--accent); border-bottom: 1px solid var(--rule-strong); }
+    .prose a:not(.fn-ref):hover { border-bottom-color: var(--accent); }
+    .ornament { margin: 2.2rem 0; display: flex; align-items: center; justify-content: center; gap: 0.85rem; color: var(--accent-warm); opacity: 0.78; }
+    .ornament::before, .ornament::after { content: ''; width: 3.4rem; height: 1px; background: var(--rule-strong); }
+
+    .key-scene { margin: 2.2rem 0; padding: 1.35rem 1.5rem; background: var(--bg-elevated); border-left: 3px solid var(--accent-warm); border-top: 1px solid var(--rule); border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+    .key-scene-label { display: block; margin-bottom: 0.55rem; font-family: var(--font-sans); font-size: 0.69rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent-warm); }
+    .key-scene p { margin: 0 0 0.9em; font-size: 0.95em; line-height: 1.75; color: var(--ink-soft); }
+    .key-scene p:last-child { margin-bottom: 0; }
+
+    .fn-ref { display: inline-block; vertical-align: super; font-family: var(--font-sans); font-size: 0.64em; line-height: 1; font-weight: 500; color: var(--accent-warm); padding: 0 0.16em; margin-left: 0.04em; border-radius: 2px; }
+    .fn-ref:hover { background: var(--accent-tint); color: var(--accent); }
+    .fn-popover { position: fixed; z-index: 85; left: 50%; bottom: 1.25rem; transform: translateX(-50%); width: min(36rem, calc(100vw - 2rem)); padding: 1rem 1.2rem; background: var(--bg-elevated); border: 1px solid var(--rule-strong); border-left: 3px solid var(--accent); border-radius: 3px; box-shadow: var(--shadow-soft); font-family: var(--font-body); font-size: 0.92rem; line-height: 1.58; color: var(--ink); }
+    .fn-popover[hidden] { display: none; }
+    .fn-popover-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.35rem; font-family: var(--font-sans); font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--accent-warm); }
+    .fn-popover-text { margin: 0; }
+    .fn-popover-text a { color: var(--accent); border-bottom: 1px solid var(--rule-strong); }
+
+    .chapter-ledger { margin-top: 2.9rem; padding-top: 1.6rem; border-top: 1px solid var(--rule-strong); display: grid; gap: 0.95rem; font-size: 0.9rem; }
+    .ledger-row { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 0.4rem 1.1rem; align-items: baseline; }
+    .ledger-key { font-family: var(--font-sans); font-size: 0.71rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--ink-muted); }
+    .ledger-val { color: var(--ink-soft); line-height: 1.58; }
+    .ledger-val a { border-bottom: 1px solid var(--rule-strong); }
+    .ledger-val a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+    .notes-block { margin-top: 2.3rem; padding-top: 1.45rem; border-top: 1px solid var(--rule); }
+    .notes-title { margin: 0 0 0.85rem; font-family: var(--font-sans); font-size: 0.71rem; font-weight: 500; letter-spacing: 0.11em; text-transform: uppercase; color: var(--ink-muted); }
+    .notes-list { margin: 0; padding-left: 1.25rem; font-size: 0.88rem; line-height: 1.62; color: var(--ink-muted); }
+    .notes-list li + li { margin-top: 0.52rem; }
+    .notes-list strong { color: var(--ink-soft); font-weight: 500; }
+    .notes-list a { color: var(--accent); border-bottom: 1px solid var(--rule-strong); }
+
+    .finish-row { margin-top: 2.4rem; display: flex; justify-content: center; }
+    .done-toggle { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.5rem 0.95rem; border: 1px solid var(--rule-strong); border-radius: 3px; font-family: var(--font-sans); font-size: 0.78rem; color: var(--ink-soft); transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease; }
+    .done-toggle:hover { background: var(--bg-wash); }
+    .done-toggle.is-done { border-color: var(--accent); background: var(--accent-tint); color: var(--accent); }
+
+    .pager { margin-top: 2.2rem; padding-top: 1.6rem; border-top: 1px solid var(--rule-strong); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem; }
+    .pager-link { display: block; padding: 0.85rem 1rem; border: 1px solid var(--rule); background: var(--bg-elevated); transition: border-color 0.16s ease, background-color 0.16s ease; }
+    .pager-link:hover { border-color: var(--accent-warm); background: var(--bg-wash); }
+    .pager-next { text-align: right; }
+    .pager-dir { display: block; font-family: var(--font-sans); font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 0.3rem; }
+    .pager-name { display: block; font-family: var(--font-display); font-size: 1.28rem; font-weight: 600; line-height: 1.24; color: var(--ink); }
+    .shortcut-hint { margin-top: 1.15rem; text-align: center; font-family: var(--font-sans); font-size: 0.71rem; color: var(--ink-muted); }
+
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 2rem; font-family: var(--font-sans); }
+    .filter-btn { padding: 0.44rem 0.9rem; border: 1px solid var(--rule); border-radius: 3px; font-size: 0.79rem; color: var(--ink-muted); }
+    .filter-btn:hover { background: var(--bg-wash); color: var(--ink); }
+    .filter-btn[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-tint); color: var(--ink); font-weight: 500; }
+    .glossary-list { border-top: 1px solid var(--rule-strong); }
+    .glossary-entry { padding: 1.35rem 0; border-bottom: 1px solid var(--rule); scroll-margin-top: 76px; }
+    .glossary-entry[hidden] { display: none; }
+    .glossary-entry-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.35rem 1rem; margin-bottom: 0.45rem; }
+    .glossary-term { margin: 0; font-family: var(--font-display); font-size: 1.62rem; font-weight: 600; color: var(--ink); }
+    .glossary-kind { font-family: var(--font-sans); font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent-warm); }
+    .glossary-sub { margin: 0 0 0.55rem; font-style: italic; font-size: 0.92rem; color: var(--ink-muted); }
+    .glossary-body { margin: 0 0 0.65rem; font-size: 0.97rem; line-height: 1.7; color: var(--ink-soft); }
+    .glossary-refs { font-family: var(--font-sans); font-size: 0.76rem; color: var(--ink-muted); }
+    .glossary-refs a { color: var(--accent); border-bottom: 1px solid var(--rule-strong); margin-right: 0.6rem; }
+
+    .route-card { margin: 1.8rem 0 2.6rem; padding: 1.35rem; background: var(--bg-elevated); border: 1px solid var(--rule-strong); }
+    .route-svg { width: 100%; height: auto; }
+    .route-land { fill: var(--bg-wash); stroke: var(--rule-strong); stroke-width: 1.2; }
+    .route-sea-label { font-family: var(--font-display); font-style: italic; font-size: 14px; fill: var(--ink-muted); letter-spacing: 0.08em; }
+    .route-county { font-family: var(--font-sans); font-size: 9.5px; letter-spacing: 0.12em; text-transform: uppercase; fill: var(--ink-muted); opacity: 0.78; }
+    .route-path { fill: none; stroke: var(--accent-warm); stroke-width: 2; stroke-dasharray: 5 5; }
+    .route-node { cursor: pointer; }
+    .route-node circle.dot-outer { fill: var(--bg-elevated); stroke: var(--accent); stroke-width: 1.8; }
+    .route-node circle.dot-inner { fill: var(--accent); }
+    .route-node.is-active circle.dot-outer { stroke: var(--accent-warm); stroke-width: 2.6; }
+    .route-node.is-active circle.dot-inner { fill: var(--accent-warm); }
+    .route-node text { font-family: var(--font-body); font-size: 12.5px; fill: var(--ink); }
+    .route-detail { margin-top: 1.1rem; padding-top: 1rem; border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.65rem 1.5rem; }
+    .route-detail-copy { max-width: 34rem; }
+    .route-detail-day { margin: 0 0 0.25rem; font-family: var(--font-sans); font-size: 0.7rem; letter-spacing: 0.11em; text-transform: uppercase; color: var(--accent-warm); }
+    .route-detail-title { margin: 0 0 0.35rem; font-family: var(--font-display); font-size: 1.48rem; font-weight: 600; }
+    .route-detail-desc { margin: 0; font-size: 0.92rem; line-height: 1.6; color: var(--ink-soft); }
+
+    .timeline { list-style: none; margin: 1.4rem 0 2.4rem; padding: 0; border-top: 1px solid var(--rule-strong); }
+    .timeline li { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 0.35rem 1.25rem; padding: 0.95rem 0; border-bottom: 1px solid var(--rule); }
+    .timeline-year { font-family: var(--font-display); font-size: 1.18rem; font-weight: 600; color: var(--accent-warm); }
+    .timeline-text { font-size: 0.95rem; line-height: 1.62; color: var(--ink-soft); }
+
+    .site-footer { max-width: var(--container); margin: 0 auto; padding: 2rem clamp(1.1rem, 3.2vw, 2rem) 3rem; border-top: 1px solid var(--rule); font-size: 0.82rem; line-height: 1.68; color: var(--ink-muted); }
+    .site-footer p { margin: 0 0 0.65rem; max-width: 50rem; }
+    .site-footer p:last-child { margin-bottom: 0; }
+    .site-footer a { color: var(--ink-soft); border-bottom: 1px solid var(--rule-strong); }
+    .site-footer a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+    @keyframes pageFade { from { opacity: 0.4; } to { opacity: 1; } }
+    .view-enter { animation: pageFade 0.22s ease; }
+
+    @media (max-width: 820px) {
+      .brand-author, .topbar-nav, .tool-label-hide { display: none; }
+      .hero { grid-template-columns: 1fr; gap: 1.8rem; }
+      .companions-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .toc-link { grid-template-columns: 1.9rem minmax(0, 1fr); gap: 0.2rem 0.75rem; }
+      .toc-side { grid-column: 2; flex-direction: row; align-items: center; gap: 0.75rem; margin-top: 0.35rem; }
+      .ledger-row, .timeline li { grid-template-columns: 1fr; gap: 0.18rem; }
+      .pager { grid-template-columns: 1fr; }
+      .pager-next { text-align: left; }
+      .shortcut-hint { display: none; }
+    }
+  </style>
+  <script>(function(){try{var p=JSON.parse(localStorage.getItem('ostatok_dnya_prefs_v1'));if(p){var r=document.documentElement;if(p.theme)r.setAttribute('data-theme',p.theme);if(p.font)r.setAttribute('data-font',p.font);if(p.spacing)r.setAttribute('data-spacing',p.spacing);if(p.size)r.style.setProperty('--reader-size',p.size+'px');}}catch(e){}})();</script>
+</head>
+<body data-page="index" data-manual-init="true">
+  <a class="skip-link" href="#app-root">Перейти к содержанию</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-title">Остаток дня</span>
+        <span class="brand-author">Кадзуо Исигуро</span>
+      </a>
+      <nav class="topbar-nav" aria-label="Разделы издания">
+        <a href="index.html" data-top="index" aria-current="page">Оглавление</a>
+        <a href="personazhi.html" data-top="personazhi">Герои</a>
+        <a href="o-knige.html" data-top="o-knige">Маршрут</a>
+      </nav>
+      <div class="topbar-tools">
+        <button type="button" class="tool-btn" id="btn-settings" aria-expanded="false" aria-controls="settings-popover" aria-label="Настройки текста">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 20L10.5 4h3L20 20"/><path d="M6.8 14h10.4"/></svg>
+          <span class="tool-label-hide">Вид</span>
+        </button>
+        <button type="button" class="tool-btn" id="btn-bookmark" aria-label="Закладки">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4V4z"/></svg>
+        </button>
+        <button type="button" class="tool-btn" id="btn-toc" aria-expanded="false" aria-controls="reader-drawer" aria-label="Содержание">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h11"/></svg>
+          <span class="tool-label-hide">Главы</span>
+        </button>
+      </div>
+    </div>
+    <div class="progress-rail" aria-hidden="true"><div class="progress-fill" id="progress-fill"></div></div>
+  </header>
+
+  <div id="app-root">
+    <main class="sheet">
+      <section class="hero" aria-labelledby="book-title">
+        <div>
+          <p class="hero-kicker">Кадзуо Исигуро · 1989</p>
+          <h1 class="hero-title" id="book-title">Остаток дня</h1>
+          <p class="hero-lead">Многостраничное издание-путеводитель по роману о шестидневной поездке старого дворецкого Стивенса в июле 1956 года — от полупустого Дарлингтон-холла до сумеречного пирса в Уэймуте. 9 страниц чтения, всплывающие примечания, словарь героев и мест, схема маршрута, закладки и три темы оформления.</p>
+          <blockquote class="hero-epigraph">
+            <p>В тихом июльском свете дорога уводит на запад, в сторону Корнуолла — туда, где прошлое тридцатых годов всё ещё ждёт своего позднего ответа.</p>
+          </blockquote>
+          <div class="hero-actions">
+            <a class="btn-primary" href="prolog.html">Начать чтение <span aria-hidden="true">→</span></a>
+            <a class="link-quiet" href="o-knige.html">О романе и маршруте</a>
+          </div>
+        </div>
+        <figure class="frontispiece">
+          <div class="plate-frame">
+            <div class="plate-inner">
+              <img src="https://images.pexels.com/photos/41178113/pexels-photo-41178113.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Старинное английское поместье в графстве Дорсет под спокойным облачным небом">
+            </div>
+          </div>
+          <figcaption class="plate-caption">Западная Англия, пасмурный полдень: усадьба, где замерло время прежнего века.</figcaption>
+        </figure>
+      </section>
+
+      <div class="resume-strip" id="resume-strip" hidden>
+        <div>
+          <span class="resume-strip-meta" data-resume-meta>Вы остановились здесь</span>
+          <strong data-resume-title></strong>
+        </div>
+        <a class="link-quiet" href="prolog.html" data-resume-link>Продолжить чтение →</a>
+      </div>
+
+      <section class="toc-section" id="toc" aria-labelledby="toc-heading">
+        <div class="toc-header-row">
+          <h2 class="toc-heading" id="toc-heading">Оглавление</h2>
+          <span class="toc-counter" id="toc-counter">Прочитано 0 из 9</span>
+        </div>
+
+        <div class="toc-group">
+          <h3 class="toc-group-label">Пролог</h3>
+          <ol class="toc-list">
+            <li class="toc-item" data-toc-id="prolog">
+              <a class="toc-link" href="prolog.html">
+                <span class="toc-num">0</span>
+                <span>
+                  <span class="toc-title">Июль 1956. Дарлингтон-холл</span>
+                  <span class="toc-desc">Предложение нового хозяина-американца мистера Фаррадея взять «Форд» на шесть дней, письмо от мисс Кентон из Корнуолла и первые размышления Стивенса об искусстве лёгкой шутки.</span>
+                </span>
+                <span class="toc-side">
+                  <span>5 мин</span>
+                  <span class="toc-read-tag" hidden>прочитано</span>
+                </span>
+              </a>
+            </li>
+          </ol>
+        </div>
+
+        <div class="toc-group">
+          <h3 class="toc-group-label">Шесть дней путешествия — июль 1956</h3>
+          <ol class="toc-list">
+            <li class="toc-item" data-toc-id="salisbury-vecher">
+              <a class="toc-link" href="salisbury-vecher.html">
+                <span class="toc-num">I</span>
+                <span>
+                  <span class="toc-title">День первый — вечер. Солсбери</span>
+                  <span class="toc-desc">Трепет за границей знакомого мира, вид на холмистую Англию с вершины тропы и первые воспоминания о 1922 годе: приход мисс Кентон, цветы в тёмной каморке и спор о китайской фигурке.</span>
+                </span>
+                <span class="toc-side">
+                  <span>1956 / 1922 · 6 мин</span>
+                  <span class="toc-read-tag" hidden>прочитано</span>
+                </span>
+              </a>
+            </li>
+            <li class="toc-item" data-toc-id="salisbury-utro">
+              <a class="toc-link" href="salisbury-utro.html">
+                <span class="toc-num">II</span>
+                <span>
+                  <span class="toc-title">День второй — утро. Солсбери</span>
+                  <span class="toc-desc">Что делает дворецкого «великим»: Общество имени Хейса, легенда о тигре под обеденным столом, падение старого отца на ступенях садовой беседки и сухая беседа в чердачной комнате.</span>
+                </span>
+                <span class="toc-side">
+                  <span>1956 / 1922 · 6 мин</span>
+                  <span class="toc-read-tag" hidden>прочитано</span>
+                </span>
+              </a>
+            </li>
+            <li class="toc-item" data-toc-id="mortimers-pond">
+              <a class="toc-link" href="mortimers-pond.html">
+                <span class="toc-num">III</span>
+                <span>
+                  <span class="toc-title">День второй — после полудня. Мортимерс-Понд</span>
+                  <span class="toc-desc">Полуденная тишина у дорсетского пруда и мартовская конференция 1923 года: сенатор Льюис о «дилетантах», удар на верхнем этаже и ночь, когда Стивенс подаёт портвейн, пока умирает его отец.</span>
+                </span>
+                <span class="toc-side">
+                  <span>1956 / 1923 · 7 мин</span>
+                  <span class="toc-read-tag" hidden>прочитано</span>
+                </span>
+              </a>
+            </li>
+            <li class="toc-item" data-toc-id="taunton">
+              <a class="toc-link" href="taunton.html">
+                <span class="toc-num">IV</span>
+                <span>
+                  <span class="toc-title">День третий — утро. Тонтон, Сомерсет</span>
+                  <span class="toc-desc">Блеск начищенного серебра, визиты лорда Галифакса и фон Риббентропа, горькое увольнение двух еврейских горничных и молчаливый бунт мисс Кентон против слепого послушания.</span>
+                </span>
+                <span class="toc-side">
+                  <span>1956 / 1930-е · 6 мин</span>
+                  <span class="toc-read-tag" hidden>прочитано</span>
+                </span>
+              </a>
+            </li>
+            <li class="toc-item" data-toc-id="moscombe">
+              <a class="toc-link" href="moscombe.html">
+                <span class="toc-num">V</span>
+                <span>
+                  <span class="toc-title">День третий — вечер. Москомб, Девон</span>
+                  <span class="toc-desc">Пустой бак в сумерках, чужой костюм и гостеприимство дома Тейлоров. Спор с Гарри Смитом о праве гражданина на собственное мнение и тихая проницательность доктора Карлайла.</span>
+                </span>
+                <span class="toc-side">
+                  <span>июль 1956 · 6 мин</span>
+                  <span class="toc-read-tag" hidden>прочитано</span>
+                </span>
+              </a>
+            </li>
+            <li class="toc-item" data-toc-id="little-compton">
+              <a class="toc-link" href="little-compton.html">
+                <span class="toc-num">VI</span>
+                <span>
+                  <span class="toc-title">День четвёртый — после полудня. Литл-Комптон</span>
+                  <span class="toc-desc">Драматическая ночь 1936 года за закрытой дверью и встреча спустя двадцать лет в чайной гостинице «Роза». Разговор под дождём на автобусной остановке и позднее признание.</span>
+                </span>
+                <span class="toc-side">
+                  <span>1956 / 1936 · 7 мин</span>
+                  <span class="toc-read-tag" hidden>прочитано</span>
+                </span>
+              </a>
+            </li>
+            <li class="toc-item" data-toc-id="weymouth">
+              <a class="toc-link" href="weymouth.html">
+                <span class="toc-num">VII</span>
+                <span>
+                  <span class="toc-title">День шестой — вечер. Уэймут</span>
+                  <span class="toc-desc">Пропущенный пятый день, скамья на морском пирсе, откровенный разговор со случайным отставным слугой, зажигающиеся вдоль бухты огни и согласие принять остаток дня.</span>
+                </span>
+                <span class="toc-side">
+                  <span>июль 1956 · 6 мин</span>
+                  <span class="toc-read-tag" hidden>прочитано</span>
+                </span>
+              </a>
+            </li>
+          </ol>
+        </div>
+
+        <div class="toc-group">
+          <h3 class="toc-group-label">Послесловие</h3>
+          <ol class="toc-list">
+            <li class="toc-item" data-toc-id="posleslovie">
+              <a class="toc-link" href="posleslovie.html">
+                <span class="toc-num">VIII</span>
+                <span>
+                  <span class="toc-title">Послесловие. Голос памяти и судьба романа</span>
+                  <span class="toc-desc">Четыре недели работы над черновиком, поэтика ненадёжного рассказчика, созвучие с японской эстетикой моно-но аварэ, Букеровская премия, экранизация 1993 года и Нобелевская награда.</span>
+                </span>
+                <span class="toc-side">
+                  <span>1989–2017 · 5 мин</span>
+                  <span class="toc-read-tag" hidden>прочитано</span>
+                </span>
+              </a>
+            </li>
+          </ol>
+        </div>
+
+        <div class="companions-grid" aria-label="Справочные разделы">
+          <a class="companion-link" href="personazhi.html">
+            <span class="companion-kicker">Справочник</span>
+            <span class="companion-title">Герои, места и реалии →</span>
+            <span class="companion-desc">Портреты основных лиц романа, ключевые остановки и исторические понятия с удобным фильтром и ссылками на главы.</span>
+          </a>
+          <a class="companion-link" href="o-knige.html">
+            <span class="companion-kicker">Карта и хроника</span>
+            <span class="companion-title">О романе и маршруте →</span>
+            <span class="companion-desc">Интерактивная схема дороги через западные графства Англии и двойная хронология событий с 1900-х до 1956 года.</span>
+          </a>
+        </div>
+
+        <p class="edition-note">Деление на разделы следует авторской композиции путевого дневника (пролог и семь записей, с немым пропуском пятого дня). Каждая страница содержит связный подробный пересказ главы, выделенную ключевую сцену, всплывающие примечания и указатель действующих лиц.</p>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <p>«Остаток дня» (<em>The Remains of the Day</em>) — Кадзуо Исигуро, 1989. Многостраничное издание-путеводитель: от Дарлингтон-холла до вечерней набережной Уэймута и послесловие о судьбе книги.</p>
+    <p>Страницы этого издания содержат авторский редакционный пересказ, разбор ключевых сцен и примечания, а не полный текст оригинала и не текст русского перевода, охраняемые авторским правом. Тема бумаги, размер шрифта, прочитанные главы и закладки сохраняются в вашем браузере и работают автономно. Навигация: <a href="index.html">оглавление</a>, <a href="prolog.html">начало чтения</a>, <a href="personazhi.html">герои и места</a>, <a href="o-knige.html">о романе и маршруте</a>.</p>
+  </footer>
+
+  <script>
+  (function () {
+    'use strict';
+
+    var STORAGE_PREFS = 'ostatok_dnya_prefs_v1';
+    var STORAGE_READ = 'ostatok_dnya_read_v1';
+    var STORAGE_BOOKMARKS = 'ostatok_dnya_bookmarks_v1';
+    var STORAGE_LAST = 'ostatok_dnya_last_v1';
+
+    var CHAPTERS = [
+      { id: 'prolog', href: 'prolog.html', group: 'Пролог', short: 'Пролог', title: 'Июль 1956. Дарлингтон-холл', meta: 'июль 1956 · 5 мин' },
+      { id: 'salisbury-vecher', href: 'salisbury-vecher.html', group: 'Шесть дней путешествия', short: 'День I · вечер', title: 'Солсбери: дорога и величие', meta: '1956 / 1922 · 6 мин' },
+      { id: 'salisbury-utro', href: 'salisbury-utro.html', group: 'Шесть дней путешествия', short: 'День II · утро', title: 'Солсбери: достоинство и тень отца', meta: '1956 / 1922 · 6 мин' },
+      { id: 'mortimers-pond', href: 'mortimers-pond.html', group: 'Шесть дней путешествия', short: 'День II · полдень', title: 'Мортимерс-Понд: конференция 1923 года', meta: '1956 / 1923 · 7 мин' },
+      { id: 'taunton', href: 'taunton.html', group: 'Шесть дней путешествия', short: 'День III · утро', title: 'Тонтон: серебро и уволенные горничные', meta: '1956 / 1930-е · 6 мин' },
+      { id: 'moscombe', href: 'moscombe.html', group: 'Шесть дней путешествия', short: 'День III · вечер', title: 'Москомб: спор о достоинстве', meta: 'июль 1956 · 6 мин' },
+      { id: 'little-compton', href: 'little-compton.html', group: 'Шесть дней путешествия', short: 'День IV · полдень', title: 'Литл-Комптон: дождь и миссис Бенн', meta: '1956 / 1936 · 7 мин' },
+      { id: 'weymouth', href: 'weymouth.html', group: 'Шесть дней путешествия', short: 'День VI · вечер', title: 'Уэймут: сумерки на пирсе', meta: 'июль 1956 · 6 мин' },
+      { id: 'posleslovie', href: 'posleslovie.html', group: 'Послесловие', short: 'Послесловие', title: 'Голос памяти и судьба романа', meta: '1989–2017 · 5 мин' }
+    ];
+
+    var ROUTE_STOPS = {
+      darlington: { day: 'Пролог · июль 1956 · Оксфордшир', title: 'Дарлингтон-холл', desc: 'Отправная точка пути. Полупустое старинное поместье, перешедшее к американцу мистеру Фаррадею. Здесь Стивенс получает письмо от мисс Кентон и решается взять «Форд» на шесть дней.', href: 'prolog.html', label: 'Открыть пролог →' },
+      salisbury: { day: 'День первый и утро второго · Уилтшир', title: 'Солсбери', desc: 'Первая ночёвка в пути. Взгляд на безмятежный английский пейзаж с высокого холма запускает долгий внутренний спор о том, что такое истинное величие и достоинство дворецкого.', href: 'salisbury-vecher.html', label: 'Читать главу →' },
+      mortimer: { day: 'День второй — после полудня · Дорсет', title: 'Мортимерс-Понд', desc: 'Тихий пруд среди поросших травой берегов. В дневной дремоте Стивенс заново переживает мартовскую конференцию 1923 года и ночь кончины своего отца.', href: 'mortimers-pond.html', label: 'Читать главу →' },
+      taunton: { day: 'День третий — утро · Сомерсет', title: 'Тонтон', desc: 'Сельская гостиница на дороге к западу. Воспоминания о блеске столового серебра неожиданно подводят к самой горькой странице тридцатых — увольнению двух еврейских горничных.', href: 'taunton.html', label: 'Читать главу →' },
+      moscombe: { day: 'День третий — вечер · Девон', title: 'Москомб, близ Тавистока', desc: 'Вынужденный ночлег из-за пустого радиатора. В скромном доме Тейлоров Стивенса принимают за государственного мужа, а Гарри Смит спорит с ним о свободе и достоинстве гражданина.', href: 'moscombe.html', label: 'Читать главу →' },
+      compton: { day: 'День четвёртый — после полудня · Корнуолл', title: 'Литл-Комптон', desc: 'Конечная цель путешествия. Под корнуолльским дождём в чайной гостинице «Роза» Стивенс спустя двадцать лет видит бывшую экономку и слышит то, чего не решался спросить.', href: 'little-compton.html', label: 'Читать главу →' },
+      weymouth: { day: 'День шестой — вечер · побережье Дорсета', title: 'Уэймут', desc: 'Сумеречная скамья на морском пирсе. Разговор со случайным отставным слугой, зажигающиеся вдоль бухты огни и тихое согласие принять остаток собственного дня.', href: 'weymouth.html', label: 'Читать финал →' }
+    };
+
+    var INLINE_PAGES = {
+      'prolog': {
+        docTitle: 'Пролог. Дарлингтон-холл — Остаток дня — Кадзуо Исигуро',
+        crumb: 'Пролог',
+        eyebrow: 'Пролог · июль 1956 · Оксфордшир',
+        title: 'Июль 1956. Дарлингтон-холл',
+        subtitle: 'Неожиданное предложение нового хозяина, письмо из Корнуолла и первые сомнения старого дворецкого.',
+        meta: '~5 мин чтения · двойное время: лето 1956',
+        plate: { src: 'https://images.pexels.com/photos/41178113/pexels-photo-41178113.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200', alt: 'Старинное английское поместье под низким серым небом', cap: 'Обширные залы прежнего века: усадьба, где большая часть комнат уже скрыта под чехлами.' },
+        body: '<p class="lead-drop">Лето 1956 года застаёт Стивенса в тихом, заметно опустевшем Дарлингтон-холле.<a class="fn-ref" href="#fn1">[1]</a> Там, где в двадцатые и тридцатые годы трудились почти три десятка слуг, теперь хватает четырёх: большая часть крыльев заперта, парадная мебель укрыта пылезащитными простынями, а сам уклад английского загородного дома стал напоминать медленно гаснущий театр. Прежнего владельца, лорда Дарлингтона, больше нет на свете; поместье приобрёл богатый американец мистер Фаррадей — человек добродушный, прямой и чуждый утончённых британских недомолвок.</p>' +
+          '<p>Несколько дней назад, собираясь ненадолго уехать в Соединённые Штаты, хозяин сам заводит разговор о том, что дворецкому не мешало бы отдохнуть. Он предлагает одолжить свой «Форд» и даже оплатить бензин, чтобы Стивенс на несколько дней выбрался в западные графства. Для мистера Фаррадея это жест естественной щедрости: ему кажется странным, что человек, проживший десятки лет в роскошном особняке, никогда толком не видел собственной страны.</p>' +
+          '<p>Поначалу Стивенс воспринимает предложение с вежливым внутренним отстранением. Его голос в первых же абзацах задаёт особую, безошибочно узнаваемую интонацию романа: обстоятельную, осторожную, полную вводных оборотов, оговорок и канцелярской точности. Он не спешит признаться в простом человеческом желании уехать; напротив, ему необходимо оправдать поездку соображениями службы.</p>' +
+          '<h2>Письмо из Корнуолла</h2>' +
+          '<p>Служебный повод вскоре находится — и выглядит почти безупречно. В Дарлингтон-холле в последние месяцы накопились мелкие промахи в хозяйстве, которые Стивенс упрямо приписывает исключительно нехватке рук, стараясь не думать о собственном возрасте и усталости. А буквально накануне приходит неожиданное письмо от мисс Кентон — бывшей экономки усадьбы, покинувшей службу двадцать лет назад ради замужества и с тех пор носящей фамилию Бенн.<a class="fn-ref" href="#fn2">[2]</a></p>' +
+          '<p>Тон письма кажется Стивенсу тревожным и ностальгическим. Он перечитывает его снова и снова — каждый раз делая вид, что лишь уточняет факты, — и приходит к удобному выводу: брак бывшей коллеги, по всей видимости, переживает разлад, а сама она тоскует по прежним годам и едва ли не мечтает вернуться к обязанностям экономки в Дарлингтон-холле. Читатель уже здесь улавливает едва заметный зазор между тем, что написано на бумаге, и тем, что Стивенсу отчаянно хочется там прочесть.</p>' +
+          '<div class="key-scene"><span class="key-scene-label">Ключевая сцена · Искусство подтрунивания</span><p>Когда Стивенс, наконец решившись, докладывает хозяину о планах отправиться в сторону Корнуолла, мистер Фаррадей весело подшучивает: мол, неужели на старости лет его чопорный дворецкий едет на свидание с «дамой сердца»? Насмешка совершенно беззлобна, но Стивенс замирает, не зная, как ответить. Он отступает к привычной стене безупречной серьёзности и уверяет хозяина, что речь идёт исключительно о деловом визите.</p><p>Позже, оставшись в одиночестве, он с искренним огорчением разбирает собственную неловкость. Хозяин не впервые пробует втянуть его в лёгкую шутливую перепалку — то, что сам Стивенс называет непривычным словом «подтрунивание». В прежнюю эпоху от дворецкого требовались невозмутимость и невидимость; теперь же приходится буквально разрабатывать домашние упражнения по остроумию, точно репетируя иностранный язык, утративший понятные правила.<a class="fn-ref" href="#fn3">[3]</a></p></div>' +
+          '<h2>Подготовка к дороге</h2>' +
+          '<p>Окончательно утвердив шестидневный маршрут, Стивенс готовится к выезду с обстоятельностью штабного офицера. В библиотеке он изучает старые тома миссис Джейн Саймонс «Чудеса Англии», выпущенные ещё в тридцатые годы: те самые графства, куда ему предстоит ехать, запечатлены там в безмятежном довоенном свете. Не менее тщательно он перебирает гардероб — извлекает добротный дорожный костюм, некогда принадлежавший самому лорду Дарлингтону, и ещё одну пару одежды, оставшуюся от давнего гостя усадьбы.</p>' +
+          '<p>Эта деталь многозначительна без всякого нажима: даже отправляясь в первую самостоятельную поездку за долгие годы, Стивенс буквально облачается в чужие вещи, позаимствованные у ушедших господ. Лишь в одном он позволяет себе маленькую слабость — аккуратно укладывает в саквояж письмо из Корнуолла, по-прежнему настаивая, что едет исключительно ради нового штатного расписания.</p>',
+        ledger: [
+          ['Действующие лица', '<a href="personazhi.html#stevens">Стивенс</a>, <a href="personazhi.html#farraday">мистер Фаррадей</a>, заочно — <a href="personazhi.html#kenton">мисс Кентон (миссис Бенн)</a> и <a href="personazhi.html#darlington">лорд Дарлингтон</a>.'],
+          ['Место действия', '<a href="personazhi.html#hall">Дарлингтон-холл</a>, графство Оксфордшир.'],
+          ['Главные мотивы', 'Самообман рассказчика, закат аристократических поместий, смена эпох (Британия и Америка), неспособность к лёгкому живому разговору.']
+        ],
+        notes: [
+          '<strong>Июль 1956 года</strong> — время действия выбрано Исигуро не случайно: ровно в эти недели разгорался Суэцкий кризис, ставший символом окончательного заката Британской империи и перехода мирового влияния к США. Переход английской усадьбы в руки американца тихо отражает этот исторический сдвиг.',
+          '<strong>Имя «мисс Кентон»</strong> — на протяжении всего рассказа Стивенс продолжает мысленно и в дневнике называть свою бывшую коллегу девичьей фамилией, хотя замужем она уже два десятилетия. Язык выдаёт то, что отказывается признавать разум: в его памяти время остановилось в тридцатых.',
+          '<strong>«Подтрунивание» (англ. bantering)</strong> — важный сквозной образ романа. В начале книги Стивенс воспринимает шутливый тон нового хозяина как досадное служебное требование, но к финалу в Уэймуте именно в нём он увидит хрупкий ключ к человеческому теплу.'
+        ],
+        prev: { href: 'index.html', dir: '← Назад', name: 'Оглавление издания' },
+        next: { href: 'salisbury-vecher.html', dir: 'Далее →', name: 'День I · вечер. Солсбери' }
+      },
+      'salisbury-vecher': {
+        docTitle: 'День I · вечер. Солсбери — Остаток дня — Кадзуо Исигуро',
+        crumb: 'Шесть дней путешествия',
+        eyebrow: 'День первый · вечер · Солсбери, Уилтшир',
+        title: 'Солсбери: дорога и величие',
+        subtitle: 'Выезд за границу привычного мира, взгляд с высокого холма и воспоминания о 1922 годе.',
+        meta: '~6 мин чтения · двойное время: 1956 / 1922',
+        plate: { src: 'https://images.pexels.com/photos/8155205/pexels-photo-8155205.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200', alt: 'Туманные поля и мягкие холмы Западной Англии в спокойном утреннем свете', cap: 'Холмистый горизонт Западной Англии: сдержанность и мера, в которых рассказчик узнаёт собственный идеал.' },
+        body: '<p class="lead-drop">Первый день пути открывается неожиданно острым переживанием. Пока вдоль дороги тянутся знакомые окрестности Дарлингтон-холла, Стивенс держится за руль уверенно и спокойно. Но едва машина минует последнюю привычную развилку, им овладевает странная смесь тревоги и лёгкого восторга — чувство мореплавателя, впервые увидевшего, как за кормой исчезает берег. За тридцать с лишним лет службы усадьба стала не просто местом работы, а всем обозримым пространством жизни.</p>' +
+          '<p>Недалеко от дороги он замечает седого бродягу, который манит его в сторону и советует подняться по крутой тропе на вершину ближайшего холма: если не сделать этого сейчас, пока ноги держат, потом придётся жалеть. В словах случайного старика, произнесённых просто и чуть насмешливо, звучит первый скрытый укор всей жизни Стивенса. Всё же он решается и, стараясь не запылить дорожный костюм, взбирается вверх.</p>' +
+          '<h2>Что делает пейзаж «великим»</h2>' +
+          '<p>Открывшаяся панорама волнистых лугов, каменных изгородей, рощ и бегущих к горизонту дорог поражает Стивенса не буйством и не грозным масштабом, а тихим чувством меры. Размышляя об этом вечером в скромном солсберийском постоялом дворе под балками с потемневшим лаком, он пытается сформулировать, почему именно английский пейзаж — в отличие от эффектных гор Африки или бескрайних американских каньонов — по праву носит имя «Великой» Британии.<a class="fn-ref" href="#fn1">[1]</a></p>' +
+          '<p>Ответ оказывается поразительно близок к его представлению о самом себе: истинное величие не кричит, не выставляет себя напоказ и не нуждается в театральной драме. Оно заключено в спокойствии, воздержанности, достоинстве — в способности не выдать лишнего движения. Так география незаметно превращается в автопортрет, а прогулка по Уилтширу — в первую ступень долгого разговора о собственной профессии.</p>' +
+          '<div class="ornament" aria-hidden="true">✦</div>' +
+          '<h2>Ошибки памяти и 1922 год</h2>' +
+          '<p>Дорога настраивает на воспоминания. Перед выездом Стивенс убеждал себя, что мелкие недочёты последних месяцев — случайно перепутанная бутылка вина, незамеченная пыль в портретной галерее — объясняются лишь перегруженностью нынешнего штата. Но теперь, вдалеке от буфетной, в памяти сама собой всплывает куда более болезненная параллель: 1922 год, когда в Дарлингтон-холл одновременно прибыли двое новых работников — его собственный отец, прославленный в узком кругу старый дворецкий, и энергичная молодая экономка мисс Кентон.</p>' +
+          '<p>Старшему Стивенсу тогда уже перевалило за семьдесят, но он отказался от покоя после смерти прежнего нанимателя. Сын устроил его на должность старшего лакея — по сути, в подчинённые к самому себе. Между ними не существовало ни объятий, ни откровенных писем, ни домашних бесед: всё общение сводилось к лаконичным распоряжениям и сдержанному уважению, напоминающему переговоры двух дипломатов, представляющих одну и ту же строгую державу.</p>' +
+          '<div class="key-scene"><span class="key-scene-label">Ключевая сцена · Ошибка с китайской фигуркой</span><p>Молодая мисс Кентон сразу вносит в чинные коридоры усадьбы живой непокой. Однажды она приносит в мрачную, похожую на тюремную келью комнату Стивенса букет цветов, желая добавить немного дневного света. Дворецкий принимает жест холодно, почти резко: он уверяет, что его каморка — не гостиная, и любое украшение лишь отвлекает от серьёзной работы.</p><p>Вскоре возникает первый открытый спор: мисс Кентон замечает, что пожилой Уильям Стивенс перепутал место старинной китайской статуэтки на лестничной площадке.<a class="fn-ref" href="#fn2">[2]</a> Стивенс яростно оспаривает замечание, не желая допустить мысли, что его безупречный отец начинает сдавать. Даже когда правота экономки становится очевидной, он отступает к ледяной учтивости — защищая не столько старика, сколько собственный миф о нерушимой власти самообладания.</p></div>' +
+          '<p>Поздним вечером в Солсбери Стивенс вновь достаёт письмо из Корнуолла, словно проверяя собственный курс. Город за окном тих, где-то в стороне темнеет знаменитый шпиль собора.<a class="fn-ref" href="#fn3">[3]</a> Дорога только началась, но прошлое уже тихо занимает соседнее кресло — и с каждой милей избавиться от него будет труднее.</p>',
+        ledger: [
+          ['Действующие лица', '<a href="personazhi.html#stevens">Стивенс</a>, случайный старик у тропы; в воспоминаниях — <a href="personazhi.html#father">Уильям Стивенс (отец)</a>, <a href="personazhi.html#kenton">мисс Кентон</a>.'],
+          ['Места действия', 'Дорога через Беркшир и Уилтшир, <a href="personazhi.html#salisbury">Солсбери</a>; Дарлингтон-холл (1922).'],
+          ['Главные мотивы', 'Сдержанность как английский идеал, страх старения, «цветы в тёмной комнате», первая встреча с живым темпераментом мисс Кентон.']
+        ],
+        notes: [
+          '<strong>Английский пейзаж и политика памяти.</strong> Исигуро тонко пародирует мифологизированный образ «старой доброй Англии». Рассказчик опирается на довоенный путеводитель миссис Саймонс, замечая лишь мягкость пасторали и не замечая социального неравенства, которое эту пастораль поддерживало.',
+          '<strong>Промахи отца и промахи сына.</strong> Китайская статуэтка в 1922 году рифмуется с винными бутылками 1956 года: точно так же, как когда-то Стивенс отказывался видеть старость отца, теперь он отказывается признавать собственную.',
+          '<strong>Солсбери</strong> — старинный кафедральный город в графстве Уилтшир, примерно в сотне километров к юго-западу от Оксфорда. Его высокий готический шпиль традиционно считается одним из самых узнаваемых символов английского юга.'
+        ],
+        prev: { href: 'prolog.html', dir: '← Назад', name: 'Пролог. Дарлингтон-холл' },
+        next: { href: 'salisbury-utro.html', dir: 'Далее →', name: 'День II · утро. Солсбери' }
+      },
+      'salisbury-utro': {
+        docTitle: 'День II · утро. Солсбери — Остаток дня — Кадзуо Исигуро',
+        crumb: 'Шесть дней путешествия',
+        eyebrow: 'День второй · утро · Солсбери, Уилтшир',
+        title: 'Солсбери: достоинство и тень отца',
+        subtitle: 'Легенда о тигре под обеденным столом, Общество имени Хейса и тяжёлый разговор на чердаке.',
+        meta: '~6 мин чтения · двойное время: 1956 / 1922',
+        body: '<p class="lead-drop">Наутро, прежде чем покинуть Солсбери, Стивенс возвращается к вопросу, который десятилетиями занимал его и его старших собратьев по цеху: что именно отличает по-настоящему «великого» дворецкого от просто умелого, безукоризненного исполнителя? Вспоминая строгие правила некогда знаменитого Общества имени Хейса,<a class="fn-ref" href="#fn1">[1]</a> он находит единственное решающее слово — <em>достоинство</em>.</p>' +
+          '<p>Для Стивенса достоинство не связано ни со знатностью крови, ни с внешней важностью. Это способность полностью и неразрывно срастись со своей профессиональной ролью — не сбрасывать её, как тесный пиджак, в минуту тревоги, унижения или страха. Посредственный слуга мгновенно обнажает человеческую растерянность, стоит лишь обстоятельствам поколебать привычный порядок; подлинный мастер остаётся «в образе» до конца.</p>' +
+          '<h2>Байка из Индии и урок молчания</h2>' +
+          '<p>В подтверждение своей теории он приводит любимую семейную историю, которую когда-то не уставал пересказывать его отец. Служивший у британского офицера в Индии дворецкий перед самым званым обедом обнаружил под столом живого тигра. Не повысив голоса и не смутив гостей, он бесшумно вошёл в гостиную, почтительно извинился за вторжение и испросил разрешения воспользоваться охотничьим ружьём. В столовой прозвучали три глухих выстрела; спустя минуту слуга вновь явился на пороге и спокойно доложил, что обед подан вовремя, а следов происшествия не останется.</p>' +
+          '<p>Не менее показателен и реальный подвиг самого Уильяма Стивенса. Старший его сын Леонард погиб в англо-бурской войне из-за чудовищного, некомпетентного приказа некоего генерала.<a class="fn-ref" href="#fn2">[2]</a> Много лет спустя этот самый генерал оказался гостем в доме, где служил отец Стивенса, и на глазах у всех хвастался своими военными ошибками. Лакей, назначенный к гостю, заболел — и старый дворецкий сам вызвался обслуживать человека, погубившего его первенца. Четыре дня он подавал ему завтраки, чистил сапоги и принимал с поклоном щедрые чаевые, не дрогнув ни единым мускулом лица. Для сына этот рассказ становится священным кодексом; он и не замечает, сколько ледяной жестокости к самому себе скрывается за таким подвигом.</p>' +
+          '<p>Тем временем Стивенс уточняет и второй критерий «величия», расходясь с закрытым Обществом имени Хейса. Мало служить просто родовитому аристократу: подлинный дворецкий его поколения должен связать судьбу с домом, где вершится нравственно значимое дело и решаются судьбы Европы. Очевидно, кому адресована эта формула — лорду Дарлингтону, чья репутация в 1956 году, как смутно даёт понять рассказчик, уже серьёзно подмочена несправедливыми, на его взгляд, слухами.</p>' +
+          '<h2>Ступени у беседки</h2>' +
+          '<p>Однако строгий философский трактат вновь прерывается живой, саднящей памятью о 1922 годе. Несмотря на прежние заверения Стивенса, силы его отца угасают прямо на глазах. Руки старика предательски дрожат, на лице всё чаще проступает растерянная одышка. Наконец, однажды погожим летним днём, когда в садовой беседке отдыхают гости, происходит неизбежное.</p>' +
+          '<div class="key-scene"><span class="key-scene-label">Ключевая сцена · Чердачная комната отца</span><p>Уильям Стивенс несёт к беседке тяжёлый поднос с чайным прибором, спотыкается на неровной каменной ступени и плашмя падает на дорожку среди осколков фарфора и рассыпанных чаинок. Разбитый, согнутый, он всё ещё пытается держаться прямо, словно убеждая весь мир, что виноват лишь злополучный выступ камня. Мисс Кентон замечает случившееся первой и не даёт этому пройти мимо внимания.</p><p>По прямому поручению лорда Дарлингтона сыну приходится подняться в тесную, белёную чердачную комнату, чтобы объявить отцу о сокращении обязанностей: отныне старик не будет ни носить подносы, ни прислуживать за парадным столом. Свидание длится считанные минуты. Они не смотрят друг другу в глаза; Стивенс читает сухую служебную справку об изменённом распорядке, а старик сидит на краю узкой кровати, сгорбив широкие ладони, и произносит лишь одно — что ждал этого давно, а затем добавляет, что просыпался на рассвете, проверяя, на месте ли злополучные камни у дорожки.<a class="fn-ref" href="#fn3">[3]</a></p></div>' +
+          '<p>Несколько дней спустя мисс Кентон и Стивенс случайно видят старика из окна: он медленно, сосредоточенно, с трагическим упрямством вышагивает взад и вперёд возле тех самых ступеней беседки, как бывший полководец, осматривающий поле единственного проигранного сражения. Мисс Кентон едва сдерживает слёзы и мягко шепчет о том, как тяжело наблюдать такую боль. Стивенс отвечает сухо и официально — но сама эта безмолвная картинка врезается в его память на тридцать четыре года.</p>',
+        ledger: [
+          ['Действующие лица', '<a href="personazhi.html#stevens">Стивенс</a>; в воспоминаниях — <a href="personazhi.html#father">Уильям Стивенс (отец)</a>, <a href="personazhi.html#kenton">мисс Кентон</a>, <a href="personazhi.html#darlington">лорд Дарлингтон</a>.'],
+          ['Места действия', '<a href="personazhi.html#salisbury">Солсбери</a>; садовая беседка и чердак Дарлингтон-холла (1922).'],
+          ['Главные мотивы', 'Кодекс «достоинства», отказ от личного горя ради службы, немая любовь отца и сына, предвестие будущей трагедии.']
+        ],
+        notes: [
+          '<strong>Общество имени Хейса</strong> — вымышленное Исигуро профессиональное братство дворецких, собиравшееся в Лондоне в 1920–1930-е годы. Оно отражает реальную жёсткую иерархию британской домашней прислуги «внизу лестницы».',
+          '<strong>Англо-бурская война (1899–1902)</strong> — колониальный конфликт в Южной Африке, где устаревшая тактика британского командования привела к тяжёлым потерям. История с генералом и старшим сыном показывает, что слепая верность авторитету передалась Стивенсу по наследству.',
+          '<strong>Контраст масок.</strong> В тот миг, когда сыну следовало обнять стареющего отца, оба прячутся за регламентом. Примечательно, что позже, в <a href="mortimers-pond.html">следующей главе</a>, это подавленное чувство достигнет предела.'
+        ],
+        prev: { href: 'salisbury-vecher.html', dir: '← Назад', name: 'День I · вечер. Солсбери' },
+        next: { href: 'mortimers-pond.html', dir: 'Далее →', name: 'День II · полдень. Мортимерс-Понд' }
+      },
+      'mortimers-pond': {
+        docTitle: 'День II · полдень. Мортимерс-Понд — Остаток дня — Кадзуо Исигуро',
+        crumb: 'Шесть дней путешествия',
+        eyebrow: 'День второй · после полудня · Мортимерс-Понд, Дорсет',
+        title: 'Мортимерс-Понд: конференция 1923 года',
+        subtitle: 'Полноводный полдень в Дорсете, тайные переговоры джентльменов и ночь высшего испытания Стивенса.',
+        meta: '~7 мин чтения · двойное время: 1956 / март 1923',
+        body: '<p class="lead-drop">Выехав из Солсбери вглубь Дорсета, Стивенс сворачивает с главной дороги на тихий привал у заросшего травой пруда Мортимерс-Понд. На воде покачивается старая деревянная лодка, на противоположном берегу дремлет рыболов, и полуденный зной смягчается тенью прибрежных деревьев. Именно в этой недвижной тишине память возвращает его к самой крупной, решающей неделе всей его жизни — неофициальной международной конференции, которую лорд Дарлингтон созвал в своём поместье в марте 1923 года.</p>' +
+          '<p>Несколькими годами ранее лорда потрясла судьба его близкого друга, немецкого офицера герра Карла-Хайнца Бреммана, с которым он познакомился вскоре после Первой мировой войны. Разорённая репарациями Германия привела Бреммана к нищете и самоубийству.<a class="fn-ref" href="#fn1">[1]</a> Движимый рыцарским представлением о чести — не добивать побеждённого противника — Дарлингтон загорелся идеей собрать у себя влиятельных европейских и американских политиков, чтобы склонить Францию к смягчению условий Версальского мира.</p>' +
+          '<h2>Дипломатия любителей</h2>' +
+          '<p>В поместье съезжаются видные гости, среди которых выделяются три фигуры. Высокомерный, взвинченный французский дипломат мсье Дюпон, страдающий к тому же от изнуряющей боли в натёртых ногах, упрямо стоит на жёсткой позиции Парижа. Сдержанный американский сенатор мистер Льюис улыбается всем, пьёт виски и наблюдает за происходящим с холодным любопытством. А в стороне с комической застенчивостью держится молодой Реджинальд Кардинал — крестник хозяина, которому лорд просит Стивенса при случае объяснить «тайны появления детей», так как сам испытывает перед подобной беседой чисто английское смущение.</p>' +
+          '<p>К середине конференции обстановка в гостиной накаляется. Под влиянием бесед и общей усталости чаша весов постепенно склоняется к позиции Дарлингтона — и тогда на торжественном ужине сенатор Льюис поднимает бокал с резким, трезвым тостом. Он в лицо называет лорда и его европейских друзей «благородными дилетантами», уверенными, что международные кризисы всё ещё решаются за портвейном и рукопожатием порядочных людей, тогда как наступивший век принадлежит хладнокровным профессионалам.<a class="fn-ref" href="#fn2">[2]</a></p>' +
+          '<h2>Удар на верхнем этаже</h2>' +
+          '<p>На протяжении всей конференции Стивенс управляет домом, словно дирижёр — большим оркестром: прислуга удвоена, расписание выверено до минуты, гости не должны почувствовать ни малейшей суеты. И именно в разгар этих дней у его семидесятипятилетнего отца случается тяжёлый удар. Старик падает утром, его переносят в ту самую узкую чердачную каморку, вызывают доктора Мередита, который просит как можно меньше тревожить больного — но сам не может оставаться на месте из-за срочных вызовов в округе.</p>' +
+          '<p>На краткую минуту Стивенс всё-таки поднимается к постели отца. Старик с трудом ворочает языком; перед лицом смерти давняя стена между ними на мгновение трескается. Он спрашивает, был ли хорошим отцом, и невнятно повторяет, что гордится сыном. Стивенс теряется перед этой неожиданной нежностью. Он проборматывает несколько сухих, ободряющих фраз и поспешно извиняется — внизу ждут важные господа, конференция входит в решающий вечер.</p>' +
+          '<div class="key-scene"><span class="key-scene-label">Ключевая сцена · Вечер с портвейном</span><p>Пока на чердаке умирает Уильям Стивенс, внизу бушуют страсти: мсье Дюпон в гневе требует перевязочных средств для больных ног, из курительной запрашивают старый портвейн, гости переговариваются вполголоса. Вверх и вниз по чёрной лестнице неслышно бегает только мисс Кентон — именно она остаётся сидеть рядом со стариком и в решающий миг закрывает ему глаза.</p><p>Когда она тихо спускается и вызывает Стивенса в полутёмный коридор с вестью, что отец скончался, дворецкий не позволяет себе подняться даже на пять минут. Он отвечает, что отец непременно велел бы ему вернуться к работе. Снова войдя в зал с серебряным подносом, он замечает встревоженный взгляд молодого Кардинала и самого лорда Дарлингтона: оба видят, что по щекам невозмутимого дворецкого текут слёзы. Но Стивенс лишь вежливо улыбается, ссылается на усталость от долгого дня и спрашивает, угодно ли господам ещё портвейна.<a class="fn-ref" href="#fn3">[3]</a></p></div>' +
+          '<p>Самое поразительное в этом воспоминании — то, как сам Стивенс оценивает его спустя тридцать три года на берегу сонного пруда. В его голосе нет раскаяния; напротив, сквозь скрытую дрожь звучит горькая, страшная гордость. Он до сих пор убеждает себя и читателя, что в ту мартовскую ночь наконец приблизился к идеалу своего отца и заслужил право называться «великим» дворецким — так и не спросив себя, какой ценой досталось это безупречное лицо.</p>',
+        ledger: [
+          ['Действующие лица', '<a href="personazhi.html#stevens">Стивенс</a>, <a href="personazhi.html#father">Уильям Стивенс</a>, <a href="personazhi.html#kenton">мисс Кентон</a>, <a href="personazhi.html#darlington">лорд Дарлингтон</a>, <a href="personazhi.html#lewis">сенатор Льюис</a>, мсье Дюпон, <a href="personazhi.html#cardinal">Реджинальд Кардинал</a>.'],
+          ['Места действия', 'Мортимерс-Понд (графство Дорсет); парадные залы и чердак Дарлингтон-холла (март 1923).'],
+          ['Главные мотивы', 'Конфликт человеческой любви и слепого долга, «дилетантизм» старой аристократии, трагическая слепота героя, слёзы, которые он сам отрицает.']
+        ],
+        notes: [
+          '<strong>Версальский договор (1919)</strong> наложил на потерпевшую поражение Германию тяжёлые территориальные и финансовые репарации. В начале 1920-х годов среди британской интеллигенции и аристократии действительно было распространено мнение о его чрезмерной суровости — из этого благонамеренного сочувствия позже выросла роковая политика умиротворения.',
+          '<strong>Дилетанты и профессионалы.</strong> В речи сенатора Льюиса звучит парадоксальное эхо взглядов самого Стивенса: оба верят в «профессионализм», но если американец говорит о прагматической политической власти, то дворецкий сужает профессионализм до полного отказа от собственной воли.',
+          '<strong>Ненадёжный рассказчик.</strong> Это один из самых знаменитых примеров двойного зрения в литературе XX века: Стивенс описывает ту ночь как свой «высший триумф», но именно по чужим вопросам («Стивенс, вы плачете?») читатель понимает, что внутри него в этот миг всё рушилось.'
+        ],
+        prev: { href: 'salisbury-utro.html', dir: '← Назад', name: 'День II · утро. Солсбери' },
+        next: { href: 'taunton.html', dir: 'Далее →', name: 'День III · утро. Тонтон' }
+      },
+      'taunton': {
+        docTitle: 'День III · утро. Тонтон — Остаток дня — Кадзуо Исигуро',
+        crumb: 'Шесть дней путешествия',
+        eyebrow: 'День третий · утро · Тонтон, Сомерсет',
+        title: 'Тонтон: серебро и уволенные горничные',
+        subtitle: 'Как сияние столовых приборов переплетается с визитом Риббентропа и совестью Дарлингтон-холла.',
+        meta: '~6 мин чтения · двойное время: 1956 / 1930-е',
+        plate: { src: 'https://images.pexels.com/photos/40628591/pexels-photo-40628591.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200', alt: 'Величественный фасад английской усадьбы со стриженым парком под сгущающимися облаками', cap: 'Безупречная симметрия фасада и сгущающееся небо Европы накануне второй половины тридцатых.' },
+        body: '<p class="lead-drop">Утро третьего дня застаёт Стивенса в небольшой гостинице близ Тонтона в Сомерсете. Прежде чем снова сесть за руль, он с почти ремесленной нежностью рассуждает об одном, на первый взгляд сугубо бытовом деле — чистке фамильного серебра. В тридцатые годы сияние вилок, супниц и подносов стало для него предметом особой гордости: однажды даже известный британский дипломат лорд Галифакс, приехавший в усадьбу в напряжённом настроении, заметно смягчился, увидев зеркальный блеск сервировки, и его тайная встреча с германским представителем Иоахимом фон Риббентропом прошла в удивительном согласии.<a class="fn-ref" href="#fn1">[1]</a></p>' +
+          '<p>Нелепость этого самоутешения постепенно становится всё яснее. Пытаясь очистить имя покойного хозяина от послевоенного позора, Стивенс уводит взгляд в мелочи — полировочный порошок, безукоризненный строй ложек, ровный шаг лакеев. Но сами имена гостей, промелькнувшие на странице, выдают тёмную правду: к середине тридцатых благородный идеализм лорда Дарлингтона сбился в опасную колею, превратив его в удобный инструмент нацистской дипломатии и британских сторонников «чёрных рубашек».<a class="fn-ref" href="#fn2">[2]</a></p>' +
+          '<h2>Случайная ложь</h2>' +
+          '<p>Здесь Стивенс вспоминает и собственный мелкий, странно тревожащий эпизод недавнего времени. Когда в Дарлингтон-холл заезжала одна из светских знакомых мистера Фаррадея, миссис Уэйкфилд, и поинтересовалась, действительно ли он прежде служил у самого лорда Дарлингтона, Стивенс неожиданно для себя отрицательно качнул головой — отрёкся от хозяина, которому посвятил три десятилетия. И не в первый раз: месяцами раньше в разговоре со случайным водителем он поступил точно так же. Оправдываясь перед читателем, он уверяет, что просто не хотел втягиваться в пустые, нелепые разговоры — точно так же, как когда-то, ещё в молодости, отворачивался от неудобной моральной истины.</p>' +
+          '<p>Тем временем в усадьбе тридцатых годов сгущаются тучи. Под влиянием светской поклонницы крайних правых взглядов, миссис Кэролайн Барнетт, лорд Дарлингтон на несколько месяцев поддаётся модным тогда в части аристократических салонов антисемитским настроениям. О последствиях этого увлечения Стивенсу приходится узнать раньше всех — во время тихой беседы с хозяином в гостиной.</p>' +
+          '<div class="key-scene"><span class="key-scene-label">Ключевая сцена · Рут и Сара</span><p>Лорд Дарлингтон с заметным внутренним неловким смущением, избегая прямого взгляда, отдаёт распоряжение уволить двух безупречных молодых горничных — Рут и Сару, беженок из Германии. Единственная причина заключается в том, что они еврейки, а по мнению миссис Барнетт, держать их в доме «небезопасно» для гостей усадьбы. Стивенс не задаёт ни одного вопроса и отвечает неизменным согласием.</p><p>Когда он передаёт приказ мисс Кентон, вспыхивает самая яростная ссора за всё время их совместной службы. Девушки старательны, честны, и, высланные из страны, они рискуют жизнью. Экономка прямо называет приказ подлостью и клянётся немедленно уйти из дома, если Стивенс его выполнит. Но дворецкий отвечает ровным, каменным голосом: слугам не дано судить о высокой политике и моральной правоте господ; его долг — исполнить волю хозяина.<a class="fn-ref" href="#fn3">[3]</a></p></div>' +
+          '<h2>Несостоявшийся уход и позднее сожаление</h2>' +
+          '<p>Девушек всё-таки рассчитывают. Мисс Кентон, однако, остаётся — позже в тихом, полном стыда разговоре она признаётся Стивенсу, что попросту испугалась остаться без средств к существованию, без семьи и крыши над головой. У неё хватило совести увидеть зло, но не хватило сил бросить всё ради протеста; эта вина надолго ляжет на её сердце.</p>' +
+          '<p>Год спустя сам лорд Дарлингтон, разочаровавшись в кружке Освальда Мосли, испытывает искреннее раскаяние и просит Стивенса разыскать Рут и Сару, чтобы помочь им и извиниться. К тому времени их след уже потерян. Когда Стивенс мимоходом сообщает об этом мисс Кентон и вскользь замечает, что сам-то в глубине души тоже был огорчён тем увольнением, экономка смотрит на него в изумлении и почти с отчаянием: почему же, если он чувствовал боль, он всегда притворялся сделанным из камня? Ответа на этот вопрос у Стивенса нет.</p>' +
+          '<p>К концу главы рассказчик вспоминает вечерние чаепития за какао, которые постепенно стали тихим островком близости между ними двумя — единственными минутами в сутках, когда строгая иерархия чуть отступала. И тем больнее намечается трещина, которую он сам бережно расширял, прячась за вежливостью, пока живая жизнь проходила за закрытой дверью буфетной.</p>',
+        ledger: [
+          ['Действующие лица', '<a href="personazhi.html#stevens">Стивенс</a>, <a href="personazhi.html#kenton">мисс Кентон</a>, <a href="personazhi.html#darlington">лорд Дарлингтон</a>, миссис Кэролайн Барнетт, горничные Рут и Сара; в недавнем прошлом — миссис Уэйкфилд.'],
+          ['Места действия', 'Тонтон (графство Сомерсет); гостиная, кладовая серебра и буфетная Дарлингтон-холла (1930-е).'],
+          ['Главные мотивы', 'Ответственность исполнителя, блеск вещей взамен нравственной оценки, отречение от хозяина, сострадание и страх мисс Кентон.']
+        ],
+        notes: [
+          '<strong>Лорд Галифакс и Риббентроп</strong> — реальные исторические лица. Эдвард Вуд, граф Галифакс, был министром иностранных дел Великобритании в 1938–1940 годах и одним из проводников политики умиротворения; Иоахим фон Риббентроп занимал пост германского посла в Лондоне (1936–1938).',
+          '<strong>«Чёрные рубашки»</strong> — Британский союз фашистов под руководством сэра Освальда Мосли, существовавший с 1932 по 1940 год. Некоторые представители консервативной знати действительно симпатизировали этому движению в середине тридцатых годов.',
+          '<strong>«Я лишь выполнял приказ».</strong> Сцена с увольнением горничных прозрачно соотносится с послевоенной дискуссией об ответственности обычных, «безупречно вежливых» исполнителей.'
+        ],
+        prev: { href: 'mortimers-pond.html', dir: '← Назад', name: 'День II · полдень. Мортимерс-Понд' },
+        next: { href: 'moscombe.html', dir: 'Далее →', name: 'День III · вечер. Москомб' }
+      },
+      'moscombe': {
+        docTitle: 'День III · вечер. Москомб — Остаток дня — Кадзуо Исигуро',
+        crumb: 'Шесть дней путешествия',
+        eyebrow: 'День третий · вечер · Москомб, близ Тавистока, Девон',
+        title: 'Москомб: спор о достоинстве',
+        subtitle: 'Поломка на просёлочной дороге, невольный маскарад джентльмена и столкновение двух представлений о свободе.',
+        meta: '~6 мин чтения · двойное время: июль 1956',
+        body: '<p class="lead-drop">После обеда в окрестностях Тонтона путешествие впервые сбивается с безупречного графика. Доверившись карте, Стивенс сворачивает на узкие, обрамлённые высокими живыми изгородями девонские дороги: сначала в радиаторе выкипает вода — ему помогает словоохотливый, пахнущий смазкой шофёр из ближайшего поместья, который сразу, по одному слову, узнаёт в нём «своего», старого слугу из большого дома. Но уже на закате, когда кругом темнеют холмы Дартмура, в баке кончается бензин.</p>' +
+          '<p>Оставив роскошный «Форд» на обочине, Стивенс с саквояжем пешком бредёт в сумерках по сырой тропе к огонькам крошечной деревни Москомб. В отличие от прежних глав, где настоящее служило лишь поводом вернуться в прошлое, этот вечер почти целиком разворачивается в июле 1956 года — как проверка всех убеждений рассказчика в новой, послевоенной Англии.<a class="fn-ref" href="#fn1">[1]</a></p>' +
+          '<h2>Чужой костюм и чужая роль</h2>' +
+          '<p>Его с трогательным радушием принимают простые, работящие люди — мистер и миссис Тейлор, сдающие в доме свободную комнату. Глядя на дорогой костюм с плеча покойного лорда Дарлингтона, идеально прямую осанку, книжную речь и упоминание «Форда», хозяева мгновенно решают, что под их крышу заглянул высокопоставленный джентльмен, едва ли не бывший министр иностранных дел.</p>' +
+          '<p>Весть разносится по деревне за полчаса. К скромному ужину в тесной гостиной собираются соседи — в том числе пылкий, решительный Гарри Смит, горячий сторонник демократических свобод, и местный почтальон. Стивенс оказывается в щекотливом положении: он не произносит прямой лжи о своём звании, но и не решается разочаровать радушных хозяев. Словно поддавшись давнему, тайному искушению, он с достоинством кивает в ответ на почётные вопросы, небрежно роняет громкие имена политиков тридцатых годов — Уинстона Черчилля, лорда Галифакса, Энтони Идена — и наслаждается минутой, когда слушают именно его.</p>' +
+          '<div class="key-scene"><span class="key-scene-label">Ключевая сцена · Два значения слова «достоинство»</span><p>За столом вспыхивает спор о политике и колониях. Гарри Смит — человек грубоватый, но искренний — говорит о том, ради чего миллионы простых англичан воевали против Гитлера. В его глазах достоинство — вовсе не привилегия избранных господ и не безропотная выдержка слуги. Оно принадлежит каждому свободному человеку и состоит в праве и обязанности иметь собственное мнение, спорить с властью и самому отвечать за решения своей страны.<a class="fn-ref" href="#fn2">[2]</a></p><p>Позже, оставшись в отведённой ему спальне, Стивенс мысленно возражает хозяину. Какой толк требовать от усталого деревенского работника, чтобы он судил о тонкостях мировой дипломатии? Как человек, привыкший хранить преданность высшему кругу, Стивенс всё ещё верит, что достоинство обычного человека состоит в верном служении тому, кто видит дальше и стоит выше. Даже после ужасов прошедшей войны ему трудно отказаться от этой утешительной лестницы чинов.</p></div>' +
+          '<h2>Утренняя проницательность</h2>' +
+          '<p>Перед глазами читателя, однако, всплывает и короткая тень из прошлого: эпизод 1930-х годов, когда в гостиной Дарлингтон-холла один из высокомерных гостей, мистер Спенсер, желая доказать «несостоятельность демократии», вызвал стоявшего у стены Стивенса и засыпал его каверзными вопросами о золотом стандарте и валютной политике. Дворецкий трижды покорно ответил, что не в состоянии помочь с ответом — и хозяева с торжеством рассмеялись: вот, мол, и ваш простой избиратель! Теперь, в скромной деревне Девона, Стивенс словно сам повторяет старую речь своего унизителя.</p>' +
+          '<p>Утром за гостем заезжает сельский врач, доктор Карлайл, любезно соглашающийся подвезти его с канистрой бензина к оставленной машине. По дороге в тишине салона проницательный доктор — единственный человек в деревне, привыкший отличать настоящую аристократию от безукоризненного служения, — мягко спрашивает Стивенса, не дворецким ли он служил прежде.<a class="fn-ref" href="#fn3">[3]</a> На этот раз Стивенс не отпирается. Доктор обещает ничего не говорить Тейлорам, чтобы не смущать их, но с искренним участием интересуется: чем же так прославился прежний хозяин? И снова — за один день до встречи в Корнуолле — Стивенс отступает в оборону, пытаясь доказать, что ошибки Дарлингтона были лишь заблуждением честного человека.</p>' +
+          '<p>Прощаясь с приветливой парой Тейлоров и выезжая к границе Корнуолла, он оставляет за спиной ещё один слой привычных иллюзий. Чужой пиджак больше не кажется таким удобным.</p>',
+        ledger: [
+          ['Действующие лица', '<a href="personazhi.html#stevens">Стивенс</a>, мистер и миссис Тейлор, <a href="personazhi.html#smith">Гарри Смит</a>, <a href="personazhi.html#carlisle">доктор Карлайл</a>; в воспоминании — мистер Спенсер.'],
+          ['Места действия', 'Дороги Девона, деревня <a href="personazhi.html#moscombe">Москомб</a> близ Тавистока.'],
+          ['Главные мотивы', 'Послевоенная демократия против сословной иерархии, одежда как маска, два понимания достоинства, тихое разоблачение.']
+        ],
+        notes: [
+          '<strong>Послевоенная Британия.</strong> В 1945 году на выборах неожиданно победила лейбористская партия; были созданы национальная служба здравоохранения и система социальных гарантий. Деревенский кружок Гарри Смита выражает дух новой эпохи.',
+          '<strong>Смысл спора.</strong> Исигуро не делает Гарри Смита безупречным оратором — его речи местами прямолинейны и наивны. И всё же именно он произносит главный упрёк всей жизни Стивенса: рабство отличается от свободы правом сказать «нет».',
+          '<strong>Доктор Карлайл</strong> образован, был социалистом в молодости, но годы деревенской практики сделали его трезвым, мягким и снисходительным к человеческим слабостям. Именно поэтому рядом с ним Стивенс впервые говорит о своей профессии без вызова и стыда.'
+        ],
+        prev: { href: 'taunton.html', dir: '← Назад', name: 'День III · утро. Тонтон' },
+        next: { href: 'little-compton.html', dir: 'Далее →', name: 'День IV · полдень. Литл-Комптон' }
+      },
+      'little-compton': {
+        docTitle: 'День IV · полдень. Литл-Комптон — Остаток дня — Кадзуо Исигуро',
+        crumb: 'Шесть дней путешествия',
+        eyebrow: 'День четвёртый · после полудня · Литл-Комптон, Корнуолл',
+        title: 'Литл-Комптон: дождь и миссис Бенн',
+        subtitle: 'Роковой вечер 1936 года, романтическая книга в руке и долгожданный разговор под корнуолльским дождём.',
+        meta: '~7 мин чтения · двойное время: 1956 / 1936',
+        body: '<p class="lead-drop">До решающего свидания остаются считанные часы. Въехав в Корнуолл и остановившись в маленьком городке Литл-Комптон, Стивенс — по своей давней привычке — ещё немного оттягивает момент истины. Глядя на мокрое окно гостиницы «Роза», он восстанавливает в памяти переломный вечер 1936 года, когда политическая слепота лорда Дарлингтона и личная слепота его дворецкого сомкнулись в один неразрывный узел.</p>' +
+          '<p>Незадолго до того между ним и мисс Кентон случилось две удивительно хрупких сцены. Однажды вечером она вошла без стука в его полутёмную каморку и попыталась игриво вырвать из его рук книгу, которую он читал при свете настольной лампы. На секунду они оказались так близко, что слышно было дыхание друг друга; Стивенс замер, испуганный внезапным теплом, и с ледяным усилием защищал свой секрет — обычный сентиментальный любовный роман, который он будто бы читал «для обогащения словарного запаса». В другой раз, получив известие о смерти горячо любимой тётушки, мисс Кентон закрылась у себя в комнате; Стивенс пришёл выразить соболезнование, но не смог выговорить ни единого тёплого слова и вместо утешения сделал сухое замечание о плохо вытертой пыли у новой горничной.</p>' +
+          '<h2>Тайная ночь 1936 года</h2>' +
+          '<p>После той обиды традиционные вечерние чаепития прекратились. Мисс Кентон стала проводить выходные вне поместья, встречаясь со знакомым, мистером Бенном — бывшим дворецким из соседнего имения. А тем временем в самом Дарлингтон-холле готовилась сверхсекретная встреча: под одной крышей в обстановке строжайшей тайны должны были переговорить британский премьер-министр и посол Германии фон Риббентроп.<a class="fn-ref" href="#fn1">[1]</a></p>' +
+          '<p>Именно в тот вечер мисс Кентон объявляет Стивенсу, что мистер Бенн сделал ей предложение и она склонна его принять. В её голосе слышна последняя, отчаянная мольба — останови меня, скажи хоть слово, дай понять, что я тебе нужна. Стивенс застывает, безукоризненно кланяется и произносит дежурное поздравление, тут же сославшись на неотложные дела внизу. Тем же вечером повзрослевший журналист Реджинальд Кардинал пытается встряхнуть дворецкого и в отчаянии спрашивает, неужели тот не видит, как гитлеровская дипломатия вертит наивным лордом Дарлингтоном, ведя Британию к катастрофе.<a class="fn-ref" href="#fn2">[2]</a></p>' +
+          '<p>И снова Стивенс выбирает слепоту. Когда часом позже он проходит мимо закрытой двери комнаты мисс Кентон и сквозь щель улавливает едва слышные рыдания, его рука на мгновение замирает в воздухе — а затем опускается. Внизу ждут высокие гости, решается судьба империи, и он вновь спускается в гостиную, чтобы с бесстрастным лицом налить коньяк людям, ввергающим мир в войну.</p>' +
+          '<div class="ornament" aria-hidden="true">✦</div>' +
+          '<h2>Чайная гостиницы «Роза»</h2>' +
+          '<p>И вот, спустя двадцать лет, стеклянная дверь чайной комнаты отворяется. Входит миссис Бенн — постаревшая, со следами забот у глаз, но с тем же живым, тёплым, проницательным взглядом, который сразу возвращает прежнее время. Они проводят вместе около двух часов за чайником и нетронутым печеньем. Разговор течёт мягко, без упрёков, точно они расстались лишь прошлой осенью.</p>' +
+          '<p>Очень скоро становится ясно, насколько сильно Стивенс обманывался, перечитывая её письмо. Действительно, незадолго до того у неё с мужем случилась размолвка, и в минуту тоски она уехала к знакомым и написала в Дарлингтон-холл. Но теперь супруги помирились; их взрослая дочь Кэтрин ждёт первого ребёнка, и скоро миссис Бенн станет бабушкой. В усадьбу она не вернётся — её настоящая жизнь, со всеми трудностями и неспешным примирением, сложилась здесь, у корнуолльского моря.<a class="fn-ref" href="#fn3">[3]</a></p>' +
+          '<div class="key-scene"><span class="key-scene-label">Ключевая сцена · Под навесом автобусной остановки</span><p>Начинается мелкий, промозглый летний дождь. Стивенс провожает миссис Бенн до автобуса, который увезёт её обратно к мужу в Хельстон. Под тесной крышей павильона, когда прощаться остаётся считанные минуты, он наконец решается задать единственный вопрос — хорошо ли к ней относятся, счастлива ли она в своём браке.</p><p>Миссис Бенн отвечает с удивительной, просветлённой честностью. Не сразу — долгие годы были горькими, и порой её накрывало глухое отчаяние: она не могла не думать, какой иной могла бы стать их общая жизнь со Стивенсом, если бы он тогда хоть раз шагнул навстречу. Но с годами она научилась по-настоящему любить своего терпеливого мужа, а повернуться назад невозможно: нельзя бесконечно оплакивать дороги, по которым не прошёл. В эту минуту, признаётся Стивенс с редкой для себя прямотой, он чувствует, как его сердце тихо и непоправимо разбивается.</p></div>' +
+          '<p>Подъезжает освещённый изнутри автобус. Стивенс помогает ей подняться на ступеньку, они обмениваются сдержанными, бесконечно вежливыми пожеланиями здоровья — она смотрит на него сквозь забрызганное дождём стекло и машет рукой. Автобус исчезает за поворотом, и вместе с ним тихо уходит последняя неосуществлённая возможность двух жизней.</p>',
+        ledger: [
+          ['Действующие лица', '<a href="personazhi.html#stevens">Стивенс</a>, <a href="personazhi.html#kenton">мисс Кентон (миссис Бенн)</a>; в воспоминаниях — <a href="personazhi.html#cardinal">Реджинальд Кардинал</a>, <a href="personazhi.html#darlington">лорд Дарлингтон</a>.'],
+          ['Места действия', 'Литл-Комптон, гостиница «Роза» (Корнуолл); Дарлингтон-холл (1936).'],
+          ['Главные мотивы', 'Упущенная любовь, парадокс закрытой двери, параллель исторического и личного провала, прощание без мелодрамы.']
+        ],
+        notes: [
+          '<strong>Повтор композиции.</strong> Встреча 1936 года зеркально повторяет конференцию 1923 года из <a href="mortimers-pond.html">четвёртой страницы</a>: вновь за стенами парадной гостиной, где лорд Дарлингтон вершит ошибочную политику, Стивенс предаёт самого близкого человека — тогда умирающего отца, теперь любящую женщину.',
+          '<strong>Судьба Реджинальда Кардинала.</strong> Из обмолвки рассказчика мы узнаём, что молодой журналист, единственный прямо предупредивший о катастрофе, погиб спустя несколько лет на полях Второй мировой войны в Бельгии.',
+          '<strong>Сила миссис Бенн.</strong> В отличие от Стивенса, застрявшего в застывшем музее прошлого, героиня находит мужество пережить разочарование, принять реальную жизнь и полюбить обыкновенного, не идеального человека.'
+        ],
+        prev: { href: 'moscombe.html', dir: '← Назад', name: 'День III · вечер. Москомб' },
+        next: { href: 'weymouth.html', dir: 'Далее →', name: 'День VI · вечер. Уэймут' }
+      },
+      'weymouth': {
+        docTitle: 'День VI · вечер. Уэймут — Остаток дня — Кадзуо Исигуро',
+        crumb: 'Шесть дней путешествия',
+        eyebrow: 'День шестой · вечер · Уэймут, Дорсет',
+        title: 'Уэймут: сумерки на пирсе',
+        subtitle: 'Пропущенный пятый день молчания, случайный собеседник на скамье и огни, вспыхивающие над бухтой.',
+        meta: '~6 мин чтения · двойное время: июль 1956',
+        plate: { src: 'https://images.pexels.com/photos/6336298/pexels-photo-6336298.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200', alt: 'Морской пирс на побережье Дорсета в мягких вечерних сумерках над спокойной водой', cap: 'Дорсетское побережье на исходе дня: тихая вода и полоса вечерних огней перед возвращением.' },
+        body: '<p class="lead-drop">Между четвёртым и шестым днём в дневнике зияет пробел: пятый день не описан вовсе.<a class="fn-ref" href="#fn1">[1]</a> После расставания под дождём в Литл-Комптоне у Стивенса не нашлось слов для бумаги. Когда голос наконец возвращается, он уже на южном побережье, в курортном Уэймуте — последнем привале перед обратной дорогой в Оксфордшир.</p>' +
+          '<p>Стоит тёплый июльский вечер. Солнце опускается за полукруг бухты, воздух пропитан солью и лёгким гомоном отдыхающих. Люди семьями и парами медленно собираются на старом деревянном пирсе, дожидаясь привычного летнего зрелища — минуты, когда по всей набережной и вдоль перил одновременно вспыхнет вечерняя иллюминация. Стивенс присаживается на свободную скамью и оказывается рядом с немолодым, приветливым незнакомцем, который, как выясняется через пару фраз, тоже провёл жизнь в услужении — был в своё время дворецким и старшим слугой в небогатом поместье, пока не вышел на покой.</p>' +
+          '<h2>Момент прозрения</h2>' +
+          '<p>Незнакомость собеседника и сгущающиеся сумерки совершают то, на что Стивенс не решался тридцать пять лет: броня наконец сползает с его плеч. Впервые за весь роман он открыто рассказывает о лорде Дарлингтоне — о том, каким искренним, благородным казался хозяин, как после войны его имя смешали с грязью после неудачного иска о клевете против газеты, и как сломленный, всеми покинутый старик угасал в затенённых комнатах своего особняка.</p>' +
+          '<p>Затем голос Стивенса срывается. Без привычных оговорок, без пышных рассуждений о «величии» и Обществе имени Хейса он произносит самую беспощадную правду о собственной судьбе. Лорд Дарлингтон, рассуждает он, избрал ошибочный, гибельный путь, но по крайней мере <em>он сам сделал этот выбор</em> — сам рискнул, сам проиграл и сам заплатил за ошибку. А Стивенс, вручивший свою совесть, разум и сердце чужому человеку в обмен на покой безупречного служения, не может сказать о себе даже этого. Вся его вера оказалась вложена в неверный сосуд — и в остатке пустые ладони.</p>' +
+          '<div class="key-scene"><span class="key-scene-label">Ключевая сцена · Вечер — лучшее время дня</span><p>Плечи старого дворецкого вздрагивают; он сам не сразу замечает, что плачет — и незнакомец без лишнего смущения, деликатно протягивает ему чистый носовой платок. В отличие от 1923 года, когда Стивенс спрятал слёзы об отце за улыбкой и подносом с портвейном, на этот раз он принимает сочувствие.</p><p>Отставной слуга отвечает просто и без книжного пафоса: хватит без конца оглядываться на пройденное — от этого лишь тяжелее на душе. Нужно постараться отдохнуть, принять свою работу такой, какой она была, и смотреть вперёд, в то время, что ещё осталось. Ведь не зря говорят, напоминает он, что для большинства людей вечер — самое лучшее время дня: главные труды уже сделаны, и можно наконец выдохнуть и насладиться покоем.<a class="fn-ref" href="#fn2">[2]</a></p></div>' +
+          '<h2>Зажигающиеся огни</h2>' +
+          '<p>По толпе пробегает лёгкий радостный вздох — и по всей линии пирса вспыхивают сотни тёплых электрических огней, отражаясь в тёмной, спокойной воде. Стивенс остаётся сидеть ещё немного, прислушиваясь к голосам незнакомых людей за спиной. Среди них двое или трое, только что повстречавшихся в очереди к перилам, легко смеются, обмениваясь короткими беззлобными шутками — с той самой непринуждённой теплотой, которая всегда ставила его в тупик.</p>' +
+          '<p>И тогда в мысли Стивенса неожиданно возвращается образ из первых страниц — добродушные шутки нового хозяина, мистера Фаррадея. Накануне, в <a href="prolog.html">Дарлингтон-холле</a>, он воспринимал «подтрунивание» как чудаковатую, почти недостойную причуду американца. Теперь, глядя на смеющуюся под огнями толпу, он видит в шутке то, чем она всегда была: хрупкий мост, позволяющий одиноким людям ощутить тепло друг друга.</p>' +
+          '<p>Финал романа остаётся щемяще двойственным.<a class="fn-ref" href="#fn3">[3]</a> Стивенс решает завтра вернуться в Дарлингтон-холл, снова посвятить себя службе и с удвоенным усердием поупражняться в искусстве остроумного ответа — чтобы приятно удивить мистера Фаррадея по его возвращении. Читатель прощается с ним со смешанным чувством нежности и светлой печали: он так и не станет свободным от роли дворецкого, но в его привычном одиночестве впервые блеснул тихий, живой вечерний свет.</p>',
+        ledger: [
+          ['Действующие лица', '<a href="personazhi.html#stevens">Стивенс</a>, пожилой незнакомец (бывший слуга), отдыхающие на пирсе; в мыслях — <a href="personazhi.html#darlington">лорд Дарлингтон</a>, <a href="personazhi.html#farraday">мистер Фаррадей</a>.'],
+          ['Место действия', 'Пирс и набережная <a href="personazhi.html#weymouth">Уэймута</a>, графство Дорсет.'],
+          ['Главные мотивы', 'Крах иллюзии «чужого выбора», платок незнакомца и освобождающие слёзы, метафора «остатка дня», возвращение к теме шутки.']
+        ],
+        notes: [
+          '<strong>Немой пятый день.</strong> Отсутствие записи о пятом дне — мастерский жест умолчания: величайшая внутренняя рана не поддаётся аккуратной, размеренной речи рассказчика и проявляется именно как пустая страница между Корнуоллом и Уэймутом.',
+          '<strong>Заглавие романа.</strong> Слова случайного прохожего на пирсе впервые раскрывают смысл названия <em>The Remains of the Day</em>: это одновременно и уходящий вечер, и недолгие годы старости, и то немногое живое, что «осталось» у человека после разрушения прежних иллюзий.',
+          '<strong>Открытый финал.</strong> Критики десятилетиями спорят, утешителен или трагичен конец книги: одни слышат в решении освоить шутки надежду на перемены, другие — горькое возвращение героя в ту же самую клетку, где даже человеческая теплота превращается в служебный навык.'
+        ],
+        prev: { href: 'little-compton.html', dir: '← Назад', name: 'День IV · полдень. Литл-Комптон' },
+        next: { href: 'posleslovie.html', dir: 'Далее →', name: 'Послесловие. Судьба романа' }
+      },
+      'posleslovie': {
+        docTitle: 'Послесловие. Голос памяти и судьба романа — Остаток дня — Кадзуо Исигуро',
+        crumb: 'Послесловие',
+        eyebrow: 'Послесловие издания · 1989–2017',
+        title: 'Голос памяти и судьба романа',
+        subtitle: 'Как молодой британский писатель японского происхождения написал один из самых «английских» романов XX века.',
+        meta: '~5 мин чтения · очерк о книге',
+        body: '<p class="lead-drop">Когда в мае 1989 года вышел третий роман Кадзуо Исигуро — «Остаток дня», — автору было всего тридцать четыре года. Две его ранние книги, «Там, где в дымке холмы» (1982) и «Художник зыбкого мира» (1986), разворачивались в послевоенной Японии и исследовали хрупкую память людей, переживших катастрофу Второй мировой. Обратившись к образу пожилого английского дворецкого, Исигуро совершил, на первый взгляд, неожиданный поворот — но в действительности продолжил тот же самый глубокий разговор о самообмане, верности и опоздавшем раскаянии.</p>' +
+          '<p>Известно, что основной черновик книги был написан всего за четыре напряжённые недели, которые сам писатель в шутку называл своим «краш-курсом»: он отключил телефон, отменил все встречи и писал с утра до вечера, чтобы голос Стивенса зазвучал без швов, единым осторожным дыханием. Позже понадобились месяцы бережной правки, но главный секрет романа — музыкальная точность сдержанного, слегка архаичного монолога — родился именно из этого погружения.</p>' +
+          '<h2>Искусство читать между строк</h2>' +
+          '<p>«Остаток дня» часто называют образцовым романом с ненадёжным рассказчиком. Однако Стивенс — не хитроумный обманщик и не циник: он обманывает прежде всего самого себя. Когда он поправляет собственное воспоминание, дважды уверяет, что не помнит подробностей, или приписывает чужим словам неверный смысл, читатель постепенно обретает двойное зрение — видит и гладкую поверхность отчёта, и болезненную дрожь под ней.</p>' +
+          '<p>При всей нарочитой «английскости» декораций — камины, серебро, туманный Уилтшир, перекличка с иронической традицией П. Г. Вудхауса и Генри Джеймса — в романе тихо дышит и другая эстетическая оптика. Вспоминая фильмы Ясудзиро Одзу и японское чувство <em>моно-но аварэ</em> — светлой грусти о необратимом течении времени,<a class="fn-ref" href="#fn1">[1]</a> — читатель легко заметит, почему самые сильные мгновения книги почти лишены крика: букет в пустой комнате, шаг по лестнице, рука у чужой двери, автобус в дожде.</p>' +
+          '<div class="key-scene"><span class="key-scene-label">О признании · Букер и Нобель</span><p>Осенью 1989 года «Остаток дня» единогласно получил Букеровскую премию — главную литературную награду англоязычного мира того времени. В 1993 году режиссёр Джеймс Айвори перенёс роман на экран; тончайшие роли Энтони Хопкинса и Эммы Томпсон принесли фильму восемь номинаций на премию «Оскар» и подарили книге миллионы новых читателей по всему миру.</p><p>Спустя почти три десятилетия, в 2017 году, Шведская академия присудила Кадзуо Исигуро Нобелевскую премию по литературе с формулировкой: за романы огромной эмоциональной силы, раскрывшие бездну под нашим иллюзорным ощущением связи с миром. «Остаток дня» неизменно остаётся сердцем этого корпуса текстов.</p></div>' +
+          '<h2>Почему книга звучит сегодня</h2>' +
+          '<p>На первый взгляд история слуги, который натирает серебро для дипломатов тридцатых годов, давно принадлежит ушедшему веку. Но сам Исигуро не раз напоминал, что метафора дворецкого касается почти каждого современного человека. Большинство людей не управляет напрямую течением истории: мы честно исполняем своё ремесло, оттачиваем профессионализм и склонны верить, что кто-то наверху распорядится плодами нашего труда во благо.</p>' +
+          '<p>Вопрос, который тихо оставляет после себя Стивенс на вечернем пирсе в Уэймуте, не привязан к ливреям и старинным замкам: кому и чему мы отдаём лучшие часы собственного дня — и найдётся ли у нас смелость вовремя постучать в дверь, за которой плачет живой человек?</p>',
+        notes: [
+          '<strong>Моно-но аварэ</strong> (яп. 物の哀れ, букв. «печальное очарование вещей») — классическое понятие японской эстетики, обозначающее тихое, нежное и одновременно щемящее переживание быстротечности жизни и ускользающей красоты.'
+        ],
+        prev: { href: 'weymouth.html', dir: '← Назад', name: 'День VI · вечер. Уэймут' },
+        next: { href: 'personazhi.html', dir: 'Справочник →', name: 'Герои, места и реалии' }
+      }
+    };
+
+    var GLOSSARY_ENTRIES = [
+      { id: 'stevens', kind: 'hero', kLabel: 'Герой', term: 'Стивенс', sub: 'Главный дворецкий Дарлингтон-холла, рассказчик (в книге его имя ни разу не названо; Джеймсом его нарекли лишь в экранизации).', body: 'Более тридцати лет посвятил безупречной службе лорду Дарлингтону, а затем перешёл к новому владельцу, американцу мистеру Фаррадею. Выстроил жизнь вокруг строгого кодекса «достоинства» — полного подавления личных чувств и суждений ради долга. Классический ненадёжный рассказчик: его вежливые оговорки выдают боль, в которой он сам не решается признаться.', refs: [['prolog.html', 'Пролог'], ['mortimers-pond.html', 'Мортимерс-Понд'], ['weymouth.html', 'Уэймут']] },
+      { id: 'kenton', kind: 'hero', kLabel: 'Герой', term: 'Мисс Кентон (миссис Бенн)', sub: 'Бывшая экономка Дарлингтон-холла в 1922–1936 годах.', body: 'Энергичная, острая на язык и глубоко сострадательная женщина. Именно она приносит цветы в пустую каморку Стивенса, остаётся у постели его умирающего отца и открыто восстаёт против увольнения двух еврейских горничных. Не дождавшись от Стивенса живого ответного чувства, выходит замуж за мистера Бенна и уезжает в Корнуолл, где с годами находит тихое примирение с судьбой.', refs: [['salisbury-vecher.html', 'Солсбери (вечер)'], ['taunton.html', 'Тонтон'], ['little-compton.html', 'Литл-Комптон']] },
+      { id: 'darlington', kind: 'hero', kLabel: 'Герой', term: 'Лорд Дарлингтон', sub: 'Покойный владелец Дарлингтон-холла, английский аристократ старой школы.', body: 'Человек рыцарственных манер и трагической политической наивности. Из сочувствия к разорённой после Первой мировой войны Германии и покойному другу Бремману в 1920-е борется за смягчение Версальского договора, а в 1930-е становится пешкой в руках нацистских дипломатов и британских сторонников умиротворения. Умер в одиночестве и общественном осуждении.', refs: [['mortimers-pond.html', 'Мортимерс-Понд'], ['taunton.html', 'Тонтон'], ['weymouth.html', 'Уэймут']] },
+      { id: 'father', kind: 'hero', kLabel: 'Герой', term: 'Уильям Стивенс (отец)', sub: 'Бывший прославленный дворецкий, с 1922 года — старший лакей в Дарлингтон-холле.', body: 'Молчаливый, суровый старик, для сына — живое воплощение высшего профессионального идеала. Когда-то он безупречно прислуживал генералу, виновному в гибели его старшего сына на англо-бурской войне. Его падение с подносом и одинокая смерть на чердаке во время конференции 1923 года обнажают жестокую изнанку этого кодекса.', refs: [['salisbury-vecher.html', 'Солсбери (вечер)'], ['salisbury-utro.html', 'Солсбери (утро)'], ['mortimers-pond.html', 'Мортимерс-Понд']] },
+      { id: 'farraday', kind: 'hero', kLabel: 'Герой', term: 'Мистер Фаррадей', sub: 'Богатый американец, купивший Дарлингтон-холл после смерти лорда.', body: 'Прямодушный, лёгкий на шутку представитель новой эпохи. Он одалживает Стивенсу свой «Форд» и невольно запускает весь сюжет романа. Его беззлобное подтрунивание становится для старого дворецкого сначала загадкой, а в финале — символом простого человеческого тепла.', refs: [['prolog.html', 'Пролог'], ['weymouth.html', 'Уэймут']] },
+      { id: 'cardinal', kind: 'hero', kLabel: 'Герой', term: 'Реджинальд Кардинал', sub: 'Крестник лорда Дарлингтона, журналист.', body: 'В 1923 году — застенчивый юноша, первым заметивший слёзы на лице Стивенса в ночь смерти его отца. В 1936-м — трезвый, встревоженный журналист, отчаянно пытающийся открыть дворецкому глаза на тайные связи лорда с Берлином. Позднее погиб на Второй мировой войне в Бельгии.', refs: [['mortimers-pond.html', 'Мортимерс-Понд'], ['little-compton.html', 'Литл-Комптон']] },
+      { id: 'lewis', kind: 'hero', kLabel: 'Герой', term: 'Сенатор Льюис', sub: 'Американский политик, участник конференции 1923 года.', body: 'Холодный и проницательный наблюдатель, противопоставляющий прагматизм XX века «благородному дилетантизму» старой европейской аристократии. Его резкий тост на ужине предсказывает историческое поражение лорда Дарлингтона.', refs: [['mortimers-pond.html', 'Мортимерс-Понд']] },
+      { id: 'smith', kind: 'hero', kLabel: 'Герой', term: 'Гарри Смит', sub: 'Житель девонской деревни Москомб, ветеран послевоенного времени.', body: 'За вечерним столом в доме Тейлоров формулирует прямо противоположное взглядам Стивенса понимание достоинства: оно принадлежит каждому свободному гражданину и заключается в праве самостоятельно мыслить и возражать власти.', refs: [['moscombe.html', 'Москомб']] },
+      { id: 'carlisle', kind: 'hero', kLabel: 'Герой', term: 'Доктор Карлайл', sub: 'Сельский врач близ Тавистока.', body: 'Мягкий, образованный и наблюдательный человек. В утренней поездке к заглохшей машине единственным догадывается, что Стивенс — не важный джентльмен, а дворецкий, но бережно хранит его тайну перед односельчанами.', refs: [['moscombe.html', 'Москомб']] },
+      { id: 'hall', kind: 'place', kLabel: 'Место', term: 'Дарлингтон-холл', sub: 'Вымышленное старинное поместье в Оксфордшире.', body: 'Сердце воспоминаний Стивенса и символ уходящей классовой Англии. Когда-то дом с парадными приёмами и почти тремя десятками слуг, к июлю 1956 года он превращается в тихое полузакрытое здание, которым управляют четыре человека.', refs: [['prolog.html', 'Пролог'], ['mortimers-pond.html', 'Мортимерс-Понд'], ['taunton.html', 'Тонтон']] },
+      { id: 'salisbury', kind: 'place', kLabel: 'Место', term: 'Солсбери', sub: 'Кафедральный город в графстве Уилтшир.', body: 'Первая ночёвка маршрута. Именно окрестные холмы Уилтшира и спокойствие вечерней гостиницы подталкивают Стивенса к большому внутреннему рассуждению о природе английского величия и «достоинства».', refs: [['salisbury-vecher.html', 'Солсбери (вечер)'], ['salisbury-utro.html', 'Солсбери (утро)']] },
+      { id: 'moscombe', kind: 'place', kLabel: 'Место', term: 'Москомб', sub: 'Небольшая вымышленная деревня близ Тавистока в графстве Девон.', body: 'Место вынужденного ночлега после того, как в баке кончается бензин. Скромная гостиная Тейлоров становится сценой встречи двух эпох — прежнего сословного уклада и послевоенной Англии.', refs: [['moscombe.html', 'Москомб']] },
+      { id: 'weymouth', kind: 'place', kLabel: 'Место', term: 'Уэймут', sub: 'Приморский курортный город на побережье Дорсета.', body: 'Заключительная точка путешествия. На вечернем пирсе, перед тем как вдоль бухты вспыхивают сотни огней, Стивенс впервые снимает профессиональную маску перед незнакомым собеседником.', refs: [['weymouth.html', 'Уэймут']] },
+      { id: 'term-dignity', kind: 'term', kLabel: 'Понятие', term: 'Достоинство (dignity)', body: 'Центральное слово романа, меняющее смысл от главы к главе. Для Стивенса это стоическое самоотречение и умение ни при каких обстоятельствах не выходить из роли слуги. Для Гарри Смита — свобода суждения и гражданское равенство. Читатель видит, как первая формула незаметно обернулась бегством от ответственности и любви.', refs: [['salisbury-utro.html', 'Солсбери (утро)'], ['moscombe.html', 'Москомб']] },
+      { id: 'term-banter', kind: 'term', kLabel: 'Понятие', term: 'Подтрунивание (bantering)', body: 'Лёгкий, шутливый, равноправный тон, которым разговаривает мистер Фаррадей и незнакомцы на пирсе в Уэймуте. Обрамляет всю книгу: в прологе он кажется Стивенсу обременительной обязанностью, в финале — ключом к живому человеческому теплу.', refs: [['prolog.html', 'Пролог'], ['weymouth.html', 'Уэймут']] },
+      { id: 'term-appeasement', kind: 'term', kLabel: 'Эпоха', term: 'Политика умиротворения', body: 'Внешнеполитический курс части британского истеблишмента 1930-х годов, рассчитанный на предотвращение новой большой войны ценой уступок нацистской Германии. Роман показывает, как этот курс питался не только цинизмом, но и устаревшими джентльменскими иллюзиями о «честном договоре».', refs: [['mortimers-pond.html', 'Мортимерс-Понд'], ['taunton.html', 'Тонтон'], ['little-compton.html', 'Литл-Комптон']] }
+    ];
+
+    var appRoot = document.getElementById('app-root');
+    var homeMarkup = appRoot.innerHTML;
+    var homeDocTitle = document.title;
+
+    var proto = window.location.protocol;
+    var multiPageAvailable = (proto === 'file:');
+
+    if (proto === 'http:' || proto === 'https:') {
+      fetch('prolog.html', { cache: 'no-store' })
+        .then(function (res) { return res.ok ? res.text() : ''; })
+        .then(function (txt) {
+          if (txt && txt.indexOf('data-page="prolog"') !== -1) {
+            multiPageAvailable = true;
+          }
+        })
+        .catch(function () { multiPageAvailable = false; });
+    }
+
+    function safeGet(key, fallback) {
+      try {
+        var raw = window.localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch (e) { return fallback; }
+    }
+    function safeSet(key, val) {
+      try { window.localStorage.setItem(key, JSON.stringify(val)); } catch (e) {}
+    }
+    function getPrefs() {
+      var d = { theme: 'paper', size: 18.5, font: 'serif', spacing: 'normal' };
+      var p = safeGet(STORAGE_PREFS, null);
+      if (!p || typeof p !== 'object') return d;
+      return {
+        theme: ['paper', 'sepia', 'night'].indexOf(p.theme) > -1 ? p.theme : d.theme,
+        size: typeof p.size === 'number' && p.size >= 15 && p.size <= 23 ? p.size : d.size,
+        font: p.font === 'sans' ? 'sans' : 'serif',
+        spacing: p.spacing === 'airy' ? 'airy' : 'normal'
+      };
+    }
+    function applyPrefs(prefs) {
+      var r = document.documentElement;
+      r.setAttribute('data-theme', prefs.theme);
+      r.setAttribute('data-font', prefs.font);
+      r.setAttribute('data-spacing', prefs.spacing);
+      r.style.setProperty('--reader-size', prefs.size + 'px');
+      document.querySelectorAll('[data-set-theme]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-set-theme') === prefs.theme ? 'true' : 'false'); });
+      document.querySelectorAll('[data-set-font]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-set-font') === prefs.font ? 'true' : 'false'); });
+      document.querySelectorAll('[data-set-spacing]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-set-spacing') === prefs.spacing ? 'true' : 'false'); });
+      var out = document.getElementById('size-readout');
+      if (out) out.textContent = Math.round(prefs.size * 10) / 10 + ' px';
+    }
+    function getReadIds() {
+      var l = safeGet(STORAGE_READ, []);
+      return Array.isArray(l) ? l : [];
+    }
+    function setRead(id, flag) {
+      var l = getReadIds().filter(function (x) { return x !== id; });
+      if (flag) l.push(id);
+      safeSet(STORAGE_READ, l);
+    }
+    function getBookmarks() {
+      var l = safeGet(STORAGE_BOOKMARKS, []);
+      return Array.isArray(l) ? l : [];
+    }
+    function currentPageId() { return document.body.getAttribute('data-page') || 'index'; }
+    function isReadingPage(id) { return CHAPTERS.some(function (c) { return c.id === id; }); }
+    function chapterById(id) {
+      for (var i = 0; i < CHAPTERS.length; i++) if (CHAPTERS[i].id === id) return CHAPTERS[i];
+      return null;
+    }
+    function getScrollRatio() {
+      var max = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+      return max <= 20 ? 0 : Math.min(1, Math.max(0, window.scrollY / max));
+    }
+
+    function buildChapterMarkup(id) {
+      var d = INLINE_PAGES[id];
+      var plate = d.plate ? '<figure class="chapter-plate"><div class="plate-frame"><div class="plate-inner"><img src="' + d.plate.src + '" alt="' + d.plate.alt + '"></div></div><figcaption class="plate-caption">' + d.plate.cap + '</figcaption></figure>' : '';
+      var ledger = '';
+      if (d.ledger && d.ledger.length) {
+        ledger = '<section class="chapter-ledger" aria-label="Сведения о главе">' + d.ledger.map(function (row) {
+          return '<div class="ledger-row"><span class="ledger-key">' + row[0] + '</span><span class="ledger-val">' + row[1] + '</span></div>';
+        }).join('') + '</section>';
+      }
+      var notes = '';
+      if (d.notes && d.notes.length) {
+        notes = '<section class="notes-block" aria-label="Примечания"><h2 class="notes-title">Примечания</h2><ol class="notes-list">' + d.notes.map(function (n, idx) {
+          return '<li id="fn' + (idx + 1) + '">' + n + '</li>';
+        }).join('') + '</ol></section>';
+      }
+      return '<main class="reading-wrap view-enter">' +
+        '<nav class="breadcrumbs" aria-label="Навигация"><a href="index.html">Остаток дня</a><span aria-hidden="true">/</span><span>' + d.crumb + '</span></nav>' +
+        '<header class="chapter-head">' +
+          '<p class="chapter-eyebrow">' + d.eyebrow + '</p>' +
+          '<h1 class="chapter-title">' + d.title + '</h1>' +
+          '<p class="chapter-subtitle">' + d.subtitle + '</p>' +
+          '<div class="chapter-meta"><span>' + d.meta + '</span>' +
+          '<button type="button" class="inline-bookmark" id="inline-bookmark" aria-pressed="false"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4V4z"/></svg><span>В закладки</span></button></div>' +
+        '</header>' +
+        plate +
+        '<article class="prose">' + d.body + '</article>' +
+        ledger + notes +
+        '<div class="finish-row"><button type="button" class="done-toggle" id="done-toggle" aria-pressed="false">Отметить главу прочитанной</button></div>' +
+        '<nav class="pager" aria-label="Переход между страницами">' +
+          '<a class="pager-link" href="' + d.prev.href + '" data-pager="prev"><span class="pager-dir">' + d.prev.dir + '</span><span class="pager-name">' + d.prev.name + '</span></a>' +
+          '<a class="pager-link pager-next" href="' + d.next.href + '" data-pager="next"><span class="pager-dir">' + d.next.dir + '</span><span class="pager-name">' + d.next.name + '</span></a>' +
+        '</nav>' +
+        '<p class="shortcut-hint">Клавиши ← и → листают главы · B сохраняет закладку</p>' +
+      '</main>';
+    }
+
+    function buildGlossaryMarkup() {
+      var list = GLOSSARY_ENTRIES.map(function (e) {
+        return '<article class="glossary-entry" id="' + e.id + '" data-kind="' + e.kind + '">' +
+          '<div class="glossary-entry-head"><h2 class="glossary-term">' + e.term + '</h2><span class="glossary-kind">' + e.kLabel + '</span></div>' +
+          (e.sub ? '<p class="glossary-sub">' + e.sub + '</p>' : '') +
+          '<p class="glossary-body">' + e.body + '</p>' +
+          '<p class="glossary-refs">Главы: ' + e.refs.map(function (r) { return '<a href="' + r[0] + '">' + r[1] + '</a>'; }).join(' ') + '</p>' +
+        '</article>';
+      }).join('');
+      return '<main class="reading-wrap view-enter">' +
+        '<nav class="breadcrumbs" aria-label="Навигация"><a href="index.html">Остаток дня</a><span aria-hidden="true">/</span><span>Справочник</span></nav>' +
+        '<header class="chapter-head"><p class="chapter-eyebrow">Справочник издания</p><h1 class="chapter-title">Герои, места и реалии</h1><p class="chapter-subtitle">Указатель основных лиц, остановок шестидневного путешествия и ключевых понятий романа.</p></header>' +
+        '<div class="filter-bar" role="group" aria-label="Фильтр записей">' +
+          '<button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Все записи</button>' +
+          '<button type="button" class="filter-btn" data-filter="hero" aria-pressed="false">Герои</button>' +
+          '<button type="button" class="filter-btn" data-filter="place" aria-pressed="false">Места</button>' +
+          '<button type="button" class="filter-btn" data-filter="term" aria-pressed="false">Понятия и эпоха</button>' +
+        '</div>' +
+        '<section class="glossary-list" aria-label="Словарь">' + list + '</section>' +
+        '<nav class="pager" aria-label="Переход между страницами">' +
+          '<a class="pager-link" href="index.html"><span class="pager-dir">← Оглавление</span><span class="pager-name">К списку всех глав</span></a>' +
+          '<a class="pager-link pager-next" href="o-knige.html"><span class="pager-dir">Далее →</span><span class="pager-name">О романе и маршруте</span></a>' +
+        '</nav>' +
+      '</main>';
+    }
+
+    function buildAboutMarkup() {
+      var dates = [
+        ['1900-е', 'Гибель старшего брата Стивенса, Леонарда, в англо-бурской войне. Позже отец Стивенса безупречно прислуживает виновному в этой трагедии генералу.'],
+        ['1920-е', 'После Первой мировой войны друг лорда Дарлингтона, немецкий офицер Бремман, разоряется и кончает с собой. Дарлингтон решает добиваться пересмотра Версальского мира.'],
+        ['1922', 'На службу в Дарлингтон-холл одновременно поступают молодая экономка мисс Кентон и престарелый отец Стивенса. Эпизод с падением у садовой беседки.'],
+        ['Март 1923', 'Неофициальная международная конференция в Дарлингтон-холле. В ночь решающего ужина отец Стивенса умирает на чердаке; сын не покидает гостей.'],
+        ['1930-е', 'Сближение лорда Дарлингтона с кружком Освальда Мосли и немецкой дипломатией. Увольнение двух еврейских горничных — Рут и Сары.'],
+        ['1936', 'Тайная встреча британского премьер-министра и посла Риббентропа. В тот же вечер мисс Кентон объявляет о помолвке с мистером Бенном и вскоре покидает усадьбу.'],
+        ['1939–1953', 'Вторая мировая война, гибель Реджинальда Кардинала в Бельгии, проигранный Дарлингтоном судебный иск о клевете, его уход из жизни и продажа поместья мистеру Фаррадею.'],
+        ['Июль 1956', 'Шесть дней путешествия Стивенса на «Форде» в Корнуолл и Уэймут. На этом же историческом фоне в мире разворачивается Суэцкий кризис.'],
+        ['1989 / 1993', 'Выход романа и Букеровская премия (1989). Экранизация Джеймса Айвори с Энтони Хопкинсом и Эммой Томпсон (1993).']
+      ].map(function (t) { return '<li><span class="timeline-year">' + t[0] + '</span><span class="timeline-text">' + t[1] + '</span></li>'; }).join('');
+      return '<main class="reading-wrap view-enter">' +
+        '<nav class="breadcrumbs" aria-label="Навигация"><a href="index.html">Остаток дня</a><span aria-hidden="true">/</span><span>О романе и маршруте</span></nav>' +
+        '<header class="chapter-head"><p class="chapter-eyebrow">Путевой лист и хроника</p><h1 class="chapter-title">О романе, маршруте и времени</h1><p class="chapter-subtitle">Шесть дней дороги из Оксфордшира к западному побережью и двойная хронология воспоминаний (1922–1956).</p></header>' +
+        '<div class="prose"><p>«Остаток дня» (<em>The Remains of the Day</em>, 1989) выстроен как путевой дневник. Чем дальше «Форд» уходит от Дарлингтон-холла через западные графства, тем глубже рассказчик опускается во времени — к ключевым эпизодам межвоенного двадцатилетия. Нажмите любую точку на схеме ниже, чтобы прочесть заметку об остановке и перейти к главе.</p></div>' +
+        '<section class="route-card" aria-label="Схема шестидневного маршрута">' +
+          '<svg class="route-svg" viewBox="0 0 640 310" role="img" aria-label="Схема маршрута Стивенса по южной Англии">' +
+            '<path class="route-land" d="M22,262 L78,225 L126,188 L175,146 L236,126 L296,102 L348,66 L418,22 L620,22 L620,176 L562,190 L504,198 L452,216 L396,216 L342,208 L286,218 L228,246 L168,258 L108,278 L48,288 Z"/>' +
+            '<text class="route-county" x="490" y="64">Оксфордшир</text><text class="route-county" x="424" y="132">Уилтшир</text><text class="route-county" x="285" y="142">Сомерсет</text><text class="route-county" x="352" y="182">Дорсет</text><text class="route-county" x="210" y="192">Девон</text><text class="route-county" x="108" y="236">Корнуолл</text><text class="route-sea-label" x="330" y="268">Пролив Ла-Манш</text>' +
+            '<path class="route-path" d="M542,84 C505,112 480,136 456,154 C432,172 414,178 394,186 C362,188 334,172 308,162 C272,178 242,198 214,214 C180,228 152,240 124,250 C198,252 294,234 382,214"/>' +
+            '<g class="route-node is-active" data-stop="darlington" tabindex="0" role="button" aria-pressed="true"><circle class="dot-outer" cx="542" cy="84" r="9"/><circle class="dot-inner" cx="542" cy="84" r="3.6"/><text x="542" y="66" text-anchor="middle">Дарлингтон-холл</text></g>' +
+            '<g class="route-node" data-stop="salisbury" tabindex="0" role="button" aria-pressed="false"><circle class="dot-outer" cx="456" cy="154" r="8"/><circle class="dot-inner" cx="456" cy="154" r="3.2"/><text x="472" y="158">Солсбери</text></g>' +
+            '<g class="route-node" data-stop="mortimer" tabindex="0" role="button" aria-pressed="false"><circle class="dot-outer" cx="394" cy="186" r="8"/><circle class="dot-inner" cx="394" cy="186" r="3.2"/><text x="410" y="191">Мортимерс-Понд</text></g>' +
+            '<g class="route-node" data-stop="taunton" tabindex="0" role="button" aria-pressed="false"><circle class="dot-outer" cx="308" cy="162" r="8"/><circle class="dot-inner" cx="308" cy="162" r="3.2"/><text x="308" y="146" text-anchor="middle">Тонтон</text></g>' +
+            '<g class="route-node" data-stop="moscombe" tabindex="0" role="button" aria-pressed="false"><circle class="dot-outer" cx="214" cy="214" r="8"/><circle class="dot-inner" cx="214" cy="214" r="3.2"/><text x="200" y="206" text-anchor="end">Москомб</text></g>' +
+            '<g class="route-node" data-stop="compton" tabindex="0" role="button" aria-pressed="false"><circle class="dot-outer" cx="124" cy="250" r="8"/><circle class="dot-inner" cx="124" cy="250" r="3.2"/><text x="124" y="274" text-anchor="middle">Литл-Комптон</text></g>' +
+            '<g class="route-node" data-stop="weymouth" tabindex="0" role="button" aria-pressed="false"><circle class="dot-outer" cx="382" cy="214" r="8.5"/><circle class="dot-inner" cx="382" cy="214" r="3.4"/><text x="382" y="236" text-anchor="middle">Уэймут</text></g>' +
+          '</svg>' +
+          '<div class="route-detail" aria-live="polite"><div class="route-detail-copy"><p class="route-detail-day" id="route-day">' + ROUTE_STOPS.darlington.day + '</p><h2 class="route-detail-title" id="route-title">' + ROUTE_STOPS.darlington.title + '</h2><p class="route-detail-desc" id="route-desc">' + ROUTE_STOPS.darlington.desc + '</p></div><a class="link-quiet" id="route-link" href="prolog.html">Открыть пролог →</a></div>' +
+        '</section>' +
+        '<section><h2 class="toc-heading">Двойная хронология</h2><ul class="timeline">' + dates + '</ul></section>' +
+        '<section class="notes-block"><h2 class="notes-title">Об этом издании</h2><p class="edition-note" style="margin-top:0">Данное многостраничное издание-путеводитель представляет собой авторский редакционный пересказ романа Кадзуо Исигуро «Остаток дня» по оригинальному делению на пролог и дневниковые записи, дополненный разбором ключевых сцен, примечаниями, словарём героев и схемой маршрута. Оно не содержит полного текста романа и не воспроизводит опубликованный русский перевод, охраняемые авторским правом.</p><p class="edition-note">Все читательские настройки — выбор темы бумаги, размер и начертание шрифта, межстрочный интервал, отметки о прочитанных главах и закладки — сохраняются локально в вашем браузере.</p></section>' +
+        '<nav class="pager" aria-label="Переход между страницами">' +
+          '<a class="pager-link" href="personazhi.html"><span class="pager-dir">← Справочник</span><span class="pager-name">Герои, места и реалии</span></a>' +
+          '<a class="pager-link pager-next" href="prolog.html"><span class="pager-dir">К книге →</span><span class="pager-name">Начать с пролога</span></a>' +
+        '</nav>' +
+      '</main>';
+    }
+
+    function createOverlays() {
+      var pop = document.createElement('div');
+      pop.id = 'settings-popover';
+      pop.className = 'settings-popover';
+      pop.setAttribute('role', 'dialog');
+      pop.setAttribute('aria-label', 'Настройки чтения');
+      pop.hidden = true;
+      pop.innerHTML =
+        '<div class="setting-group"><div class="setting-label"><span>Тема бумаги</span></div><div class="theme-row">' +
+          '<button type="button" class="theme-chip" data-set-theme="paper" aria-pressed="true"><span class="theme-swatch swatch-paper"></span>Бумага</button>' +
+          '<button type="button" class="theme-chip" data-set-theme="sepia" aria-pressed="false"><span class="theme-swatch swatch-sepia"></span>Сепия</button>' +
+          '<button type="button" class="theme-chip" data-set-theme="night" aria-pressed="false"><span class="theme-swatch swatch-night"></span>Ночь</button>' +
+        '</div></div>' +
+        '<div class="setting-group"><div class="setting-label"><span>Размер текста</span><span id="size-readout" class="size-readout">18.5 px</span></div><div class="stepper-row">' +
+          '<button type="button" class="seg-btn" id="size-dec">А−</button><button type="button" class="seg-btn" id="size-reset">Сброс</button><button type="button" class="seg-btn" id="size-inc">А+</button>' +
+        '</div></div>' +
+        '<div class="setting-group"><div class="setting-label"><span>Шрифт</span></div><div class="seg-two">' +
+          '<button type="button" class="seg-btn" data-set-font="serif" aria-pressed="true">С засечками</button><button type="button" class="seg-btn" data-set-font="sans" aria-pressed="false">Без засечек</button>' +
+        '</div></div>' +
+        '<div class="setting-group"><div class="setting-label"><span>Межстрочный интервал</span></div><div class="seg-two">' +
+          '<button type="button" class="seg-btn" data-set-spacing="normal" aria-pressed="true">Обычный</button><button type="button" class="seg-btn" data-set-spacing="airy" aria-pressed="false">Свободный</button>' +
+        '</div></div>';
+      document.body.appendChild(pop);
+
+      var bd = document.createElement('div');
+      bd.id = 'drawer-backdrop';
+      bd.className = 'drawer-backdrop';
+      bd.hidden = true;
+      document.body.appendChild(bd);
+
+      var dr = document.createElement('aside');
+      dr.id = 'reader-drawer';
+      dr.className = 'drawer';
+      dr.setAttribute('role', 'dialog');
+      dr.setAttribute('aria-modal', 'true');
+      dr.setAttribute('aria-label', 'Оглавление и закладки');
+      dr.hidden = true;
+      dr.innerHTML =
+        '<div class="drawer-head"><div class="drawer-tabs" role="tablist">' +
+          '<button type="button" class="drawer-tab" role="tab" data-drawer-tab="toc" aria-selected="true">Оглавление</button>' +
+          '<button type="button" class="drawer-tab" role="tab" data-drawer-tab="bookmarks" aria-selected="false">Закладки</button>' +
+        '</div><button type="button" class="drawer-close" id="drawer-close" aria-label="Закрыть панель">✕</button></div>' +
+        '<div class="drawer-body" id="drawer-body"></div>';
+      document.body.appendChild(dr);
+
+      var fn = document.createElement('div');
+      fn.id = 'fn-popover';
+      fn.className = 'fn-popover';
+      fn.setAttribute('role', 'dialog');
+      fn.hidden = true;
+      fn.innerHTML = '<div class="fn-popover-head"><span id="fn-popover-label">Примечание</span><button type="button" id="fn-popover-close" aria-label="Закрыть примечание">✕</button></div><p class="fn-popover-text" id="fn-popover-text"></p>';
+      document.body.appendChild(fn);
+    }
+
+    createOverlays();
+
+    var settingsEl = document.getElementById('settings-popover');
+    var drawerEl = document.getElementById('reader-drawer');
+    var backdropEl = document.getElementById('drawer-backdrop');
+    var fnEl = document.getElementById('fn-popover');
+    var activeTab = 'toc';
+    var prefs = getPrefs();
+    applyPrefs(prefs);
+
+    function closeSettings() {
+      settingsEl.hidden = true;
+      document.getElementById('btn-settings').setAttribute('aria-expanded', 'false');
+    }
+    function closeFootnote() { fnEl.hidden = true; }
+    function closeDrawer() {
+      if (drawerEl.hidden) return;
+      backdropEl.classList.remove('is-open');
+      drawerEl.classList.remove('is-open');
+      setTimeout(function () { backdropEl.hidden = true; drawerEl.hidden = true; }, 220);
+      document.getElementById('btn-toc').setAttribute('aria-expanded', 'false');
+    }
+    function saveBookmark(force) {
+      var id = currentPageId();
+      var ch = chapterById(id);
+      if (!ch) return;
+      var list = getBookmarks();
+      var idx = -1;
+      for (var i = 0; i < list.length; i++) if (list[i].id === id) { idx = i; break; }
+      if (idx > -1 && !force) {
+        list.splice(idx, 1);
+      } else {
+        if (idx > -1) list.splice(idx, 1);
+        list.unshift({ id: ch.id, href: ch.href, title: ch.title, sub: ch.short, ratio: getScrollRatio() });
+      }
+      safeSet(STORAGE_BOOKMARKS, list.slice(0, 18));
+    }
+    function syncUI() {
+      var id = currentPageId();
+      var reads = getReadIds();
+      var bms = getBookmarks();
+      var hasBm = bms.some(function (b) { return b.id === id; });
+
+      document.querySelectorAll('[data-top]').forEach(function (a) {
+        if (a.getAttribute('data-top') === id) a.setAttribute('aria-current', 'page');
+        else a.removeAttribute('aria-current');
+      });
+      document.getElementById('btn-bookmark').classList.toggle('is-active', hasBm);
+
+      var inBm = document.getElementById('inline-bookmark');
+      if (inBm) {
+        inBm.classList.toggle('is-active', hasBm);
+        inBm.setAttribute('aria-pressed', hasBm ? 'true' : 'false');
+        inBm.querySelector('span').textContent = hasBm ? 'В закладках' : 'В закладки';
+      }
+      var doneBtn = document.getElementById('done-toggle');
+      if (doneBtn) {
+        var isDone = reads.indexOf(id) > -1;
+        doneBtn.classList.toggle('is-done', isDone);
+        doneBtn.setAttribute('aria-pressed', isDone ? 'true' : 'false');
+        doneBtn.textContent = isDone ? '✓ Глава отмечена прочитанной' : 'Отметить главу прочитанной';
+      }
+      var counter = document.getElementById('toc-counter');
+      if (counter) counter.textContent = 'Прочитано ' + reads.length + ' из ' + CHAPTERS.length;
+      document.querySelectorAll('[data-toc-id]').forEach(function (row) {
+        var tag = row.querySelector('.toc-read-tag');
+        if (tag) tag.hidden = reads.indexOf(row.getAttribute('data-toc-id')) === -1;
+      });
+      var strip = document.getElementById('resume-strip');
+      if (strip) {
+        var last = safeGet(STORAGE_LAST, null);
+        var ch = last && last.id ? chapterById(last.id) : null;
+        if (!ch) {
+          strip.hidden = true;
+        } else {
+          var pct = last.ratio > 0.03 ? ' · ' + Math.round(last.ratio * 100) + '%' : '';
+          strip.querySelector('[data-resume-meta]').textContent = 'Вы остановились здесь' + pct;
+          strip.querySelector('[data-resume-title]').textContent = ch.short + '. ' + ch.title;
+          var lnk = strip.querySelector('[data-resume-link]');
+          lnk.setAttribute('href', ch.href + (last.ratio > 0.03 ? '?bm=' + last.ratio.toFixed(3) : ''));
+          lnk.setAttribute('data-bm-ratio', last.ratio || 0);
+          strip.hidden = false;
+        }
+      }
+    }
+    function renderDrawer() {
+      var body = document.getElementById('drawer-body');
+      var id = currentPageId();
+      var reads = getReadIds();
+      document.querySelectorAll('[data-drawer-tab]').forEach(function (t) {
+        t.setAttribute('aria-selected', t.getAttribute('data-drawer-tab') === activeTab ? 'true' : 'false');
+      });
+      if (activeTab === 'toc') {
+        var groups = ['Пролог', 'Шесть дней путешествия', 'Послесловие'];
+        var out = '';
+        groups.forEach(function (g) {
+          out += '<p class="drawer-group-title">' + g + '</p><ul class="drawer-list">';
+          CHAPTERS.filter(function (c) { return c.group === g; }).forEach(function (ch) {
+            out += '<li><a class="drawer-link' + (ch.id === id ? ' is-current' : '') + '" href="' + ch.href + '">' +
+              '<span><span class="drawer-link-title">' + ch.short + '. ' + ch.title + '</span><span class="drawer-link-meta">' + ch.meta + '</span></span>' +
+              (reads.indexOf(ch.id) > -1 ? '<span class="read-mark" title="Прочитано"></span>' : '') +
+            '</a></li>';
+          });
+          out += '</ul>';
+        });
+        out += '<p class="drawer-group-title">Приложения</p><ul class="drawer-list">' +
+          '<li><a class="drawer-link' + (id === 'index' ? ' is-current' : '') + '" href="index.html"><span><span class="drawer-link-title">Главная и полное оглавление</span></span></a></li>' +
+          '<li><a class="drawer-link' + (id === 'personazhi' ? ' is-current' : '') + '" href="personazhi.html"><span><span class="drawer-link-title">Герои, места и реалии</span><span class="drawer-link-meta">справочник</span></span></a></li>' +
+          '<li><a class="drawer-link' + (id === 'o-knige' ? ' is-current' : '') + '" href="o-knige.html"><span><span class="drawer-link-title">О романе, маршруте и хронологии</span><span class="drawer-link-meta">карта и даты</span></span></a></li>' +
+          '</ul>';
+        body.innerHTML = out;
+      } else {
+        var bms = getBookmarks();
+        var s = isReadingPage(id) ? '<button type="button" class="drawer-action" id="drawer-add-bm">Сохранить текущее место в закладках</button>' : '';
+        if (!bms.length) {
+          s += '<p class="empty-note">Пока нет сохранённых закладок. Во время чтения нажмите значок закладки в верхней строке — страница и место прокрутки сохранятся в вашем браузере.</p>';
+        } else {
+          bms.forEach(function (bm, i) {
+            var q = bm.ratio > 0.03 ? '?bm=' + bm.ratio.toFixed(3) : '';
+            s += '<div class="bookmark-item"><a class="bookmark-item-link" href="' + bm.href + q + '" data-bm-ratio="' + bm.ratio + '"><span class="drawer-link-title">' + bm.title + '</span><span class="drawer-link-meta">' + bm.sub + ' · ' + Math.round(bm.ratio * 100) + '%</span></a><button type="button" class="bookmark-remove" data-rm="' + i + '">Убрать</button></div>';
+          });
+        }
+        body.innerHTML = s;
+        var add = document.getElementById('drawer-add-bm');
+        if (add) add.onclick = function () { saveBookmark(true); renderDrawer(); syncUI(); };
+        body.querySelectorAll('[data-rm]').forEach(function (btn) {
+          btn.onclick = function () {
+            var l = getBookmarks();
+            l.splice(parseInt(btn.getAttribute('data-rm'), 10), 1);
+            safeSet(STORAGE_BOOKMARKS, l);
+            renderDrawer();
+            syncUI();
+          };
+        });
+      }
+    }
+    function openDrawer(tab) {
+      closeSettings();
+      closeFootnote();
+      activeTab = tab;
+      renderDrawer();
+      backdropEl.hidden = false;
+      drawerEl.hidden = false;
+      requestAnimationFrame(function () {
+        backdropEl.classList.add('is-open');
+        drawerEl.classList.add('is-open');
+      });
+      document.getElementById('btn-toc').setAttribute('aria-expanded', 'true');
+    }
+
+    function updateProgress() {
+      var id = currentPageId();
+      var r = getScrollRatio();
+      document.getElementById('progress-fill').style.width = isReadingPage(id) ? (r * 100).toFixed(2) + '%' : '0%';
+      if (isReadingPage(id)) {
+        safeSet(STORAGE_LAST, { id: id, ratio: r });
+        if (r >= 0.86 && getReadIds().indexOf(id) === -1) {
+          setRead(id, true);
+          syncUI();
+        }
+      }
+    }
+
+    function bindViewControls() {
+      var inBm = document.getElementById('inline-bookmark');
+      if (inBm) inBm.onclick = function () { saveBookmark(false); syncUI(); };
+      var done = document.getElementById('done-toggle');
+      if (done) done.onclick = function () {
+        var id = currentPageId();
+        setRead(id, getReadIds().indexOf(id) === -1);
+        syncUI();
+      };
+      document.querySelectorAll('.fn-ref').forEach(function (ref) {
+        ref.onclick = function (ev) {
+          ev.preventDefault();
+          var target = document.getElementById(ref.getAttribute('href').slice(1));
+          if (target) {
+            closeSettings();
+            document.getElementById('fn-popover-label').textContent = 'Примечание ' + ref.textContent.replace(/[\[\]]/g, '');
+            document.getElementById('fn-popover-text').innerHTML = target.innerHTML;
+            fnEl.hidden = false;
+          }
+        };
+      });
+      document.querySelectorAll('[data-filter]').forEach(function (btn) {
+        btn.onclick = function () {
+          var kind = btn.getAttribute('data-filter');
+          document.querySelectorAll('[data-filter]').forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+          document.querySelectorAll('.glossary-entry').forEach(function (el) { el.hidden = kind !== 'all' && el.getAttribute('data-kind') !== kind; });
+        };
+      });
+      var nodes = document.querySelectorAll('.route-node');
+      if (nodes.length) {
+        var pick = function (key) {
+          var st = ROUTE_STOPS[key];
+          if (!st) return;
+          nodes.forEach(function (n) {
+            var on = n.getAttribute('data-stop') === key;
+            n.classList.toggle('is-active', on);
+            n.setAttribute('aria-pressed', on ? 'true' : 'false');
+          });
+          document.getElementById('route-day').textContent = st.day;
+          document.getElementById('route-title').textContent = st.title;
+          document.getElementById('route-desc').textContent = st.desc;
+          var rl = document.getElementById('route-link');
+          rl.textContent = st.label;
+          rl.setAttribute('href', st.href);
+        };
+        nodes.forEach(function (n) {
+          n.onclick = function () { pick(n.getAttribute('data-stop')); };
+          n.onkeydown = function (ev) { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); pick(n.getAttribute('data-stop')); } };
+        });
+      }
+      syncUI();
+      updateProgress();
+    }
+
+    function openInlinePage(pageId, anchor, ratio, pushHash) {
+      closeSettings();
+      closeDrawer();
+      closeFootnote();
+      if (pageId === 'index') {
+        document.body.setAttribute('data-page', 'index');
+        document.title = homeDocTitle;
+        appRoot.innerHTML = homeMarkup;
+      } else if (INLINE_PAGES[pageId]) {
+        document.body.setAttribute('data-page', pageId);
+        document.title = INLINE_PAGES[pageId].docTitle;
+        appRoot.innerHTML = buildChapterMarkup(pageId);
+      } else if (pageId === 'personazhi') {
+        document.body.setAttribute('data-page', 'personazhi');
+        document.title = 'Герои, места и реалии — Остаток дня — Кадзуо Исигуро';
+        appRoot.innerHTML = buildGlossaryMarkup();
+      } else if (pageId === 'o-knige') {
+        document.body.setAttribute('data-page', 'o-knige');
+        document.title = 'О романе и маршруте — Остаток дня — Кадзуо Исигуро';
+        appRoot.innerHTML = buildAboutMarkup();
+      } else {
+        return false;
+      }
+      if (pushHash) {
+        try {
+          var nextHash = pageId === 'index' ? '' : '#' + pageId + (anchor ? '/' + anchor : '');
+          if (window.location.hash !== nextHash) {
+            window.history.pushState({ pageId: pageId, anchor: anchor || '' }, '', nextHash || window.location.pathname);
+          }
+        } catch (e) {}
+      }
+      bindViewControls();
+      if (anchor) {
+        var el = document.getElementById(anchor);
+        if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); return true; }
+      }
+      if (ratio && ratio > 0.02 && ratio <= 1) {
+        setTimeout(function () {
+          var max = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+          window.scrollTo({ top: Math.round(max * ratio), behavior: 'smooth' });
+        }, 60);
+      } else {
+        window.scrollTo({ top: 0, behavior: 'auto' });
+      }
+      return true;
+    }
+
+    document.addEventListener('click', function (ev) {
+      var a = ev.target.closest('a[href]');
+      if (a && !ev.metaKey && !ev.ctrlKey && !ev.shiftKey && !ev.altKey) {
+        var href = a.getAttribute('href');
+        if (href && /\.html([?#].*)?$/.test(href) && !/^https?:/i.test(href) && !multiPageAvailable) {
+          var m = href.match(/^([a-z0-9-]+)\.html(?:\?bm=([0-9.]+))?(?:#([a-z0-9-]+))?$/i);
+          if (m) {
+            var rAttr = a.getAttribute('data-bm-ratio');
+            var ratio = rAttr ? parseFloat(rAttr) : (m[2] ? parseFloat(m[2]) : 0);
+            if (openInlinePage(m[1], m[3] || '', ratio, true)) {
+              ev.preventDefault();
+              return;
+            }
+          }
+        }
+      }
+      if (!settingsEl.hidden && !settingsEl.contains(ev.target) && !document.getElementById('btn-settings').contains(ev.target)) closeSettings();
+      if (!fnEl.hidden && !fnEl.contains(ev.target) && !ev.target.closest('.fn-ref')) closeFootnote();
+    });
+
+    window.addEventListener('hashchange', function () {
+      if (multiPageAvailable) return;
+      var raw = window.location.hash.replace(/^#/, '');
+      if (!raw) { openInlinePage('index', '', 0, false); return; }
+      var parts = raw.split('/');
+      openInlinePage(parts[0], parts[1] || '', 0, false);
+    });
+
+    document.getElementById('btn-settings').addEventListener('click', function () {
+      closeDrawer(); closeFootnote();
+      var open = settingsEl.hidden;
+      settingsEl.hidden = !open;
+      this.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    document.getElementById('btn-toc').addEventListener('click', function () { openDrawer('toc'); });
+    document.getElementById('btn-bookmark').addEventListener('click', function () {
+      if (isReadingPage(currentPageId())) { saveBookmark(true); syncUI(); }
+      openDrawer('bookmarks');
+    });
+    document.getElementById('drawer-close').addEventListener('click', closeDrawer);
+    backdropEl.addEventListener('click', closeDrawer);
+    document.getElementById('fn-popover-close').addEventListener('click', closeFootnote);
+    document.querySelectorAll('[data-drawer-tab]').forEach(function (t) {
+      t.addEventListener('click', function () { activeTab = t.getAttribute('data-drawer-tab'); renderDrawer(); });
+    });
+    document.querySelectorAll('[data-set-theme]').forEach(function (b) {
+      b.addEventListener('click', function () { prefs.theme = b.getAttribute('data-set-theme'); applyPrefs(prefs); safeSet(STORAGE_PREFS, prefs); });
+    });
+    document.querySelectorAll('[data-set-font]').forEach(function (b) {
+      b.addEventListener('click', function () { prefs.font = b.getAttribute('data-set-font'); applyPrefs(prefs); safeSet(STORAGE_PREFS, prefs); });
+    });
+    document.querySelectorAll('[data-set-spacing]').forEach(function (b) {
+      b.addEventListener('click', function () { prefs.spacing = b.getAttribute('data-set-spacing'); applyPrefs(prefs); safeSet(STORAGE_PREFS, prefs); });
+    });
+    document.getElementById('size-dec').addEventListener('click', function () { prefs.size = Math.max(15, Math.round((prefs.size - 1) * 10) / 10); applyPrefs(prefs); safeSet(STORAGE_PREFS, prefs); });
+    document.getElementById('size-inc').addEventListener('click', function () { prefs.size = Math.min(23, Math.round((prefs.size + 1) * 10) / 10); applyPrefs(prefs); safeSet(STORAGE_PREFS, prefs); });
+    document.getElementById('size-reset').addEventListener('click', function () { prefs.size = 18.5; applyPrefs(prefs); safeSet(STORAGE_PREFS, prefs); });
+
+    document.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape') { closeSettings(); closeDrawer(); closeFootnote(); return; }
+      if (ev.target && (ev.target.tagName === 'INPUT' || ev.target.tagName === 'TEXTAREA' || ev.metaKey || ev.ctrlKey || ev.altKey)) return;
+      if (ev.key === 'ArrowLeft') { var p = document.querySelector('[data-pager="prev"]'); if (p) p.click(); }
+      else if (ev.key === 'ArrowRight') { var n = document.querySelector('[data-pager="next"]'); if (n) n.click(); }
+      else if (ev.key.toLowerCase() === 'b' && isReadingPage(currentPageId())) { saveBookmark(false); syncUI(); }
+    });
+
+    var ticking = false;
+    window.addEventListener('scroll', function () {
+      if (!ticking) {
+        requestAnimationFrame(function () { updateProgress(); ticking = false; });
+        ticking = true;
+      }
+    }, { passive: true });
+
+    var initHash = window.location.hash.replace(/^#/, '');
+    if (initHash && !multiPageAvailable) {
+      var hp = initHash.split('/');
+      if (!openInlinePage(hp[0], hp[1] || '', 0, false)) bindViewControls();
+    } else {
+      bindViewControls();
+    }
+  })();
+  </script>
+</body>
+</html>
