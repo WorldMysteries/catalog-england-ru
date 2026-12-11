@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Тихий американец — Грэм Грин: многостраничное HTML-издание</title>
+<meta name="description" content="«Тихий американец» (The Quiet American, 1955) Грэма Грина: многостраничное HTML-издание с подробным пересказом тринадцати глав, ключевыми сценами, словарём героев, послесловием, лентой прогресса, закладками и тремя темами оформления. Работает автономно.">
+<style>
+:root{
+  --bg:#f7f2e7; --bg2:#fffdf6; --ink:#211d18; --soft:#3d372e; --muted:#726859;
+  --rule:#ddd2bd; --rule2:#c8bba0; --accent:#8d2c21; --accentink:#fffdf6;
+  --serif:Georgia,"Iowan Old Style","Palatino Linotype","Book Antiqua","Times New Roman",serif;
+  --sans:ui-sans-serif,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+html[data-theme="sepia"]{--bg:#eaddc4;--bg2:#f4e9d2;--ink:#2a2016;--soft:#4a3a29;--muted:#7a6850;--rule:#cdbb9b;--rule2:#b4a07d;--accent:#8d3b21;--accentink:#f4e9d2}
+html[data-theme="night"]{--bg:#14181b;--bg2:#1b2024;--ink:#d7d9d8;--soft:#b3b7b4;--muted:#8b9492;--rule:#2c3439;--rule2:#3d474d;--accent:#d08a5c;--accentink:#1b2024}
+
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+body{
+  margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);
+  line-height:1.65;-webkit-font-smoothing:antialiased;
+}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:radial-gradient(120% 60% at 50% -10%,rgba(255,255,255,.5),transparent 60%),
+             radial-gradient(100% 50% at 100% 100%,rgba(120,90,40,.07),transparent 60%)}
+html[data-theme="night"] body::before{opacity:.25}
+a{color:var(--accent)}
+h1,h2,h3{font-weight:500;letter-spacing:-.01em}
+
+#ribbon{position:fixed;top:0;left:0;height:3px;width:0;z-index:60;
+  background:linear-gradient(90deg,var(--accent),#c98a3f)}
+
+.top{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+  padding:.65rem clamp(.85rem,4vw,1.6rem);border-bottom:1px solid var(--rule);
+  background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px)}
+html[data-theme="night"] .top{background:rgba(20,24,27,.86)}
+.top .brand{font-family:var(--sans);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.top nav{margin-left:auto;display:flex;gap:.5rem;align-items:center;font-family:var(--sans);font-size:.72rem}
+.top nav a{color:var(--soft);text-decoration:none;letter-spacing:.08em;text-transform:uppercase;font-size:.68rem}
+.top nav a:hover{color:var(--accent)}
+.top button{font:inherit;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);
+  background:transparent;border:1px solid var(--rule);border-radius:999px;padding:.35rem .7rem;cursor:pointer}
+.top button:hover{border-color:var(--rule2);background:var(--bg2)}
+
+.hero{position:relative;z-index:1;padding:clamp(2rem,7vw,4.5rem) clamp(.85rem,4vw,1.6rem) clamp(2rem,5vw,3.2rem);
+  border-bottom:1px solid var(--rule)}
+.hero .in{max-width:60rem;margin:0 auto;display:grid;gap:clamp(1.4rem,4vw,2.6rem)}
+@media (min-width:860px){.hero .in{grid-template-columns:1.35fr .95fr;align-items:center}}
+.kicker{font-family:var(--sans);font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:0 0 1rem}
+h1{font-size:clamp(2.2rem,7vw,3.5rem);line-height:1.02;margin:0 0 .6rem}
+.author{font-family:var(--sans);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 1.3rem}
+.desc{margin:0 0 1.2rem;font-size:1.06rem;color:var(--soft);max-width:34rem}
+blockquote{margin:0 0 1.6rem;padding:.2rem 0 .2rem 1.1rem;border-left:2px solid var(--rule2);color:var(--soft);font-style:italic}
+blockquote p{margin:0 0 .5rem}
+blockquote footer{font-family:var(--sans);font-style:normal;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.cta{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin:0}
+.btn{display:inline-block;font-family:var(--sans);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--accentink);background:var(--accent);border:1px solid var(--accent);border-radius:999px;
+  padding:.72rem 1.25rem;text-decoration:none;cursor:pointer}
+.btn:hover{opacity:.9;color:var(--accentink)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--rule2)}
+.btn.ghost:hover{border-color:var(--accent);color:var(--accent)}
+.cta .when{font-family:var(--sans);font-size:.7rem;color:var(--muted)}
+
+figure{margin:0}
+svg{width:100%;height:auto;display:block}
+
+#toc{position:relative;z-index:1;padding:clamp(2rem,6vw,3.4rem) clamp(.85rem,4vw,1.6rem) 3rem;max-width:60rem;margin:0 auto}
+.group{margin:0 0 2.2rem}
+.group > h2{font-size:1.2rem;margin:0 0 .35rem}
+.group > .sub{font-family:var(--sans);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 1.1rem}
+ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+ol li{border-bottom:1px solid var(--rule)}
+ol a{display:grid;grid-template-columns:2.6rem 1fr;gap:.2rem .9rem;padding:.9rem .2rem;text-decoration:none;color:var(--ink)}
+@media (min-width:760px){ol a{grid-template-columns:2.6rem 1fr 8rem}}
+ol a:hover{background:var(--bg2)}
+ol a .n{font-family:var(--sans);font-size:.7rem;color:var(--muted);padding-top:.25rem}
+ol a .t{font-size:1.04rem;line-height:1.35}
+ol a .d{grid-column:2;font-size:.9rem;color:var(--muted)}
+ol a .k{grid-column:3;font-family:var(--sans);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-align:right;padding-top:.35rem}
+.appx a .t{font-size:.98rem}
+.toc-note{font-size:.9rem;color:var(--muted);max-width:34rem}
+
+.foot{border-top:1px solid var(--rule);padding:1.8rem clamp(.85rem,4vw,1.6rem) 3rem;
+  font-family:var(--sans);font-size:.74rem;line-height:1.8;color:var(--muted);position:relative;z-index:1}
+.foot .in{max-width:60rem;margin:0 auto;display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:space-between}
+.foot a{color:var(--muted)}
+.foot a:hover{color:var(--accent)}
+kbd{font-family:var(--sans);font-size:.66rem;border:1px solid var(--rule);border-bottom-width:2px;border-radius:3px;padding:.05rem .3rem;background:var(--bg2);color:var(--ink)}
+</style>
+</head>
+<body>
+<div id="ribbon"></div>
+
+<header class="top">
+  <span class="brand">Грэм Грин · Издание-путеводитель</span>
+  <nav>
+    <a href="#toc">Оглавление</a>
+    <a href="personazhi.html">Герои и места</a>
+    <a href="o-knige.html">О романе</a>
+    <button id="themeBtn" type="button">Тема</button>
+  </nav>
+</header>
+
+<section class="hero"><div class="in">
+  <div>
+    <p class="kicker">Многостраничное HTML-издание · 13 страниц чтения</p>
+    <h1>Тихий американец</h1>
+    <p class="author">Грэм Грин · The Quiet American · 1955 · Сайгон</p>
+    <p class="desc">Четыре части, тринадцать глав: смерть под мостом у «Вьё Мулен», разговор в баре «Континенталь», канал в Фат-Диеме, бочка «Диолактона» на свалке и вечер, когда Пайл не пришёл на ужин. Каждая глава — отдельная страница с подробным пересказом, ключевой сценой и перечнем действующих лиц.</p>
+    <blockquote>
+      <p>После ужина я сидел и ждал Пайла в комнате над рю Катина: он обещал зайти к десяти, а часы прошли за полночь.</p>
+      <footer>Первая страница романа</footer>
+    </blockquote>
+    <p class="cta">
+      <a class="btn" href="glava-01.html">Начать чтение</a>
+      <a class="btn ghost" id="resume" href="glava-01.html" hidden>Продолжить</a>
+      <span class="when" id="resumeHint" hidden></span>
+    </p>
+  </div>
+  <figure>
+    <svg viewBox="0 0 400 300" role="img" aria-label="Ночной Сайгон: рю Катина, фонарь, велосипед, ставни и дождь">
+      <g fill="none" stroke="currentColor" stroke-opacity=".55" stroke-width="1.4">
+        <circle cx="318" cy="52" r="26"/>
+        <path d="M0 96 C120 90 280 90 400 96"/>
+        <path d="M0 104 C120 98 280 98 400 104"/>
+        <path d="M0 300 V150 C90 142 310 142 400 150 V300"/>
+      </g>
+      <g fill="currentColor" fill-opacity=".85">
+        <path d="M40 104 V232 h8 V104 Z"/>
+        <path d="M44 232 h-26 l30 22 h26 Z"/>
+        <circle cx="44" cy="86" r="9"/>
+        <circle cx="44" cy="86" r="22" fill-opacity=".14"/>
+        <path d="M300 128 h84 V226 h-84 Z" fill-opacity=".18"/>
+        <path d="M300 128 h84 V226 h-84 Z" fill="none" stroke="currentColor" stroke-opacity=".5"/>
+        <path d="M312 140 h20 v34 h-20 Z M340 140 h20 v34 h-20 Z M312 186 h20 v34 h-20 Z M340 186 h20 v34 h-20 Z" fill-opacity=".5"/>
+        <path d="M120 232 h120 l-14 26 H134 Z" fill-opacity=".35"/>
+        <circle cx="146" cy="268" r="12" fill-opacity=".8"/>
+        <circle cx="212" cy="268" r="12" fill-opacity=".8"/>
+        <path d="M150 232 q22 -22 44 0 q-22 -10 -44 0 Z" fill-opacity=".45"/>
+        <path d="M70 262 q60 -8 130 0 q-65 10 -130 0 Z" fill-opacity=".25"/>
+        <path d="M250 20 l4 22 h-8 Z M252 44 l3 34 h-6 Z" fill-opacity=".2"/>
+      </g>
+    </svg>
+  </figure>
+</div></section>
+
+<section id="toc">
+  <div class="group">
+    <h2>Часть первая — смерть на мосту</h2>
+    <p class="sub">Пять глав · рамка повествования, знакомство, Фаун и Фат-Дием</p>
+    <ol>
+      <li><a href="glava-01.html"><span class="n">Глава 1</span><span class="t">Комната над рю Катина</span><span class="d">Фаулер ждёт Пайла; Виго приводит его в морг опознать утопленника.</span><span class="k">чтение</span></a></li>
+      <li><a href="glava-02.html"><span class="n">Глава 2</span><span class="t">Континенталь и книга Хардинга</span><span class="d">Первая встреча с Пайлом и спор о «третьей силе».</span><span class="k">чтение</span></a></li>
+      <li><a href="glava-03.html"><span class="n">Глава 3</span><span class="t">Фаун</span><span class="d">Танец в «Шале», мисс Хэ и страх Фаулера потерять своё счастье.</span><span class="k">чтение</span></a></li>
+      <li><a href="glava-04.html"><span class="n">Глава 4</span><span class="t">Фат-Дием</span><span class="d">Канал, полный тел, и приезд Пайла с признанием в любви.</span><span class="k">чтение</span></a></li>
+      <li><a href="glava-05.html"><span class="n">Глава 5</span><span class="t">Ночь под миномётами</span><span class="d">Обстрел площади, мёртвый ребёнок и разговор о страхе.</span><span class="k">чтение</span></a></li>
+    </ol>
+  </div>
+
+  <div class="group">
+    <h2>Часть вторая — третья сила</h2>
+    <p class="sub">Три главы · отказ Фаун, ночь в канаве и первая улика</p>
+    <ol>
+      <li><a href="glava-06.html"><span class="n">Глава 1</span><span class="t">«Нет»</span><span class="d">Фаулер переводит чужое признание — и письмо жене в ту же ночь.</span><span class="k">чтение</span></a></li>
+      <li><a href="glava-07.html"><span class="n">Глава 2</span><span class="t">Вышка и храм</span><span class="d">Кончился бензин, ночлег в опорном пункте — и Пайл спасает Фаулера.</span><span class="k">чтение</span></a></li>
+      <li><a href="glava-08.html"><span class="n">Глава 3</span><span class="t">Диолактон</span><span class="d">Телеграмма от жены, свалка Чоу и американская форма для отливки.</span><span class="k">чтение</span></a></li>
+    </ol>
+  </div>
+
+  <div class="group">
+    <h2>Часть третья — пустая комната</h2>
+    <p class="sub">Две главы · потеря Фаун, вертикальная бомбёжка и полдень с взрывом</p>
+    <ol>
+      <li><a href="glava-09.html"><span class="n">Глава 1</span><span class="t">Пустая комната</span><span class="d">Фаун ушла; север, капитан Трюэн и бомбёжка сверху.</span><span class="k">чтение</span></a></li>
+      <li><a href="glava-10.html"><span class="n">Глава 2</span><span class="t">Обеденное время</span><span class="d">Взрыв среди кофеен европейского квартала и объяснение Пайла.</span><span class="k">чтение</span></a></li>
+    </ol>
+  </div>
+
+  <div class="group">
+    <h2>Часть четвертая — убийство</h2>
+    <p class="sub">Три главы · возвращение в «сегодня», сигнал у окна и телеграмма</p>
+    <ol>
+      <li><a href="glava-11.html"><span class="n">Глава 1</span><span class="t">Убитый на большом расстоянии</span><span class="d">Виго приходит с бутылкой; Фаулер лжёт в одно молчание.</span><span class="k">чтение</span></a></li>
+      <li><a href="glava-12.html"><span class="n">Глава 2</span><span class="t">Приглашение к обеду</span><span class="d">Свалка Хенга, книга в руках у окна и пьяный Грейнджер.</span><span class="k">чтение</span></a></li>
+      <li><a href="glava-13.html"><span class="n">Глава 3</span><span class="t">Телеграмма</span><span class="d">Развод получен, Фаун вернулась — и некому сказать «прости».</span><span class="k">чтение</span></a></li>
+    </ol>
+  </div>
+
+  <div class="group appx">
+    <h2>Приложения издания</h2>
+    <p class="sub">Четыре страницы справки</p>
+    <ol>
+      <li><a href="personazhi.html"><span class="n">I</span><span class="t">Герои и места</span><span class="d">Двенадцать персонажей, топография Сайгона и глоссарий реалий.</span><span class="k">справка</span></a></li>
+      <li><a href="o-knige.html"><span class="n">II</span><span class="t">О романе</span><span class="d">История текста, публикации 1955–1956 годов, переводы и экранизации.</span><span class="k">справка</span></a></li>
+      <li><a href="posleslovie.html"><span class="n">III</span><span class="t">Послесловие</span><span class="d">Невинность как диагноз, нейтральность как позиция и цена выбора.</span><span class="k">разбор</span></a></li>
+      <li><a href="izdanie.html"><span class="n">IV</span><span class="t">Об этом издании</span><span class="d">Как устроено чтение, клавиши и как подставить полный текст глав.</span><span class="k">справка</span></a></li>
+    </ol>
+  </div>
+
+  <p class="toc-note">Деление на главы соответствует изданию романа: четыре части, тринадцать глав. Страницы чтения содержат редакционный пересказ, ключевые сцены и списки персонажей, а не текст романа: произведение охраняется авторским правом. Оформление, закладки и позиция чтения хранятся в вашем браузере и работают без сети.</p>
+</section>
+
+<footer class="foot"><div class="in">
+  <span>«Тихий американец» — Грэм Грин, 1955.<br>Многостраничное HTML-издание с пересказом глав и словарём героев.</span>
+  <span>Навигация: <a href="glava-01.html">начало чтения</a>, <a href="personazhi.html">герои и места</a>, <a href="o-knige.html">о романе</a>, <a href="izdanie.html">об издании</a>.<br>Клавиши: <kbd>O</kbd> оглавление · <kbd>T</kbd> тема · <kbd>S</kbd> оформление · <kbd>←</kbd>/<kbd>→</kbd> страницы.</span>
+</div></footer>
+
+<script>
+(function(){
+  "use strict";
+  var THEMES=["paper","sepia","night"], NAMES={paper:"Бумага",sepia:"Сепия",night:"Ночь"};
+  var TITLES={
+    "glava-01":"Глава 1. Комната над рю Катина","glava-02":"Глава 2. Континенталь и книга Хардинга",
+    "glava-03":"Глава 3. Фаун","glava-04":"Глава 4. Фат-Дием","glava-05":"Глава 5. Ночь под миномётами",
+    "glava-06":"Глава 1. «Нет»","glava-07":"Глава 2. Вышка и храм","glava-08":"Глава 3. Диолактон",
+    "glava-09":"Глава 1. Пустая комната","glava-10":"Глава 2. Обеденное время",
+    "glava-11":"Глава 1. Убитый на большом расстоянии","glava-12":"Глава 2. Приглашение к обеду",
+    "glava-13":"Глава 3. Телеграмма"};
+  function read(k){try{return JSON.parse(localStorage.getItem(k)||"null")}catch(e){return null}}
+  function write(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+  function cfg(){var s=read("qa.settings")||{};if(THEMES.indexOf(s.theme)<0)s.theme="paper";return s}
+  var s=cfg();
+  document.documentElement.setAttribute("data-theme",s.theme);
+  var b=document.getElementById("themeBtn");
+  if(b){b.textContent=NAMES[s.theme];b.addEventListener("click",function(){
+    var i=THEMES.indexOf(s.theme);s.theme=THEMES[(i+1)%THEMES.length];
+    document.documentElement.setAttribute("data-theme",s.theme);
+    b.textContent=NAMES[s.theme];write("qa.settings",s);});}
+  var r=document.getElementById("ribbon");
+  function paint(){var h=document.body.scrollHeight-window.innerHeight,p=h>0?(window.pageYOffset/h)*100:0;
+    if(p<0)p=0;if(p>100)p=100;r.style.width=p+"%"}
+  window.addEventListener("scroll",paint,{passive:true});paint();
+  var last=read("qa.last");
+  if(last&&last.slug&&TITLES[last.slug]){
+    var a=document.getElementById("resume"),h=document.getElementById("resumeHint");
+    if(a&&h){a.hidden=false;h.hidden=false;a.href=last.slug+".html";
+      a.textContent="Продолжить";h.textContent=TITLES[last.slug]+" · прочитано "+(last.pct||0)+"%";}
+  }
+})();
+</script>
+</body>
+</html>
