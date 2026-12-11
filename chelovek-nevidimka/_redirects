@@ -1,0 +1,5 @@
+/roman /roman.html 200
+/personazhi /personazhi.html 200
+/ob-izdanii /ob-izdanii.html 200
+/epilog /epilog.html 200
+/epizod/:num /epizod-:num.html 200
