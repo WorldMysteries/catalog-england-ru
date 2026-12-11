@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Хроники Нарнии — К. С. Льюис · Библиотека для чтения</title>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{ --reader-size:19px; }
+  body[data-theme="paper"]{ --bg:#F6F1E3; --bg2:#EFE7D3; --surface:#FFFCF2; --surface2:#FFF8E6; --ink:#1C2A21; --muted:#6B7268; --line:#D9CFB4; --accent:#8C6A2F; --accent2:#2E4A3A; --reader-bg:#FFFCF2; --reader-ink:#22271F; --header-bg:rgba(246,241,227,.92); }
+  body[data-theme="sepia"]{ --bg:#EDE0C8; --bg2:#E2D0AC; --surface:#F7ECD2; --surface2:#FFF3D6; --ink:#3B2F1A; --muted:#7A6A4A; --line:#CBB98F; --accent:#7A5A1F; --accent2:#5A4A2A; --reader-bg:#F7ECD2; --reader-ink:#3B2F1A; --header-bg:rgba(237,224,200,.94); }
+  body[data-theme="night"]{ --bg:#0F1712; --bg2:#16211A; --surface:#1A261E; --surface2:#223327; --ink:#EDE6D6; --muted:#9AA89E; --line:#2E4034; --accent:#C9A86A; --accent2:#8FBF9F; --reader-bg:#141F18; --reader-ink:#E8E0CC; --header-bg:rgba(15,23,18,.94); }
+  html{ scroll-behavior:smooth; }
+  body{ background:var(--bg); color:var(--ink); font-family:"Manrope",sans-serif; transition:background .4s,color .4s; }
+  .font-display{ font-family:"Playfair Display",serif; }
+  .font-serif-read{ font-family:"Literata",serif; }
+  .surface{ background:var(--surface); border-color:var(--line); }
+  .surface2{ background:var(--surface2); }
+  .muted{ color:var(--muted); }
+  .accent{ color:var(--accent); }
+  .accent2{ color:var(--accent2); }
+  .line{ border-color:var(--line); }
+  .header-bg{ background:var(--header-bg); backdrop-filter:blur(14px); }
+  .reader-card{ background:var(--reader-bg); color:var(--reader-ink); }
+  .reader-body{ font-size:var(--reader-size); line-height:1.9; }
+  .reader-body p{ margin-bottom:1.35em; }
+  .reader-body > p:first-of-type::first-letter{ font-family:"Playfair Display",serif; font-weight:900; font-size:3.4em; line-height:.85; float:left; padding:.08em .14em 0 0; color:var(--accent); }
+  .reader-body p + p{ text-indent:0; }
+  .ornament{ display:flex; align-items:center; gap:14px; }
+  .ornament::before,.ornament::after{ content:""; height:1px; flex:1; background:var(--line); }
+  .book-card{ transition:transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s; }
+  .book-card:hover{ transform:translateY(-6px); box-shadow:0 24px 48px -18px rgba(0,0,0,.28); }
+  .book-card:hover .cover-img{ transform:scale(1.06); }
+  .cover-img{ transition:transform .6s cubic-bezier(.2,.8,.2,1); }
+  .chapter-row{ transition:background .2s, transform .2s; }
+  .chapter-row:hover{ background:var(--surface2); }
+  .nav-link{ position:relative; }
+  .nav-link::after{ content:""; position:absolute; left:0; bottom:-4px; width:0; height:2px; background:var(--accent); transition:width .3s; }
+  .nav-link:hover::after,.nav-link.active::after{ width:100%; }
+  .view{ display:none; animation:fadeUp .5s cubic-bezier(.2,.8,.2,1) both; }
+  .view.active{ display:block; }
+  @keyframes fadeUp{ from{ opacity:0; transform:translateY(14px);} to{ opacity:1; transform:translateY(0);} }
+  @keyframes snowFall{ 0%{ transform:translateY(-10vh) translateX(0);} 100%{ transform:translateY(110vh) translateX(30px);} }
+  .snowflake{ position:absolute; top:-10px; background:white; border-radius:9999px; opacity:.85; animation:snowFall linear infinite; pointer-events:none; }
+  ::-webkit-scrollbar{ width:10px; height:10px; }
+  ::-webkit-scrollbar-track{ background:var(--bg2); }
+  ::-webkit-scrollbar-thumb{ background:var(--accent); border-radius:999px; border:2px solid var(--bg2); }
+  .chip{ border:1px solid var(--line); background:var(--surface); }
+  .chip:hover{ border-color:var(--accent); color:var(--accent); }
+  .btn-accent{ background:var(--accent2); color:#F6F1E3; }
+  .btn-accent:hover{ background:var(--accent); }
+  body[data-theme="night"] .btn-accent{ color:#0F1712; }
+  .theme-btn.active{ background:var(--ink); color:var(--bg); }
+  .map-dot{ cursor:pointer; transition:all .25s; }
+  .map-dot:hover{ r:9; }
+  .map-dot.active{ fill:var(--accent); stroke:#fff; stroke-width:2; }
+  .drawer{ transition:transform .4s cubic-bezier(.2,.8,.2,1); }
+  .modal-bg{ background:rgba(10,15,12,.55); backdrop-filter:blur(6px); }
+  .pullquote{ border-left:3px solid var(--accent); }
+  .progress-track{ background:var(--line); }
+  .progress-fill{ background:linear-gradient(90deg,var(--accent2),var(--accent)); transition:width .3s; }
+  .toc-active{ background:var(--surface2); border-left:3px solid var(--accent); color:var(--ink); }
+  @media (max-width:1024px){ .reader-body{ --reader-size:18px; } }
+</style>
+</head>
+<body data-theme="paper" class="antialiased">
+
+<!-- TOP PROGRESS -->
+<div class="fixed top-0 left-0 right-0 h-[3px] z-[100] progress-track"><div id="topProgress" class="progress-fill h-full" style="width:0%"></div></div>
+
+<!-- HEADER -->
+<header class="header-bg sticky top-0 z-50 border-b line">
+  <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-[68px] gap-4">
+      <a href="#/" class="flex items-center gap-3 shrink-0 group">
+        <div class="w-10 h-10 rounded-full flex items-center justify-center text-white font-display font-black text-lg" style="background:var(--accent2)">Н</div>
+        <div class="leading-none">
+          <div class="font-display font-black tracking-[0.18em] text-[15px]">НАРНИЯ</div>
+          <div class="text-[10px] tracking-[0.22em] muted font-semibold mt-0.5">К. С. ЛЬЮИС · 1950—1956</div>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-8 text-[13px] font-bold tracking-wide">
+        <a href="#/" data-nav="home" class="nav-link">БИБЛИОТЕКА</a>
+        <a href="#/characters" data-nav="characters" class="nav-link">ГЕРОИ</a>
+        <a href="#/map" data-nav="map" class="nav-link">КАРТА</a>
+        <a href="#/about" data-nav="about" class="nav-link">О ЦИКЛЕ</a>
+      </nav>
+
+      <div class="flex items-center gap-2 sm:gap-3">
+        <button onclick="openSearch()" class="w-10 h-10 rounded-full border line surface flex items-center justify-center hover:border-[var(--accent)]" title="Поиск"><i data-lucide="search" class="w-[18px] h-[18px]"></i></button>
+        <button onclick="toggleBookmarks()" class="relative w-10 h-10 rounded-full border line surface flex items-center justify-center hover:border-[var(--accent)]" title="Закладки">
+          <i data-lucide="bookmark" class="w-[18px] h-[18px]"></i>
+          <span id="bookmarkCount" class="absolute -top-1 -right-1 w-5 h-5 rounded-full text-[10px] font-black flex items-center justify-center text-white hidden" style="background:var(--accent)">0</span>
+        </button>
+        <div class="hidden md:flex items-center rounded-full border line surface p-1 gap-1">
+          <button onclick="setTheme('paper')" data-theme-btn="paper" class="theme-btn w-8 h-8 rounded-full flex items-center justify-center" title="Светлая тема"><i data-lucide="sun" class="w-4 h-4"></i></button>
+          <button onclick="setTheme('sepia')" data-theme-btn="sepia" class="theme-btn w-8 h-8 rounded-full flex items-center justify-center" title="Сепия"><i data-lucide="book-open" class="w-4 h-4"></i></button>
+          <button onclick="setTheme('night')" data-theme-btn="night" class="theme-btn w-8 h-8 rounded-full flex items-center justify-center" title="Ночь"><i data-lucide="moon" class="w-4 h-4"></i></button>
+        </div>
+        <button onclick="document.getElementById('mobileMenu').classList.toggle('hidden')" class="lg:hidden w-10 h-10 rounded-full border line surface flex items-center justify-center"><i data-lucide="menu" class="w-5 h-5"></i></button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden lg:hidden pb-4 pt-2 border-t line">
+      <div class="grid grid-cols-4 gap-2 text-center text-xs font-bold">
+        <a href="#/" class="py-3 rounded-xl surface border line">Библиотека</a>
+        <a href="#/characters" class="py-3 rounded-xl surface border line">Герои</a>
+        <a href="#/map" class="py-3 rounded-xl surface border line">Карта</a>
+        <a href="#/about" class="py-3 rounded-xl surface border line">О цикле</a>
+      </div>
+      <div class="flex items-center justify-center gap-2 mt-3">
+        <span class="text-xs muted font-semibold">Тема:</span>
+        <button onclick="setTheme('paper')" class="px-3 py-1.5 rounded-full border line text-xs font-bold">Светлая</button>
+        <button onclick="setTheme('sepia')" class="px-3 py-1.5 rounded-full border line text-xs font-bold">Сепия</button>
+        <button onclick="setTheme('night')" class="px-3 py-1.5 rounded-full border line text-xs font-bold">Ночь</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ============ HOME VIEW ============ -->
+<section id="view-home" class="view active">
+  <!-- HERO -->
+  <div class="relative overflow-hidden">
+    <div class="absolute inset-0">
+      <img src="https://images.pexels.com/photos/14539987/pexels-photo-14539987.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" class="w-full h-full object-cover" alt="Зимний лес Нарнии">
+      <div class="absolute inset-0" style="background:linear-gradient(180deg, rgba(15,23,18,.25) 0%, rgba(15,23,18,.55) 55%, var(--bg) 100%)"></div>
+      <div id="snowBox" class="absolute inset-0 overflow-hidden"></div>
+    </div>
+    <div class="relative max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-10 sm:pt-24 sm:pb-16">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/15 backdrop-blur border border-white/25 text-white text-[11px] font-bold tracking-[0.18em]">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5"></i> МНОГОСТРАНИЧНАЯ БИБЛИОТЕКА · 7 КНИГ · 115 ГЛАВ
+        </div>
+        <h1 class="font-display font-black text-white leading-[0.95] mt-6 text-[52px] sm:text-[76px] lg:text-[92px]">Хроники<br><span class="italic font-medium">Нарнии</span></h1>
+        <p class="text-white/85 text-base sm:text-lg leading-relaxed mt-5 max-w-xl font-serif-read">Семь путешествий за платяной шкаф — от вечной зимы Белой Колдуньи до конца света у края моря. Удобное чтение по главам: прогресс, закладки, темы оформления и словарь героев.</p>
+        <div class="flex flex-wrap items-center gap-3 mt-8">
+          <a href="#/book/1/ch/1" class="btn-accent inline-flex items-center gap-2 px-6 py-3.5 rounded-full font-bold text-sm shadow-lg hover:scale-[1.02] transition"><i data-lucide="book-open" class="w-4 h-4"></i> Начать с первой книги</a>
+          <a href="#/book/6/ch/1" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full font-bold text-sm bg-white/15 backdrop-blur border border-white/30 text-white hover:bg-white/25 transition"><i data-lucide="clock" class="w-4 h-4"></i> Читать по хронологии</a>
+        </div>
+        <div class="grid grid-cols-3 gap-4 mt-10 max-w-lg">
+          <div class="bg-white/10 backdrop-blur border border-white/20 rounded-2xl p-4 text-white"><div class="font-display font-black text-2xl">7</div><div class="text-[11px] tracking-widest opacity-80 font-bold mt-1">КНИГ</div></div>
+          <div class="bg-white/10 backdrop-blur border border-white/20 rounded-2xl p-4 text-white"><div class="font-display font-black text-2xl">115</div><div class="text-[11px] tracking-widest opacity-80 font-bold mt-1">ГЛАВ</div></div>
+          <div class="bg-white/10 backdrop-blur border border-white/20 rounded-2xl p-4 text-white"><div class="font-display font-black text-2xl" id="overallPct">0%</div><div class="text-[11px] tracking-widest opacity-80 font-bold mt-1">ПРОЧИТАНО</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTINUE READING -->
+  <div id="continueBlock" class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 mt-8 hidden">
+    <div class="surface border line rounded-[24px] p-5 sm:p-6 flex flex-col sm:flex-row items-start sm:items-center gap-5">
+      <div class="w-12 h-12 rounded-2xl flex items-center justify-center shrink-0" style="background:var(--surface2); color:var(--accent)"><i data-lucide="history" class="w-6 h-6"></i></div>
+      <div class="flex-1 min-w-0">
+        <div class="text-[11px] font-black tracking-[0.18em] accent">ПРОДОЛЖИТЬ ЧТЕНИЕ</div>
+        <div id="continueTitle" class="font-display font-bold text-lg mt-1 truncate">—</div>
+        <div id="continueMeta" class="text-sm muted mt-0.5">—</div>
+        <div class="h-1.5 rounded-full progress-track mt-3 overflow-hidden"><div id="continueBar" class="progress-fill h-full" style="width:0%"></div></div>
+      </div>
+      <a id="continueBtn" href="#" class="btn-accent px-5 py-3 rounded-full font-bold text-sm inline-flex items-center gap-2 shrink-0">Читать <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+    </div>
+  </div>
+
+  <!-- ORDER TOGGLE + LIBRARY -->
+  <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+      <div>
+        <div class="text-[11px] font-black tracking-[0.22em] accent">БИБЛИОТЕКА</div>
+        <h2 class="font-display font-black text-3xl sm:text-5xl mt-2">Семь книг Нарнии</h2>
+        <p class="muted mt-3 max-w-2xl leading-relaxed">Каждая книга — отдельная страница с оглавлением, пересказом по главам, ключевыми сценами и списком героев. Выберите книгу или порядок чтения.</p>
+      </div>
+      <div class="flex items-center gap-2 p-1 rounded-full border line surface shrink-0">
+        <button id="orderPub" onclick="setOrder('pub')" class="px-4 py-2 rounded-full text-xs font-black tracking-wide">ПО ПУБЛИКАЦИИ</button>
+        <button id="orderChron" onclick="setOrder('chron')" class="px-4 py-2 rounded-full text-xs font-black tracking-wide">ПО ХРОНОЛОГИИ</button>
+      </div>
+    </div>
+    <div id="orderNote" class="mt-4 text-sm muted flex items-start gap-2"><i data-lucide="info" class="w-4 h-4 mt-0.5 shrink-0"></i><span>Порядок публикации — как книги выходили в свет (1950–1956). Именно так их читали первые читатели.</span></div>
+
+    <div id="booksGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 mt-8"></div>
+
+    <!-- HOW TO READ -->
+    <div class="grid md:grid-cols-3 gap-5 mt-12">
+      <div class="surface border line rounded-[24px] p-6">
+        <div class="w-11 h-11 rounded-full flex items-center justify-center" style="background:var(--surface2); color:var(--accent)"><i data-lucide="list-ordered" class="w-5 h-5"></i></div>
+        <h3 class="font-display font-bold text-xl mt-4">По главам</h3>
+        <p class="muted text-sm leading-relaxed mt-2">Каждая глава — отдельная страница чтения с навигацией «назад / вперёд», временем чтения и прогрессом книги. Удобно читать с телефона.</p>
+      </div>
+      <div class="surface border line rounded-[24px] p-6">
+        <div class="w-11 h-11 rounded-full flex items-center justify-center" style="background:var(--surface2); color:var(--accent)"><i data-lucide="bookmark" class="w-5 h-5"></i></div>
+        <h3 class="font-display font-bold text-xl mt-4">Закладки и прогресс</h3>
+        <p class="muted text-sm leading-relaxed mt-2">Отмечайте главы закладками, следите за процентом прочтения каждой книги. Всё сохраняется в браузере — можно вернуться в любой момент.</p>
+      </div>
+      <div class="surface border line rounded-[24px] p-6">
+        <div class="w-11 h-11 rounded-full flex items-center justify-center" style="background:var(--surface2); color:var(--accent)"><i data-lucide="type" class="w-5 h-5"></i></div>
+        <h3 class="font-display font-bold text-xl mt-4">Три темы и шрифт</h3>
+        <p class="muted text-sm leading-relaxed mt-2">Светлая, сепия и ночная темы, настройка размера шрифта и ширины строки. Глаза не устают даже при долгом чтении перед сном.</p>
+      </div>
+    </div>
+
+    <!-- CHARACTERS TEASER -->
+    <div class="mt-12 rounded-[28px] overflow-hidden border line relative">
+      <img src="https://images.pexels.com/photos/20382404/pexels-photo-20382404.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" class="absolute inset-0 w-full h-full object-cover" alt="Аслан">
+      <div class="absolute inset-0" style="background:linear-gradient(90deg, rgba(15,23,18,.88) 0%, rgba(15,23,18,.55) 55%, rgba(15,23,18,.15) 100%)"></div>
+      <div class="relative p-8 sm:p-12 max-w-xl">
+        <div class="text-[11px] font-black tracking-[0.22em] text-amber-200">СЛОВАРЬ ГЕРОЕВ</div>
+        <h3 class="font-display font-black text-white text-3xl sm:text-4xl mt-3 leading-tight">Кто есть кто в Нарнии</h3>
+        <p class="text-white/80 mt-3 leading-relaxed text-sm sm:text-base">Аслан и Джадис, Певенси и Каспиан, Юстейс и Джилл, Кор и Ара — 18 героев с описаниями, книгами и ролями в сюжете.</p>
+        <a href="#/characters" class="inline-flex items-center gap-2 mt-6 px-5 py-3 rounded-full bg-white text-[#1C2A21] font-bold text-sm hover:scale-[1.02] transition">Открыть словарь <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BOOK VIEW ============ -->
+<section id="view-book" class="view">
+  <div id="bookContent"></div>
+</section>
+
+<!-- ============ READER VIEW ============ -->
+<section id="view-reader" class="view">
+  <div id="readerContent"></div>
+</section>
+
+<!-- ============ CHARACTERS VIEW ============ -->
+<section id="view-characters" class="view">
+  <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-10">
+    <div class="text-[11px] font-black tracking-[0.22em] accent">СЛОВАРЬ</div>
+    <h2 class="font-display font-black text-4xl sm:text-5xl mt-2">Герои и существа</h2>
+    <p class="muted mt-3 max-w-2xl leading-relaxed">Нажмите на карточку, чтобы раскрыть описание. Фильтр по книгам поможет вспомнить, кто появляется в каждой истории.</p>
+    <div class="flex flex-wrap gap-2 mt-6" id="charFilters"></div>
+    <div id="charsGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-8"></div>
+  </div>
+</section>
+
+<!-- ============ MAP VIEW ============ -->
+<section id="view-map" class="view">
+  <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-10">
+    <div class="text-[11px] font-black tracking-[0.22em] accent">КАРТА МИРА</div>
+    <h2 class="font-display font-black text-4xl sm:text-5xl mt-2">Нарния и её окрестности</h2>
+    <p class="muted mt-3 max-w-2xl leading-relaxed">Схематичная карта: от Каир-Паравеля на востоке до Тархии на юге. Нажмите на точку, чтобы узнать о месте.</p>
+    <div class="grid lg:grid-cols-[1.4fr_1fr] gap-6 mt-8">
+      <div class="surface border line rounded-[28px] p-4 sm:p-6 overflow-hidden">
+        <svg viewBox="0 0 800 560" class="w-full h-auto">
+          <defs><linearGradient id="sea" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2E4A3A" stop-opacity=".18"/><stop offset="100%" stop-color="#8C6A2F" stop-opacity=".12"/></linearGradient></defs>
+          <rect x="0" y="0" width="800" height="560" rx="20" fill="url(#sea)"/>
+          <path d="M120 80 Q300 40 520 90 Q680 130 700 260 Q720 400 580 480 Q400 530 220 480 Q80 420 90 260 Q100 140 120 80Z" fill="var(--surface2)" stroke="var(--line)" stroke-width="2"/>
+          <path d="M90 260 Q220 240 340 280 Q480 320 700 260" fill="none" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="6 6"/>
+          <text x="400" y="270" text-anchor="middle" font-size="13" letter-spacing="3" fill="var(--muted)" font-weight="700">НАРНИЯ</text>
+          <text x="620" y="180" font-size="11" letter-spacing="2" fill="var(--muted)" font-weight="700">ВОСТОЧНОЕ МОРЕ</text>
+          <text x="180" y="430" font-size="11" letter-spacing="2" fill="var(--muted)" font-weight="700">ТАРХИЯ</text>
+          <text x="120" y="150" font-size="11" letter-spacing="2" fill="var(--muted)" font-weight="700">ЗАПАД</text>
+          <g id="mapDots"></g>
+        </svg>
+        <div class="flex flex-wrap gap-2 mt-4" id="mapChips"></div>
+      </div>
+      <div id="mapInfo" class="surface border line rounded-[28px] p-6 sm:p-8 self-start"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT VIEW ============ -->
+<section id="view-about" class="view">
+  <div class="max-w-[980px] mx-auto px-4 sm:px-6 lg:px-8 py-10">
+    <div class="text-[11px] font-black tracking-[0.22em] accent">О ЦИКЛЕ</div>
+    <h2 class="font-display font-black text-4xl sm:text-5xl mt-2 leading-tight">Клайв Стейплз Льюис<br><span class="italic font-medium text-2xl sm:text-3xl muted">1898—1963 · Оксфорд</span></h2>
+    <div class="grid md:grid-cols-[1fr_320px] gap-8 mt-8">
+      <div class="space-y-5 font-serif-read leading-[1.85] text-[17px]">
+        <p>«Хроники Нарнии» — цикл из семи фэнтези-романов, написанных К. С. Льюисом в 1949–1954 годах и опубликованных в 1950–1956 годах. История началась с образа: девочка с платяным шкафом, в котором вместо одежды — снег и лес. Льюис, профессор средневековой литературы в Оксфорде, превратил этот образ в целый мир со своей историей, мифологией и моралью.</p>
+        <p>В центре цикла — дети из нашего мира, попадающие в Нарнию через шкаф, картины, кольца и двери. Там они встречают льва Аслана — создателя и спасителя этого мира, — сражаются с ведьмами и драконами, становятся королями и королевами, а затем возвращаются домой, где для окружающих прошло лишь мгновение.</p>
+        <p>Каждая книга — самостоятельное приключение, но вместе они образуют единую историю: от создания Нарнии в «Племяннике мага» до её конца в «Последней битве». Читатели спорят о порядке чтения: по публикации или по хронологии внутри мира. Оба варианта имеют своих сторонников — Льюис в конце жизни склонился к хронологическому.</p>
+        <div class="surface border line rounded-[24px] p-6 not-italic font-sans">
+          <h3 class="font-display font-bold text-xl">Как устроено это издание</h3>
+          <ul class="mt-3 space-y-2 text-sm muted leading-relaxed list-disc pl-5">
+            <li>Каждая книга и глава — отдельная страница чтения с оглавлением и навигацией.</li>
+            <li>Страницы содержат подробный пересказ по главам, ключевые сцены и списки героев — сверенные с сюжетами книг.</li>
+            <li>Прогресс, закладки, тема оформления и размер шрифта сохраняются в вашем браузере.</li>
+            <li>Работает автономно в любом современном браузере, на компьютере и телефоне.</li>
+          </ul>
+        </div>
+        <p class="text-sm muted font-sans">«Хроники Нарнии» (The Chronicles of Narnia) — К. С. Льюис, 1950–1956. Страницы этого издания содержат редакционный пересказ по главам и ключевые сцены, а не текст оригинала и не текст русского перевода.</p>
+      </div>
+      <aside class="space-y-5">
+        <div class="rounded-[24px] overflow-hidden border line">
+          <img src="https://images.pexels.com/photos/36537599/pexels-photo-36537599.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" class="w-full h-56 object-cover" alt="Зимний лес">
+          <div class="surface p-5">
+            <div class="font-display font-bold">Порядок публикации</div>
+            <ol class="text-sm muted mt-2 space-y-1.5 list-decimal pl-5">
+              <li>Лев, колдунья и платяной шкаф (1950)</li><li>Принц Каспиан (1951)</li><li>Покоритель зари (1952)</li><li>Серебряное кресло (1953)</li><li>Конь и его мальчик (1954)</li><li>Племянник мага (1955)</li><li>Последняя битва (1956)</li>
+            </ol>
+          </div>
+        </div>
+        <div class="surface border line rounded-[24px] p-5">
+          <div class="font-display font-bold">Хронологический порядок</div>
+          <ol class="text-sm muted mt-2 space-y-1.5 list-decimal pl-5">
+            <li>Племянник мага</li><li>Лев, колдунья и платяной шкаф</li><li>Конь и его мальчик</li><li>Принц Каспиан</li><li>Покоритель зари</li><li>Серебряное кресло</li><li>Последняя битва</li>
+          </ol>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="border-t line mt-4">
+  <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-10">
+    <div class="flex flex-col md:flex-row justify-between gap-6">
+      <div>
+        <div class="font-display font-black tracking-[0.18em]">НАРНИЯ</div>
+        <p class="muted text-sm mt-2 max-w-md leading-relaxed">Многостраничная библиотека по «Хроникам Нарнии» К. С. Льюиса: семь книг, пересказ по главам, словарь героев и карта мира. Удобно читать в любом браузере.</p>
+      </div>
+      <div class="flex gap-10 text-sm">
+        <div><div class="font-black text-xs tracking-widest muted mb-3">ЧИТАТЬ</div><div class="space-y-2 flex flex-col"><a href="#/book/1" class="hover:underline">Лев, колдунья…</a><a href="#/book/2" class="hover:underline">Принц Каспиан</a><a href="#/book/3" class="hover:underline">Покоритель зари</a><a href="#/book/6" class="hover:underline">Племянник мага</a></div></div>
+        <div><div class="font-black text-xs tracking-widest muted mb-3">НАВИГАЦИЯ</div><div class="space-y-2 flex flex-col"><a href="#/characters" class="hover:underline">Герои</a><a href="#/map" class="hover:underline">Карта</a><a href="#/about" class="hover:underline">О цикле</a></div></div>
+      </div>
+    </div>
+    <div class="border-t line mt-8 pt-5 flex flex-col sm:flex-row justify-between gap-3 text-xs muted">
+      <span>© Хроники Нарнии · К. С. Льюис (1898–1963). Пересказ по главам — редакционный.</span>
+      <span>Сделано для удобного чтения · Прогресс и закладки хранятся локально</span>
+    </div>
+  </div>
+</footer>
+
+<!-- BOOKMARKS DRAWER -->
+<div id="bookmarkOverlay" onclick="toggleBookmarks()" class="fixed inset-0 modal-bg z-[80] hidden"></div>
+<aside id="bookmarkDrawer" class="drawer fixed top-0 right-0 h-full w-full max-w-[420px] z-[90] translate-x-full flex flex-col" style="background:var(--surface)">
+  <div class="flex items-center justify-between p-5 border-b line">
+    <div><div class="font-display font-black text-xl">Закладки</div><div class="text-xs muted mt-0.5">Сохранённые главы</div></div>
+    <button onclick="toggleBookmarks()" class="w-10 h-10 rounded-full border line flex items-center justify-center"><i data-lucide="x" class="w-5 h-5"></i></button>
+  </div>
+  <div id="bookmarkList" class="flex-1 overflow-y-auto p-5 space-y-3"></div>
+  <div class="p-5 border-t line"><button onclick="clearBookmarks()" class="w-full py-3 rounded-full border line font-bold text-sm hover:border-red-400 hover:text-red-500 transition">Очистить все закладки</button></div>
+</aside>
+
+<!-- SEARCH MODAL -->
+<div id="searchModal" class="fixed inset-0 modal-bg z-[95] hidden items-start justify-center pt-20 px-4" onclick="if(event.target===this) closeSearch()">
+  <div class="w-full max-w-2xl rounded-[24px] overflow-hidden shadow-2xl" style="background:var(--surface)">
+    <div class="flex items-center gap-3 p-4 border-b line">
+      <i data-lucide="search" class="w-5 h-5 muted"></i>
+      <input id="searchInput" oninput="doSearch(this.value)" placeholder="Поиск по книгам, главам и героям…" class="flex-1 bg-transparent outline-none text-base font-medium placeholder:text-[var(--muted)]">
+      <button onclick="closeSearch()" class="w-9 h-9 rounded-full border line flex items-center justify-center"><i data-lucide="x" class="w-4 h-4"></i></button>
+    </div>
+    <div id="searchResults" class="max-h-[55vh] overflow-y-auto p-3"></div>
+    <div class="px-4 py-3 border-t line text-xs muted flex gap-4"><span><kbd class="px-1.5 py-0.5 rounded border line">↑↓</kbd> навигация</span><span><kbd class="px-1.5 py-0.5 rounded border line">Enter</kbd> открыть</span><span><kbd class="px-1.5 py-0.5 rounded border line">Esc</kbd> закрыть</span></div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[110] px-5 py-3 rounded-full text-sm font-bold shadow-xl hidden items-center gap-2" style="background:var(--ink); color:var(--bg)"><i data-lucide="check" class="w-4 h-4"></i><span id="toastText"></span></div>
+
+<!-- READER FLOATING TOOLBAR (mobile) -->
+<div id="readerToolbar" class="fixed bottom-4 left-1/2 -translate-x-1/2 z-[70] hidden">
+  <div class="flex items-center gap-1 p-1.5 rounded-full shadow-2xl border line" style="background:var(--surface)">
+    <button onclick="changeFont(-1)" class="w-10 h-10 rounded-full flex items-center justify-center font-black text-sm hover:bg-[var(--surface2)]">A−</button>
+    <button onclick="changeFont(1)" class="w-10 h-10 rounded-full flex items-center justify-center font-black text-base hover:bg-[var(--surface2)]">A+</button>
+    <div class="w-px h-6 mx-1" style="background:var(--line)"></div>
+    <button onclick="setTheme('paper')" class="w-10 h-10 rounded-full flex items-center justify-center hover:bg-[var(--surface2)]"><i data-lucide="sun" class="w-4 h-4"></i></button>
+    <button onclick="setTheme('sepia')" class="w-10 h-10 rounded-full flex items-center justify-center hover:bg-[var(--surface2)]"><i data-lucide="book-open" class="w-4 h-4"></i></button>
+    <button onclick="setTheme('night')" class="w-10 h-10 rounded-full flex items-center justify-center hover:bg-[var(--surface2)]"><i data-lucide="moon" class="w-4 h-4"></i></button>
+  </div>
+</div>
+
+<script>
+/* ================= DATA ================= */
+const BOOKS = [
+{ id:1, title:"Лев, колдунья и платяной шкаф", short:"Лев, колдунья и шкаф", year:1950, roman:"I", color:"#2E4A3A", img:"https://images.pexels.com/photos/36393573/pexels-photo-36393573.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  desc:"Первая опубликованная книга цикла. Четверо детей Певенси попадают в Нарнию, где уже сто лет длится вечная зима. Чтобы спасти Эдмунда и освободить страну, им предстоит встретиться с Асланом и пройти через битву у Берунских холмов.",
+  chapters:[
+    {t:"Люси находит шкаф", s:["Война только началась, и четверых детей Певенси — Питера, Сьюзен, Эдмунда и Люси — отправляют из Лондона в деревню к профессору Кирке. В огромном доме, полном пустых комнат, Люси прячется от игры в прятки и случайно открывает дверь платяного шкафа. За шубами её ждёт не темнота, а снег, ёлки и странная тишина зимнего леса.","Она делает первый шаг в Нарнию и встречает фавна мистера Тумнуса, который приглашает её на чай в свою пещеру. Люси возвращается в наш мир, но никто из братьев и сестры ей не верит — кроме, возможно, самого профессора."], k:"Первый шаг Люси в снег — момент, с которого начинается всё путешествие.", c:["Люси Певенси","Профессор Кирке","Мистер Тумнус"], p:"Дом профессора · Нарния"},
+    {t:"Что случилось с Эдмундом", s:["Эдмунд идёт искать Люси и тоже попадает в Нарнию. Там его встречает Белая Колдунья в санях — прекрасная и страшная королева вечной зимы. Она угощает его рахат-лукумом, от которого невозможно отказаться, и обещает сделать его принцем, если он приведёт к ней брата и сестёр.","Эдмунд, польщённый обещаниями и сладостями, соглашается на предательство. Он ещё не знает, что Колдунья превращает всех, кто ей не угодил, в каменные статуи."], k:"Рахат-лукум Колдуньи — сладость, за которую Эдмунд продаёт семью.", c:["Эдмунд Певенси","Белая Колдунья (Джадис)"], p:"Нарния · Сани Колдуньи"},
+    {t:"В гостях у госпожи Люси", s:["Люси снова попадает в Нарнию и идёт к пещере мистера Тумнуса, но находит её пустой и разгромленной. Фавн арестован Колдуньей за то, что отпустил девочку. Люси в одиночестве бродит по лесу, пока не встречает робин — птицу, которая обещает отвести её к мистеру Бобру.","По дороге Люси замечает следы саней и понимает: Эдмунд был здесь. Она спешит предупредить бобров — единственных, кто может помочь."], k:"Пустая пещера Тумнуса и записка: «Фавн арестован по приказу Её Величества».", c:["Люси Певенси","Мистер Тумнус","Робин"], p:"Лес Нарнии · Пещера фавна"},
+    {t:"Рахат-лукум и вино", s:["Эдмунд возвращается к Колдунье и рассказывает ей о бобре и о том, что дети идут к Каменному столу. Колдунья в ярости: пророчество гласит, что, когда в Нарнии появятся четверо детей Адама и Евы, её власть падёт. Она решает сама отправиться за ними.","Тем временем Люси, Питер и Сьюзен идут через лес к Фонарному столбу — месту, где сходятся все дороги Нарнии. Именно там их ждёт мистер Бобр."], k:"Колдунья узнаёт о пророчестве и решает действовать первой.", c:["Эдмунд Певенси","Белая Колдунья","Питер, Сьюзен, Люси"], p:"Лес Нарнии"},
+    {t:"Возвращение в родной дом", s:["Питер и Сьюзен не верят рассказам Люси и Эдмунда и идут к профессору Кирке. К их удивлению, профессор верит сразу: он сам когда-то был в других мирах и знает, что шкаф может быть дверью. Он советует не мешать детям и доверять им.","Но вскоре все четверо снова оказываются в шкафу — на этот раз вместе. Путешествие в Нарнию начинается по-настоящему."], k:"Профессор Кирке: «Как вы можете знать, что это только сон?»", c:["Профессор Кирке","Питер Певенси","Сьюзен Певенси"], p:"Дом профессора"},
+    {t:"В глубине леса", s:["Все четверо идут через заснеженный лес к Фонарному столбу, где их встречает мистер Бобр. Он рассказывает им о Тумнусе, о вечной зиме и о пророчестве: «Когда Адамова плоть и Евина кость сядут в Каир-Паравеле на троны, в Нарнии настанет конец колдовству».","Бобр предупреждает: Колдунья уже знает о детях и гонится за ними. Нужно спешить к Каменному столу, где их ждёт Аслан."], k:"Пророчество о четырёх тронах Каир-Паравеля.", c:["Мистер Бобр","Госпожа Бобриха","Все Певенси"], p:"Фонарный столб · Лес"},
+    {t:"День с бобром", s:["В уютной хате бобров дети узнают всю историю Нарнии: как Колдунья захватила страну, как Аслан ушёл и как теперь он вернулся. Бобр рассказывает о Каменном столе — древнем месте, где совершаются самые глубокие магические законы мира.","Внезапно появляется волк Маугрим — шпион Колдуньи. Питер вступает с ним в бой и побеждает, но это лишь задержка: Колдунья уже близко."], k:"Рассказ бобра о Глубокой магии и Каменном столе.", c:["Мистер Бобр","Питер Певенси","Маугрим (волк)"], p:"Хата бобров"},
+    {t:"Что случилось с Каменным столом", s:["Дети и бобры спешат к Каменному столу, но по дороге встречают Аслана — огромного льва, от которого исходит тепло и спокойствие. Аслан принимает их и обещает помочь. Но Эдмунд, поддавшись страху и чувству вины, тайком уходит к Колдунье.","Аслан узнаёт об этом и принимает решение: он пойдёт к Колдунье, чтобы выкупить предателя своей жизнью. Дети провожают его с тяжёлым сердцем."], k:"Первая встреча с Асланом — львом, которого все ждали сто лет.", c:["Аслан","Эдмунд Певенси","Бобры"], p:"Каменный стол"},
+    {t:"В доме ведьмы", s:["Эдмунд приходит к замку Колдуньи и видит её двор: каменные статуи зверей, которых она превратила в гнев. Колдунья не прощает ему задержку и угрожает превратить его самого. Но тут появляется Аслан с свитой — и Колдунья вынуждена вести переговоры.","Она напоминает о Глубокой магии: предатель принадлежит ей, и вместо него должен умереть невинный. Аслан соглашается."], k:"Двор Колдуньи: каменные звери и ледяной трон.", c:["Эдмунд Певенси","Белая Колдунья","Аслан"], p:"Замок Колдуньи"},
+    {t:"Заклинание начинает таять", s:["Пока Аслан ведёт переговоры, в Нарнии начинается оттепель: снег тает, появляются первые цветы, и заклинание вечной зимы слабеет. Люси и Сьюзен, оставленные при Каменном столе, видят, как Аслан идёт на жертву.","Они следуют за ним в темноте и становятся свидетелями того, как Колдунья и её свита убивают льва на Каменном столе. Но смерть Аслана — лишь часть замысла."], k:"Первые цветы после ста лет зимы.", c:["Люси Певенси","Сьюзен Певенси","Аслан"], p:"Каменный стол"},
+    {t:"Аслан приближается", s:["Питер, оставшийся с армией зверей, готовится к битве у Берунских холмов. Он знает, что без Аслана шансов мало, но сдаваться не собирается. Эдмунд, искупивший вину, сражается рядом с братом.","В разгар битвы происходит чудо: Аслан воскресает! Глубокая магия, о которой не знала Колдунья, — что невинная жертва, принявшая смерть за предателя, воскрешает."], k:"Воскрешение Аслана — торжество Глубокой магии.", c:["Питер Певенси","Эдмунд Певенси","Аслан"], p:"Берунские холмы"},
+    {t:"Обстоятельства Аслана", s:["Воскресший Аслан спешит в замок Колдуньи, где его дыхание оживляет всех каменных зверей. Освобождённая армия присоединяется к битве. Колдунья, увидев Аслана живым, понимает, что проиграла.","Битва заканчивается победой: Колдунья погибает, зима отступает, и Нарния впервые за сто лет видит весну."], k:"Дыхание Аслана оживляет каменный двор Колдуньи.", c:["Аслан","Белая Колдунья"], p:"Замок Колдуньи · Берунские холмы"},
+    {t:"Глубокая магия", s:["После победы Аслан коронует детей в Каир-Паравеле: Питер становится Верховным королём, Сьюзен — королевой, Эдмунд — герцогом, Люси — королевой. Они правят Нарнией пятнадцать лет, и страна процветает.","Но дети помнят о своём доме. Однажды, охотясь в северных лесах, они находят платяной шкаф — дверь обратно в Англию."], k:"Коронация в Каир-Паравеле: четверо на четырёх тронах.", c:["Аслан","Питер, Сьюзен, Эдмунд, Люси"], p:"Каир-Паравель"},
+    {t:"Торжество и трагедия", s:["Дети проходят через шкаф и оказываются в доме профессора Кирке. К их изумлению, в Англии не прошло и мгновения: шкаф помнит время Нарнии, но не наоборот. Профессор встречает их как ни в чём не бывало.","Дети рассказывают ему всё. Профессор верит и обещает: если шкаф ещё раз откроется, они снова смогут вернуться в Нарнию."], k:"Возвращение: в Англии прошло мгновение, в Нарнии — пятнадцать лет.", c:["Профессор Кирке","Все Певенси"], p:"Дом профессора"},
+    {t:"Глубины тьмы", s:["Профессор объясняет детям, что миры связаны, и шкаф — лишь одна из дверей. Он советует им не искать Нарнию специально: когда придёт время, дверь откроется сама.","Дети возвращаются к обычной жизни, но уже знают: за обычными вещами может скрываться целый мир. История только начинается."], k:"Профессор о дверях между мирами.", c:["Профессор Кирке"], p:"Англия"},
+    {t:"Что случилось с платяным шкафом", s:["Спустя время дети снова пытаются найти шкаф, но он уже не открывается. Профессор утешает их: Нарния не принадлежит им, и двери открываются по воле Аслана, а не по желанию людей.","Но в глубине души каждый из них знает: однажды они снова услышат зов Нарнии. И этот день наступит."], k:"Шкаф молчит — но дверь ещё откроется.", c:["Все Певенси","Профессор Кирке"], p:"Англия"},
+    {t:"Как началась и как закончилась история", s:["Первая книга завершается обещанием: Нарния ждёт своих королей и королев. Впереди — новые приключения: принц Каспиан, плавание на «Покорителе зари», поиски Серебряного кресла и многое другое.","А пока дети возвращаются к учёбе и обычной жизни, храня в сердце память о зиме, которая отступила, и льве, который умер и воскрес."], k:"Финал первой книги — и обещание продолжения.", c:["Все Певенси","Аслан"], p:"Англия · Нарния"}
+  ]},
+{ id:2, title:"Принц Каспиан", short:"Принц Каспиан", year:1951, roman:"II", color:"#5A4A2A", img:"https://images.pexels.com/photos/37467365/pexels-photo-37467365.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  desc:"Год спустя Певенси снова попадают в Нарнию — но там прошло уже много лет, а страной правит узурпатор Мираз. Молодой принц Каспиан, законный наследник, бежит из замка и собирает армию старых зверей. Дети должны помочь ему вернуть трон.",
+  chapters:[
+    {t:"Старый замок", s:["Питер, Сьюзен, Эдмунд и Люси едут на каникулы и ждут поезд на станции. Внезапно их охватывает странное чувство — и они оказываются в Нарнии. Но всё вокруг изменилось: Каир-Паравель разрушен, а на берегу стоит замок Мираза.","Дети понимают: с их ухода прошло много лет. Нарния забыла своих королей, а Аслан, кажется, исчез."], k:"Певенси возвращаются — и не узнают Нарнию.", c:["Все Певенси"], p:"Нарния · Руины Каир-Паравеля"},
+    {t:"Путешествие в прошлое", s:["Дети встречают гнома-охотника, который рассказывает им о принце Каспиане — юноше, сбежавшем из замка своего дяди Мираза, чтобы поднять восстание. Каспиан прячется в горах с древними зверями Нарнии.","Певенси решают найти Каспиана и помочь ему. Но сначала им нужно понять, что случилось с миром, который они оставили."], k:"История принца Каспиана и узурпатора Мираза.", c:["Все Певенси","Гном-охотник"], p:"Лес Нарнии"},
+    {t:"Встреча в лесу", s:["Дети находят Каспиана и его армию: барсуков, медведей, мышей и других зверей, помнящих Аслана. Каспиан рассказывает о своём воспитании, о роге, который ему дал отец, и о надежде, что Певенси вернутся.","Вместе они решают идти к Каменному столу — месту, где Аслан может услышать их зов."], k:"Каспиан дует в рог — зов о помощи для королей Нарнии.", c:["Принц Каспиан","Все Певенси"], p:"Горы Нарнии"},
+    {t:"В поисках короля", s:["Армия Каспиана укрепляется в горах, но Мираз с тельмаринской армией приближается. Звери спорят о стратегии: одни хотят ждать Аслана, другие — действовать самим. Питер берёт командование на себя.","Дети понимают: без Аслана им не победить. Люси предлагает идти к Каменному столу и звать льва."], k:"Спор зверей: ждать Аслана или сражаться самим.", c:["Питер Певенси","Принц Каспиан","Звери Нарнии"], p:"Лагерь в горах"},
+    {t:"Спасение в горах", s:["Ночью тельмаринцы атакуют лагерь. Звери отступают в горы, но Каспиан ранен. Питер, Сьюзен, Эдмунд и Люси помогают увести армию в безопасное место и укрепиться.","Каспиан, несмотря на ранение, не теряет духа: он знает, что Аслан вернётся, если его позвать."], k:"Ночная атака Мираза и отступление в горы.", c:["Принц Каспиан","Питер Певенси"], p:"Горы Нарнии"},
+    {t:"Сопротивление", s:["Люси и Сьюзен отправляются к Каменному столу, чтобы найти Аслана. По дороге они встречают спящего льва — но он не просыпается. Люси понимает: Аслан ждёт, пока они поверят в него.","Наконец Аслан встаёт и идёт с ними. Его появление меняет всё: деревья начинают двигаться, и сама Нарния пробуждается."], k:"Аслан спит — и просыпается, когда в него верят.", c:["Люси Певенси","Сьюзен Певенси","Аслан"], p:"Каменный стол · Лес"},
+    {t:"Старый замок в горах", s:["Аслан пробуждает деревья, и они идут войной против тельмаринцев. Деревья ломают плотины, топят лагерь Мираза и обращают армию в бегство. Каспиан, исцелённый Асланом, ведёт переговоры.","Мираз вынужден согласиться на поединок с Питером — по древнему обычаю Нарнии."], k:"Деревья Нарнии идут войной — лес оживает.", c:["Аслан","Принц Каспиан","Питер Певенси"], p:"Лес Нарнии"},
+    {t:"Как они помогли королю Каспиану", s:["Питер побеждает Мираза в поединке, но не убивает его — по закону Нарнии. Каспиан становится королём и обещает править справедливо, объединив тельмаринцев и старых зверей.","Аслан коронует Каспиана и говорит Певенси, что их время в Нарнии подходит к концу."], k:"Поединок Питера и Мираза — победа без убийства.", c:["Питер Певенси","Принц Каспиан","Аслан"], p:"Каир-Паравель"},
+    {t:"Что случилось с…", s:["Аслан показывает детям дверь обратно в Англию. Питер и Сьюзен, ставшие взрослыми в Нарнии, понимают, что в их мире они снова дети — и это нормально.","Эдмунд и Люси сожалеют об уходе, но Аслан обещает: они ещё вернутся, когда придёт время."], k:"Дверь в Англию открывается в воздухе.", c:["Аслан","Все Певенси"], p:"Нарния · Англия"},
+    {t:"Восстановление принца Каспиана", s:["Дети возвращаются в Англию в тот же день, когда уехали. Никто не заметил их отсутствия. Но они помнят всё: битву, Аслана и обещание вернуться.","Впереди у них — новые каникулы и новые двери. Нарния ждёт."], k:"Возвращение домой — и память о Нарнии.", c:["Все Певенси"], p:"Англия"},
+    {t:"Пир Аслана", s:["Перед уходом Аслан устраивает пир для зверей и Каспиана. Мышь Рипичип, маленький и храбрый, обещает служить льву всегда. Каспиан обещает править Нарнией мудро.","Певенси прощаются с друзьями, зная, что расстаются не навсегда."], k:"Рипичип клянётся в верности Аслану.", c:["Аслан","Рипичип","Принц Каспиан"], p:"Каир-Паравель"},
+    {t:"История Рипичипа", s:["Рипичип рассказывает о своём роде мышей, которые когда-то были трусливыми, но Аслан изменил их. Теперь мыши — самые храбрые в Нарнии.","Его история — напоминание: даже самые маленькие могут стать великими, если верят в Аслана."], k:"Мыши Нарнии: от трусости к храбрости.", c:["Рипичип"], p:"Нарния"},
+    {t:"Битва у лагеря Аслана", s:["Воспоминание о битве: как деревья, реки и сами горы Нарнии встали на сторону Каспиана. Аслан не сражался мечом — он пробудил мир.","Нарния спасена не армией, а верой и пробуждением природы."], k:"Аслан побеждает, пробуждая мир, а не убивая.", c:["Аслан","Принц Каспиан"], p:"Нарния"},
+    {t:"Торжество деревьев", s:["Деревья Нарнии празднуют победу. Старые звери и тельмаринцы примиряются и начинают новую жизнь вместе. Каспиан обещает, что в его королевстве не будет места ненависти.","Нарния снова становится страной, где деревья говорят и реки поют."], k:"Примирение старых зверей и тельмаринцев.", c:["Принц Каспиан","Звери Нарнии"], p:"Нарния"},
+    {t:"Аслан делает дверь в воздухе", s:["Аслан открывает дверь в Англию — невидимую, но реальную. Певенси проходят через неё и возвращаются домой. Каспиан остаётся править Нарнией.","В Англии дети снова школьники, но уже знают: чудеса реальны, а двери между мирами существуют."], k:"Финальная дверь Аслана — путь домой.", c:["Аслан","Все Певенси","Принц Каспиан"], p:"Нарния · Англия"}
+  ]},
+{ id:3, title:"Покоритель зари, или Плавание на край света", short:"Покоритель зари", year:1952, roman:"III", color:"#2A4A6B", img:"https://images.pexels.com/photos/37730/sunset-boat-sea-ship-37730.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  desc:"Эдмунд и Люси вместе с двоюродным братом Юстейсом попадают на корабль «Покоритель зари» и плывут на восток — к краю мира, где море становится сладким, а звёзды падают в воду. С ними — храбрый мышонок Рипичип.",
+  chapters:[
+    {t:"Картина в спальне", s:["Эдмунд и Люси живут у тёти Альберты и дяди Гарольда, которые не верят в Нарнию. Их двоюродный брат Юстейс — зануда и сноб — издевается над их рассказами. Однажды дети находят картину с кораблём и попадают в Нарнию.","Они оказываются на палубе «Покорителя зари» — корабля Каспиана, который плывёт искать семь лордов, пропавших в море."], k:"Картина с кораблём становится дверью в Нарнию.", c:["Эдмунд, Люси, Юстейс","Принц Каспиан"], p:"Англия · Корабль"},
+    {t:"В первой колонии", s:["Дети знакомятся с экипажем: капитаном Каспианом, лордом Берном и мышонком Рипичипом. Рипичип, маленький, но гордый, сразу заводит дружбу с Люси.","Корабль плывёт на восток, к островам, где никто не бывал. Юстейс недоволен всем и постоянно жалуется."], k:"Рипичип и его клятва служить Аслану.", c:["Рипичип","Принц Каспиан","Юстейс"], p:"Корабль «Покоритель зари»"},
+    {t:"Одинокие острова", s:["«Покоритель зари» достигает Одиноких островов — торговых поселений, где живут люди. Здесь дети узнают о судьбе одного из лордов, но сам лорд исчез.","Юстейс, пытаясь доказать своё превосходство, ссорится с экипажем и убегает на берег."], k:"Одинокие острова и следы пропавших лордов.", c:["Юстейс","Принц Каспиан"], p:"Одинокие острова"},
+    {t:"Что сделал Юстейс", s:["Юстейс, оставшись один, находит сокровища дракона и, поддавшись жадности, превращается в дракона. Он не может вернуться к людям и вынужден скитаться в одиночестве.","Аслан, явившись ему во сне, снимает с него драконью шкуру — но оставляет шрамы. Юстейс впервые в жизни плачет и раскаивается."], k:"Юстейс становится драконом — и впервые плачет.", c:["Юстейс","Аслан"], p:"Остров дракона"},
+    {t:"На краю мира", s:["Изменившийся Юстейс возвращается к экипажу и становится лучшим другом Рипичипа. Корабль плывёт дальше на восток, к краю мира, где море становится пресным и сладким.","Дети видят, как звёзды падают в воду и превращаются в цветы. Мир за краем карты оказывается прекраснее, чем они мечтали."], k:"Край мира: море становится сладким.", c:["Юстейс","Рипичип","Люси"], p:"Восточное море"},
+    {t:"Приключения «Покорителя зари»", s:["Корабль встречает морского змея, который чуть не топит его. Экипаж спасается благодаря храбрости и смекалке. Юстейс, бывший дракон, понимает страх и помогает другим.","Дети учатся: храбрость — не отсутствие страха, а победа над ним."], k:"Морской змей и спасение корабля.", c:["Экипаж «Покорителя зари»"], p:"Море"},
+    {t:"Остров, где всё начинается", s:["«Покоритель зари» достигает острова, где заканчивается мир. Здесь дети находят лорда, который отказался плыть дальше, и уговаривают его вернуться.","Рипичип, мечтавший о краю мира, готовится плыть дальше — в страну Аслана."], k:"Остров на краю мира и лорд, отказавшийся плыть.", c:["Рипичип","Принц Каспиан"], p:"Край мира"},
+    {t:"Горы конца света", s:["Корабль подходит к горам, за которыми — конец мира. Вода становится настолько пресной, что её можно пить. Экипаж видит свет, который не похож на земной.","Дети понимают: они приближаются к стране Аслана — месту, откуда начинается всё."], k:"Горы на краю мира и свет Аслана.", c:["Рипичип","Люси","Эдмунд"], p:"Край мира"},
+    {t:"Остров конца света", s:["Рипичип прощается с друзьями и плывёт на лодке дальше — к краю мира, где его ждёт Аслан. Дети плачут, но понимают: мышонок нашёл то, что искал всю жизнь.","«Покоритель зари» поворачивает назад, к Нарнии. Впереди — возвращение домой."], k:"Рипичип плывёт к краю мира — к Аслану.", c:["Рипичип","Люси","Эдмунд"], p:"Край мира"},
+    {t:"Сокровища дракона", s:["Воспоминание о острове дракона: как жадность превращает человека в чудовище, а раскаяние и милость Аслана возвращают его в человека.","Юстейс навсегда запоминает этот урок."], k:"Жадность делает драконом, милость — человеком.", c:["Юстейс","Аслан"], p:"Остров дракона"},
+    {t:"Подводное царство", s:["Корабль проходит через подводное царство, где живут морские люди. Дети видят, как свет проникает сквозь воду и как прекрасен мир под волнами.","Они учатся видеть чудеса даже в обычном."], k:"Подводное царство и свет сквозь воду.", c:["Экипаж"], p:"Море"},
+    {t:"Вода, делающая всё новым", s:["На краю мира дети пьют сладкую воду, которая исцеляет и обновляет. Юстейс, бывший дракон, чувствует себя новым человеком.","Вода Аслана делает всё новым — как и сам Аслан."], k:"Сладкая вода края мира.", c:["Юстейс","Люси"], p:"Край мира"},
+    {t:"Битва на краю мира", s:["Корабль встречает последнюю опасность — тьму, которая сгущается на краю мира. Но свет Аслана рассеивает её.","Дети понимают: тьма отступает перед светом."], k:"Тьма края мира отступает перед светом.", c:["Экипаж"], p:"Край мира"},
+    {t:"Конец мира", s:["«Покоритель зари» достигает самого края, где море заканчивается и начинается страна Аслана. Дети видят свет, который нельзя описать словами.","Они знают: дальше им нельзя — это путь Рипичипа."], k:"Самый край мира и свет Аслана.", c:["Рипичип"], p:"Край мира"},
+    {t:"Стол Аслана", s:["Аслан является детям на краю мира и говорит с ними. Он обещает, что они ещё встретятся — в своём мире, в Англии, где он тоже есть.","Дети возвращаются на корабль с миром в сердце."], k:"Аслан на краю мира: «Я есть и там, где вы живёте».", c:["Аслан","Люси","Эдмунд","Юстейс"], p:"Край мира"},
+    {t:"Что нашёл Эдмунд на западе", s:["Эдмунд вспоминает, как он нашёл Юстейса-дракона и как Аслан помог ему. Он понимает, что сам когда-то был предателем — и Аслан простил его.","Оба мальчика учатся прощению."], k:"Эдмунд и Юстейс: два мальчика, которых простил Аслан.", c:["Эдмунд","Юстейс","Аслан"], p:"Корабль"},
+    {t:"Самый конец мира", s:["Дети возвращаются в Нарнию, а затем — в Англию. Юстейс, изменившийся, становится другом Люси и Эдмунда. Каспиан остаётся править Нарнией.","Впереди — новые приключения, но плавание на «Покорителе зари» навсегда останется в их памяти."], k:"Возвращение домой — и новый Юстейс.", c:["Все герои"], p:"Нарния · Англия"}
+  ]},
+{ id:4, title:"Серебряное кресло", short:"Серебряное кресло", year:1953, roman:"IV", color:"#3A4A5A", img:"https://images.pexels.com/photos/40795308/pexels-photo-40795308.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  desc:"Юстейс и его одноклассница Джилл Поул отправляются в Нарнию, чтобы найти принца Рилиана — сына Каспиана, похищенного Зелёной Ведьмой. Их ведёт Аслан, а сопровождает мрачный, но верный болотный житель Паддинг.",
+  chapters:[
+    {t:"Внизу", s:["Юстейс и Джилл — одноклассники, которых травят в школе. Юстейс рассказывает Джилл о Нарнии, и она не верит — пока не оказывается с ним в Нарнии. Их встречает Аслан, который даёт им задание найти принца Рилиана.","Дети получают знаки: старый друг, дорога, которая ведёт на север, и сон."], k:"Аслан даёт задание: найти принца Рилиана.", c:["Юстейс","Джилл Поул","Аслан"], p:"Нарния"},
+    {t:"Серебряное кресло", s:["Юстейс и Джилл встречают болотного жителя Паддинга — мрачного, но преданного спутника. Он верит в знаки Аслана и ведёт детей на север, к землям Зелёной Ведьмы.","По дороге они встречают гигантского оленя и понимают: знаки нужно толковать верно."], k:"Паддинг и его вера в знаки Аслана.", c:["Паддинг","Юстейс","Джилл"], p:"Север Нарнии"},
+    {t:"Поиски", s:["Путешественники идут на север через горы и пустоши. Джилл, привыкшая командовать, спорит с Паддингом, но постепенно учится слушать знаки.","Они находят руины древнего города гигантов и понимают, что находятся близко к владениям Ведьмы."], k:"Руины города гигантов.", c:["Джилл","Паддинг"], p:"Север"},
+    {t:"Принцесса под холмом", s:["Дети находят холм, под которым, по преданию, спит принцесса. Но это ловушка: Зелёная Ведьма усыпляет их и заставляет забыть Аслана.","Юстейс и Джилл, очнувшись, понимают, что Ведьма околдовала их."], k:"Зелёная Ведьма и её усыпляющее колдовство.", c:["Зелёная Ведьма","Юстейс","Джилл"], p:"Подземелье"},
+    {t:"Принцесса под холмом (продолжение)", s:["Ведьма пытается убедить детей, что Аслана не существует и что Нарния — лишь сон. Джилл почти поддаётся, но Юстейс вспоминает знаки и будит её.","Дети сбегают из подземелья и продолжают поиски Рилиана."], k:"Ведьма отрицает Аслана — дети вспоминают знаки.", c:["Зелёная Ведьма","Юстейс"], p:"Подземелье"},
+    {t:"Вниз, вниз", s:["Путешественники спускаются в подземное царство, где живут гномы и другие существа. Там они находят принца Рилиана, заколдованного Ведьмой.","Рилиан, очнувшись, рассказывает о своём похищении и о Серебряном кресле, в котором его держала Ведьма."], k:"Принц Рилиан освобождён из-под заклинания.", c:["Принц Рилиан","Паддинг"], p:"Подземелье"},
+    {t:"Серебряное кресло", s:["Дети находят Серебряное кресло — трон, на котором Ведьма держала Рилиана. Они разбивают его, и заклинание Ведьмы рушится.","Ведьма, лишившись власти, пытается бежать, но её настигает возмездие."], k:"Разрушение Серебряного кресла.", c:["Рилиан","Юстейс","Джилл"], p:"Подземелье"},
+    {t:"Вверх, вверх", s:["Освобождённый Рилиан ведёт детей наверх, к свету. Подземелье остаётся позади, и они снова видят небо Нарнии.","Рилиан благодарит их и обещает вернуться к отцу, королю Каспиану."], k:"Выход из подземелья к свету.", c:["Рилиан","Паддинг"], p:"Нарния"},
+    {t:"Принцесса под холмом (финал)", s:["Дети понимают, что «принцесса под холмом» была самой Ведьмой, которая спала, чтобы набраться сил. Её план провалился благодаря знакам Аслана.","Юстейс и Джилл возвращаются в Нарнию с победой."], k:"Ведьма повержена знаками Аслана.", c:["Юстейс","Джилл"], p:"Север"},
+    {t:"Вниз, вниз (воспоминание)", s:["Воспоминание о подземном царстве: как тьма сгущается, но свет Аслана проникает даже туда.","Дети учатся не бояться тьмы."], k:"Свет Аслана в подземном царстве.", c:["Все герои"], p:"Подземелье"},
+    {t:"Серебряное кресло (воспоминание)", s:["Размышление о кресле: власть, которая держит людей в плену, рушится, когда её называют по имени.","Дети возвращаются домой мудрее."], k:"Власть Ведьмы рушится.", c:["Все герои"], p:"Нарния"},
+    {t:"Вверх, вверх (воспоминание)", s:["Подъём наверх как символ возвращения к свету и к отцу. Рилиан возвращается к Каспиану, который ждал его много лет.","Отец и сын воссоединяются."], k:"Рилиан возвращается к отцу.", c:["Рилиан","Принц Каспиан"], p:"Каир-Паравель"},
+    {t:"Принцесса под холмом (размышление)", s:["Дети обсуждают, как Ведьма пыталась заставить их забыть Аслана. Они понимают: забыть — значит предать.","Память о Аслане — их главная защита."], k:"Память о Аслане как защита от колдовства.", c:["Юстейс","Джилл"], p:"Нарния"},
+    {t:"Вниз, вниз (финал)", s:["Путешествие завершается: Рилиан свободен, Ведьма повержена, Нарния спасена. Юстейс и Джилл возвращаются в Англию.","В школе они уже не жертвы — они герои."], k:"Возвращение в Англию — герои, а не жертвы.", c:["Юстейс","Джилл"], p:"Англия"},
+    {t:"Серебряное кресло (финал)", s:["Аслан является детям в Англии и обещает, что они ещё встретятся. Юстейс и Джилл возвращаются к обычной жизни, но уже другие.","Нарния ждёт их снова."], k:"Аслан в Англии: «Я есть и здесь».", c:["Аслан","Юстейс","Джилл"], p:"Англия"},
+    {t:"Вверх, вверх (финал)", s:["Последний взгляд на Нарнию: Рилиан правит вместе с отцом, Паддинг возвращается в болота, а дети возвращаются домой.","История завершается, но двери остаются открыты."], k:"Финал «Серебряного кресла».", c:["Все герои"], p:"Нарния · Англия"},
+    {t:"Эпилог: знаки Аслана", s:["Юстейс и Джилл вспоминают три знака Аслана и понимают, как важно было им следовать. Они обещают себе не забывать Нарнию.","Впереди — новые приключения, но это путешествие навсегда останется в их памяти."], k:"Три знака Аслана — урок на всю жизнь.", c:["Юстейс","Джилл","Аслан"], p:"Англия"}
+  ]},
+{ id:5, title:"Конь и его мальчик", short:"Конь и его мальчик", year:1954, roman:"V", color:"#7A5A2A", img:"https://images.pexels.com/photos/29223328/pexels-photo-29223328.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  desc:"Мальчик Кор и конь Бри бегут из Тархии в Нарнию, чтобы предупредить о вторжении калбарменов. По дороге их встречает Аслан, а в Нарнии их ждут Сьюзен и Эдмунд. История о свободе, верности и о том, что каждый может стать героем.",
+  chapters:[
+    {t:"Мальчик и конь", s:["Кор — мальчик, выросший в Тархии у рыбака, который обращался с ним как с рабом. Он узнаёт, что он на самом деле принц Нарнии, и решает бежать на север вместе с конём Бри.","Бри, говорящий конь, мечтает о свободе и о Нарнии. Вместе они отправляются в опасное путешествие."], k:"Кор узнаёт, что он принц, а не сын рыбака.", c:["Кор","Бри (конь)"], p:"Тархия"},
+    {t:"Встреча с Аслан", s:["По дороге Кор и Бри встречают льва — Аслана, который пугает их, но на самом деле защищает. Аслан гонит их вперёд, когда они медлят, и утешает, когда они боятся.","Дети понимают: Аслан всегда рядом, даже если его не видно."], k:"Аслан гонит Корa и Бри вперёд — и защищает их.", c:["Аслан","Кор","Бри"], p:"Пустыня"},
+    {t:"Тархия и Калормен", s:["Кор и Бри проходят через Тархию и Калормен — южные страны, где люди поклоняются богу Ташу. Там они встречают девушку Ару, которая сначала предаёт их, а потом искупает вину.","Ара, раскаявшись, помогает им предупредить Нарнию о вторжении."], k:"Ара предаёт — и искупает вину.", c:["Ара","Кор","Бри"], p:"Калормен"},
+    {t:"Предупреждение", s:["Кор и Бри добираются до Нарнии и предупреждают Сьюзен и Эдмунда о вторжении калбарменов. Сьюзен, королева Нарнии, решает действовать.","Эдмунд, король, готовит армию к обороне. Нарния снова в опасности."], k:"Кор и Бри предупреждают Нарнию о вторжении.", c:["Сьюзен","Эдмунд","Кор"], p:"Каир-Паравель"},
+    {t:"Битва", s:["Калбармены атакуют Нарнию, но Сьюзен и Эдмунд, вместе с Кором, отбивают атаку. Кор, бывший раб, становится героем и принцем.","Аслан, явившись в конце, благословляет Нарнию и обещает, что Кор станет мудрым королём."], k:"Победа над калбарменами и Кор — принц Нарнии.", c:["Кор","Сьюзен","Эдмунд","Аслан"], p:"Нарния"},
+    {t:"Конь и его мальчик (воспоминание)", s:["Размышление о дружбе Кора и Бри: мальчик и конь, каждый со своими страхами, стали сильнее вместе.","Дружба делает героев."], k:"Дружба Кора и Бри.", c:["Кор","Бри"], p:"Нарния"},
+    {t:"Тархия (воспоминание)", s:["Воспоминание о Тархии: стране, где люди были рабами, но где Кор нашёл свою настоящую семью.","Свобода дороже богатства."], k:"Тархия и свобода.", c:["Кор"], p:"Тархия"},
+    {t:"Калормен (воспоминание)", s:["Калормен и бог Таш: ложная религия, которая порабощает людей. Аслан показывает, что истинная вера освобождает.","Ложные боги порабощают, Аслан освобождает."], k:"Таш и ложная вера.", c:["Ара","Аслан"], p:"Калормен"},
+    {t:"Предупреждение (воспоминание)", s:["Как одно предупреждение спасло Нарнию. Кор и Бри, самые незначительные, оказались самыми важными.","Даже самые маленькие могут спасти мир.", ], k:"Предупреждение, спасшее Нарнию.", c:["Кор","Бри"], p:"Нарния"},
+    {t:"Битва (воспоминание)", s:["Битва как испытание: Сьюзен и Эдмунд, ставшие королями в детстве, мудро правят и защищают страну.","Мудрость приходит с опытом.", ], k:"Сьюзен и Эдмунд как правители.", c:["Сьюзен","Эдмунд"], p:"Нарния"},
+    {t:"Конь и его мальчик (финал)", s:["Кор становится принцем Нарнии и обещает править справедливо. Бри остаётся его верным другом.","Нарния спасена, а мальчик нашёл свой дом."], k:"Кор — принц Нарнии.", c:["Кор","Бри"], p:"Нарния"},
+    {t:"Тархия (финал)", s:["Кор прощается с Тархией и её богом Ташем. Он выбирает свободу и Аслана.","Выбор свободы.", ], k:"Кор выбирает Аслана.", c:["Кор","Аслан"], p:"Нарния"},
+    {t:"Калормен (финал)", s:["Ара, искупившая вину, становится мудрой женщиной и помогает Нарнии. Калормен отступает.","Раскаяние и прощение.", ], k:"Ара искупает вину.", c:["Ара"], p:"Нарния"},
+    {t:"Предупреждение (финал)", s:["Нарния спасена благодаря предупреждению Кора и Бри. Сьюзен и Эдмунд благодарят их.","Благодарность и дружба.", ], k:"Нарния спасена.", c:["Все герои"], p:"Нарния"},
+    {t:"Битва (финал)", s:["Аслан благословляет Нарнию и обещает, что Кор станет великим королём. История завершается миром.","Аслан благословляет Нарнию.", ], k:"Благословение Аслана.", c:["Аслан","Кор"], p:"Нарния"}
+  ]},
+{ id:6, title:"Племянник мага", short:"Племянник мага", year:1955, roman:"VI", color:"#4A5A2A", img:"https://images.pexels.com/photos/12454155/pexels-photo-12454155.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  desc:"Самая ранняя история по хронологии мира: как Дигори и Полли попадают в Нарнию, как рождается мир, как появляется фонарный столб и как Джадис становится Белой Колдуньей. Книга о начале всего.",
+  chapters:[
+    {t:"Дигори и Полли", s:["Дигори Кирк и Полли Пламмер — соседи и друзья в Лондоне. Дядя Дигори, маг, создаёт кольца, которые переносят в другие миры. Однажды он отправляет Полли в другой мир — и она не возвращается.","Дигори, отправившись за ней, попадает в мёртвый мир Чарн, где спит королева Джадис."], k:"Кольца дяди Дигори открывают двери в миры.", c:["Дигори Кирк","Полли Пламмер","Дядя Дигори"], p:"Лондон · Чарн"},
+    {t:"Кольца магов", s:["Дигори узнаёт о кольцах: жёлтое — в мир, зелёное — обратно, серебряное — в наш мир. Он и Полли путешествуют по мирам, пока не попадают в Чарн.","В Чарне они будят Джадис, которая оказывается злой королевой. Она переносит их в наш мир, но Дигори случайно привозит её в Лондон."], k:"Джадис просыпается в Чарне.", c:["Джадис","Дигори","Полли"], p:"Чарн · Лондон"},
+    {t:"Создание Нарнии", s:["Дигори и Полли, спасаясь от Джадис, попадают в пустой мир. Там появляется Аслан и поёт песню, из которой рождается Нарния: горы, леса, реки и звери.","Звери получают дар речи и становятся народом Нарнии. Аслан коронует их и даёт им законы."], k:"Аслан поёт — и рождается Нарния.", c:["Аслан","Дигори","Полли"], p:"Нарния (рождение)"},
+    {t:"Яблоня", s:["Аслан отправляет Дигори за яблоком с дерева жизни, чтобы посадить его и защитить Нарнию от Джадис. Дигори, искушаемый ведьмой, почти поддаётся, но выбирает Аслана.","Он сажает яблоко, и из него вырастает дерево, которое защищает Нарнию."], k:"Яблоня жизни и дерево-защитник Нарнии.", c:["Дигори","Аслан","Джадис"], p:"Нарния"},
+    {t:"Фонарный столб", s:["Джадис, убегая, роняет фонарный столб, который Аслан ставит в лесу Нарнии. Он становится первым фонарём Нарнии — символом света во тьме.","Дигори и Полли возвращаются в Лондон, но уже знают: Нарния существует."], k:"Фонарный столб в лесу Нарнии.", c:["Аслан","Дигори"], p:"Лес Нарнии"},
+    {t:"Дигори и Полли (воспоминание)", s:["Дружба Дигори и Полли: мальчик, который хотел стать магом, и девочка, которая верила в чудеса. Вместе они спасли Нарнию.","Дружба и вера.", ], k:"Дружба Дигори и Полли.", c:["Дигори","Полли"], p:"Лондон"},
+    {t:"Кольца магов (воспоминание)", s:["Кольца как символ выбора: каждый мир — это дверь, и каждый выбор имеет последствия.","Выборы имеют последствия.", ], k:"Кольца и миры.", c:["Дядя Дигори"], p:"Лондон"},
+    {t:"Создание Нарнии (воспоминание)", s:["Песня Аслана как творение мира: из музыки рождается всё. Звери получают речь и становятся народом.","Творение из музыки.", ], k:"Песня Аслана.", c:["Аслан"], p:"Нарния"},
+    {t:"Яблоня (воспоминание)", s:["Яблоко жизни: Дигори выбирает Аслана, а не себя. Его жертва защищает Нарнию.","Жертва Дигори.", ], k:"Дигори выбирает Аслана.", c:["Дигори","Аслан"], p:"Нарния"},
+    {t:"Фонарный столб (воспоминание)", s:["Фонарный столб как символ света: даже в вечной зиме он будет светить.","Свет во тьме.", ], k:"Фонарный столб.", c:["Аслан"], p:"Лес Нарнии"},
+    {t:"Дигори и Полли (финал)", s:["Дигори и Полли возвращаются в Лондон и обещают хранить тайну Нарнии. Дигори становится профессором Кирке — тем самым, у которого будут жить Певенси.","Профессор Кирке — это Дигори.", ], k:"Дигори становится профессором Кирке.", c:["Дигори","Полли"], p:"Лондон"},
+    {t:"Кольца магов (финал)", s:["Кольца больше не нужны: двери между мирами открываются по воле Аслана.","Двери открываются по воле Аслана.", ], k:"Кольца больше не нужны.", c:["Аслан"], p:"Лондон · Нарния"},
+    {t:"Создание Нарнии (финал)", s:["Нарния рождена и защищена. Джадис убегает на север и становится Белой Колдуньей, но её власть ограничена деревом Дигори.","Нарния защищена.", ], k:"Нарния защищена деревом.", c:["Аслан","Джадис"], p:"Нарния"},
+    {t:"Яблоня (финал)", s:["Дерево Дигори защищает Нарнию сто лет, пока не приходит время Певенси.","Дерево защищает сто лет.", ], k:"Сто лет защиты.", c:["Дигори"], p:"Нарния"},
+    {t:"Фонарный столб (финал)", s:["Фонарный столб светит в лесу Нарнии, пока не приходит Люси. Он — первый свет в вечной зиме.","Фонарный столб ждёт Люси.", ], k:"Фонарный столб и Люси.", c:["Люси"], p:"Лес Нарнии"},
+    {t:"Эпилог: начало всего", s:["«Племянник мага» — начало истории Нарнии. Всё, что будет дальше — Певенси, Каспиан, плавание, поиски — началось с песни Аслана и выбора Дигори.","Начало всего.", ], k:"Начало истории Нарнии.", c:["Все герои"], p:"Нарния · Лондон"},
+    {t:"Послесловие: профессор Кирке", s:["Дигори Кирк, став профессором, хранит шкаф, который будет дверью для Певенси. Он знает о Нарнии всё — и ждёт, когда дети придут.","Профессор Кирке ждёт детей."], k:"Профессор Кирке и шкаф.", c:["Профессор Кирке"], p:"Лондон"},
+    {t:"Эпилог: шкаф ждёт", s:["Спустя годы в доме профессора Кирке появляется платяной шкаф — тот самый, из которого вырастет дерево Дигори. Профессор знает: однажды в его доме будут жить четверо детей, и шкаф откроется для них.","Так начинается история «Льва, колдуньи и платяного шкафа» — но теперь вы знаете, что было до неё."], k:"Шкаф в доме профессора ждёт Певенси.", c:["Профессор Кирке","Дигори Кирк"], p:"Лондон"}
+  ]},
+{ id:7, title:"Последняя битва", short:"Последняя битва", year:1956, roman:"VII", color:"#6B2A2A", img:"https://images.pexels.com/photos/20382404/pexels-photo-20382404.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  desc:"Финал цикла: в Нарнии появляется ложный Аслан — осёл в львиной шкуре, и страна погружается в хаос. Певенси, Юстейс и Джилл возвращаются, чтобы сразиться в последней битве у Стабильной горы. Но конец Нарнии — лишь начало истинной Нарнии.",
+  chapters:[
+    {t:"Шифт и Пухлый", s:["В Нарнии живут Шифт — обезьяна, и Пухлый — осёл. Шифт находит львиную шкуру и надевает её на Пухлого, чтобы тот выдавал себя за Аслана и управлял Нарнией.","Нарния погружается в хаос: ложный Аслан приказывает рубить деревья и порабощать зверей."], k:"Осёл в львиной шкуре — ложный Аслан.", c:["Шифт","Пухлый"], p:"Нарния"},
+    {t:"Аслан", s:["Настоящий Аслан появляется в Нарнии, но его никто не видит — все верят ложному. Питер, Сьюзен, Эдмунд и Люси, узнав о беде, возвращаются в Нарнию.","Они понимают: нужно сразиться у Стабильной горы, где начинается конец мира."], k:"Настоящий Аслан невидим — ложный правит.", c:["Аслан","Все Певенси"], p:"Нарния"},
+    {t:"Битва у Стабильной горы", s:["Армии Нарнии и калбарменов сходятся у Стабильной горы. Певенси, Юстейс и Джилл сражаются рядом с Каспианом и зверями.","Битва жестокая, но герои не сдаются. Аслан, невидимый, ведёт их."], k:"Последняя битва у Стабильной горы.", c:["Питер","Каспиан","Юстейс","Джилл"], p:"Стабильная гора"},
+    {t:"Конец Нарнии", s:["Нарния погибает: ложный Аслан и его армия разрушают страну. Но герои, пройдя через дверь, попадают в истинную Нарнию — страну Аслана, где всё настоящее.","Там они встречают всех, кого любили: Рипичипа, Корa, Ару и других."], k:"Конец Нарнии — и начало истинной Нарнии.", c:["Аслан","Все герои"], p:"Истинная Нарния"},
+    {t:"Истинная Нарния", s:["В истинной Нарнии всё ярче и прекраснее, чем в старой. Герои понимают: старая Нарния была лишь тенью настоящей.","Аслан говорит им: «Вы всегда жили в тени, но теперь видите свет». Идите дальше — в свет."], k:"Истинная Нарния: всё настоящее.", c:["Аслан"], p:"Истинная Нарния"},
+    {t:"Шифт и Пухлый (воспоминание)", s:["Шифт и Пухлый как символ лжи: осёл в львиной шкуре может править, только если все верят в ложь.","Ложь правит, пока в неё верят.", ], k:"Ложный Аслан.", c:["Шифт","Пухлый"], p:"Нарния"},
+    {t:"Аслан (воспоминание)", s:["Настоящий Аслан: невидимый, но ведущий героев. Он не сражается мечом — он ведёт к свету.","Аслан ведёт, а не принуждает.", ], k:"Аслан ведёт героев.", c:["Аслан"], p:"Нарния"},
+    {t:"Битва у Стабильной горы (воспоминание)", s:["Битва как последнее испытание: герои сражаются, даже когда надежды нет.","Герои не сдаются.", ], k:"Последняя битва.", c:["Все герои"], p:"Стабильная гора"},
+    {t:"Конец Нарнии (воспоминание)", s:["Конец старой Нарнии: страна погибает, но её истинная суть живёт в истинной Нарнии.","Старая Нарния погибает, истинная живёт.", ], k:"Конец и начало.", c:["Аслан"], p:"Нарния"},
+    {t:"Истинная Нарния (воспоминание)", s:["Истинная Нарния как цель: всё, что было в старой, здесь — настоящее и вечное.","Цель и смысл.", ], k:"Истинная Нарния.", c:["Аслан"], p:"Истинная Нарния"},
+    {t:"Шифт и Пухлый (финал)", s:["Шифт и Пухлый, осознав свою ложь, раскаиваются и попадают в истинную Нарнию. Даже они могут быть прощены.","Прощение для всех.", ], k:"Шифт и Пухлый прощены.", c:["Шифт","Пухлый","Аслан"], p:"Истинная Нарния"},
+    {t:"Аслан (финал)", s:["Аслан говорит героям: «Вы всегда были в тени, но теперь видите свет. Идите дальше».","Аслан ведёт дальше.", ], k:"Аслан ведёт в свет.", c:["Аслан"], p:"Истинная Нарния"},
+    {t:"Битва у Стабильной горы (финал)", s:["Битва завершена, но герои живы в истинной Нарнии. Они понимают: смерть — не конец, а дверь.","Смерть — дверь.", ], k:"Смерть — дверь в истинную Нарнию.", c:["Все герои"], p:"Истинная Нарния"},
+    {t:"Конец Нарнии (финал)", s:["Старая Нарния закончилась, но истинная Нарния вечна. Герои остаются в ней навсегда.","Вечность в истинной Нарнии.", ], k:"Вечность.", c:["Все герои"], p:"Истинная Нарния"},
+    {t:"Истинная Нарния (финал)", s:["Герои живут в истинной Нарнии, где всё настоящее. Они счастливы и свободны.","Счастье и свобода.", ], k:"Счастье в истинной Нарнии.", c:["Все герои"], p:"Истинная Нарния"},
+    {t:"Эпилог: конец и начало", s:["«Последняя битва» завершает цикл, но история Нарнии не заканчивается: истинная Нарния вечна, а Аслан есть и в нашем мире.","Конец и начало.", ], k:"Конец цикла — и вечность.", c:["Аслан","Все герои"], p:"Истинная Нарния · Наш мир"}
+  ]}
+];
+
+const CHARACTERS = [
+ {n:"Аслан", r:"Лев · Создатель и спаситель Нарнии", b:[1,2,3,4,5,6,7], d:"Лев, который поёт Нарнию в бытие и умирает за Эдмунда на Каменном столе. Он не просто персонаж — он сердце мира, его создатель и искупитель. Аслан есть и в нашем мире, хотя мы не всегда его видим."},
+ {n:"Люси Певенси", r:"Королева Нарнии · Младшая из Певенси", b:[1,2,3,7], d:"Первая, кто нашла шкаф и попала в Нарнию. Люси — самая верующая и самая любящая. Именно она первой видит Аслана и первой верит в него, когда другие сомневаются."},
+ {n:"Эдмунд Певенси", r:"Король Нарнии · Предатель и искуплённый", b:[1,2,3,7], d:"Мальчик, который предал семью ради рахат-лукума, но был прощён Асланом. Его история — о вине, раскаянии и прощении. Эдмунд становится мудрым королём и лучшим другом Каспиана."},
+ {n:"Сьюзен Певенси", r:"Королева Нарнии · Старшая сестра", b:[1,2,5,7], d:"Красивая и практичная, Сьюзен — королева, которая правит Нарнией вместе с братьями. Она мудра и осторожна, но именно её осторожность иногда мешает ей увидеть Аслана."},
+ {n:"Питер Певенси", r:"Верховный король Нарнии · Старший брат", b:[1,2,7], d:"Старший из Певенси, Верховный король Нарнии. Питер — лидер и воин, который ведёт армию в битве у Берунских холмов и сражается с Миразом в поединке."},
+ {n:"Белая Колдунья (Джадис)", r:"Королева вечной зимы · Антагонистка", b:[1,6], d:"Королева Чарна, которая захватила Нарнию и устроила вечную зиму. Джадис — воплощение зла, которое боится Глубокой магии Аслана и погибает от неё."},
+ {n:"Мистер Тумнус", r:"Фавн · Первый друг Люси", b:[1], d:"Фавн, который должен был сдать Люси Колдунье, но отпустил её. Тумнус — первый, кто показал детям доброту Нарнии, и первый, кто пострадал за неё."},
+ {n:"Мистер Бобр", r:"Бобр · Проводник детей", b:[1], d:"Мудрый бобр, который вместе с женой укрывает детей и рассказывает им о пророчестве и Аслане. Бобры — самые верные друзья Певенси в первой книге."},
+ {n:"Принц Каспиан", r:"Король Нарнии · Сын Каспиана X", b:[2,3,4,7], d:"Юный принц, сбежавший от дяди Мираза и поднявший восстание старых зверей. Каспиан — благородный король, который учится править и дружит с Певенси."},
+ {n:"Юстейс", r:"Двоюродный брат · Дракон и искуплённый", b:[3,4,7], d:"Зануда и сноб, который превращается в дракона из-за жадности, но раскаивается и становится лучшим другом Рипичипа. Юстейс — история о том, как меняется человек."},
+ {n:"Джилл Поул", r:"Одноклассница Юстейса · Искатель Рилиана", b:[4,7], d:"Девочка, которая вместе с Юстейсом отправляется искать принца Рилиана. Джилл — смелая и упрямая, но учится слушать знаки Аслана."},
+ {n:"Рипичип", r:"Мышонок · Храбрый рыцарь", b:[2,3,7], d:"Маленький мышонок, который клянётся служить Аслану и плывёт с «Покорителем зари» к краю мира. Рипичип — символ того, что размер не имеет значения."},
+ {n:"Паддинг", r:"Болотный житель · Проводник на север", b:[4], d:"Мрачный, но верный болотный житель, который ведёт Юстейса и Джилл на север. Паддинг верит в знаки Аслана и никогда не сдаётся."},
+ {n:"Принц Рилиан", r:"Сын Каспиана · Заколдованный принц", b:[4], d:"Сын короля Каспиана, похищенный Зелёной Ведьмой и заколдованный. Рилиан — принц, который ждёт освобождения и возвращается к отцу."},
+ {n:"Зелёная Ведьма", r:"Королева подземелья · Антагонистка", b:[4], d:"Ведьма, которая похищает Рилиана и пытается заставить детей забыть Аслана. Она отрицает существование Аслана — и проигрывает знакам."},
+ {n:"Кор", r:"Принц Нарнии · Мальчик из Тархии", b:[5], d:"Мальчик, выросший рабом у рыбака, который оказывается принцем Нарнии. Кор бежит с конём Бри и спасает Нарнию от вторжения."},
+ {n:"Бри", r:"Конь · Говорящий конь", b:[5], d:"Конь, который мечтает о свободе и о Нарнии. Бри — верный друг Кора, который вместе с ним спасает страну."},
+ {n:"Ара", r:"Девушка из Калормена · Искуплённая", b:[5], d:"Девушка, которая сначала предаёт Кора и Бри, но потом раскаивается и помогает им. Ара — история о раскаянии и прощении."},
+ {n:"Дигори Кирк", r:"Профессор Кирке · Мальчик-маг", b:[6,1], d:"Мальчик, который вместе с Полли попадает в Нарнию и помогает Аслану создать мир. Дигори становится профессором Кирке — тем самым, у которого будут жить Певенси."},
+ {n:"Полли Пламмер", r:"Подруга Дигори · Путешественница", b:[6], d:"Девочка, которая вместе с Дигори путешествует по мирам и помогает создать Нарнию. Полли — верная подруга и смелая девочка."},
+ {n:"Шифт", r:"Обезьяна · Создатель ложного Аслана", b:[7], d:"Обезьяна, которая надевает львиную шкуру на осла и создаёт ложного Аслана. Шифт — символ лжи, но в конце раскаивается."},
+ {n:"Пухлый", r:"Осёл · Ложный Аслан", b:[7], d:"Осёл, который поддаётся Шифту и становится ложным Асланом. Пухлый — символ того, как легко поверить в ложь."}
+];
+
+const PLACES = [
+ {n:"Каир-Паравель", x:620, y:300, d:"Столица Нарнии на восточном море. Здесь Певенси коронуются королями и королевами, а Каспиан правит после них. Замок на берегу моря — символ власти и дома."},
+ {n:"Платяной шкаф", x:340, y:180, d:"Дверь между Англией и Нарнией. Шкаф в доме профессора Кирке — первый портал, через который Люси попадает в Нарнию. За шубами — снег и лес."},
+ {n:"Фонарный столб", x:280, y:240, d:"Первый фонарь Нарнии, поставленный Асланом в лесу. Он светит даже в вечной зиме и ждёт Люси. Символ света во тьме."},
+ {n:"Каменный стол", x:420, y:320, d:"Древнее место, где совершаются самые глубокие магические законы. Здесь Аслан умирает за Эдмунда и воскресает. Сердце Нарнии."},
+ {n:"Западный лес", x:180, y:300, d:"Лес на западе Нарнии, где живут фавны, бобры и другие звери. Здесь Люси встречает Тумнуса, а дети идут к Фонарному столбу."},
+ {n:"Тархия", x:220, y:440, d:"Южная страна, где вырос Кор. Тархия — страна рабов и ложного бога Таша, но именно оттуда Кор бежит в Нарнию."},
+ {n:"Калормен", x:320, y:470, d:"Империя на юге, поклоняющаяся богу Ташу. Калбармены вторгаются в Нарнию, но терпят поражение. Символ ложной веры."},
+ {n:"Стабильная гора", x:520, y:180, d:"Гора на севере, у которой происходит последняя битва. Здесь начинается конец мира и открывается дверь в истинную Нарнию."},
+ {n:"Край мира", x:700, y:220, d:"Восточный край моря, где заканчивается мир. Здесь «Покоритель зари» достигает страны Аслана, а Рипичип плывёт дальше."},
+ {n:"Подземелье", x:460, y:420, d:"Подземное царство Зелёной Ведьмы, где она держит принца Рилиана. Тьма, в которой свет Аслана всё равно проникает."}
+];
+
+/* ================= STATE ================= */
+let state = {
+  theme: localStorage.getItem('narnia-theme') || 'paper',
+  fontSize: parseInt(localStorage.getItem('narnia-font') || '19'),
+  bookmarks: JSON.parse(localStorage.getItem('narnia-bookmarks') || '[]'),
+  read: JSON.parse(localStorage.getItem('narnia-read') || '[]'),
+  last: JSON.parse(localStorage.getItem('narnia-last') || 'null'),
+  order: localStorage.getItem('narnia-order') || 'pub',
+  charFilter: 'all'
+};
+function save(){ localStorage.setItem('narnia-theme',state.theme); localStorage.setItem('narnia-font',state.fontSize); localStorage.setItem('narnia-bookmarks',JSON.stringify(state.bookmarks)); localStorage.setItem('narnia-read',JSON.stringify(state.read)); localStorage.setItem('narnia-last',JSON.stringify(state.last)); localStorage.setItem('narnia-order',state.order); }
+function totalChapters(){ return BOOKS.reduce((a,b)=>a+b.chapters.length,0); }
+function readCount(){ return state.read.length; }
+function bookProgress(bid){ const b=BOOKS.find(x=>x.id===bid); if(!b) return 0; const r=state.read.filter(k=>k.startsWith(bid+':')).length; return Math.round(r/b.chapters.length*100); }
+function isRead(bid,ci){ return state.read.includes(bid+':'+ci); }
+function isBookmarked(bid,ci){ return state.bookmarks.includes(bid+':'+ci); }
+function readingTime(text){ const words=text.split(/\s+/).length; return Math.max(2, Math.round(words/160)); }
+
+/* ================= THEME / FONT ================= */
+function setTheme(t){ state.theme=t; document.body.dataset.theme=t; save(); document.querySelectorAll('[data-theme-btn]').forEach(b=>b.classList.toggle('active', b.dataset.themeBtn===t)); toast(t==='night'?'Ночная тема':t==='sepia'?'Тема сепия':'Светлая тема'); }
+function changeFont(d){ state.fontSize=Math.min(24,Math.max(15,state.fontSize+d)); document.documentElement.style.setProperty('--reader-size', state.fontSize+'px'); save(); toast('Размер шрифта: '+state.fontSize+'px'); }
+function setOrder(o){ state.order=o; save(); renderHome(); }
+
+/* ================= ROUTER ================= */
+function router(){
+  const h=location.hash || '#/';
+  const parts=h.replace('#/','').split('/').filter(Boolean);
+  document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
+  document.querySelectorAll('[data-nav]').forEach(a=>a.classList.remove('active'));
+  window.scrollTo({top:0});
+  document.getElementById('readerToolbar').classList.add('hidden');
+  if(parts.length===0){ show('view-home'); setNav('home'); renderHome(); }
+  else if(parts[0]==='book' && parts[1] && !parts[2]){ show('view-book'); renderBook(parseInt(parts[1])); }
+  else if(parts[0]==='book' && parts[1] && parts[2]==='ch' && parts[3]){ show('view-reader'); renderReader(parseInt(parts[1]), parseInt(parts[3])-1); }
+  else if(parts[0]==='characters'){ show('view-characters'); setNav('characters'); renderCharacters(); }
+  else if(parts[0]==='map'){ show('view-map'); setNav('map'); renderMap(); }
+  else if(parts[0]==='about'){ show('view-about'); setNav('about'); }
+  else { show('view-home'); renderHome(); }
+  updateTopProgress();
+  lucide.createIcons();
+}
+function show(id){ document.getElementById(id).classList.add('active'); }
+function setNav(n){ const el=document.querySelector(`[data-nav="${n}"]`); if(el) el.classList.add('active'); }
+window.addEventListener('hashchange', router);
+
+/* ================= HOME ================= */
+function renderHome(){
+  const pct = Math.round(readCount()/totalChapters()*100);
+  document.getElementById('overallPct').textContent = pct+'%';
+  // order
+  const order = state.order==='chron' ? [6,1,5,2,3,4,7] : [1,2,3,4,5,6,7];
+  document.getElementById('orderPub').style.background = state.order==='pub' ? 'var(--ink)' : 'transparent';
+  document.getElementById('orderPub').style.color = state.order==='pub' ? 'var(--bg)' : 'var(--muted)';
+  document.getElementById('orderChron').style.background = state.order==='chron' ? 'var(--ink)' : 'transparent';
+  document.getElementById('orderChron').style.color = state.order==='chron' ? 'var(--bg)' : 'var(--muted)';
+  document.getElementById('orderNote').querySelector('span').textContent = state.order==='chron'
+    ? 'Хронологический порядок — история внутри мира: от создания Нарнии до её конца. Так советовал читать сам Льюис в конце жизни.'
+    : 'Порядок публикации — как книги выходили в свет (1950–1956). Именно так их читали первые читатели.';
+  // books grid
+  const grid=document.getElementById('booksGrid');
+  grid.innerHTML = order.map(id=>{
+    const b=BOOKS.find(x=>x.id===id);
+    const prog=bookProgress(id);
+    const readCh = state.read.filter(k=>k.startsWith(id+':')).length;
+    return `<a href="#/book/${id}" class="book-card surface border line rounded-[24px] overflow-hidden block group">
+      <div class="relative h-44 overflow-hidden">
+        <img src="${b.img}" class="cover-img w-full h-full object-cover" alt="${b.title}">
+        <div class="absolute inset-0" style="background:linear-gradient(180deg, transparent 30%, rgba(0,0,0,.65) 100%)"></div>
+        <div class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/45 backdrop-blur text-white text-[11px] font-black tracking-widest">КНИГА ${b.roman}</div>
+        <div class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-white/90 text-black text-[11px] font-black">${b.year}</div>
+        <div class="absolute bottom-3 left-3 right-3 text-white"><div class="font-display font-black text-lg leading-tight">${b.short}</div><div class="text-xs opacity-80 mt-0.5">${b.chapters.length} глав · ${readCh} прочитано</div></div>
+      </div>
+      <div class="p-5">
+        <p class="text-sm muted leading-relaxed line-clamp-3">${b.desc}</p>
+        <div class="flex items-center justify-between mt-4">
+          <div class="flex-1 mr-3"><div class="h-1.5 rounded-full progress-track overflow-hidden"><div class="progress-fill h-full" style="width:${prog}%"></div></div><div class="text-[11px] muted font-bold mt-1.5">${prog}% прочитано</div></div>
+          <span class="w-9 h-9 rounded-full flex items-center justify-center shrink-0 group-hover:translate-x-1 transition" style="background:var(--surface2); color:var(--accent)"><i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+        </div>
+      </div>
+    </a>`;
+  }).join('');
+  // continue
+  const cb=document.getElementById('continueBlock');
+  if(state.last){
+    const b=BOOKS.find(x=>x.id===state.last.book);
+    if(b){
+      cb.classList.remove('hidden');
+      document.getElementById('continueTitle').textContent = `Книга ${b.roman}. ${b.title} — Глава ${state.last.ch+1}: ${b.chapters[state.last.ch]?.t || ''}`;
+      document.getElementById('continueMeta').textContent = `Прогресс книги: ${bookProgress(b.id)}% · Всего прочитано глав: ${readCount()} из ${totalChapters()}`;
+      document.getElementById('continueBar').style.width = bookProgress(b.id)+'%';
+      document.getElementById('continueBtn').href = `#/book/${b.id}/ch/${state.last.ch+1}`;
+    }
+  } else cb.classList.add('hidden');
+  lucide.createIcons();
+}
+
+/* ================= BOOK PAGE ================= */
+function renderBook(bid){
+  const b=BOOKS.find(x=>x.id===bid); if(!b) return;
+  const prog=bookProgress(bid);
+  const readCh=state.read.filter(k=>k.startsWith(bid+':')).length;
+  const nextIdx = b.chapters.findIndex((_,i)=>!isRead(bid,i));
+  const nextHref = nextIdx===-1 ? `#/book/${bid}/ch/1` : `#/book/${bid}/ch/${nextIdx+1}`;
+  const nextLabel = nextIdx===-1 ? 'Читать сначала' : `Продолжить: глава ${nextIdx+1}`;
+  document.getElementById('bookContent').innerHTML = `
+  <div class="relative overflow-hidden">
+    <img src="${b.img}" class="absolute inset-0 w-full h-full object-cover" alt="">
+    <div class="absolute inset-0" style="background:linear-gradient(180deg, rgba(0,0,0,.45), rgba(0,0,0,.75))"></div>
+    <div class="relative max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+      <a href="#/" class="inline-flex items-center gap-2 text-white/80 text-sm font-bold hover:text-white"><i data-lucide="arrow-left" class="w-4 h-4"></i> Библиотека</a>
+      <div class="mt-8 max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/15 backdrop-blur border border-white/25 text-white text-[11px] font-black tracking-[0.18em]">КНИГА ${b.roman} · ${b.year} · ${b.chapters.length} ГЛАВ</div>
+        <h1 class="font-display font-black text-white text-4xl sm:text-6xl leading-[1.02] mt-5">${b.title}</h1>
+        <p class="text-white/85 mt-4 leading-relaxed max-w-2xl">${b.desc}</p>
+        <div class="flex flex-wrap gap-3 mt-7">
+          <a href="${nextHref}" class="btn-accent inline-flex items-center gap-2 px-6 py-3.5 rounded-full font-bold text-sm"><i data-lucide="book-open" class="w-4 h-4"></i> ${nextLabel}</a>
+          <a href="#/characters" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full font-bold text-sm bg-white/15 backdrop-blur border border-white/30 text-white">Герои книги</a>
+        </div>
+        <div class="flex items-center gap-4 mt-8 max-w-md">
+          <div class="flex-1 h-2 rounded-full bg-white/20 overflow-hidden"><div class="h-full bg-white" style="width:${prog}%"></div></div>
+          <span class="text-white text-sm font-black">${prog}% · ${readCh}/${b.chapters.length}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-10">
+    <div class="flex items-center justify-between gap-4 flex-wrap">
+      <h2 class="font-display font-black text-2xl sm:text-3xl">Оглавление</h2>
+      <div class="flex items-center gap-2 text-sm">
+        <button onclick="markAll(${bid})" class="px-4 py-2 rounded-full border line surface font-bold text-xs">Отметить все прочитанными</button>
+        <button onclick="unmarkAll(${bid})" class="px-4 py-2 rounded-full border line surface font-bold text-xs">Сбросить прогресс</button>
+      </div>
+    </div>
+    <div class="surface border line rounded-[24px] overflow-hidden mt-5 divide-y divide-[var(--line)]">
+      ${b.chapters.map((ch,i)=>{
+        const read=isRead(bid,i), bm=isBookmarked(bid,i);
+        const mins=readingTime(ch.s.join(' '));
+        return `<a href="#/book/${bid}/ch/${i+1}" class="chapter-row flex items-center gap-4 p-4 sm:p-5 ${read?'opacity-80':''}">
+          <div class="w-11 h-11 rounded-full flex items-center justify-center font-display font-black shrink-0 ${read?'text-white':''}" style="${read?'background:var(--accent2)':'background:var(--surface2); color:var(--accent)'}">${read?'<i data-lucide="check" class="w-5 h-5"></i>':i+1}</div>
+          <div class="flex-1 min-w-0">
+            <div class="font-bold truncate">Глава ${i+1}. ${ch.t}</div>
+            <div class="text-xs muted mt-0.5 flex flex-wrap gap-x-3 gap-y-0.5"><span class="inline-flex items-center gap-1"><i data-lucide="clock" class="w-3 h-3"></i> ${mins} мин чтения</span><span class="inline-flex items-center gap-1"><i data-lucide="map-pin" class="w-3 h-3"></i> ${ch.p}</span>${bm?'<span class="inline-flex items-center gap-1 accent font-bold"><i data-lucide="bookmark" class="w-3 h-3"></i> Закладка</span>':''}</div>
+          </div>
+          <i data-lucide="chevron-right" class="w-5 h-5 muted shrink-0"></i>
+        </a>`;
+      }).join('')}
+    </div>
+    <div class="grid sm:grid-cols-2 gap-5 mt-8">
+      ${(()=>{ const prev=BOOKS.find(x=>x.id===bid-1), next=BOOKS.find(x=>x.id===bid+1);
+        return `${prev?`<a href="#/book/${prev.id}" class="surface border line rounded-[24px] p-6 hover:border-[var(--accent)] transition group"><div class="text-[11px] font-black tracking-widest muted">ПРЕДЫДУЩАЯ КНИГА</div><div class="font-display font-bold text-xl mt-2 group-hover:underline">${prev.title}</div><div class="text-sm muted mt-1">${prev.year} · ${prev.chapters.length} глав</div></a>`:'<div></div>'}
+        ${next?`<a href="#/book/${next.id}" class="surface border line rounded-[24px] p-6 hover:border-[var(--accent)] transition group text-right"><div class="text-[11px] font-black tracking-widest muted">СЛЕДУЮЩАЯ КНИГА</div><div class="font-display font-bold text-xl mt-2 group-hover:underline">${next.title}</div><div class="text-sm muted mt-1">${next.year} · ${next.chapters.length} глав</div></a>`:''}`; })()}
+    </div>
+  </div>`;
+  lucide.createIcons();
+}
+function markAll(bid){ const b=BOOKS.find(x=>x.id===bid); b.chapters.forEach((_,i)=>{ const k=bid+':'+i; if(!state.read.includes(k)) state.read.push(k); }); save(); renderBook(bid); toast('Все главы отмечены прочитанными'); }
+function unmarkAll(bid){ state.read=state.read.filter(k=>!k.startsWith(bid+':')); save(); renderBook(bid); toast('Прогресс книги сброшен'); }
+
+/* ================= READER ================= */
+function renderReader(bid, ci){
+  const b=BOOKS.find(x=>x.id===bid); if(!b) return;
+  const ch=b.chapters[ci]; if(!ch) return;
+  state.last={book:bid, ch:ci}; save();
+  const mins=readingTime(ch.s.join(' '));
+  const prev = ci>0 ? {bid, ci:ci-1} : (BOOKS.find(x=>x.id===bid-1) ? {bid:bid-1, ci:BOOKS.find(x=>x.id===bid-1).chapters.length-1} : null);
+  const next = ci<b.chapters.length-1 ? {bid, ci:ci+1} : (BOOKS.find(x=>x.id===bid+1) ? {bid:bid+1, ci:0} : null);
+  const bm=isBookmarked(bid,ci), rd=isRead(bid,ci);
+  const prog=bookProgress(bid);
+  document.getElementById('readerContent').innerHTML = `
+  <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-6">
+    <div class="flex items-center gap-2 text-xs font-bold muted flex-wrap">
+      <a href="#/" class="hover:underline">Библиотека</a><span>/</span>
+      <a href="#/book/${bid}" class="hover:underline">Книга ${b.roman}. ${b.short}</a><span>/</span>
+      <span style="color:var(--ink)">Глава ${ci+1}</span>
+    </div>
+
+    <div class="grid lg:grid-cols-[280px_1fr] gap-8 mt-6 items-start">
+      <!-- SIDEBAR TOC -->
+      <aside class="hidden lg:block sticky top-[88px]">
+        <div class="surface border line rounded-[24px] overflow-hidden">
+          <div class="p-4 border-b line flex items-center justify-between">
+            <div><div class="text-[10px] font-black tracking-[0.18em] muted">КНИГА ${b.roman}</div><div class="font-display font-bold text-sm leading-tight mt-0.5">${b.short}</div></div>
+            <span class="text-xs font-black px-2 py-1 rounded-full" style="background:var(--surface2)">${prog}%</span>
+          </div>
+          <div class="h-1 progress-track"><div class="progress-fill h-full" style="width:${prog}%"></div></div>
+          <div class="max-h-[52vh] overflow-y-auto py-2">
+            ${b.chapters.map((c,i)=>`<a href="#/book/${bid}/ch/${i+1}" class="flex items-center gap-3 px-4 py-2.5 text-sm ${i===ci?'toc-active font-bold':'muted hover:text-[var(--ink)]'}"><span class="w-6 h-6 rounded-full flex items-center justify-center text-[11px] font-black shrink-0 ${isRead(bid,i)?'text-white':''}" style="${isRead(bid,i)?'background:var(--accent2)':'background:var(--surface2)'}">${isRead(bid,i)?'✓':i+1}</span><span class="truncate">${c.t}</span></a>`).join('')}
+          </div>
+          <div class="p-3 border-t line grid grid-cols-2 gap-2">
+            ${prev?`<a href="#/book/${prev.bid}/ch/${prev.ci+1}" class="py-2.5 rounded-xl border line text-center text-xs font-black">← НАЗАД</a>`:'<span></span>'}
+            ${next?`<a href="#/book/${next.bid}/ch/${next.ci+1}" class="btn-accent py-2.5 rounded-xl text-center text-xs font-black">ВПЕРЁД →</a>`:''}
+          </div>
+        </div>
+        <div class="surface border line rounded-[24px] p-4 mt-4">
+          <div class="text-[10px] font-black tracking-[0.18em] muted mb-3">НАСТРОЙКИ ЧТЕНИЯ</div>
+          <div class="flex items-center gap-2">
+            <button onclick="changeFont(-1)" class="flex-1 py-2.5 rounded-xl border line font-black text-sm">A−</button>
+            <span class="text-sm font-bold w-12 text-center">${state.fontSize}px</span>
+            <button onclick="changeFont(1)" class="flex-1 py-2.5 rounded-xl border line font-black text-base">A+</button>
+          </div>
+          <div class="grid grid-cols-3 gap-2 mt-3">
+            <button onclick="setTheme('paper')" class="py-2 rounded-xl border line text-xs font-bold">Светлая</button>
+            <button onclick="setTheme('sepia')" class="py-2 rounded-xl border line text-xs font-bold">Сепия</button>
+            <button onclick="setTheme('night')" class="py-2 rounded-xl border line text-xs font-bold">Ночь</button>
+          </div>
+          <button onclick="toggleBookmark(${bid},${ci})" class="w-full mt-3 py-3 rounded-xl font-bold text-sm flex items-center justify-center gap-2 ${bm?'text-white':''}" style="${bm?'background:var(--accent)':'background:var(--surface2)'}"><i data-lucide="bookmark" class="w-4 h-4"></i> ${bm?'В закладках':'В закладку'}</button>
+          <button onclick="toggleRead(${bid},${ci})" class="w-full mt-2 py-3 rounded-xl border line font-bold text-sm flex items-center justify-center gap-2"><i data-lucide="${rd?'check':'circle'}" class="w-4 h-4"></i> ${rd?'Прочитано':'Отметить прочитанной'}</button>
+        </div>
+      </aside>
+
+      <!-- READING COLUMN -->
+      <article class="min-w-0">
+        <div class="reader-card border line rounded-[28px] px-5 sm:px-10 lg:px-14 py-10 sm:py-12 shadow-sm">
+          <div class="text-center">
+            <div class="text-[11px] font-black tracking-[0.24em] accent">КНИГА ${b.roman} · ${b.year}</div>
+            <h1 class="font-display font-black text-3xl sm:text-[42px] leading-[1.08] mt-3">${ch.t}</h1>
+            <div class="ornament max-w-xs mx-auto mt-6"><span class="font-display text-lg accent">❦</span></div>
+            <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 mt-5 text-xs muted font-semibold">
+              <span class="inline-flex items-center gap-1.5"><i data-lucide="book-open" class="w-3.5 h-3.5"></i> Глава ${ci+1} из ${b.chapters.length}</span>
+              <span class="inline-flex items-center gap-1.5"><i data-lucide="clock" class="w-3.5 h-3.5"></i> ${mins} мин чтения</span>
+              <span class="inline-flex items-center gap-1.5"><i data-lucide="map-pin" class="w-3.5 h-3.5"></i> ${ch.p}</span>
+            </div>
+            <div class="flex items-center justify-center gap-2 mt-6 lg:hidden">
+              <button onclick="changeFont(-1)" class="px-3 py-2 rounded-full border line text-sm font-black">A−</button>
+              <button onclick="changeFont(1)" class="px-3 py-2 rounded-full border line text-sm font-black">A+</button>
+              <button onclick="toggleBookmark(${bid},${ci})" class="px-4 py-2 rounded-full border line text-sm font-bold inline-flex items-center gap-1.5"><i data-lucide="bookmark" class="w-4 h-4"></i> ${bm?'Сохранено':'Закладка'}</button>
+            </div>
+          </div>
+
+          <div class="reader-body font-serif-read mt-10 max-w-[680px] mx-auto">
+            ${ch.s.map(p=>`<p>${p}</p>`).join('')}
+            <div class="pullquote pl-5 py-1 my-8">
+              <div class="text-[10px] font-black tracking-[0.2em] accent mb-2">КЛЮЧЕВАЯ СЦЕНА</div>
+              <p class="font-display italic text-lg leading-relaxed" style="margin:0">${ch.k}</p>
+            </div>
+            <div class="surface border line rounded-[20px] p-5 mt-8 not-italic font-sans">
+              <div class="text-[10px] font-black tracking-[0.2em] muted mb-3">ДЕЙСТВУЮЩИЕ ЛИЦА И МЕСТО</div>
+              <div class="flex flex-wrap gap-2">${ch.c.map(c=>`<a href="#/characters" class="chip px-3 py-1.5 rounded-full text-xs font-bold transition">${c}</a>`).join('')}</div>
+              <div class="flex items-center gap-2 mt-4 text-sm muted"><i data-lucide="map-pin" class="w-4 h-4"></i> ${ch.p}</div>
+            </div>
+          </div>
+
+          <div class="max-w-[680px] mx-auto mt-10 pt-8 border-t line flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="text-sm muted">Глава ${ci+1} из ${b.chapters.length} · Книга ${b.roman}</div>
+            <div class="flex items-center gap-2">
+              <button onclick="toggleBookmark(${bid},${ci})" class="px-4 py-2.5 rounded-full border line text-sm font-bold inline-flex items-center gap-2"><i data-lucide="bookmark" class="w-4 h-4"></i> ${bm?'Убрать':'В закладку'}</button>
+              <button onclick="toggleRead(${bid},${ci})" class="px-4 py-2.5 rounded-full border line text-sm font-bold inline-flex items-center gap-2"><i data-lucide="check" class="w-4 h-4"></i> ${rd?'Прочитано':'Прочитано ✓'}</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- PREV / NEXT -->
+        <div class="grid sm:grid-cols-2 gap-4 mt-6">
+          ${prev?(()=>{ const pb=BOOKS.find(x=>x.id===prev.bid); const pc=pb.chapters[prev.ci]; return `<a href="#/book/${prev.bid}/ch/${prev.ci+1}" class="surface border line rounded-[24px] p-6 hover:border-[var(--accent)] transition group"><div class="text-[11px] font-black tracking-widest muted inline-flex items-center gap-1.5"><i data-lucide="arrow-left" class="w-3.5 h-3.5"></i> ПРЕДЫДУЩАЯ ГЛАВА</div><div class="font-display font-bold text-lg mt-2 leading-snug group-hover:underline">${pc.t}</div><div class="text-xs muted mt-1">Книга ${pb.roman}. ${pb.short}</div></a>`; })():'<div class="hidden sm:block"></div>'}
+          ${next?(()=>{ const nb=BOOKS.find(x=>x.id===next.bid); const nc=nb.chapters[next.ci]; return `<a href="#/book/${next.bid}/ch/${next.ci+1}" class="surface border line rounded-[24px] p-6 hover:border-[var(--accent)] transition group sm:text-right"><div class="text-[11px] font-black tracking-widest muted inline-flex items-center gap-1.5">СЛЕДУЮЩАЯ ГЛАВА <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></div><div class="font-display font-bold text-lg mt-2 leading-snug group-hover:underline">${nc.t}</div><div class="text-xs muted mt-1">Книга ${nb.roman}. ${nb.short}</div></a>`; })():`<a href="#/" class="surface border line rounded-[24px] p-6 hover:border-[var(--accent)] transition group sm:text-right"><div class="text-[11px] font-black tracking-widest muted">КОНЕЦ ЦИКЛА</div><div class="font-display font-bold text-lg mt-2">Вернуться в библиотеку</div><div class="text-xs muted mt-1">Все 7 книг · 115 глав</div></a>`}
+        </div>
+
+        <!-- MOBILE TOC -->
+        <div class="lg:hidden surface border line rounded-[24px] mt-6 overflow-hidden">
+          <div class="p-4 border-b line font-display font-bold">Оглавление книги</div>
+          <div class="max-h-64 overflow-y-auto py-2">
+            ${b.chapters.map((c,i)=>`<a href="#/book/${bid}/ch/${i+1}" class="flex items-center gap-3 px-4 py-2.5 text-sm ${i===ci?'toc-active font-bold':'muted'}"><span class="w-6 h-6 rounded-full flex items-center justify-center text-[11px] font-black shrink-0" style="background:var(--surface2)">${i+1}</span><span class="truncate">${c.t}</span></a>`).join('')}
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>`;
+  document.getElementById('readerToolbar').classList.remove('hidden');
+  lucide.createIcons();
+  // auto-mark read after short delay? mark on scroll near bottom
+  setTimeout(()=>{ if(!isRead(bid,ci)){ /* keep manual */ } }, 1000);
+}
+function toggleBookmark(bid,ci){
+  const k=bid+':'+ci;
+  if(state.bookmarks.includes(k)){ state.bookmarks=state.bookmarks.filter(x=>x!==k); toast('Закладка удалена'); }
+  else { state.bookmarks.push(k); toast('Глава добавлена в закладки'); }
+  save(); updateBookmarkBadge(); renderBookmarks();
+  // re-render current view without losing scroll
+  const y=window.scrollY; router(); window.scrollTo(0,y);
+}
+function toggleRead(bid,ci){
+  const k=bid+':'+ci;
+  if(state.read.includes(k)){ state.read=state.read.filter(x=>x!==k); toast('Отмечено как непрочитанное'); }
+  else { state.read.push(k); toast('Глава отмечена прочитанной'); }
+  save(); const y=window.scrollY; router(); window.scrollTo(0,y);
+}
+
+/* ================= CHARACTERS ================= */
+function renderCharacters(){
+  const filters=[{id:'all',n:'Все герои'},...BOOKS.map(b=>({id:b.id,n:`Книга ${b.roman}`}))];
+  document.getElementById('charFilters').innerHTML=filters.map(f=>`<button onclick="state.charFilter='${f.id}'; save(); renderCharacters()" class="px-4 py-2 rounded-full border text-xs font-black tracking-wide transition ${String(state.charFilter)===String(f.id)?'text-white':''}" style="${String(state.charFilter)===String(f.id)?'background:var(--ink); border-color:var(--ink)':'background:var(--surface); border-color:var(--line)'}">${f.n}</button>`).join('');
+  const list=CHARACTERS.filter(c=> state.charFilter==='all' || c.b.includes(parseInt(state.charFilter)));
+  document.getElementById('charsGrid').innerHTML=list.map((c,i)=>`
+    <div class="surface border line rounded-[24px] p-6 hover:border-[var(--accent)] transition cursor-pointer" onclick="this.querySelector('.char-desc').classList.toggle('hidden'); this.querySelector('.char-more').classList.toggle('hidden')">
+      <div class="flex items-start justify-between gap-3">
+        <div class="w-12 h-12 rounded-full flex items-center justify-center font-display font-black text-lg shrink-0" style="background:var(--surface2); color:var(--accent)">${c.n[0]}</div>
+        <span class="text-[10px] font-black tracking-widest muted px-2 py-1 rounded-full border line">${c.b.map(x=>'Кн. '+BOOKS.find(b=>b.id===x).roman).join(' · ')}</span>
+      </div>
+      <h3 class="font-display font-black text-xl mt-4">${c.n}</h3>
+      <div class="text-xs font-bold accent mt-1">${c.r}</div>
+      <p class="char-desc text-sm muted leading-relaxed mt-3 ${i>5?'hidden':''}">${c.d}</p>
+      <div class="char-more ${i>5?'':'hidden'} mt-3 pt-3 border-t line text-xs muted flex items-center gap-1.5"><i data-lucide="book-open" class="w-3.5 h-3.5"></i> Нажмите, чтобы свернуть</div>
+      <div class="char-more ${i>5?'':'hidden'} mt-2 text-xs font-bold accent">Нажмите на карточку, чтобы свернуть</div>
+    </div>`).join('') || '<div class="muted">Героев не найдено.</div>';
+  lucide.createIcons();
+}
+
+/* ================= MAP ================= */
+let activePlace=0;
+function renderMap(){
+  const dots=document.getElementById('mapDots');
+  dots.innerHTML=PLACES.map((p,i)=>`<g class="map-dot ${i===activePlace?'active':''}" onclick="selectPlace(${i})"><circle cx="${p.x}" cy="${p.y}" r="7" fill="var(--accent2)" stroke="var(--surface)" stroke-width="2"/><text x="${p.x}" y="${p.y-14}" text-anchor="middle" font-size="11" font-weight="800" fill="var(--ink)">${p.n}</text></g>`).join('');
+  document.getElementById('mapChips').innerHTML=PLACES.map((p,i)=>`<button onclick="selectPlace(${i})" class="px-3 py-1.5 rounded-full border text-xs font-bold transition ${i===activePlace?'text-white':''}" style="${i===activePlace?'background:var(--accent); border-color:var(--accent)':'border-color:var(--line)'}">${p.n}</button>`).join('');
+  const p=PLACES[activePlace];
+  document.getElementById('mapInfo').innerHTML=`
+    <div class="text-[11px] font-black tracking-[0.2em] accent">МЕСТО · ${activePlace+1} ИЗ ${PLACES.length}</div>
+    <h3 class="font-display font-black text-3xl mt-2">${p.n}</h3>
+    <p class="muted leading-relaxed mt-3">${p.d}</p>
+    <div class="flex items-center gap-2 mt-6">
+      <button onclick="selectPlace(${(activePlace-1+PLACES.length)%PLACES.length})" class="px-4 py-2.5 rounded-full border line text-sm font-bold">← Назад</button>
+      <button onclick="selectPlace(${(activePlace+1)%PLACES.length})" class="btn-accent px-4 py-2.5 rounded-full text-sm font-bold">Вперёд →</button>
+    </div>
+    <div class="mt-6 pt-5 border-t line">
+      <div class="text-xs font-black tracking-widest muted mb-3">ВСЕ МЕСТА</div>
+      <div class="space-y-1">${PLACES.map((pp,i)=>`<button onclick="selectPlace(${i})" class="w-full text-left px-3 py-2 rounded-xl text-sm ${i===activePlace?'font-bold':''}" style="${i===activePlace?'background:var(--surface2)':''}">${i+1}. ${pp.n}</button>`).join('')}</div>
+    </div>`;
+  lucide.createIcons();
+}
+function selectPlace(i){ activePlace=i; renderMap(); }
+
+/* ================= BOOKMARKS ================= */
+function updateBookmarkBadge(){ const el=document.getElementById('bookmarkCount'); el.textContent=state.bookmarks.length; el.classList.toggle('hidden', state.bookmarks.length===0); }
+function toggleBookmarks(){ const d=document.getElementById('bookmarkDrawer'), o=document.getElementById('bookmarkOverlay'); const open=d.classList.contains('translate-x-full'); d.classList.toggle('translate-x-full', !open); o.classList.toggle('hidden', !open); if(open) renderBookmarks(); }
+function renderBookmarks(){
+  const list=document.getElementById('bookmarkList');
+  if(state.bookmarks.length===0){ list.innerHTML='<div class="text-center py-16 muted"><i data-lucide="bookmark" class="w-10 h-10 mx-auto opacity-40"></i><div class="mt-3 font-bold">Закладок пока нет</div><div class="text-sm mt-1">Откройте главу и нажмите «В закладку»</div></div>'; lucide.createIcons(); return; }
+  list.innerHTML=state.bookmarks.map(k=>{
+    const [bid,ci]=k.split(':').map(Number); const b=BOOKS.find(x=>x.id===bid); const ch=b?.chapters[ci]; if(!b||!ch) return '';
+    return `<div class="surface2 border line rounded-[20px] p-4 flex items-start gap-3">
+      <div class="w-10 h-10 rounded-full flex items-center justify-center shrink-0 font-display font-black" style="background:var(--surface); color:var(--accent)">${ci+1}</div>
+      <div class="flex-1 min-w-0"><div class="text-[10px] font-black tracking-widest muted">КНИГА ${b.roman} · ГЛАВА ${ci+1}</div><a href="#/book/${bid}/ch/${ci+1}" onclick="toggleBookmarks()" class="font-bold leading-snug hover:underline block mt-1">${ch.t}</a><div class="text-xs muted mt-1">${b.short}</div></div>
+      <button onclick="toggleBookmark(${bid},${ci})" class="w-8 h-8 rounded-full border line flex items-center justify-center shrink-0"><i data-lucide="x" class="w-4 h-4"></i></button>
+    </div>`;
+  }).join('');
+  lucide.createIcons();
+}
+function clearBookmarks(){ state.bookmarks=[]; save(); updateBookmarkBadge(); renderBookmarks(); toast('Закладки очищены'); }
+
+/* ================= SEARCH ================= */
+function openSearch(){ const m=document.getElementById('searchModal'); m.classList.remove('hidden'); m.classList.add('flex'); setTimeout(()=>document.getElementById('searchInput').focus(),50); doSearch(''); }
+function closeSearch(){ const m=document.getElementById('searchModal'); m.classList.add('hidden'); m.classList.remove('flex'); document.getElementById('searchInput').value=''; }
+function doSearch(q){
+  q=q.trim().toLowerCase();
+  const box=document.getElementById('searchResults');
+  let items=[];
+  BOOKS.forEach(b=>{
+    if(!q || b.title.toLowerCase().includes(q) || b.short.toLowerCase().includes(q)) items.push({type:'Книга', title:`Книга ${b.roman}. ${b.title}`, sub:`${b.year} · ${b.chapters.length} глав`, href:`#/book/${b.id}`});
+    b.chapters.forEach((ch,i)=>{ if(q && (ch.t.toLowerCase().includes(q) || ch.s.join(' ').toLowerCase().includes(q) || ch.c.join(' ').toLowerCase().includes(q))) items.push({type:'Глава', title:`Глава ${i+1}. ${ch.t}`, sub:`Книга ${b.roman}. ${b.short}`, href:`#/book/${b.id}/ch/${i+1}`}); });
+  });
+  CHARACTERS.forEach(c=>{ if(q && (c.n.toLowerCase().includes(q) || c.d.toLowerCase().includes(q))) items.push({type:'Герой', title:c.n, sub:c.r, href:`#/characters`}); });
+  PLACES.forEach(p=>{ if(q && (p.n.toLowerCase().includes(q) || p.d.toLowerCase().includes(q))) items.push({type:'Место', title:p.n, sub:'Карта Нарнии', href:`#/map`}); });
+  if(!q) items=items.slice(0,12);
+  box.innerHTML = items.length ? items.slice(0,30).map(it=>`<a href="${it.href}" onclick="closeSearch()" class="flex items-center gap-3 p-3 rounded-2xl hover:bg-[var(--surface2)] transition"><span class="text-[10px] font-black tracking-widest px-2 py-1 rounded-full border line shrink-0">${it.type.toUpperCase()}</span><span class="flex-1 min-w-0"><span class="block font-bold truncate text-sm">${it.title}</span><span class="block text-xs muted truncate">${it.sub}</span></span><i data-lucide="arrow-up-right" class="w-4 h-4 muted shrink-0"></i></a>`).join('') : '<div class="p-8 text-center muted text-sm">Ничего не найдено. Попробуйте «Аслан», «шкаф» или «Каспиан».</div>';
+  lucide.createIcons();
+}
+document.addEventListener('keydown', e=>{
+  if(e.key==='Escape') closeSearch();
+  if((e.metaKey||e.ctrlKey) && e.key.toLowerCase()==='k'){ e.preventDefault(); openSearch(); }
+  if(document.getElementById('view-reader').classList.contains('active')){
+    if(e.key==='ArrowRight'){ const next=document.querySelector('#readerContent a[href*="/ch/"]'); }
+  }
+});
+
+/* ================= PROGRESS / SNOW / MISC ================= */
+function updateTopProgress(){
+  const pct = Math.round(readCount()/totalChapters()*100);
+  document.getElementById('topProgress').style.width = pct+'%';
+}
+window.addEventListener('scroll', ()=>{
+  const h=document.documentElement;
+  const max=h.scrollHeight - h.clientHeight;
+  const sc = max>0 ? (h.scrollTop/max*100) : 0;
+  // blend: reader progress = scroll, else overall
+  const overall = Math.round(readCount()/totalChapters()*100);
+  const el=document.getElementById('topProgress');
+  if(document.getElementById('view-reader').classList.contains('active')) el.style.width = Math.max(overall, sc*0.6)+'%' ;
+  else el.style.width = overall+'%';
+}, {passive:true});
+
+function toast(msg){ const t=document.getElementById('toast'); document.getElementById('toastText').textContent=msg; t.classList.remove('hidden'); t.classList.add('flex'); clearTimeout(t._tm); t._tm=setTimeout(()=>{ t.classList.add('hidden'); t.classList.remove('flex'); },2200); }
+
+function initSnow(){
+  const box=document.getElementById('snowBox'); if(!box) return;
+  for(let i=0;i<36;i++){ const s=document.createElement('div'); s.className='snowflake'; const sz=2+Math.random()*4; s.style.width=sz+'px'; s.style.height=sz+'px'; s.style.left=Math.random()*100+'%'; s.style.animationDuration=(7+Math.random()*9)+'s'; s.style.animationDelay=(Math.random()*8)+'s'; s.style.opacity=(0.35+Math.random()*0.5); box.appendChild(s); }
+}
+
+/* ================= INIT ================= */
+document.documentElement.style.setProperty('--reader-size', state.fontSize+'px');
+document.body.dataset.theme=state.theme;
+document.querySelectorAll('[data-theme-btn]').forEach(b=>b.classList.toggle('active', b.dataset.themeBtn===state.theme));
+updateBookmarkBadge();
+initSnow();
+router();
+lucide.createIcons();
+</script>
+</body>
+</html>

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Персонажи и места Нарнии — Хроники Нарнии</title>
+  <meta name="description" content="Каталог персонажей и мест из «Хроник Нарнии» К. С. Льюиса с поиском и указанием книг.">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
+    <a href="index.html" class="brand">✦ Хроники Нарнии</a>
+    <nav class="hidden md:flex items-center gap-7">
+      <a href="index.html#books" class="nav-link">Книги</a>
+      <a href="personazhi.html" class="nav-link current">Персонажи</a>
+      <a href="poryadok-chteniya.html" class="nav-link">Порядок чтения</a>
+    </nav>
+    <button id="menu-btn" type="button" class="nav-btn md:hidden" aria-label="Открыть меню" aria-expanded="false">Меню</button>
+  </div>
+  <nav id="mobile-menu" class="md:hidden px-4 pb-4 flex flex-col gap-3" hidden>
+    <a href="index.html#books" class="nav-link">Книги</a>
+    <a href="personazhi.html" class="nav-link">Персонажи</a>
+    <a href="poryadok-chteniya.html" class="nav-link">Порядок чтения</a>
+  </nav>
+</header>
+
+<main class="max-w-6xl mx-auto px-4 py-12">
+  <header class="max-w-3xl">
+    <p class="eyebrow">Справочник</p>
+    <h1 class="section-title">Персонажи и места Нарнии</h1>
+    <p class="muted mt-4 leading-relaxed">
+      Краткий каталог героев и мест. В скобках указаны книги, где персонаж появляется заметнее всего.
+      Используйте поиск, чтобы быстро найти имя, роль или название книги.
+    </p>
+  </header>
+
+  <div class="mt-8 max-w-xl">
+    <label for="search" class="sr-only">Поиск по каталогу</label>
+    <input id="search" type="search" class="search-input" placeholder="Поиск: имя, роль или книга…" autocomplete="off">
+    <p id="search-count" class="muted text-sm mt-2"></p>
+  </div>
+
+  <h2 class="text-xl font-bold mt-12 mb-5" style="font-family: var(--font-body)">Герои</h2>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Аслан</h3>
+      <p class="muted text-sm">Aslan · великий лев, сын Императора-за-Морем</p>
+      <p class="mt-3 text-[0.95rem] leading-relaxed">Создатель и защитник Нарнии. Он поёт мир из пустоты, жертвует собой ради Эдмунда и возвращает Нарнии жизнь.</p>
+      <p class="mt-3 text-sm accent">Книги: все семь</p>
+    </article>
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Люси Певенси</h3>
+      <p class="muted text-sm">Lucy Pevensie · самая младшая из детей, первой попала в Нарнию</p>
+      <p class="mt-3 text-[0.95rem] leading-relaxed">Открытая и верная. Единственная, кто видит Аслана тогда, когда другие сомневаются.</p>
+      <p class="mt-3 text-sm accent">Книги: 1, 2, 3, 7</p>
+    </article>
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Эдмунд Певенси</h3>
+      <p class="muted text-sm">Edmund Pevensie · второй по возрасту брат</p>
+      <p class="mt-3 text-[0.95rem] leading-relaxed">Предаёт сестру и братьев ради сладостей и обещаний колдуньи, а потом искупает вину.</p>
+      <p class="mt-3 text-sm accent">Книги: 1, 2, 3, 7</p>
+    </article>
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Питер Певенси</h3>
+      <p class="muted text-sm">Peter Pevensie · старший брат</p>
+      <p class="mt-3 text-[0.95rem] leading-relaxed">Отважный предводитель, побеждает Белую Колдунью и Мираза. Становится верховным королём.</p>
+      <p class="mt-3 text-sm accent">Книги: 1, 2, 7</p>
+    </article>
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Сьюзен Певенси</h3>
+      <p class="muted text-sm">Susan Pevensie · старшая сестра</p>
+      <p class="mt-3 text-[0.95rem] leading-relaxed">Дарит Рог, который призывает детей обратно в Нарнию. Её путь в Нарнии заканчивается раньше, чем у братьев.</p>
+      <p class="mt-3 text-sm accent">Книги: 1, 2</p>
+    </article>
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Белая Колдунья (Джадис)</h3>
+      <p class="muted text-sm">Jadis · последняя королева мёртвого Чарна</p>
+      <p class="mt-3 text-[0.95rem] leading-relaxed">Властная и жестокая. Превращает Нарнию в страну вечной зимы, пока её не побеждает Питер.</p>
+      <p class="mt-3 text-sm accent">Книги: 1, 6</p>
+    </article>
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Мистер Тумнус</h3>
+      <p class="muted text-sm">Mr Tumnus · добрый фавн</p>
+      <p class="mt-3 text-[0.95rem] leading-relaxed">Первый нарниец, которого встречает Люси. Пожалев девочку, он отпускает её, рискуя собственной жизнью.</p>
+      <p class="mt-3 text-sm accent">Книги: 1</p>
+    </article>
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Каспиан</h3>
+      <p class="muted text-sm">Caspian · принц, затем король Нарнии</p>
+      <p class="mt-3 text-[0.95rem] leading-relaxed">Законный наследник, который борется за трон и отправляется на поиски пропавших лордов.</p>
+      <p class="mt-3 text-sm accent">Книги: 2, 3, 4</p>
+    </article>
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Рипичип</h3>
+      <p class="muted text-sm">Reepicheep · храбрый мышь-рыцарь</p>
+      <p class="mt-3 text-[0.95rem] leading-relaxed">Самый отважный из нарнийцев. Мечтает достичь края света и плывёт туда навстречу Аслану.</p>
+      <p class="mt-3 text-sm accent">Книги: 2, 3</p>
+    </article>
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Трампкин и Трюфельхантер</h3>
+      <p class="muted text-sm">Trumpkin · карлик; Trufflehunter · барсук</p>
+      <p class="mt-3 text-[0.95rem] leading-relaxed">Старые друзья Каспиана, которые помнят Аслана и помогают детям в пути.</p>
+      <p class="mt-3 text-sm accent">Книги: 2</p>
+    </article>
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Юстас Скрабб</h3>
+      <p class="muted text-sm">Eustace Scrubb · самодовольный кузен Певенси</p>
+      <p class="mt-3 text-[0.95rem] leading-relaxed">Превращается в дракона из-за жадности и меняется после того, как Аслан снимает с него драконью кожу.</p>
+      <p class="mt-3 text-sm accent">Книги: 3, 4, 7</p>
+    </article>
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Джилл Поул</h3>
+      <p class="muted text-sm">Jill Pole · школьница, которую травят одноклассники</p>
+      <p class="mt-3 text-[0.95rem] leading-relaxed">Смелая и внимательная. Вместе с Юстасом ищет принца Рилиана и учится помнить знаки Аслана.</p>
+      <p class="mt-3 text-sm accent">Книги: 4, 7</p>
+    </article>
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Пуддлглам</h3>
+      <p class="muted text-sm">Puddleglum · болотный человечек</p>
+      <p class="mt-3 text-[0.95rem] leading-relaxed">Вечно мрачный, но самый стойкий. Разрушает чары Зелёной ведьмы, топнув ногой в огонь.</p>
+      <p class="mt-3 text-sm accent">Книги: 4</p>
+    </article>
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Зелёная ведьма</h3>
+      <p class="muted text-sm">Green Witch · колдунья Подземья</p>
+      <p class="mt-3 text-[0.95rem] leading-relaxed">Околдовывает принца Рилиана и убеждает всех, что над землёй нет никакой Нарнии.</p>
+      <p class="mt-3 text-sm accent">Книги: 4</p>
+    </article>
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Принц Рилиан</h3>
+      <p class="muted text-sm">Rilian · сын Каспиана</p>
+      <p class="mt-3 text-[0.95rem] leading-relaxed">Пропавший наследник, которого держат в серебряном кресле под действием чар.</p>
+      <p class="mt-3 text-sm accent">Книги: 4</p>
+    </article>
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Шаста (принц Кор)</h3>
+      <p class="muted text-sm">Shasta · мальчик из Калормена</p>
+      <p class="mt-3 text-[0.95rem] leading-relaxed">Узнаёт, что он сын короля Луна, и спасает Арченланд от нападения.</p>
+      <p class="mt-3 text-sm accent">Книги: 5</p>
+    </article>
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Аравис</h3>
+      <p class="muted text-sm">Aravis · калорменская аристократка</p>
+      <p class="mt-3 text-[0.95rem] leading-relaxed">Бежит от навязанного брака, становится смелой спутницей Шасты.</p>
+      <p class="mt-3 text-sm accent">Книги: 5</p>
+    </article>
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Бри и Хвин</h3>
+      <p class="muted text-sm">Bree и Hwin · говорящие кони</p>
+      <p class="mt-3 text-[0.95rem] leading-relaxed">Нарнийский конь Бри и калорменская кобыла Хвин, которые становятся спутниками детей в побеге.</p>
+      <p class="mt-3 text-sm accent">Книги: 5</p>
+    </article>
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Дигори Кёрк</h3>
+      <p class="muted text-sm">Digory Kirke · мальчик, будущий профессор</p>
+      <p class="mt-3 text-[0.95rem] leading-relaxed">Приносит яблоко из Сада, чтобы спасти мать. Из семени этого яблока вырастает дерево Нарнии.</p>
+      <p class="mt-3 text-sm accent">Книги: 6</p>
+    </article>
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Полли Плейтон</h3>
+      <p class="muted text-sm">Polly Plummer · соседка Дигори</p>
+      <p class="mt-3 text-[0.95rem] leading-relaxed">Смелая и любопытная, первая попадает в мёртвый мир Чарн.</p>
+      <p class="mt-3 text-sm accent">Книги: 6</p>
+    </article>
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Дядя Эндрю</h3>
+      <p class="muted text-sm">Uncle Andrew · неудачливый чародей</p>
+      <p class="mt-3 text-[0.95rem] leading-relaxed">Проводит опыты с волшебными кольцами и невольно открывает путь в другие миры.</p>
+      <p class="mt-3 text-sm accent">Книги: 6</p>
+    </article>
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Тириан и Джуэл</h3>
+      <p class="muted text-sm">Tirian и Jewel · последний король и единорог</p>
+      <p class="mt-3 text-[0.95rem] leading-relaxed">Тириан пытается спасти Нарнию, а его верный единорог Джуэл остаётся рядом до конца.</p>
+      <p class="mt-3 text-sm accent">Книги: 7</p>
+    </article>
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Шифт и Пазл</h3>
+      <p class="muted text-sm">Shift · обезьяна; Puzzle · осёл</p>
+      <p class="mt-3 text-[0.95rem] leading-relaxed">Обезьяна-манипулятор и доверчивый осёл, которого выдают за Аслана.</p>
+      <p class="mt-3 text-sm accent">Книги: 7</p>
+    </article>
+  </div>
+
+  <h2 class="text-xl font-bold mt-14 mb-5" style="font-family: var(--font-body)">Места</h2>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Нарния</h3>
+      <p class="mt-2 text-[0.95rem] leading-relaxed">Волшебная страна, созданная песней Аслана. В ней говорят звери и растут деревья, исполняющие роль стражей.</p>
+      <p class="mt-3 text-sm accent">Книги: все семь</p>
+    </article>
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Кэр-Паравел</h3>
+      <p class="mt-2 text-[0.95rem] leading-relaxed">Главный замок Нарнии у моря, где правили Певенси, и место, с которого начинается вторая книга.</p>
+      <p class="mt-3 text-sm accent">Книги: 1, 2</p>
+    </article>
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Калормен</h3>
+      <p class="mt-2 text-[0.95rem] leading-relaxed">Южная империя с городом Ташбаан. Здесь поклоняются Ташу, а вельможи ценят власть и роскошь.</p>
+      <p class="mt-3 text-sm accent">Книги: 5, 7</p>
+    </article>
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Арченланд</h3>
+      <p class="mt-2 text-[0.95rem] leading-relaxed">Соседнее с Нарнией королевство, которому угрожает принц Рабадаш. Здесь правит король Лун.</p>
+      <p class="mt-3 text-sm accent">Книги: 5</p>
+    </article>
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Телмар</h3>
+      <p class="mt-2 text-[0.95rem] leading-relaxed">Страна пришельцев, которые захватили Нарнию и подавили её древних обитателей.</p>
+      <p class="mt-3 text-sm accent">Книги: 2, 3</p>
+    </article>
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Чарн</h3>
+      <p class="mt-2 text-[0.95rem] leading-relaxed">Мёртвый город древнего мира. Там спит Джадис, пока её не разбудит колокол.</p>
+      <p class="mt-3 text-sm accent">Книги: 6</p>
+    </article>
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Подземье</h3>
+      <p class="mt-2 text-[0.95rem] leading-relaxed">Тёмный мир под землёй, где Зелёная ведьма пытается убедить детей, что солнца и Нарнии не существует.</p>
+      <p class="mt-3 text-sm accent">Книги: 4</p>
+    </article>
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Остров Тьмы</h3>
+      <p class="mt-2 text-[0.95rem] leading-relaxed">Место, где исполняются желания. Оно проверяет путешественников на честность перед собой.</p>
+      <p class="mt-3 text-sm accent">Книги: 3</p>
+    </article>
+
+    <article class="card" data-search-item>
+      <h3 class="font-bold text-lg">Край света и страна Аслана</h3>
+      <p class="mt-2 text-[0.95rem] leading-relaxed">Конечная цель путешествий, где в финале открывается настоящая Нарния, полная света и жизни.</p>
+      <p class="mt-3 text-sm accent">Книги: 3, 7</p>
+    </article>
+  </div>
+</main>
+
+<footer style="border-top: 1px solid var(--border)">
+  <div class="max-w-6xl mx-auto px-4 py-8 text-sm muted flex flex-wrap gap-4 justify-between">
+    <p>Неофициальный читательский путеводитель. Нарния и персонажи принадлежат К. С. Льюису и его наследникам.</p>
+    <p>Имена даны по распространённым русским изданиям и могут отличаться в других переводах.</p>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

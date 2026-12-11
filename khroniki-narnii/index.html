@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Хроники Нарнии — К. С. Льюис | Путеводитель и удобное чтение</title>
+  <meta name="description" content="Путеводитель по семи книгам «Хроник Нарнии» К. С. Льюиса: краткое содержание, персонажи, порядок чтения и удобные настройки чтения.">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
+    <a href="index.html" class="brand">✦ Хроники Нарнии</a>
+    <nav class="hidden md:flex items-center gap-7">
+      <a href="index.html#books" class="nav-link current">Книги</a>
+      <a href="personazhi.html" class="nav-link">Персонажи</a>
+      <a href="poryadok-chteniya.html" class="nav-link">Порядок чтения</a>
+    </nav>
+    <button id="menu-btn" type="button" class="nav-btn md:hidden" aria-label="Открыть меню" aria-expanded="false">Меню</button>
+  </div>
+  <nav id="mobile-menu" class="md:hidden px-4 pb-4 flex flex-col gap-3" hidden>
+    <a href="index.html#books" class="nav-link">Книги</a>
+    <a href="personazhi.html" class="nav-link">Персонажи</a>
+    <a href="poryadok-chteniya.html" class="nav-link">Порядок чтения</a>
+  </nav>
+</header>
+
+<main>
+  <!-- Герой -->
+  <section class="max-w-6xl mx-auto px-4 pt-16 pb-14 text-center">
+    <p class="eyebrow">К. С. Льюис · 1950–1956</p>
+    <h1 class="hero-title mt-4">Хроники Нарнии</h1>
+    <p class="muted max-w-2xl mx-auto mt-6 text-lg leading-relaxed">
+      Семь книг о волшебной стране, где говорят звери, оживают деревья и правит великий лев Аслан.
+      Здесь есть понятный путеводитель: о чём каждая книга, кто есть кто, в каком порядке читать
+      и как сделать чтение комфортным.
+    </p>
+    <div class="mt-8 flex flex-wrap justify-center gap-3">
+      <a href="kniga-1-lev-koldunya-shkaf.html" class="btn">Начать чтение →</a>
+      <a href="poryadok-chteniya.html" class="btn btn-ghost">Порядок чтения</a>
+    </div>
+  </section>
+
+  <!-- О сайте -->
+  <section class="max-w-4xl mx-auto px-4 pb-6">
+    <div class="surface rounded-2xl p-6 leading-relaxed">
+      <h2 class="font-bold text-lg mb-2">О сайте</h2>
+      <p class="muted">
+        Это читательский путеводитель: краткие пересказы, ключевые сцены, разбор персонажей и вопросы
+        для размышления. Тексты пересказаны своими словами, полные книги здесь не публикуются.
+        Полные тексты защищены авторским правом, их можно купить в магазине или взять в библиотеке.
+      </p>
+    </div>
+  </section>
+
+  <!-- Книги -->
+  <section id="books" class="max-w-6xl mx-auto px-4 py-12">
+    <div class="flex items-end justify-between flex-wrap gap-4 mb-8">
+      <div>
+        <p class="eyebrow">Семь книг</p>
+        <h2 class="section-title">Книги в порядке публикации</h2>
+      </div>
+      <p class="muted text-sm max-w-sm">
+        Так книги выходили в свет. Для чтения в порядке событий в Нарнии смотрите раздел
+        «<a href="poryadok-chteniya.html" class="accent">Порядок чтения</a>».
+      </p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <a href="kniga-1-lev-koldunya-shkaf.html" class="card">
+        <div class="num">I</div>
+        <h3 class="text-xl font-bold mt-4">Лев, колдунья и платяной шкаф</h3>
+        <p class="muted text-sm mt-1">The Lion, the Witch and the Wardrobe · 1950</p>
+        <p class="mt-4 text-[0.95rem] leading-relaxed">Четверо детей из Лондона находят в старом доме шкаф, который ведёт в Нарнию, страну вечной зимы.</p>
+      </a>
+
+      <a href="kniga-2-prints-kaspian.html" class="card">
+        <div class="num">II</div>
+        <h3 class="text-xl font-bold mt-4">Принц Каспиан</h3>
+        <p class="muted text-sm mt-1">Prince Caspian · 1951</p>
+        <p class="mt-4 text-[0.95rem] leading-relaxed">Более тысячи лет спустя Нарния стала легендой. Принц Каспиан зовёт на помощь древних друзей.</p>
+      </a>
+
+      <a href="kniga-3-plavanie-pokoritelya-zari.html" class="card">
+        <div class="num">III</div>
+        <h3 class="text-xl font-bold mt-4">Плавание «Покорителя Зари»</h3>
+        <p class="muted text-sm mt-1">The Voyage of the Dawn Treader · 1952</p>
+        <p class="mt-4 text-[0.95rem] leading-relaxed">Морской поход на восток в поисках пропавших лордов, острова чудес и отважный мышь Рипичип.</p>
+      </a>
+
+      <a href="kniga-4-serebryanoe-kreslo.html" class="card">
+        <div class="num">IV</div>
+        <h3 class="text-xl font-bold mt-4">Серебряное кресло</h3>
+        <p class="muted text-sm mt-1">The Silver Chair · 1953</p>
+        <p class="mt-4 text-[0.95rem] leading-relaxed">Юстас и Джилл ищут пропавшего принца Рилиана и должны помнить знаки, которые дал им Аслан.</p>
+      </a>
+
+      <a href="kniga-5-kon-i-ego-malchik.html" class="card">
+        <div class="num">V</div>
+        <h3 class="text-xl font-bold mt-4">Конь и его мальчик</h3>
+        <p class="muted text-sm mt-1">The Horse and His Boy · 1954</p>
+        <p class="mt-4 text-[0.95rem] leading-relaxed">Побег мальчика Шасты из Калормена вместе с говорящим конём и тайна его рождения.</p>
+      </a>
+
+      <a href="kniga-6-plemyannik-charodeya.html" class="card">
+        <div class="num">VI</div>
+        <h3 class="text-xl font-bold mt-4">Племянник чародея</h3>
+        <p class="muted text-sm mt-1">The Magician's Nephew · 1955</p>
+        <p class="mt-4 text-[0.95rem] leading-relaxed">Как появилась Нарния: песня Аслана, яблоко из Сада и первая встреча с Белой Колдуньей.</p>
+      </a>
+
+      <a href="kniga-7-poslednyaya-bitva.html" class="card sm:col-span-2 lg:col-span-3">
+        <div class="num">VII</div>
+        <h3 class="text-xl font-bold mt-4">Последняя битва</h3>
+        <p class="muted text-sm mt-1">The Last Battle · 1956</p>
+        <p class="mt-4 text-[0.95rem] leading-relaxed">Конец старой Нарнии: обман, последний король и дверь в настоящую страну Аслана.</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- Возможности -->
+  <section class="max-w-6xl mx-auto px-4 py-12">
+    <p class="eyebrow">Удобства</p>
+    <h2 class="section-title mb-8">Чтение без помех</h2>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="surface rounded-2xl p-5">
+        <h3 class="font-bold mb-2">Настройки текста</h3>
+        <p class="muted text-sm">Размер и гарнитура шрифта, ширина строки и три темы: светлая, сепия и тёмная.</p>
+      </div>
+      <div class="surface rounded-2xl p-5">
+        <h3 class="font-bold mb-2">Оглавление</h3>
+        <p class="muted text-sm">На страницах книг видно, в каком разделе вы находитесь, и есть полоса прогресса вверху.</p>
+      </div>
+      <div class="surface rounded-2xl p-5">
+        <h3 class="font-bold mb-2">Стрелки клавиатуры</h3>
+        <p class="muted text-sm">← и → переключают книги. Время чтения рассчитывается автоматически.</p>
+      </div>
+      <div class="surface rounded-2xl p-5">
+        <h3 class="font-bold mb-2">Персонажи и поиск</h3>
+        <p class="muted text-sm">Каталог героев и мест с поиском. Всё сохраняется в браузере, поэтому настройки не сбрасываются.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Персонажи -->
+  <section class="max-w-6xl mx-auto px-4 pb-16">
+    <a href="personazhi.html" class="card flex flex-wrap items-center justify-between gap-4">
+      <div>
+        <p class="eyebrow">Справочник</p>
+        <h2 class="text-2xl font-bold mt-2" style="font-family: var(--font-body)">Персонажи и места Нарнии</h2>
+        <p class="muted mt-2">Кто есть кто: люди, звери, волшебные существа и страны, с указанием книг, где они появляются.</p>
+      </div>
+      <span class="btn">Открыть каталог →</span>
+    </a>
+  </section>
+</main>
+
+<footer style="border-top: 1px solid var(--border)">
+  <div class="max-w-6xl mx-auto px-4 py-8 text-sm muted flex flex-wrap gap-4 justify-between">
+    <p>Неофициальный читательский путеводитель. Нарния и персонажи принадлежат К. С. Льюису и его наследникам.</p>
+    <p>Настройки чтения сохраняются в вашем браузере.</p>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

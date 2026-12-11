@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Порядок чтения — Хроники Нарнии</title>
+  <meta name="description" content="В каком порядке читать «Хроники Нарнии»: по времени публикации и по внутренней хронологии Нарнии.">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
+    <a href="index.html" class="brand">✦ Хроники Нарнии</a>
+    <nav class="hidden md:flex items-center gap-7">
+      <a href="index.html#books" class="nav-link">Книги</a>
+      <a href="personazhi.html" class="nav-link">Персонажи</a>
+      <a href="poryadok-chteniya.html" class="nav-link current">Порядок чтения</a>
+    </nav>
+    <button id="menu-btn" type="button" class="nav-btn md:hidden" aria-label="Открыть меню" aria-expanded="false">Меню</button>
+  </div>
+  <nav id="mobile-menu" class="md:hidden px-4 pb-4 flex flex-col gap-3" hidden>
+    <a href="index.html#books" class="nav-link">Книги</a>
+    <a href="personazhi.html" class="nav-link">Персонажи</a>
+    <a href="poryadok-chteniya.html" class="nav-link">Порядок чтения</a>
+  </nav>
+</header>
+
+<main class="max-w-6xl mx-auto px-4 py-12">
+  <header class="max-w-3xl">
+    <p class="eyebrow">Путеводитель</p>
+    <h1 class="section-title">В каком порядке читать</h1>
+    <p class="muted mt-4 leading-relaxed">
+      У «Хроник Нарнии» два естественных порядка. Первый — порядок публикации, в котором книги выходили в свет.
+      Второй — внутренняя хронология, то есть порядок событий в самой Нарнии. Оба подходят, но дают разный опыт.
+    </p>
+  </header>
+
+  <div class="grid lg:grid-cols-2 gap-8 mt-12">
+
+    <!-- Публикация -->
+    <section>
+      <div class="surface rounded-2xl p-6 mb-5">
+        <h2 class="font-bold text-xl" style="font-family: var(--font-body)">По времени публикации</h2>
+        <p class="muted text-sm mt-2 leading-relaxed">
+          Тайны и открытия раскрываются постепенно, как и задумывал автор. Рекомендуется для первого знакомства,
+          так как читатель вместе с Люси открывает Нарнию.
+        </p>
+      </div>
+      <ol class="flex flex-col gap-4">
+        <li><a href="kniga-1-lev-koldunya-shkaf.html" class="card flex gap-4 items-start"><span class="num text-3xl">1</span><span><span class="font-bold block">Лев, колдунья и платяной шкаф</span><span class="muted text-sm">1950 · начало в Англии</span></span></a></li>
+        <li><a href="kniga-2-prints-kaspian.html" class="card flex gap-4 items-start"><span class="num text-3xl">2</span><span><span class="font-bold block">Принц Каспиан</span><span class="muted text-sm">1951 · Нарния через 1300 лет</span></span></a></li>
+        <li><a href="kniga-3-plavanie-pokoritelya-zari.html" class="card flex gap-4 items-start"><span class="num text-3xl">3</span><span><span class="font-bold block">Плавание «Покорителя Зари»</span><span class="muted text-sm">1952 · морское путешествие</span></span></a></li>
+        <li><a href="kniga-4-serebryanoe-kreslo.html" class="card flex gap-4 items-start"><span class="num text-3xl">4</span><span><span class="font-bold block">Серебряное кресло</span><span class="muted text-sm">1953 · поиски принца Рилиана</span></span></a></li>
+        <li><a href="kniga-5-kon-i-ego-malchik.html" class="card flex gap-4 items-start"><span class="num text-3xl">5</span><span><span class="font-bold block">Конь и его мальчик</span><span class="muted text-sm">1954 · побег из Калормена</span></span></a></li>
+        <li><a href="kniga-6-plemyannik-charodeya.html" class="card flex gap-4 items-start"><span class="num text-3xl">6</span><span><span class="font-bold block">Племянник чародея</span><span class="muted text-sm">1955 · как появилась Нарния</span></span></a></li>
+        <li><a href="kniga-7-poslednyaya-bitva.html" class="card flex gap-4 items-start"><span class="num text-3xl">7</span><span><span class="font-bold block">Последняя битва</span><span class="muted text-sm">1956 · финал цикла</span></span></a></li>
+      </ol>
+    </section>
+
+    <!-- Хронология -->
+    <section>
+      <div class="surface rounded-2xl p-6 mb-5">
+        <h2 class="font-bold text-xl" style="font-family: var(--font-body)">По внутренней хронологии</h2>
+        <p class="muted text-sm mt-2 leading-relaxed">
+          Порядок событий в Нарнии от её создания до конца. Подходит, если хочется проследить историю мира
+          целиком, как по летописи. Первой идёт книга о создании страны.
+        </p>
+      </div>
+      <ol class="flex flex-col gap-4">
+        <li><a href="kniga-6-plemyannik-charodeya.html" class="card flex gap-4 items-start"><span class="num text-3xl">1</span><span><span class="font-bold block">Племянник чародея</span><span class="muted text-sm">Создание Нарнии</span></span></a></li>
+        <li><a href="kniga-1-lev-koldunya-shkaf.html" class="card flex gap-4 items-start"><span class="num text-3xl">2</span><span><span class="font-bold block">Лев, колдунья и платяной шкаф</span><span class="muted text-sm">Первое правление Певенси</span></span></a></li>
+        <li><a href="kniga-5-kon-i-ego-malchik.html" class="card flex gap-4 items-start"><span class="num text-3xl">3</span><span><span class="font-bold block">Конь и его мальчик</span><span class="muted text-sm">Время правления Певенси</span></span></a></li>
+        <li><a href="kniga-2-prints-kaspian.html" class="card flex gap-4 items-start"><span class="num text-3xl">4</span><span><span class="font-bold block">Принц Каспиан</span><span class="muted text-sm">Нарния под властью телмаринов</span></span></a></li>
+        <li><a href="kniga-3-plavanie-pokoritelya-zari.html" class="card flex gap-4 items-start"><span class="num text-3xl">5</span><span><span class="font-bold block">Плавание «Покорителя Зари»</span><span class="muted text-sm">Правление короля Каспиана</span></span></a></li>
+        <li><a href="kniga-4-serebryanoe-kreslo.html" class="card flex gap-4 items-start"><span class="num text-3xl">6</span><span><span class="font-bold block">Серебряное кресло</span><span class="muted text-sm">Поиски принца Рилиана</span></span></a></li>
+        <li><a href="kniga-7-poslednyaya-bitva.html" class="card flex gap-4 items-start"><span class="num text-3xl">7</span><span><span class="font-bold block">Последняя битва</span><span class="muted text-sm">Конец старой Нарнии</span></span></a></li>
+      </ol>
+    </section>
+  </div>
+
+  <section class="max-w-3xl mt-16">
+    <div class="surface rounded-2xl p-6 leading-relaxed">
+      <h2 class="font-bold text-lg mb-2">Какой порядок выбрать?</h2>
+      <ul class="muted list-disc pl-5 flex flex-col gap-2">
+        <li><strong style="color: var(--text)">Для первого чтения</strong> — по времени публикации. Так интрига работает лучше всего.</li>
+        <li><strong style="color: var(--text)">Для понимания мира</strong> — по хронологии, начиная с «Племянника чародея».</li>
+        <li><strong style="color: var(--text)">Для перечитывания</strong> — хронология даёт новый взгляд на знакомые события, а публикация показывает, как Льюис развивал свою идею.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer style="border-top: 1px solid var(--border)">
+  <div class="max-w-6xl mx-auto px-4 py-8 text-sm muted flex flex-wrap gap-4 justify-between">
+    <p>Неофициальный читательский путеводитель. Нарния и персонажи принадлежат К. С. Льюису и его наследникам.</p>
+    <p>Имена даны по распространённым русским изданиям и могут отличаться в других переводах.</p>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
