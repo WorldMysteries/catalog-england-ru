@@ -1,0 +1,1641 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="dalloway-page" content="index.html">
+  <title>Миссис Дэллоуэй — Вирджиния Вулф</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+  <script>(function(){try{var p=JSON.parse(localStorage.getItem('dalloway_prefs_v1')||'{}');var s=[16,17.5,19,21,23];var r=document.documentElement;if(p.theme)r.setAttribute('data-theme',p.theme);if(p.font)r.setAttribute('data-font',p.font);if(p.align)r.setAttribute('data-align',p.align);if(typeof p.sizeIndex==='number'&&s[p.sizeIndex])r.style.setProperty('--reader-size',s[p.sizeIndex]+'px');if(p.lh)r.style.setProperty('--reader-lh',p.lh);if(p.measure)r.style.setProperty('--reader-measure',p.measure);}catch(e){}})();</script>
+  <style>
+    :root, [data-theme="paper"] {
+      --bg: #f6f4ee; --bg-translucent: rgba(246, 244, 238, 0.9); --surface: #eeebe2; --elevated: #fbfaf6;
+      --ink: #1f2421; --ink-soft: #3a423d; --ink-muted: #5d6760; --rule: #dcd6c8; --rule-strong: #c6beac;
+      --accent: #2c554d; --accent-hover: #21423c; --accent-soft: rgba(44, 85, 77, 0.09); --accent-border: rgba(44, 85, 77, 0.28);
+      --warm: #8a5638; --warm-soft: rgba(138, 86, 56, 0.1); --highlight: #efe1a8;
+      --shadow-sm: 0 2px 10px rgba(31, 36, 33, 0.06); --shadow-lg: 0 18px 48px rgba(24, 29, 26, 0.16);
+      --sky-top: #e4eae5; --sky-bot: #f5f0e5; --mist: #e1dfd3;
+      --silhouette: #2b4d46; --silhouette-mid: #4e7068; --silhouette-light: #93aba4;
+      --sun: #dfbfa0; --bloom: #8f5638; color-scheme: light;
+    }
+    [data-theme="sepia"] {
+      --bg: #efe6d5; --bg-translucent: rgba(239, 230, 213, 0.92); --surface: #e5dac4; --elevated: #f5eee0;
+      --ink: #2c2219; --ink-soft: #46382b; --ink-muted: #6e5d4c; --rule: #d3c3a9; --rule-strong: #bca889;
+      --accent: #6c432d; --accent-hover: #523220; --accent-soft: rgba(108, 67, 45, 0.1); --accent-border: rgba(108, 67, 45, 0.3);
+      --warm: #3b5c53; --warm-soft: rgba(59, 92, 83, 0.11); --highlight: #e5cd86;
+      --shadow-sm: 0 2px 10px rgba(44, 34, 25, 0.08); --shadow-lg: 0 18px 48px rgba(34, 25, 17, 0.2);
+      --sky-top: #e3d5bc; --sky-bot: #efe6d5; --mist: #dccdb3;
+      --silhouette: #503627; --silhouette-mid: #7d5f4b; --silhouette-light: #ae947d;
+      --sun: #d9b07a; --bloom: #3b5c53; color-scheme: light;
+    }
+    [data-theme="night"] {
+      --bg: #161a19; --bg-translucent: rgba(22, 26, 25, 0.9); --surface: #1e2422; --elevated: #232a27;
+      --ink: #dcd8ce; --ink-soft: #c1bdb3; --ink-muted: #8f9892; --rule: #2d3532; --rule-strong: #404b47;
+      --accent: #8cb8ad; --accent-hover: #aad0c6; --accent-soft: rgba(140, 184, 173, 0.12); --accent-border: rgba(140, 184, 173, 0.34);
+      --warm: #cfa081; --warm-soft: rgba(207, 160, 129, 0.13); --highlight: rgba(207, 174, 96, 0.34);
+      --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.28); --shadow-lg: 0 22px 54px rgba(0, 0, 0, 0.56);
+      --sky-top: #1d2725; --sky-bot: #161a19; --mist: #222d2a;
+      --silhouette: #7ba399; --silhouette-mid: #4d6e67; --silhouette-light: #344a45;
+      --sun: #b89572; --bloom: #cfa081; color-scheme: dark;
+    }
+    :root {
+      --font-serif: 'Literata', 'Charter', 'Georgia', 'Palatino Linotype', 'Book Antiqua', serif;
+      --font-display: 'Cormorant Garamond', 'Literata', 'Georgia', serif;
+      --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', sans-serif;
+      --reader-font: var(--font-serif); --reader-size: 19px; --reader-lh: 1.76; --reader-measure: 42rem;
+      --reader-align: left; --header-h: 56px; --radius-sm: 6px; --radius-md: 12px;
+    }
+    [data-font="sans"] { --reader-font: var(--font-sans); }
+    [data-align="justify"] { --reader-align: justify; }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 24px); -webkit-text-size-adjust: 100%; }
+    body { margin: 0; min-height: 100vh; background-color: var(--bg); color: var(--ink); font-family: var(--font-serif); font-size: 17px; line-height: 1.65; transition: background-color .25s ease, color .25s ease; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
+    ::selection { background: var(--accent-soft); color: var(--ink); }
+    a { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: var(--accent-border); transition: color .18s ease, text-decoration-color .18s ease, background-color .18s ease, border-color .18s ease; }
+    a:hover { color: var(--accent-hover); text-decoration-color: currentColor; }
+    button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+    button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+    .skip-link { position: fixed; top: -100px; left: 16px; z-index: 999; padding: 10px 16px; background: var(--accent); color: #fff; border-radius: var(--radius-sm); font-family: var(--font-sans); font-size: 14px; text-decoration: none; }
+    .skip-link:focus { top: 12px; }
+    .reading-progress { position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 120; pointer-events: none; }
+    .reading-progress-bar { height: 100%; width: 0%; background: linear-gradient(90deg, var(--accent), var(--warm)); transition: width .08s linear; }
+    .site-header { position: sticky; top: 0; z-index: 100; height: var(--header-h); background: var(--bg-translucent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--rule); transition: background-color .25s ease, border-color .25s ease; }
+    .header-inner { max-width: 66rem; height: 100%; margin: 0 auto; padding: 0 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .brand-group { display: flex; align-items: baseline; gap: 12px; min-width: 0; }
+    .brand-link { font-family: var(--font-display); font-size: 1.38rem; font-weight: 600; letter-spacing: .01em; color: var(--ink); text-decoration: none; white-space: nowrap; }
+    .brand-link:hover { color: var(--accent); }
+    .brand-context { font-family: var(--font-sans); font-size: .78rem; color: var(--ink-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; border-left: 1px solid var(--rule-strong); padding-left: 12px; }
+    .header-nav { display: flex; align-items: center; gap: 4px; font-family: var(--font-sans); font-size: .84rem; }
+    .header-nav a { color: var(--ink-muted); text-decoration: none; padding: 6px 10px; border-radius: var(--radius-sm); white-space: nowrap; }
+    .header-nav a:hover, .header-nav a[aria-current="page"] { color: var(--ink); background: var(--accent-soft); }
+    .header-nav a[aria-current="page"] { color: var(--accent); font-weight: 500; }
+    .header-tools { display: flex; align-items: center; gap: 4px; flex-shrink: 0; }
+    .icon-btn { position: relative; height: 36px; min-width: 36px; padding: 0 8px; border-radius: var(--radius-sm); display: inline-flex; align-items: center; justify-content: center; color: var(--ink-soft); font-family: var(--font-sans); font-size: .85rem; }
+    .icon-btn:hover { background: var(--surface); color: var(--ink); }
+    .icon-btn[aria-expanded="true"] { background: var(--accent-soft); color: var(--accent); }
+    .icon-btn svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
+    .icon-btn.is-bookmarked svg { fill: var(--warm); stroke: var(--warm); }
+    .btn-aa { font-family: var(--font-serif); font-size: .96rem; font-weight: 600; }
+    .badge-dot { position: absolute; top: 6px; right: 6px; width: 6px; height: 6px; border-radius: 50%; background: var(--warm); display: none; }
+    .badge-dot.is-visible { display: block; }
+    .menu-toggle { display: none; }
+    .mobile-nav { display: none; position: fixed; top: var(--header-h); left: 0; right: 0; background: var(--elevated); border-bottom: 1px solid var(--rule); box-shadow: var(--shadow-lg); padding: 12px 20px 18px; z-index: 95; font-family: var(--font-sans); }
+    .mobile-nav.is-open { display: block; }
+    .mobile-nav a { display: block; padding: 11px 12px; border-radius: var(--radius-sm); color: var(--ink); text-decoration: none; font-size: .96rem; }
+    .mobile-nav a:hover, .mobile-nav a[aria-current="page"] { background: var(--accent-soft); color: var(--accent); }
+    .popover-panel { position: fixed; top: calc(var(--header-h) + 10px); right: max(16px, calc((100vw - 66rem) / 2 + 16px)); width: min(328px, calc(100vw - 32px)); background: var(--elevated); border: 1px solid var(--rule); border-radius: var(--radius-md); box-shadow: var(--shadow-lg); padding: 18px; z-index: 140; font-family: var(--font-sans); font-size: .84rem; display: none; }
+    .popover-panel.is-open { display: block; animation: popIn .16s ease-out; }
+    @keyframes popIn { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: translateY(0); } }
+    .popover-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid var(--rule); }
+    .popover-title { font-weight: 600; font-size: .88rem; color: var(--ink); }
+    .popover-close { width: 28px; height: 28px; border-radius: var(--radius-sm); display: inline-flex; align-items: center; justify-content: center; color: var(--ink-muted); }
+    .popover-close:hover { background: var(--surface); color: var(--ink); }
+    .setting-row { margin-bottom: 14px; }
+    .setting-label { display: flex; justify-content: space-between; color: var(--ink-muted); font-size: .76rem; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 7px; }
+    .seg-group { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 5px; background: var(--surface); padding: 3px; border-radius: 8px; }
+    .seg-btn { padding: 7px 6px; border-radius: 6px; font-size: .8rem; color: var(--ink-soft); text-align: center; }
+    .seg-btn:hover { color: var(--ink); }
+    .seg-btn.is-active { background: var(--elevated); color: var(--accent); font-weight: 600; box-shadow: 0 1px 3px rgba(0,0,0,.09); }
+    .theme-swatch-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .theme-chip { padding: 9px 6px; border-radius: 8px; border: 1.5px solid var(--rule); font-size: .8rem; font-weight: 500; text-align: center; }
+    .theme-chip.is-active { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
+    .theme-chip[data-set-theme="paper"] { background: #f6f4ee; color: #1f2421; }
+    .theme-chip[data-set-theme="sepia"] { background: #efe6d5; color: #2c2219; }
+    .theme-chip[data-set-theme="night"] { background: #161a19; color: #dcd8ce; }
+    .size-stepper { display: flex; align-items: center; gap: 8px; }
+    .size-stepper .seg-btn { flex: 1; background: var(--surface); padding: 8px; font-family: var(--font-serif); font-weight: 600; }
+    .size-stepper .seg-btn:hover { background: var(--accent-soft); color: var(--accent); }
+    .size-stepper .seg-btn:disabled { opacity: .35; cursor: default; }
+    .size-readout { min-width: 48px; text-align: center; font-variant-numeric: tabular-nums; font-weight: 500; }
+    .setting-footer { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--rule); display: flex; justify-content: space-between; align-items: center; font-size: .76rem; color: var(--ink-muted); }
+    .link-subtle { color: var(--accent); font-size: .78rem; }
+    .link-subtle:hover { text-decoration: underline; }
+    .bookmarks-list { list-style: none; margin: 0; padding: 0; max-height: 300px; overflow-y: auto; }
+    .bookmarks-list li { display: flex; align-items: center; gap: 8px; padding: 8px 0; border-bottom: 1px solid var(--rule); }
+    .bookmarks-list li:last-child { border-bottom: 0; }
+    .bookmarks-list a { flex: 1; text-decoration: none; color: var(--ink); line-height: 1.35; }
+    .bookmarks-list a:hover .bm-title { color: var(--accent); }
+    .bm-meta { display: block; font-size: .73rem; color: var(--ink-muted); margin-top: 2px; }
+    .bm-remove { width: 26px; height: 26px; border-radius: 5px; color: var(--ink-muted); display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .bm-remove:hover { background: var(--surface); color: var(--warm); }
+    .empty-note { color: var(--ink-muted); font-size: .83rem; line-height: 1.5; margin: 4px 0; }
+    .modal-backdrop { position: fixed; inset: 0; z-index: 200; background: rgba(16,20,18,.52); backdrop-filter: blur(4px); display: none; align-items: flex-start; justify-content: center; padding: min(12vh,96px) 16px 24px; }
+    .modal-backdrop.is-open { display: flex; }
+    .search-dialog { width: min(600px, 100%); max-height: 76vh; background: var(--elevated); border: 1px solid var(--rule); border-radius: var(--radius-md); box-shadow: var(--shadow-lg); display: flex; flex-direction: column; overflow: hidden; font-family: var(--font-sans); }
+    .search-input-wrap { display: flex; align-items: center; gap: 10px; padding: 14px 16px; border-bottom: 1px solid var(--rule); }
+    .search-input-wrap svg { width: 18px; height: 18px; stroke: var(--ink-muted); fill: none; stroke-width: 1.8; flex-shrink: 0; }
+    .search-input { flex: 1; border: 0; background: transparent; color: var(--ink); font-family: var(--font-sans); font-size: 1rem; outline: none; }
+    .search-input::placeholder { color: var(--ink-muted); }
+    .kbd-hint { font-size: .7rem; padding: 2px 6px; border: 1px solid var(--rule-strong); border-radius: 4px; color: var(--ink-muted); }
+    .search-results { overflow-y: auto; padding: 8px; }
+    .search-item { display: block; padding: 11px 12px; border-radius: 8px; text-decoration: none; color: var(--ink); }
+    .search-item:hover { background: var(--accent-soft); }
+    .search-item-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+    .search-item-title { font-family: var(--font-serif); font-weight: 600; font-size: .96rem; }
+    .search-item-tag { font-size: .72rem; color: var(--accent); white-space: nowrap; }
+    .search-item-snippet { font-size: .82rem; color: var(--ink-muted); margin: 4px 0 0; line-height: 1.48; }
+    .search-item-snippet mark { background: var(--highlight); color: var(--ink); border-radius: 2px; padding: 0 2px; }
+    .search-empty { padding: 28px 18px; text-align: center; color: var(--ink-muted); font-size: .88rem; }
+    .container-wide { max-width: 62rem; margin: 0 auto; padding: 0 24px; }
+    .container-reading { max-width: calc(var(--reader-measure) + 48px); margin: 0 auto; padding: 0 24px; }
+    .hero { padding: 52px 0 36px; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(260px, .95fr); gap: 44px; align-items: center; border-bottom: 1px solid var(--rule); }
+    .hero-author { font-family: var(--font-sans); font-size: .8rem; text-transform: uppercase; letter-spacing: .14em; color: var(--accent); margin: 0 0 10px; font-weight: 600; }
+    .hero-title { font-family: var(--font-display); font-size: clamp(2.8rem, 6vw, 4.35rem); font-weight: 600; line-height: .98; letter-spacing: -.015em; margin: 0 0 18px; color: var(--ink); }
+    .hero-subtitle-year { font-family: var(--font-display); font-style: italic; font-weight: 400; font-size: .42em; color: var(--ink-muted); letter-spacing: .04em; vertical-align: middle; margin-left: 8px; }
+    .hero-desc { font-size: 1.03rem; line-height: 1.68; color: var(--ink-soft); margin: 0 0 22px; max-width: 54ch; }
+    .hero-quote { margin: 0 0 26px; padding: 4px 0 4px 18px; border-left: 2px solid var(--warm); }
+    .hero-quote p { margin: 0; font-style: italic; font-size: 1.06rem; line-height: 1.55; color: var(--ink); }
+    .hero-quote cite { display: block; margin-top: 5px; font-style: italic; font-size: .84rem; color: var(--ink-muted); }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; font-family: var(--font-sans); }
+    .btn-primary { display: inline-flex; align-items: center; gap: 8px; padding: 11px 20px; border-radius: var(--radius-sm); background: var(--accent); color: #f8f7f3; text-decoration: none; font-size: .9rem; font-weight: 500; }
+    [data-theme="night"] .btn-primary { color: #121816; }
+    .btn-primary:hover { background: var(--accent-hover); color: #f8f7f3; }
+    [data-theme="night"] .btn-primary:hover { color: #121816; }
+    .btn-secondary { display: inline-flex; align-items: center; gap: 8px; padding: 11px 18px; border-radius: var(--radius-sm); border: 1px solid var(--rule-strong); color: var(--ink); text-decoration: none; font-size: .9rem; }
+    .btn-secondary:hover { background: var(--surface); border-color: var(--accent-border); color: var(--accent); }
+    .hero-art { margin: 0; }
+    .hero-art svg { display: block; width: 100%; height: auto; border-radius: var(--radius-md); border: 1px solid var(--rule); box-shadow: var(--shadow-sm); }
+    .hero-art figcaption { margin-top: 9px; text-align: center; font-family: var(--font-sans); font-size: .74rem; letter-spacing: .04em; color: var(--ink-muted); }
+    .resume-banner { margin: 26px 0 0; padding: 14px 18px; background: var(--surface); border: 1px solid var(--rule); border-left: 3px solid var(--warm); border-radius: var(--radius-sm); display: none; align-items: center; justify-content: space-between; gap: 16px; font-family: var(--font-sans); font-size: .88rem; }
+    .resume-banner.is-visible { display: flex; flex-wrap: wrap; }
+    .resume-info strong { color: var(--ink); font-weight: 600; }
+    .resume-info span { color: var(--ink-muted); margin-left: 6px; }
+    .resume-cta { padding: 7px 14px; border-radius: var(--radius-sm); background: var(--elevated); border: 1px solid var(--rule-strong); color: var(--accent); font-weight: 500; text-decoration: none; white-space: nowrap; }
+    .resume-cta:hover { border-color: var(--accent); background: var(--accent-soft); }
+    .toc-section { padding: 36px 0 28px; }
+    .toc-topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: 24px; }
+    .toc-heading { font-family: var(--font-display); font-size: 1.75rem; font-weight: 600; margin: 0; }
+    .edition-meter { display: flex; align-items: center; gap: 10px; font-family: var(--font-sans); font-size: .8rem; color: var(--ink-muted); }
+    .meter-track { width: 112px; height: 5px; background: var(--rule); border-radius: 99px; overflow: hidden; }
+    .meter-fill { height: 100%; width: 0%; background: var(--accent); border-radius: 99px; transition: width .3s ease; }
+    .toc-group { margin-bottom: 34px; }
+    .toc-group-title { font-family: var(--font-sans); font-size: .78rem; font-weight: 600; text-transform: uppercase; letter-spacing: .12em; color: var(--ink-muted); margin: 0 0 12px; padding-bottom: 8px; border-bottom: 1px solid var(--rule); display: flex; justify-content: space-between; align-items: center; }
+    .toc-group-hours { font-weight: 400; letter-spacing: .05em; color: var(--warm); }
+    .toc-list { list-style: none; margin: 0; padding: 0; }
+    .toc-list li { border-bottom: 1px solid var(--rule); }
+    .toc-list li:last-child { border-bottom: 0; }
+    .toc-link { display: grid; grid-template-columns: 74px minmax(0, 1fr) auto; gap: 10px 18px; align-items: baseline; padding: 16px 12px; margin: 0 -12px; border-radius: var(--radius-sm); text-decoration: none; color: var(--ink); }
+    .toc-link:hover { background: var(--surface); color: var(--ink); }
+    .toc-link:hover .toc-title { color: var(--accent); }
+    .toc-time { font-family: var(--font-display); font-size: 1.25rem; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--warm); }
+    .toc-body { min-width: 0; }
+    .toc-title { display: block; font-family: var(--font-serif); font-size: 1.07rem; font-weight: 600; line-height: 1.35; color: var(--ink); }
+    .toc-excerpt { display: block; margin-top: 4px; font-size: .91rem; line-height: 1.54; color: var(--ink-muted); }
+    .toc-meta { display: flex; align-items: center; gap: 8px; font-family: var(--font-sans); font-size: .74rem; color: var(--ink-muted); white-space: nowrap; }
+    .status-pill { display: inline-flex; align-items: center; padding: 2px 8px; border-radius: 99px; font-size: .7rem; background: var(--accent-soft); color: var(--accent); font-weight: 500; }
+    .status-pill.is-bm { background: var(--warm-soft); color: var(--warm); }
+    .toc-link.is-read .toc-time { opacity: .65; }
+    .toc-note { margin-top: 12px; font-size: .89rem; color: var(--ink-muted); line-height: 1.6; }
+    .ref-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 18px 0 44px; }
+    .ref-card { display: flex; flex-direction: column; padding: 20px; background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius-md); text-decoration: none; color: var(--ink); transition: transform .16s ease, border-color .16s ease, background-color .16s ease; }
+    .ref-card:hover { transform: translateY(-2px); border-color: var(--accent-border); background: var(--elevated); color: var(--ink); }
+    .ref-card-kicker { font-family: var(--font-sans); font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: var(--accent); margin-bottom: 6px; font-weight: 600; }
+    .ref-card h3 { font-family: var(--font-display); font-size: 1.42rem; font-weight: 600; margin: 0 0 6px; line-height: 1.15; }
+    .ref-card p { margin: 0; font-size: .88rem; line-height: 1.52; color: var(--ink-muted); }
+    .chapter-article { padding: 38px 0 48px; }
+    .breadcrumb { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; font-family: var(--font-sans); font-size: .8rem; color: var(--ink-muted); margin-bottom: 28px; }
+    .breadcrumb a { color: var(--ink-muted); text-decoration: none; }
+    .breadcrumb a:hover { color: var(--accent); text-decoration: underline; }
+    .chapter-header { text-align: center; padding-bottom: 30px; margin-bottom: 34px; border-bottom: 1px solid var(--rule); }
+    .clock-emblem { width: 52px; height: 52px; margin: 0 auto 14px; color: var(--accent); }
+    .chapter-kicker { font-family: var(--font-sans); font-size: .78rem; text-transform: uppercase; letter-spacing: .13em; color: var(--warm); font-weight: 600; margin: 0 0 10px; }
+    .chapter-title { font-family: var(--font-display); font-size: clamp(2.05rem, 4.8vw, 3.15rem); font-weight: 600; line-height: 1.08; margin: 0 auto 14px; max-width: 19ch; color: var(--ink); }
+    .chapter-lead { font-size: 1.04rem; line-height: 1.58; color: var(--ink-muted); max-width: 48ch; margin: 0 auto 18px; font-style: italic; }
+    .chapter-meta-bar { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 16px; font-family: var(--font-sans); font-size: .79rem; color: var(--ink-muted); }
+    .meta-action { display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 99px; border: 1px solid var(--rule); color: var(--ink-soft); font-size: .77rem; }
+    .meta-action:hover { background: var(--surface); border-color: var(--accent-border); color: var(--accent); }
+    .meta-action.is-active { background: var(--accent-soft); border-color: var(--accent-border); color: var(--accent); font-weight: 500; }
+    .meta-action.is-bm-active { background: var(--warm-soft); border-color: rgba(138,86,56,.35); color: var(--warm); font-weight: 500; }
+    .epigraph { margin: 0 auto 32px; padding: 14px 22px; max-width: 36rem; border-left: 2px solid var(--warm); background: var(--surface); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; }
+    .epigraph p { margin: 0; font-family: var(--font-serif); font-style: italic; font-size: calc(var(--reader-size) * .94); line-height: 1.58; color: var(--ink); }
+    .epigraph .epigraph-orig { margin-top: 6px; font-size: .84rem; color: var(--ink-muted); }
+    .prose { font-family: var(--reader-font); font-size: var(--reader-size); line-height: var(--reader-lh); text-align: var(--reader-align); color: var(--ink); hyphens: auto; -webkit-hyphens: auto; }
+    .prose p { margin: 0 0 1.28em; }
+    .prose > p:first-of-type::first-letter { font-family: var(--font-display); float: left; font-size: 3.7em; line-height: .82; padding: .08em .11em 0 0; font-weight: 600; color: var(--accent); }
+    .prose h2 { font-family: var(--font-display); font-size: 1.65em; font-weight: 600; line-height: 1.2; margin: 1.8em 0 .55em; text-align: left; hyphens: none; }
+    .prose mark.search-hit { background: var(--highlight); color: var(--ink); padding: 0 2px; border-radius: 2px; }
+    .scene-break { text-align: center; margin: 2rem 0; color: var(--warm); letter-spacing: .6em; font-size: .9rem; user-select: none; }
+    .gloss { font: inherit; color: inherit; border-bottom: 1.5px dotted var(--accent); padding: 0 1px; cursor: pointer; border-radius: 2px; }
+    .gloss:hover, .gloss.is-active { background: var(--accent-soft); color: var(--accent); }
+    .gloss-popover { position: fixed; z-index: 160; width: min(330px, calc(100vw - 24px)); background: var(--elevated); border: 1px solid var(--rule-strong); border-top: 2px solid var(--accent); border-radius: var(--radius-sm); box-shadow: var(--shadow-lg); padding: 13px 15px; font-family: var(--font-sans); font-size: .83rem; line-height: 1.5; display: none; }
+    .gloss-popover.is-open { display: block; animation: popIn .13s ease-out; }
+    .gloss-popover-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin-bottom: 5px; }
+    .gloss-popover-title { font-family: var(--font-serif); font-weight: 600; font-size: .96rem; color: var(--ink); }
+    .gloss-popover-body { color: var(--ink-soft); margin: 0; }
+    .key-scene { margin: 2.3rem 0; padding: 22px 26px; background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius-md); }
+    .box-label { font-family: var(--font-sans); font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: .12em; color: var(--warm); margin: 0 0 10px; }
+    .key-scene p { font-family: var(--reader-font); font-size: calc(var(--reader-size) * .94); line-height: var(--reader-lh); font-style: italic; margin: 0 0 .8em; text-align: left; }
+    .key-scene p:last-child { margin-bottom: 0; }
+    .commentary-box { margin: 2rem 0; padding: 20px 24px; border-top: 1px solid var(--rule-strong); border-bottom: 1px solid var(--rule-strong); }
+    .commentary-box .box-label { color: var(--accent); }
+    .commentary-box p { font-family: var(--font-serif); font-size: .96rem; line-height: 1.68; color: var(--ink-soft); margin: 0 0 .85em; text-align: left; }
+    .commentary-box p:last-child { margin-bottom: 0; }
+    .threads-strip { margin: 2rem 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; font-family: var(--font-sans); }
+    .thread-card { padding: 13px 15px; background: var(--surface); border-radius: var(--radius-sm); border-left: 2.5px solid var(--accent); font-size: .82rem; line-height: 1.48; color: var(--ink-soft); }
+    .thread-card--septimus { border-left-color: var(--warm); }
+    .thread-card strong { display: block; font-size: .73rem; text-transform: uppercase; letter-spacing: .08em; color: var(--ink); margin-bottom: 4px; }
+    .cast-block { margin: 2rem 0 0; padding-top: 18px; border-top: 1px solid var(--rule); font-family: var(--font-sans); }
+    .cast-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .cast-tag { display: inline-block; padding: 5px 12px; border-radius: 99px; border: 1px solid var(--rule-strong); font-size: .8rem; color: var(--ink-soft); text-decoration: none; background: var(--elevated); }
+    .cast-tag:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+    .chapter-pager { margin-top: 44px; padding-top: 26px; border-top: 1px solid var(--rule-strong); display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 12px; font-family: var(--font-sans); }
+    .pager-link { display: flex; flex-direction: column; justify-content: center; padding: 14px 16px; border: 1px solid var(--rule); border-radius: var(--radius-sm); text-decoration: none; color: var(--ink); background: var(--elevated); }
+    .pager-link:hover { border-color: var(--accent); background: var(--surface); color: var(--ink); }
+    .pager-link--next { text-align: right; }
+    .pager-dir { font-size: .72rem; text-transform: uppercase; letter-spacing: .09em; color: var(--ink-muted); margin-bottom: 4px; }
+    .pager-title { font-family: var(--font-serif); font-size: .96rem; font-weight: 600; line-height: 1.3; color: var(--accent); }
+    .pager-toc { align-self: center; padding: 10px 14px; font-size: .8rem; color: var(--ink-muted); text-decoration: none; border-radius: var(--radius-sm); }
+    .pager-toc:hover { background: var(--surface); color: var(--ink); }
+    .kbd-bar { margin-top: 16px; text-align: center; font-family: var(--font-sans); font-size: .73rem; color: var(--ink-muted); }
+    .filter-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 28px; font-family: var(--font-sans); }
+    .filter-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+    .filter-pill { padding: 7px 14px; border-radius: 99px; border: 1px solid var(--rule-strong); font-size: .82rem; color: var(--ink-soft); }
+    .filter-pill:hover { border-color: var(--accent); color: var(--accent); }
+    .filter-pill.is-active { background: var(--accent); border-color: var(--accent); color: #f8f7f3; }
+    [data-theme="night"] .filter-pill.is-active { color: #121816; }
+    .filter-input { padding: 8px 13px; border: 1px solid var(--rule-strong); border-radius: var(--radius-sm); background: var(--elevated); color: var(--ink); font-size: .86rem; min-width: 210px; }
+    .dir-section { margin-bottom: 36px; }
+    .dir-section h2 { font-family: var(--font-display); font-size: 1.75rem; font-weight: 600; margin: 0 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--rule); }
+    .dir-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; list-style: none; margin: 0; padding: 0; }
+    .dir-card { padding: 18px 20px; background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius-md); scroll-margin-top: 82px; }
+    .dir-card.is-focus { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
+    .dir-card h3 { font-family: var(--font-serif); font-size: 1.08rem; font-weight: 600; margin: 0 0 3px; }
+    .dir-role { font-family: var(--font-sans); font-size: .74rem; color: var(--warm); margin-bottom: 9px; }
+    .dir-card p { margin: 0 0 10px; font-size: .91rem; line-height: 1.56; color: var(--ink-soft); }
+    .dir-refs { display: flex; flex-wrap: wrap; gap: 6px; font-family: var(--font-sans); font-size: .73rem; }
+    .dir-refs a { padding: 2px 8px; border-radius: 4px; background: var(--elevated); border: 1px solid var(--rule); text-decoration: none; color: var(--accent); }
+    .dir-refs a:hover { border-color: var(--accent); }
+    .timeline { position: relative; margin: 12px 0 40px; padding-left: 28px; border-left: 1.5px solid var(--rule-strong); }
+    .tl-item { position: relative; padding: 0 0 28px 18px; }
+    .tl-item:last-child { padding-bottom: 4px; }
+    .tl-dot { position: absolute; left: -35px; top: 5px; width: 13px; height: 13px; border-radius: 50%; background: var(--bg); border: 2.5px solid var(--accent); }
+    .tl-item[data-strand="septimus"] .tl-dot { border-color: var(--warm); }
+    .tl-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; margin-bottom: 6px; }
+    .tl-hour { font-family: var(--font-display); font-size: 1.38rem; font-weight: 600; color: var(--warm); }
+    .tl-chime { font-family: var(--font-sans); font-size: .75rem; color: var(--ink-muted); }
+    .tl-card { display: block; padding: 16px 18px; background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius-md); text-decoration: none; color: var(--ink); }
+    .tl-card:hover { border-color: var(--accent); background: var(--elevated); }
+    .tl-card h3 { font-family: var(--font-serif); font-size: 1.05rem; font-weight: 600; margin: 0 0 6px; }
+    .tl-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 8px; font-size: .87rem; line-height: 1.5; color: var(--ink-soft); }
+    .tl-cols span { display: block; font-family: var(--font-sans); font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; color: var(--accent); font-weight: 600; margin-bottom: 2px; }
+    .tl-cols .tl-col-s span { color: var(--warm); }
+    .is-hidden { display: none !important; }
+    .to-top { position: fixed; right: 20px; bottom: 20px; width: 40px; height: 40px; border-radius: 50%; background: var(--elevated); border: 1px solid var(--rule-strong); box-shadow: var(--shadow-sm); color: var(--ink-soft); display: inline-flex; align-items: center; justify-content: center; opacity: 0; pointer-events: none; transform: translateY(8px); transition: opacity .2s ease, transform .2s ease; z-index: 80; }
+    .to-top.is-visible { opacity: 1; pointer-events: auto; transform: translateY(0); }
+    .to-top:hover { color: var(--accent); border-color: var(--accent); }
+    .to-top svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 1.8; }
+    .site-footer { margin-top: 32px; border-top: 1px solid var(--rule); padding: 28px 0 42px; font-family: var(--font-sans); font-size: .81rem; line-height: 1.65; color: var(--ink-muted); }
+    .site-footer p { margin: 0 0 10px; max-width: 74ch; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 14px; }
+    .toast { position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%) translateY(14px); background: var(--ink); color: var(--bg); font-family: var(--font-sans); font-size: .82rem; padding: 9px 16px; border-radius: 99px; box-shadow: var(--shadow-lg); opacity: 0; pointer-events: none; transition: opacity .18s ease, transform .18s ease; z-index: 240; }
+    .toast.is-visible { opacity: 1; transform: translateX(-50%) translateY(0); }
+    @media (max-width: 820px) {
+      .hero { grid-template-columns: 1fr; gap: 28px; padding: 34px 0 28px; }
+      .hero-art { max-width: 440px; }
+      .header-nav, .brand-context { display: none; }
+      .menu-toggle { display: inline-flex; }
+      .ref-grid, .dir-grid, .threads-strip, .tl-cols, .chapter-pager { grid-template-columns: 1fr; }
+      .pager-toc { order: 3; text-align: center; }
+      .pager-link--next { text-align: left; }
+      .kbd-bar { display: none; }
+    }
+    @media (max-width: 560px) {
+      .container-wide, .container-reading { padding: 0 16px; }
+      .toc-link { grid-template-columns: 60px minmax(0, 1fr); gap: 6px 12px; }
+      .toc-meta { grid-column: 2; }
+      .key-scene, .commentary-box { padding: 18px; }
+    }
+    @media print {
+      .site-header, .reading-progress, .popover-panel, .modal-backdrop, .mobile-nav, .chapter-pager, .kbd-bar, .to-top, .meta-action, .resume-banner, .toast { display: none !important; }
+      body { background: #fff !important; color: #000 !important; }
+    }
+  </style>
+</head>
+<body>
+  <main id="main-content" class="container-wide">
+    <section class="hero" aria-label="Титул издания">
+      <div>
+        <p class="hero-author">Вирджиния Вулф</p>
+        <h1 class="hero-title">Миссис Дэллоуэй<span class="hero-subtitle-year">1925</span></h1>
+        <p class="hero-desc">Многостраничное читательское издание романа об одном июньском дне в Лондоне: двенадцать эпизодов под бой Биг-Бена — от утренней прогулки по Бонд-стрит до огней ночного приёма — и послесловие о судьбе текста. Хроника часов, словарь героев и мест, всплывающие примечания, поиск, закладки и три темы оформления.</p>
+        <blockquote class="hero-quote">
+          <p>«Миссис Дэллоуэй сказала, что цветы она купит сама».</p>
+          <cite>Mrs. Dalloway said she would buy the flowers herself.</cite>
+        </blockquote>
+        <div class="hero-actions">
+          <a class="btn-primary" href="01-bond-street.html">Начать чтение · 10:00</a>
+          <a class="btn-secondary" href="karta-dnya.html">Хроника одного дня</a>
+          <a class="btn-secondary" href="#toc">К оглавлению</a>
+        </div>
+      </div>
+
+      <figure class="hero-art">
+        <svg viewBox="0 0 420 300" role="img" aria-label="Вестминстер июньским утром: башня Биг-Бена со стрелками на десяти часах, свинцовые круги звона, след самолёта в небе и ветви цветов">
+          <defs>
+            <linearGradient id="londonSky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="var(--sky-top)"/>
+              <stop offset="100%" stop-color="var(--sky-bot)"/>
+            </linearGradient>
+          </defs>
+          <rect width="420" height="300" fill="url(#londonSky)"/>
+          <!-- June sun -->
+          <circle cx="96" cy="78" r="28" fill="var(--sun)" opacity="0.72"/>
+          <!-- Skywriting trail -->
+          <path d="M22 108 C88 64, 152 118, 212 72 C250 43, 294 68, 344 46" fill="none" stroke="var(--elevated)" stroke-width="4" stroke-linecap="round" opacity="0.88" stroke-dasharray="1 0"/>
+          <path d="M22 108 C88 64, 152 118, 212 72 C250 43, 294 68, 344 46" fill="none" stroke="var(--silhouette-light)" stroke-width="0.9" stroke-dasharray="6 5" opacity="0.5"/>
+          <!-- Tiny aeroplane -->
+          <path d="M352 42 l14 -6 l-8 9 l5 4 l-6 0 l-4 -3 l-5 2 l2 -4 z" fill="var(--silhouette)"/>
+          <!-- Concentric leaden circles of Big Ben -->
+          <g fill="none" stroke="var(--silhouette-light)" opacity="0.34">
+            <circle cx="288" cy="134" r="36" stroke-width="0.9"/>
+            <circle cx="288" cy="134" r="58" stroke-width="0.7" stroke-dasharray="3 4"/>
+            <circle cx="288" cy="134" r="84" stroke-width="0.55"/>
+          </g>
+          <!-- Soft distant mist & park foliage -->
+          <path d="M0 205 Q65 168 128 194 Q188 158 248 196 Q320 170 420 198 V300 H0 Z" fill="var(--mist)"/>
+          <g fill="var(--silhouette-light)" opacity="0.52">
+            <circle cx="72" cy="208" r="34"/>
+            <circle cx="112" cy="212" r="28"/>
+            <circle cx="152" cy="218" r="24"/>
+            <circle cx="368" cy="214" r="32"/>
+            <circle cx="402" cy="222" r="26"/>
+          </g>
+          <!-- Westminster Palace roofline & terrace -->
+          <path d="M168 242 V206 h6 l3 -10 l3 10 h12 v-6 h8 v6 h18 v-10 h6 v10 h105 v-12 h5 l3 -8 l3 8 h14 v48 Z" fill="var(--silhouette-mid)"/>
+          <!-- Tall arched townhouse silhouette on left -->
+          <rect x="18" y="176" width="84" height="124" fill="var(--silhouette-mid)" opacity="0.9"/>
+          <path d="M12 176 h96 v6 h-96 z" fill="var(--silhouette)"/>
+          <path d="M40 236 v-28 a20 20 0 0 1 40 0 v28 z" fill="var(--sky-bot)" opacity="0.82"/>
+          <line x1="60" y1="188" x2="60" y2="236" stroke="var(--silhouette-mid)" stroke-width="1.6"/>
+          <line x1="40" y1="214" x2="80" y2="214" stroke="var(--silhouette-mid)" stroke-width="1.6"/>
+          <!-- Elizabeth Tower (Big Ben) -->
+          <g fill="var(--silhouette)">
+            <rect x="266" y="106" width="44" height="156"/>
+            <polygon points="264,106 288,52 312,106"/>
+            <line x1="288" y1="36" x2="288" y2="54" stroke="var(--silhouette)" stroke-width="2.2"/>
+            <rect x="262" y="104" width="52" height="5"/>
+            <rect x="262" y="159" width="52" height="4"/>
+            <rect x="273" y="172" width="4" height="62" fill="var(--sky-bot)" opacity="0.22"/>
+            <rect x="281" y="172" width="4" height="62" fill="var(--sky-bot)" opacity="0.22"/>
+            <rect x="291" y="172" width="4" height="62" fill="var(--sky-bot)" opacity="0.22"/>
+            <rect x="299" y="172" width="4" height="62" fill="var(--sky-bot)" opacity="0.22"/>
+          </g>
+          <!-- Clock face at 10:00 -->
+          <circle cx="288" cy="134" r="15.5" fill="var(--elevated)" stroke="var(--silhouette)" stroke-width="1.6"/>
+          <circle cx="288" cy="134" r="12.5" fill="none" stroke="var(--silhouette-light)" stroke-width="0.6"/>
+          <line x1="288" y1="134" x2="281" y2="129" stroke="var(--silhouette)" stroke-width="2" stroke-linecap="round"/>
+          <line x1="288" y1="134" x2="288" y2="122.5" stroke="var(--bloom)" stroke-width="1.5" stroke-linecap="round"/>
+          <circle cx="288" cy="134" r="1.7" fill="var(--bloom)"/>
+          <!-- Thames / street foreground plane -->
+          <path d="M0 242 C120 236 290 236 420 242 V300 H0 Z" fill="var(--silhouette)"/>
+          <line x1="226" y1="262" x2="352" y2="262" stroke="var(--elevated)" stroke-width="1" opacity="0.28"/>
+          <line x1="252" y1="274" x2="328" y2="274" stroke="var(--elevated)" stroke-width="0.9" opacity="0.2"/>
+          <!-- Swifts -->
+          <path d="M158 92 q8 -7 16 0 q-8 -2 -16 0 z" fill="var(--silhouette)"/>
+          <path d="M188 79 q6 -5 12 0 q-6 -1.5 -12 0 z" fill="var(--silhouette-mid)"/>
+          <!-- Botanical flowers (Mrs Dalloway's bouquet motif) -->
+          <g fill="none" stroke="var(--elevated)" stroke-width="1.3" opacity="0.88">
+            <path d="M36 300 C40 272 56 246 74 220"/>
+            <path d="M54 300 C60 280 74 264 92 252"/>
+            <path d="M388 300 C382 276 370 256 356 238"/>
+          </g>
+          <g fill="var(--bloom)">
+            <circle cx="74" cy="220" r="6"/>
+            <circle cx="66" cy="233" r="4.8"/>
+            <circle cx="77" cy="239" r="4.2"/>
+            <circle cx="92" cy="252" r="5.5"/>
+            <circle cx="356" cy="238" r="5.4"/>
+            <circle cx="366" cy="251" r="4.3"/>
+          </g>
+          <g fill="var(--sun)">
+            <circle cx="61" cy="248" r="4.1"/>
+            <circle cx="83" cy="264" r="3.8"/>
+            <circle cx="374" cy="264" r="3.8"/>
+          </g>
+        </svg>
+        <figcaption>Вестминстер, среда в середине июня 1923 года · 10:00</figcaption>
+      </figure>
+    </section>
+
+    <aside class="resume-banner" id="resume-banner" aria-label="Продолжить чтение">
+      <div class="resume-info">
+        <span style="margin-left:0;text-transform:uppercase;font-size:0.72rem;letter-spacing:0.08em;color:var(--warm);font-weight:600;">Продолжить чтение</span><br>
+        <strong id="resume-title"></strong>
+        <span id="resume-meta"></span>
+      </div>
+      <a class="resume-cta" id="resume-link" href="01-bond-street.html">Открыть с сохранённого места →</a>
+    </aside>
+
+    <section class="toc-section" id="toc" aria-labelledby="toc-heading">
+      <div class="toc-topbar">
+        <h2 class="toc-heading" id="toc-heading">Двенадцать часов и послесловие</h2>
+        <div class="edition-meter" aria-live="polite">
+          <span id="meter-text">Прочитано 0 из 13</span>
+          <div class="meter-track"><div class="meter-fill" id="meter-fill"></div></div>
+        </div>
+      </div>
+
+      <section class="toc-group">
+        <h3 class="toc-group-title">
+          <span>Часть I · Утро: Вестминстер и парки</span>
+          <span class="toc-group-hours">10:00 — 11:45</span>
+        </h3>
+        <ol class="toc-list">
+          <li>
+            <a class="toc-link" href="01-bond-street.html" data-page="01-bond-street.html">
+              <span class="toc-time">10:00</span>
+              <span class="toc-body">
+                <span class="toc-title">Эпизод 1. «Цветы она купит сама»: Бонд-стрит</span>
+                <span class="toc-excerpt">Июньское утро, воспоминания о юном Бертоне и Питере Уолше, встреча с Хью Уитбредом в парке, ненависть к мисс Килман и прохлада цветочной лавки Малберри.</span>
+              </span>
+              <span class="toc-meta"><span class="toc-status"></span><span>4 мин</span></span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-link" href="02-avtomobil-i-samolet.html" data-page="02-avtomobil-i-samolet.html">
+              <span class="toc-time">10:30</span>
+              <span class="toc-body">
+                <span class="toc-title">Эпизод 2. Выстрел, автомобиль и буквы в небе</span>
+                <span class="toc-excerpt">Хлопок шины останавливает Бонд-стрит у закрытого лимузина с невидимым сановником; первое появление Септимуса и Реции Смит и аэроплан, пишущий дымом над Лондоном.</span>
+              </span>
+              <span class="toc-meta"><span class="toc-status"></span><span>4 мин</span></span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-link" href="03-vizit-pitera.html" data-page="03-vizit-pitera.html">
+              <span class="toc-time">11:00</span>
+              <span class="toc-body">
+                <span class="toc-title">Эпизод 3. Зелёное платье и возвращение Питера Уолша</span>
+                <span class="toc-excerpt">Узкая кровать на мансарде, память о поцелуе Салли Сетон, починка шёлкового платья — и внезапный визит Питера Уолша, вернувшегося из Индии со своим перочинным ножом.</span>
+              </span>
+              <span class="toc-meta"><span class="toc-status"></span><span>4 мин</span></span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-link" href="04-ridzhents-park.html" data-page="04-ridzhents-park.html">
+              <span class="toc-time">11:45</span>
+              <span class="toc-body">
+                <span class="toc-title">Эпизод 4. Риджентс-парк: сон путешественника и Септимус</span>
+                <span class="toc-excerpt">Солдаты на Уайтхолле, короткий сон Питера о «смерти души», древняя песня нищей старухи у метро и видение погибшего офицера Эванса за деревьями парка.</span>
+              </span>
+              <span class="toc-meta"><span class="toc-status"></span><span>5 мин</span></span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <section class="toc-group">
+        <h3 class="toc-group-title">
+          <span>Часть II · Полдень и день: улицы, обеды и разрыв</span>
+          <span class="toc-group-hours">12:00 — 18:00</span>
+        </h3>
+        <ol class="toc-list" start="5">
+          <li>
+            <a class="toc-link" href="05-doktor-bredshou.html" data-page="05-doktor-bredshou.html">
+              <span class="toc-time">12:00</span>
+              <span class="toc-body">
+                <span class="toc-title">Эпизод 5. Полдень на Харли-стрит: сэр Уильям Брэдшоу</span>
+                <span class="toc-excerpt">Бодрый доктор Холмс и холодный жрец «Чувства Меры» сэр Уильям: за три четверти часа врачебной власти Септимусу выносят приговор об изоляции в загородной клинике.</span>
+              </span>
+              <span class="toc-meta"><span class="toc-status"></span><span>4 мин</span></span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-link" href="06-ledi-bryuton.html" data-page="06-ledi-bryuton.html">
+              <span class="toc-time">13:30</span>
+              <span class="toc-body">
+                <span class="toc-title">Эпизод 6. Завтрак у леди Брутон и букет алых роз</span>
+                <span class="toc-excerpt">Аристократический обед на Брук-стрит, пышное письмо в «Таймс» об эмиграции в Канаду и возвращение Ричарда Дэллоуэя с розами — признание в любви без единого слова.</span>
+              </span>
+              <span class="toc-meta"><span class="toc-status"></span><span>4 мин</span></span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-link" href="07-elizabet-i-kilman.html" data-page="07-elizabet-i-kilman.html">
+              <span class="toc-time">15:30</span>
+              <span class="toc-body">
+                <span class="toc-title">Эпизод 7. Мисс Килман, универмаг и автобус по Флит-стрит</span>
+                <span class="toc-excerpt">Схватка Клариссы с Дорис Килман, незнакомая старуха в окне напротив, душный чай в универмаге и смелая поездка Элизабет на верхней палубе омнибуса к Сити.</span>
+              </span>
+              <span class="toc-meta"><span class="toc-status"></span><span>4 мин</span></span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-link" href="08-gibel-septimusa.html" data-page="08-gibel-septimusa.html">
+              <span class="toc-time">18:00</span>
+              <span class="toc-body">
+                <span class="toc-title">Эпизод 8. Шляпка в Блумсбери и прыжок из окна</span>
+                <span class="toc-excerpt">Последний светлый час ясности и смеха, когда Септимус и Реция вдвоём украшают соломенную шляпку — и тяжёлые шаги доктора Холмса на лестнице.</span>
+              </span>
+              <span class="toc-meta"><span class="toc-status"></span><span>4 мин</span></span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <section class="toc-group">
+        <h3 class="toc-group-title">
+          <span>Часть III · Вечер и приём на Динс-Ярд</span>
+          <span class="toc-group-hours">18:30 — 03:00</span>
+        </h3>
+        <ol class="toc-list" start="9">
+          <li>
+            <a class="toc-link" href="09-skorya-i-oteli.html" data-page="09-skorya-i-oteli.html">
+              <span class="toc-time">18:30</span>
+              <span class="toc-body">
+                <span class="toc-title">Эпизод 9. Сирена «скорой» и сумерки Питера Уолша</span>
+                <span class="toc-excerpt">Горькая ирония «триумфа цивилизации» на улице Блумсбери, нежная голубая записка Клариссы в отеле и дорога к Вестминстеру сквозь бирюзовый июньский вечер.</span>
+              </span>
+              <span class="toc-meta"><span class="toc-status"></span><span>3 мин</span></span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-link" href="10-nachalo-priema.html" data-page="10-nachalo-priema.html">
+              <span class="toc-time">20:30</span>
+              <span class="toc-body">
+                <span class="toc-title">Эпизод 10. Огни Вестминстера: начало приёма</span>
+                <span class="toc-excerpt">Суматоха на кухне, страх провала на парадной лестнице, бедная Элли Хендерсон, тётушка Елена Пэрри и приход премьер-министра, сплачивающий всю гостиную.</span>
+              </span>
+              <span class="toc-meta"><span class="toc-status"></span><span>4 мин</span></span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-link" href="11-starye-druzya.html" data-page="11-starye-druzya.html">
+              <span class="toc-time">22:00</span>
+              <span class="toc-body">
+                <span class="toc-title">Эпизод 11. Салли Сетон и голоса Бертона</span>
+                <span class="toc-excerpt">Без приглашения появляется Салли Сетон — теперь леди Россетер, мать пятерых сыновей; старые друзья на диване говорят о прошлом и ждут возвращения Клариссы.</span>
+              </span>
+              <span class="toc-meta"><span class="toc-status"></span><span>3 мин</span></span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-link" href="12-final-big-ben.html" data-page="12-final-big-ben.html">
+              <span class="toc-time">03:00</span>
+              <span class="toc-body">
+                <span class="toc-title">Эпизод 12. «Смерть на моём приёме»: маленькая комната и «Вот она»</span>
+                <span class="toc-excerpt">Весть о самоубийстве незнакомого юноши, уединение у окна напротив седой старухи под бой Биг-Бена, тихое просветление и последний взгляд Питера Уолша.</span>
+              </span>
+              <span class="toc-meta"><span class="toc-status"></span><span>4 мин</span></span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <section class="toc-group">
+        <h3 class="toc-group-title">
+          <span>Послесловие</span>
+          <span class="toc-group-hours">1925 — 2026</span>
+        </h3>
+        <ol class="toc-list">
+          <li>
+            <a class="toc-link" href="posleslovie.html" data-page="posleslovie.html">
+              <span class="toc-time">1925</span>
+              <span class="toc-body">
+                <span class="toc-title">Послесловие. Судьба романа: от «Часов» до XXI века</span>
+                <span class="toc-excerpt">Рождение книги из двух рассказов, «метод туннелирования», выпуск в «Хогарт-пресс» с обложкой Ванессы Белл, споры критиков и отклик в романе и кино «Часы».</span>
+              </span>
+              <span class="toc-meta"><span class="toc-status"></span><span>4 мин</span></span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <p class="toc-note">Деление на двенадцать эпизодов — редакционное: в первом лондонском издании 1925 года роман не имеет нумерованных глав, а разделён двенадцатью паузами. Внутри текста пунктиром отмечены пояснительные примечания, открывающиеся по нажатию.</p>
+    </section>
+
+    <section class="ref-grid" aria-label="Справочные разделы">
+      <a class="ref-card" href="karta-dnya.html">
+        <span class="ref-card-kicker">10:00 — 03:00</span>
+        <h3>Хроника одного дня</h3>
+        <p>Параллельная лента времени: где находятся Кларисса, Септимус и Питер с каждым ударом часов.</p>
+      </a>
+      <a class="ref-card" href="personazhi.html">
+        <span class="ref-card-kicker">22 статьи</span>
+        <h3>Герои и места</h3>
+        <p>Фильтруемый словарь действующих лиц, образов и лондонских адресов с переходами к эпизодам.</p>
+      </a>
+      <a class="ref-card" href="o-knige.html">
+        <span class="ref-card-kicker">Справка</span>
+        <h3>О романе и издании</h3>
+        <p>Биография Вирджинии Вулф, лейтмотивы, поэтика потока сознания и клавиши для удобного чтения.</p>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-wide">
+      <p>«Миссис Дэллоуэй» (Mrs Dalloway) — Вирджиния Вулф, 1925. Многостраничное издание-путеводитель: двенадцать эпизодов одного июньского дня в Лондоне и послесловие о судьбе текста.</p>
+      <p>Английский оригинал 1925 года находится в общественном достоянии; страницы этого издания содержат самостоятельный подробный пересказ по эпизодам, краткие свежие переводы ключевых строк и литературоведческие заметки, а не текст охраняемых русских переводов. Темы оформления, размер шрифта, закладки и отметки о чтении сохраняются в вашем браузере и работают автономно.</p>
+      <div class="footer-links">
+        <a href="index.html">Оглавление</a>
+        <a href="01-bond-street.html">Начало чтения</a>
+        <a href="karta-dnya.html">Хроника дня</a>
+        <a href="personazhi.html">Герои и места</a>
+        <a href="posleslovie.html">Послесловие</a>
+        <a href="o-knige.html">О романе</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>window.__DALLOWAY_PAGES__ = {};</script>
+  <script>
+  (function (P) {
+    function g(term, label) { return '<button type="button" class="gloss" data-term="' + term + '">' + label + '</button>'; }
+    function addEp(file, c) {
+      var body = c.paras.map(function (p) { return p === '---' ? '<div class="scene-break">· · ·</div>' : '<p>' + p + '</p>'; }).join('');
+      var ks = c.keyScene.map(function (p) { return '<p>' + p + '</p>'; }).join('');
+      var cm = c.comment.map(function (p) { return '<p>' + p + '</p>'; }).join('');
+      var cast = c.cast.map(function (it) { return '<a class="cast-tag" href="personazhi.html#' + it[0] + '">' + it[1] + '</a>'; }).join('');
+      var html =
+        '<article class="chapter-article">' +
+          '<nav class="breadcrumb" aria-label="Навигация по разделу"><a href="index.html">Оглавление</a><span aria-hidden="true">/</span><span>' + c.part + '</span><span aria-hidden="true">/</span><span>Эпизод ' + c.num + '</span></nav>' +
+          '<header class="chapter-header">' +
+            '<div class="clock-emblem" data-clock="' + c.clock + '"></div>' +
+            '<p class="chapter-kicker">' + c.kicker + '</p>' +
+            '<h1 class="chapter-title">' + c.title + '</h1>' +
+            '<p class="chapter-lead">' + c.lead + '</p>' +
+            '<div class="chapter-meta-bar"><span>' + c.place + '</span><span>·</span><span>' + c.readTime + '</span>' +
+              '<button type="button" class="meta-action" id="toggle-bookmark">☆ В закладки</button>' +
+              '<button type="button" class="meta-action" id="toggle-read">Отметить прочитанным</button>' +
+            '</div>' +
+          '</header>' +
+          '<blockquote class="epigraph"><p>' + c.qRu + '</p><p class="epigraph-orig">' + c.qEn + '</p></blockquote>' +
+          '<div class="prose">' + body + '</div>' +
+          '<section class="key-scene" aria-label="Ключевая сцена"><p class="box-label">' + c.keyLabel + '</p>' + ks + '</section>' +
+          '<section class="commentary-box" aria-label="Комментарий к эпизоду"><p class="box-label">Чтение между строк</p>' + cm + '</section>' +
+          '<section class="threads-strip" aria-label="Две линии дня">' +
+            '<div class="thread-card"><strong>' + c.t1[0] + '</strong>' + c.t1[1] + '</div>' +
+            '<div class="thread-card thread-card--septimus"><strong>' + c.t2[0] + '</strong>' + c.t2[1] + '</div>' +
+          '</section>' +
+          '<section class="cast-block" aria-label="Герои и места эпизода"><p class="box-label" style="color:var(--ink-muted);">Герои и места эпизода</p><div class="cast-tags">' + cast + '</div></section>' +
+          '<nav class="chapter-pager" aria-label="Переход между страницами">' +
+            '<a class="pager-link pager-link--prev" href="' + c.prev[0] + '"><span class="pager-dir">' + c.prev[1] + '</span><span class="pager-title">' + c.prev[2] + '</span></a>' +
+            '<a class="pager-toc" href="index.html">Оглавление</a>' +
+            '<a class="pager-link pager-link--next" href="' + c.next[0] + '"><span class="pager-dir">' + c.next[1] + '</span><span class="pager-title">' + c.next[2] + '</span></a>' +
+          '</nav>' +
+          '<p class="kbd-bar">Клавиши: ← и → переход по главам · B закладка · T смена темы · / поиск</p>' +
+        '</article>';
+      P[file] = { title: 'Эпизод ' + c.num + '. ' + c.title, html: html, plain: html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ') };
+    }
+    window.__DALLOWAY_ADD_EP__ = addEp;
+    window.__DALLOWAY_G__ = g;
+
+    addEp('01-bond-street.html', {
+      num: 1, part: 'Утро', clock: '10:00', kicker: '10:00 · Утро · Эпизод 1 из 12',
+      title: '«Цветы она купит сама»: Бонд-стрит',
+      lead: 'Июньское утро распахивает перед Клариссой Дэллоуэй одновременно шумный Вестминстер и восемнадцатилетнюю юность в Бертоне.',
+      place: 'Динс-Ярд — Сент-Джеймсский парк — Бонд-стрит', readTime: '~4 мин чтения',
+      qRu: '«Миссис Дэллоуэй сказала, что цветы она купит сама».',
+      qEn: 'Mrs. Dalloway said she would buy the flowers herself.',
+      paras: [
+        'С этой лёгкой, почти будничной фразы начинается один-единственный день в середине июня 1923 года. В доме на тихой улице в ' + g('deansyard','Вестминстере') + ' уже с утра кипит подготовка к вечернему приёму: горничная Люси занята хозяйством, а рабочие из фирмы Рампельмайер вот-вот должны снять двери с петель, чтобы просторнее стало гостям. Клариссе Дэллоуэй пятьдесят два года, она недавно оправилась от болезни, оставившей на её волосах тонкую седину и тревожный привкус слабого сердца, — но свежесть июньского утра действует на неё как прыжок в прохладную воду.',
+        'Едва за Клариссой закрывается входная дверь, скрип её петель мгновенно уносит мысль на тридцать с лишним лет назад, в ' + g('burton','Бертон') + '. Ей снова восемнадцать; она распахивает стеклянные двери на террасу и замирает на пороге тихого утра — с тем странным, острым предчувствием, будто вот-вот должно произойти нечто грозное или прекрасное. Из этого воспоминания сразу выплывает голос Питера Уолша: его насмешки над тем, как она «размышляет среди овощей», его резкие письма из Индии, его вечная привычка теребить в кармане перочинный нож — и тревожная новость: на днях он должен вернуться в Лондон.',
+        'Пока Кларисса ждёт у обочины, чтобы перейти Виктория-стрит, сосед Скоп Первис любуется ею со стороны: тонкая, прямая, чуть птичья в каждом повороте головы — сойка с сине-зелёным блеском пера. И в этот же миг над городом прокатывается торжественное предупреждение, а затем глухой, безвозвратный удар ' + g('bigben','Биг-Бена') + '. Свинцовые круги звука медленно растворяются в светлом воздухе. Вокруг всё кипит: экипажи, омнибусы, звон упряжи, гул самолёта где-то высоко за верхушками деревьев. Война окончена, — напоминает себе Кларисса, — и даже зная о неизбежном исчезновении, она верит, что в незримой форме останется жить среди этих улиц, деревьев и знакомых лиц.',
+        '---',
+        'В Сент-Джеймсском парке её путь пересекает Хью Уитбред — образцовый придворный с безупречной осанкой и лёгкой торжественностью в каждом жесте. Хью направляется к врачам с женой Эвелин, страдающей загадочным недугом; в его обществе Кларисса внезапно чувствует себя чуть простушкой, хотя в душе прекрасно знает цену его напускной важности. Память снова спорит с Питером Уолшем: он презирал Хью и не простил Клариссе, что она вышла за надёжного, сдержанного политика Ричарда Дэллоуэя вместо того, чтобы разделить с ним, Питером, беспокойную и требовательную страсть. Но в браке с Ричардом сохранилось то, без чего Кларисса задыхается, — тихий зазор свободы между двумя душами.',
+        'Выйдя на Пиккадилли, а затем свернув на нарядную Бонд-стрит, она вглядывается в витрины: твиды, лосось на льду, жемчуг, свежие издания в книжной лавке Хэтчардс. Среди открытых томов её взгляд надолго останавливается на строках из шекспировского ' + g('cymbeline','«Цимбелина»') + ': <em>«Не страшись больше зноя дневного…»</em>. Минутная тень омрачает прозрачное утро, когда Кларисса вспоминает домашнюю учительницу истории своей дочери Элизабет — мисс Дорис Килман в потёртом зелёном макинтоше. Угрюмая набожность и обида на мир этой женщины пробуждают в светской Клариссе неожиданно дикое чудовище — чистую ненависть, которую невозможно победить приличиями.',
+        'Спасение ждёт за дверью цветочной лавки Малберри. Едва Кларисса переступает порог, злоба тает в прохладном полумраке, напоённом землёй и влажными стеблями. Улыбчивая мисс Пим выносит охапки дельфиниумов, пионов, душистого горошка, белой сирени и гвоздик; Кларисса наклоняет лицо к пышным соцветиям, вбирая глазами сиреневый, лиловый и молочный цвет. И в ту же секунду за стеклом раздаётся резкий, оглушительный хлопок, похожий на пистолетный выстрел.'
+      ],
+      keyLabel: 'Ключевая сцена · В лавке Малберри',
+      keyScene: ['Казалось, тихий сумрак лавки остановил бег полудня: с каждой срезанной ветки поднимался чистый, горьковатый холод утреннего сада. Кларисса вдыхала аромат сирени и душистого горошка, отпуская мысли о старости, о мисс Килман и о том, что тело её словно становится невидимым — не Кларисса уже, а лишь «миссис Ричард Дэллоуэй». Но идиллия хрупка: за стеклянной стеной, в самый миг покоя, грохочет выстрел, и на руки мисс Пим ложится испуганная тишина.'],
+      comment: [
+        'Уже на первых страницах Вирджиния Вулф отменяет привычное линейное время: за пятнадцать минут пешей прогулки Кларисса успевает прожить юношеское лето в Бертоне, три десятилетия брака, послевоенную усталость Англии и предчувствие собственной смерти. Работает несобственно-прямая речь — голос повествователя незаметно сливается с дыханием героини.',
+        'Обратите внимание на двойственность образа Клариссы: внешне она кажется беззаботной лондонской дамой, покупающей цветы, но внутри неё соседствуют восторженная любовь к мгновению и тревожная память о хрупкости жизни — та самая «трещина», через которую вечером к ней дотянется судьба совершенно незнакомого юноши.'
+      ],
+      t1: ['Линия Клариссы','Выходит из дома на Динс-Ярд, пересекает Сент-Джеймсский парк, встречает Хью Уитбреда и заходит за цветами на Бонд-стрит.'],
+      t2: ['Линия Септимуса','Герой ещё не назван, но уже находится в нескольких шагах снаружи, на тротуаре Бонд-стрит, — его выведет на сцену звук выстрела.'],
+      cast: [['clarissa','Кларисса Дэллоуэй'],['peter','Питер Уолш (в памяти)'],['hugh','Хью Уитбред'],['richard','Ричард Дэллоуэй'],['kilman','Дорис Килман'],['westminster','Вестминстер'],['burton-place','Бертон'],['bond-place','Бонд-стрит']],
+      prev: ['index.html','← К началу','Титул и оглавление'],
+      next: ['02-avtomobil-i-samolet.html','10:30 · Эпизод 2 →','Выстрел, автомобиль и буквы в небе']
+    });
+
+    addEp('02-avtomobil-i-samolet.html', {
+      num: 2, part: 'Утро', clock: '10:30', kicker: '10:30 · Утро · Эпизод 2 из 12',
+      title: 'Выстрел, автомобиль и буквы в небе',
+      lead: 'Случайный хлопок шины собирает взгляды целой улицы вокруг таинственного лимузина и впервые выводит на передний план Септимуса Уоррена Смита.',
+      place: 'Бонд-стрит — Букингемский дворец — Риджентс-парк', readTime: '~4 мин чтения',
+      qRu: '«Мир дрогнул и занес кнут — но куда опустится удар?»',
+      qEn: 'The world has raised its whip; where will it descend?',
+      paras: [
+        '«Ах, эти ужасные автомобили!» — извиняющимся тоном восклицает мисс Пим, выглянув в окно. У тротуара остановился роскошный закрытый лимузин жемчужно-серого цвета; его шторки задёрнуты, и лишь на мгновение за стеклом мелькает рука и неясный контур лица «величайшей важности». По толпе на Бонд-стрит пробегает почти религиозная дрожь. Кто внутри — принц Уэльский, сама королева, премьер-министр? У каждого прохожего своя догадка, но одного невидимого присутствия власти достаточно, чтобы мужчины выпрямились, а женщины заговорили тише.',
+        'Внезапная пробка останавливает у бордюра бледного, горбоносого мужчину лет тридцати в потёртом пальто — Септимуса Уоррена Смита. В его светло-карих глазах застыло выражение затравленной тревоги. Для прохожих выстрел был просто лопнувшей шиной; для бывшего фронтовика, измученного ' + g('shellshock','военной контузией') + ', мир вдруг запылал угрозой. Завитки узора на шторке автомобиля кажутся ему языками огня, улицы смыкаются вокруг, а сам он убеждён, что именно из-за него замерло всё движение.',
+        'Рядом с ним стоит двадцатичетырёхлетняя жена Лукреция — маленькая итальянка из Милана с большими тёмными глазами и исхудалыми пальцами, с которых соскальзывает обручальное кольцо. Реция в ужасе шепчет: «Пойдём дальше, Септимус, люди замечают!» — но он отвечает ледяным шёпотом, что убьёт себя. Её мучит пронзительное одиночество чужестранки: она оставила тёплый дом, сестёр и мастерскую шляпок ради Англии, где некому доверить беду, ведь доктор Холмс заверил, будто «с мистером Смитом решительно всё в порядке».',
+        '---',
+        'Между тем серый автомобиль бесшумно скользит вниз по Бонд-стрит, мимо клубов Пиккадилли к решётке Букингемского дворца. Вулф передаёт взгляд от одного случайного человека к другому, как эстафету: лавочники, клерки, провинциалы на секунду превращаются в единый хор, объединённый мыслью о незыблемости империи, — и столь же мгновенно рассыпаются. Кларисса, вышедшая из цветочной лавки с букетом, думает о королеве, а затем — о собственном доме, который вечером засветится огнями.',
+        'Когда внимание толпы приковано к воротам дворца, высоко в синеве раздаётся ровное жужжание. Маленький аэроплан закладывает крутые петли и выписывает над Лондоном рыхлые буквы белого дыма. Вся столица задирает головы: каждому мерещится своё слово — «Глаксо», «Кримо», «Тоффи»; дымные завитки тут же плывут, истончаются и рвутся на летнем ветру.',
+        'По-разному читают этот знак два двойника романа. Кларисса у своего порога спокойно отпускает зрелище. Септимус же, сидя с Рецией на скамейке в Риджентс-парке, плачет от нестерпимого восторга: ему кажется, что неведомые силы подают лично ему знаки высшей красоты. Когда молоденькая шотландка Мэйси Джонсон спрашивает у них дорогу к станции, ей становится не по себе от окаменевшего лица этого юноши и заплаканных глаз его жены.'
+      ],
+      keyLabel: 'Ключевая сцена · Передача взгляда',
+      keyScene: ['Кларисса и Септимус так и не обмениваются ни словом и даже не замечают друг друга на Бонд-стрит. Их соединяют только общие знаки городского пространства: один и тот же оглушительный звук, один и тот же автомобиль с задёрнутой шторкой, один и тот же белый след самолёта в голубом небе.'],
+      comment: [
+        'Этот эпизод — образец кинематографического монтажа в прозе модернизма. Сначала взгляд движется по горизонтали вслед за закрытым автомобилем (символ старой власти империи), затем взмывает вертикально к дымовым буквам аэроплана (современный век рекламы и ускользающего смысла).',
+        'Контраст между любопытством толпы и замкнутым ужасом Септимуса обнажает послевоенную слепоту общества: пять лет спустя после перемирия Лондон спешит забыть окопы, и живой свидетель войны становится немым укором.'
+      ],
+      t1: ['Линия Клариссы','Наблюдает автомобиль на Бонд-стрит и возвращается домой с охапкой утренних цветов.'],
+      t2: ['Линия Септимуса','Застывает от ужаса при хлопке шины; Реция уводит его в Риджентс-парк, где он видит в дыме самолёта послание красоты.'],
+      cast: [['septimus','Септимус Уоррен Смит'],['rezia','Лукреция (Реция) Смит'],['clarissa','Кларисса Дэллоуэй'],['pm','Премьер-министр'],['bond-place','Бонд-стрит'],['regents-place','Риджентс-парк']],
+      prev: ['01-bond-street.html','← 10:00 · Эпизод 1','«Цветы она купит сама»'],
+      next: ['03-vizit-pitera.html','11:00 · Эпизод 3 →','Зелёное платье и возвращение Питера']
+    });
+
+    addEp('03-vizit-pitera.html', {
+      num: 3, part: 'Утро', clock: '11:00', kicker: '11:00 · Утро · Эпизод 3 из 12',
+      title: 'Зелёное платье и возвращение Питера Уолша',
+      lead: 'Холодная записка о завтраке, тишина мансардной спальни и внезапная встреча с человеком, которому Кларисса отказала тридцать лет назад.',
+      place: 'Дом Дэллоуэев в Вестминстере', readTime: '~4 мин чтения',
+      qRu: '«Как монахиня, удаляющаяся в келью, она медленно поднималась по лестнице».',
+      qEn: 'Like a nun withdrawing, or a child exploring a tower, she went upstairs.',
+      paras: [
+        'Переступив порог прохладного холла, напоминающего сумрачный склеп после яркой улицы, Кларисса с облегчением прислушивается к домашнему гулу. Но радость утра мгновенно гасит маленькая записка у телефона: влиятельная леди Брутон пригласила сегодня на завтрак Ричарда — одного, без Клариссы. Обида оборачивается холодом убывающего времени. Как монахиня, она поднимается в уединённую комнату под крышей, где после болезни спит на узкой белой кровати, и признаётся себе в давнем телесном холоде, не позволившем ей до конца отдаться Ричарду.',
+        'И всё же память хранит миг неподдельного жара — с юной Салли Сетон в ' + g('burton','Бертоне') + '. Неистовая, бедная, смелая Салли курила сигары, рвала головки георгинов, чтобы те плавали в мисках с водой, и обещала реформировать мир. Однажды на каменной террасе она сорвала розу и поцеловала Клариссу в губы — подарив ей величайшее мгновение счастья, сияющий алмаз, который тут же разрушило неловкое вторжение Питера Уолша и Хью Уитбреда.',
+        'Стряхнув оцепенение, Кларисса подходит к зеркалу, «собирает» рассеянные черты в сияющее лицо светской хозяйки и достаёт вечернее платье из переливающегося зелёного шёлка. На нём разошлась складка, и она спускается в гостиную с иголкой и ниткой. Стежок за стежком, мерный ритм шитья успокаивает душу, подобно тихому прибою.',
+        '---',
+        'Внезапно в прихожей звонит колокольчик. Дверь распахивается, и на пороге стоит Питер Уолш. Пять лет в Индии почти не изменили его худощавого лица, блестящих озорных глаз и беспокойной привычки щёлкать лезвием перочинного ножа. В первую секунду оба захлёбываются нежным, почти детским восторгом узнавания — но уже спустя минуту под любезностями оживает старая, не утихшая дуэль.',
+        'Увидев Клариссу с зелёным шёлком, Питер с горечью думает: «Всё так же зашивает платья, всё те же приёмы». Он ревниво припоминает её отказ в Бертоне у фонтана. А Кларисса остро ощущает неприкаянность его судьбы: в пятьдесят три года Питер бросал посты, терпел поражения и теперь приехал в Лондон улаживать развод своей новой возлюбленной — Дейзи, замужней женщины вдвое моложе его, с двумя детьми.',
+        'Признавшись в этой любви, Питер теряет браваду, закрывает лицо руками и начинает тихо, неудержимо плакать. Кларисса садится рядом, берёт его за руку, целует — и на мгновение вспыхивает горький мираж: «Если бы я вышла за него, вся эта радость могла бы быть моей!» Питер хрипло спрашивает: «Ты счастлива, Кларисса?» — но дверь открывается, и входит семнадцатилетняя Элизабет. Питер резко прощается и сбегает по лестнице. Кларисса кричит вслед: «Не забудь про мой приём сегодня вечером!» — а сверху ' + g('bigben','Биг-Бен') + ' выбивает половину двенадцатого.'
+      ],
+      keyLabel: 'Ключевая сцена · Игла и перочинный нож',
+      keyScene: ['Пока герои обмениваются шутками о старости и письмах, их руки ведут собственный безмолвный спор. Кларисса мягко сшивает разорванную ткань — её дар в том, чтобы соединять распадающиеся части жизни. Питер открывает и закрывает роговой перочинный нож — жест неуёмного критика, рассекающего иллюзии и собственные привязанности.'],
+      comment: [
+        'Сцена в мансарде наглядно раскрывает ' + g('tunnelling','«метод туннелирования»') + ': за пятнадцать минут одиночества читателю открывается вся эмоциональная архитектура прошлого Клариссы — сдержанный брак с Ричардом, разрыв с Питером и чистый свет чувства к Салли Сетон.',
+        'Встреча с Питером лишена мелодраматических злодеев: оба одновременно правы и несправедливы. Питер презирает светскую оболочку Клариссы, но тянется к её теплу; Кларисса гордится независимостью, но внезапно сомневается в цене своей осторожности.'
+      ],
+      t1: ['Линия Клариссы','Поднимается в мансарду, чинит зелёное платье, переживает бурное свидание с Питером и приглашает его на приём.'],
+      t2: ['Линия Септимуса','В эти полчаса Септимус и Реция всё ещё ждут полуденного визита к сэру Уильяму Брэдшоу на скамейках Риджентс-парка.'],
+      cast: [['clarissa','Кларисса Дэллоуэй'],['peter','Питер Уолш'],['sally','Салли Сетон (в памяти)'],['elizabeth','Элизабет Дэллоуэй'],['bruton','Леди Брутон'],['westminster','Дом на Динс-Ярд'],['burton-place','Бертон']],
+      prev: ['02-avtomobil-i-samolet.html','← 10:30 · Эпизод 2','Выстрел, автомобиль и буквы в небе'],
+      next: ['04-ridzhents-park.html','11:45 · Эпизод 4 →','Риджентс-парк: сон путешественника и Септимус']
+    });
+
+    addEp('04-ridzhents-park.html', {
+      num: 4, part: 'Утро', clock: '11:45', kicker: '11:45 · Утро · Эпизод 4 из 12',
+      title: 'Риджентс-парк: сон путешественника и Септимус',
+      lead: 'Отголосок колокола Сент-Маргарет, короткая грёза Питера Уолша на парковой скамейке и история молодого поэта, утратившего после войны способность чувствовать.',
+      place: 'Уайтхолл — Трафальгарская площадь — Риджентс-парк', readTime: '~5 мин чтения',
+      qRu: '«Затем, чуть опоздав, отозвался Сент-Маргарет — словно хозяйка, спешащая в гостиную навстречу гостям».',
+      qEn: 'Ah, said St. Margaret’s, like a hostess who comes into her drawing-room on the very stroke of the hour.',
+      paras: [
+        'Выбежав из дома Дэллоуэев, Питер Уолш слышит вдогонку мягкий, чуть запаздывающий звон ' + g('stmargaret','церкви Сент-Маргарет') + ', похожий на голос самой Клариссы. Вверх по Уайтхоллу под сухой стук барабана марширует отряд юных солдат с венком для Кенотафа — памятника павшим; Питер невольно подстраивается под их шаг, думая с горьким уважением о дисциплине, которой сам всегда чуждался.',
+        'На Трафальгарской площади его взгляд выхватывает стройную незнакомку в тёмном берете. Щёлкая в кармане перочинным ножом, Питер идёт за ней вверх по Риджент-стрит, придумывая ей судьбу и взаимный интерес, — но у красной двери тихого дома женщина бросает равнодушный взгляд через плечо и исчезает. Улыбаясь собственной суетности, Питер сворачивает в тень аллей Риджентс-парка.',
+        'Устроившись на скамейке рядом с пожилой няней у коляски, он незаметно проваливается в глубокий полуденный сон. Ему снится мифический «одинокий путник», бредущий по лесу навстречу гигантской безмолвной фигуре из неба и облаков, а затем — старушка у калитки в ожидании тех, кто уже не вернётся. Просыпается Питер с резкой фразой на губах: <em>«Смерть души!»</em> — и вспоминает вечер в ' + g('burton','Бертоне') + ', когда Кларисса сурово осудила соседку, показавшись ему холодной и светской.',
+        '---',
+        'У выхода из парка возле станции метро Питер слышит первобытный напев: «и-и у-у — и-и а-а-а». Дряхлая нищая старуха качает из глубины веков бесконечную песню о любви, потерянной миллион лет назад. Питер суёт ей монету; а Реция Смит, проходя мимо с Септимусом, чувствует внезапный укол сочувствия и надежды — быть может, и им поможет великий врач с Харли-стрит?',
+        'В тени тех же вязов раскрывается прошлое Септимуса. До 1914 года он был застенчивым юношей, приехавшим в Лондон ради поэзии. Он читал Шекспира по ночам, влюбился в преподавательницу мисс Изабел Поул и пошёл добровольцем одним из первых. На фронте он сблизился с офицером Эвансом. За несколько дней до перемирия Эванса разорвало снарядом в Италии — и Септимус не заплакал, холодно поздравив себя с тем, как «разумно» перенёс потерю.',
+        'После войны оцепенение не отступило. В Милане, в панике от собственной немоты, он женился на весёлой Лукреции, но мир остался за стеклом. Здесь, в Риджентс-парке, воробьи на решётке поют по-гречески, что смерти нет, а из-за кустов шагает в сером костюме погибший Эванс. Мимо скамейки проходит Питер Уолш и, видя ссорящихся Смитов, небрежно думает: «Ну и молодёжь нынче — вечно выясняют отношения на людях».'
+      ],
+      keyLabel: 'Ключевая сцена · «Молодые поссорились»',
+      keyScene: ['Реция снимает с похудевшего пальца обручальное кольцо, шепча, что их брак распался. Септимус кричит невидимому Эвансу, чтобы тот не подходил. И ровно в эту секунду мимо проходит Питер Уолш, который видит лишь банальную бытовую сценку. Один и тот же миг изнутри является бездной безумия, а снаружи — пустяковой размолвкой.'],
+      comment: [
+        'Песня безымянной старухи у метро помещает сиюминутные трагедии 1923 года в геологическую перспективу времени, где исчезают империи, но остаётся сам хриплый голос человеческой привязанности.',
+        'Септимус винит себя не в трусости, а в неспособности чувствовать — ровно в той «душевной холодности», в которой Питер во сне только что обвинил Клариссу («смерть души»). Так два героя становятся зеркальными отражениями друг друга.'
+      ],
+      t1: ['Линия Питера и Клариссы','Кларисса остаётся дома; Питер засыпает в Риджентс-парке, вспоминает разрыв в Бертоне и едет к адвокатам улаживать развод Дейзи.'],
+      t2: ['Линия Септимуса','Разговаривает с тенью погибшего друга Эванса в том же парке; Реция ведёт его на Харли-стрит к знаменитому психиатру.'],
+      cast: [['peter','Питер Уолш'],['septimus','Септимус Уоррен Смит'],['rezia','Лукреция (Реция) Смит'],['evans','Эванс (в памяти)'],['clarissa','Кларисса (в памяти)'],['regents-place','Риджентс-парк'],['burton-place','Бертон']],
+      prev: ['03-vizit-pitera.html','← 11:00 · Эпизод 3','Зелёное платье и возвращение Питера'],
+      next: ['05-doktor-bredshou.html','12:00 · Эпизод 5 →','Полдень на Харли-стрит: сэр Уильям Брэдшоу']
+    });
+  })(window.__DALLOWAY_PAGES__);
+  </script>
+  <script>
+  (function () {
+    var addEp = window.__DALLOWAY_ADD_EP__, g = window.__DALLOWAY_G__;
+
+    addEp('05-doktor-bredshou.html', {
+      num: 5, part: 'Полдень и день', clock: '12:00', kicker: '12:00 · Полдень · Эпизод 5 из 12',
+      title: 'Полдень на Харли-стрит: сэр Уильям Брэдшоу',
+      lead: 'Ровно в двенадцать, пока Кларисса раскладывает на постели вечернее платье, прославленный врач за сорок пять минут выносит приговор Септимусу.',
+      place: 'Харли-стрит, кабинет сэра Уильяма Брэдшоу', readTime: '~4 мин чтения',
+      qRu: '«Богослужение Чувству Меры сделало сэра Уильяма богатым, привело к процветанию его дом и наделило его властью над чужими душами».',
+      qEn: 'Worshipping proportion, Sir William not only prospered himself but made England prosper, secluded her lunatics, forbade childbirth…',
+      paras: [
+        'Двенадцать часов бьёт ' + g('bigben','Биг-Бен') + ' — и Вулф одним предложением сводит две отдалённые точки Лондона: «Было ровно двенадцать; двенадцать, когда Септимус и Лукреция свернули на Тоттенхэм-Корт-роуд; двенадцать, когда Кларисса Дэллоуэй положила своё зелёное платье на кровать». До кабинета на ' + g('harley','Харли-стрит') + ' Смитов осматривал участковый доктор Холмс — румяный, бодрый обыватель, считающий всё «распущенными нервами» и советующий кашу, крикет и мюзик-холл. Для Септимуса Холмс стал олицетворением грубой «человеческой природы», врывающейся без спроса.',
+        'Совсем иначе выглядит светило британской психиатрии — сэр Уильям Брэдшоу. Седой, безукоризненно вежливый, он ездит на низком сером автомобиле и посвящает каждому пациенту ровно три четверти часа. В приёмной тикают строгие часы; на столе — фотография леди Брэдшоу, чья воля за пятнадцать лет вежливого давления полностью растворилась в воле мужа, как вода в песке.',
+        'За две минуты сэр Уильям ставит диагноз: полный нервный срыв, потеря «чувства меры». Септимус тщетно пытается рассказать о своём «преступлении» — о том, что не смог оплакать Эванса. Но врачу его исповедь не нужна: ни разу не произнеся грубого слова «безумие», Брэдшоу бархатным голосом спрашивает Рецию, не угрожал ли муж покончить с собой.',
+        '---',
+        'Измученная страхом Реция подтверждает это — и ловушка захлопывается. «Здесь вступает в силу закон», — мягко изрекает врач и назначает «тихий дом в графстве», где Септимусу обеспечат постельный покой, молоко и полную разлуку с женой: «Нужно разлучить тех, кого мы любим».',
+        'Здесь голос Вулф впервые звучит с открытым гневом. Позади благообразной богини ' + g('proportion','Чувства Меры') + ' шагает её беспощадная старшая сестра — Обращение (Конверсия), переделывающая людей по собственному образцу в клиниках, колониях и проповедях. К её же алтарю тайно тянется и угрюмая мисс Дорис Килман в Вестминстере.',
+        'Когда Смиты выходят на залитую солнцем Харли-стрит, часы отрезают «без четверти час». Реция впервые ясно видит правду: великий доктор предал их, как предал Холмс. Они остались вдвоём против машины благопристойного принуждения.'
+      ],
+      keyLabel: 'Ключевая сцена · «Они покинули нас»',
+      keyScene: ['Выйдя из прохладного дома Брэдшоу на жёсткий свет полудня, Реция сжимает ладонь Септимуса крепче, чем когда-либо в Англии. Она больше не союзница докторов и не стыдится странностей мужа: «Холмс и Брэдшоу заодно, они не посмеют разлучить нас». Это прозрение подготовит их последнее светлое перемирие перед смертью.'],
+      comment: [
+        'Портреты Холмса и Брэдшоу написаны с личной болью: сама Вирджиния Вулф пережила несколько тяжёлых депрессивных кризисов и ненавидела эдвардианское «лечение покоем» — принудительную изоляцию с запретом на книги, перо и близких.',
+        'Часы на Харли-стрит звучат иначе, чем мягкий Сент-Маргарет: они утверждают власть. Противящийся нормам «победоносной Англии» объявляется неисправным механизмом, который нужно убрать с глаз.'
+      ],
+      t1: ['Линия Клариссы','На бой полудня раскладывает на постели починенное зелёное платье — сэр Уильям Брэдшоу окажется среди её вечерних гостей.'],
+      t2: ['Линия Септимуса','Проходит осмотр на Харли-стрит, получает приговор об изоляции в клинике и возвращается с Рецией в Блумсбери.'],
+      cast: [['septimus','Септимус Уоррен Смит'],['rezia','Лукреция (Реция) Смит'],['bradshaw','Сэр Уильям Брэдшоу'],['holmes','Доктор Холмс'],['harley-place','Харли-стрит']],
+      prev: ['04-ridzhents-park.html','← 11:45 · Эпизод 4','Риджентс-парк: сон путешественника и Септимус'],
+      next: ['06-ledi-bryuton.html','13:30 · Эпизод 6 →','Завтрак у леди Брутон и букет алых роз']
+    });
+
+    addEp('06-ledi-bryuton.html', {
+      num: 6, part: 'Полдень и день', clock: '13:30', kicker: '13:30 · День · Эпизод 6 из 12',
+      title: 'Завтрак у леди Брутон и букет алых роз',
+      lead: 'Хрупкий ритуал аристократического завтрака на Брук-стрит, велеречивое письмо в «Таймс» и немое, бесконечно бережное признание Ричарда Дэллоуэя.',
+      place: 'Брук-стрит — Кондуит-стрит — Дом на Динс-Ярд', readTime: '~4 мин чтения',
+      qRu: '«Он держал перед собой цветы — словно оружие; и она поняла всё, хотя он не произнёс ни слова».',
+      qEn: 'He was holding out flowers—roses, red and white roses. … She understood; she understood without his speaking.',
+      paras: [
+        'Из ледяного кабинета на Харли-стрит повествование переходит в светлую столовую на Брук-стрит, где влиятельная леди Миллисент Брутон принимает Ричарда Дэллоуэя и Хью Уитбреда. Прямолинейная потомица генералов предпочитает общество мужчин — потому-то утром Клариссу и оставили без приглашения. На столе — палтус, белое вино, суфле и красные гвоздики, принесённые учтивым Хью.',
+        'Леди Брутон одержима замыслом — организовать эмиграцию молодых людей из «хороших семей» в Канаду. Сама она не умеет писать складно, и после кофе Хью Уитбред с золотой авторучкой облекает её резкие идеи в пышную, пустоватую риторику для газеты «Таймс». Простой и честный Ричард наблюдает за этим со снисходительной улыбкой.',
+        'За кофе Хью мимоходом упоминает, что из Индии вернулся Питер Уолш и снова влюблён в замужнюю женщину. При имени давнего соперника в спокойном сердце Ричарда поднимается горячая волна нежности. Годами он не говорил жене прямо, как счастлив с ней, — и теперь твёрдо решает: сегодня же придёт домой, возьмёт Клариссу за руку и скажет: «Я люблю тебя».',
+        '---',
+        'Покидая Брук-стрит, мужчины недолго идут вместе, словно за ними из дома засыпающей леди Брутон тянется и рвётся тонкая золотая паутина. Хью задерживается у ювелира выбрать ожерелье для Эвелин, а Ричард, слегка стесняясь, покупает огромную охапку алых и белых роз.',
+        'Неся букет на вытянутой руке, точно факел или щит, он идёт через Грин-парк к Вестминстеру, думая о бездомных, о реформах и о своём парламентском комитете. Ровно в ' + g('bigben','три часа') + ' он открывает дверь гостиной и протягивает ей розы.',
+        'Слова так и застревают в горле — сдержанность оказывается сильнее порыва. Ричард просто держит жену за руку и просит отдохнуть перед вечером. «Но она поняла; она поняла без единого слова». Ставя розы в вазу, Кларисса мысленно отвечает и Питеру, и Ричарду на их снисхождение к её приёмам: она собирает людей не ради тщеславия, а чтобы подарить разобщённому миру ответный дар — <em>«подношение ради самого подношения, чтобы соединять и творить»</em>.'
+      ],
+      keyLabel: 'Ключевая сцена · Розы без слов',
+      keyScene: ['Питер Уолш полон бурных слов, слёз и упрёков, требующих от Клариссы полной сдачи души. Ричард неспособен произнести три простых слова, но приносит красные и белые розы и оставляет жене тишину и право быть собой — «пропасть между самым близким мужчиной и самой близкой женщиной», которую оба берегут с уважением.'],
+      comment: [
+        'Завтрак у леди Брутон — тонкая сатира на политическую элиту: судьбы империи решаются между суфле и коньяком в пустых газетных фразах. Однако к самому Ричарду Вулф добра: он единственный среди влиятельных мужчин, кто не пытается никого «обращать» или ломать.',
+        'Метафора вечера-«подношения» (an offering) — эстетическое кредо самой книги: как Кларисса создаёт мимолётное искусство из света и гостей, так Вулф собирает роман из голосов одного дня.'
+      ],
+      t1: ['Линия Клариссы и Ричарда','Ричард завтракает на Брук-стрит, приносит Клариссе алые и белые розы к трём часам и уходит в Парламент.'],
+      t2: ['Линия Септимуса','Смиты возвращаются в свою скромную комнату в Блумсбери, зная, что к шести часам может прийти доктор Холмс.'],
+      cast: [['richard','Ричард Дэллоуэй'],['clarissa','Кларисса Дэллоуэй'],['bruton','Леди Миллисент Брутон'],['hugh','Хью Уитбред'],['westminster','Дом на Динс-Ярд']],
+      prev: ['05-doktor-bredshou.html','← 12:00 · Эпизод 5','Полдень на Харли-стрит: сэр Уильям Брэдшоу'],
+      next: ['07-elizabet-i-kilman.html','15:30 · Эпизод 7 →','Мисс Килман, универмаг и автобус по Флит-стрит']
+    });
+
+    addEp('07-elizabet-i-kilman.html', {
+      num: 7, part: 'Полдень и день', clock: '15:30', kicker: '15:30 · День · Эпизод 7 из 12',
+      title: 'Мисс Килман, универмаг и автобус по Флит-стрит',
+      lead: 'Молчаливый поединок Клариссы и Дорис Килман, удушливый чай среди прилавков и первый свободный рывок Элизабет навстречу шумному делу большого города.',
+      place: 'Динс-Ярд — «Арми энд Нейви Сторз» — Стрэнд — Флит-стрит', readTime: '~4 мин чтения',
+      qRu: '«Там, в окне напротив, одинокая старуха тихо двигалась по своей комнате — никому не подвластная тайна».',
+      qEn: 'Here was one room; there another. Did religion solve that, or love?',
+      paras: [
+        'На лестничной площадке появляется мисс Дорис Килман — учительница истории, пришедшая увести Элизабет на чай. Бедная, неуклюжая, в потёртом зелёном макинтоше даже в июньскую жару, она потеряла во время войны место в школе за немецкие корни и отказ ненавидеть немцев. Обида на мир въелась в её душу и нашла выход в суровом, воинственном христианстве.',
+        'Две женщины обмениваются ледяной вежливостью. Кларисса видит в ней хищную собственницу, жаждущую завладеть душой дочери; Килман мечтает увидеть богатую Клариссу униженной. Но едва гостья спускается к дверям, острая ненависть Клариссы лопается освобождающим смехом: она ненавидела не жалкую женщину, а саму «идею» посягательства на чужую душу. Выглянув в окно, Кларисса видит в доме напротив незнакомую старую женщину, неспешно уходящую вглубь своей комнаты, — рядом есть другая жизнь, которую не вправе покорять ни любовь, ни религия.',
+        '---',
+        'В шумном универмаге ' + g('armynavy','«Арми энд Нейви Сторз»') + ' мисс Килман жадно ест шоколадные эклеры — единственную дозволенную ей радость. Чувствуя, что Элизабет скоро уйдёт готовиться к приёму, она теряет самообладание, сжимает красные пальцы на скатерти и хрипло умоляет девушку не забывать её.',
+        'Добрая, спокойная Элизабет жалеет учительницу, но задыхается под тяжестью чужого требования вечной преданности. Как только Килман отходит, Элизабет мягко прощается и выбегает на солнечную улицу (а опустошённая Килман бредёт молиться в холодные своды Вестминстерского аббатства).',
+        'На Виктория-стрит Элизабет вспрыгивает на открытую верхнюю палубу омнибуса. Выбрав переднее сиденье, она ощущает себя носовой фигурой парусника, плывущего по Уайтхоллу, Стрэнду и строгой деловой ' + g('fleetstreet','Флит-стрит') + ' — в мир газет, судов и контор, куда никогда не заглядывала её мать.',
+        'Вдохновлённая свободным ритмом труда, она мечтает стать врачом, фермером, юристом или даже членом Парламента. Над ней наплывает белое облако; сойдя у собора Святого Павла, она вслушивается в низкий гул Сити — а затем, вспомнив о материнском приёме, спокойно садится на обратный автобус в Вестминстер.'
+      ],
+      keyLabel: 'Ключевая сцена · На верхней палубе',
+      keyScene: ['Прогулка Элизабет открывает в романе окно в будущее. Там, где материнское поколение выбирало между гостиной Клариссы, немотой леди Брутон и озлобленной бедностью мисс Килман, семнадцатилетняя девушка 1923 года впервые смотрит на Стрэнд и Флит-стрит без страха — как на свой будущий дом.'],
+      comment: [
+        'Незнакомая старуха в окне напротив появляется здесь впервые, чтобы вернуться в финале. Она воплощает главную этическую ценность Вулф — <em>неприкосновенность одиночества</em>.',
+        'Вулф не делает Килман одномерной карикатурой: мы видим несправедливость её увольнения и боль униженности, так что в классовой пропасти нет оправдания самодовольному богатству.'
+      ],
+      t1: ['Линия Клариссы и Элизабет','Кларисса видит старуху напротив и отпускает злобу; Элизабет уходит от Килман и едет по Флит-стрит, мечтая о профессии.'],
+      t2: ['Линия Септимуса','В комнате на Тоттенхэм-Корт-роуд наступает тихий предвечерний час: Реция шьёт шляпки, а Септимус спокойно отдыхает на диване.'],
+      cast: [['elizabeth','Элизабет Дэллоуэй'],['kilman','Дорис Килман'],['clarissa','Кларисса Дэллоуэй'],['oldwoman','Старуха в окне напротив'],['westminster','Вестминстер'],['fleet-place','Флит-стрит и Стрэнд']],
+      prev: ['06-ledi-bryuton.html','← 13:30 · Эпизод 6','Завтрак у леди Брутон и букет алых роз'],
+      next: ['08-gibel-septimusa.html','18:00 · Эпизод 8 →','Шляпка в Блумсбери и прыжок из окна']
+    });
+
+    addEp('08-gibel-septimusa.html', {
+      num: 8, part: 'Полдень и день', clock: '18:00', kicker: '18:00 · Вечерний перелом · Эпизод 8 из 12',
+      title: 'Шляпка в Блумсбери и прыжок из окна',
+      lead: 'Последний прозрачный час ясности, шёлковых лент и смеха вдвоём — оборванный тяжёлыми шагами доктора Холмса на узкой лестнице.',
+      place: 'Меблированные комнаты в Блумсбери', readTime: '~4 мин чтения',
+      qRu: '«Жизнь была хороша. Солнце было тёплым. Не хотелось ему умирать — но только люди…»',
+      qEn: 'Life was good. The sun hot. Only human beings—what did they want?',
+      paras: [
+        'То же самое летнее облако, что проплыло над Элизабет, бросает мягкую тень на гостиную в ' + g('bloomsbury','Блумсбери') + ', где Септимус лежит на диване. Впервые за весь страшный день мир перестаёт жечь его своим значением. Золотые блики скользят по обоям с розами, вещи просто остаются собой — чашки, ножницы, скатерть. В памяти спокойно звучат строки из ' + g('cymbeline','«Цимбелина»') + ': <em>«Не страшись больше зноя дневного»</em>.',
+        'Рядом Лукреция обшивает лентами соломенную шляпку для дочери хозяйки, миссис Питерс. И вдруг происходит чудо: Септимус приподнимается на локте, с улыбкой шутит о размере искусственной розы и подсказывает, куда сдвинуть ленту и бусину. Его ум совершенно чист; он снова тот живой, насмешливый юноша из Милана.',
+        'Оба легко смеются до слёз, любуясь готовой шляпкой — их общим крошечным шедевром. Затем Септимус просит сжечь его лихорадочные тетради и обрывки записей. Реция прижимает листки к груди, обещает спрятать их и твёрдо повторяет: «Никто не посмеет нас разлучить — даже Холмс, даже сэр Уильям».',
+        '---',
+        'На нижнем пролёте скрипит половица — раздаётся громкий, бодрый голос доктора Холмса. Реция бросается на лестницу, заслоняя вход, но Холмс со смешком отстраняет её рукой: «Ну-ну, дорогуша, я просто взгляну на мужа». Его тяжёлые шаги приближаются к двери.',
+        'У Септимуса остаётся несколько секунд. Он ищет выход не из злобы на жизнь — солнце так тепло, жизнь хороша, и не хочется пачкать доброй миссис Филмер ковёр, — а из трезвой решимости не отдать свою только что обретённую душу врачам. Остаётся лишь высокое раскрытое окно.',
+        'Он взбирается на подоконник. В доме напротив с недоумением замирает пожилой сосед. Дверь в гостиную распахивается, на пороге вырастает огромная фигура Холмса. Не дожидаясь, пока его коснутся, Септимус спокойно и вызывающе кричит: <em>«Вот, берите же!»</em> — и бросается вниз на чугунные пики ограды. «Трус!» — выпаливает в окно потрясённый доктор.'
+      ],
+      keyLabel: 'Ключевая сцена · «Вот, берите же!»',
+      keyScene: [
+        'Септимус гибнет не в припадке слепого сумасшествия, а в самый здравый и нежный час своей жизни. Его «I’ll give it you!» — не капитуляция, а брошенный врачам вызов: они хотели подчинить его ум, но подлинное «я» ускользает от них навсегда.',
+        'Вскоре оглушённая Реция, которую Холмс спешит напоить снотворным, слышит сквозь забытьё тихий бой часов и произносит: «Он мёртв».'
+      ],
+      comment: [
+        'Шляпка для миссис Питерс напрямую рифмуется с зелёным платьем Клариссы и её приёмом: обе женщины иголкой и ниткой творят маленькие островки красоты против холодной власти.',
+        'Повтор строки <em>«Не страшись больше зноя дневного»</em> связывает незнакомцев поверх всего Лондона: ночью на приёме Кларисса поймёт этот прыжок именно как попытку сохранить душу неискажённой.'
+      ],
+      t1: ['Линия Клариссы','В Вестминстере идут последние хлопоты перед приёмом, расставляют утренние дельфиниумы и розы Ричарда.'],
+      t2: ['Линия Септимуса','В последний час ясности мастерит с Рецией шляпку и при появлении доктора Холмса выбрасывается из окна около шести вечера.'],
+      cast: [['septimus','Септимус Уоррен Смит'],['rezia','Лукреция (Реция) Смит'],['holmes','Доктор Холмс'],['bloomsbury-place','Блумсбери']],
+      prev: ['07-elizabet-i-kilman.html','← 15:30 · Эпизод 7','Мисс Килман, универмаг и автобус по Флит-стрит'],
+      next: ['09-skorya-i-oteli.html','18:30 · Эпизод 9 →','Сирена «скорой» и сумерки Питера Уолша']
+    });
+  })();
+  </script>
+  <script>
+  (function (P) {
+    var addEp = window.__DALLOWAY_ADD_EP__, g = window.__DALLOWAY_G__;
+
+    addEp('09-skorya-i-oteli.html', {
+      num: 9, part: 'Вечер и приём', clock: '18:30', kicker: '18:30 · Сумерки · Эпизод 9 из 12',
+      title: 'Сирена «скорой» и сумерки Питера Уолша',
+      lead: 'Мимо восхищённого Питера Уолша проносится карета скорой помощи с телом Септимуса; короткая записка Клариссы и летние сумерки ведут его к Вестминстеру.',
+      place: 'Блумсбери — Британский музей — путь к Динс-Ярд', readTime: '~3 мин чтения',
+      qRu: '«Один из триумфов цивилизации, — подумал Питер Уолш, слыша, как по улице чисто и бережно плывёт звонок кареты скорой помощи».',
+      qEn: 'One of the triumphs of civilisation, Peter Walsh thought. … the light high bell of the ambulance sounded.',
+      paras: [
+        'В прозрачном вечернем воздухе ' + g('bloomsbury','Блумсбери') + ' раздаётся высокий, чистый перезвон колокольчика. Прохожие расступаются, кэбы прижимаются к обочине, и мимо Питера Уолша стремительно пролетает белая карета скорой помощи. Его охватывает гордость за Лондон после долгих лет в Индии: какая слаженность, какая деликатность, какой высокий общественный дух!',
+        'Читатель знает, кто лежит внутри этой безукоризненно быстрой машины. Ирония обжигает тем сильнее, что спустя минуту в памяти Питера всплывает картинка из ' + g('burton','Бертона') + ': «трансцендентальная теория» юной Клариссы о том, что наша невидимая душа ветвится, касается незнакомых людей, деревьев и домов и остаётся жить даже после смерти.',
+        '---',
+        'В холле отеля портье подаёт Питеру голубой конверт. Это записка от Клариссы, написанная после его утреннего ухода: <em>«Как божественно было тебя увидеть. Я обязана была сказать тебе это»</em>. Уязвлённое самолюбие ворчит, что не стоило бросать ему эту милостыню, но он бережно прячет письмо в карман.',
+        'За гостиничным ужином Питер смотрит в окно на бирюзовый июньский вечер: горят фонари, гуляют разодетые юноши и девушки, в скверах звенят голоса. В пятьдесят три года он чувствует, что всё ещё жадно любит новизну каждой улицы.',
+        'Надев вечерний костюм и отбросив последние сомнения, он неспешно шагает через Вестминстер к освещённым окнам дома Клариссы, где уже начинается приём.'
+      ],
+      keyLabel: 'Ключевая сцена · «Теория ветвей»',
+      keyScene: ['Именно «триумф цивилизации» в лице Холмса и Брэдшоу только что вытолкнул Септимуса из окна, а теперь столь же бесшумно убирает следы. Но рядом с этой горечью звучит воспоминание о юношеской вере Клариссы в невидимое родство душ, соединяющее людей, которые никогда не встречались.'],
+      comment: ['Композиционно эпизод служит музыкальной паузой между шоком гибели Септимуса и блеском финала. Неспешный шаг Питера даёт читателю перевести дыхание и в третий, последний раз физически сближает две линии романа перед тем, как вечером они встретятся в сознании самой Клариссы.'],
+      t1: ['Линия Питера и Клариссы','Питер получает записку Клариссы в отеле, ужинает и сквозь сумерки идёт на приём; Кларисса заканчивает сборы.'],
+      t2: ['Линия Септимуса','Карета скорой помощи увозит погибшего по улицам Блумсбери — скоро весть о его смерти достигнет Вестминстера.'],
+      cast: [['peter','Питер Уолш'],['clarissa','Кларисса (в записке и памяти)'],['septimus','Септимус (в карете «скорой»)'],['bloomsbury-place','Блумсбери']],
+      prev: ['08-gibel-septimusa.html','← 18:00 · Эпизод 8','Шляпка в Блумсбери и прыжок из окна'],
+      next: ['10-nachalo-priema.html','20:30 · Эпизод 10 →','Огни Вестминстера: начало приёма']
+    });
+
+    addEp('10-nachalo-priema.html', {
+      num: 10, part: 'Вечер и приём', clock: '20:30', kicker: '20:30 · Вечер · Эпизод 10 из 12',
+      title: 'Огни Вестминстера: начало приёма',
+      lead: 'От разгорячённой кухни миссис Уокер до сияющей парадной лестницы: трепет Клариссы перед провалом и миг, когда появление премьер-министра зажигает весь дом.',
+      place: 'Дом Дэллоуэев на Динс-Ярд', readTime: '~4 мин чтения',
+      qRu: '«Зачем она вообще устраивает эти приёмы? Каждый раз — сперва страх полного крушения, словно выходишь под огонь».',
+      qEn: 'Why, after all, did she do these things? Why seek pinnacles and stand drenched in fire?',
+      paras: [
+        'Финал открывается внизу — в жарком подвале кухни, где кухарка миссис Уокер, точно полководец, дирижирует лососем, мороженым и соусами, пока горничная Люси стремительно бежит вверх по лестнице. У раскрытых дверей нанятый дворецкий Уилкинс выкликает громкие титулы и фамилии гостей.',
+        'На верхней ступени лестницы в переливающемся серебристо-зелёном платье стоит Кларисса, похожая на русалку. В первые полчаса её охватывает ужас: приём «не лепится», гости жмутся вдоль стен, шторы с нарисованными птицами вздуваются от ночного ветерка. Под испытующим взглядом вошедшего Питера Уолша Кларисса слышит фальшь в собственных приветствиях.',
+        'У окна в старом чёрном платье застенчиво жмётся бедная родственница Элли Хендерсон, которую добродушно опекает Ричард. В кресле восседает восьмидесятилетняя тётушка Елена Пэрри — живая память о ' + g('burton','Бертоне') + ' и акварельных орхидеях Бирмы; она нежно расспрашивает Питера об Индии.',
+        '---',
+        'В светло-розовом платье появляется Элизабет — строгая, прекрасная, похожая на тополь и гиацинт; Ричард в первую секунду с гордостью даже не узнаёт дочь. Важно прохаживается Хью Уитбред; леди Брутон обсуждает индийские дела.',
+        'И вдруг по комнатам пробегает тот самый шепоток, который утром зажёг Бонд-стрит: прибыл премьер-министр. Вошедший человек поразительно обыкновенен — в золотом мундире он похож «на добротного владельца галантерейной лавки». И всё же на несколько минут вся гостиная замирает перед символом британской власти.',
+        'Кларисса ведёт высокого гостя сквозь толпу. Сомнения сгорают: звон хрусталя и голоса сливаются в тёплый музыкальный гул. Приём удался — но глубоко внутри остаётся прозрачная тишина в ожидании невидимой платы.'
+      ],
+      keyLabel: 'Ключевая сцена · Тот самый человек из автомобиля',
+      keyScene: ['Если утром власть пряталась за жемчужной шторкой закрытого лимузина и казалась мистической, то вечером занавес отдёрнут: премьер-министр оказывается обыкновенным, слегка нелепым господином. Величие рождается в зеркале снобизма и привычки, которые каждый гость приносит с собой.'],
+      comment: [
+        'Колышущиеся у открытого окна шторы соединяют светскую сцену с прохладным ночным Лондоном. Дом Дэллоуэев не глухая крепость.',
+        'Многоголосица финала — прислуга на кухне, бедная Элли Хендерсон, тётушка Пэрри, юная Элизабет, Хью и политики — превращает гостиную в уменьшённый слепок послевоенной Англии.'
+      ],
+      t1: ['Линия Клариссы','Встречает гостей в зелёном платье, преодолевает страх неудачи, приветствует Питера и проводит через зал премьер-министра.'],
+      t2: ['Тень второй линии','Сэр Уильям и леди Брэдшоу задерживаются по срочному делу, о котором гости скоро услышат.'],
+      cast: [['clarissa','Кларисса Дэллоуэй'],['richard','Ричард Дэллоуэй'],['elizabeth','Элизабет Дэллоуэй'],['peter','Питер Уолш'],['pm','Премьер-министр'],['bruton','Леди Брутон'],['hugh','Хью Уитбред'],['westminster','Дом на Динс-Ярд']],
+      prev: ['09-skorya-i-oteli.html','← 18:30 · Эпизод 9','Сирена «скорой» и сумерки Питера Уолша'],
+      next: ['11-starye-druzya.html','22:00 · Эпизод 11 →','Салли Сетон и голоса Бертона']
+    });
+
+    addEp('11-starye-druzya.html', {
+      num: 11, part: 'Вечер и приём', clock: '22:00', kicker: '22:00 · Ночь · Эпизод 11 из 12',
+      title: 'Салли Сетон и голоса Бертона',
+      lead: 'Незваное появление прежней бунтарки, ставшей леди Россетер, и честный, тёплый разговор на диване о том, что время сделало с мечтами юности.',
+      place: 'Малая гостиная дома Дэллоуэев', readTime: '~3 мин чтения',
+      qRu: '«Зачем ждать, пока умрёшь, чтобы сказать правду? Что у нас вообще есть, кроме умения говорить от чистого сердца?»',
+      qEn: 'Are we not all prisoners? She had read a wonderful play about a man who scratched on the wall of his cell…',
+      paras: [
+        'Как только волна вокруг премьер-министра спадает, без приглашения появляется статная седеющая дама со сверкающими тёмными глазами и широким смехом. Это Салли Сетон — дерзкая подруга из ' + g('burton','Бертона') + '. Неистовая бунтарка теперь носит титул леди Россетер: замужем за состоятельным фабрикантом из Манчестера, разбила сад и с гордостью повторяет, что родила «пятерых огромных сыновей».',
+        'Пообещав поговорить позже, Кларисса снова уплывает в море гостей. А Салли и Питер Уолш с радостным облегчением усаживаются вдвоём на старый диван в стороне от официального блеска.',
+        '---',
+        'Их беседа становится сердцем вечера. Два стареющих свидетеля юности смеются над напыщенным Хью Уитбредом и с редкой прямотой говорят о Клариссе: Салли признаёт её лёгкий снобизм и страх перед жизнью, но горячо защищает подругу от язвительности Питера.',
+        '«Все мы узники, Питер, — с внезапной серьёзностью говорит Салли, — мы лишь царапаем знаки на стене своей камеры, надеясь, что сосед услышит». О Ричарде она отзывается с уважением: его доброе, надёжное сердце и тихая любовь к Элизабет достойны восхищения.',
+        'Залы постепенно редеют. Питер всё тревожнее оглядывается на дверь: куда пропала Кларисса? Они ещё не знают, что в гостиную с опозданием вошли супруги Брэдшоу.'
+      ],
+      keyLabel: 'Ключевая сцена · «Все мы узники»',
+      keyScene: ['Три юных героя Бертона — Кларисса, Питер и Салли — снова под одной крышей спустя тридцать лет. На смену юношескому максимализму приходит тихое сострадание: понимание того, как каждая душа пробивается к другой сквозь глухую стену одиночества.'],
+      comment: ['Салли Сетон в реальности не революционерка, а полнокровная мать пятерых мальчиков, сохранившая смелость говорить от сердца. Её метафора «узников, царапающих знаки на стене», готовит финальное безмолвное сообщение, которое Кларисса вот-вот получит от Септимуса.'],
+      t1: ['На диване в гостиной','Питер Уолш и Салли Сетон вспоминают Бертон, спорят о Клариссе и ждут её возвращения.'],
+      t2: ['В это же мгновение рядом','Появляются сэр Уильям и леди Брэдшоу и упоминают смерть молодого фронтовика.'],
+      cast: [['sally','Салли Сетон (леди Россетер)'],['peter','Питер Уолш'],['clarissa','Кларисса Дэллоуэй'],['richard','Ричард Дэллоуэй'],['hugh','Хью Уитбред'],['burton-place','Бертон (в памяти)']],
+      prev: ['10-nachalo-priema.html','← 20:30 · Эпизод 10','Огни Вестминстера: начало приёма'],
+      next: ['12-final-big-ben.html','03:00 · Эпизод 12 →','«Смерть на моём приёме» и финал']
+    });
+
+    addEp('12-final-big-ben.html', {
+      num: 12, part: 'Вечер и приём', clock: '03:00', kicker: '03:00 · Финал · Эпизод 12 из 12',
+      title: '«Смерть на моём приёме»: маленькая комната и «Вот она»',
+      lead: 'Весть о самоубийстве незнакомого юноши сплетает воедино две половины романа; глядя на старуху в окне напротив под бой часов, Кларисса возвращается к жизни и друзьям.',
+      place: 'Маленькая комната и гостиная Дэллоуэев', readTime: '~4 мин чтения',
+      qRu: '«Что за ужас? Что за восторг? Что наполнило его таким нестерпимым волнением? Это Кларисса, сказал он себе. Вот она».',
+      qEn: 'It is Clarissa, he said. For there she was.',
+      paras: [
+        'Около полуночи появляются запоздавшие сэр Уильям и леди Брэдшоу. Извиняясь, супруга врача наклоняется к Клариссе: один из молодых пациентов сэра Уильяма, «кажется, он воевал», только что выбросился из окна. Имя Септимуса так и не звучит вслух. Ричард уводит Брэдшоу в сторону обсудить последствия контузии для парламентского законопроекта.',
+        'На Клариссу обрушивается ледяная стена. Первое движение — возмущение: «Говорить о смерти прямо посреди моего приёма!» Она ускользает в крошечную пустую комнату, раздвигает штору — и в её теле с пугающей физической точностью отзывается чужая смерть.',
+        'Ей видится вспышка, звон ржавых прутьев ограды, глухой удар и темнота. Сама она когда-то «бросила лишь шиллинг в пруд Серпентайн» — выбрала компромисс, наряды и приёмы, — а этот неведомый юноша швырнул в вечность всё. Смерть была вызовом и попыткой сохранить в центре души бесценное сокровище.',
+        '---',
+        'Память подсказывает лицо сэра Уильяма Брэдшоу. Не зная подробностей, Кларисса мгновенно угадывает правду: он — человек, насилующий чужую душу, способный сделать жизнь невыносимой. Страх заглядывал когда-то и в её глаза, и спасло её лишь тихое тепло Ричарда.',
+        'Небо за стеклом оказывается не чёрным, а глубоко-пепельным. В доме напротив в освещённом окне снова появляется седая старуха. Спокойно, не торопясь, она смотрит в сторону Клариссы, готовится ко сну и гасит лампу. И в ту же секунду низко и торжественно над Вестминстером бьёт ' + g('bigben','Биг-Бен') + '.',
+        'Слова из ' + g('cymbeline','«Цимбелина»') + ' опускаются ей на сердце: <em>«Не страшись больше зноя дневного»</em>. Вместо ужаса Клариссу заливает чистая, суровая радость: она рада, что он сбросил оковы, — «он удивительно похож на меня». Но её долг — вернуться в свет. Поправив зелёный шёлк, она отходит от стекла к Салли и Питеру. Питер застывает, глядя на дверной проём, и в его груди вспыхивает чувство, равное ужасу и восторгу. <em>«Это Кларисса, — сказал он себе. — Вот она»</em>.'
+      ],
+      keyLabel: 'Ключевая сцена · «Вот она» (For there she was)',
+      keyScene: ['Роман завершается ослепительным мигом чистого присутствия. Утром Кларисса с грустью думала, что становится невидимой в имени мужа. Пройдя через день и воображённую смерть незнакомого поэта, она обретает подлинную полноту бытия — подтверждённую восторженным взглядом Питера Уолша.'],
+      comment: [
+        'В первоначальных набросках 1922 года сама Кларисса должна была покончить с собой. Создав Септимуса как её тёмного двойника, Вулф дала героине возможность символически пережить смерть в маленькой комнате и вернуться к жизни.',
+        'Погасший свет в окне старухи снимает последний страх: достаточно тихого мужества — в свой час зажечь огни для друзей, а в свой час спокойно погасить лампу.'
+      ],
+      t1: ['Линия Клариссы','Переживает потрясение и просветление в маленькой комнате и возвращается в зал к Ричарду, Элизабет, Салли и Питеру.'],
+      t2: ['Завершение линии Септимуса','Обе линии, весь день шедшие параллельно через Лондон, соединяются в сознании Клариссы — без знакомства и даже без имени.'],
+      cast: [['clarissa','Кларисса Дэллоуэй'],['bradshaw','Сэр Уильям и леди Брэдшоу'],['septimus','Септимус (в мыслях)'],['oldwoman','Старуха в окне напротив'],['peter','Питер Уолш'],['sally','Салли Сетон'],['richard','Ричард Дэллоуэй']],
+      prev: ['11-starye-druzya.html','← 22:00 · Эпизод 11','Салли Сетон и голоса Бертона'],
+      next: ['posleslovie.html','Послесловие →','Судьба романа: от «Часов» до XXI века']
+    });
+
+    var posHtml = `<article class="chapter-article">
+      <nav class="breadcrumb"><a href="index.html">Оглавление</a><span>/</span><span>Послесловие</span></nav>
+      <header class="chapter-header">
+        <p class="chapter-kicker">Послесловие издания · 1925–2026</p>
+        <h1 class="chapter-title">Судьба романа: от «Часов» до XXI века</h1>
+        <p class="chapter-lead">Как два коротких рассказа выросли в одну из ключевых книг мирового модернизма и почему бой Биг-Бена продолжает отзываться спустя столетие.</p>
+        <div class="chapter-meta-bar"><span>Лондон, Хогарт-пресс</span><span>·</span><span>~4 мин чтения</span><button type="button" class="meta-action" id="toggle-bookmark">☆ В закладки</button><button type="button" class="meta-action" id="toggle-read">Отметить прочитанным</button></div>
+      </header>
+      <div class="prose">
+        <p>Кларисса Дэллоуэй появилась в творчестве Вирджинии Вулф ещё в дебютном романе «По морю прочь» (1915). В 1922 году Вулф вернулась к ней в коротком рассказе «Миссис Дэллоуэй на Бонд-стрит» и наброске «Премьер-министр». Из их соприкосновения родился замысел книги о жизни и смерти, здравомыслии и безумии, уложенный в рамки одного-единственного июньского дня. Долгое время рукопись носила рабочее название <em>«Часы» (The Hours)</em>.</p>
+        <h2>Открытие «пещер памяти»</h2>
+        <p>В августе 1923 года Вулф описала в дневнике ${g('tunnelling','«метод туннелирования»')}: она прорывала позади героев глубокие галереи прошлого, выходившие друг к другу на свет в настоящем дне. Появление Септимуса Уоррена Смита — двойника, получившего личный опыт депрессий и отвращения писательницы к «лечению покоем», — спасло саму Клариссу от задуманного в раннем плане самоубийства.</p>
+        <h2>Издание 14 мая 1925 года и отклики</h2>
+        <p>Роман вышел 14 мая 1925 года в издательстве ${g('hogarth','«Хогарт-пресс»')} с цветочной суперобложкой работы Ванессы Белл. В оригинальном издании не было нумерованных глав — лишь двенадцать белых пауз. Э. М. Форстер сразу оценил масштаб открытия, а книга стала первым коммерческим успехом «Хогарт-пресс» и вошла в канон мирового модернизма.</p>
+        <h2>Эхо «Часов» в культуре</h2>
+        <p>В 1998 году роман Майкла Каннингема «Часы» (Пулитцеровская премия) сплёл три дня разных эпох вокруг книги Вулф; в 2002-м вышла экранизация Стивена Долдри, а в 1997-м — классический фильм Марлен Горрис с Ванессой Редгрейв. К русскому читателю роман пришёл в 1984 году и остаётся книгой, по-новому раскрывающейся в каждом возрасте.</p>
+      </div>
+      <section class="commentary-box"><p class="box-label">Краткая летопись текста</p><p><strong>1915</strong> — первое появление Дэллоуэев в «По морю прочь».<br><strong>1922</strong> — рассказ «Миссис Дэллоуэй на Бонд-стрит».<br><strong>14 мая 1925</strong> — публикация в «Хогарт-пресс».<br><strong>1928</strong> — предисловие к Modern Library, где Септимус назван двойником Клариссы.<br><strong>2025</strong> — столетие первого издания.</p></section>
+      <nav class="chapter-pager"><a class="pager-link pager-link--prev" href="12-final-big-ben.html"><span class="pager-dir">← 03:00 · Эпизод 12</span><span class="pager-title">«Смерть на моём приёме» и финал</span></a><a class="pager-toc" href="index.html">Оглавление</a><a class="pager-link pager-link--next" href="karta-dnya.html"><span class="pager-dir">Справочник →</span><span class="pager-title">Хроника одного дня</span></a></nav>
+    </article>`;
+    P['posleslovie.html'] = { title: 'Послесловие. Судьба романа', html: posHtml, plain: posHtml.replace(/<[^>]+>/g,' ') };
+
+    var chars = [
+      ['dalloway','Круг Дэллоуэев и Бертон',[
+        ['clarissa','Кларисса Дэллоуэй','Пятьдесят два года · хозяйка дома в Вестминстере','Тонко любит мимолётную красоту Лондона и воспринимает свои приёмы как «подношение» миру, соединяющее одиноких людей.',[['01-bond-street.html','Эп. 1'],['03-vizit-pitera.html','Эп. 3'],['06-ledi-bryuton.html','Эп. 6'],['10-nachalo-priema.html','Эп. 10'],['12-final-big-ben.html','Эп. 12']]],
+        ['richard','Ричард Дэллоуэй','Муж Клариссы · член Парламента','Честный, немногословный политик. Не решается произнести «я люблю тебя», но дарит алые и белые розы и бережёт свободу жены.',[['01-bond-street.html','Эп. 1'],['06-ledi-bryuton.html','Эп. 6'],['10-nachalo-priema.html','Эп. 10'],['12-final-big-ben.html','Эп. 12']]],
+        ['peter','Питер Уолш','Пятьдесят три года · вернулся из Индии','Беспокойный критик всего чопорного с вечным перочинным ножом. Когда-то получил отказ Клариссы; приехал оформить развод молодой Дейзи.',[['03-vizit-pitera.html','Эп. 3'],['04-ridzhents-park.html','Эп. 4'],['09-skorya-i-oteli.html','Эп. 9'],['11-starye-druzya.html','Эп. 11'],['12-final-big-ben.html','Эп. 12']]],
+        ['sally','Салли Сетон (леди Россетер)','Подруга юности из Бертона · мать пятерых сыновей','Бывшая бунтарка, подарившая Клариссе самый счастливый поцелуй на террасе. Появляется на приёме без приглашения.',[['03-vizit-pitera.html','Эп. 3'],['11-starye-druzya.html','Эп. 11'],['12-final-big-ben.html','Эп. 12']]],
+        ['elizabeth','Элизабет Дэллоуэй','Семнадцать лет · дочь Дэллоуэев','Сдержанная девушка, освобождающаяся от влияния мисс Килман. В поездке по Флит-стрит мечтает о самостоятельной профессии.',[['03-vizit-pitera.html','Эп. 3'],['07-elizabet-i-kilman.html','Эп. 7'],['10-nachalo-priema.html','Эп. 10']]],
+        ['kilman','Дорис Килман','Учительница истории','Потеряла работу во время войны из-за немецких корней. В зелёном макинтоше воплощает классовую обиду и ревностное христианство.',[['01-bond-street.html','Эп. 1'],['07-elizabet-i-kilman.html','Эп. 7']]]
+      ]],
+      ['bloomsbury','Блумсбери и врачи',[
+        ['septimus','Септимус Уоррен Смит','Около тридцати лет · поэт, ветеран войны','Тёмный двойник Клариссы. Пережил гибель друга Эванса, утратил способность чувствовать и шагнёт из окна, защищая душу от клиники.',[['02-avtomobil-i-samolet.html','Эп. 2'],['04-ridzhents-park.html','Эп. 4'],['05-doktor-bredshou.html','Эп. 5'],['08-gibel-septimusa.html','Эп. 8']]],
+        ['rezia','Лукреция (Реция) Смит','Двадцать четыре года · модистка из Милана','Преданная итальянка, оторванная от семьи. После предательства врачей встаёт рядом с мужем и переживает с ним последний мирный час со шляпкой.',[['02-avtomobil-i-samolet.html','Эп. 2'],['04-ridzhents-park.html','Эп. 4'],['05-doktor-bredshou.html','Эп. 5'],['08-gibel-septimusa.html','Эп. 8']]],
+        ['evans','Эванс','Офицер · погибший друг Септимуса','Убит в Италии за дни до перемирия 1918 года. В Риджентс-парке его образ является Септимусу из-за деревьев.',[['04-ridzhents-park.html','Эп. 4']]],
+        ['bradshaw','Сэр Уильям Брэдшоу','Психиатр с Харли-стрит','Холодный жрец «Чувства Меры» и «Обращения». За сорок пять минут приговаривает Септимуса к изоляции и вечером приносит весть о его гибели.',[['05-doktor-bredshou.html','Эп. 5'],['12-final-big-ben.html','Эп. 12']]],
+        ['holmes','Доктор Холмс','Участковый врач Смитов','Самодовольный обыватель, отрицающий реальность душевной болезни. Его вторжение на лестницу в шесть часов толкает Септимуса к окну.',[['05-doktor-bredshou.html','Эп. 5'],['08-gibel-septimusa.html','Эп. 8']]]
+      ]],
+      ['society','Светский Лондон и образы',[
+        ['hugh','Хью Уитбред','Придворный · давний знакомый','Хранитель приличий с золотой авторучкой, пишущий для леди Брутон пышное письмо в «Таймс».',[['01-bond-street.html','Эп. 1'],['06-ledi-bryuton.html','Эп. 6'],['11-starye-druzya.html','Эп. 11']]],
+        ['bruton','Леди Миллисент Брутон','Аристократка с Брук-стрит','Потомица генералов, одержимая эмиграцией в Канаду. Зовёт на завтрак Ричарда без Клариссы.',[['03-vizit-pitera.html','Эп. 3'],['06-ledi-bryuton.html','Эп. 6'],['10-nachalo-priema.html','Эп. 10']]],
+        ['pm','Премьер-министр','Главный гость вечера','Заурядный на вид человек в золотом шитье, чей приход тем не менее сплачивает всю гостиную.',[['02-avtomobil-i-samolet.html','Эп. 2'],['10-nachalo-priema.html','Эп. 10']]],
+        ['oldwoman','Старуха в окне напротив','Незнакомая соседка Клариссы','Дважды появляется в ключевые минуты дня, символизируя неприкосновенное достоинство и тайну отдельной души.',[['07-elizabet-i-kilman.html','Эп. 7'],['12-final-big-ben.html','Эп. 12']]]
+      ]],
+      ['places','Ключевые места',[
+        ['westminster','Вестминстер и Динс-Ярд','Дом Дэллоуэев','Район Парламента и Биг-Бена, откуда Кларисса выходит утром и куда сходятся все нити к ночи.',[['01-bond-street.html','Эп. 1'],['10-nachalo-priema.html','Эп. 10']]],
+        ['burton-place','Бертон','Поместье в памяти','Место лета восемнадцатилетия Клариссы, оживающее сквозь весь роман.',[['01-bond-street.html','Эп. 1'],['03-vizit-pitera.html','Эп. 3'],['11-starye-druzya.html','Эп. 11']]],
+        ['bond-place','Бонд-стрит','Цветочная лавка Малберри','Точка первого сближения Клариссы и Септимуса на расстоянии шага.',[['01-bond-street.html','Эп. 1'],['02-avtomobil-i-samolet.html','Эп. 2']]],
+        ['regents-place','Риджентс-парк','Королевский парк','Место сна Питера, песни нищей старухи и видений Септимуса.',[['02-avtomobil-i-samolet.html','Эп. 2'],['04-ridzhents-park.html','Эп. 4']]],
+        ['harley-place','Харли-стрит','Улица частных врачей','Кабинет сэра Уильяма Брэдшоу и строгих часов, отмеряющих власть.',[['05-doktor-bredshou.html','Эп. 5']]],
+        ['fleet-place','Флит-стрит и Стрэнд','Деловой путь к Сити','Символ будущей свободы и профессий для Элизабет.',[['07-elizabet-i-kilman.html','Эп. 7']]],
+        ['bloomsbury-place','Блумсбери','У Британского музея','Скромная квартира Смитов и отель Питера Уолша.',[['08-gibel-septimusa.html','Эп. 8'],['09-skorya-i-oteli.html','Эп. 9']]]
+      ]]
+    ];
+    var dirHtml = '<div class="chapter-article"><nav class="breadcrumb"><a href="index.html">Оглавление</a><span>/</span><span>Герои и места</span></nav><header class="chapter-header"><p class="chapter-kicker">Справочный аппарат</p><h1 class="chapter-title" style="max-width:none;">Герои и места Лондона</h1><p class="chapter-lead">Ключевые лица и пространства одного июньского дня с прямыми переходами к эпизодам.</p></header>' +
+      '<div class="filter-bar"><div class="filter-pills"><button type="button" class="filter-pill is-active" data-dir-filter="all">Все</button><button type="button" class="filter-pill" data-dir-filter="dalloway">Дэллоуэи и Бертон</button><button type="button" class="filter-pill" data-dir-filter="bloomsbury">Блумсбери и врачи</button><button type="button" class="filter-pill" data-dir-filter="society">Светский Лондон</button><button type="button" class="filter-pill" data-dir-filter="places">Места</button></div><input type="search" id="dir-search" class="filter-input" placeholder="Быстрый фильтр…"></div>' +
+      chars.map(function (sec) {
+        return '<section class="dir-section" data-cat="' + sec[0] + '"><h2>' + sec[1] + '</h2><ul class="dir-grid">' + sec[2].map(function (c) {
+          return '<li class="dir-card" id="' + c[0] + '"><h3>' + c[1] + '</h3><div class="dir-role">' + c[2] + '</div><p>' + c[3] + '</p><div class="dir-refs">' + c[4].map(function (r) { return '<a href="' + r[0] + '">' + r[1] + '</a>'; }).join('') + '</div></li>';
+        }).join('') + '</ul></section>';
+      }).join('') + '</div>';
+    P['personazhi.html'] = { title: 'Герои и места', wide: true, html: dirHtml, plain: dirHtml.replace(/<[^>]+>/g,' ') };
+
+    var tl = [
+      ['clarissa','10:00','Биг-Бен · Бонд-стрит','01-bond-street.html','Эпизод 1. «Цветы она купит сама»','Кларисса','Выходит в июньское утро, вспоминает Бертон и заходит за цветами.','Септимус','Идёт по Бонд-стрит вместе с Рецией, ещё скрытый в толпе.'],
+      ['clarissa septimus','10:30','Первое сближение','02-avtomobil-i-samolet.html','Эпизод 2. Выстрел, автомобиль и буквы в небе','Кларисса','Наблюдает серый лимузин и дымовую рекламу в небе.','Септимус','Замирает от хлопка шины; в парке читает в небе знаки красоты.'],
+      ['clarissa peter','11:00','Биг-Бен · Динс-Ярд','03-vizit-pitera.html','Эпизод 3. Зелёное платье и возвращение Питера','Кларисса','Вспоминает поцелуй Салли Сетон, чинит зелёное платье.','Питер','Возвращается из Индии, плачет и уходит с появлением Элизабет.'],
+      ['peter septimus','11:45','Второе сближение · Риджентс-парк','04-ridzhents-park.html','Эпизод 4. Сон путешественника и Септимус','Питер','Спит в парке, видит сон о «смерти души» и проходит мимо Смитов.','Септимус','Слушает старуху у метро и говорит с тенью Эванса.'],
+      ['septimus clarissa','12:00','Часы Харли-стрит','05-doktor-bredshou.html','Эпизод 5. Полдень на Харли-стрит: Брэдшоу','Кларисса','На двенадцатый удар раскладывает зелёное платье.','Септимус','Получает предписание об изоляции в загородной клинике.'],
+      ['clarissa','13:30','Биг-Бен (три часа)','06-ledi-bryuton.html','Эпизод 6. Завтрак у леди Брутон и розы','Ричард и Кларисса','Ричард приносит алые и белые розы — признание без слов.','Септимус','Возвращается с Рецией в комнаты Блумсбери.'],
+      ['clarissa','15:30','Дневное облако · Флит-стрит','07-elizabet-i-kilman.html','Эпизод 7. Мисс Килман и автобус по Флит-стрит','Кларисса и Элизабет','Кларисса видит старуху напротив; Элизабет едет в Сити.','Септимус','В Блумсбери наступает тихий предвечерний покой.'],
+      ['septimus','18:00','Кульминация · Блумсбери','08-gibel-septimusa.html','Эпизод 8. Шляпка в Блумсбери и прыжок','Кларисса','Дома завершаются приготовления к вечернему приёму.','Септимус и Реция','Вдвоём украшают шляпку; при приходе Холмса Септимус гибнет.'],
+      ['peter septimus','18:30','Третье сближение · Звонок «скорой»','09-skorya-i-oteli.html','Эпизод 9. Сирена «скорой» и сумерки Питера','Питер','Читает ласковую записку Клариссы и идёт на приём.','Септимус','Карета скорой помощи уносит его тело мимо Питера.'],
+      ['clarissa peter','20:30','Огни Динс-Ярд','10-nachalo-priema.html','Эпизод 10. Огни Вестминстера: начало приёма','Кларисса','Встречает гостей и ведёт через зал премьер-министра.','Тень линии','Супруги Брэдшоу задерживаются из-за экстренного звонка.'],
+      ['peter clarissa','22:00','Малая гостиная','11-starye-druzya.html','Эпизод 11. Салли Сетон и голоса Бертона','Питер и Салли','На диване вспоминают Бертон и ждут Клариссу.','В парадной зале','Появляются Брэдшоу и сообщают о смерти пациента.'],
+      ['clarissa septimus peter','03:00','Биг-Бен · Соединение линий','12-final-big-ben.html','Эпизод 12. «Смерть на моём приёме» и «Вот она»','Кларисса и Питер','Видит старуху, гасящую лампу, и возвращается к друзьям.','Эхо Септимуса','Его вызов примиряет Клариссу с миром и временем.']
+    ];
+    var tlHtml = '<div class="chapter-article"><nav class="breadcrumb"><a href="index.html">Оглавление</a><span>/</span><span>Хроника одного дня</span></nav><header class="chapter-header"><div class="clock-emblem" data-clock="12:00"></div><p class="chapter-kicker">Среда, середина июня 1923 года</p><h1 class="chapter-title" style="max-width:none;">Хроника ударов Биг-Бена</h1><p class="chapter-lead">Весь роман длится семнадцать часов. Проследите, как сближаются параллельные линии под боем лондонских часов.</p></header>' +
+      '<div class="filter-bar"><div class="filter-pills"><button type="button" class="filter-pill is-active" data-tl-filter="all">Весь день</button><button type="button" class="filter-pill" data-tl-filter="clarissa">Линия Клариссы</button><button type="button" class="filter-pill" data-tl-filter="septimus">Линия Септимуса</button><button type="button" class="filter-pill" data-tl-filter="peter">Линия Питера</button></div></div><div class="timeline">' +
+      tl.map(function (x) {
+        return '<div class="tl-item" data-strand="' + x[0] + '"><span class="tl-dot"></span><div class="tl-head"><span class="tl-hour">' + x[1] + '</span><span class="tl-chime">' + x[2] + '</span></div><a class="tl-card" href="' + x[3] + '"><h3>' + x[4] + '</h3><div class="tl-cols"><div><span>' + x[5] + '</span>' + x[6] + '</div><div class="tl-col-s"><span>' + x[7] + '</span>' + x[8] + '</div></div></a></div>';
+      }).join('') + '</div></div>';
+    P['karta-dnya.html'] = { title: 'Хроника одного дня', wide: true, html: tlHtml, plain: tlHtml.replace(/<[^>]+>/g,' ') };
+
+    var aboutHtml = `<article class="chapter-article">
+      <nav class="breadcrumb"><a href="index.html">Оглавление</a><span>/</span><span>О романе и издании</span></nav>
+      <header class="chapter-header"><p class="chapter-kicker">Справка и колофон</p><h1 class="chapter-title">О романе «Миссис Дэллоуэй»</h1><p class="chapter-lead">Автор, поэтика потока сознания, главные лейтмотивы, Лондон 1923 года и устройство этого читательского издания.</p></header>
+      <div class="prose">
+        <h2>Автор</h2>
+        <p>Вирджиния Вулф (1882, Лондон — 1941, Суссекс) — английская писательница, эссеистка и критик, одна из центральных фигур европейского модернизма и группы Блумсбери. Она превратила роман из хроники внешних поступков в тончайшую запись человеческого сознания.</p>
+        <h2>Как устроен роман</h2>
+        <p>«Миссис Дэллоуэй» строится по музыкальным законам: через несобственно-прямую речь и ${g('tunnelling','метод туннелирования')} сознание плавно перетекает от героя к герою. Опорный каркас образует контраст внешнего времени (${g('bigben','бой Биг-Бена')}) и тягучего внутреннего времени памяти.</p>
+        <h2>Главные лейтмотивы</h2>
+        <p><strong>«Не страшись больше зноя дневного…»</strong> — строки из ${g('cymbeline','«Цимбелина»')} Шекспира, объединяющие Клариссу и Септимуса.<br><strong>Окна и пороги</strong> — граница между одиночеством и сопричастностью.<br><strong>Иголка, цветы и приём</strong> — хрупкое созидание, противостоящее холодному давлению власти.</p>
+        <h2>Об этом издании</h2>
+        <p>Перед вами многостраничное читательское издание-путеводитель: двенадцать эпизодов, послесловие, хроника дня и словарь героев и мест. Деление на эпизоды — редакционное: в первом издании 1925 года вместо глав стоят двенадцать типографских пауз. Английский оригинал находится в общественном достоянии; страницы содержат редакционный пересказ, свежие переводы отдельных строк и заметки, не воспроизводя охраняемых русских переводов. Все настройки, закладки и отметки о чтении сохраняются в вашем браузере и работают автономно.</p>
+      </div>
+      <section class="commentary-box"><p class="box-label">Управление с клавиатуры</p><p><strong>← / →</strong> — предыдущий и следующий эпизод.<br><strong>/</strong> или <strong>Ctrl + K</strong> — поиск по изданию.<br><strong>B</strong> — добавить или снять закладку.<br><strong>T</strong> — переключить тему (День → Сепия → Вечер).<br><strong>Esc</strong> — закрыть окно или примечание.</p></section>
+      <nav class="chapter-pager"><a class="pager-link pager-link--prev" href="index.html"><span class="pager-dir">← На главную</span><span class="pager-title">Титул и оглавление</span></a><a class="pager-toc" href="index.html">Оглавление</a><a class="pager-link pager-link--next" href="01-bond-street.html"><span class="pager-dir">10:00 · Начало →</span><span class="pager-title">Эпизод 1. «Цветы она купит сама»</span></a></nav>
+    </article>`;
+    P['o-knige.html'] = { title: 'О романе и издании', html: aboutHtml, plain: aboutHtml.replace(/<[^>]+>/g,' ') };
+  })(window.__DALLOWAY_PAGES__);
+  </script>
+  <script src="reader.js" defer></script>
+  <script>
+    (function () {
+      'use strict';
+
+      var HOME_HTML = document.getElementById('main-content').innerHTML;
+      var HOME_TITLE = document.title;
+      var multiFileMode = null; // null = unknown, true = real sibling pages available, false = embedded view
+
+      function isIsolatedProtocol() {
+        var p = window.location.protocol;
+        return p === 'about:' || p === 'blob:' || p === 'data:';
+      }
+
+      if (window.location.protocol === 'file:') {
+        multiFileMode = true;
+      } else if (isIsolatedProtocol()) {
+        multiFileMode = false;
+      }
+
+      // Bootstrap inline reader engine if external reader.js was unavailable in isolated preview
+      function ensureEngine(callback) {
+        if (window.__DALLOWAY_UI__) { callback(); return; }
+        if (isIsolatedProtocol()) {
+          bootFallbackEngine();
+          callback();
+          return;
+        }
+        var tries = 0;
+        var timer = setInterval(function () {
+          tries++;
+          if (window.__DALLOWAY_UI__) {
+            clearInterval(timer);
+            callback();
+          } else if (tries > 5) {
+            clearInterval(timer);
+            bootFallbackEngine();
+            callback();
+          }
+        }, 25);
+      }
+
+      function renderEmbedded(file, hash, query, pushHash) {
+        var main = document.getElementById('main-content');
+        var meta = document.querySelector('meta[name="dalloway-page"]');
+        var ui = window.__DALLOWAY_UI__;
+        if (ui) {
+          ui.closeAllPanels();
+          ui.closeGloss();
+          ui.closeSearch();
+        }
+
+        if (!file || file === 'index.html') {
+          main.className = 'container-wide';
+          main.innerHTML = HOME_HTML;
+          document.title = HOME_TITLE;
+          if (meta) meta.setAttribute('content', 'index.html');
+          if (ui) {
+            ui.syncHeaderContext('index.html');
+            ui.bindPageInteractive(main, 'index.html');
+          }
+          if (pushHash) {
+            try { history.pushState({ file: 'index.html' }, '', hash ? '#' + hash : '#'); } catch (e) {}
+          }
+          if (hash) {
+            var target = document.getElementById(hash);
+            if (target) target.scrollIntoView({ behavior: 'smooth' });
+            else window.scrollTo(0, 0);
+          } else {
+            window.scrollTo(0, 0);
+          }
+          window.dispatchEvent(new Event('scroll'));
+          return true;
+        }
+
+        var page = window.__DALLOWAY_PAGES__ && window.__DALLOWAY_PAGES__[file];
+        if (!page) return false;
+
+        main.className = page.wide ? 'container-wide' : 'container-reading';
+        main.innerHTML = page.html;
+        document.title = page.title + ' — Миссис Дэллоуэй — Вирджиния Вулф';
+        if (meta) meta.setAttribute('content', file);
+        if (ui) {
+          ui.syncHeaderContext(file);
+          ui.recordVisit(file);
+          ui.bindPageInteractive(main, file);
+        }
+        if (pushHash) {
+          var h = '#' + file + (hash ? '::' + hash : '');
+          try { history.pushState({ file: file, hash: hash }, '', h); } catch (e) {}
+        }
+        if (query && ui) {
+          window.scrollTo(0, 0);
+          ui.highlightQueryInPage(query);
+        } else if (hash) {
+          var el = document.getElementById(hash);
+          if (el) {
+            document.querySelectorAll('.dir-card.is-focus').forEach(function (c) { c.classList.remove('is-focus'); });
+            el.classList.add('is-focus');
+            el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          } else {
+            window.scrollTo(0, 0);
+          }
+        } else {
+          window.scrollTo(0, 0);
+        }
+        window.dispatchEvent(new Event('scroll'));
+        return true;
+      }
+
+      function parseHref(raw) {
+        if (!raw || /^(https?:|mailto:|tel:|javascript:)/i.test(raw)) return null;
+        if (raw.charAt(0) === '#') return { samePageHash: raw.slice(1) };
+        var hashSplit = raw.split('#');
+        var qSplit = hashSplit[0].split('?');
+        var file = qSplit[0] || 'index.html';
+        if (!/\.html$/i.test(file)) return null;
+        var query = '';
+        if (qSplit[1]) {
+          try { query = new URLSearchParams(qSplit[1]).get('q') || ''; } catch (e) {}
+        }
+        return { file: file, hash: hashSplit[1] || '', query: query, raw: raw };
+      }
+
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest('a[href]');
+        if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+        var parsed = parseHref(a.getAttribute('href'));
+        if (!parsed) return;
+
+        if (parsed.samePageHash) {
+          var target = document.getElementById(parsed.samePageHash);
+          if (target) {
+            e.preventDefault();
+            target.scrollIntoView({ behavior: 'smooth' });
+          }
+          return;
+        }
+
+        if (multiFileMode === true) return; // Follow authentic .html file directly
+
+        if (multiFileMode === false) {
+          if (parsed.file === 'index.html' || (window.__DALLOWAY_PAGES__ && window.__DALLOWAY_PAGES__[parsed.file])) {
+            e.preventDefault();
+            renderEmbedded(parsed.file, parsed.hash, parsed.query, true);
+          }
+          return;
+        }
+
+        // First click over http/https: probe whether sibling .html exists directly on host
+        if (parsed.file === 'index.html') return;
+        e.preventDefault();
+        fetch(parsed.file, { credentials: 'same-origin' })
+          .then(function (res) {
+            if (!res.ok) throw new Error('missing');
+            return res.text();
+          })
+          .then(function (txt) {
+            if (txt.indexOf('name="dalloway-page" content="' + parsed.file + '"') !== -1) {
+              multiFileMode = true;
+              window.location.href = parsed.raw;
+            } else {
+              multiFileMode = false;
+              renderEmbedded(parsed.file, parsed.hash, parsed.query, true);
+            }
+          })
+          .catch(function () {
+            multiFileMode = false;
+            renderEmbedded(parsed.file, parsed.hash, parsed.query, true);
+          });
+      });
+
+      window.addEventListener('popstate', function () {
+        if (multiFileMode === true) return;
+        var h = (window.location.hash || '').slice(1);
+        if (!h || h === 'toc') {
+          renderEmbedded('index.html', h, '', false);
+          return;
+        }
+        var parts = h.split('::');
+        if (/\.html$/i.test(parts[0])) {
+          renderEmbedded(parts[0], parts[1] || '', '', false);
+        }
+      });
+
+      function bootFallbackEngine() {
+        var STORAGE_PREFS = 'dalloway_prefs_v1';
+        var STORAGE_STATE = 'dalloway_state_v1';
+        var SIZES = [16, 17.5, 19, 21, 23];
+        var DEFAULT_PREFS = { theme: 'paper', sizeIndex: 2, lh: '1.76', measure: '42rem', font: 'serif', align: 'left' };
+        var PAGES = [
+          { file: '01-bond-street.html', short: 'Эпизод 1', hour: '10:00', title: '«Цветы она купит сама»: Бонд-стрит', kind: 'ep', keywords: 'Кларисса Дэллоуэй, Бонд-стрит, Динс-Ярд, Бертон, Питер Уолш, Хью Уитбред, мисс Пим, цветы, Биг-Бен' },
+          { file: '02-avtomobil-i-samolet.html', short: 'Эпизод 2', hour: '10:30', title: 'Выстрел, автомобиль и буквы в небе', kind: 'ep', keywords: 'выстрел, лимузин, Септимус, Лукреция, Реция, самолёт, буквы в небе, Букингемский дворец' },
+          { file: '03-vizit-pitera.html', short: 'Эпизод 3', hour: '11:00', title: 'Зелёное платье и возвращение Питера Уолша', kind: 'ep', keywords: 'зелёное платье, мансарда, Салли Сетон, поцелуй, Питер Уолш, перочинный нож, Дейзи, Элизабет' },
+          { file: '04-ridzhents-park.html', short: 'Эпизод 4', hour: '11:45', title: 'Риджентс-парк: сон путешественника и Септимус', kind: 'ep', keywords: 'Риджентс-парк, Уайтхолл, солдаты, одинокий путник, старуха, песня, Эванс, война, контузия' },
+          { file: '05-doktor-bredshou.html', short: 'Эпизод 5', hour: '12:00', title: 'Полдень на Харли-стрит: сэр Уильям Брэдшоу', kind: 'ep', keywords: 'Харли-стрит, Холмс, Брэдшоу, чувство меры, обращение, клиника, приговор' },
+          { file: '06-ledi-bryuton.html', short: 'Эпизод 6', hour: '13:30', title: 'Завтрак у леди Брутон и букет алых роз', kind: 'ep', keywords: 'Брук-стрит, леди Брутон, Хью Уитбред, Ричард, письмо в Таймс, Канада, алые розы, любовь' },
+          { file: '07-elizabet-i-kilman.html', short: 'Эпизод 7', hour: '15:30', title: 'Мисс Килман, универмаг и автобус по Флит-стрит', kind: 'ep', keywords: 'Дорис Килман, зелёный макинтош, универмаг, Элизабет, омнибус, Стрэнд, Флит-стрит, старуха' },
+          { file: '08-gibel-septimusa.html', short: 'Эпизод 8', hour: '18:00', title: 'Шляпка в Блумсбери и прыжок из окна', kind: 'ep', keywords: 'Блумсбери, шляпка, перемирие, доктор Холмс, окно, решётка, гибель, Септимус, Реция' },
+          { file: '09-skorya-i-oteli.html', short: 'Эпизод 9', hour: '18:30', title: 'Сирена «скорой» и сумерки Питера Уолша', kind: 'ep', keywords: 'скорая помощь, цивилизация, ирония, отель, записка Клариссы, сумерки' },
+          { file: '10-nachalo-priema.html', short: 'Эпизод 10', hour: '20:30', title: 'Огни Вестминстера: начало приёма', kind: 'ep', keywords: 'приём, Люси, миссис Уокер, Элли Хендерсон, Елена Пэрри, премьер-министр, гости' },
+          { file: '11-starye-druzya.html', short: 'Эпизод 11', hour: '22:00', title: 'Салли Сетон и голоса Бертона', kind: 'ep', keywords: 'Салли Сетон, леди Россетер, пять сыновей, диван, Бертон, Питер Уолш' },
+          { file: '12-final-big-ben.html', short: 'Эпизод 12', hour: '03:00', title: '«Смерть на моём приёме» и финал', kind: 'ep', keywords: 'Брэдшоу, маленькая комната, старуха, Биг-Бен, Цимбелин, Вот она, финал' },
+          { file: 'posleslovie.html', short: 'Послесловие', hour: '1925', title: 'Судьба романа: от «Часов» до XXI века', kind: 'essay', keywords: 'Хогарт-пресс, Ванесса Белл, Часы, Каннингем, метод туннелирования' },
+          { file: 'personazhi.html', short: 'Справочник', hour: '—', title: 'Герои и места', kind: 'ref', keywords: 'словарь, герои, персонажи, Лондон, Бертон, Вестминстер, Блумсбери' },
+          { file: 'karta-dnya.html', short: 'Справочник', hour: '10–03', title: 'Хроника одного дня', kind: 'ref', keywords: 'хроника, расписание, Биг-Бен, линии, параллели' },
+          { file: 'o-knige.html', short: 'О книге', hour: '—', title: 'О романе и издании', kind: 'ref', keywords: 'Вирджиния Вулф, биография, поток сознания, лейтмотивы' }
+        ];
+        var GLOSSARY = {
+          burton: { title: 'Бертон (Bourton)', body: 'Вымышленное загородное поместье семьи Пэрри, где юная Кларисса провела лето своего восемнадцатилетия. Пространство утраченной свободы, споров с Питером и поцелуя с Салли Сетон.' },
+          bigben: { title: 'Биг-Бен и свинцовые круги', body: 'Колокол Вестминстерского дворца. В романе его бой обозначает неумолимое внешнее время, чьи «свинцовые круги растворяются в воздухе», связывая незнакомых жителей Лондона.' },
+          cymbeline: { title: 'Строки из «Цимбелина»', body: 'Погребальная песня из пьесы Шекспира «Цимбелин» (акт IV, сцена 2): «Не страшись больше зноя дневного, ни неистовой ярости зимней…». Главный лейтмотив приятия жизни и смерти.' },
+          deansyard: { title: 'Вестминстер и Динс-Ярд', body: 'Аристократический квартал рядом с Вестминстерским аббатством и Парламентом, где расположен дом Дэллоуэев.' },
+          shellshock: { title: '«Снарядный шок» (контузия)', body: 'Послевоенное название посттравматического стрессового расстройства у фронтовиков. Медицина 1920-х часто лечила его принудительным покоем и изоляцией.' },
+          harley: { title: 'Харли-стрит (Harley Street)', body: 'Лондонская улица в Мэрилебоне, традиционный центр самых дорогих частных врачебных кабинетов Британии.' },
+          proportion: { title: 'Чувство меры и Обращение', body: 'Сатирическая пара «богинь» сэра Уильяма Брэдшоу: за проповедью умеренности скрывается насилие медицины, империи и морализаторства над чужой душой.' },
+          stmargaret: { title: 'Колокол Сент-Маргарет', body: 'Приходская церковь Парламента, чей мягкий колокол бьёт на две минуты позже Биг-Бена; Вулф уподобляет его голосу Клариссы.' },
+          armynavy: { title: '«Арми энд Нейви Сторз»', body: 'Крупный универмаг на Виктория-стрит в Вестминстере, душный лабиринт вещей, контрастирующий с простором Флит-стрит.' },
+          fleetstreet: { title: 'Флит-стрит и Стрэнд', body: 'Деловые и газетные улицы к Сити — почти исключительно мужское пространство профессий в 1923 году.' },
+          bloomsbury: { title: 'Блумсбери', body: 'Университетский и литературный район у Британского музея, где снимают комнаты Смиты и где жил кружок самой Вулф.' },
+          tunnelling: { title: '«Метод туннелирования»', body: 'Термин из дневника Вулф (1923): писательница «прорывает позади героев глубокие пещеры» памяти, соединяющиеся в одном настоящем дне.' },
+          hogarth: { title: '«Хогарт-пресс»', body: 'Независимое издательство Вирджинии и Леонарда Вулфов (основано в 1917 году), выпустившее первое издание «Миссис Дэллоуэй».' }
+        };
+        function curFile() { var m = document.querySelector('meta[name="dalloway-page"]'); return (m && m.content) || 'index.html'; }
+        function findMeta(f) { for (var i = 0; i < PAGES.length; i++) if (PAGES[i].file === f) return PAGES[i]; return null; }
+        function getPrefs() { try { return Object.assign({}, DEFAULT_PREFS, JSON.parse(localStorage.getItem(STORAGE_PREFS) || '{}')); } catch (e) { return Object.assign({}, DEFAULT_PREFS); } }
+        function setPrefs(p) { try { localStorage.setItem(STORAGE_PREFS, JSON.stringify(p)); } catch (e) {} }
+        function getState() { try { var s = JSON.parse(localStorage.getItem(STORAGE_STATE) || '{}'); return { read: s.read || [], bookmarks: s.bookmarks || [], positions: s.positions || {}, lastPage: s.lastPage || null }; } catch (e) { return { read: [], bookmarks: [], positions: {}, lastPage: null }; } }
+        function setState(s) { try { localStorage.setItem(STORAGE_STATE, JSON.stringify(s)); } catch (e) {} }
+        function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' })[c]; }); }
+        function ratio() { var d = document.documentElement; return Math.min(1, Math.max(0, window.scrollY / Math.max(1, d.scrollHeight - window.innerHeight))); }
+        var tt;
+        function toast(msg) { var el = document.getElementById('reader-toast'); if (!el) return; el.textContent = msg; el.classList.add('is-visible'); clearTimeout(tt); tt = setTimeout(function () { el.classList.remove('is-visible'); }, 2200); }
+        function drawClock(el) {
+          var pts = (el.getAttribute('data-clock') || '10:00').split(':');
+          var h = parseInt(pts[0], 10) || 12, m = parseInt(pts[1], 10) || 0;
+          var ha = ((h % 12) + m / 60) * 30 - 90, ma = m * 6 - 90, ticks = '';
+          for (var i = 0; i < 12; i++) {
+            var a = (i * 30 - 90) * Math.PI / 180, r1 = i % 3 === 0 ? 20 : 21.8;
+            ticks += '<line x1="' + (28 + r1 * Math.cos(a)).toFixed(1) + '" y1="' + (28 + r1 * Math.sin(a)).toFixed(1) + '" x2="' + (28 + 24 * Math.cos(a)).toFixed(1) + '" y2="' + (28 + 24 * Math.sin(a)).toFixed(1) + '" stroke="currentColor" stroke-width="' + (i % 3 === 0 ? '1.5' : '0.9') + '" opacity="' + (i % 3 === 0 ? '0.8' : '0.42') + '"/>';
+          }
+          el.innerHTML = '<svg viewBox="0 0 56 56" role="img" aria-label="Часы: ' + (el.getAttribute('data-clock') || '') + '"><circle cx="28" cy="28" r="25.5" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.55"/>' + ticks + '<line x1="28" y1="28" x2="' + (28 + 11.5 * Math.cos(ha * Math.PI / 180)).toFixed(1) + '" y2="' + (28 + 11.5 * Math.sin(ha * Math.PI / 180)).toFixed(1) + '" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="28" y1="28" x2="' + (28 + 17.5 * Math.cos(ma * Math.PI / 180)).toFixed(1) + '" y2="' + (28 + 17.5 * Math.sin(ma * Math.PI / 180)).toFixed(1) + '" stroke="var(--warm)" stroke-width="1.4" stroke-linecap="round"/><circle cx="28" cy="28" r="2.1" fill="var(--warm)"/></svg>';
+        }
+        var wrap = document.createElement('div');
+        wrap.innerHTML =
+          '<div class="reading-progress"><div class="reading-progress-bar" id="progress-bar"></div></div>' +
+          '<header class="site-header" id="site-header"><div class="header-inner">' +
+            '<div class="brand-group"><a class="brand-link" href="index.html">Миссис Дэллоуэй</a><span class="brand-context" id="brand-context">Лондон, июнь 1923</span></div>' +
+            '<nav class="header-nav" aria-label="Разделы"><a href="index.html" aria-current="page">Оглавление</a><a href="karta-dnya.html">Хроника</a><a href="personazhi.html">Герои</a><a href="o-knige.html">О романе</a></nav>' +
+            '<div class="header-tools">' +
+              '<button type="button" class="icon-btn" id="btn-search" aria-label="Поиск" title="Поиск (/)"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg></button>' +
+              '<button type="button" class="icon-btn" id="btn-bookmarks" aria-label="Закладки" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"/></svg><span class="badge-dot" id="bm-dot"></span></button>' +
+              '<button type="button" class="icon-btn btn-aa" id="btn-settings" aria-label="Настройки чтения" aria-expanded="false">Aa</button>' +
+              '<button type="button" class="icon-btn menu-toggle" id="btn-menu" aria-label="Меню" aria-expanded="false"><svg viewBox="0 0 24 24"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg></button>' +
+            '</div></div></header>' +
+          '<nav class="mobile-nav" id="mobile-nav"><a href="index.html">Оглавление</a><a href="01-bond-street.html">Начать чтение — Эпизод 1</a><a href="karta-dnya.html">Хроника одного дня</a><a href="personazhi.html">Герои и места</a><a href="posleslovie.html">Послесловие</a><a href="o-knige.html">О романе и издании</a></nav>' +
+          '<aside class="popover-panel" id="settings-panel"><div class="popover-head"><span class="popover-title">Вид страницы</span><button type="button" class="popover-close" data-cp>✕</button></div>' +
+            '<div class="setting-row"><div class="setting-label"><span>Тема</span></div><div class="theme-swatch-row"><button type="button" class="theme-chip" data-set-theme="paper">День</button><button type="button" class="theme-chip" data-set-theme="sepia">Сепия</button><button type="button" class="theme-chip" data-set-theme="night">Вечер</button></div></div>' +
+            '<div class="setting-row"><div class="setting-label"><span>Размер текста</span></div><div class="size-stepper"><button type="button" class="seg-btn" id="font-dec">А−</button><span class="size-readout" id="size-readout">19 пт</span><button type="button" class="seg-btn" id="font-inc">А+</button></div></div>' +
+            '<div class="setting-row"><div class="setting-label"><span>Межстрочный интервал</span></div><div class="seg-group"><button type="button" class="seg-btn" data-set-lh="1.58">Плотный</button><button type="button" class="seg-btn" data-set-lh="1.76">Обычный</button><button type="button" class="seg-btn" data-set-lh="1.94">Свободный</button></div></div>' +
+            '<div class="setting-row"><div class="setting-label"><span>Ширина колонки</span></div><div class="seg-group"><button type="button" class="seg-btn" data-set-measure="36rem">Узкая</button><button type="button" class="seg-btn" data-set-measure="42rem">Книжная</button><button type="button" class="seg-btn" data-set-measure="50rem">Широкая</button></div></div>' +
+            '<div class="setting-row"><div class="setting-label"><span>Гарнитура</span></div><div class="seg-group"><button type="button" class="seg-btn" data-set-font="serif">Антиква</button><button type="button" class="seg-btn" data-set-font="sans">Без засечек</button></div></div>' +
+            '<div class="setting-row"><div class="setting-label"><span>Выравнивание</span></div><div class="seg-group"><button type="button" class="seg-btn" data-set-align="left">По левому</button><button type="button" class="seg-btn" data-set-align="justify">По ширине</button></div></div>' +
+            '<div class="setting-footer"><span>Сохраняется локально</span><button type="button" class="link-subtle" id="prefs-reset">Сбросить</button></div></aside>' +
+          '<aside class="popover-panel" id="bookmarks-panel"><div class="popover-head"><span class="popover-title">Закладки</span><button type="button" class="popover-close" data-cp>✕</button></div><div id="bookmarks-current-wrap" style="margin-bottom:10px;"></div><ul class="bookmarks-list" id="bookmarks-list"></ul><p class="empty-note" id="bookmarks-empty">Закладок пока нет. Отметьте любой эпизод во время чтения или нажмите клавишу B.</p></aside>' +
+          '<div class="modal-backdrop" id="search-modal" role="dialog" aria-modal="true"><div class="search-dialog"><div class="search-input-wrap"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg><input id="search-field" class="search-input" type="search" placeholder="Найти эпизод, героя, улицу или мотив…"><span class="kbd-hint">Esc</span></div><div class="search-results" id="search-results"></div></div></div>' +
+          '<div class="gloss-popover" id="gloss-popover" role="tooltip"><div class="gloss-popover-head"><span class="gloss-popover-title" id="gloss-title"></span><button type="button" class="popover-close" id="gloss-close">✕</button></div><p class="gloss-popover-body" id="gloss-body"></p></div>' +
+          '<button type="button" class="to-top" id="btn-top" aria-label="Наверх"><svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg></button>' +
+          '<div class="toast" id="reader-toast" role="status" aria-live="polite"></div>';
+        while (wrap.lastChild) document.body.insertBefore(wrap.lastChild, document.body.firstChild);
+
+        var prefs = getPrefs();
+        function applyP() {
+          var r = document.documentElement, sz = SIZES[prefs.sizeIndex] || 19;
+          r.setAttribute('data-theme', prefs.theme); r.setAttribute('data-font', prefs.font); r.setAttribute('data-align', prefs.align);
+          r.style.setProperty('--reader-size', sz + 'px'); r.style.setProperty('--reader-lh', prefs.lh); r.style.setProperty('--reader-measure', prefs.measure);
+          document.getElementById('size-readout').textContent = Math.round(sz) + ' пт';
+          document.getElementById('font-dec').disabled = prefs.sizeIndex <= 0;
+          document.getElementById('font-inc').disabled = prefs.sizeIndex >= SIZES.length - 1;
+          ['theme','lh','measure','font','align'].forEach(function (k) {
+            document.querySelectorAll('[data-set-' + k + ']').forEach(function (b) { b.classList.toggle('is-active', b.getAttribute('data-set-' + k) === prefs[k]); });
+          });
+        }
+        function closePanels() {
+          ['settings-panel','bookmarks-panel','mobile-nav'].forEach(function (id) { document.getElementById(id).classList.remove('is-open'); });
+          ['btn-settings','btn-bookmarks','btn-menu'].forEach(function (id) { document.getElementById(id).setAttribute('aria-expanded', 'false'); });
+        }
+        function closeGloss() {
+          document.getElementById('gloss-popover').classList.remove('is-open');
+          document.querySelectorAll('.gloss.is-active').forEach(function (g) { g.classList.remove('is-active'); });
+        }
+        function closeSearch() { document.getElementById('search-modal').classList.remove('is-open'); }
+        function syncUI(f) {
+          var st = getState(), file = f || curFile(), m = findMeta(file);
+          var isBm = st.bookmarks.some(function (b) { return b.file === file; });
+          var isRd = st.read.indexOf(file) !== -1;
+          document.getElementById('bm-dot').classList.toggle('is-visible', st.bookmarks.length > 0);
+          document.getElementById('btn-bookmarks').classList.toggle('is-bookmarked', isBm);
+          var bt = document.getElementById('toggle-bookmark');
+          if (bt) { bt.classList.toggle('is-bm-active', isBm); bt.textContent = isBm ? '★ В закладках' : '☆ В закладки'; }
+          var rt = document.getElementById('toggle-read');
+          if (rt) { rt.classList.toggle('is-active', isRd); rt.textContent = isRd ? '✓ Прочитано' : 'Отметить прочитанным'; }
+          var cw = document.getElementById('bookmarks-current-wrap');
+          cw.innerHTML = m ? '<button type="button" class="meta-action ' + (isBm ? 'is-bm-active' : '') + '" id="ptb" style="width:100%;justify-content:center;padding:8px 10px;">' + (isBm ? 'Убрать страницу из закладок' : 'Добавить в закладки: ' + m.short) + '</button>' : '';
+          var ptb = document.getElementById('ptb');
+          if (ptb) ptb.onclick = function () { toggleBm(curFile()); };
+          var ul = document.getElementById('bookmarks-list'), em = document.getElementById('bookmarks-empty');
+          ul.innerHTML = ''; em.style.display = st.bookmarks.length ? 'none' : 'block';
+          st.bookmarks.forEach(function (bm) {
+            var info = findMeta(bm.file) || { short: '', hour: '', title: bm.file };
+            var li = document.createElement('li');
+            li.innerHTML = '<a href="' + bm.file + '"><span class="bm-title">' + info.title + '</span><span class="bm-meta">' + info.short + '</span></a><button type="button" class="bm-remove" data-rm="' + bm.file + '">✕</button>';
+            ul.appendChild(li);
+          });
+          ul.querySelectorAll('[data-rm]').forEach(function (b) {
+            b.onclick = function () { var s = getState(); s.bookmarks = s.bookmarks.filter(function (x) { return x.file !== b.getAttribute('data-rm'); }); setState(s); syncUI(); toast('Закладка удалена'); };
+          });
+          var eps = PAGES.filter(function (p) { return p.kind === 'ep' || p.kind === 'essay'; });
+          var rc = eps.filter(function (p) { return st.read.indexOf(p.file) !== -1; }).length;
+          var mt = document.getElementById('meter-text'), mf = document.getElementById('meter-fill');
+          if (mt) mt.textContent = 'Прочитано ' + rc + ' из ' + eps.length;
+          if (mf) mf.style.width = Math.round((rc / eps.length) * 100) + '%';
+          document.querySelectorAll('.toc-link[data-page]').forEach(function (lnk) {
+            var pf = lnk.getAttribute('data-page');
+            lnk.classList.toggle('is-read', st.read.indexOf(pf) !== -1);
+            var sl = lnk.querySelector('.toc-status');
+            if (sl) sl.innerHTML = (st.bookmarks.some(function (b) { return b.file === pf; }) ? '<span class="status-pill is-bm">закладка</span>' : '') + (st.read.indexOf(pf) !== -1 ? '<span class="status-pill">прочитано</span>' : '');
+          });
+          var res = document.getElementById('resume-banner'), lp = st.lastPage && findMeta(st.lastPage.file);
+          if (res) {
+            if (lp && (lp.kind === 'ep' || lp.kind === 'essay')) {
+              document.getElementById('resume-title').textContent = lp.short + '. ' + lp.title;
+              document.getElementById('resume-meta').textContent = lp.hour !== '—' ? lp.hour : '';
+              document.getElementById('resume-link').setAttribute('href', lp.file);
+              res.classList.add('is-visible');
+            } else res.classList.remove('is-visible');
+          }
+        }
+        function toggleBm(file) {
+          var m = findMeta(file); if (!m) return;
+          var s = getState(), i = s.bookmarks.findIndex(function (b) { return b.file === file; });
+          if (i !== -1) { s.bookmarks.splice(i, 1); toast('Закладка снята'); }
+          else { s.bookmarks.unshift({ file: file, title: m.title, ratio: ratio() }); toast('Добавлено в закладки'); }
+          setState(s); syncUI(file);
+        }
+        function toggleRd(file) {
+          var s = getState(), i = s.read.indexOf(file);
+          if (i !== -1) { s.read.splice(i, 1); toast('Отметка снята'); }
+          else { s.read.push(file); toast('Отмечено прочитанным'); }
+          setState(s); syncUI(file);
+        }
+        function runSearch(q) {
+          var box = document.getElementById('search-results'), ql = (q || '').trim().toLowerCase(), list = [];
+          if (!ql) { list = PAGES.slice(0, 8).map(function (p) { return { p: p, sn: p.keywords }; }); }
+          else {
+            PAGES.forEach(function (p) {
+              var pg = window.__DALLOWAY_PAGES__[p.file];
+              var plain = pg ? pg.html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ') : '';
+              var pos = plain.toLowerCase().indexOf(ql);
+              if ((p.title + ' ' + p.keywords + ' ' + p.hour).toLowerCase().indexOf(ql) !== -1 || pos !== -1) {
+                var sn = pos !== -1 ? (pos > 45 ? '…' : '') + plain.slice(Math.max(0, pos - 45), pos + ql.length + 85).trim() + '…' : p.keywords;
+                list.push({ p: p, sn: sn });
+              }
+            });
+          }
+          if (!list.length) { box.innerHTML = '<div class="search-empty">Ничего не найдено по запросу «' + esc(q) + '».</div>'; return; }
+          var re = ql ? new RegExp('(' + ql.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi') : null;
+          box.innerHTML = list.map(function (it) {
+            var t = re ? esc(it.p.title).replace(re, '<mark>$1</mark>') : esc(it.p.title);
+            var sn = re ? esc(it.sn).replace(re, '<mark>$1</mark>') : esc(it.sn);
+            return '<a class="search-item" href="' + it.p.file + (ql ? '?q=' + encodeURIComponent(q.trim()) : '') + '"><div class="search-item-head"><span class="search-item-title">' + t + '</span><span class="search-item-tag">' + (it.p.kind === 'ep' ? it.p.hour + ' · ' : '') + it.p.short + '</span></div><p class="search-item-snippet">' + sn + '</p></a>';
+          }).join('');
+        }
+        function bindInt(scope, f) {
+          var root = scope || document;
+          root.querySelectorAll('[data-clock]').forEach(drawClock);
+          root.querySelectorAll('.gloss[data-term]').forEach(function (btn) {
+            btn.onclick = function (e) {
+              e.stopPropagation();
+              var entry = GLOSSARY[btn.getAttribute('data-term')], pop = document.getElementById('gloss-popover');
+              if (!entry) return;
+              if (btn.classList.contains('is-active')) { closeGloss(); return; }
+              closeGloss(); btn.classList.add('is-active');
+              document.getElementById('gloss-title').textContent = entry.title;
+              document.getElementById('gloss-body').textContent = entry.body;
+              pop.classList.add('is-open');
+              var rc = btn.getBoundingClientRect(), pr = pop.getBoundingClientRect();
+              pop.style.left = Math.min(window.innerWidth - pr.width - 12, Math.max(12, rc.left + rc.width / 2 - pr.width / 2)) + 'px';
+              pop.style.top = (rc.bottom + 10 + pr.height > window.innerHeight ? Math.max(66, rc.top - pr.height - 10) : rc.bottom + 10) + 'px';
+            };
+          });
+          var bt = root.querySelector('#toggle-bookmark'); if (bt) bt.onclick = function () { toggleBm(curFile()); };
+          var rt = root.querySelector('#toggle-read'); if (rt) rt.onclick = function () { toggleRd(curFile()); };
+          var dp = root.querySelectorAll('[data-dir-filter]'), ds = root.querySelector('#dir-search');
+          if (dp.length) {
+            var cat = 'all';
+            var filt = function () {
+              var q = ds ? ds.value.trim().toLowerCase() : '';
+              root.querySelectorAll('.dir-section').forEach(function (sec) {
+                var c = 0, ok = cat === 'all' || sec.getAttribute('data-cat') === cat;
+                sec.querySelectorAll('.dir-card').forEach(function (card) {
+                  var m = ok && (!q || card.textContent.toLowerCase().indexOf(q) !== -1);
+                  card.classList.toggle('is-hidden', !m); if (m) c++;
+                });
+                sec.classList.toggle('is-hidden', c === 0);
+              });
+            };
+            dp.forEach(function (p) { p.onclick = function () { cat = p.getAttribute('data-dir-filter'); dp.forEach(function (x) { x.classList.toggle('is-active', x === p); }); filt(); }; });
+            if (ds) ds.oninput = filt;
+          }
+          var tp = root.querySelectorAll('[data-tl-filter]');
+          tp.forEach(function (p) { p.onclick = function () { var md = p.getAttribute('data-tl-filter'); tp.forEach(function (x) { x.classList.toggle('is-active', x === p); }); root.querySelectorAll('.tl-item').forEach(function (it) { it.classList.toggle('is-hidden', md !== 'all' && (it.getAttribute('data-strand') || '').indexOf(md) === -1); }); }; });
+          syncUI(f);
+        }
+        function tog(bi, pi) {
+          document.getElementById(bi).onclick = function (e) {
+            e.stopPropagation();
+            var p = document.getElementById(pi), o = !p.classList.contains('is-open');
+            closePanels(); closeGloss();
+            if (o) { p.classList.add('is-open'); this.setAttribute('aria-expanded', 'true'); }
+          };
+        }
+        tog('btn-settings','settings-panel'); tog('btn-bookmarks','bookmarks-panel'); tog('btn-menu','mobile-nav');
+        document.querySelectorAll('[data-cp]').forEach(function (b) { b.onclick = closePanels; });
+        document.getElementById('gloss-close').onclick = closeGloss;
+        document.getElementById('btn-search').onclick = function () { closePanels(); closeGloss(); var m = document.getElementById('search-modal'), i = document.getElementById('search-field'); m.classList.add('is-open'); runSearch(i.value); setTimeout(function () { i.focus(); }, 20); };
+        document.getElementById('search-modal').onclick = function (e) { if (e.target === this) closeSearch(); };
+        document.getElementById('search-field').oninput = function () { runSearch(this.value); };
+        ['theme','lh','measure','font','align'].forEach(function (k) {
+          document.querySelectorAll('[data-set-' + k + ']').forEach(function (b) { b.onclick = function () { prefs[k] = b.getAttribute('data-set-' + k); applyP(); setPrefs(prefs); }; });
+        });
+        document.getElementById('font-dec').onclick = function () { if (prefs.sizeIndex > 0) { prefs.sizeIndex--; applyP(); setPrefs(prefs); } };
+        document.getElementById('font-inc').onclick = function () { if (prefs.sizeIndex < SIZES.length - 1) { prefs.sizeIndex++; applyP(); setPrefs(prefs); } };
+        document.getElementById('prefs-reset').onclick = function () { prefs = Object.assign({}, DEFAULT_PREFS); applyP(); setPrefs(prefs); toast('Настройки сброшены'); };
+        document.getElementById('btn-top').onclick = function () { window.scrollTo({ top: 0, behavior: 'smooth' }); };
+        document.addEventListener('click', function (e) { if (!e.target.closest('.popover-panel,.mobile-nav,.header-tools')) closePanels(); if (!e.target.closest('.gloss-popover,.gloss')) closeGloss(); });
+        window.addEventListener('scroll', function () {
+          var r = ratio();
+          document.getElementById('progress-bar').style.width = (r * 100).toFixed(1) + '%';
+          document.getElementById('btn-top').classList.toggle('is-visible', window.scrollY > 420);
+          var f = curFile(), m = findMeta(f);
+          if (m && (m.kind === 'ep' || m.kind === 'essay')) {
+            var s = getState();
+            s.positions[f] = r;
+            s.lastPage = { file: f, ratio: r };
+            var added = false;
+            if (r >= 0.78 && s.read.indexOf(f) === -1) { s.read.push(f); added = true; }
+            setState(s);
+            if (added) syncUI(f);
+          }
+        }, { passive: true });
+        document.addEventListener('keydown', function (e) {
+          var inF = /^(INPUT|TEXTAREA|SELECT)$/.test((e.target && e.target.tagName) || '');
+          if (e.key === 'Escape') { closePanels(); closeGloss(); closeSearch(); return; }
+          if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); document.getElementById('btn-search').click(); return; }
+          if (inF || e.ctrlKey || e.metaKey || e.altKey) return;
+          if (e.key === '/') { e.preventDefault(); document.getElementById('btn-search').click(); }
+          else if (e.key === 'ArrowLeft') { var pr = document.querySelector('a.pager-link--prev'); if (pr) pr.click(); }
+          else if (e.key === 'ArrowRight') { var nx = document.querySelector('a.pager-link--next'); if (nx) nx.click(); }
+          else if (e.key.toLowerCase() === 'b' || e.key.toLowerCase() === 'и') { if (findMeta(curFile())) toggleBm(curFile()); }
+          else if (e.key.toLowerCase() === 't' || e.key.toLowerCase() === 'е') { var o = ['paper','sepia','night'], n = { paper:'Тема: День', sepia:'Тема: Сепия', night:'Тема: Вечер' }; prefs.theme = o[(o.indexOf(prefs.theme)+1)%3]; applyP(); setPrefs(prefs); toast(n[prefs.theme]); }
+        });
+        applyP(); syncUI('index.html');
+        window.__DALLOWAY_UI__ = {
+          PAGES: PAGES, bindPageInteractive: bindInt, closeAllPanels: closePanels, closeGloss: closeGloss, closeSearch: closeSearch,
+          highlightQueryInPage: function (q) {
+            if (!q || q.length < 2) return;
+            var root = document.querySelector('.prose') || document.getElementById('main-content'), ql = q.toLowerCase();
+            var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null), nodes = [], nd, first = null;
+            while ((nd = w.nextNode())) if (nd.nodeValue && nd.nodeValue.toLowerCase().indexOf(ql) !== -1 && !/^(SCRIPT|STYLE|MARK)$/.test(nd.parentElement.tagName)) nodes.push(nd);
+            var re = new RegExp('(' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi');
+            nodes.slice(0, 10).forEach(function (tn) { var sp = document.createElement('span'); sp.innerHTML = esc(tn.nodeValue).replace(re, '<mark class="search-hit">$1</mark>'); if (!first) first = sp.querySelector('mark'); tn.parentNode.replaceChild(sp, tn); });
+            if (first) setTimeout(function () { first.scrollIntoView({ behavior: 'smooth', block: 'center' }); }, 100);
+          },
+          syncHeaderContext: function (file) {
+            var m = findMeta(file);
+            document.getElementById('brand-context').textContent = m ? (m.kind === 'ep' ? m.hour + ' · ' + m.short : m.short) : 'Лондон, июнь 1923';
+            document.querySelectorAll('.header-nav a, .mobile-nav a').forEach(function (a) { if (a.getAttribute('href') === file) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+          },
+          recordVisit: function (file) {
+            var m = findMeta(file); if (!m || (m.kind !== 'ep' && m.kind !== 'essay')) return;
+            var s = getState(); s.lastPage = { file: file, ratio: s.positions[file] || 0 }; setState(s);
+          }
+        };
+      }
+
+      document.addEventListener('DOMContentLoaded', function () {
+        ensureEngine(function () {
+          var h = (window.location.hash || '').slice(1);
+          if (h && multiFileMode !== true) {
+            var parts = h.split('::');
+            if (/\.html$/i.test(parts[0])) renderEmbedded(parts[0], parts[1] || '', '', false);
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
