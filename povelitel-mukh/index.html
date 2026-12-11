@@ -1,0 +1,2022 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Удобное читательское издание романа Уильяма Голдинга «Повелитель мух»: 12 глав, пересказ, персонажи, темы, закладки и ночная тема.">
+  <title>Повелитель мух — Уильям Голдинг — читательское издание</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function(){
+      try {
+        var t = localStorage.getItem('lotf:theme');
+        if (!t) t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'night' : 'paper';
+        document.documentElement.setAttribute('data-theme', t);
+        var f = localStorage.getItem('lotf:fs');
+        if (f) document.documentElement.setAttribute('data-fs', f);
+      } catch(e) {
+        document.documentElement.setAttribute('data-theme', 'paper');
+      }
+    })();
+  </script>
+  <style>:root{
+  --fs:19px;
+  --bg:#f6f1e6;
+  --bg-soft:#efe8d8;
+  --surface:#fcf9f2;
+  --surface-2:#f3ecde;
+  --ink:#2a2823;
+  --ink-soft:#3d3a33;
+  --muted:#756f62;
+  --accent:#2e6f66;
+  --accent-hover:#245a53;
+  --accent-ink:#f4fbfa;
+  --line:#ddd4bf;
+  --line-soft:#e8e1d0;
+  --quote-bg:#f7f3e8;
+  --shadow:0 1px 2px rgba(42,40,35,.04), 0 6px 16px rgba(42,40,35,.03);
+  --radius:8px;
+  --max:42rem;
+  --max-wide:72rem;
+  --transition:180ms cubic-bezier(.2,.8,.2,1);
+}
+[data-theme="sepia"]{
+  --bg:#efe4c9;
+  --bg-soft:#e7dabb;
+  --surface:#f6eed8;
+  --surface-2:#efe5cc;
+  --ink:#332d22;
+  --ink-soft:#443c2e;
+  --muted:#7f755e;
+  --accent:#2a635b;
+  --accent-hover:#214f49;
+  --accent-ink:#f3f8f7;
+  --line:#d6c9a8;
+  --line-soft:#e2d7bc;
+  --quote-bg:#f2e8ce;
+  --shadow:0 1px 2px rgba(51,45,34,.05), 0 6px 16px rgba(51,45,34,.04);
+}
+[data-theme="night"]{
+  --bg:#151a1d;
+  --bg-soft:#1a2125;
+  --surface:#1d2529;
+  --surface-2:#222c31;
+  --ink:#e3e0d8;
+  --ink-soft:#d0ccc2;
+  --muted:#9a988f;
+  --accent:#7fc0b3;
+  --accent-hover:#98d0c5;
+  --accent-ink:#14201e;
+  --line:#303a3f;
+  --line-soft:#2a3338;
+  --quote-bg:#1a2327;
+  --shadow:0 1px 2px rgba(0,0,0,.2), 0 8px 24px rgba(0,0,0,.18);
+}
+[data-fs="0"]{--fs:17px}
+[data-fs="1"]{--fs:19px}
+[data-fs="2"]{--fs:21px}
+[data-fs="3"]{--fs:23px}
+
+*{box-sizing:border-box}
+html{
+  scroll-behavior:smooth;
+  scroll-padding-top:5rem;
+  -webkit-text-size-adjust:100%;
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none !important; animation:none !important}
+}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:"Literata","PT Serif","Georgia","Times New Roman",serif;
+  font-size:var(--fs);
+  line-height:1.78;
+  font-optical-sizing:auto;
+  font-kerning:normal;
+  text-rendering:optimizeLegibility;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img,svg{display:block;max-width:100%}
+a{color:var(--accent);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{color:var(--accent-hover)}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{
+  outline:2px solid var(--accent);
+  outline-offset:3px;
+  border-radius:4px;
+}
+p,h1,h2,h3,h4,ul,ol,blockquote,figure{margin:0}
+button{font:inherit;color:inherit;background:none;border:none;padding:0;margin:0;cursor:pointer}
+
+/* Progress bar */
+.progress{
+  position:fixed;top:0;left:0;right:0;height:3px;z-index:100;
+  background:transparent;pointer-events:none;
+}
+.progress span{
+  display:block;height:100%;width:0;
+  background:linear-gradient(90deg,var(--accent), #8ab8a0);
+  transition:width 120ms linear;
+}
+
+/* Masthead */
+.masthead{
+  position:sticky;top:0;z-index:50;
+  background:color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter:saturate(120%) blur(10px);
+  -webkit-backdrop-filter:saturate(120%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.masthead-inner{
+  max-width:var(--max-wide);
+  margin:0 auto;
+  padding:.7rem clamp(1rem,4vw,2.5rem);
+  display:flex;
+  align-items:center;
+  gap:.8rem 1.4rem;
+  flex-wrap:wrap;
+  font-family:"Manrope","PT Sans","Segoe UI",system-ui,-apple-system,sans-serif;
+  font-size:.8rem;
+  line-height:1.3;
+}
+.brand{
+  font-family:"Cormorant Garamond","Georgia",serif;
+  font-size:1.45rem;
+  font-weight:600;
+  letter-spacing:.01em;
+  color:var(--ink);
+  text-decoration:none;
+  white-space:nowrap;
+  line-height:1.1;
+}
+.brand:hover{color:var(--ink)}
+.brand small{
+  display:block;
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+  font-size:.58rem;
+  font-weight:500;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin-bottom:.2rem;
+}
+.main-nav{
+  display:flex;
+  gap:.25rem 1.1rem;
+  flex-wrap:wrap;
+  align-items:center;
+  flex:1;
+}
+.main-nav a{
+  color:var(--muted);
+  text-decoration:none;
+  padding:.35rem 0;
+  border-bottom:2px solid transparent;
+  transition:color var(--transition), border-color var(--transition);
+  white-space:nowrap;
+}
+.main-nav a:hover{color:var(--ink)}
+.main-nav a[aria-current="page"]{
+  color:var(--ink);
+  border-bottom-color:var(--accent);
+}
+.controls{
+  display:flex;
+  gap:.55rem;
+  align-items:center;
+  flex-wrap:wrap;
+  margin-left:auto;
+}
+.seg{
+  display:inline-flex;
+  border:1px solid var(--line);
+  border-radius:6px;
+  overflow:hidden;
+  background:color-mix(in srgb, var(--surface) 70%, transparent);
+}
+.seg button{
+  padding:.38rem .7rem;
+  font-size:.76rem;
+  color:var(--muted);
+  transition:all var(--transition);
+  min-width:2.1rem;
+  line-height:1.2;
+}
+.seg button + button{border-left:1px solid var(--line)}
+.seg button:hover:not([aria-pressed="true"]){
+  color:var(--ink);
+  background:var(--surface-2);
+}
+.seg button[aria-pressed="true"]{
+  background:var(--accent);
+  color:var(--accent-ink);
+}
+
+/* Mobile nav toggle */
+.nav-toggle{
+  display:none;
+  margin-left:auto;
+  padding:.5rem .7rem;
+  border:1px solid var(--line);
+  border-radius:6px;
+  font-size:.78rem;
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+  color:var(--muted);
+  background:var(--surface);
+  align-items:center;
+  gap:.5rem;
+}
+.nav-toggle:hover{color:var(--ink);border-color:var(--muted)}
+.nav-toggle .bars{
+  width:16px;height:12px;position:relative;display:inline-block;
+}
+.nav-toggle .bars span{
+  position:absolute;left:0;right:0;height:1.5px;background:currentColor;border-radius:2px;
+  transition:all var(--transition);
+}
+.nav-toggle .bars span:nth-child(1){top:0}
+.nav-toggle .bars span:nth-child(2){top:5px}
+.nav-toggle .bars span:nth-child(3){top:10px}
+.nav-toggle[aria-expanded="true"] .bars span:nth-child(1){top:5px;transform:rotate(45deg)}
+.nav-toggle[aria-expanded="true"] .bars span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] .bars span:nth-child(3){top:5px;transform:rotate(-45deg)}
+
+
+/* ====== HOME PAGE ====== */
+.page-home .masthead-inner{max-width:var(--max-wide)}
+.home{
+  max-width:var(--max-wide);
+  margin:0 auto;
+  padding:0 clamp(1rem,4vw,2.5rem) 4rem;
+}
+
+/* Hero */
+.hero{
+  display:grid;
+  grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);
+  gap:2.5rem 3rem;
+  align-items:end;
+  padding:clamp(2.5rem,6vw,5.5rem) 0 2.5rem;
+  border-bottom:1px solid var(--line);
+}
+.eyebrow{
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+  font-size:.74rem;
+  font-weight:600;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  color:var(--accent);
+  margin-bottom:1rem;
+  display:flex;
+  align-items:center;
+  gap:.9rem;
+}
+.eyebrow::before{
+  content:"";
+  width:2rem;height:1px;background:var(--accent);flex:0 0 auto;
+}
+.hero h1{
+  font-family:"Cormorant Garamond","Georgia",serif;
+  font-size:clamp(3.2rem,8.5vw,5.6rem);
+  line-height:.92;
+  font-weight:600;
+  letter-spacing:-.02em;
+  color:var(--ink);
+  margin-bottom:1.4rem;
+  text-wrap:balance;
+}
+.hero .author{
+  font-family:"Cormorant Garamond","Georgia",serif;
+  font-size:clamp(1.4rem,3vw,2rem);
+  color:var(--muted);
+  font-weight:400;
+  margin-bottom:1.6rem;
+  font-style:italic;
+}
+.hero-lead{
+  max-width:35rem;
+  font-size:1.02rem;
+  line-height:1.85;
+  color:var(--ink-soft);
+  margin-bottom:1.8rem;
+}
+.hero-lead p + p{margin-top:.9rem}
+.epigraph{
+  margin:0 0 2rem;
+  padding:1.1rem 0 1.1rem 1.4rem;
+  border-left:2px solid var(--accent);
+  max-width:32rem;
+}
+.epigraph p{
+  font-size:1.02rem;
+  line-height:1.75;
+  color:var(--ink-soft);
+  font-style:italic;
+}
+.epigraph footer{
+  margin-top:.7rem;
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+  font-size:.74rem;
+  color:var(--muted);
+  font-style:normal;
+  letter-spacing:.02em;
+}
+.cta-row{
+  display:flex;
+  gap:.75rem;
+  flex-wrap:wrap;
+  align-items:center;
+}
+.btn{
+  display:inline-flex;
+  align-items:center;
+  gap:.55rem;
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+  font-size:.84rem;
+  font-weight:500;
+  padding:.78rem 1.25rem;
+  border-radius:6px;
+  border:1px solid var(--line);
+  color:var(--ink-soft);
+  text-decoration:none;
+  background:transparent;
+  transition:all var(--transition);
+  white-space:nowrap;
+  cursor:pointer;
+}
+.btn:hover{
+  border-color:var(--accent);
+  color:var(--accent);
+  background:var(--surface);
+}
+.btn-primary{
+  background:var(--accent);
+  color:var(--accent-ink);
+  border-color:var(--accent);
+}
+.btn-primary:hover{
+  background:var(--accent-hover);
+  border-color:var(--accent-hover);
+  color:var(--accent-ink);
+}
+.btn svg{width:16px;height:16px;flex:0 0 auto}
+
+.resume-link{
+  margin-top:1.2rem;
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+  font-size:.84rem;
+  color:var(--muted);
+  display:none;
+}
+.resume-link a{font-weight:500}
+.resume-link.visible{display:block}
+
+/* Hero visual */
+.hero-visual{
+  position:relative;
+  padding:1rem;
+  min-height:320px;
+  display:flex;
+  align-items:flex-end;
+  justify-content:center;
+}
+.hero-visual svg{
+  width:100%;
+  height:auto;
+  max-width:420px;
+  margin:0 auto;
+  filter:drop-shadow(0 8px 24px rgba(42,40,35,.08));
+}
+[data-theme="night"] .hero-visual svg{
+  filter:drop-shadow(0 8px 28px rgba(0,0,0,.35));
+}
+.hero-meta{
+  display:flex;
+  gap:1.5rem 2.5rem;
+  flex-wrap:wrap;
+  padding:1.4rem 0 0;
+  margin-top:1.8rem;
+  border-top:1px solid var(--line-soft);
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+}
+.meta-item{min-width:100px}
+.meta-label{
+  display:block;
+  font-size:.66rem;
+  font-weight:600;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin-bottom:.3rem;
+}
+.meta-value{
+  font-size:.92rem;
+  color:var(--ink-soft);
+  line-height:1.4;
+}
+
+/* Bookmarks on home */
+.bookmarks-section{
+  margin:2.5rem 0 0;
+  padding:1.4rem 1.5rem;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:10px;
+  display:none;
+}
+.bookmarks-section.has-items{display:block}
+.bookmarks-section h2{
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+  font-size:.72rem;
+  font-weight:700;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin-bottom:.9rem;
+}
+.bookmark-list{list-style:none;padding:0;margin:0}
+.bookmark-list li{
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+  gap:1rem;
+  padding:.65rem 0;
+  border-top:1px solid var(--line-soft);
+  font-size:.95rem;
+}
+.bookmark-list li:first-child{border-top:0;padding-top:0}
+.bookmark-list li:last-child{padding-bottom:0}
+.bookmark-list a{text-decoration:none;color:var(--ink-soft);font-weight:500}
+.bookmark-list a:hover{color:var(--accent)}
+.bookmark-list .bm-meta{
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+  font-size:.74rem;
+  color:var(--muted);
+}
+.bm-remove{
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+  font-size:.74rem;
+  color:var(--muted);
+  padding:.2rem .4rem;
+  border-radius:4px;
+  white-space:nowrap;
+}
+.bm-remove:hover{color:var(--ink);background:var(--surface-2)}
+
+/* TOC */
+.toc-section{
+  padding-top:3rem;
+}
+.section-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  gap:1.5rem;
+  flex-wrap:wrap;
+  margin-bottom:1.8rem;
+  padding-bottom:1.2rem;
+  border-bottom:1px solid var(--line);
+}
+.section-head h2{
+  font-family:"Cormorant Garamond","Georgia",serif;
+  font-size:clamp(2rem,4vw,3rem);
+  font-weight:600;
+  line-height:1.1;
+  color:var(--ink);
+}
+.section-head .section-kicker{
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+  font-size:.7rem;
+  font-weight:600;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:var(--muted);
+  display:block;
+  margin-bottom:.5rem;
+}
+.section-head p{
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+  font-size:.86rem;
+  color:var(--muted);
+  margin-top:.5rem;
+  max-width:32rem;
+}
+.filter-chips{
+  display:flex;
+  gap:.45rem;
+  flex-wrap:wrap;
+}
+.chip{
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+  font-size:.74rem;
+  font-weight:500;
+  padding:.45rem .9rem;
+  border-radius:999px;
+  border:1px solid var(--line);
+  color:var(--muted);
+  background:transparent;
+  transition:all var(--transition);
+}
+.chip:hover{color:var(--ink);border-color:#bbb29e}
+.chip[aria-pressed="true"]{
+  background:var(--accent);
+  color:var(--accent-ink);
+  border-color:var(--accent);
+}
+
+.toc-group{margin-bottom:2rem}
+.toc-group[hidden]{display:none}
+.toc-group-title{
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+  font-size:.7rem;
+  font-weight:700;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin-bottom:1rem;
+  display:flex;
+  align-items:center;
+  gap:1rem;
+}
+.toc-group-title::after{
+  content:"";
+  height:1px;
+  background:var(--line-soft);
+  flex:1;
+}
+.chapter-grid{
+  list-style:none;
+  padding:0;
+  margin:0;
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(18.5rem,1fr));
+  gap:.85rem;
+}
+.chapter-card a{
+  display:flex;
+  flex-direction:column;
+  height:100%;
+  padding:1.1rem 1.15rem 1rem;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:10px;
+  text-decoration:none;
+  color:inherit;
+  transition:all var(--transition);
+  position:relative;
+  min-height:150px;
+}
+.chapter-card a:hover{
+  transform:translateY(-2px);
+  border-color:#b8cfc8;
+  box-shadow:var(--shadow);
+}
+[data-theme="night"] .chapter-card a:hover{
+  border-color:#44605a;
+}
+.card-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:.8rem;
+  margin-bottom:.7rem;
+}
+.card-num{
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+  font-size:.67rem;
+  font-weight:700;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--accent);
+}
+.card-mark{
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+  font-size:.65rem;
+  color:var(--muted);
+  padding:.2rem .5rem;
+  border:1px solid var(--line-soft);
+  border-radius:999px;
+  white-space:nowrap;
+  display:none;
+}
+.chapter-card a.is-bookmarked .card-mark{display:inline-block}
+.chapter-card a.is-bookmarked{border-color:color-mix(in srgb, var(--accent) 35%, var(--line))}
+.card-title{
+  font-family:"Cormorant Garamond","Georgia",serif;
+  font-size:1.55rem;
+  line-height:1.15;
+  font-weight:600;
+  color:var(--ink);
+  margin-bottom:.55rem;
+  text-wrap:balance;
+}
+.card-desc{
+  font-size:.86rem;
+  line-height:1.65;
+  color:var(--muted);
+  flex:1;
+}
+.card-footer{
+  margin-top:.9rem;
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+  font-size:.68rem;
+  letter-spacing:.06em;
+  color:var(--muted);
+  display:flex;
+  justify-content:space-between;
+  gap:1rem;
+  align-items:center;
+}
+.card-tag{
+  text-transform:uppercase;
+  letter-spacing:.1em;
+  color:color-mix(in srgb, var(--accent) 80%, var(--muted));
+}
+.card-arrow{
+  width:18px;height:18px;color:var(--muted);
+  transition:transform var(--transition), color var(--transition);
+}
+.chapter-card a:hover .card-arrow{
+  transform:translateX(3px);
+  color:var(--accent);
+}
+
+.toc-note{
+  margin-top:2.2rem;
+  padding:1.2rem 0 0;
+  border-top:1px solid var(--line-soft);
+  font-size:.9rem;
+  color:var(--muted);
+  line-height:1.75;
+  max-width:48rem;
+}
+.toc-note p + p{margin-top:.7rem}
+
+/* ====== READER PAGE ====== */
+.reader-page .masthead-inner{max-width:var(--max-wide)}
+
+.reader{
+  max-width:var(--max);
+  margin:0 auto;
+  padding:2.2rem clamp(1rem,4vw,1.5rem) 1rem;
+}
+.breadcrumbs{
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+  font-size:.75rem;
+  color:var(--muted);
+  margin-bottom:1.8rem;
+  display:flex;
+  flex-wrap:wrap;
+  gap:.4rem .6rem;
+  align-items:center;
+}
+.breadcrumbs a{
+  color:var(--muted);
+  text-decoration:none;
+}
+.breadcrumbs a:hover{color:var(--accent)}
+.breadcrumbs .sep{opacity:.5}
+
+.chapter-header{
+  padding-bottom:1.8rem;
+  margin-bottom:2rem;
+  border-bottom:1px solid var(--line);
+}
+.chapter-kicker{
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+  font-size:.7rem;
+  font-weight:700;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  color:var(--accent);
+  display:flex;
+  align-items:center;
+  gap:1rem;
+  margin-bottom:1rem;
+}
+.chapter-kicker::after{
+  content:"";
+  height:1px;
+  background:linear-gradient(90deg, var(--accent), transparent);
+  flex:1;
+  max-width:8rem;
+  opacity:.5;
+}
+.chapter-header h1{
+  font-family:"Cormorant Garamond","Georgia",serif;
+  font-size:clamp(2.2rem,6vw,3.6rem);
+  line-height:1.06;
+  font-weight:600;
+  letter-spacing:-.01em;
+  color:var(--ink);
+  margin-bottom:.7rem;
+  text-wrap:balance;
+}
+.chapter-subtitle{
+  font-size:1.05rem;
+  color:var(--muted);
+  line-height:1.7;
+  max-width:34rem;
+  font-style:italic;
+}
+.chapter-meta{
+  margin-top:1.4rem;
+  display:flex;
+  flex-wrap:wrap;
+  gap:.7rem 1.4rem;
+  align-items:center;
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+  font-size:.76rem;
+  color:var(--muted);
+}
+.chapter-meta .meta-dot{
+  width:3px;height:3px;border-radius:50%;background:var(--line);flex:0 0 auto;
+}
+.reading-time{display:inline-flex;align-items:center;gap:.45rem}
+.reading-time svg{width:14px;height:14px;opacity:.7}
+.bookmark-btn{
+  display:inline-flex;
+  align-items:center;
+  gap:.45rem;
+  padding:.45rem .85rem;
+  border:1px solid var(--line);
+  border-radius:6px;
+  font-size:.75rem;
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+  color:var(--muted);
+  background:transparent;
+  transition:all var(--transition);
+  margin-left:auto;
+}
+.bookmark-btn:hover{color:var(--accent);border-color:var(--accent)}
+.bookmark-btn[aria-pressed="true"]{
+  color:var(--accent-ink);
+  background:var(--accent);
+  border-color:var(--accent);
+}
+.bookmark-btn svg{width:14px;height:14px;flex:0 0 auto}
+
+/* Article body */
+.chapter-body{
+  font-size:1em;
+}
+.chapter-body p{
+  margin:0;
+  text-align:justify;
+  hyphens:auto;
+  -webkit-hyphens:auto;
+  text-indent:1.6em;
+  orphans:3;
+  widows:3;
+}
+.chapter-body p:first-child,
+.chapter-body h2 + p,
+.chapter-body h3 + p,
+.chapter-body .scene-break + p,
+.chapter-body .lead-para{
+  text-indent:0;
+}
+.chapter-body p + p{margin-top:0}
+.chapter-body .lead-para{
+  font-size:1.06em;
+  line-height:1.85;
+  color:var(--ink-soft);
+  margin-bottom:1.2rem;
+}
+.chapter-body .lead-para::first-letter{
+  font-family:"Cormorant Garamond","Georgia",serif;
+  font-size:3.8rem;
+  float:left;
+  line-height:.8;
+  margin:.12em .12em 0 0;
+  color:var(--accent);
+  font-weight:600;
+}
+.chapter-body h2{
+  font-family:"Cormorant Garamond","Georgia",serif;
+  font-size:1.85rem;
+  font-weight:600;
+  line-height:1.2;
+  margin:2.4rem 0 1rem;
+  color:var(--ink);
+  text-wrap:balance;
+}
+.chapter-body h3{
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+  font-size:.78rem;
+  font-weight:700;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin:2rem 0 .8rem;
+}
+.scene-break{
+  border:none;
+  text-align:center;
+  margin:2rem 0;
+  height:auto;
+  color:var(--muted);
+}
+.scene-break::before{
+  content:"•  •  •";
+  font-size:.9rem;
+  letter-spacing:.6em;
+  color:#b8b09a;
+}
+[data-theme="night"] .scene-break::before{color:#5a6664}
+
+.emphasis-line{
+  text-indent:0 !important;
+  margin:1.4rem 0 !important;
+  padding-left:1.2rem;
+  border-left:2px solid var(--line);
+  color:var(--ink-soft);
+}
+
+/* Pull quote */
+.pull-quote{
+  margin:2.2rem 0;
+  padding:1.4rem 1.5rem 1.3rem 1.6rem;
+  background:var(--quote-bg);
+  border:1px solid var(--line-soft);
+  border-left:3px solid var(--accent);
+  border-radius:0 10px 10px 0;
+}
+.pull-quote p{
+  text-indent:0 !important;
+  text-align:left !important;
+  font-size:1.04rem;
+  line-height:1.8;
+  color:var(--ink-soft);
+}
+.pull-quote p + p{margin-top:.8rem}
+.pull-quote .quote-text{
+  font-style:italic;
+}
+.pull-quote footer{
+  margin-top:.9rem;
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+  font-size:.74rem;
+  color:var(--muted);
+}
+.pull-quote footer span{color:var(--accent)}
+
+/* Info aside */
+.context-box{
+  margin:2rem 0;
+  padding:1.1rem 1.25rem;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:10px;
+}
+.context-box .box-label{
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+  font-size:.67rem;
+  font-weight:700;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--accent);
+  margin-bottom:.6rem;
+  display:block;
+}
+.context-box p{
+  text-indent:0 !important;
+  text-align:left !important;
+  font-size:.94rem;
+  line-height:1.75;
+  color:var(--muted);
+}
+.context-box p + p{margin-top:.6rem}
+
+/* Characters in chapter */
+.chapter-characters{
+  margin-top:2.5rem;
+  padding-top:1.5rem;
+  border-top:1px solid var(--line);
+}
+.chapter-characters h2{
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+  font-size:.7rem;
+  font-weight:700;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin:0 0 .9rem;
+}
+.char-tags{
+  display:flex;
+  flex-wrap:wrap;
+  gap:.5rem;
+}
+.char-tags span, .char-tags a{
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+  font-size:.78rem;
+  padding:.45rem .8rem;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:999px;
+  color:var(--ink-soft);
+  text-decoration:none;
+  line-height:1.2;
+}
+.char-tags a:hover{
+  border-color:var(--accent);
+  color:var(--accent);
+}
+
+/* Chapter nav */
+.chapter-nav{
+  margin:3rem 0 1.5rem;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:.9rem;
+}
+.nav-card{
+  display:flex;
+  flex-direction:column;
+  gap:.35rem;
+  padding:1rem 1.1rem;
+  border:1px solid var(--line);
+  border-radius:10px;
+  background:var(--surface);
+  text-decoration:none;
+  color:inherit;
+  transition:all var(--transition);
+  min-height:84px;
+}
+.nav-card:hover{
+  border-color:#b8cfc8;
+  transform:translateY(-1px);
+  box-shadow:var(--shadow);
+}
+[data-theme="night"] .nav-card:hover{border-color:#44605a}
+.nav-card.empty{
+  visibility:hidden;
+}
+.nav-dir{
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+  font-size:.67rem;
+  font-weight:700;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--muted);
+  display:flex;
+  align-items:center;
+  gap:.45rem;
+}
+.nav-dir svg{width:14px;height:14px}
+.nav-card-title{
+  font-family:"Cormorant Garamond","Georgia",serif;
+  font-size:1.25rem;
+  line-height:1.2;
+  font-weight:600;
+  color:var(--ink);
+}
+.nav-card.next{text-align:right;align-items:flex-end}
+.nav-card.next .nav-dir{justify-content:flex-end}
+
+/* All chapters mini-toc */
+.chapters-compact{
+  margin:2.5rem 0 0;
+  padding-top:1.5rem;
+  border-top:1px solid var(--line);
+}
+.chapters-compact h2{
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+  font-size:.7rem;
+  font-weight:700;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin:0 0 1rem;
+}
+.chapters-compact ol{
+  list-style:none;
+  padding:0;
+  margin:0;
+  columns:2;
+  column-gap:2rem;
+}
+.chapters-compact li{
+  break-inside:avoid;
+  margin-bottom:.45rem;
+}
+.chapters-compact a{
+  font-size:.88rem;
+  color:var(--muted);
+  text-decoration:none;
+  display:inline-flex;
+  gap:.6rem;
+  align-items:baseline;
+  line-height:1.5;
+}
+.chapters-compact a:hover{color:var(--accent)}
+.chapters-compact a[aria-current="page"]{
+  color:var(--accent);
+  font-weight:600;
+}
+.chapters-compact .num{
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+  font-size:.68rem;
+  color:var(--muted);
+  min-width:1.2rem;
+  flex:0 0 auto;
+}
+.chapters-compact a[aria-current="page"] .num{color:var(--accent)}
+
+/* ====== CHARACTERS PAGE ====== */
+.character-grid{
+  list-style:none;
+  padding:0;
+  margin:0;
+  display:grid;
+  gap:.85rem;
+}
+.character-card{
+  padding:1.1rem 1.2rem;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:10px;
+}
+.character-card h3{
+  font-family:"Cormorant Garamond","Georgia",serif;
+  font-size:1.45rem;
+  font-weight:600;
+  color:var(--ink);
+  margin:0 0 .25rem;
+  line-height:1.2;
+}
+.character-card .char-role{
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+  font-size:.7rem;
+  font-weight:600;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  color:var(--accent);
+  margin-bottom:.6rem;
+  display:block;
+}
+.character-card p{
+  margin:0;
+  font-size:.94rem;
+  line-height:1.75;
+  color:var(--muted);
+  text-align:left;
+  text-indent:0;
+}
+.character-group{
+  margin-bottom:2.2rem;
+}
+.character-group > h2{
+  font-family:"Cormorant Garamond","Georgia",serif;
+  font-size:1.8rem;
+  font-weight:600;
+  margin:0 0 1rem;
+  color:var(--ink);
+}
+
+/* About page */
+.about-content h2{
+  font-family:"Cormorant Garamond","Georgia",serif;
+  font-size:1.85rem;
+  font-weight:600;
+  line-height:1.2;
+  margin:2.4rem 0 1rem;
+  color:var(--ink);
+}
+.about-content h2:first-child{margin-top:0}
+.about-content p{
+  margin:0;
+  text-align:justify;
+  hyphens:auto;
+  text-indent:1.6em;
+}
+.about-content p:first-child,
+.about-content h2 + p,
+.about-content .no-indent{
+  text-indent:0;
+}
+.about-content p + p{margin-top:0}
+.about-content ul{
+  margin:1rem 0;
+  padding-left:1.4rem;
+}
+.about-content li{
+  margin:.5rem 0;
+  color:var(--ink-soft);
+}
+.about-content li::marker{color:var(--accent)}
+.facts-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(180px, 1fr));
+  gap:.8rem;
+  margin:1.5rem 0;
+}
+.fact-card{
+  padding:1rem 1.1rem;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:10px;
+}
+.fact-label{
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+  font-size:.66rem;
+  font-weight:700;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--muted);
+  display:block;
+  margin-bottom:.35rem;
+}
+.fact-value{
+  font-size:.98rem;
+  color:var(--ink);
+  line-height:1.5;
+}
+
+/* ====== FOOTER ====== */
+.site-footer{
+  max-width:var(--max);
+  margin:3rem auto 0;
+  padding:2rem clamp(1rem,4vw,1.5rem) 3rem;
+  border-top:1px solid var(--line);
+  font-family:"Manrope","PT Sans",system-ui,sans-serif;
+  font-size:.78rem;
+  line-height:1.75;
+  color:var(--muted);
+}
+.page-home .site-footer{max-width:var(--max-wide)}
+.footer-inner{
+  display:flex;
+  justify-content:space-between;
+  gap:2rem;
+  flex-wrap:wrap;
+  align-items:flex-start;
+}
+.footer-brand{
+  font-family:"Cormorant Garamond","Georgia",serif;
+  font-size:1.3rem;
+  color:var(--ink-soft);
+  margin-bottom:.4rem;
+  font-weight:600;
+}
+.footer-left{max-width:34rem}
+.footer-left p + p{margin-top:.6rem}
+.footer-nav{
+  display:flex;
+  flex-wrap:wrap;
+  gap:.4rem 1.2rem;
+}
+.footer-nav a{color:var(--muted);text-decoration:none}
+.footer-nav a:hover{color:var(--accent)}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width:980px){
+  .hero{
+    grid-template-columns:1fr;
+    gap:1.5rem;
+  }
+  .hero-visual{
+    order:-1;
+    min-height:auto;
+    max-width:420px;
+    padding:0;
+  }
+  .hero h1{font-size:clamp(3rem,11vw,4.8rem)}
+}
+@media (max-width:760px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    display:none;
+    width:100%;
+    order:10;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:0;
+    padding:.5rem 0 .2rem;
+    border-top:1px solid var(--line-soft);
+    margin-top:.2rem;
+  }
+  .main-nav.is-open{display:flex}
+  .main-nav a{
+    display:block;
+    width:100%;
+    padding:.65rem 0;
+    border-bottom:1px solid var(--line-soft);
+  }
+  .main-nav a:last-child{border-bottom:0}
+  .controls{
+    width:100%;
+    order:11;
+    margin-left:0;
+    padding-top:.2rem;
+    display:none;
+  }
+  .controls.is-open{display:flex}
+  .chapter-nav{grid-template-columns:1fr}
+  .nav-card.next{text-align:left;align-items:flex-start}
+  .nav-card.next .nav-dir{justify-content:flex-start}
+  .nav-card.empty{display:none}
+  .chapters-compact ol{columns:1}
+  .chapter-body p{text-align:left;hyphens:none}
+  .about-content p{text-align:left;hyphens:none}
+  .bookmark-btn{margin-left:0}
+  .chapter-meta{gap:.6rem 1rem}
+  .footer-inner{flex-direction:column}
+}
+@media (max-width:420px){
+  .hero h1{font-size:3rem}
+  .chapter-header h1{font-size:2.2rem}
+  .card-title{font-size:1.4rem}
+  .seg button{padding:.38rem .55rem}
+}
+
+@media print{
+  .masthead,.progress,.chapter-nav,.chapters-compact,.bookmark-btn,.nav-toggle,.controls,.cta-row,.resume-link,.bookmarks-section,.filter-chips{display:none !important}
+  body{background:#fff;color:#000;font-size:12pt}
+  .chapter-body p{text-align:justify}
+  a{color:#000;text-decoration:underline}
+}
+</style>
+</head>
+<body class="page-home" data-page-id="home" data-page-title="Оглавление" data-page-url="index.html">
+  <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="index.html">
+        <small>Уильям Голдинг</small>
+        Повелитель мух
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Открыть меню">
+        <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="nav-toggle-label">Меню</span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+        <a href="index.html" aria-current="page">Оглавление</a>
+        <a href="glava-1.html">Читать с начала</a>
+        <a href="personazhi.html">Персонажи</a>
+        <a href="o-knige.html">О книге</a>
+      </nav>
+      <div class="controls" id="controls">
+        <div class="seg" role="group" aria-label="Тема оформления">
+          <button type="button" data-set-theme="paper" aria-pressed="false">Бумага</button>
+          <button type="button" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+          <button type="button" data-set-theme="night" aria-pressed="false">Ночь</button>
+        </div>
+        <div class="seg" role="group" aria-label="Размер шрифта">
+          <button type="button" id="fs-down" aria-label="Уменьшить шрифт">А−</button>
+          <button type="button" id="fs-up" aria-label="Увеличить шрифт">А+</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="home">
+    <section class="hero" aria-label="Об издании">
+      <div class="hero-text">
+        <p class="eyebrow">Роман о цивилизации и страхе</p>
+        <h1>Повелитель<br>мух</h1>
+        <p class="author">Уильям Голдинг</p>
+        <div class="hero-lead">
+          <p>История о мальчиках, оказавшихся на необитаемом острове без взрослых, начинается как приключение. Но очень скоро раковина, костёр и охотничьи копья становятся знаками чего-то большего: попытки построить порядок — и его страшного срыва.</p>
+          <p>Это издание собрано для удобного чтения по главам: пересказ, ключевые сцены, персонажи и темы — чтобы легко погружаться в роман и возвращаться к важным моментам.</p>
+        </div>
+
+        <blockquote class="epigraph">
+          <p>«Мы же не дикари. Мы — англичане, а англичане лучше всех».</p>
+          <footer>Джек на первом собрании · глава 2</footer>
+        </blockquote>
+
+        <div class="cta-row">
+          <a class="btn btn-primary" href="glava-1.html">
+            <span>Начать чтение</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a class="btn" href="#toc">К оглавлению</a>
+          <a class="btn" href="personazhi.html">Персонажи</a>
+        </div>
+
+        <p class="resume-link" id="resume-link">
+          Вы остановились на: <a id="resume-anchor" href="glava-1.html">главе 1</a>
+        </p>
+
+        <div class="hero-meta">
+          <div class="meta-item">
+            <span class="meta-label">Автор</span>
+            <span class="meta-value">Уильям Голдинг</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Год</span>
+            <span class="meta-value">1954</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Глав</span>
+            <span class="meta-value">12</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Формат</span>
+            <span class="meta-value">По главам, с закладками</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 420 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Стилизованный остров с раковиной и огнём">
+          <defs>
+            <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#dbe8df" stop-opacity="0.9"/>
+              <stop offset="100%" stop-color="#f3ead6" stop-opacity="0.2"/>
+            </linearGradient>
+            <linearGradient id="seaG" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#7faea4"/>
+              <stop offset="100%" stop-color="#4f857f"/>
+            </linearGradient>
+            <linearGradient id="seaG2" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#6a9f96"/>
+              <stop offset="100%" stop-color="#3f726d"/>
+            </linearGradient>
+            <linearGradient id="sunG" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#e6b56a"/>
+              <stop offset="100%" stop-color="#d8892a"/>
+            </linearGradient>
+            <linearGradient id="hillG" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#7a8a62"/>
+              <stop offset="100%" stop-color="#556542"/>
+            </linearGradient>
+            <linearGradient id="hillG2" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#667754"/>
+              <stop offset="100%" stop-color="#445233"/>
+            </linearGradient>
+            <radialGradient id="fireGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#f2c06a" stop-opacity="0.9"/>
+              <stop offset="100%" stop-color="#f2c06a" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+
+          <!-- Background sky -->
+          <ellipse cx="210" cy="210" rx="190" ry="190" fill="url(#skyG)" />
+
+          <!-- Sun -->
+          <circle cx="292" cy="118" r="34" fill="url(#sunG)" opacity="0.88"/>
+          <circle cx="292" cy="118" r="48" fill="none" stroke="#d8892a" stroke-width="1" opacity="0.25"/>
+
+          <!-- Birds -->
+          <path d="M85 108 C95 100, 103 100, 112 108" fill="none" stroke="#7a8278" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M112 108 C121 100, 129 100, 138 108" fill="none" stroke="#7a8278" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M130 138 C136 133, 142 133, 148 138" fill="none" stroke="#7a8278" stroke-width="1.2" stroke-linecap="round" opacity="0.7"/>
+
+          <!-- Far sea -->
+          <path d="M10 270 C70 258, 130 280, 210 268 C290 256, 350 275, 410 265 L410 360 L10 360 Z" fill="url(#seaG)" opacity="0.55"/>
+
+          <!-- Island hills -->
+          <path d="M55 292 C95 240, 145 210, 190 228 C225 190, 270 175, 305 210 C340 235, 365 255, 385 292 Z" fill="url(#hillG2)" opacity="0.75"/>
+          <path d="M35 305 C78 255, 130 230, 175 250 C220 215, 270 205, 320 245 C355 270, 380 290, 400 312 Z" fill="url(#hillG)"/>
+
+          <!-- Trees silhouettes -->
+          <g fill="#46543a" opacity="0.9">
+            <path d="M118 300 C118 270, 130 252, 145 240 C160 252, 172 270, 172 300 Z"/>
+            <rect x="142" y="292" width="6" height="28" rx="2"/>
+            <path d="M230 295 C230 258, 246 236, 265 220 C284 236, 300 258, 300 295 Z"/>
+            <rect x="261" y="285" width="7" height="34" rx="2"/>
+            <path d="M285 305 C285 278, 296 262, 308 252 C320 262, 331 278, 331 305 Z"/>
+            <rect x="305" y="298" width="5" height="24" rx="2"/>
+          </g>
+
+          <!-- Fire on mountain -->
+          <ellipse cx="265" cy="228" rx="26" ry="26" fill="url(#fireGlow)"/>
+          <path d="M265 246 C258 236, 252 228, 257 216 C260 222, 263 224, 262 214 C268 222, 276 230, 274 240 C272 248, 268 250, 265 246 Z" fill="#e07a2f"/>
+          <path d="M265 242 C261 236, 258 230, 261 222 C264 228, 268 228, 267 220 C271 228, 274 234, 272 240 C270 244, 267 246, 265 242 Z" fill="#f2c86a"/>
+          <!-- Smoke -->
+          <path d="M266 214 C272 204, 262 196, 272 186 C280 176, 270 168, 278 156" fill="none" stroke="#9a968d" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+          <path d="M274 218 C284 206, 278 198, 288 188 C296 178, 292 170, 300 160" fill="none" stroke="#a8a49a" stroke-width="1.5" stroke-linecap="round" opacity="0.35"/>
+
+          <!-- Beach -->
+          <path d="M30 330 C90 318, 150 338, 210 328 C270 318, 340 335, 395 325 L400 360 L25 360 Z" fill="#e6d9b8"/>
+          <path d="M40 345 C100 336, 160 350, 220 342 C280 334, 340 348, 390 340 L395 360 L35 360 Z" fill="#ddcfa8" opacity="0.8"/>
+
+          <!-- Foreground sea waves -->
+          <path d="M0 360 C35 350, 65 368, 105 358 C145 348, 175 366, 215 356 C255 346, 285 364, 325 354 C360 346, 385 362, 420 352 L420 430 L0 430 Z" fill="url(#seaG)"/>
+          <path d="M0 392 C40 384, 70 400, 115 392 C160 384, 190 400, 235 392 C280 384, 310 400, 355 392 C385 386, 400 396, 420 392 L420 470 L0 470 Z" fill="url(#seaG2)" opacity="0.85"/>
+          <path d="M0 430 C50 424, 80 438, 130 430 C180 422, 210 438, 260 430 C310 422, 340 438, 390 430 L420 430 L420 500 L0 500 Z" fill="#3f726d" opacity="0.55"/>
+
+          <!-- Wave lines -->
+          <path d="M30 378 C55 372, 75 382, 100 376" fill="none" stroke="#e8f0ea" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/>
+          <path d="M170 370 C195 364, 215 374, 240 368" fill="none" stroke="#e8f0ea" stroke-width="1.2" stroke-linecap="round" opacity="0.45"/>
+          <path d="M300 382 C325 376, 345 386, 370 380" fill="none" stroke="#e8f0ea" stroke-width="1.2" stroke-linecap="round" opacity="0.45"/>
+          <path d="M80 412 C110 406, 135 416, 165 410" fill="none" stroke="#e8f0ea" stroke-width="1" stroke-linecap="round" opacity="0.35"/>
+          <path d="M260 418 C290 412, 315 422, 345 416" fill="none" stroke="#e8f0ea" stroke-width="1" stroke-linecap="round" opacity="0.35"/>
+
+          <!-- Conch shell -->
+          <g transform="translate(148,392) rotate(-12)">
+            <path d="M0 42 C8 18, 30 2, 62 0 C92 -2, 118 14, 126 38 C118 52, 92 60, 60 58 C30 56, 8 50, 0 42 Z" fill="#ecdcc2"/>
+            <path d="M0 42 C8 18, 30 2, 62 0 C92 -2, 118 14, 126 38" fill="none" stroke="#c9b898" stroke-width="1.2"/>
+            <path d="M10 42 C18 24, 38 12, 64 10 C90 8, 110 20, 118 38" fill="none" stroke="#d8caa9" stroke-width="1"/>
+            <path d="M22 43 C30 30, 46 20, 66 19 C86 18, 102 28, 108 40" fill="none" stroke="#d8caa9" stroke-width="1"/>
+            <path d="M38 44 C44 35, 56 29, 70 29 C84 29, 94 35, 98 42" fill="none" stroke="#d8caa9" stroke-width="0.9"/>
+            <path d="M18 44 C40 52, 82 54, 114 42" fill="none" stroke="#c9b898" stroke-width="1"/>
+            <path d="M62 2 C58 18, 58 34, 60 56" fill="none" stroke="#d2c29f" stroke-width="0.8"/>
+            <path d="M84 4 C80 20, 78 36, 82 54" fill="none" stroke="#d9cbaa" stroke-width="0.7"/>
+            <path d="M40 8 C38 22, 38 36, 36 52" fill="none" stroke="#d9cbaa" stroke-width="0.7"/>
+            <ellipse cx="72" cy="33" rx="18" ry="10" fill="#f5ead5" opacity="0.6"/>
+          </g>
+
+          <!-- Small sparkles -->
+          <circle cx="92" cy="392" r="1.5" fill="#f3eddc" opacity="0.7"/>
+          <circle cx="330" cy="410" r="1.5" fill="#f3eddc" opacity="0.6"/>
+          <circle cx="210" cy="448" r="1.2" fill="#f3eddc" opacity="0.5"/>
+        </svg>
+      </div>
+    </section>
+
+    <section class="bookmarks-section" id="bookmarks-section" aria-label="Ваши закладки">
+      <h2>Ваши закладки</h2>
+      <ul class="bookmark-list" id="bookmark-list"></ul>
+    </section>
+
+    <section class="toc-section" id="toc" aria-label="Оглавление">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">Содержание</span>
+          <h2>12 глав романа</h2>
+          <p>Каждая глава — отдельная страница с пересказом, ключевой цитатой и пояснением смысла.</p>
+        </div>
+        <div class="filter-chips" role="group" aria-label="Фильтр оглавления">
+          <button type="button" class="chip" data-filter="all" aria-pressed="true">Все</button>
+          <button type="button" class="chip" data-filter="part1" aria-pressed="false">Остров как надежда</button>
+          <button type="button" class="chip" data-filter="part2" aria-pressed="false">Тень зверя</button>
+          <button type="button" class="chip" data-filter="part3" aria-pressed="false">Крушение</button>
+        </div>
+      </div>
+
+      <div class="toc-group" data-group="part1">
+        <p class="toc-group-title">Часть I. Остров как надежда</p>
+        <ol class="chapter-grid">
+
+            <li class="chapter-card">
+              <a href="glava-1.html" data-chapter-id="glava-1">
+                <div class="card-top">
+                  <span class="card-num">Глава 1</span>
+                  <span class="card-mark">В закладках</span>
+                </div>
+                <h3 class="card-title">Звук раковины</h3>
+                <p class="card-desc">Ральф и Хрюша находят раковину и созывают остальных. Избирают вождя, исследуют остров и впервые сталкиваются с живой добычей.</p>
+                <div class="card-footer">
+                  <span class="card-tag">завязка</span>
+                  <span>7 мин</span>
+                </div>
+              </a>
+            </li>
+            <li class="chapter-card">
+              <a href="glava-2.html" data-chapter-id="glava-2">
+                <div class="card-top">
+                  <span class="card-num">Глава 2</span>
+                  <span class="card-mark">В закладках</span>
+                </div>
+                <h3 class="card-title">Огонь на горе</h3>
+                <p class="card-desc">На собрании устанавливают правило раковины и решают поддерживать сигнальный огонь. Костёр вырывается из-под контроля, и один малыш исчезает.</p>
+                <div class="card-footer">
+                  <span class="card-tag">правила</span>
+                  <span>7 мин</span>
+                </div>
+              </a>
+            </li>
+            <li class="chapter-card">
+              <a href="glava-3.html" data-chapter-id="glava-3">
+                <div class="card-top">
+                  <span class="card-num">Глава 3</span>
+                  <span class="card-mark">В закладках</span>
+                </div>
+                <h3 class="card-title">Хижины на берегу</h3>
+                <p class="card-desc">Ральф пытается строить укрытия, но почти никто не помогает. Джек одержим охотой. Саймон находит своё тихое место в лесу.</p>
+                <div class="card-footer">
+                  <span class="card-tag">труд</span>
+                  <span>7 мин</span>
+                </div>
+              </a>
+            </li>
+            <li class="chapter-card">
+              <a href="glava-4.html" data-chapter-id="glava-4">
+                <div class="card-top">
+                  <span class="card-num">Глава 4</span>
+                  <span class="card-mark">В закладках</span>
+                </div>
+                <h3 class="card-title">Расписные лица и длинные волосы</h3>
+                <p class="card-desc">Жизнь на острове входит в странный ритм. Охотники раскрашивают лица, убивают свинью, но из-за их ухода гаснет сигнальный огонь — и мимо проходит корабль.</p>
+                <div class="card-footer">
+                  <span class="card-tag">маска</span>
+                  <span>8 мин</span>
+                </div>
+              </a>
+            </li>
+        </ol>
+      </div>
+
+      <div class="toc-group" data-group="part2">
+        <p class="toc-group-title">Часть II. Тень зверя</p>
+        <ol class="chapter-grid">
+
+            <li class="chapter-card">
+              <a href="glava-5.html" data-chapter-id="glava-5">
+                <div class="card-top">
+                  <span class="card-num">Глава 5</span>
+                  <span class="card-mark">В закладках</span>
+                </div>
+                <h3 class="card-title">Зверь из воды</h3>
+                <p class="card-desc">Ральф созывает вечернее собрание, чтобы восстановить порядок. Но разговор уходит к зверю, и дисциплина окончательно даёт трещину.</p>
+                <div class="card-footer">
+                  <span class="card-tag">собрание</span>
+                  <span>8 мин</span>
+                </div>
+              </a>
+            </li>
+            <li class="chapter-card">
+              <a href="glava-6.html" data-chapter-id="glava-6">
+                <div class="card-top">
+                  <span class="card-num">Глава 6</span>
+                  <span class="card-mark">В закладках</span>
+                </div>
+                <h3 class="card-title">Зверь с воздуха</h3>
+                <p class="card-desc">Ночью на гору попадает мёртвый лётчик на парашюте. Сэм и Эрик принимают его за зверя. Мальчики отправляются на поиски.</p>
+                <div class="card-footer">
+                  <span class="card-tag">парашютист</span>
+                  <span>7 мин</span>
+                </div>
+              </a>
+            </li>
+            <li class="chapter-card">
+              <a href="glava-7.html" data-chapter-id="glava-7">
+                <div class="card-top">
+                  <span class="card-num">Глава 7</span>
+                  <span class="card-mark">В закладках</span>
+                </div>
+                <h3 class="card-title">Сумерки и высокие деревья</h3>
+                <p class="card-desc">По пути к горе Ральф ранит кабана и переживает охотничий азарт. Игра в «свинью» едва не заканчивается настоящим насилием. На вершине мальчики видят фигуру зверя.</p>
+                <div class="card-footer">
+                  <span class="card-tag">охота</span>
+                  <span>8 мин</span>
+                </div>
+              </a>
+            </li>
+            <li class="chapter-card">
+              <a href="glava-8.html" data-chapter-id="glava-8">
+                <div class="card-top">
+                  <span class="card-num">Глава 8</span>
+                  <span class="card-mark">В закладках</span>
+                </div>
+                <h3 class="card-title">Дар темноте</h3>
+                <p class="card-desc">Джек уходит и создаёт собственное племя. Охотники убивают свиноматку и оставляют её голову на колу. Саймон остаётся один на один с «Повелителем мух».</p>
+                <div class="card-footer">
+                  <span class="card-tag">раскол</span>
+                  <span>9 мин</span>
+                </div>
+              </a>
+            </li>
+        </ol>
+      </div>
+
+      <div class="toc-group" data-group="part3">
+        <p class="toc-group-title">Часть III. Крушение</p>
+        <ol class="chapter-grid">
+
+            <li class="chapter-card">
+              <a href="glava-9.html" data-chapter-id="glava-9">
+                <div class="card-top">
+                  <span class="card-num">Глава 9</span>
+                  <span class="card-mark">В закладках</span>
+                </div>
+                <h3 class="card-title">Видение смерти</h3>
+                <p class="card-desc">Саймон поднимается на гору и понимает, что «зверь» — это мёртвый парашютист. Он спешит рассказать остальным, но толпа в грозовом безумии убивает его.</p>
+                <div class="card-footer">
+                  <span class="card-tag">гроза</span>
+                  <span>8 мин</span>
+                </div>
+              </a>
+            </li>
+            <li class="chapter-card">
+              <a href="glava-10.html" data-chapter-id="glava-10">
+                <div class="card-top">
+                  <span class="card-num">Глава 10</span>
+                  <span class="card-mark">В закладках</span>
+                </div>
+                <h3 class="card-title">Раковина и очки</h3>
+                <p class="card-desc">Ральф и Хрюша пытаются осмыслить убийство Саймона. Джек правит своим племенем через страх. Ночью охотники нападают на лагерь и крадут очки.</p>
+                <div class="card-footer">
+                  <span class="card-tag">вина</span>
+                  <span>7 мин</span>
+                </div>
+              </a>
+            </li>
+            <li class="chapter-card">
+              <a href="glava-11.html" data-chapter-id="glava-11">
+                <div class="card-top">
+                  <span class="card-num">Глава 11</span>
+                  <span class="card-mark">В закладках</span>
+                </div>
+                <h3 class="card-title">Замок на скале</h3>
+                <p class="card-desc">Ральф, Хрюша и близнецы идут к Замку на скале, чтобы потребовать вернуть очки. Конфронтация заканчивается гибелью Хрюши и разрушением раковины.</p>
+                <div class="card-footer">
+                  <span class="card-tag">конфронтация</span>
+                  <span>8 мин</span>
+                </div>
+              </a>
+            </li>
+            <li class="chapter-card">
+              <a href="glava-12.html" data-chapter-id="glava-12">
+                <div class="card-top">
+                  <span class="card-num">Глава 12</span>
+                  <span class="card-mark">В закладках</span>
+                </div>
+                <h3 class="card-title">Крик охотников</h3>
+                <p class="card-desc">Ральф прячется в лесу, пока племя Джека устраивает на него облаву и поджигает остров. На берегу он сталкивается с морским офицером.</p>
+                <div class="card-footer">
+                  <span class="card-tag">облава</span>
+                  <span>9 мин</span>
+                </div>
+              </a>
+            </li>
+        </ol>
+      </div>
+
+      <div class="toc-note">
+        <p>Это издание устроено как удобный путеводитель по роману: главы идут в оригинальном порядке, но каждая страница помогает быстро вспомнить события, понять символику и увидеть, как маленькие решения приводят к большому распаду.</p>
+        <p>Подходит для самостоятельного чтения, школьного и студенческого разбора, а также для тех, кто хочет вернуться к книге спустя годы.</p>
+      </div>
+    </section>
+
+    <section class="toc-section" id="extras" aria-label="Дополнительные разделы" style="padding-top:2.5rem;">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">Дополнительно</span>
+          <h2>Справочные разделы</h2>
+        </div>
+      </div>
+      <ol class="chapter-grid">
+        <li class="chapter-card">
+          <a href="personazhi.html">
+            <div class="card-top">
+              <span class="card-num">Справочник</span>
+            </div>
+            <h3 class="card-title">Персонажи</h3>
+            <p class="card-desc">Кто есть кто на острове: Ральф, Хрюша, Джек, Саймон, Роджер, близнецы и другие. Характеры, роли и символическое значение.</p>
+            <div class="card-footer">
+              <span class="card-tag">герои</span>
+              <span>~5 мин</span>
+            </div>
+          </a>
+        </li>
+        <li class="chapter-card">
+          <a href="o-knige.html">
+            <div class="card-top">
+              <span class="card-num">Контекст</span>
+            </div>
+            <h3 class="card-title">О книге</h3>
+            <p class="card-desc">История создания романа, его темы, символы и причины, по которым «Повелитель мух» остаётся одной из важнейших книг XX века.</p>
+            <div class="card-footer">
+              <span class="card-tag">контекст</span>
+              <span>~6 мин</span>
+            </div>
+          </a>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <div class="footer-brand">Повелитель мух</div>
+        <p>Читательское издание-путеводитель по роману Уильяма Голдинга (1954). 12 глав, персонажи, темы и ключевые эпизоды — для удобного чтения и возвращения к тексту.</p>
+        <p>Страницы содержат оригинальные пересказы и комментарии. Короткие цитаты приводятся в учебно-справочных целях.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Навигация в подвале">
+        <a href="index.html">Оглавление</a>
+        <a href="glava-1.html">Начать чтение</a>
+        <a href="personazhi.html">Персонажи</a>
+        <a href="o-knige.html">О книге</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>/**
+ * Book reading UI: theme, font size, progress, bookmarks, nav, TOC filters.
+ * Pure JS, no dependencies.
+ */
+(function () {
+  'use strict';
+
+  var STORAGE_PREFIX = 'lotf:';
+  var THEME_KEY = STORAGE_PREFIX + 'theme';
+  var FONT_KEY = STORAGE_PREFIX + 'fs';
+  var BOOKMARKS_KEY = STORAGE_PREFIX + 'bookmarks';
+  var LAST_READ_KEY = STORAGE_PREFIX + 'lastRead';
+
+  function store(key, value) {
+    try { localStorage.setItem(key, value); } catch (e) { /* ignore */ }
+  }
+  function read(key) {
+    try { return localStorage.getItem(key); } catch (e) { return null; }
+  }
+  function readJSON(key, fallback) {
+    try {
+      var v = localStorage.getItem(key);
+      return v ? JSON.parse(v) : fallback;
+    } catch (e) { return fallback; }
+  }
+  function storeJSON(key, value) {
+    try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) { /* ignore */ }
+  }
+
+  /* ---------- Theme ---------- */
+  var THEMES = ['paper', 'sepia', 'night'];
+
+  function applyTheme(theme) {
+    if (THEMES.indexOf(theme) === -1) theme = 'paper';
+    document.documentElement.setAttribute('data-theme', theme);
+    var btns = document.querySelectorAll('[data-set-theme]');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].setAttribute('aria-pressed', btns[i].getAttribute('data-set-theme') === theme ? 'true' : 'false');
+    }
+    store(THEME_KEY, theme);
+  }
+
+  function initTheme() {
+    var saved = read(THEME_KEY);
+    if (!saved) {
+      saved = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'night' : 'paper';
+    }
+    applyTheme(saved);
+
+    var btns = document.querySelectorAll('[data-set-theme]');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].addEventListener('click', function () {
+        applyTheme(this.getAttribute('data-set-theme'));
+      });
+    }
+  }
+
+  /* ---------- Font size ---------- */
+  var FS_MIN = 0;
+  var FS_MAX = 3;
+  var FS_DEFAULT = 1;
+
+  function applyFontSize(level) {
+    level = parseInt(level, 10);
+    if (isNaN(level) || level < FS_MIN || level > FS_MAX) level = FS_DEFAULT;
+    document.documentElement.setAttribute('data-fs', String(level));
+    store(FONT_KEY, String(level));
+    return level;
+  }
+
+  function initFontSize() {
+    var saved = read(FONT_KEY);
+    var level = (saved !== null) ? parseInt(saved, 10) : FS_DEFAULT;
+    if (isNaN(level)) level = FS_DEFAULT;
+    level = applyFontSize(level);
+
+    var down = document.getElementById('fs-down');
+    var up = document.getElementById('fs-up');
+    if (down) {
+      down.addEventListener('click', function () {
+        level = Math.max(FS_MIN, level - 1);
+        level = applyFontSize(level);
+      });
+    }
+    if (up) {
+      up.addEventListener('click', function () {
+        level = Math.min(FS_MAX, level + 1);
+        level = applyFontSize(level);
+      });
+    }
+  }
+
+  /* ---------- Progress bar ---------- */
+  function initProgress() {
+    var bar = document.getElementById('progress-bar');
+    if (!bar) return;
+
+    function update() {
+      var doc = document.documentElement;
+      var scrollTop = window.pageYOffset || doc.scrollTop || 0;
+      var scrollHeight = doc.scrollHeight - doc.clientHeight;
+      var pct = scrollHeight > 0 ? (scrollTop / scrollHeight) * 100 : 0;
+      bar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+    }
+
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  }
+
+  /* ---------- Mobile nav ---------- */
+  function initMobileNav() {
+    var toggle = document.getElementById('nav-toggle');
+    var nav = document.getElementById('main-nav');
+    var controls = document.getElementById('controls');
+    if (!toggle) return;
+
+    toggle.addEventListener('click', function () {
+      var expanded = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if (nav) nav.classList.toggle('is-open', !expanded);
+      if (controls) controls.classList.toggle('is-open', !expanded);
+    });
+  }
+
+  /* ---------- Bookmarks ---------- */
+  function getBookmarks() {
+    return readJSON(BOOKMARKS_KEY, []);
+  }
+  function saveBookmarks(list) {
+    storeJSON(BOOKMARKS_KEY, list);
+  }
+  function isBookmarked(id) {
+    var list = getBookmarks();
+    for (var i = 0; i < list.length; i++) {
+      if (list[i].id === id) return true;
+    }
+    return false;
+  }
+  function toggleBookmark(item) {
+    var list = getBookmarks();
+    var found = -1;
+    for (var i = 0; i < list.length; i++) {
+      if (list[i].id === item.id) { found = i; break; }
+    }
+    if (found >= 0) {
+      list.splice(found, 1);
+    } else {
+      list.push({ id: item.id, title: item.title, url: item.url });
+    }
+    saveBookmarks(list);
+    return found === -1; // true if now bookmarked
+  }
+  function removeBookmark(id) {
+    var list = getBookmarks();
+    var next = [];
+    for (var i = 0; i < list.length; i++) {
+      if (list[i].id !== id) next.push(list[i]);
+    }
+    saveBookmarks(next);
+  }
+
+  function initBookmarkButton() {
+    var btn = document.getElementById('bookmark-btn');
+    if (!btn) return;
+    var id = btn.getAttribute('data-id');
+    var title = btn.getAttribute('data-title');
+    var url = btn.getAttribute('data-url') || window.location.pathname.split('/').pop();
+    if (!id) return;
+
+    function sync() {
+      var on = isBookmarked(id);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var label = btn.querySelector('.bm-label');
+      if (label) label.textContent = on ? 'В закладках' : 'В закладки';
+    }
+
+    sync();
+    btn.addEventListener('click', function () {
+      toggleBookmark({ id: id, title: title, url: url });
+      sync();
+    });
+  }
+
+  function initBookmarksList() {
+    var container = document.getElementById('bookmarks-section');
+    var listEl = document.getElementById('bookmark-list');
+    if (!container || !listEl) return;
+
+    function render() {
+      var list = getBookmarks();
+      listEl.innerHTML = '';
+      if (!list.length) {
+        container.classList.remove('has-items');
+        return;
+      }
+      container.classList.add('has-items');
+      for (var i = 0; i < list.length; i++) {
+        (function (item) {
+          var li = document.createElement('li');
+          var link = document.createElement('a');
+          link.href = item.url;
+          link.textContent = item.title;
+          var removeBtn = document.createElement('button');
+          removeBtn.type = 'button';
+          removeBtn.className = 'bm-remove';
+          removeBtn.textContent = 'Убрать';
+          removeBtn.setAttribute('aria-label', 'Убрать закладку: ' + item.title);
+          removeBtn.addEventListener('click', function () {
+            removeBookmark(item.id);
+            render();
+            markTocBookmarks();
+          });
+          li.appendChild(link);
+          li.appendChild(removeBtn);
+          listEl.appendChild(li);
+        })(list[i]);
+      }
+    }
+    render();
+  }
+
+  function markTocBookmarks() {
+    var cards = document.querySelectorAll('[data-chapter-id]');
+    if (!cards.length) return;
+    var list = getBookmarks();
+    var ids = {};
+    for (var i = 0; i < list.length; i++) ids[list[i].id] = true;
+    for (var j = 0; j < cards.length; j++) {
+      var id = cards[j].getAttribute('data-chapter-id');
+      var isMarked = !!ids[id];
+      cards[j].classList.toggle('is-bookmarked', isMarked);
+    }
+  }
+
+  /* ---------- Last read ---------- */
+  function initLastReadTracking() {
+    var body = document.body;
+    var pageId = body.getAttribute('data-page-id');
+    var pageTitle = body.getAttribute('data-page-title');
+    var pageUrl = body.getAttribute('data-page-url');
+    if (!pageId || !pageTitle) return;
+    storeJSON(LAST_READ_KEY, { id: pageId, title: pageTitle, url: pageUrl || window.location.pathname.split('/').pop() });
+  }
+
+  function initResumeLink() {
+    var container = document.getElementById('resume-link');
+    var anchor = document.getElementById('resume-anchor');
+    if (!container || !anchor) return;
+    var last = readJSON(LAST_READ_KEY, null);
+    if (!last || !last.url || !last.title) return;
+    // Don't show if it's just the home page
+    if (last.id === 'home') return;
+    anchor.href = last.url;
+    anchor.textContent = last.title;
+    container.classList.add('visible');
+  }
+
+  /* ---------- TOC filter ---------- */
+  function initTocFilter() {
+    var chips = document.querySelectorAll('[data-filter]');
+    if (!chips.length) return;
+    var groups = document.querySelectorAll('[data-group]');
+
+    function apply(filter) {
+      for (var i = 0; i < chips.length; i++) {
+        var on = chips[i].getAttribute('data-filter') === filter;
+        chips[i].setAttribute('aria-pressed', on ? 'true' : 'false');
+      }
+      for (var g = 0; g < groups.length; g++) {
+        var groupName = groups[g].getAttribute('data-group');
+        var show = (filter === 'all' || filter === groupName);
+        groups[g].hidden = !show;
+      }
+    }
+
+    for (var i = 0; i < chips.length; i++) {
+      chips[i].addEventListener('click', function () {
+        apply(this.getAttribute('data-filter'));
+      });
+    }
+  }
+
+  /* ---------- Smooth anchor focus ---------- */
+  function initHashFocus() {
+    if (!window.location.hash) return;
+    var el = document.querySelector(window.location.hash);
+    if (el && !el.hasAttribute('tabindex')) {
+      el.setAttribute('tabindex', '-1');
+      el.focus({ preventScroll: true });
+    }
+  }
+
+  /* ---------- Init ---------- */
+  function init() {
+    initTheme();
+    initFontSize();
+    initProgress();
+    initMobileNav();
+    initBookmarkButton();
+    initBookmarksList();
+    markTocBookmarks();
+    initLastReadTracking();
+    initResumeLink();
+    initTocFilter();
+    initHashFocus();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+</script>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+</html>
