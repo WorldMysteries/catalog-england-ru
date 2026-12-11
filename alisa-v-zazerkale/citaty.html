@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="zaz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Реплики Зазеркалья — цитаты</title>
+<meta name="description" content="Двадцать цитат из «Алисы в Зазеркалье»: Королевы, Шалтай-Болтай, Тредлди и Тралли, Белый Рыцарь — с фильтром, копированием и случайной строкой.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oranienbaum&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .q-hero { max-width: var(--maxw); margin: 0 auto; padding: clamp(34px,6vw,64px) 24px 10px; }
+  .bigq { border: 1px solid var(--line-strong); background: linear-gradient(160deg, var(--panel-2), var(--panel)); padding: clamp(26px,4vw,46px); position: relative; overflow: hidden; }
+  .bigq::before { content: "“"; position: absolute; left: 12px; top: -30px; font-family: var(--ff-display); font-size: 200px; color: var(--crimson); opacity: .18; }
+  .bigq p { font-family: var(--ff-display); font-size: clamp(1.5rem,3.4vw,2.5rem); line-height: 1.25; margin: 0 0 18px; max-width: 28ch; }
+  .bigq .by { font-family: var(--ff-mono); font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--crimson); }
+  .qcard.mirror p { font-family: var(--ff-display); font-size: 1.25rem; }
+</style>
+</head>
+<body>
+<a class="skip" href="#wall">К цитатам</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html"><span class="brand-mark"></span>
+      <span><span class="brand-t">Сквозь&nbsp;зеркало</span><br><span class="brand-s">Lewis Carroll · 1871</span></span></a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="kniga.html" data-page="kniga">Книга</a>
+      <a href="personazhi.html" data-page="cast">Герои</a>
+      <a href="shahmaty.html" data-page="game">Партия</a>
+      <a href="slovar.html" data-page="words">Стихи и слова</a>
+      <a href="citaty.html" data-page="quotes">Цитаты</a>
+      <a href="karroll.html" data-page="carroll">Кэрролл</a>
+      <button class="theme-btn" data-theme-toggle><i class="fa-solid fa-circle-half-stroke"></i><span>Зазеркалье</span></button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="q-hero">
+    <div class="sec-head" style="grid-template-columns:minmax(0,1fr) minmax(0,.8fr); margin-bottom:26px">
+      <div><p class="kicker">Реплики</p><h1 class="h-l">Двадцать фраз,<br>которые пережили книгу</h1></div>
+      <p class="lead">Здесь собрано то, что цитируют, даже не открывав книгу, — и несколько строк, которые почему-то забывают. Нажмите «случайная» или отфильтруйте по говорящему.</p>
+    </div>
+    <div class="bigq" data-reveal>
+      <p id="bq">—</p>
+      <span class="by" id="bqBy">—</span>
+      <div class="flexrow" style="margin-top:26px">
+        <button class="btn btn-solid" id="rnd"><i class="fa-solid fa-shuffle"></i> Случайная реплика</button>
+        <button class="btn" id="cpy"><i class="fa-regular fa-copy"></i> Скопировать</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="wall" style="padding-top:20px">
+    <div class="flexrow" style="justify-content:space-between; margin-bottom:26px">
+      <div class="filters" id="f"></div>
+      <div class="searchwrap">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input id="q" type="search" placeholder="искать по словам…" aria-label="Поиск по цитатам">
+      </div>
+    </div>
+    <div class="quotes" id="grid"></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="fboard"></div>
+  <div style="max-width:var(--maxw);margin:0 auto;padding:22px 24px" class="flexrow">
+    <span class="mono">текст в адаптированном пересказе · оригиналы — общественное достояние</span>
+    <a class="btn" style="margin-left:auto" href="kniga.html">Читать книгу <i class="fa-solid fa-book-open"></i></a>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+<script>
+ZG.mountChrome('quotes');
+const Q = [
+  { x: 'Ни капли воображения!', by: 'Красная Королева', g: 'I' },
+  { x: 'Здесь, чтобы остаться на месте, надо бежать изо всех сил. А если хочешь попасть в другое место — беги вдвое быстрее.', by: 'Красная Королева', g: 'II' },
+  { x: 'Если бы это было так, то было бы; а раз оно не так — значит, не так. В этом и логика.', by: 'Тралли', g: 'IV' },
+  { x: 'Вопрос не в том, что слова значат, а в том, кто здесь хозяин.', by: 'Шалтай-Болтай', g: 'VI' },
+  { x: 'Когда я плачу за слово, оно стоит дороже.', by: 'Шалтай-Болтай', g: 'VI' },
+  { x: 'Я не люблю объяснять дважды: один раз — это вежливость, второй — это уже спор.', by: 'Шалтай-Болтай', g: 'VI' },
+  { x: 'Если ты знаешь значение каждого слова, ты уже почти согласен.', by: 'Шалтай-Болтай', g: 'VI' },
+  { x: 'Дикий? Дикий, пока не подойдёшь близко.', by: 'Единорог', g: 'VII' },
+  { x: 'Я существую по четвергам. А четверг приходит редко.', by: 'Посланник', g: 'VII' },
+  { x: 'Мне платят и за то, чтобы работать, и за то, чтобы не работать. Значит, работать мне невыгодно.', by: 'Посланник', g: 'VII' },
+  { x: 'Иногда он не едет по струнке — зато я езжу. Так мы договариваемся.', by: 'Белый Рыцарь', g: 'VIII' },
+  { x: 'Не плачь. Я куплю тебе кота, чтобы ты перестала плакать.', by: 'Белый Рыцарь', g: 'VIII' },
+  { x: 'Я репетирую речь: я скажу её только один раз, и потом не смогу.', by: 'Белый Рыцарь', g: 'VIII' },
+  { x: 'Песня называется «Глаза Хаддоков», но на самом деле это не так: её называют иначе, а печатают под третьим именем.', by: 'Белый Рыцарь', g: 'VIII' },
+  { x: 'Сначала приговор — потом обвинение.', by: 'Красная Королева', g: 'X' },
+  { x: 'Голову с плеч! Голову с —', by: 'Красная Королева', g: 'X' },
+  { x: 'Варенье вчера и варенье завтра. А сегодня варенья не бывает.', by: 'Белая Королева', g: 'IX' },
+  { x: 'Сегодня ведь никогда не приходится на «какой-нибудь другой день», согласитесь.', by: 'Белая Королева', g: 'IX' },
+  { x: 'Тут я! — и с этими словами она оказалась в супнице.', by: 'Белая Королева', g: 'X' },
+  { x: 'Скажи честно, Китти: кто из нас теперь настоящий?', by: 'Алиса', g: 'XI' },
+  { x: 'А жизнь — что такое, как не сон?', by: 'из финала', g: 'XII' }
+];
+const grid = document.getElementById('grid');
+const names = ['все'].concat([...new Set(Q.map(q => q.by))]);
+let who = 'все', query = '';
+
+document.getElementById('f').innerHTML = names.map(n =>
+  '<button class="chip' + (n === 'все' ? ' on' : '') + '" data-w="' + n + '">' + (n === 'все' ? 'Все говорящие' : n) + '</button>').join('');
+
+function render() {
+  const list = Q.filter(q => (who === 'все' || q.by === who) &&
+    (!query || (q.x + q.by).toLowerCase().includes(query)));
+  grid.innerHTML = list.map((q, i) =>
+    '<figure class="qcard mirror" data-reveal style="transition-delay:' + (i % 4) * 60 + 'ms">' +
+    '<button class="copy" data-i="' + Q.indexOf(q) + '" title="Скопировать"><i class="fa-regular fa-copy"></i></button>' +
+    '<p>' + q.x + '</p><figcaption class="by">' + q.by + ' · глава ' + q.g + '</figcaption></figure>').join('');
+  grid.querySelectorAll('.copy').forEach(b => b.addEventListener('click', () => {
+    const q = Q[+b.dataset.i];
+    ZG.copy('«' + q.x + '» — ' + q.by + ' («Сквозь зеркало», гл. ' + q.g + ')');
+    b.innerHTML = '<i class="fa-solid fa-check"></i>';
+    setTimeout(() => b.innerHTML = '<i class="fa-regular fa-copy"></i>', 1200);
+  }));
+  ZG.reveals();
+}
+document.getElementById('f').addEventListener('click', e => {
+  const b = e.target.closest('.chip'); if (!b) return;
+  who = b.dataset.w;
+  document.querySelectorAll('#f .chip').forEach(c => c.classList.toggle('on', c === b));
+  render();
+});
+document.getElementById('q').addEventListener('input', e => { query = e.target.value.trim().toLowerCase(); render(); });
+
+function random() {
+  const q = Q[(Math.random() * Q.length) | 0];
+  document.getElementById('bq').textContent = '«' + q.x + '»';
+  document.getElementById('bqBy').textContent = q.by + ' · глава ' + q.g;
+  document.getElementById('cpy').dataset.txt = '«' + q.x + '» — ' + q.by + ' («Сквозь зеркало», гл. ' + q.g + ')';
+}
+document.getElementById('rnd').addEventListener('click', random);
+document.getElementById('cpy').addEventListener('click', e => {
+  ZG.copy(e.currentTarget.dataset.txt, () => { e.currentTarget.innerHTML = '<i class="fa-solid fa-check"></i> скопировано'; setTimeout(() => e.currentTarget.innerHTML = '<i class="fa-regular fa-copy"></i> Скопировать', 1400); });
+});
+random(); render();
+</script>
+</body>
+</html>

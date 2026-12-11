@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="zaz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Герои Зазеркалья — персонажи и их клетки</title>
+<meta name="description" content="Четырнадцать фигур зеркальной страны: Королевы, Шалтай-Болтай, Белый Рыцарь, братья-двойняшки — с клетками, главами и репликами.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oranienbaum&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .cast-hero { max-width: var(--maxw); margin: 0 auto; padding: clamp(36px,6vw,72px) 24px 20px; display: grid; grid-template-columns: minmax(0,1.1fr) minmax(0,.9fr); gap: 40px; align-items: end; }
+  @media (max-width: 900px){ .cast-hero{grid-template-columns:1fr} }
+  .sidelegend { display: flex; gap: 16px; flex-wrap: wrap; }
+  .sidelegend span { font-family: var(--ff-mono); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+  .sidelegend b { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; }
+  .count-line { font-family: var(--ff-mono); font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); margin: 18px 0; }
+  .drawer .roles { display: grid; gap: 12px; margin-top: 20px; }
+  .drawer .roles div { border-top: 1px solid var(--line); padding-top: 10px; }
+  .drawer .roles span { font-family: var(--ff-mono); font-size: 10px; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); display: block; }
+  .empty { padding: 60px 0; text-align: center; color: var(--muted); font-family: var(--ff-display); font-size: 1.6rem; }
+</style>
+</head>
+<body>
+<a class="skip" href="#cast">К героям</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html"><span class="brand-mark"></span>
+      <span><span class="brand-t">Сквозь&nbsp;зеркало</span><br><span class="brand-s">Lewis Carroll · 1871</span></span></a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="kniga.html" data-page="kniga">Книга</a>
+      <a href="personazhi.html" data-page="cast">Герои</a>
+      <a href="shahmaty.html" data-page="game">Партия</a>
+      <a href="slovar.html" data-page="words">Стихи и слова</a>
+      <a href="citaty.html" data-page="quotes">Цитаты</a>
+      <a href="karroll.html" data-page="carroll">Кэрролл</a>
+      <button class="theme-btn" data-theme-toggle><i class="fa-solid fa-circle-half-stroke"></i><span>Зазеркалье</span></button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="cast-hero">
+    <div>
+      <p class="kicker">Галерея</p>
+      <h1 class="h-l">Кто ходит<br>по этой доске</h1>
+    </div>
+    <div>
+      <p class="lead">В Зазеркалье все — фигуры, но никто не знает, чей он ход. У каждого здесь своя клетка, свой цвет и ровно одна реплика, которую помнят дольше самой книги.</p>
+      <div class="sidelegend">
+        <span><b style="background:var(--ink)"></b>белые</span>
+        <span><b style="background:var(--crimson)"></b>красные</span>
+        <span><b style="background:var(--gold)"></b>вне цвета</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:16px">
+    <div class="flexrow" style="justify-content:space-between; margin-bottom:8px">
+      <div class="filters" id="filters">
+        <button class="chip on" data-f="all">Все</button>
+        <button class="chip" data-f="white">Белые</button>
+        <button class="chip side" data-f="red">Красные</button>
+        <button class="chip" data-f="neutral">Вне цвета</button>
+      </div>
+      <div class="searchwrap">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input id="q" type="search" placeholder="имя, клетка, глава…" aria-label="Поиск по героям">
+      </div>
+    </div>
+    <p class="count-line" id="count"></p>
+    <div class="cast" id="cast"></div>
+    <p class="empty" id="empty" hidden>Такого героя в Зазеркалье нет. Попробуйте «королева».</p>
+  </section>
+</main>
+
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Карточка героя">
+  <div class="veil" data-close></div>
+  <div class="panelx" id="panelx"></div>
+</div>
+
+<footer class="footer">
+  <div class="fboard"></div>
+  <div style="max-width:var(--maxw);margin:0 auto;padding:22px 24px" class="flexrow">
+    <span class="mono">© <span data-year></span> · Сквозь зеркало</span>
+    <a class="btn" style="margin-left:auto" href="citaty.html">Реплики целиком <i class="fa-solid fa-quote-right"></i></a>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+<script src="data/personazhi.js"></script>
+<script>
+ZG.mountChrome('cast');
+const P = window.PERSONAZHI, castEl = document.getElementById('cast');
+const R = { I:1, II:2, III:3, IV:4, V:5, VI:6, VII:7, VIII:8, IX:9, X:10, XI:11, XII:12 };
+function gnum(s) { const first = (s || '').split('·')[0].trim().toUpperCase(); return R[first] || 1; }
+let filter = 'all', query = '';
+
+function render() {
+  castEl.innerHTML = '';
+  const list = P.filter(p => {
+    const okF = filter === 'all' || p.side === filter;
+    const s = (p.name + p.en + p.role + p.short + p.sq + p.glava).toLowerCase();
+    return okF && (!query || s.includes(query));
+  });
+  document.getElementById('empty').hidden = list.length > 0;
+  document.getElementById('count').textContent = 'показано ' + list.length + ' из ' + P.length;
+  list.forEach((p, i) => {
+    const b = document.createElement('button');
+    b.className = 'cast-item'; b.style.transitionDelay = (i % 6) * 55 + 'ms';
+    const col = p.side === 'red' ? 'var(--crimson)' : p.side === 'white' ? 'var(--ink)' : 'var(--gold)';
+    b.innerHTML =
+      '<div class="ph"><img loading="lazy" src="' + p.img + '" alt=""><span class="glyph" style="color:' + col + '">' + p.glyph + '</span>' +
+      '<span class="sq-lab">' + p.sq + '</span></div>' +
+      '<div class="bd"><span class="role">' + p.role + '</span><h3>' + p.name + '</h3>' +
+      '<p class="tag">' + p.short + '</p>' +
+      '<p class="mono" style="margin:12px 0 0; color:var(--muted)">главы ' + p.glava + '</p></div>';
+    b.addEventListener('click', () => open(p.id));
+    castEl.appendChild(b);
+  });
+}
+function open(id) {
+  const p = P.find(x => x.id === id); if (!p) return;
+  location.hash = p.id;
+  document.getElementById('panelx').innerHTML =
+    '<button class="close" data-close aria-label="Закрыть"><i class="fa-solid fa-xmark"></i></button>' +
+    '<div style="font-size:30px; color:var(--crimson); letter-spacing:.2em">' + p.glyph + '</div>' +
+    '<h2 class="h-m" style="margin:10px 0 4px">' + p.name + '</h2>' +
+    '<p class="mono">' + p.en + ' · ' + p.role + '</p>' +
+    '<img src="' + p.img + '" alt="" style="width:100%; margin:22px 0 0; border:1px solid var(--line); filter:grayscale(.35) contrast(1.05)">' +
+    '<p style="margin-top:20px">' + p.long + '</p>' +
+    '<div class="quote-in">«' + p.quote + '»</div>' +
+    '<div class="roles">' +
+      '<div><span>клетка</span>' + p.sq + '</div>' +
+      '<div><span>главы</span>' + p.glava + '</div>' +
+      '<div><span>цвет</span>' + (p.side === 'red' ? 'красные' : p.side === 'white' ? 'белые' : 'вне цвета') + '</div>' +
+      '<div><span>заметка</span>' + p.fact + '</div>' +
+    '</div>' +
+    '<div class="flexrow" style="margin-top:26px"><a class="btn" href="kniga.html?glava=' + gnum(p.glava) + '"><i class="fa-solid fa-book-open"></i> К главе</a>' +
+    '<button class="btn" data-copy="«' + p.quote.replace(/"/g, '') + '» — ' + p.name + '"><i class="fa-regular fa-copy"></i> Скопировать реплику</button></div>';
+  document.getElementById('drawer').classList.add('open');
+  bindDrawer();
+}
+function bindDrawer() {
+  document.querySelectorAll('#drawer [data-close]').forEach(b => b.onclick = () => document.getElementById('drawer').classList.remove('open'));
+  document.querySelectorAll('#drawer [data-copy]').forEach(b => b.onclick = () => { ZG.copy(b.dataset.copy, () => { b.innerHTML = '<i class="fa-solid fa-check"></i> готово'; }); });
+}
+document.getElementById('filters').addEventListener('click', e => {
+  const b = e.target.closest('.chip'); if (!b) return;
+  filter = b.dataset.f;
+  document.querySelectorAll('#filters .chip').forEach(c => c.classList.toggle('on', c === b));
+  render();
+});
+document.getElementById('q').addEventListener('input', e => { query = e.target.value.trim().toLowerCase(); render(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') document.getElementById('drawer').classList.remove('open'); });
+render();
+if (location.hash.length > 1) open(location.hash.slice(1));
+window.addEventListener('hashchange', () => location.hash.length > 1 && open(location.hash.slice(1)));
+</script>
+</body>
+</html>

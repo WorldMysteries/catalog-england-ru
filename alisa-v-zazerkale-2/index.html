@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Алиса в Зазеркалье — Льюис Кэрролл</title>
+  <meta name="description" content="Многостраничное издание сказки Льюиса Кэрролла «Алиса в Зазеркалье» (1871): пролог, двенадцать глав с заметками, финальный акростих, интерактивная шахматная партия, словарь героев, три темы оформления и закладки.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+  <script>try{var t=localStorage.getItem('lg_theme_fast');if(t&&t!=='paper')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="index.html">
+  <a class="skip-link" href="#content">Перейти к оглавлению</a>
+
+  <header id="site-header" class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">Алиса в Зазеркалье</a>
+      <nav class="header-nav" aria-label="Разделы издания">
+        <a href="index.html" aria-current="page">Оглавление</a>
+        <a href="shahmaty.html">Шахматы</a>
+        <a href="personazhi.html">Герои и места</a>
+        <a href="o-knige.html">О книге</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main" id="content">
+    <section class="hero-spread" aria-labelledby="book-title">
+      <div>
+        <p class="eyebrow">Льюис Кэрролл · 1871</p>
+        <h1 class="hero-title" id="book-title">Алиса в Зазеркалье</h1>
+        <p class="hero-subtitle">и что там увидела Алиса</p>
+        <p class="hero-lead">Многостраничное издание сказки для спокойного чтения: пролог с посвящением, двенадцать глав&nbsp;— от зимнего камина и Сада живых цветов до Белого Рыцаря и короны на восьмом поле,&nbsp;— прощальный акростих, интерактивная шахматная партия и словарь героев. Три темы оформления, настройка шрифта, закладки и сохранение прогресса работают прямо в браузере.</p>
+        <blockquote class="hero-quote">
+          <p>«Давай играть, Китти, как будто стекло стало вдруг мягким, как кисея, так что мы можем пройти насквозь. Смотри, оно уже начало превращаться во что-то вроде тумана…»</p>
+        </blockquote>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="glava-01.html">Начать чтение</a>
+          <a class="btn" id="btn-resume" href="glava-01.html" hidden>Продолжить чтение</a>
+          <a class="btn btn-subtle" style="min-height:42px;padding:0 16px;" href="prolog.html">С пролога</a>
+        </div>
+      </div>
+
+      <figure class="hero-plate">
+        <svg viewBox="0 0 400 324" role="img" aria-label="Арочное каминное зеркало с шахматным полем в глубине, белой пешкой под тенью короны, часами и чёрным котёнком">
+          <defs>
+            <clipPath id="mirror-clip">
+              <path d="M88 264 V136 a112 92 0 0 1 224 0 V264 Z"/>
+            </clipPath>
+          </defs>
+          <rect width="400" height="324" fill="var(--art-bg)"/>
+          <g stroke="var(--art-mid)" stroke-width="0.7" opacity="0.16">
+            <line x1="40" y1="0" x2="40" y2="264"/>
+            <line x1="80" y1="0" x2="80" y2="264"/>
+            <line x1="320" y1="0" x2="320" y2="264"/>
+            <line x1="360" y1="0" x2="360" y2="264"/>
+          </g>
+
+          <!-- Внешняя золочёная рама зеркала -->
+          <circle cx="200" cy="24" r="7" fill="var(--art-gold)"/>
+          <path d="M72 264 V134 a128 106 0 0 1 256 0 V264 Z" fill="var(--art-gold)"/>
+          <path d="M81 264 V135 a119 98 0 0 1 238 0 V264 Z" fill="var(--art-ink)" opacity="0.22"/>
+
+          <!-- Мир внутри зеркала -->
+          <g clip-path="url(#mirror-clip)">
+            <rect x="84" y="40" width="232" height="142" fill="var(--art-slate)" opacity="0.22"/>
+            <circle cx="248" cy="100" r="24" fill="var(--art-gold)" opacity="0.32"/>
+            <path d="M244 80 a18 18 0 1 0 18 29 a14 14 0 1 1 -18 -29 Z" fill="var(--art-gold)"/>
+            <circle cx="140" cy="96" r="2.2" fill="var(--art-gold)"/>
+            <circle cx="164" cy="76" r="1.6" fill="var(--art-gold)"/>
+            <circle cx="276" cy="134" r="1.8" fill="var(--art-gold)"/>
+
+            <!-- Холм горизонта и уходящая шахматная перспектива -->
+            <rect x="84" y="176" width="232" height="90" fill="var(--art-light)"/>
+            <g fill="var(--art-accent)" opacity="0.82">
+              <polygon points="84,176 142,176 122,196 58,196"/>
+              <polygon points="200,176 258,176 278,196 200,196"/>
+              <polygon points="122,196 200,196 200,224 94,224"/>
+              <polygon points="278,196 340,196 364,224 306,224"/>
+              <polygon points="50,224 94,224 66,264 16,264"/>
+              <polygon points="200,224 306,224 338,264 200,264"/>
+            </g>
+            <line x1="84" y1="176" x2="316" y2="176" stroke="var(--art-ink)" stroke-width="1.2" opacity="0.5"/>
+
+            <!-- Лёгкая корона над белой пешкой -->
+            <path d="M181 131 L177 115 L191 123 L200 109 L209 123 L223 115 L219 131 Z" fill="var(--art-gold)" opacity="0.9"/>
+
+            <!-- Белая пешка (Алиса) -->
+            <g transform="translate(174 140)">
+              <circle cx="26" cy="18" r="13" fill="var(--art-light)" stroke="var(--art-ink)" stroke-width="2.1"/>
+              <rect x="14" y="31" width="24" height="6" rx="3" fill="var(--art-light)" stroke="var(--art-ink)" stroke-width="1.8"/>
+              <path d="M17 37 h18 l8 36 h-34 z" fill="var(--art-light)" stroke="var(--art-ink)" stroke-width="2.1" stroke-linejoin="round"/>
+              <rect x="4" y="73" width="44" height="9" rx="3" fill="var(--art-light)" stroke="var(--art-ink)" stroke-width="2.1"/>
+            </g>
+
+            <!-- Блики тающего серебряного стекла -->
+            <path d="M98 214 L182 58 M124 238 L224 56 M240 248 L314 114" stroke="var(--art-light)" stroke-width="4" stroke-linecap="round" opacity="0.28"/>
+          </g>
+
+          <!-- Каминная полка -->
+          <rect x="0" y="264" width="400" height="12" fill="var(--art-mid)"/>
+          <rect x="0" y="276" width="400" height="48" fill="var(--art-bg-2)"/>
+          <line x1="0" y1="264" x2="400" y2="264" stroke="var(--art-ink)" stroke-width="2.2"/>
+          <path d="M116 324 V302 a84 22 0 0 1 168 0 V324 Z" fill="var(--art-accent)" opacity="0.16"/>
+
+          <!-- Каминные часы слева -->
+          <g transform="translate(26 226)">
+            <rect x="0" y="6" width="38" height="32" rx="6" fill="var(--art-ink)" opacity="0.88"/>
+            <circle cx="19" cy="22" r="10.5" fill="var(--art-light)"/>
+            <path d="M19 16 v6 l4 2" stroke="var(--art-ink)" stroke-width="1.5" stroke-linecap="round"/>
+          </g>
+
+          <!-- Котёнок Китти справа смотрит в зеркало -->
+          <g transform="translate(314 222)" fill="var(--art-ink)">
+            <ellipse cx="28" cy="31" rx="15" ry="11"/>
+            <circle cx="20" cy="17" r="9.5"/>
+            <polygon points="13,12 14,3 20,9"/>
+            <polygon points="21,9 26,3 27,12"/>
+            <path d="M42 32 c14 -3 17 -17 9 -22" stroke="var(--art-ink)" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+            <circle cx="58" cy="36" r="6" fill="var(--art-accent)"/>
+          </g>
+        </svg>
+        <figcaption>Зазеркальный дом и дорога белой пешки · 18 страниц издания</figcaption>
+      </figure>
+    </section>
+
+    <div class="reading-strip" aria-label="Состояние чтения">
+      <div class="strip-progress">
+        <span id="home-progress-text">Прочитано <strong>0</strong> из 14 · Закладок: <strong>0</strong></span>
+        <div class="strip-track" aria-hidden="true"><span id="home-progress-fill"></span></div>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:14px;">
+        <a href="shahmaty.html">Шахматная доска ♞</a>
+        <a href="personazhi.html">Герои и места</a>
+      </div>
+    </div>
+
+    <section class="toc-section" id="toc" aria-labelledby="toc-heading">
+      <div class="toc-toolbar">
+        <h2 class="toc-heading" id="toc-heading">Оглавление</h2>
+        <div class="toc-controls">
+          <label class="sr-only" for="toc-search">Поиск по главам и героям</label>
+          <input class="search-input" id="toc-search" type="search" placeholder="Поиск главы или героя…">
+        </div>
+      </div>
+
+      <div class="filter-pills" role="group" aria-label="Разделы оглавления">
+        <button type="button" class="pill" data-toc-filter="all" aria-pressed="true">Все страницы</button>
+        <button type="button" class="pill" data-toc-filter="prolog" aria-pressed="false">Пролог</button>
+        <button type="button" class="pill" data-toc-filter="part1" aria-pressed="false">Главы I–VI</button>
+        <button type="button" class="pill" data-toc-filter="part2" aria-pressed="false">Главы VII–XII</button>
+        <button type="button" class="pill" data-toc-filter="extra" aria-pressed="false">Эпилог и приложения</button>
+      </div>
+
+      <section class="toc-group" data-group="prolog">
+        <h3>Пролог</h3>
+        <ol class="toc-list">
+          <li class="toc-item" data-file="prolog.html" data-keywords="посвящение стихи щепкина-куперник шахматная задача предисловие">
+            <a class="toc-link" href="prolog.html">
+              <span class="toc-num">Пр.</span>
+              <span>
+                <span class="toc-title">Посвящение и шахматная задача</span>
+                <span class="toc-desc">Вступительное стихотворение «Моё дитя с безоблачным челом…» (пер. Т. Щепкиной-Куперник, 1924) и записка автора о партии на 64 клетках.</span>
+              </span>
+              <span class="toc-tag-wrap">
+                <span class="toc-tag">d2 · 4 мин</span>
+                <span class="toc-status" hidden></span>
+              </span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <section class="toc-group" data-group="part1">
+        <h3>Часть I · Белые поля — от камина до Шалтая-Болтая</h3>
+        <ol class="toc-list">
+          <li class="toc-item" data-file="glava-01.html" data-keywords="китти снежок дина зеркало камин бармаглот джаббервоки стих">
+            <a class="toc-link" href="glava-01.html">
+              <span class="toc-num">I</span>
+              <span>
+                <span class="toc-title">Глава I. Зазеркальный дом</span>
+                <span class="toc-desc">Снежный вечер 4 ноября, чёрный котёнок Китти, шаг сквозь тающее каминное стекло, живые шахматы в пепле и «Бармаглот» с интерактивным зеркалом.</span>
+              </span>
+              <span class="toc-tag-wrap">
+                <span class="toc-tag">дом · 9 мин</span>
+                <span class="toc-status" hidden></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item" data-file="glava-02.html" data-keywords="тигровая лилия роза маргаритки чёрная красная королева бег на месте">
+            <a class="toc-link" href="glava-02.html">
+              <span class="toc-num">II</span>
+              <span>
+                <span class="toc-title">Глава II. Сад живых цветов</span>
+                <span class="toc-desc">Говорящая клумба, упрямые тропинки, первая встреча с Чёрной Королевой и знаменитый бег изо всех сил, чтобы удержаться на одном месте.</span>
+              </span>
+              <span class="toc-tag-wrap">
+                <span class="toc-tag">d2 · 8 мин</span>
+                <span class="toc-status" hidden></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item" data-file="glava-03.html" data-keywords="поезд кондуктор комар бабочка лошадка лес без имён оленёнок">
+            <a class="toc-link" href="glava-03.html">
+              <span class="toc-num">III</span>
+              <span>
+                <span class="toc-title">Глава III. Зазеркальные насекомые</span>
+                <span class="toc-desc">Двойной первый ход пешки на поезде без билета, грустный Комар, Бабочка-Слойка и тихий лес, где Алиса и Оленёнок забывают свои имена.</span>
+              </span>
+              <span class="toc-tag-wrap">
+                <span class="toc-tag">d4 · 8 мин</span>
+                <span class="toc-status" hidden></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item" data-file="glava-04.html" data-keywords="близнецы тюлень морж плотник устрицы погремушка ворон сон короля">
+            <a class="toc-link" href="glava-04.html">
+              <span class="toc-num">IV</span>
+              <span>
+                <span class="toc-title">Глава IV. Труляля и Траляля</span>
+                <span class="toc-desc">Два одинаковых братца под деревом, баллада «Тюлень и Плотник», спор у изголовья спящего Чёрного Короля и комическая дуэль из-за погремушки.</span>
+              </span>
+              <span class="toc-tag-wrap">
+                <span class="toc-tag">d4 · 10 мин</span>
+                <span class="toc-status" hidden></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item" data-file="glava-05.html" data-keywords="белая королева шаль варенье овца лавка лодка камыши яйцо">
+            <a class="toc-link" href="glava-05.html">
+              <span class="toc-num">V</span>
+              <span>
+                <span class="toc-title">Глава V. Шерсть и вода</span>
+                <span class="toc-desc">Белая Королева с памятью о будущем и вареньем «на вчера и на завтра», превращение в старую Овцу, плавание за камышами и растущее яйцо.</span>
+              </span>
+              <span class="toc-tag-wrap">
+                <span class="toc-tag">d5 · 9 мин</span>
+                <span class="toc-status" hidden></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item" data-file="glava-06.html" data-keywords="стена яйцо галстук не-день рождения слова бумажники бармаглот толкование">
+            <a class="toc-link" href="glava-06.html">
+              <span class="toc-num">VI</span>
+              <span>
+                <span class="toc-title">Глава VI. Шалтай-Болтай</span>
+                <span class="toc-desc">Самодовольный философ на узкой стене, 364 не-дня рождения, спор «кто здесь хозяин — слово или я» и разбор строфы из «Бармаглота».</span>
+              </span>
+              <span class="toc-tag-wrap">
+                <span class="toc-tag">d6 · 9 мин</span>
+                <span class="toc-status" hidden></span>
+              </span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <section class="toc-group" data-group="part2">
+        <h3>Часть II · Королевский путь — до восьмой горизонтали</h3>
+        <ol class="toc-list">
+          <li class="toc-item" data-file="glava-07.html" data-keywords="белый король конница рать заяц болванщик гонцы корона пирог">
+            <a class="toc-link" href="glava-07.html">
+              <span class="toc-num">VII</span>
+              <span>
+                <span class="toc-title">Глава VII. Лев и Единорог</span>
+                <span class="toc-desc">Белый Король и умение «увидеть Никого», гонцы Зай Атс и Болванс Чик, договор о взаимной вере с Единорогом и несговорчивый пирог.</span>
+              </span>
+              <span class="toc-tag-wrap">
+                <span class="toc-tag">d6 · 8 мин</span>
+                <span class="toc-status" hidden></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item" data-file="glava-08.html" data-keywords="белый рыцарь чёрный рыцарь поединок изобретения песня глаза пикши шах">
+            <a class="toc-link" href="glava-08.html">
+              <span class="toc-num">VIII</span>
+              <span>
+                <span class="toc-title">Глава VIII. «Это я сам придумал»</span>
+                <span class="toc-desc">Поединок двух Рыцарей, мышеловка и перевёрнутая шкатулка на седле, нежная прощальная песня на закате и прыжок через последний ручей.</span>
+              </span>
+              <span class="toc-tag-wrap">
+                <span class="toc-tag">d7 · 9 мин</span>
+                <span class="toc-status" hidden></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item" data-file="glava-09.html" data-keywords="корона экзамен дворец пир окорок баранья нога пудинг загадка рыба">
+            <a class="toc-link" href="glava-09.html">
+              <span class="toc-num">IX</span>
+              <span>
+                <span class="toc-title">Глава IX. Королева Алиса</span>
+                <span class="toc-desc">Золотая корона, экзамен у двух Королев, дворец с аркой, знакомство с Бараньей ногой и Пудингом, рыбья загадка и переполох за столом.</span>
+              </span>
+              <span class="toc-tag-wrap">
+                <span class="toc-tag">d8♛ · 10 мин</span>
+                <span class="toc-status" hidden></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item" data-file="glava-10.html" data-keywords="встряска превращение королева котёнок мат взятие">
+            <a class="toc-link" href="glava-10.html">
+              <span class="toc-num">X</span>
+              <span>
+                <span class="toc-title">Глава X. Встряска</span>
+                <span class="toc-desc">Полный лаконичный текст: корона исчезает, глаза становятся зелёными, а Чёрная Королева тает прямо в руках Алисы.</span>
+              </span>
+              <span class="toc-tag-wrap">
+                <span class="toc-tag">d8×e8 · 1 мин</span>
+                <span class="toc-status" hidden></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item" data-file="glava-11.html" data-keywords="пробуждение котёнок самое короткое предложение мат">
+            <a class="toc-link" href="glava-11.html">
+              <span class="toc-num">XI</span>
+              <span>
+                <span class="toc-title">Глава XI. Пробуждение</span>
+                <span class="toc-desc">Одна из самых коротких глав мировой литературы — единственное дыхание, отделяющее сон от гостиной.</span>
+              </span>
+              <span class="toc-tag-wrap">
+                <span class="toc-tag">мат · 1 мин</span>
+                <span class="toc-status" hidden></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item" data-file="glava-12.html" data-keywords="финал кому снилось сон китти снежок дина камин">
+            <a class="toc-link" href="glava-12.html">
+              <span class="toc-num">XII</span>
+              <span>
+                <span class="toc-title">Глава XII. Кому это снилось?</span>
+                <span class="toc-desc">Снова на коврике у огня: мурлычущая Китти нос к носу с деревянной фигуркой и финальный вопрос, обращённый прямо к читателю.</span>
+              </span>
+              <span class="toc-tag-wrap">
+                <span class="toc-tag">камин · 4 мин</span>
+                <span class="toc-status" hidden></span>
+              </span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <section class="toc-group" data-group="extra">
+        <h3>Эпилог и приложения</h3>
+        <ol class="toc-list">
+          <li class="toc-item" data-file="epilog.html" data-keywords="акростих лидделл послесловие наследие лингвистика">
+            <a class="toc-link" href="epilog.html">
+              <span class="toc-num">Эп.</span>
+              <span>
+                <span class="toc-title">Эпилог. Акростих и послесловие</span>
+                <span class="toc-desc">Прощальное стихотворение с интерактивной подсветкой имени Алисы Плезенс Лидделл и краткая история жизни книги после 1871 года.</span>
+              </span>
+              <span class="toc-tag-wrap">
+                <span class="toc-tag">финал · 5 мин</span>
+                <span class="toc-status" hidden></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item" data-file="shahmaty.html" data-keywords="доска партия ходы пешка ферзь мат интерактив 1871">
+            <a class="toc-link" href="shahmaty.html">
+              <span class="toc-num">♞</span>
+              <span>
+                <span class="toc-title">Интерактивная шахматная партия</span>
+                <span class="toc-desc">Подлинная расстановка 1871 года с пошаговым разбором, автопоказом и ссылками из каждого хода в соответствующую главу.</span>
+              </span>
+              <span class="toc-tag-wrap">
+                <span class="toc-tag">приложение</span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item" data-file="personazhi.html" data-keywords="словарь герои существа места справочник поиск">
+            <a class="toc-link" href="personazhi.html">
+              <span class="toc-num">§</span>
+              <span>
+                <span class="toc-title">Словарь героев, существ и мест</span>
+                <span class="toc-desc">Двадцать статей с фильтром по категориям и быстрыми ссылками на главы: от котят у камина до Белого Рыцаря и лавки Овцы.</span>
+              </span>
+              <span class="toc-tag-wrap">
+                <span class="toc-tag">справочник</span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item" data-file="o-knige.html" data-keywords="автор доджсон кэрролл биография перевод азов издание">
+            <a class="toc-link" href="o-knige.html">
+              <span class="toc-num">i</span>
+              <span>
+                <span class="toc-title">О книге, авторе и издании</span>
+                <span class="toc-desc">История создания, принцип зеркальной симметрии, сведения об источниках текста и памятка по горячим клавишам чтения.</span>
+              </span>
+              <span class="toc-tag-wrap">
+                <span class="toc-tag">справка</span>
+              </span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <p class="empty-state" id="toc-empty" hidden>Подходящих глав не найдено. Попробуйте другой запрос или переключите фильтр.</p>
+
+      <p class="toc-note">Метки справа указывают положение белой пешки на шахматной доске и ориентировочное время чтения. Внутри каждой главы доступны кликабельные сноски, список действующих лиц, заметки на полях и быстрый переход клавишами <strong>←</strong> и <strong>→</strong>. Короткие главы X и XI сохранены на отдельных страницах в точности по замыслу издания 1871 года.</p>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer">
+    <div class="footer-inner">
+      <p><strong>«Алиса в Зазеркалье»</strong> — Льюис Кэрролл, 1871. Многостраничное издание для неспешного чтения.</p>
+      <div class="footer-links">
+        <a href="prolog.html">Пролог</a>
+        <a href="glava-01.html">Глава I</a>
+        <a href="shahmaty.html">Шахматы</a>
+        <a href="personazhi.html">Герои и места</a>
+        <a href="o-knige.html">О книге</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="reader.js" defer></script>
+</body>
+</html>

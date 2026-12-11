@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="zaz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сквозь зеркало — Льюис Кэрролл, Алиса в Зазеркалье</title>
+<meta name="description" content="Чертово колесо из двенадцати глав: читать «Алису в Зазеркалье», ходить по шахматной доске, разбирать слова Шалтая-Болтая и встречаться с героями зеркальной страны.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oranienbaum&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+<style>
+  /* --- только главная --- */
+  .hero-mini { display: grid; grid-template-columns: repeat(auto-fit, minmax(56px,1fr)); gap: 4px; margin-top: 26px; }
+  .hm { position: relative; aspect-ratio: 1; display: grid; place-items: center; border: 1px solid var(--line);
+    background: var(--panel); font-size: 22px; color: var(--muted); transition: .35s var(--ease); cursor: default; }
+  .hm.on { background: var(--crimson); border-color: var(--crimson); color: #fff; }
+  .hm.path { background: color-mix(in srgb, var(--gold) 22%, var(--panel)); border-color: color-mix(in srgb, var(--gold) 45%, transparent); }
+  .hm:hover { transform: translateY(-3px); color: var(--ink); }
+  .hm small { position: absolute; bottom: 3px; right: 4px; font-family: var(--ff-mono); font-size: 8px; letter-spacing: .1em; color: var(--muted); }
+
+  .rules { display: grid; gap: 2px; background: var(--line); border: 1px solid var(--line); }
+  .rule { background: var(--panel); padding: 24px 26px; display: grid; grid-template-columns: 74px minmax(0,1fr); gap: 20px; align-items: start; transition: .35s var(--ease); }
+  .rule:hover { background: var(--panel-2); }
+  .rule .rn { font-family: var(--ff-display); font-size: 40px; line-height: 1; color: var(--crimson); opacity: .55; }
+  .rule h4 { font-size: 1.5rem; margin-bottom: 8px; }
+  .rule p { margin: 0; color: var(--muted); }
+  @media (max-width: 640px){ .rule { grid-template-columns: 1fr; } .rule .rn { font-size: 30px; } }
+
+  .split { display: grid; grid-template-columns: minmax(0,.9fr) minmax(0,1.1fr); gap: clamp(24px,4vw,64px); align-items: center; }
+  @media (max-width: 900px){ .split { grid-template-columns: 1fr; } }
+  .about-board { position: relative; border: 1px solid var(--line-strong); padding: 18px; background: var(--panel-2); box-shadow: var(--shadow); }
+  .mini-board { display: grid; grid-template-columns: repeat(8,1fr); aspect-ratio: 1; border: 1px solid var(--line); }
+  .mini-board i { display: grid; place-items: center; font-size: clamp(14px, 2.6vw, 26px); font-style: normal; }
+  .mini-board i.b { background: color-mix(in srgb, var(--silver) 30%, var(--panel)); }
+  .mini-board i.w { background: color-mix(in srgb, var(--panel) 90%, #fff); }
+  .mini-board i.pz { color: var(--crimson); }
+  .mini-board i.pzw { color: var(--ink); }
+  .mini-board i.go { box-shadow: inset 0 0 0 2px var(--gold); }
+
+  .feats { display: grid; grid-template-columns: repeat(auto-fit,minmax(232px,1fr)); gap: 18px; }
+  .feat { border-top: 2px solid var(--crimson); padding: 18px 4px 0; }
+  .feat i.fa-solid { color: var(--crimson); font-size: 14px; }
+  .feat h4 { font-size: 1.25rem; margin: 10px 0 6px; }
+  .feat p { color: var(--muted); font-size: .95rem; margin: 0; }
+
+  .stat-row { display: flex; gap: clamp(20px,5vw,64px); flex-wrap: wrap; margin: 34px 0 0; }
+  .stat b { display: block; font-family: var(--ff-display); font-size: clamp(2.4rem,5vw,3.6rem); line-height: 1; }
+  .stat span { font-family: var(--ff-mono); font-size: 10px; letter-spacing: .24em; text-transform: uppercase; color: var(--muted); }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html">
+      <span class="brand-mark"></span>
+      <span><span class="brand-t">Сквозь&nbsp;зеркало</span><br><span class="brand-s">Lewis Carroll · 1871</span></span>
+    </a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="kniga.html" data-page="kniga">Книга</a>
+      <a href="personazhi.html" data-page="cast">Герои</a>
+      <a href="shahmaty.html" data-page="game">Партия</a>
+      <a href="slovar.html" data-page="words">Стихи и слова</a>
+      <a href="citaty.html" data-page="quotes">Цитаты</a>
+      <a href="karroll.html" data-page="carroll">Кэрролл</a>
+      <button class="theme-btn" data-theme-toggle aria-label="Сменить тему"><i class="fa-solid fa-circle-half-stroke"></i><span>Зазеркалье</span></button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+
+  <!-- ======================= ЗЕРКАЛО ======================= -->
+  <section class="hero">
+    <div>
+      <p class="kicker">Вторая история об Алисе · 1871</p>
+      <h1 class="hero-title">Сквозь<br><span class="mirror-word flip" data-t="зеркало">зеркало</span><br>
+        <span style="font-size:.42em; letter-spacing:.01em; color:var(--muted)">и что там увидела Алиса</span></h1>
+      <div class="glass-card" style="margin-top:30px; max-width:56ch">
+        <p style="margin:0; font-style:italic; color:var(--ink-soft)">— А у тебя есть воображение, Китти? — строго спросила Алиса. — Ведь тебе, я слышала, совсем нечего сказать, когда тебя оставляют одну. Так вот: если бы ты умела играть, мы бы с тобой славно провели партию.</p>
+        <p class="mono" style="margin:14px 0 0">Глава I · «У зеркала»</p>
+      </div>
+      <div class="hero-meta">
+        <span>Глав <b>12</b></span><span>Ходов Алисы <b>11</b></span><span>Героев <b>14</b></span><span>Страна <b>шахматная доска</b></span>
+      </div>
+      <div class="flexrow">
+        <a class="btn btn-solid" href="kniga.html"><i class="fa-solid fa-book-open"></i> Начать чтение</a>
+        <a class="btn" href="shahmaty.html"><i class="fa-solid fa-chess"></i> Посмотреть партию</a>
+      </div>
+      <div class="hero-mini" id="pathstrip" aria-label="Путь белой пешки по доске"></div>
+    </div>
+
+    <div>
+      <div class="glasspane">
+        <img src="https://images.pexels.com/photos/15038085/pexels-photo-15038085.jpeg?auto=compress&cs=tinysrgb&dpr=2&w=1000" alt="Тёмная комната со свечами и зеркалом в резной раме">
+        <img class="reflect" src="https://images.pexels.com/photos/15038085/pexels-photo-15038085.jpeg?auto=compress&cs=tinysrgb&dpr=2&w=1000" alt="" aria-hidden="true">
+        <span class="cap mono" style="color:#fff">Стекло запотело — можно войти</span>
+      </div>
+      <div class="flexrow" style="justify-content:space-between; margin-top:14px">
+        <span class="tagline">иллюстрация к главе I</span>
+        <span class="tagline" style="color:var(--crimson)">← переверни мир кнопкой сверху</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= ЛЕНТА СЛОВ ======================= -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track" id="mq"></div>
+  </div>
+
+  <!-- ======================= ПРАВИЛА ======================= -->
+  <section class="section">
+    <div class="sec-head" data-reveal>
+      <div>
+        <p class="kicker">Как устроен этот мир</p>
+        <h2 class="h-l">Четыре закона<br>Зазеркалья</h2>
+      </div>
+      <p class="lead">Книга написана как шахматная задача: двенадцать глав — одиннадцать ходов белой пешки. Но правила здесь не только игровые. Прежде чем идти дальше, Алисе приходится выучить, как в этом мире обращаются со словами, временем и собой.</p>
+    </div>
+
+    <div class="rules" data-reveal>
+      <article class="rule"><span class="rn">I</span><div>
+        <h4>Чтобы стоять на месте — беги</h4>
+        <p>Красная Королева объясняет это на прогулке: они пробежали милю и остались там же, где были. Скорость здесь — цена местоположения.</p></div></article>
+      <article class="rule"><span class="rn">II</span><div>
+        <h4>У всего есть название, но его надо угадать</h4>
+        <p>Слонопля, Барсучная моль, Хлеб-с-маслом: существа рождаются из слов, а не наоборот. Комарик только напоминает, что имена ещё нужно заслужить.</p></div></article>
+      <article class="rule"><span class="rn">III</span><div>
+        <h4>Слово значит столько, сколько ты за него платишь</h4>
+        <p>Спор с Шалтаем-Болтаем: «Вопрос не в том, что слова значат, а в том, кто здесь хозяин». Кэрролл, лектор логики, смеётся над тем, как легко мы договариваемся о смысле.</p></div></article>
+      <article class="rule"><span class="rn">IV</span><div>
+        <h4>Живи в обе стороны</h4>
+        <p>Белая Королева кричит до того, как уколется, помнит завтрашний день и ест варенье «вчера и завтра». В Зазеркалье причина приходит после следствия.</p></div></article>
+    </div>
+
+    <div class="stat-row" data-reveal>
+      <div class="stat"><b data-count="12">0</b><span>глав-клеток</span></div>
+      <div class="stat"><b data-count="11">0</b><span>ходов до королевы</span></div>
+      <div class="stat"><b data-count="1871">0</b><span>год издания</span></div>
+      <div class="stat"><b data-count="50">0</b><span>рисунков Тенниела</span></div>
+    </div>
+  </section>
+
+  <!-- ======================= ГЛАВЫ ======================= -->
+  <section class="section" style="padding-top:0">
+    <div class="sec-head" data-reveal>
+      <div><p class="kicker">Двенадцать клеток</p><h2 class="h-l">Идти по доске<br>глава за главой</h2></div>
+      <p class="lead">Каждая глава — это ход или встреча. В читалке можно настроить размер и ширину строки, переключить «Явь» и «Зазеркалье», а место чтения сохраняется само.</p>
+    </div>
+    <div class="board-grid" id="chapters"></div>
+    <div class="flexrow" style="margin-top:24px; justify-content:space-between">
+      <span class="tagline">текст в адаптированном пересказе · стихи — в подлиннике и в переложении</span>
+      <a class="btn" href="kniga.html">Открыть читалку <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </section>
+
+  <!-- ======================= ГЕРОИ ======================= -->
+  <section style="padding:clamp(50px,7vw,90px) 0 30px">
+    <div class="section" style="padding-top:0; padding-bottom:0">
+      <div class="sec-head" data-reveal>
+        <div><p class="kicker">Те, кто ходит по доске</p><h2 class="h-l">Фигуры<br>и люди</h2></div>
+        <p class="lead">Королевы, кони, яйцо, два брата и один очень старый рыцарь. Наведите на карточку — или переходите в галерею, где у каждого своя клетка и своя реплика.</p>
+      </div>
+    </div>
+    <div class="strip" id="caststrip"></div>
+  </section>
+
+  <!-- ======================= ПАРТИЯ ======================= -->
+  <section class="section">
+    <div class="split">
+      <div class="about-board" data-reveal>
+        <div class="mini-board" id="miniboard" aria-hidden="true"></div>
+        <p class="mono" style="margin:14px 0 0">Позиция из Предисловия: белая пешка начинает и выигрывает</p>
+      </div>
+      <div data-reveal>
+        <p class="kicker">Партия, которую сняли во сне</p>
+        <h2 class="h-l">Одиннадцать ходов<br>белой пешки</h2>
+        <p class="lead" style="margin-top:18px">Кэрролл напечатал в начале книги шахматную задачу и снабдил её примечанием: очередность белых и красных соблюдена не строг — но шах на шестом ходу, потеря коня на седьмом и мат красному королю настоящие. Дальше — вся сказка.</p>
+        <p class="pull" style="border:none; padding:0; margin:22px 0; font-size:1.25rem">«Вся страна была шахматной доской».</p>
+        <div class="flexrow">
+          <a class="btn btn-solid" href="shahmaty.html"><i class="fa-solid fa-play"></i> Разобрать ход за ходом</a>
+          <span class="tagline">16 полуходов · синхронно с главами</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= СТИХИ ======================= -->
+  <section class="section" style="padding-top:0">
+    <div class="glass-card" data-reveal style="padding:clamp(28px,4vw,54px)">
+      <div class="split" style="align-items:center">
+        <div>
+          <p class="kicker">Стихи и слова-котомки</p>
+          <h2 class="h-m" style="margin:14px 0 12px">Бурмилодолг</h2>
+          <p style="margin:0; color:var(--ink-soft); max-width:52ch">«’Twas brillig, and the slithy toves...» — единственное стихотворение, которое Алиса сначала видит в зеркале и не может прочитать, а потом разбирает по словам вместе с Шалтаем-Болтаем. В словаре — каждое слово, его «котомка» из двух смыслов и объяснения Бэллс.</p>
+          <div class="flexrow" style="margin-top:22px">
+            <a class="btn" href="slovar.html">Читать и разбирать <i class="fa-solid fa-feather"></i></a>
+          </div>
+        </div>
+        <div class="poem-box" id="jabteaser" style="font-size:clamp(1.05rem,1.8vw,1.35rem)">’Twas brillig, and the slithy toves
+Did gyre and gimble in the wabe:
+All mimsy were the borogoves,
+And the mome raths outgrabe.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= КАК ЧИТАТЬ ======================= -->
+  <section class="section" style="padding-top:0">
+    <div class="sec-head" data-reveal>
+      <div><p class="kicker">Читалка</p><h2 class="h-l">Устроено так,<br>чтобы читать</h2></div>
+      <p class="lead">Узкая колонка, спокойный serif, боковая оглава-шка, прогресс, сохранение места и переключение света. Ничего лишнего — только стекло между двумя половинами доски.</p>
+    </div>
+    <div class="feats" data-reveal>
+      <div class="feat"><i class="fa-solid fa-text-height"></i><h4>Настраиваемый текст</h4><p>Кегль 16–23 px, интерлиньяж, ширина колонки, гарнитура — и всё это запоминается.</p></div>
+      <div class="feat"><i class="fa-solid fa-moon"></i><h4>Две темы</h4><p>«Явь» — тёплая бумага. «Зазеркалье» — чернила и серебро. Переворот в один клик.</p></div>
+      <div class="feat"><i class="fa-solid fa-keyboard"></i><h4>Клавиатура</h4><p>Стрелки влево и вправо листают главы, «пробел» листает страницу, Esc закрывает панель.</p></div>
+      <div class="feat"><i class="fa-solid fa-bookmark"></i><h4>Закладка</h4><p>Последняя прочитанная глава и процент остаются на месте после перезагрузки.</p></div>
+    </div>
+  </section>
+
+  <!-- ======================= КЭРРОЛЛ ======================= -->
+  <section class="section" style="padding-top:0">
+    <div class="split">
+      <div data-reveal>
+        <p class="kicker">Автор</p>
+        <h2 class="h-m" style="margin:14px 0 14px">Чарлз Лутвидж Доджсон,<br>который был Льюисом Кэрроллом</h2>
+        <p class="lead" style="margin-bottom:22px">Оксфордский лектор математики, фотограф, автор логических игр и силлогизмов, человек, который придумывал слова, чтобы в них помещались два смысла. «Зазеркалье» вышло 27 декабря 1871 года — с опозданием, чтобы книгу можно было дарить на Рождество.</p>
+        <a class="btn" href="karroll.html">Хроника и логические задачки <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <figure class="fig" style="margin:0" data-reveal>
+        <img src="https://images.pexels.com/photos/7080723/pexels-photo-7080723.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=1100" alt="Писчий стол с книгами и свечой">
+        <figcaption>Кабинет такого рода — половина Оксфорда, половина детской.</figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-in">
+    <div>
+      <p class="brand-t" style="font-size:1.5rem">Сквозь зеркало</p>
+      <p class="muted" style="max-width:44ch">Читальное издание по мотивам «Through the Looking-Glass, and What Alice Found There» Льюиса Кэрролла (1871). Текст глав — адаптированный пересказ; стихи приводятся в подлиннике и в переложении.</p>
+    </div>
+    <div>
+      <p class="mono">Разделы</p>
+      <a href="kniga.html">Книга целиком</a>
+      <a href="personazhi.html">Галерея героев</a>
+      <a href="shahmaty.html">Шахматная партия</a>
+      <a href="slovar.html">Словарь Бэллс</a>
+    </div>
+    <div>
+      <p class="mono">Ещё</p>
+      <a href="citaty.html">Цитаты</a>
+      <a href="karroll.html">О Кэрролле</a>
+      <a href="kniga.html?glava=12">Финал: «Кто кого снился?»</a>
+    </div>
+  </div>
+  <div class="fboard"></div>
+  <div style="max-width:var(--maxw); margin:0 auto; padding:16px 24px 34px" class="flexrow">
+    <span class="mono">© <span data-year></span> · сделано на голом HTML и JavaScript</span>
+    <span class="mono" style="margin-left:auto">«Жизнь — что такое, как не сон?»</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+<script src="data/glavy-a.js"></script>
+<script src="data/glavy-b.js"></script>
+<script src="data/personazhi.js"></script>
+<script src="data/shahmaty.js"></script>
+<script>
+ZG.mountChrome('home');
+const GL = window.GLAVY_A.concat(window.GLAVY_B);
+
+/* --- путь белой пешки d2 → d8 --- */
+(function(){
+  const strip = document.getElementById('pathstrip');
+  const sq = ['d2','d3','d4','d5','d6','d7','d8','—'];
+  const labels = ['старт','поезд','братья','лавка/река','яйцо','лес','корона','мат'];
+  sq.forEach((s,i)=>{
+    const d = document.createElement('div');
+    d.className = 'hm' + (i%2 ? ' path' : '') + (i===7 ? ' on' : '');
+    d.title = 'Клетка ' + (s==='—' ? 'e8 (мат)' : s) + ' · ' + labels[i];
+    d.innerHTML = (i===7 ? '♛' : '♙') + '<small>' + s + '</small>';
+    strip.appendChild(d);
+  });
+})();
+
+/* --- лента слов --- */
+(function(){
+  const words = ['brillig','slithy','toves','gyre','gimble','wabe','mimsy','borogoves','mome','raths','outgrabe','portmanteau','frabjous','caw','callo','vorpal','jabberwock','manxome','foe','tulgey','wood','burble','shriek'];
+  const mq = document.getElementById('mq');
+  mq.innerHTML = (words.concat(words)).map(w=>'<span>'+w+'</span>').join('');
+})();
+
+/* --- сетка глав --- */
+(function(){
+  const box = document.getElementById('chapters');
+  GL.forEach((g,i)=>{
+    const a = document.createElement('a');
+    a.className = 'sq' + (i%2 ? ' dark' : '');
+    a.href = 'kniga.html?glava=' + g.n;
+    a.setAttribute('data-reveal','');
+    a.innerHTML = '<span class="idx">Глава ' + g.rom + ' · ' + g.cell + '</span>' +
+      '<h4>' + g.title + '</h4><p>' + g.summary + '</p><span class="piece">' + g.piece + '</span>';
+    box.appendChild(a);
+  });
+  ZG.reveals();
+})();
+
+/* --- лента героев --- */
+(function(){
+  const box = document.getElementById('caststrip');
+  window.PERSONAZHI.slice(0,10).forEach(p=>{
+    const a = document.createElement('a');
+    a.className = 'pc card'; a.href = 'personazhi.html#' + p.id; a.setAttribute('data-reveal','');
+    a.innerHTML = '<div style="font-size:34px; color:var(--crimson); line-height:1">'+p.glyph+'</div>' +
+      '<h3 class="h-s" style="margin:12px 0 4px">'+p.name+'</h3>' +
+      '<div class="mono">'+p.role+'</div>' +
+      '<p style="font-size:.92rem; color:var(--muted); margin:10px 0 0">'+p.short+'</p>' +
+      '<div class="mono" style="margin-top:14px; color:var(--gold)">клетка '+p.sq+'</div>';
+    box.appendChild(a);
+  });
+  ZG.reveals();
+})();
+
+/* --- мини-доска --- */
+(function(){
+  const G = {k:'♚',q:'♛',r:'♜',b:'♝',n:'♞',p:'♟'};
+  const board = document.getElementById('miniboard');
+  const P = window.CHESS.pieces;
+  const path = ['d2','d4','d5','d6','d7','d8'];
+  for (let r=8;r>=1;r--) for (let f=0;f<8;f++){
+    const sq = 'abcdefgh'[f] + r;
+    const cell = document.createElement('i');
+    cell.className = ((f+r)%2 ? 'b' : 'w') + (path.includes(sq) ? ' go' : '');
+    const p = P[sq];
+    if (p){ cell.textContent = G[p[1]]; cell.classList.add(p[0]==='w' ? 'pzw' : 'pz'); }
+    board.appendChild(cell);
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Шахматная партия (1871) — Алиса в Зазеркалье — Льюис Кэрролл</title>
+  <meta name="description" content="Интерактивная шахматная доска с подлинной расстановкой и ходами Льюиса Кэрролла из первого издания «Алисы в Зазеркалье» (1871).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+  <script>try{var t=localStorage.getItem('lg_theme_fast');if(t&&t!=='paper')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="shahmaty.html">
+  <a class="skip-link" href="#content">Перейти к доске</a>
+  <header id="site-header"></header>
+
+  <main class="page-main" id="content">
+    <nav class="breadcrumb" aria-label="Путь">
+      <a href="index.html">Оглавление</a>
+      <span aria-hidden="true">/</span>
+      <span>Шахматная партия</span>
+    </nav>
+
+    <header style="max-width:44rem;">
+      <p class="eyebrow">Приложение · Партия 1871 года</p>
+      <h1 class="chapter-title" style="text-align:left;">Путь Белой пешки до мата</h1>
+      <p class="hero-lead" style="margin-bottom:8px;">Перед первой главой оригинального издания Льюис Кэрролл поместил настоящую шахматную диаграмму: белая пешка Алиса начинает на поле <strong>d2</strong>, доходит до восьмой горизонтали, превращается в ферзя и объявляет мат Королю на <strong>e4</strong>.</p>
+      <p style="font-size:14px;color:var(--muted);margin:0;">Нажимайте «Вперёд», «Назад», выберите любой шаг в списке или запустите автопоказ. В английских викторианских наборах вторые фигуры были резными красными&nbsp;— поэтому на доске они выделены алым цветом.</p>
+    </header>
+
+    <section class="chess-layout" id="chess-app" aria-label="Интерактивная шахматная доска">
+      <div>
+        <div class="chess-board-wrap">
+          <div class="chess-grid" id="chess-grid" role="grid" aria-label="Шахматная доска 8 на 8"></div>
+        </div>
+        <div class="chess-controls">
+          <button type="button" class="btn btn-subtle" id="chess-reset">↺ В начало</button>
+          <button type="button" class="btn btn-subtle" id="chess-prev">← Назад</button>
+          <button type="button" class="btn btn-primary" style="min-height:36px;padding:0 16px;font-size:13px;" id="chess-next">Вперёд →</button>
+          <button type="button" class="btn btn-subtle" id="chess-play">▶ Автопоказ</button>
+        </div>
+        <p style="margin:14px 2px 0;font-family:var(--font-ui);font-size:12.5px;color:var(--muted);line-height:1.55;">
+          <strong>Проверка финального мата (16. Фd8×e8#):</strong> Король на <strong>e4</strong> под шахом ферзя <strong>e8</strong>. Поля <strong>e5</strong> и <strong>e3</strong> бьёт ферзь e8; <strong>f5</strong> (конь), <strong>f4</strong> и <strong>f3</strong> держит ладья <strong>f1</strong>; <strong>d5</strong> закрыт Белым Королём <strong>c6</strong>; <strong>d4</strong> бьёт конь <strong>f5</strong>; а единственную оставшуюся клетку <strong>d3</strong> перекрывает Белая Королева <strong>a6</strong>.
+        </p>
+      </div>
+
+      <div>
+        <div class="chess-status" aria-live="polite">
+          <div class="chess-step-tag" id="chess-step-tag">Исходная позиция</div>
+          <h2 id="chess-step-title">Начальная позиция на доске</h2>
+          <p id="chess-step-desc"></p>
+          <a class="btn btn-subtle" id="chess-step-link" href="prolog.html">Открыть Пролог →</a>
+        </div>
+
+        <ol class="move-list" id="chess-move-list" aria-label="Список ходов партии"></ol>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="reader.js" defer></script>
+</body>
+</html>

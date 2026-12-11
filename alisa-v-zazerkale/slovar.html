@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="zaz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Бурмилодолг и словарь Бэллс — стихи Зазеркалья</title>
+<meta name="description" content="«Jabberwocky» по словам: наведите курсор — и Шалтай-Болтай объяснит, что значит каждое слово-котомка. Плюс другие стихи «Алисы в Зазеркалье».">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oranienbaum&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .sw-sec { max-width: var(--maxw); margin: 0 auto; padding: clamp(30px,5vw,56px) 24px; }
+  .hint { font-family: var(--ff-mono); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+  .gloss .eq { color: var(--ink-soft); }
+  .gloss .empty { color: var(--muted); font-style: italic; }
+  .wlist { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+  .wlist button { font-family: var(--ff-mono); font-size: 11px; letter-spacing: .08em; background: var(--panel); border: 1px solid var(--line);
+    color: var(--muted); padding: 6px 10px; border-radius: 999px; cursor: pointer; transition: .22s; }
+  .wlist button:hover, .wlist button.act { color: #fff; background: var(--crimson); border-color: var(--crimson); }
+  @media (max-width: 960px){ .sw-sec.duo { grid-template-columns: 1fr !important; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#jab">К стихотворению</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html"><span class="brand-mark"></span>
+      <span><span class="brand-t">Сквозь&nbsp;зеркало</span><br><span class="brand-s">Lewis Carroll · 1871</span></span></a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="kniga.html" data-page="kniga">Книга</a>
+      <a href="personazhi.html" data-page="cast">Герои</a>
+      <a href="shahmaty.html" data-page="game">Партия</a>
+      <a href="slovar.html" data-page="words">Стихи и слова</a>
+      <a href="citaty.html" data-page="quotes">Цитаты</a>
+      <a href="karroll.html" data-page="carroll">Кэрролл</a>
+      <button class="theme-btn" data-theme-toggle><i class="fa-solid fa-circle-half-stroke"></i><span>Зазеркалье</span></button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="sw-sec duo" style="display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr); gap:40px; align-items:end">
+    <div>
+      <p class="kicker">Глава I и глава VI</p>
+      <h1 class="h-l">Слова,<br>в которых живёт<br>по два смысла</h1>
+    </div>
+    <p class="lead">Алиса находит в зеркале стихотворение и сначала не может его прочесть: буквы стоят правильно, а строки перепутаны. Она сдвигает стекло, читает — и говорит: «Что-то есть, но это не смысл. Оно перепутало мне мысли». Разобрать слова помог Шалтай-Болтай.</p>
+  </section>
+
+  <div style="max-width:var(--maxw); margin:0 auto; padding:0 24px">
+    <div class="tabs" id="tabs">
+      <button class="on" data-t="jab">Бурмилодолг</button>
+      <button data-t="dict">Словарь Бэллс</button>
+      <button data-t="poems">Другие стихи</button>
+    </div>
+  </div>
+
+  <!-- ============ JABBERWOCKY ============ -->
+  <section class="sw-sec jab" id="tab-jab" style="padding-top:10px">
+    <div>
+      <div class="poem-box" id="jab"></div>
+      <div class="wlist" id="wlist"></div>
+      <p class="hint" style="margin-top:22px"><i class="fa-solid fa-hand-pointer"></i> нажмите любое выделенное слово — справа появится объяснение</p>
+      <div class="divider"></div>
+      <h3 class="h-s" style="margin-bottom:10px">По-русски, в переложении для чтения вслух</h3>
+      <div class="verse" style="margin-top:0">Бурмило всё, и скользкие товы
+Кружились, буравили луг:
+Все мимсны были борогровы,
+И мамые ратхи выли из-под вьюг.
+
+«Остерегись Бурмилодога, сын!
+Челюсти кусают, когти берут!
+Остерегись птицы Джуджуб и беги
+От свирепого Банделсната!»
+
+Он взял в руки свой точный меч,
+Долго искал он врага —
+И отдохнул у дерева Тум-тум,
+И стоял немного, думая.
+
+И, пока он думал думой смутной,
+Бурмилодог, с глазами огня,
+Свистя, сквозь косматый лес пришёл
+И бормотал, приближаясь к нему.
+
+Раз! Два! Раз! Два! И насквозь, насквозь
+Точный меч идёт: скрип-скрип!
+Он оставил его мёртвым, а с головой
+Возвратился победно назад.
+
+«Ужель ты умертвил Бурмилодога?
+Иди ко мне, мой сияющий мальчик!
+О дивный день! Каллу! Калэй!» —
+Он захихикал в своей радости.
+
+Бурмило всё, и скользкие товы
+Кружились, буравили луг:
+Все мимсны были борогровы,
+И мамые ратхи выли из-под вьюг.</div>
+      <p class="muted" style="font-size:.9rem">Переложение сделано для этого издания: слова-котомки оставлены «невразумительными» нарочно — иначе исчезает смысл главы VI.</p>
+    </div>
+    <aside class="gloss" id="gloss">
+      <p class="empty">Наведите на слово. Шалтай-Болтай предупреждает: разбор будет дорогим.</p>
+    </aside>
+  </section>
+
+  <!-- ============ SLOVAR ============ -->
+  <section class="sw-sec" id="tab-dict" hidden>
+    <div class="sec-head" style="grid-template-columns:1fr; margin-bottom:26px">
+      <div><p class="kicker">Лекция на стене</p><h2 class="h-m">Что сказал Шалтай-Болтай</h2></div>
+      <p class="lead">«Слова-котомки» (portmanteau) — слово, в котором умещаются два, как в дорожной сумке. Сам термин в таком значении придумал Кэрролл; здесь — его объяснения и логика, из которой они выросли.</p>
+    </div>
+    <div class="grid3" id="dictGrid"></div>
+  </section>
+
+  <!-- ============ STIKHI ============ -->
+  <section class="sw-sec" id="tab-poems" hidden>
+    <div class="sec-head" style="grid-template-columns:1fr; margin-bottom:26px">
+      <div><p class="kicker">Вставные стихи</p><h2 class="h-m">Песни внутри партии</h2></div>
+      <p class="lead">В «Зазеркалье» почти каждая глава поёт. Некоторые стихи напечатаны вверх ногами — так, как их видит Алиса в стекле; другие переписаны из школьных хрестоматий и перевёрнуты намеренно.</p>
+    </div>
+    <div id="poemList"></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="fboard"></div>
+  <div style="max-width:var(--maxw);margin:0 auto;padding:22px 24px" class="flexrow">
+    <span class="mono">Оригиналы стихов — общественное достояние</span>
+    <a class="btn" style="margin-left:auto" href="kniga.html?glava=6">Глава VI: спор об именах <i class="fa-solid fa-arrow-right"></i></a>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+<script>
+ZG.mountChrome('words');
+
+const JAB = [
+  "’Twas brillig, and the slithy toves",
+  "Did gyre and gimble in the wabe:",
+  "All mimsy were the borogoves,",
+  "And the mome raths outgrabe.",
+  "",
+  "“Beware the Jabberwock, my son!",
+  "The jaws that bite, the claws that catch!",
+  "Beware the Jubjub bird, and shun",
+  "The frumious Bandersnatch!”",
+  "",
+  "He took his vorpal sword in hand;",
+  "Long time the manxome foe he sought—",
+  "So rested he by the Tumtum tree",
+  "And stood awhile in thought.",
+  "",
+  "And, as in uffish thought he stood,",
+  "The Jabberwock, with eyes of flame,",
+  "Came whiffling through the tulgey wood,",
+  "And burbled as it came!",
+  "",
+  "One, two! One, two! And through and through",
+  "The vorpal blade went snicker-snack!",
+  "He left it dead, and with its head",
+  "He went galumphing back.",
+  "",
+  "“And hast thou slain the Jabberwock?",
+  "Come to my arms, my beamish boy!",
+  "O frabjous day! Callooh! Callay!”",
+  "He chortled in his joy.",
+  "",
+  "’Twas brillig, and the slithy toves",
+  "Did gyre and gimble in the wabe:",
+  "All mimsy were the borogoves,",
+  "And the mome raths outgrabe."
+];
+
+const GLOSS = {
+  brillig: { pos: 'прилагательное · 1-я строка', parts: ['broke (обед)', 'day (день)'], ru: '«Бурмило»: время, когда жарят фриттеры — вечерний час, бродячий и милый.' },
+  slithy: { pos: 'прилагательное', parts: ['lithe (гибкий)', 'slimy (слизистый)'], ru: '«Скользко-гибкий»: товы одновременно скользкие и упругие, как верёвка, которую только что натянули.' },
+  toves: { pos: 'существительное · мн. ч.', parts: ['badger (барсук)', 'rope (верёвка)', 'gyre (вихрь)'], ru: 'Товы — существа между барсуком и верёвкой: ходят вокруг солнечных часов, вытирают их и улетают, как совы.' },
+  gyre: { pos: 'глагол', parts: ['gyre (кружить)', 'scratch (скрести)'], ru: 'Кружиться вихрем — делать круги, как сова, когда вертит головой.' },
+  gimble: { pos: 'глагол', parts: ['gimlet (шило)', 'amble (идти вразвалку)'], ru: 'Сверлить, как шилом: товы протыгают луг и ходят вразвалку.' },
+  wabe: { pos: 'существительное', parts: ['swath (покос)', 'wave (волна)', 'weary (утомлённый)'], ru: 'Пространство вокруг солнечных часов: туда падают тени, там косят траву и там же плещутся волны.' },
+  mimsy: { pos: 'прилагательное', parts: ['miserable (жалкий)', 'misty (туманный)'], ru: '«Мимсный»: жалкий и туманный. Кэрролл добавлял, что в нём прячется и «possible» — всё возможно.' },
+  borogoves: { pos: 'существительное · мн. ч.', parts: ['burlesque (буффонада)', 'grovelling (ползучий)'], ru: 'Бледные создания с всклокоченными перьями, ходящие в дождь на концах палок, как зонтики.' },
+  'mome raths': { pos: 'прилагательное + существительное', parts: ['from home (дом)'], ru: 'Ратх — существо между барсуком, гончей и волочильной машиной. «Мамые» — потому что все они потеряли дорогу домой.' },
+  outgrabe: { pos: 'глагол · прошедшее время', parts: ['outcry (крик)', 'squeak (визг)', 'growl (рык)'], ru: 'Громко-свистяще-рычать: звук между стоном, визгом и рычанием.' },
+  jabberwock: { pos: 'имя чудовища', parts: ['jabber (бормотать)', 'ock (остроконечное)'], ru: 'Бурмилодолг: челюсти кусают, когти берут. Единственное существо, которое можно победить мечом и пережить в слове.' },
+  vorpal: { pos: 'прилагательное', parts: ['verdict (приговор)', 'gallop (скакать)'], ru: '«Приговорно-скачущий» эпитет меча: он и решает судьбу, и мчится.' },
+  manxome: { pos: 'прилагательное', parts: ['Manx (мэнская кошка)', 'gruesome (жуткий)'], ru: 'Угрожающий, с кошкой в улыбке.' },
+  uffish: { pos: 'прилагательное', parts: ['outrage (ярость)'], ru: 'Состояние, в котором человек готов вспылить без повода — как раз то, в котором он стоит под деревом.' },
+  tulgey: { pos: 'прилагательное', parts: ['tangle (спутанный)', 'fuggy (сплошной)'], ru: 'Лес, в котором всё спутано и из чего ничего не вытащить.' },
+  whiffling: { pos: 'причастие', parts: ['whiff (свист)', 'wiffle-waffle (вилять)'], ru: 'Свистяще-скользящее движение туда-сюда: так появляются неудобные вещи.' },
+  burbled: { pos: 'глагол', parts: ['bleat (блеять)', 'warble (щебетать)', 'murmur (ворчать)'], ru: 'Бормотать журча — смесь блеяния, щебета и ворчания.' },
+  galumphing: { pos: 'причастие', parts: ['triumphant (торжествующий)'], ru: 'Идти победно и неуклюже одновременно; от этого слова потом образовали глагол «галумфировать».' },
+  frabjous: { pos: 'прилагательное', parts: ['fair (прекрасный)', 'beaux (милой)', 'fabulous (баснословный)'], ru: '«Славный-преславный»: прекрасный, баснословный и галантный в одном слове.' },
+  beamish: { pos: 'прилагательное', parts: ['beam (луч)', 'brave (храбрый)'], ru: 'Сияющий и чуть-чуть задиристый — как ребёнок, который очень гордится собой.' },
+  chortled: { pos: 'глагол', parts: ['chuckle (хихикать)', 'exult (ликоваться)'], ru: 'Хихикать от восторга. Кэрролл признавался, что из всех придуманных слов жалеет лишь об одном — что нельзя дважды придумать «chortle».' }
+};
+
+/* --- стихотворение с кликабельными словами --- */
+(function () {
+  const box = document.getElementById('jab');
+  box.innerHTML = JAB.map(line => line.split(/(\s+)/).map(tok => {
+    const key = tok.toLowerCase().replace(/[^a-z’']/g, '');
+    return GLOSS[key] ? '<span class="w" data-w="' + key + '">' + tok + '</span>' : tok;
+  }).join('')).join('\n');
+  box.addEventListener('click', e => { const w = e.target.closest('.w'); if (w) show(w.dataset.w); });
+  box.addEventListener('mouseover', e => { const w = e.target.closest('.w'); if (w) show(w.dataset.w); });
+
+  const list = document.getElementById('wlist');
+  Object.keys(GLOSS).forEach(k => {
+    const b = document.createElement('button'); b.textContent = k; b.dataset.w = k;
+    b.addEventListener('click', () => show(k));
+    list.appendChild(b);
+  });
+})();
+function show(k) {
+  const g = GLOSS[k]; if (!g) return;
+  document.querySelectorAll('.w, #wlist button').forEach(el => el.classList.toggle('act', el.dataset.w === k));
+  document.getElementById('gloss').innerHTML =
+    '<div class="word">' + k + '</div><div class="pos">' + g.pos + '</div>' +
+    '<div class="port">' + g.parts.map(p => '<b>' + p + '</b>').join('<i class="c">+</i>') + '<span class="mono">= котомка</span></div>' +
+    '<p class="eq">' + g.ru + '</p>' +
+    '<p class="mono" style="margin:16px 0 0">«Вопрос не в том, что слова значат,<br>а в том, кто здесь хозяин»</p>';
+}
+
+/* --- словарь Бэллс --- */
+const DICT = [
+  { w: 'Portmanteau', tr: 'слово-котомка', x: 'Термин взят из почтового обихода: сумка, где одежда и еда лежат в разных половинах. Так и в слове: два смысла в одной упаковке, и оба настоящие.' },
+  { w: 'Humpty Dumpty', tr: 'Шалтай-Болтай', x: 'Старая считалка про яйцо на стене. Кэрролл превращает её в лекцию о значении: существо, которое объясняет всё, кроме себя, и падает ровно один раз.' },
+  { w: '“Jam tomorrow”', tr: 'варенье наоборот', x: 'Логическая шутка о времени: «сегодня» никогда не приходится на «какой-нибудь другой день», поэтому варенья сегодня не бывает. Настоящее всегда без варенья.' },
+  { w: '“Un-birthday”', tr: 'недень рождения', x: 'Арифметика радости: в году триста шестьдесят четыре дня, когда подарки не запрещены, и только один, когда их ждут. Счёт здесь важнее чувства.' },
+  { w: '“The look of the thing”', tr: 'вид вместо смысла', x: 'Алиса пробует слово на вкус, прежде чем понять его: в Зазеркалье сначала форма, потом содержание. Отсюда все эти существа-картинки.' },
+  { w: '“We’re all mad here”', tr: 'о безумии', x: 'Здесь, в отличие от «Страны чудес», никто не сумасшедший: просто у каждого своя логика, и все они по очереди выигрывают спор.' }
+];
+(function () {
+  const g = document.getElementById('dictGrid');
+  DICT.forEach((d, i) => {
+    const c = document.createElement('article');
+    c.className = 'card'; c.setAttribute('data-reveal', ''); c.style.transitionDelay = (i % 3) * 70 + 'ms';
+    c.innerHTML = '<div class="num">' + d.tr + '</div><h3 class="h-s" style="margin:8px 0 10px">' + d.w + '</h3><p class="muted" style="margin:0">' + d.x + '</p>';
+    g.appendChild(c);
+  });
+  ZG.reveals();
+})();
+
+/* --- другие стихи --- */
+const POEMS = [
+  { t: 'Голос Ленивца', ch: 'VIII · Белый Рыцарь', ru: 'Голос Ленивца! Я слышал, он\nтвердил, что слишком загорел;\nчто волосы его нельзя\nне подсластить — и вот моя стезя…', en: '’Tis the voice of the Sluggard!—I heard him declare,\n“Kids have baked me too brown, I must sugar my hair.”\nAs a duck with its eyelids, so he with his nose\nTrims his belt and his buttons, and turns out his toes.', note: 'В подлиннике напечатано вверх ногами — так, как текст видит Алиса в зеркале. Это переделка школьного стихотворения Ч. Уитмора.' },
+  { t: 'Звёздочка, летучая мышь', ch: 'V · на реке', ru: 'Звёздочка, мышь,\nне пойму, где ты:\nнад миром летишь,\nкак поднос в темноте.', en: 'Twinkle, twinkle, little bat!\nHow I wonder what you’re at!\nUp above the world you fly,\nLike a tea-tray in the sky.', note: 'Переделка «Twinkle, twinkle, little star»; Алиса поёт её, пытаясь вспомнить собственное имя.' },
+  { t: 'Морж и Плотник', ch: 'IV · Тредлди и Тралли', ru: 'Солнце лило на море свет,\nстаралось во всю мочь;\nоно хотело, чтобы волны\nстали гладкими и яркими.\nА это странно: ведь вокруг\nбыла середина ночи.', en: 'The sun was shining on the sea,\nShining with all his might:\nHe did his very best to make\nThe billows smooth and bright—\nAnd this was odd, because it was\nThe middle of the night.', note: 'Десять куплетов о том, как вежливость не мешает съесть собеседника. Алиса так и не решает, кто из двоих хуже.' },
+  { t: 'Шалтай-Болтай', ch: 'VI', ru: 'Все кони Короля, все люди Короля\nне сложить его — не склеить заново.', en: 'All the king’s horses and all the king’s men\nCouldn’t put Humpty together again.', note: 'Старая считалка, которую Алиса произносит вслух, глядя на стену: буквальное предсказание ближайшего будущего.' },
+  { t: 'Предисловие к задаче', ch: '1896', ru: '«Задача озадачила некоторых читателей. Поясню: она решена верно — по крайней мере, в ходах. Очередность красных и белых соблюдена не с надлежащей строгостью…»', en: 'As the chess-problem, given on the previous page, has puzzled some of my readers, it may be well to explain that it is correctly worked out, so far as the moves are concerned.', note: 'Кэрролл сам объясняет, где он нарушает правила, а где — нет. Это единственный в книге абзац, где автор говорит не от имени фигур.' }
+];
+(function () {
+  const l = document.getElementById('poemList');
+  POEMS.forEach(p => {
+    const d = document.createElement('div');
+    d.className = 'poem-card';
+    d.innerHTML = '<div><span class="mono" style="color:var(--crimson)">' + p.ch + '</span><h3 class="h-s" style="margin:8px 0 12px">' + p.t + '</h3>' +
+      '<div class="ru">' + p.ru + '</div></div>' +
+      '<div><div class="en">' + p.en + '</div><p class="muted" style="font-size:.86rem; margin:14px 0 0">' + p.note + '</p></div>';
+    l.appendChild(d);
+  });
+})();
+
+document.getElementById('tabs').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  document.querySelectorAll('#tabs button').forEach(x => x.classList.toggle('on', x === b));
+  ['jab', 'dict', 'poems'].forEach(k => { document.getElementById('tab-' + k).hidden = k !== b.dataset.t; });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="zaz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Читать — Сквозь зеркало · Льюис Кэрролл</title>
+<meta name="description" content="Двенадцать глав «Алисы в Зазеркалье» в читалке: оглавление, настройки текста, две темы, шахматные пометы Кэрролла.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oranienbaum&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .chead-bar { position: sticky; top: 57px; z-index: 55; background: color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+  .chead-in { max-width: 1360px; margin: 0 auto; padding: 10px 24px; display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+  .chead-in .now { font-family: var(--ff-display); font-size: 1.15rem; }
+  .chead-in .badge { font-family: var(--ff-mono); font-size: 10px; letter-spacing: .16em; text-transform: uppercase;
+    border: 1px solid var(--crimson); color: var(--crimson); padding: 5px 10px; border-radius: 999px; }
+  .chead-in .spacer { margin-left: auto; }
+  .minibtn { border: 1px solid var(--line-strong); background: var(--panel); color: var(--ink-soft); cursor: pointer;
+    font-family: var(--ff-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; padding: 8px 12px; border-radius: 2px; transition: .25s var(--ease); }
+  .minibtn:hover { color: var(--crimson); border-color: var(--crimson); }
+  .minibtn:disabled { opacity: .35; cursor: default; }
+  .read-time { font-family: var(--ff-mono); font-size: 10.5px; color: var(--muted); letter-spacing: .14em; text-transform: uppercase; }
+  .toggle-toc { display: none; }
+  @media (max-width: 1040px){ .toggle-toc { display: inline-flex; } .toc { display: none; } .toc.open { display: block; } }
+  .prose dl.dlg { margin: 20px 0; padding: 14px 18px; background: var(--panel); border-left: 2px solid var(--crimson); }
+  .kbd { font-family: var(--ff-mono); font-size: 10px; border: 1px solid var(--line-strong); padding: 2px 6px; border-radius: 3px; color: var(--muted); }
+  .verse.en-on::after { content: attr(data-en); display: block; margin-top: 16px; padding-top: 14px; border-top: 1px dashed var(--line);
+    font-family: var(--ff-body); font-size: .84em; font-style: italic; color: var(--muted); white-space: pre-line; }
+  .verse::before { display: none !important; }
+</style>
+</head>
+<body>
+<div class="readbar" id="readbar"><i></i></div>
+<a class="skip" href="#text">К тексту</a>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html">
+      <span class="brand-mark"></span>
+      <span><span class="brand-t">Сквозь&nbsp;зеркало</span><br><span class="brand-s">Lewis Carroll · 1871</span></span>
+    </a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="kniga.html" data-page="kniga">Книга</a>
+      <a href="personazhi.html" data-page="cast">Герои</a>
+      <a href="shahmaty.html" data-page="game">Партия</a>
+      <a href="slovar.html" data-page="words">Стихи и слова</a>
+      <a href="citaty.html" data-page="quotes">Цитаты</a>
+      <a href="karroll.html" data-page="carroll">Кэрролл</a>
+      <button class="theme-btn" data-theme-toggle aria-label="Сменить тему"><i class="fa-solid fa-circle-half-stroke"></i><span>Зазеркалье</span></button>
+    </nav>
+  </div>
+</header>
+
+<div class="chead-bar">
+  <div class="chead-in">
+    <button class="minibtn toggle-toc" id="tocBtn"><i class="fa-solid fa-list"></i> Оглавление</button>
+    <button class="minibtn" id="prevTop" title="Предыдущая глава"><i class="fa-solid fa-chevron-left"></i></button>
+    <span class="now" id="nowTitle">—</span>
+    <button class="minibtn" id="nextTop" title="Следующая глава"><i class="fa-solid fa-chevron-right"></i></button>
+    <span class="badge" id="nowCell">—</span>
+    <span class="spacer"></span>
+    <span class="read-time" id="readTime"></span>
+    <button class="minibtn" id="settingsBtn"><i class="fa-solid fa-sliders"></i> Текст</button>
+  </div>
+</div>
+
+<main class="wrap reader">
+  <aside class="toc collapsed" id="toc" aria-label="Оглавление">
+    <h5>Оглавление</h5>
+    <ol id="tocList"></ol>
+    <div class="progress-line"></div>
+    <p class="mono">Прочитано глав</p>
+    <p><span class="pct" id="donePct">0</span> <span class="mono">из 12</span></p>
+    <p class="mono" style="line-height:1.7">
+      <span class="kbd">←</span> <span class="kbd">→</span> главы · <span class="kbd">Esc</span> закрыть панель
+    </p>
+  </aside>
+
+  <article class="prose" id="text"></article>
+</main>
+
+<div class="rail" id="rail">
+  <button class="rail-fab" id="railFab" aria-label="Настройки чтения"><i class="fa-solid fa-sliders"></i></button>
+  <div class="rail-in">
+    <div class="set-row">
+      <label>Кегль <span id="fsVal" class="mono">19</span></label>
+      <input type="range" id="fs" min="16" max="24" step="1">
+    </div>
+    <div class="set-row">
+      <label>Интерлиньяж</label>
+      <div class="seg" id="lhSeg">
+        <button data-v="1.6">Плотно</button><button data-v="1.8">Норма</button><button data-v="2.05">Просторно</button>
+      </div>
+    </div>
+    <div class="set-row">
+      <label>Ширина строки</label>
+      <div class="seg" id="colSeg">
+        <button data-v="54ch">Узко</button><button data-v="66ch">Комфорт</button><button data-v="82ch">Широко</button>
+      </div>
+    </div>
+    <div class="set-row">
+      <label>Гарнитура</label>
+      <div class="seg" id="ffSeg">
+        <button data-v="serif">Литерная</button><button data-v="disp">Заголовочная</button>
+      </div>
+    </div>
+    <div class="set-row">
+      <label>Мир</label>
+      <div class="seg" id="thSeg">
+        <button data-v="yav">Явь</button><button data-v="zaz">Зазеркалье</button>
+      </div>
+    </div>
+    <div class="set-row">
+      <label>Стихи в подлиннике</label>
+      <div class="seg" id="enSeg">
+        <button data-v="1">Показывать</button><button data-v="0">Только по-русски</button>
+      </div>
+    </div>
+    <div class="progress-line"></div>
+    <p class="mono" style="margin:0">Глава <b id="rNow">1</b> из 12 · <span id="rPct">0%</span> книги</p>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="fboard"></div>
+  <div style="max-width:1360px;margin:0 auto;padding:22px 24px" class="flexrow">
+    <span class="mono">Адаптированный пересказ · стихи в подлиннике (общественное достояние)</span>
+    <a class="btn" style="margin-left:auto" href="shahmaty.html">Партия на доске <i class="fa-solid fa-chess"></i></a>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+<script src="data/glavy-a.js"></script>
+<script src="data/glavy-b.js"></script>
+<script>
+ZG.mountChrome('kniga');
+const GL = window.GLAVY_A.concat(window.GLAVY_B);
+const SKEY = 'zg.read', LKEY = 'zg.last', DKEY = 'zg.done';
+
+const settings = Object.assign(
+  { fs: 19, lh: 1.8, col: '66ch', ff: 'serif', en: 0 },
+  JSON.parse(localStorage.getItem(SKEY) || '{}')
+);
+let done = JSON.parse(localStorage.getItem(DKEY) || '[]');
+let cur = Math.min(12, Math.max(1, parseInt(new URLSearchParams(location.search).get('glava') || localStorage.getItem(LKEY) || 1, 10)));
+
+const $ = (s) => document.querySelector(s);
+const prose = $('#text');
+
+/* ---------- настройки ---------- */
+function applySettings() {
+  prose.style.setProperty('--fs', settings.fs + 'px');
+  prose.style.setProperty('--lh', settings.lh);
+  prose.style.setProperty('--pcol', settings.col);
+  prose.style.fontFamily = settings.ff === 'disp' ? 'var(--ff-display)' : 'var(--ff-body)';
+  $('#fs').value = settings.fs; $('#fsVal').textContent = settings.fs;
+  mark('#lhSeg', settings.lh); mark('#colSeg', settings.col); mark('#ffSeg', settings.ff); mark('#enSeg', settings.en ? 1 : 0);
+  mark('#thSeg', ZG.theme());
+  document.querySelectorAll('.verse').forEach(v => v.classList.toggle('en-on', !!settings.en && !!v.dataset.en));
+  localStorage.setItem(SKEY, JSON.stringify(settings));
+}
+function mark(sel, v) {
+  document.querySelectorAll(sel + ' button').forEach(b => b.classList.toggle('on', String(b.dataset.v) === String(v)));
+}
+$('#fs').addEventListener('input', e => { settings.fs = +e.target.value; applySettings(); });
+[['#lhSeg','lh',Number],['#colSeg','col',String],['#ffSeg','ff',String],['#enSeg','en',Number]].forEach(([sel,key,cast]) => {
+  document.querySelectorAll(sel + ' button').forEach(b => b.addEventListener('click', () => { settings[key] = cast(b.dataset.v); applySettings(); }));
+});
+document.querySelectorAll('#thSeg button').forEach(b => b.addEventListener('click', () => ZG.setTheme(b.dataset.v)));
+window.addEventListener('zg:theme', () => applySettings());
+
+const rail = $('#rail');
+rail.classList.add('hidden');
+$('#railFab').addEventListener('click', () => rail.classList.toggle('hidden'));
+$('#settingsBtn').addEventListener('click', () => rail.classList.toggle('hidden', false));
+document.addEventListener('keydown', e => { if (e.key === 'Escape') rail.classList.add('hidden'); });
+
+/* ---------- оглавление ---------- */
+(function () {
+  const ol = $('#tocList');
+  GL.forEach(g => {
+    const li = document.createElement('li');
+    li.innerHTML = '<a href="kniga.html?glava=' + g.n + '" data-n="' + g.n + '"><b>' + g.rom + '</b><span>' + g.title +
+      '<br><span class="mv">' + g.cell + '</span></span></a>';
+    ol.appendChild(li);
+  });
+  ol.addEventListener('click', e => {
+    const a = e.target.closest('a'); if (!a) return;
+    e.preventDefault(); go(+a.dataset.n);
+    if (innerWidth < 1040) $('#toc').classList.remove('open');
+  });
+})();
+$('#tocBtn').addEventListener('click', () => $('#toc').classList.toggle('open'));
+
+/* ---------- рендер главы ---------- */
+function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+
+function render(n) {
+  const g = GL.find(x => x.n === n) || GL[0];
+  const words = g.blocks.reduce((a, b) => a + ((b.x || '') + ' ').split(/\s+/).length, 0);
+  $('#nowTitle').textContent = g.rom + '. ' + g.title;
+  $('#nowCell').textContent = g.cell;
+  $('#readTime').textContent = '≈ ' + Math.max(2, Math.round(words / 160)) + ' мин · ' + words + ' слов';
+  $('#rNow').textContent = g.n;
+  $('#rPct').textContent = Math.round((n / GL.length) * 100) + '%';
+  document.title = g.rom + '. ' + g.title + ' — Сквозь зеркало';
+
+  let h = '<header class="chap-head">' +
+    '<div class="flexrow" style="justify-content:space-between"><span class="idx">Глава ' + g.rom + ' · ' + g.n + ' из 12</span>' +
+    '<span class="mono">' + (g.side !== '—' ? g.side : 'вне цвета') + '</span></div>' +
+    '<h1>' + g.title + '</h1>' +
+    '<p class="sub">' + g.en + ' — ' + g.summary + '</p></header>';
+
+  g.blocks.forEach(b => {
+    if (b.t === 'p') h += '<p' + (b.first ? ' class="first"' : '') + '>' + esc(b.x) + '</p>';
+    else if (b.t === 'q') h += '<p class="pull">' + esc(b.x).replace(/\n/g, '<br>') + '</p>';
+    else if (b.t === 'v') h += '<div class="verse" data-en="' + esc(b.en || '').replace(/"/g, '&quot;') + '">' + esc(b.ru) + '</div>';
+    else if (b.t === 'dl') h += '<div class="dlg"><span class="who">' + esc(b.who) + '</span>' + esc(b.x).replace(/\n/g, '<br>') + '</div>';
+    else if (b.t === 'n') h += '<div class="note"><b>' + esc(b.title) + '</b>' + esc(b.x) + '</div>';
+    else if (b.t === 'i') h += '<figure class="fig"><img loading="lazy" src="' + b.src + '" alt=""><figcaption>' + esc(b.cap) + '</figcaption></figure>';
+  });
+
+  const prev = GL.find(x => x.n === n - 1), next = GL.find(x => x.n === n + 1);
+  h += '<div class="chapnav">' +
+    '<button ' + (prev ? '' : 'disabled') + ' data-go="' + (prev ? prev.n : '') + '"><span class="lab">← Предыдущая глава</span>' + (prev ? prev.rom + '. ' + prev.title : 'Вы в начале зеркала') + '</button>' +
+    '<button ' + (next ? '' : 'disabled') + ' data-go="' + (next ? next.n : '') + '" style="text-align:right"><span class="lab">Следующая глава →</span>' + (next ? next.rom + '. ' + next.title : 'Партия окончена') + '</button>' +
+    '</div>' +
+    '<p class="mono" style="margin-top:26px">Клетка ' + g.cell + ' · ' + (g.side === '—' ? 'ход не записан' : 'цвет: ' + g.side.toLowerCase()) + '</p>';
+
+  prose.innerHTML = h;
+  prose.querySelectorAll('[data-go]').forEach(btn => btn.addEventListener('click', () => btn.dataset.go && go(+btn.dataset.go)));
+  document.querySelectorAll('.toc a').forEach(a => a.classList.toggle('on', +a.dataset.n === n));
+  applySettings();
+  scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function go(n) {
+  if (n < 1 || n > 12) return;
+  if (!done.includes(cur)) done.push(cur);
+  localStorage.setItem(DKEY, JSON.stringify(done));
+  $('#donePct').textContent = done.length;
+  cur = n; localStorage.setItem(LKEY, n);
+  try { history.replaceState(null, '', '?glava=' + n); } catch (e) { /* локальный просмотр файла */ }
+  render(n);
+}
+
+ZG.progress($('#readbar'));
+render(cur);
+$('#donePct').textContent = done.length;
+$('#prevTop').addEventListener('click', () => go(cur - 1));
+$('#nextTop').addEventListener('click', () => go(cur + 1));
+document.addEventListener('keydown', e => {
+  if (e.target.tagName === 'INPUT') return;
+  if (e.key === 'ArrowLeft') go(cur - 1);
+  if (e.key === 'ArrowRight') go(cur + 1);
+});
+</script>
+</body>
+</html>

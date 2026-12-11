@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="zaz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Партия из одиннадцати ходов — Сквозь зеркало</title>
+<meta name="description" content="Интерактивная шахматная задача из предисловия Льюиса Кэрролла: ход за ходом, синхронно с главами «Алисы в Зазеркалье».">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oranienbaum&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .game-head { max-width: var(--maxw); margin: 0 auto; padding: clamp(34px,6vw,64px) 24px 26px; display: grid; grid-template-columns: minmax(0,1fr) minmax(0,.8fr); gap: 40px; align-items: end; }
+  @media (max-width: 900px){ .game-head{grid-template-columns:1fr} }
+  .plylab { font-family: var(--ff-display); font-size: clamp(2rem,4vw,3rem); line-height: 1; }
+  .story { background: var(--panel); border: 1px solid var(--line); padding: 20px 22px; min-height: 132px; }
+  .story .san { font-family: var(--ff-mono); font-size: 13px; letter-spacing: .14em; color: var(--gold); text-transform: uppercase; }
+  .story h4 { font-family: var(--ff-display); font-size: 1.5rem; margin: 8px 0 6px; }
+  .illegal { display: grid; gap: 10px; margin-top: 18px; }
+  .illegal li { list-style: none; padding-left: 22px; position: relative; font-size: .95rem; color: var(--muted); }
+  .illegal li::before { content: "×"; position: absolute; left: 0; color: var(--crimson); font-family: var(--ff-mono); }
+  .legend { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 14px; }
+  .legend span { font-family: var(--ff-mono); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+</style>
+</head>
+<body>
+<a class="skip" href="#game">К доске</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html"><span class="brand-mark"></span>
+      <span><span class="brand-t">Сквозь&nbsp;зеркало</span><br><span class="brand-s">Lewis Carroll · 1871</span></span></a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="kniga.html" data-page="kniga">Книга</a>
+      <a href="personazhi.html" data-page="cast">Герои</a>
+      <a href="shahmaty.html" data-page="game">Партия</a>
+      <a href="slovar.html" data-page="words">Стихи и слова</a>
+      <a href="citaty.html" data-page="quotes">Цитаты</a>
+      <a href="karroll.html" data-page="carroll">Кэрролл</a>
+      <button class="theme-btn" data-theme-toggle><i class="fa-solid fa-circle-half-stroke"></i><span>Зазеркалье</span></button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="game-head">
+    <div>
+      <p class="kicker">Предисловие, 1896</p>
+      <h1 class="h-l">Белая пешка начинает<br>и выигрывает</h1>
+    </div>
+    <div>
+      <p class="lead" id="cap">—</p>
+      <p class="mono">Позиция: 6n1/8/2K5/5N2/4k3/8/3Pq3/2Q2R2</p>
+    </div>
+  </section>
+
+  <section class="section" id="game" style="padding-top:14px">
+    <div class="game-wrap">
+      <div>
+        <div class="board-shell">
+          <div class="board show-labels" id="board"></div>
+          <div class="turn">
+            <span class="plylab" id="plyNum">0<small style="font-size:.4em" class="mono"> / 16 полуходов</small></span>
+            <span class="mono" id="turnLab">ход чёрных</span>
+          </div>
+          <input type="range" class="scrub" id="scrub" min="0" max="16" value="0" aria-label="Прокрутка партии">
+          <div class="ctrls">
+            <button class="iconbtn" id="first" title="В начало"><i class="fa-solid fa-angles-left"></i></button>
+            <button class="iconbtn" id="back" title="Назад"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="iconbtn play" id="play" title="Показать партию"><i class="fa-solid fa-play"></i></button>
+            <button class="iconbtn" id="fwd" title="Вперёд"><i class="fa-solid fa-chevron-right"></i></button>
+            <button class="iconbtn" id="last" title="К мату"><i class="fa-solid fa-angles-right"></i></button>
+            <button class="chip on" id="lbl" style="margin-left:auto">подписи клеток</button>
+          </div>
+          <div class="story" id="story"></div>
+          <div class="legend">
+            <span>♙ Алиса</span><span>♕ Белые</span><span>♛ Красные</span><span>♘ кони ходят буквой Г — потому и Рыцарь не едет по струнке</span>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="sec-head" style="grid-template-columns:1fr; gap:10px; margin-bottom:18px">
+          <div><p class="kicker">Ход за ходом</p><h2 class="h-m">Запись Кэрролла</h2></div>
+          <p class="muted" style="margin:0">Кликните по строке — доска переставится. Справа от записи то, что происходит в сказке в этот момент.</p>
+        </div>
+        <div class="moves" id="moves"></div>
+
+        <div class="divider"></div>
+        <h3 class="h-s" style="margin-bottom:12px">Что не так с партией</h3>
+        <p class="muted" style="margin-top:0">Сам Кэрролл предупреждал: «очерёдность красных и белых соблюдена не с надлежащей строгостью». Дон аль-Мадан в «Handbook» (1931) перечислил вольности автора:</p>
+        <ul class="illegal">
+          <li>Белые делают девять ходов подряд, пока красные наблюдают.</li>
+          <li>Приход Алисы на восьмую клетку и её превращение записаны как два разных хода.</li>
+          <li>Белому Королю объявлен шах — и никто не обращает внимания.</li>
+          <li>«Рокировка» трёх Королев означает лишь то, что все трое попали во дворец.</li>
+          <li>Белая Королева спасается бегством от Красного Коня, хотя могла его взять.</li>
+        </ul>
+        <p class="muted">При этом финал настоящий: мат на e8, и он почти «идеальный» — почти все фигуры на доске участвуют в мате.</p>
+        <div class="flexrow">
+          <a class="btn btn-solid" href="kniga.html?glava=9"><i class="fa-solid fa-book-open"></i> Глава IX: коронация</a>
+          <a class="btn" href="kniga.html?glava=10">Глава X: взятие Королевы</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="fboard"></div>
+  <div style="max-width:var(--maxw);margin:0 auto;padding:22px 24px" class="flexrow">
+    <span class="mono">«Вся страна была шахматной доской»</span>
+    <span class="mono" style="margin-left:auto">© <span data-year></span> · Сквозь зеркало</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+<script src="data/shahmaty.js"></script>
+<script>
+ZG.mountChrome('game');
+document.getElementById('cap').textContent = window.CHESS.caption;
+
+const GLYPH = { k:'♚', q:'♛', r:'♜', b:'♝', n:'♞', p:'♟' };
+const FILES = 'abcdefgh';
+const board = document.getElementById('board');
+const plies = window.CHESS.plies;
+let step = 0, timer = null;
+
+/* клетки */
+for (let r = 8; r >= 1; r--) for (let f = 0; f < 8; f++) {
+  const c = document.createElement('div');
+  c.className = 'cell ' + ((f + r) % 2 ? 'b' : 'w');
+  c.style.left = (f * 12.5) + '%'; c.style.top = ((8 - r) * 12.5) + '%';
+  c.dataset.sq = FILES[f] + r;
+  board.appendChild(c);
+  if (r === 1) { const l = document.createElement('span'); l.className = 'coord'; l.textContent = FILES[f]; l.style.cssText = 'right:2px;bottom:1px'; c.appendChild(l); }
+  if (f === 0) { const l = document.createElement('span'); l.className = 'coord'; l.textContent = r; l.style.cssText = 'left:3px;top:1px'; c.appendChild(l); }
+}
+
+function base() { return Object.entries(window.CHESS.pieces).map(([sq, code], i) => ({ id: 'p' + i, code, sq })); }
+function upto(n) {
+  let ps = base();
+  for (let i = 0; i < n; i++) {
+    const p = plies[i];
+    const atk = ps.find(x => x.sq === p.from);
+    const def = ps.find(x => x.sq === p.to);
+    if (def) ps = ps.filter(x => x !== def);
+    if (atk) { atk.sq = p.to; if (p.promo) atk.code = 'w' + p.promo; }
+  }
+  return ps;
+}
+function draw(animate) {
+  const ps = upto(step);
+  const ply = plies[step - 1];
+  const have = {};
+  board.querySelectorAll('.pc').forEach(el => have[el.dataset.id] = el);
+  ps.forEach(p => {
+    let el = have[p.id];
+    if (!el) {
+      el = document.createElement('div');
+      el.className = 'pc'; el.dataset.id = p.id; board.appendChild(el);
+      el.classList.add(p.code[0] === 'w' ? 'white' : 'red');
+      el.textContent = GLYPH[p.code[1]];
+      el.style.transform = pos(p.sq);
+      el.classList.add('new');
+    } else {
+      if (el.textContent !== GLYPH[p.code[1]]) { el.textContent = GLYPH[p.code[1]]; el.classList.remove('new'); void el.offsetWidth; el.classList.add('new'); }
+      el.classList.toggle('gone', false);
+      el.style.transform = pos(p.sq);
+    }
+    delete have[p.id];
+  });
+  Object.values(have).forEach(el => { el.classList.add('gone'); setTimeout(() => el.remove(), animate ? 420 : 0); });
+
+  board.querySelectorAll('.cell').forEach(c => c.classList.remove('hi', 'cap'));
+  if (ply) {
+    const a = board.querySelector('[data-sq="' + ply.from + '"]'), b = board.querySelector('[data-sq="' + ply.to + '"]');
+    if (a) a.classList.add(ply.cap ? 'cap' : 'hi');
+    if (b) b.classList.add(ply.cap ? 'cap' : 'hi');
+  }
+  /* панель */
+  document.getElementById('plyNum').innerHTML = step + '<small style="font-size:.4em" class="mono"> / 16 полуходов</small>';
+  document.getElementById('turnLab').textContent = step >= 16 ? 'мат — красные сдались' : (plies[step] ? (plies[step].c === 'w' ? 'ход белых' : 'ход красных') : '');
+  const st = document.getElementById('story');
+  if (!ply) st.innerHTML = '<span class="san">начало</span><h4>Позиция до первого хода</h4><p class="muted" style="margin:0">Красная Королева стоит на e2, Алиса — белая пешка — на d2, Белый Король храпит на c6. Нажмите «пуск» или стрелки.</p>';
+  else st.innerHTML = '<span class="san">' + ply.san + ' · ' + (ply.mark || ply.tag) + '</span><h4>' + ply.st + '</h4>' +
+    '<p class="mono" style="margin:8px 0 0">глава ' + ply.gl + ' · <a class="plain" href="kniga.html?glava=' + glnum(ply.gl) + '">читать</a></p>';
+  document.querySelectorAll('#moves tr').forEach((tr, i) => tr.classList.toggle('act', i === step - 1));
+  document.getElementById('scrub').value = step;
+}
+function pos(sq) { const f = FILES.indexOf(sq[0]), r = +sq[1] - 1; return 'translate(' + f * 100 + '%,' + (7 - r) * 100 + '%)'; }
+function glnum(g) { const R = { I:1, II:2, III:3, IV:4, V:5, VI:6, VII:7, VIII:8, IX:9, X:10, XI:11, XII:12 }; return R[g.split('–')[0]] || 1; }
+
+/* таблица ходов */
+(function () {
+  const t = document.createElement('table');
+  plies.forEach((p, i) => {
+    const tr = document.createElement('tr');
+    tr.innerHTML = '<td class="n">' + (i + 1) + '</td><td><b style="font-family:var(--ff-mono);font-size:12px;letter-spacing:.1em;color:' +
+      (p.c === 'w' ? 'var(--ink)' : 'var(--crimson)') + '">' + p.san + '</b>' + (p.mark ? ' <span class="mono" style="color:var(--gold)">' + p.mark + '</span>' : '') +
+      '<span class="st">' + p.st + '</span></td>';
+    tr.addEventListener('click', () => { stop(); step = i + 1; draw(true); });
+    t.appendChild(tr);
+  });
+  document.getElementById('moves').appendChild(t);
+})();
+
+function stop() { if (timer) { clearInterval(timer); timer = null; document.querySelector('#play i').className = 'fa-solid fa-play'; } }
+document.getElementById('play').addEventListener('click', () => {
+  if (timer) return stop();
+  if (step >= 16) step = 0;
+  document.querySelector('#play i').className = 'fa-solid fa-pause';
+  timer = setInterval(() => { if (step >= 16) return stop(); step++; draw(true); }, 1650);
+});
+document.getElementById('fwd').addEventListener('click', () => { stop(); step = Math.min(16, step + 1); draw(true); });
+document.getElementById('back').addEventListener('click', () => { stop(); step = Math.max(0, step - 1); draw(true); });
+document.getElementById('first').addEventListener('click', () => { stop(); step = 0; draw(true); });
+document.getElementById('last').addEventListener('click', () => { stop(); step = 16; draw(true); });
+document.getElementById('scrub').addEventListener('input', e => { stop(); step = +e.target.value; draw(false); });
+document.getElementById('lbl').addEventListener('click', e => { board.classList.toggle('show-labels'); e.target.classList.toggle('on'); });
+document.addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight') { stop(); step = Math.min(16, step + 1); draw(true); }
+  if (e.key === 'ArrowLeft') { stop(); step = Math.max(0, step - 1); draw(true); }
+});
+draw(false);
+</script>
+</body>
+</html>

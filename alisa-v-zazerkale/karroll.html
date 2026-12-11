@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="zaz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Льюис Кэрролл — Чарлз Лутвидж Доджсон</title>
+<meta name="description" content="Хроника жизни Кэрролла: Оксфорд, математика, фотография, Алиса Лидделл, «Зазеркалье» и логические задачи — с интерактивной комнатой силлогизмов.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oranienbaum&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .about-hero { max-width: var(--maxw); margin: 0 auto; padding: clamp(32px,6vw,66px) 24px; display: grid; grid-template-columns: minmax(0,1.05fr) minmax(0,.95fr); gap: 44px; align-items: center; }
+  @media (max-width: 900px){ .about-hero{grid-template-columns:1fr} }
+  .photo-stack { position: relative; }
+  .photo-stack img { width: 100%; border: 1px solid var(--line-strong); filter: grayscale(.7) contrast(1.1) sepia(.15); }
+  .photo-stack .tagimg { position: absolute; right: -10px; bottom: -14px; width: 58%; border: 1px solid var(--line-strong); box-shadow: var(--shadow); }
+  .faces { display: grid; grid-template-columns: repeat(auto-fit,minmax(210px,1fr)); gap: 2px; background: var(--line); border: 1px solid var(--line); }
+  .faces div { background: var(--panel); padding: 22px; transition: .3s var(--ease); }
+  .faces div:hover { background: var(--panel-2); }
+  .faces .yr { font-family: var(--ff-mono); font-size: 10px; letter-spacing: .2em; color: var(--crimson); text-transform: uppercase; }
+  .faces h4 { font-size: 1.3rem; margin: 8px 0 8px; }
+  .faces p { margin: 0; color: var(--muted); font-size: .93rem; }
+</style>
+</head>
+<body>
+<a class="skip" href="#tl">К хронике</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html"><span class="brand-mark"></span>
+      <span><span class="brand-t">Сквозь&nbsp;зеркало</span><br><span class="brand-s">Lewis Carroll · 1871</span></span></a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="kniga.html" data-page="kniga">Книга</a>
+      <a href="personazhi.html" data-page="cast">Герои</a>
+      <a href="shahmaty.html" data-page="game">Партия</a>
+      <a href="slovar.html" data-page="words">Стихи и слова</a>
+      <a href="citaty.html" data-page="quotes">Цитаты</a>
+      <a href="karroll.html" data-page="carroll">Кэрролл</a>
+      <button class="theme-btn" data-theme-toggle><i class="fa-solid fa-circle-half-stroke"></i><span>Зазеркалье</span></button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="about-hero">
+    <div>
+      <p class="kicker">Автор · 1832—1898</p>
+      <h1 class="h-l">Чарлз Лутвидж<br>Доджсон</h1>
+      <p class="lead" style="margin-top:20px">Математик и лектор оксфордского колледжа Крайст-черч, фотограф, изобретатель игр и силлогизмов. Псевдоним «Льюис Кэрролл» — латинизация собственного имени (Carolas Ludovicus), придуманная, чтобы детская книга не вышла под именем автора учебника алгебры.</p>
+      <div class="hero-meta">
+        <span>Рождён <b>27 января 1832</b>, Дарсбери</span>
+        <span>«Зазеркалье» <b>27 декабря 1871</b></span>
+        <span>Иллюстрации <b>Джон Тенниел</b></span>
+      </div>
+      <div class="flexrow">
+        <a class="btn btn-solid" href="kniga.html?glava=1"><i class="fa-solid fa-book-open"></i> Читать книгу</a>
+        <a class="btn" href="#logic">Логическая комната <i class="fa-solid fa-brain"></i></a>
+      </div>
+    </div>
+    <div class="photo-stack" data-reveal>
+      <img src="https://images.pexels.com/photos/14697602/pexels-photo-14697602.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=1100" alt="Старый библиотечный стол с пишущей машинкой и книгами">
+      <img class="tagimg" src="https://images.pexels.com/photos/41559511/pexels-photo-41559511.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=700" alt="Карманные часы на бумагах">
+      <p class="mono" style="margin-top:16px">Кэрролл писал сидя, в одну руку держа перо, в другой — задачник по евклидовой геометрии.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="sec-head" data-reveal>
+      <div><p class="kicker">Четыре лица</p><h2 class="h-l">Один человек,<br>четыре ремесла</h2></div>
+      <p class="lead">Все четыре профессии кормили друг друга: из логики выросла игра слов, из фотографии — привычка ловить момент, из лекций — умение объяснять невозможное терпеливо.</p>
+    </div>
+    <div class="faces" data-reveal>
+      <div><span class="yr">математик</span><h4>Euclid и алгебра</h4><p>Автор учебников «A Treatise on Determinants» (1867) и «An Elementary Treatise on Determinants»; всю жизнь читал в Оксфорде лекции по математике, оставаясь студентом-старейшиной колледжа.</p></div>
+      <div><span class="yr">логик</span><h4>Силлогизмы и сориты</h4><p>Придумал «Древо логики», игру «Пикник» и сотню задач на умозаключения, где из трёх странных посылок надо вытащить один верный вывод. Ниже — три из них.</p></div>
+      <div><span class="yr">фотограф</span><h4>Портреты знаменитостей</h4><p>Один из лучших портретистов своего круга: Тенниел, Россини, Лидделлы, дети в садике на заднем дворе. За 24 года сделал около 3000 снимков, из которых уцелело примерно 500.</p></div>
+      <div><span class="yr">рассказчик</span><h4>Лодка и три девочки</h4><p>4 июля 1862 года, прогулка по Темзе с Лориной, Элис и Эдит Лидделл: чтобы развлечь их, он начал сказку без единой записанной строчки. Через два с половиной года она стала книгой.</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="tl" style="padding-top:10px">
+    <div class="split">
+      <div data-reveal>
+        <p class="kicker">Хроника</p>
+        <h2 class="h-m" style="margin:12px 0 18px">От Дарсбери до<br>девяносто восьмого</h2>
+        <p class="lead">Кэрролл никогда не покидал Англию дальше чем на несколько миль — и всё-таки построил страну, в которой читают до сих пор.</p>
+        <div class="divider"></div>
+        <img src="https://images.pexels.com/photos/34084877/pexels-photo-34084877.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=1100" alt="Старый класс с партами" style="width:100%; border:1px solid var(--line)">
+        <p class="mono" style="margin-top:10px">Классная комната викторианской школы: та самая, из которой Алисе так хотелось сбежать.</p>
+      </div>
+      <div class="tl" data-reveal>
+        <article class="tl-item"><span class="yr">1832</span><h4>Дарсбери, Чешир</h4><p>Чарлз Лутвидж Доджсон — третий из одиннадцати детей приходского священника; в доме двенадцать детей и ни одной няни, поэтому сказки приходится сочинять самому.</p></article>
+        <article class="tl-item"><span class="yr">1851—1855</span><h4>Oxford, Christ Church</h4><p>Поступает, заканчивает вторым по математике, становится лектором — и остаётся в колледже до конца жизни.</p></article>
+        <article class="tl-item"><span class="yr">1856</span><h4>Знакомство с Лидделлами</h4><p>Новый декан Генри Лидделл привозит детей; Доджсон тут же начинает их фотографировать и катать с ними по Темзе.</p></article>
+        <article class="tl-item"><span class="yr">1862</span><h4>«Золотой полдень»</h4><p>4 июля — прогулка, на которой родилась «Подземная история Алисы»; через месяц она записана от руки как «Alice’s Adventures Under Ground».</p></article>
+        <article class="tl-item"><span class="yr">1865</span><h4>«Страна чудес»</h4><p>Выходит под псевдонимом Lewis Carroll, с 42 гравюрами Тенниела; книга немедленно становится скандально популярной.</p></article>
+        <article class="tl-item"><span class="yr">1871</span><h4>«Сквозь зеркало»</h4><p>Продолжение — на этот раз целиком построенное на шахматной задаче; в нём впервые печатаются «Jabberwocky» и «Морж и Плотник».</p></article>
+        <article class="tl-item"><span class="yr">1876—1880</span><h4>Логические игры</h4><p>«The Game of Logic» с доской и шариками, затем «Symbolic Logic, Part I» — попытка научить детей рассуждать как взрослые и наоборот.</p></article>
+        <article class="tl-item"><span class="yr">1896</span><h4>Финальное предисловие</h4><p>Для нового издания Кэрролл пишет объяснение шахматной задачи — за два года до смерти.</p></article>
+        <article class="tl-item"><span class="yr">1898</span><h4>Гилдфорд</h4><p>Умирает 14 января в доме сестры; его похоронили в графстве Суррей. Имя Алисы он так и не раскрыл публично.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="logic" style="padding-top:0">
+    <div class="sec-head" data-reveal>
+      <div><p class="kicker">Логическая комната</p><h2 class="h-l">Три задачи<br>в манере Доджсона</h2></div>
+      <p class="lead">Он называл это sorites: даны посылки, среди которых есть лишние; вывод должен быть единственный и обязательно красивый. Выберите верный — Кэрролл бы сказал, что «это не более чем вопрос о том, кто хозяин слова».</p>
+    </div>
+    <div class="grid3" id="quiz"></div>
+    <p class="mono" style="margin-top:26px">правильных ответов: <b id="score" style="color:var(--crimson)">0</b> из <b>3</b></p>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="fboard"></div>
+  <div style="max-width:var(--maxw);margin:0 auto;padding:22px 24px" class="flexrow">
+    <span class="mono">© <span data-year></span> · Сквозь зеркало</span>
+    <span class="mono" style="margin-left:auto">«We are such stuff as dreams are made on»</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+<script>
+ZG.mountChrome('carroll');
+const TASKS = [
+  {
+    pre: ['Ни один из моих домашних животных не знает геометрию.',
+          'Все мои домашние животные умеют играть в шахматы.'],
+    opts: ['Кто умеет играть в шахматы — тот знает геометрию.',
+           'Ни один из тех, кто знает геометрию, не является моим домашним животным.',
+           'Некоторые шахматисты — мои домашние животные.'],
+    ok: 1,
+    why: 'Из первой посылки: если это моё животное, то геометрии оно не знает. Из второй: если это моё животное, то оно играет в шахматы. Значит, ни одно моё животное не может знать геометрию — вариант 2.'
+  },
+  {
+    pre: ['Все яйца обладают формой, удобной для покачивания.',
+          'Ни одна из моих ложек не обладает формой, удобной для покачивания.'],
+    opts: ['Ни одна моя ложка не является яйцом.',
+           'Все предметы удобной формы — яйца.',
+           'Некоторые ложки — яйца.'],
+    ok: 0,
+    why: 'Класс «яйца» целиком лежит внутри класса «удобных для покачивания», а ложки — целиком снаружи. Значит, пересечения нет.'
+  },
+  {
+    pre: ['Ни один из счастливых людей не любит крокодилов.',
+          'Все мои дети любят крокодилов.'],
+    opts: ['Некоторые мои дети счастливы.',
+           'Ни один из моих детей не счастлив.',
+           'Все, кто не счастлив, — мои дети.'],
+    ok: 1,
+    why: 'Любить крокодилов — значит не быть счастливым. Мои дети любят: значит, ни один из них не счастлив. Третья опция — типичная ошибка обращения, на которой Доджсон и ловил учеников.'
+  }
+];
+let score = 0;
+const box = document.getElementById('quiz');
+TASKS.forEach((t, i) => {
+  const c = document.createElement('div');
+  c.className = 'quiz'; c.setAttribute('data-reveal', '');
+  c.innerHTML = '<p class="mono">Задача ' + (i + 1) + '</p>' +
+    t.pre.map(p => '<p class="premise">' + p + '</p>').join('') +
+    '<div class="opts">' + t.opts.map((o, j) => '<button class="opt" data-j="' + j + '">' + o + '</button>').join('') +
+    '</div><p class="fb"></p>';
+  c.querySelectorAll('.opt').forEach(b => b.addEventListener('click', () => {
+    const j = +b.dataset.j, good = j === t.ok;
+    c.querySelectorAll('.opt').forEach(x => { x.classList.remove('ok', 'no'); x.disabled = true; });
+    b.classList.add(good ? 'ok' : 'no');
+    c.querySelector('[data-j="' + t.ok + '"]').classList.add('ok');
+    c.querySelector('.fb').innerHTML = (good ? '<b style="color:#2f8f5b">Верно.</b> ' : '<b style="color:var(--crimson)">Неверно.</b> ') + t.why;
+    if (good) { score++; document.getElementById('score').textContent = score; }
+  }));
+  box.appendChild(c);
+});
+ZG.reveals();
+</script>
+</body>
+</html>
