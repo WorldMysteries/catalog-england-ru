@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О романе и устройстве чтения — Орландо</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-brand">
+        <a class="brand-link" href="index.html">Орландо</a>
+        <span class="brand-sep">/</span>
+        <span class="topbar-chapter">О романе</span>
+      </div>
+      <div class="topbar-controls">
+        <div class="theme-pills" role="group" aria-label="Тема оформления">
+          <button type="button" class="theme-pill is-active" data-theme-btn="paper">Бумага</button>
+          <button type="button" class="theme-pill" data-theme-btn="sepia">Сепия</button>
+          <button type="button" class="theme-pill" data-theme-btn="night">Ночь</button>
+        </div>
+        <div class="font-group" role="group" aria-label="Размер шрифта">
+          <button type="button" id="fontDec" aria-label="Уменьшить шрифт">A−</button>
+          <button type="button" id="fontInc" aria-label="Увеличить шрифт">A+</button>
+        </div>
+        <button type="button" class="ctrl-btn" id="drawerToggle">Главы</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <article class="reader-shell">
+      <header class="chapter-header">
+        <nav class="breadcrumbs" aria-label="Путь к странице">
+          <a href="index.html">Оглавление</a>
+          <span>→</span>
+          <span>О книге</span>
+        </nav>
+        <div class="chapter-eyebrow">
+          <span class="era-badge">Справка об издании</span>
+          <span class="read-time">~4 мин чтения</span>
+        </div>
+        <h1 class="chapter-title">О романе «Орландо» и устройстве этого издания</h1>
+      </header>
+
+      <div class="prose">
+        <p class="lead-drop">
+          Роман Вирджинии Вулф «Орландо: биография» (<em>Orlando: A Biography</em>) вышел в свет 11 октября 1928 года в лондонском издательстве <em>Hogarth Press</em>, которым Вирджиния управляла вместе со своим мужем Леонардом Вулфом. Это шестой роман писательницы и один из самых остроумных, праздничных и свободных текстов эпохи модернизма.
+        </p>
+
+        <h2>Хронология четырёх столетий</h2>
+        <p>
+          Хотя действие романа охватывает более трёхсот сорока лет, сама жизнь героя занимает лишь около двадцати лет личного возраста. Каждая глава привязана к собственной исторической атмосфере и смене литературного стиля:
+        </p>
+      </div>
+
+      <section class="editorial-blocks">
+        <div class="info-card">
+          <div class="info-card-label">Карта эпох</div>
+          <ul>
+            <li><strong>Глава I (1588–1608):</strong> Конец правления Елизаветы I и начало царствования Якова I. Великий Мороз на Темзе, страсть к Саше.</li>
+            <li><strong>Глава II (XVII век):</strong> Смутные и блестящие десятилетия Стюартов и Реставрации. Уединение, Ник Грин, спасение «Дуба».</li>
+            <li><strong>Глава III (конец XVII века):</strong> Посольство при Карле II в Константинополе, бунт, семидневный сон, смена пола и годы в горах Анатолии.</li>
+            <li><strong>Глава IV (XVIII век):</strong> Эпоха королевы Анны и Просвещения. Суды, разоблачение эрцгерцога Гарри, салоны Поупа, Свифта и Аддисона.</li>
+            <li><strong>Глава V (XIX век):</strong> Викторианское облако сырости, культ брака и встреча с Шелмердином.</li>
+            <li><strong>Глава VI (1901–1928):</strong> От Эдуарда VII к современному Лондону, издание «Дуба» и финал в четверг, 11 октября 1928 года.</li>
+          </ul>
+        </div>
+
+        <div class="info-card">
+          <div class="info-card-label">Удобство чтения</div>
+          <p>
+            Страницы издания содержат подробный редакционный пересказ и разбор ключевых сцен каждой главы с пояснениями, списком действующих лиц и комментариями биографа. В верхней панели доступны три темы оформления (<strong>Бумага</strong>, <strong>Сепия</strong>, <strong>Ночь</strong>), изменение размера шрифта (<strong>A−</strong> / <strong>A+</strong>), сохранение закладки на точной позиции прокрутки и быстрый переход между главами (включая стрелки <strong>←</strong> и <strong>→</strong> на клавиатуре).
+          </p>
+        </div>
+      </section>
+
+      <nav class="chapter-nav" aria-label="Навигация">
+        <a class="nav-card nav-card--prev" href="geroi.html">
+          <span class="nav-dir">← Назад</span>
+          <span class="nav-title">Герои и эпохи</span>
+        </a>
+        <a class="nav-card nav-card--next" href="glava-1.html">
+          <span class="nav-dir">Начать чтение →</span>
+          <span class="nav-title">Глава I. Юность при дворе</span>
+        </a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>Вирджиния Вулф · «Орландо: биография»</div>
+      <nav class="footer-links" aria-label="Ссылки издания">
+        <a href="index.html">Оглавление</a>
+        <a href="glava-1.html">Глава I</a>
+        <a href="posleslovie.html">Послесловие</a>
+        <a href="geroi.html">Герои и эпохи</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="reader.js"></script>
+</body>
+</html>

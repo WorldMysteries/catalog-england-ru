@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Герои, эпохи и места — Орландо</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-brand">
+        <a class="brand-link" href="index.html">Орландо</a>
+        <span class="brand-sep">/</span>
+        <span class="topbar-chapter">Герои и эпохи</span>
+      </div>
+      <div class="topbar-controls">
+        <div class="theme-pills" role="group" aria-label="Тема оформления">
+          <button type="button" class="theme-pill is-active" data-theme-btn="paper">Бумага</button>
+          <button type="button" class="theme-pill" data-theme-btn="sepia">Сепия</button>
+          <button type="button" class="theme-pill" data-theme-btn="night">Ночь</button>
+        </div>
+        <div class="font-group" role="group" aria-label="Размер шрифта">
+          <button type="button" id="fontDec" aria-label="Уменьшить шрифт">A−</button>
+          <button type="button" id="fontInc" aria-label="Увеличить шрифт">A+</button>
+        </div>
+        <button type="button" class="ctrl-btn" id="drawerToggle">Главы</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <div class="reader-shell">
+      <header class="chapter-header">
+        <nav class="breadcrumbs" aria-label="Путь к странице">
+          <a href="index.html">Оглавление</a>
+          <span>→</span>
+          <span>Герои и эпохи</span>
+        </nav>
+        <div class="chapter-eyebrow">
+          <span class="era-badge">Справочник</span>
+          <span class="read-time">16 статей</span>
+        </div>
+        <h1 class="chapter-title">Герои, исторические лица и места</h1>
+        <p class="hero-lead">
+          Указатель действующих лиц, реальных писателей и правителей, а также ключевых пространств и символов, проходящих сквозь три с половиной века романа.
+        </p>
+      </header>
+
+      <div class="filter-bar" role="group" aria-label="Фильтр справочника">
+        <button type="button" class="filter-btn is-active" data-filter="all">Все (16)</button>
+        <button type="button" class="filter-btn" data-filter="person">Герои</button>
+        <button type="button" class="filter-btn" data-filter="history">Исторические лица</button>
+        <button type="button" class="filter-btn" data-filter="place">Места и символы</button>
+      </div>
+
+      <section class="glossary-grid">
+        <article class="glossary-card" data-category="person">
+          <div class="glossary-head">
+            <h2 class="glossary-name">Орландо</h2>
+            <span class="glossary-tag">Главный герой / героиня</span>
+          </div>
+          <p class="glossary-desc">Английский аристократ и поэт, проживающий более трёх столетий — с XVI века до 1928 года — и переживающий посреди жизни безболезненное превращение из мужчины в женщину. Прототипом стала писательница Вита Сэквилл-Уэст.</p>
+          <div class="glossary-chapters">Главы I–VI</div>
+        </article>
+
+        <article class="glossary-card" data-category="person">
+          <div class="glossary-head">
+            <h2 class="glossary-name">Саша (Маруша Станиловская Дагмар Наташа Ильяна Романовна)</h2>
+            <span class="glossary-tag">Первая любовь</span>
+          </div>
+          <p class="glossary-desc">Русская княжна из свиты московского посла во время Великого Мороза 1608 года. Стремительная, насмешливая и ускользающая натура, оставившая Орландо на берегу тающей Темзы.</p>
+          <div class="glossary-chapters">Глава I</div>
+        </article>
+
+        <article class="glossary-card" data-category="person">
+          <div class="glossary-head">
+            <h2 class="glossary-name">Ник Грин (сэр Николас Грин)</h2>
+            <span class="glossary-tag">Сатирик и критик</span>
+          </div>
+          <p class="glossary-desc">Воплощение вечного литературного критика: в XVII веке он высмеивает Орландо в памфлете и превозносит прошлое, а в начале XX века в облике солидного сэра Николаса помогает издать поэму «Дуб».</p>
+          <div class="glossary-chapters">Главы II, VI</div>
+        </article>
+
+        <article class="glossary-card" data-category="person">
+          <div class="glossary-head">
+            <h2 class="glossary-name">Мармадьюк Бонтроп Шелмердин</h2>
+            <span class="glossary-tag">Капитан и супруг</span>
+          </div>
+          <p class="glossary-desc">Моряк, огибающий мыс Горн, а позже — пилот аэроплана. Единственный человек, чья душа так же сочетает мужское и женское начала, благодаря чему их брак приносит Орландо не неволю, а свободу.</p>
+          <div class="glossary-chapters">Главы V, VI</div>
+        </article>
+
+        <article class="glossary-card" data-category="person">
+          <div class="glossary-head">
+            <h2 class="glossary-name">Эрцгерцогиня Гарриэт / Эрцгерцог Гарри</h2>
+            <span class="glossary-tag">Комический двойник</span>
+          </div>
+          <p class="glossary-desc">Эксцентричный румынский аристократ, который сперва преследует мужчину Орландо в женском платье, а после превращения Орландо сбрасывает парик и сватается уже как мужчина.</p>
+          <div class="glossary-chapters">Главы II, IV</div>
+        </article>
+
+        <article class="glossary-card" data-category="person">
+          <div class="glossary-head">
+            <h2 class="glossary-name">Рустум эль-Сади</h2>
+            <span class="glossary-tag">Собеседник в горах</span>
+          </div>
+          <p class="glossary-desc">Старейшина цыганского племени в Анатолии, приютившего Орландо после бегства из Константинополя. Его древнее презрение к родовым замкам и словам помогает Орландо понять собственную английскую природу.</p>
+          <div class="glossary-chapters">Глава III</div>
+        </article>
+
+        <article class="glossary-card" data-category="person">
+          <div class="glossary-head">
+            <h2 class="glossary-name">Капитан Николас Бартолус</h2>
+            <span class="glossary-tag">Моряк XVIII века</span>
+          </div>
+          <p class="glossary-desc">Командир брига «Энчантрес», доставивший Орландо в Англию и наглядно показавший ей, как меняется отношение мужчин к женщине в кринолине.</p>
+          <div class="glossary-chapters">Глава IV</div>
+        </article>
+
+        <article class="glossary-card" data-category="person">
+          <div class="glossary-head">
+            <h2 class="glossary-name">Нелл</h2>
+            <span class="glossary-tag">Лондонская знакомая</span>
+          </div>
+          <p class="glossary-desc">Живая, прямодушная женщина с ночных улиц Лондона XVIII века, рядом с которой Орландо освобождается от условностей салонов и мужского превосходства.</p>
+          <div class="glossary-chapters">Глава IV</div>
+        </article>
+
+        <article class="glossary-card" data-category="history">
+          <div class="glossary-head">
+            <h2 class="glossary-name">Королева Елизавета I</h2>
+            <span class="glossary-tag">1533–1603</span>
+          </div>
+          <p class="glossary-desc">Стареющая государыня, очарованная юным Орландо при посещении его усадьбы и даровавшая ему поместье и орден Подвязки.</p>
+          <div class="glossary-chapters">Глава I</div>
+        </article>
+
+        <article class="glossary-card" data-category="history">
+          <div class="glossary-head">
+            <h2 class="glossary-name">Александр Поуп, Джонатан Свифт и Джозеф Аддисон</h2>
+            <span class="glossary-tag">Писатели Просвещения</span>
+          </div>
+          <p class="glossary-desc">Блестящие сатирики и эссеисты XVIII века, в чьих гостиных Орландо разливает чай, наблюдая разрыв между остроумием их фраз и пренебрежительным отношением к женщинам.</p>
+          <div class="glossary-chapters">Глава IV</div>
+        </article>
+
+        <article class="glossary-card" data-category="history">
+          <div class="glossary-head">
+            <h2 class="glossary-name">Вита Сэквилл-Уэст</h2>
+            <span class="glossary-tag">1892–1962 · Прототип</span>
+          </div>
+          <p class="glossary-desc">Английская поэтесса, романистка и создательница знаменитых садов в Сиссингхерсте; близкая подруга и возлюбленная Вирджинии Вулф, которой посвящён роман.</p>
+          <div class="glossary-chapters">Послесловие</div>
+        </article>
+
+        <article class="glossary-card" data-category="place">
+          <div class="glossary-head">
+            <h2 class="glossary-name">Поместье (прообраз — замок Ноул)</h2>
+            <span class="glossary-tag">Родовой дом</span>
+          </div>
+          <p class="glossary-desc">Исполинское здание в Кенте с 365 спальнями и 52 лестницами, отражающее ход веков — от елизаветинских факелов и королевского блеска до заросшего плющом XIX века и статуса музея в 1928 году.</p>
+          <div class="glossary-chapters">Главы I, II, IV, V, VI</div>
+        </article>
+
+        <article class="glossary-card" data-category="place">
+          <div class="glossary-head">
+            <h2 class="glossary-name">Дуб на холме и поэма «Дуб»</h2>
+            <span class="glossary-tag">Сквозной символ</span>
+          </div>
+          <p class="glossary-desc">Реальное дерево, с корней которого видна половина Англии, и одновременно рукопись, которую Орландо пишет более трёхсот лет, проверяя ею прочность времени и собственного «я».</p>
+          <div class="glossary-chapters">Главы I, II, III, V, VI</div>
+        </article>
+
+        <article class="glossary-card" data-category="place">
+          <div class="glossary-head">
+            <h2 class="glossary-name">Замёрзшая Темза</h2>
+            <span class="glossary-tag">Зима 1608 года</span>
+          </div>
+          <p class="glossary-desc">Место великого ярмарочного карнавала при Якове I, ставшее сценой любви к Саше и катастрофой внезапной оттепели.</p>
+          <div class="glossary-chapters">Глава I</div>
+        </article>
+
+        <article class="glossary-card" data-category="place">
+          <div class="glossary-head">
+            <h2 class="glossary-name">Константинополь и горы Анатолии</h2>
+            <span class="glossary-tag">Восток и перерождение</span>
+          </div>
+          <p class="glossary-desc">Пространство дипломатического взлёта, мятежа, семидневного сна и освобождения от привычных английских рамок.</p>
+          <div class="glossary-chapters">Глава III</div>
+        </article>
+
+        <article class="glossary-card" data-category="place">
+          <div class="glossary-head">
+            <h2 class="glossary-name">Дикий гусь</h2>
+            <span class="glossary-tag">Финальный символ</span>
+          </div>
+          <p class="glossary-desc">Птица, вспархивающая над головой прилетевшего Шелмердина в полночь 11 октября 1928 года — образ ускользающей красоты, поэзии и живого настоящего мига.</p>
+          <div class="glossary-chapters">Глава VI</div>
+        </article>
+      </section>
+
+      <nav class="chapter-nav" aria-label="Навигация">
+        <a class="nav-card nav-card--prev" href="posleslovie.html">
+          <span class="nav-dir">← Назад</span>
+          <span class="nav-title">Послесловие</span>
+        </a>
+        <a class="nav-card nav-card--next" href="o-knige.html">
+          <span class="nav-dir">Далее →</span>
+          <span class="nav-title">О романе и чтении</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>Вирджиния Вулф · «Орландо: биография»</div>
+      <nav class="footer-links" aria-label="Ссылки издания">
+        <a href="index.html">Оглавление</a>
+        <a href="posleslovie.html">Послесловие</a>
+        <a href="o-knige.html">О книге</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="reader.js"></script>
+</body>
+</html>
