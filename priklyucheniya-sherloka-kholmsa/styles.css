@@ -1,0 +1,290 @@
+:root {
+  --bg: #fbf8f1;
+  --fg: #2b2620;
+  --muted: #7a6f63;
+  --accent: #8a4b2a;
+  --line: #e6dfd2;
+  --card: #ffffff;
+  --size: 18px;
+}
+
+html.theme-sepia {
+  --bg: #f4ecd8;
+  --fg: #3b2f1e;
+  --muted: #8a7a60;
+  --accent: #8a4b2a;
+  --line: #dccfb2;
+  --card: #faf4e4;
+}
+
+html.theme-dark {
+  --bg: #1c1d21;
+  --fg: #d9d6cf;
+  --muted: #8c8a85;
+  --accent: #e0a36b;
+  --line: #33353b;
+  --card: #25272c;
+}
+
+[hidden] { display: none !important; }
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  background: var(--bg);
+  transition: background 0.3s;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: var(--size);
+  line-height: 1.85;
+  transition: background 0.3s, color 0.3s;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--accent); }
+
+/* ---------- Верхняя панель читалки ---------- */
+.bar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 14px;
+}
+.bar > a { color: var(--fg); text-decoration: none; }
+.bar > a:hover { color: var(--accent); }
+
+.ctrl { display: flex; gap: 6px; }
+.ctrl button {
+  min-width: 38px;
+  height: 34px;
+  padding: 0 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--fg);
+  font-size: 15px;
+  cursor: pointer;
+}
+.ctrl button:hover { border-color: var(--accent); color: var(--accent); }
+
+.progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0;
+  background: var(--accent);
+  z-index: 20;
+}
+
+/* ---------- Текст рассказа ---------- */
+.reader {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 44px 24px 40px;
+}
+
+.meta {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 12px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0 0 8px;
+}
+
+h1 {
+  font-size: 2.1em;
+  line-height: 1.2;
+  margin: 0 0 0.6em;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 1em;
+  text-align: center;
+  letter-spacing: 0.25em;
+  color: var(--muted);
+  margin: 2.6em 0 1.2em;
+  font-weight: normal;
+  scroll-margin-top: 70px;
+}
+
+.reader p {
+  text-indent: 1.6em;
+  margin: 0 0 0.9em;
+  text-align: justify;
+  hyphens: auto;
+}
+
+.reader p.lead { text-indent: 0; font-style: italic; }
+
+.reader p.placeholder {
+  text-indent: 0;
+  padding: 18px 20px;
+  border: 1px dashed var(--line);
+  border-radius: 12px;
+  color: var(--muted);
+  font-style: italic;
+  text-align: left;
+}
+
+.toc {
+  margin: 0 0 2.4em;
+  padding: 16px 20px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 15px;
+}
+.toc-title {
+  margin: 0 0 8px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+.toc ol { margin: 0; padding-left: 20px; }
+.toc li { margin: 4px 0; }
+.toc a { text-decoration: none; }
+
+/* ---------- Навигация между рассказами ---------- */
+.pager {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 24px 24px 64px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 14px;
+}
+.pager a { text-decoration: none; max-width: 48%; }
+.pager a:hover { text-decoration: underline; }
+.pager a:last-child { text-align: right; margin-left: auto; }
+
+/* ---------- Оглавление (index) ---------- */
+.hero {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 64px 24px 24px;
+  text-align: center;
+}
+.hero .author {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 10px;
+}
+.hero h1 { font-size: 2.8em; margin-bottom: 0.3em; }
+.hero .lead {
+  color: var(--muted);
+  font-style: italic;
+  text-align: center;
+  text-indent: 0;
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 22px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 14px;
+}
+.btn:hover { opacity: 0.9; }
+
+.stories {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 24px 24px 72px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+  list-style: none;
+}
+
+.story-card {
+  display: block;
+  position: relative;
+  height: 100%;
+  padding: 20px 22px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  text-decoration: none;
+  color: var(--fg);
+  transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s;
+}
+.story-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+.story-card .num {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 12px;
+  color: var(--muted);
+  letter-spacing: 0.08em;
+}
+.story-card h3 {
+  margin: 6px 0 8px;
+  font-size: 1.15em;
+  line-height: 1.3;
+}
+.story-card p {
+  margin: 0;
+  font-size: 0.9em;
+  color: var(--muted);
+  line-height: 1.6;
+}
+.story-card.is-read::after {
+  content: "✓ прочитано";
+  position: absolute;
+  top: 16px;
+  right: 18px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 11px;
+  color: var(--accent);
+}
+
+.footer {
+  text-align: center;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 12px;
+  color: var(--muted);
+  padding: 0 24px 40px;
+}
+
+@media (max-width: 600px) {
+  .reader { padding: 28px 18px 32px; }
+  .hero h1 { font-size: 2.2em; }
+  .hero { padding-top: 40px; }
+  .pager { padding: 20px 18px 48px; flex-direction: column; }
+  .pager a { max-width: 100%; }
+  .pager a:last-child { text-align: left; }
+  .bar { padding: 8px 12px; }
+}
