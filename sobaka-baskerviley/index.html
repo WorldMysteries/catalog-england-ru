@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Собака Баскервилей: Артур Конан Дойл. Книга по главам</title>
+<meta name="description" content="Многостраничное издание «Собаки Баскервилей» Артура Конан Дойла: 15 глав в подробном пересказе, ключевые сцены, герои и места, закладки и темы для чтения.">
+<script>(function(){try{var s=JSON.parse(localStorage.getItem("hb-settings")||"{}");var d=document.documentElement;if(s.theme)d.setAttribute("data-theme",s.theme);if(s.size)d.style.setProperty("--fs",s.size+"px");if(s.width)d.setAttribute("data-width",s.width);}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Playfair+Display:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="toc">
+
+<div class="progress" aria-hidden="true"><span></span></div>
+<header class="topbar">
+  <a class="brand" href="./"><span class="brand-mark">◆</span><span><b>Собака Баскервилей</b><small>Артур Конан Дойл</small></span></a>
+  <nav class="topnav">
+    <a href="./" aria-current="page">Оглавление</a>
+    <a href="personazhi.html">Герои</a>
+    <a href="o-knige.html">О книге</a>
+  </nav>
+  <div class="tools">
+    <button class="tool" data-action="bookmark" title="Закладка на этом месте" aria-label="Добавить закладку">
+      <svg viewBox="0 0 24 24" width="18" height="18"><path d="M6 3h12v18l-6-4-6 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+    </button>
+    <button class="tool" data-action="settings" title="Оформление" aria-label="Настройки оформления">Aa</button>
+  </div>
+  <div class="panel" id="settings" hidden>
+    <div class="panel-row"><span>Тема</span>
+      <div class="seg">
+        <button data-theme-set="paper" class="sw sw-paper" title="Бумага">Бумага</button>
+        <button data-theme-set="sepia" class="sw sw-sepia" title="Сепия">Сепия</button>
+        <button data-theme-set="night" class="sw sw-night" title="Ночь">Ночь</button>
+      </div>
+    </div>
+    <div class="panel-row"><span>Шрифт</span>
+      <div class="seg"><button data-size="-1" aria-label="Меньше">A−</button><output id="fs-val">19</output><button data-size="1" aria-label="Больше">A+</button></div>
+    </div>
+    <div class="panel-row"><span>Колонка</span>
+      <div class="seg">
+        <button data-width-set="narrow">Узкая</button>
+        <button data-width-set="normal">Средняя</button>
+        <button data-width-set="wide">Широкая</button>
+      </div>
+    </div>
+    <p class="panel-hint">Клавиши ← → листают главы. Настройки и закладки хранятся в браузере.</p>
+  </div>
+</header>
+<main class="home">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="kicker">Артур Конан Дойл · 1902</p>
+      <h1>Собака Баскервилей</h1>
+      <p class="hero-lead">Многостраничное издание самой знаменитой повести о Шерлоке Холмсе. Пятнадцать глав, от забытой трости на Бейкер-стрит до огненной пасти в тумане над Гримпенской трясиной. На каждой странице подробный пересказ, ключевая сцена, действующие лица и пояснения. Есть словарь героев и мест, полоса прогресса, закладки и три темы оформления.</p>
+      <blockquote class="epigraph">«…советую потомкам не выходить на болота в ночные часы, когда силы зла властвуют безраздельно».<cite>Из рукописи 1742 года, глава II</cite></blockquote>
+      <div class="hero-actions">
+        <a class="btn primary" id="start-btn" href="mister-holms.html">Начать чтение</a>
+        <a class="btn" href="personazhi.html">Герои и места</a>
+      </div>
+    </div>
+    <svg class="hero-art" viewBox="0 0 400 280" role="img" aria-label="Болота в лунном свете, замок и силуэт собаки">
+  <defs>
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="var(--moon)" stop-opacity=".55"/><stop offset="1" stop-color="var(--moon)" stop-opacity="0"/></radialGradient>
+    <linearGradient id="fog" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="var(--fog)" stop-opacity="0"/><stop offset=".5" stop-color="var(--fog)" stop-opacity=".7"/><stop offset="1" stop-color="var(--fog)" stop-opacity="0"/></linearGradient>
+  </defs>
+  <circle cx="300" cy="70" r="70" fill="url(#moonGlow)"/>
+  <circle cx="300" cy="70" r="28" fill="var(--moon)"/>
+  <path d="M0 170 L60 140 L95 152 L140 118 L170 130 L210 110 L250 138 L300 126 L350 150 L400 140 V280 H0Z" fill="var(--hill2)"/>
+  <g fill="var(--ink-art)">
+    <rect x="58" y="120" width="16" height="44"/><path d="M56 120 l10 -14 l10 14z"/>
+    <rect x="96" y="114" width="16" height="50"/><path d="M94 114 l10 -16 l10 16z"/>
+    <rect x="72" y="134" width="26" height="30"/>
+    <rect x="80" y="144" width="4" height="7" fill="var(--window)"/>
+    <circle cx="40" cy="150" r="16"/><circle cx="128" cy="148" r="14"/><circle cx="142" cy="156" r="12"/>
+  </g>
+  <path d="M0 200 C80 180 160 196 230 186 C300 176 350 190 400 184 V280 H0Z" fill="var(--hill1)"/>
+  <rect x="0" y="170" width="400" height="60" fill="url(#fog)"/>
+  <g fill="var(--ink-art)" transform="translate(220 196)">
+    <path d="M0 26 C4 12 14 6 30 6 L62 4 C70 -6 76 -12 82 -10 L86 -16 L90 -8 C96 -6 100 -2 98 4 L88 8 C84 14 80 18 76 22 L80 40 L74 40 L70 26 L40 28 L34 42 L28 42 L28 28 C20 30 14 34 10 40 L4 40 L8 30 C4 30 0 30 0 26Z"/>
+  </g>
+  <circle cx="314" cy="190" r="1.8" fill="var(--eye)"/>
+  <path d="M0 236 C100 226 300 228 400 236 V280 H0Z" fill="var(--hill0)"/>
+</svg>
+  </section>
+
+  <section class="resume" id="resume" hidden>
+    <div><small>Вы остановились на</small><b id="resume-title"></b><div class="bar"><span id="resume-bar"></span></div></div>
+    <a class="btn primary" id="resume-link" href="#">Продолжить</a>
+  </section>
+
+  <section class="overall" aria-label="Общий прогресс">
+    <span id="overall-text">Прочитано 0 из 15 глав</span>
+    <div class="bar"><span id="overall-bar"></span></div>
+  </section>
+
+  <section class="bookmarks" id="bookmarks" hidden>
+    <h2>Закладки</h2>
+    <ul id="bm-list"></ul>
+  </section>
+
+  <section class="toc" id="toc">
+    <h2>Оглавление</h2>
+    <section class="toc-group">
+      <h3>Часть первая. Лондон: трость, рукопись и бородач в кэбе</h3>
+      <ol>
+        <li data-slug="mister-holms"><a href="mister-holms.html">
+          <span class="toc-num">I</span>
+          <span class="toc-body"><span class="toc-title">Мистер Шерлок Холмс</span><span class="toc-lead">Утро на Бейкер-стрит начинается с забытой гостем трости. Холмс и Ватсон пытаются по ней угадать её владельца, а потом на пороге появляется он сам: доктор Джеймс Мортимер из Девоншира.</span><span class="toc-meta">глава 1 · ≈ 2 мин<span class="toc-state"></span></span></span>
+        </a></li>
+        <li data-slug="proklyatie"><a href="proklyatie.html">
+          <span class="toc-num">II</span>
+          <span class="toc-body"><span class="toc-title">Проклятие Баскервилей</span><span class="toc-lead">Доктор Мортимер читает старинную рукопись 1742 года о злодее Хьюго Баскервиле и чудовищном псе, а затем газетную заметку о недавней смерти сэра Чарльза. Под конец он сообщает факт, о котором не написала ни одна газета.</span><span class="toc-meta">глава 2 · ≈ 2 мин<span class="toc-state"></span></span></span>
+        </a></li>
+        <li data-slug="zadacha"><a href="zadacha.html">
+          <span class="toc-num">III</span>
+          <span class="toc-body"><span class="toc-title">Задача</span><span class="toc-lead">Холмс расспрашивает Мортимера о подробностях: следы, калитка, пепел сигары, призрачная тварь, которую видели крестьяне. В Лондон едет наследник, сэр Генри. Холмс просит день на раздумья и проводит его среди табачного дыма и карт Дартмура.</span><span class="toc-meta">глава 3 · ≈ 2 мин<span class="toc-state"></span></span></span>
+        </a></li>
+        <li data-slug="ser-genri"><a href="ser-genri.html">
+          <span class="toc-num">IV</span>
+          <span class="toc-body"><span class="toc-title">Сэр Генри Баскервиль</span><span class="toc-lead">Наследник рода получает в отеле анонимное письмо, склеенное из газетных слов. У него пропадает ботинок. На Риджент-стрит за ним следит человек с чёрной бородой.</span><span class="toc-meta">глава 4 · ≈ 2 мин<span class="toc-state"></span></span></span>
+        </a></li>
+        <li data-slug="tri-niti"><a href="tri-niti.html">
+          <span class="toc-num">V</span>
+          <span class="toc-body"><span class="toc-title">Три оборванные нити</span><span class="toc-lead">У сэра Генри пропадает уже второй ботинок, на этот раз старый. Холмс решает отправить Ватсона в Девоншир. Три следа, которые казались надёжными, один за другим обрываются, и последний оборачивается дерзкой насмешкой.</span><span class="toc-meta">глава 5 · ≈ 2 мин<span class="toc-state"></span></span></span>
+        </a></li>
+      </ol>
+    </section>
+    <section class="toc-group">
+      <h3>Часть вторая. Дартмур: письма, дневник и туман</h3>
+      <ol>
+        <li data-slug="baskervil-holl"><a href="baskervil-holl.html">
+          <span class="toc-num">VI</span>
+          <span class="toc-body"><span class="toc-title">Баскервиль-холл</span><span class="toc-lead">Ватсон, сэр Генри и Мортимер едут в Девоншир. На болотах скрывается беглый каторжник. Старый замок встречает наследника мрачными коридорами, а ночью Ватсон слышит рыдания женщины.</span><span class="toc-meta">глава 6 · ≈ 2 мин<span class="toc-state"></span></span></span>
+        </a></li>
+        <li data-slug="steypltony"><a href="steypltony.html">
+          <span class="toc-num">VII</span>
+          <span class="toc-body"><span class="toc-title">Стэплтоны из Меррипит-хауса</span><span class="toc-lead">Бэрримор отрицает, что ночью кто-то плакал. Ватсон знакомится с натуралистом Стэплтоном, видит Гримпенскую трясину и слышит над болотами жуткий вой. Сестра Стэплтона торопливо и непонятно предупреждает его об опасности.</span><span class="toc-meta">глава 7 · ≈ 2 мин<span class="toc-state"></span></span></span>
+        </a></li>
+        <li data-slug="pervyy-otchet"><a href="pervyy-otchet.html">
+          <span class="toc-num">VIII</span>
+          <span class="toc-body"><span class="toc-title">Первый отчёт доктора Ватсона</span><span class="toc-lead">Глава написана в форме письма Холмсу. Ватсон описывает соседей, увлечение сэра Генри мисс Стэплтон, вздорного старика Френкленда и странную ночную прогулку Бэрримора со свечой.</span><span class="toc-meta">глава 8 · ≈ 2 мин<span class="toc-state"></span></span></span>
+        </a></li>
+        <li data-slug="ogon-na-bolotah"><a href="ogon-na-bolotah.html">
+          <span class="toc-num">IX</span>
+          <span class="toc-body"><span class="toc-title">Свет на болотах</span><span class="toc-lead">Второй отчёт Ватсона. Стэплтон в ярости застаёт сэра Генри с сестрой. Ночью удаётся раскрыть тайну Бэрримора. Охота за беглецом заканчивается неудачей, а на скале под луной Ватсон видит неподвижную фигуру незнакомца.</span><span class="toc-meta">глава 9 · ≈ 2 мин<span class="toc-state"></span></span></span>
+        </a></li>
+        <li data-slug="dnevnik"><a href="dnevnik.html">
+          <span class="toc-num">X</span>
+          <span class="toc-body"><span class="toc-title">Выдержки из дневника доктора Ватсона</span><span class="toc-lead">Ватсон переходит от писем к дневнику. Бэрримор, благодарный за молчание о Селдене, раскрывает важную тайну: в ночь гибели сэр Чарльз ждал у калитки женщину с инициалами «Л. Л.»</span><span class="toc-meta">глава 10 · ≈ 2 мин<span class="toc-state"></span></span></span>
+        </a></li>
+        <li data-slug="chelovek-na-skale"><a href="chelovek-na-skale.html">
+          <span class="toc-num">XI</span>
+          <span class="toc-body"><span class="toc-title">Человек на скале</span><span class="toc-lead">Ватсон допрашивает Лору Лайонс, затем узнаёт от Френкленда о мальчике, носящем на болота еду. Он находит каменное логово незнакомца и ждёт его с револьвером в руке. Хозяин хижины оказывается совсем не тем, кого он ожидал.</span><span class="toc-meta">глава 11 · ≈ 2 мин<span class="toc-state"></span></span></span>
+        </a></li>
+        <li data-slug="smert-na-bolotah"><a href="smert-na-bolotah.html">
+          <span class="toc-num">XII</span>
+          <span class="toc-body"><span class="toc-title">Смерть на болотах</span><span class="toc-lead">Холмс рассказывает, что всё это время скрывался на болотах, и называет имя преступника. Над пустошью раздаётся отчаянный крик. Друзья находят тело человека в костюме сэра Генри.</span><span class="toc-meta">глава 12 · ≈ 2 мин<span class="toc-state"></span></span></span>
+        </a></li>
+        <li data-slug="seti"><a href="seti.html">
+          <span class="toc-num">XIII</span>
+          <span class="toc-body"><span class="toc-title">Сети расставлены</span><span class="toc-lead">Холмс в Баскервиль-холле. Старый портрет даёт ему недостающую разгадку. План ловушки готов: Ватсон с Холмсом «уезжают» в Лондон, Лора Лайонс признаётся во всём, а из Лондона прибывает инспектор Лестрейд.</span><span class="toc-meta">глава 13 · ≈ 2 мин<span class="toc-state"></span></span></span>
+        </a></li>
+        <li data-slug="sobaka"><a href="sobaka.html">
+          <span class="toc-num">XIV</span>
+          <span class="toc-body"><span class="toc-title">Собака Баскервилей</span><span class="toc-lead">Ночь, туман, засада у Меррипит-хауса. Сэр Генри выходит на тропу, и из белой мглы вырывается чудовище с огненной пастью. Финальная схватка, освобождение пленницы и погоня, которую заканчивает трясина.</span><span class="toc-meta">глава 14 · ≈ 2 мин<span class="toc-state"></span></span></span>
+        </a></li>
+      </ol>
+    </section>
+    <section class="toc-group">
+      <h3>Эпилог. Снова Бейкер-стрит</h3>
+      <ol>
+        <li data-slug="vzglyad-nazad"><a href="vzglyad-nazad.html">
+          <span class="toc-num">XV</span>
+          <span class="toc-body"><span class="toc-title">Взгляд назад</span><span class="toc-lead">Конец ноября, Бейкер-стрит. Холмс восстанавливает всю цепь событий: кем был Стэплтон, откуда взялась собака, кто прислал предупреждение и зачем крали ботинки. И приглашает Ватсона в оперу.</span><span class="toc-meta">глава 15 · ≈ 2 мин<span class="toc-state"></span></span></span>
+        </a></li>
+      </ol>
+    </section>
+    <section class="toc-group">
+      <h3>Приложения</h3>
+      <ol class="toc-plain">
+        <li><a href="personazhi.html"><span class="toc-num">✦</span><span class="toc-body"><span class="toc-title">Герои и места</span><span class="toc-lead">Словарь персонажей с указанием глав и карта мест действия: от Бейкер-стрит до Меррипит-хауса.</span></span></a></li>
+        <li><a href="o-knige.html"><span class="toc-num">✦</span><span class="toc-body"><span class="toc-title">О книге</span><span class="toc-lead">Возвращение Холмса, легенды Дартмура, Флетчер Робинсон и публикация в «Стрэнде».</span></span></a></li>
+        <li><a href="posleslovie.html"><span class="toc-num">✦</span><span class="toc-body"><span class="toc-title">Послесловие</span><span class="toc-lead">Экранизации от Рэтбоуна до Масленникова, загадки для холмсианцев и секрет долговечности.</span></span></a></li>
+      </ol>
+    </section>
+    <p class="toc-note">Деление на главы соответствует оригиналу (15 глав). Каждая страница содержит подробный пересказ главы, ключевую сцену в нашем переводе с английского, список действующих лиц и пояснения.</p>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <p><b>«Собака Баскервилей»</b> (The Hound of the Baskervilles): Артур Конан Дойл, 1902. Многостраничное издание-путеводитель: пятнадцать глав в подробном пересказе с ключевыми сценами, словарь героев и мест, послесловие.</p>
+  <p>Английский оригинал находится в общественном достоянии. Страницы издания содержат редакционный пересказ и собственные переводы коротких фрагментов, а не текст опубликованного русского перевода.</p>
+  <p class="foot-nav"><a href="index.html">Оглавление</a> · <a href="mister-holms.html">Начать чтение</a> · <a href="personazhi.html">Герои и места</a> · <a href="o-knige.html">О книге</a> · <a href="posleslovie.html">Послесловие</a></p>
+</footer>
+<button class="to-top" aria-label="Наверх" hidden>↑</button>
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="book.js"></script>
+</body>
+</html>
