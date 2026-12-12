@@ -1,0 +1,60 @@
+@font-face {
+  font-family: 'Playfair';
+  font-weight: 400 900;
+  font-display: swap;
+  src: url('fonts/playfair-display-latin.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Playfair';
+  font-weight: 400 900;
+  font-display: swap;
+  src: url('fonts/playfair-display-cyrillic.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+@font-face {
+  font-family: 'Source Serif';
+  font-weight: 200 900;
+  font-display: swap;
+  src: url('fonts/source-serif-4-latin.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Source Serif';
+  font-weight: 200 900;
+  font-display: swap;
+  src: url('fonts/source-serif-4-cyrillic.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+@font-face {
+  font-family: 'Garamond';
+  font-weight: 400 800;
+  font-display: swap;
+  src: url('fonts/eb-garamond-latin.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Garamond';
+  font-weight: 400 800;
+  font-display: swap;
+  src: url('fonts/eb-garamond-cyrillic.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+@font-face {
+  font-family: 'Golos';
+  font-weight: 400 900;
+  font-display: swap;
+  src: url('fonts/golos-text-latin.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Golos';
+  font-weight: 400 900;
+  font-display: swap;
+  src: url('fonts/golos-text-cyrillic.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
