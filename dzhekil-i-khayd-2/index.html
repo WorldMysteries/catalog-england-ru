@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f2e9">
+  <meta name="description" content="Роберт Льюис Стивенсон. Странная история доктора Джекила и мистера Хайда. Книжное издание для неспешного чтения: десять глав, закладки и настройки текста.">
+  <title>Доктор Джекил и мистер Хайд | Переплёт</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23944b37'/%3E%3Cpath d='M20 12c-5-4-11-3-13-2v20c5-2 9-1 13 2 4-3 8-4 13-2V10c-2-1-8-2-13 2Zm0 0v20' stroke='%23f5f2e9' fill='none' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Golos+Text:wght@400;500;600&family=Literata:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="https://upload.wikimedia.org/wikipedia/commons/3/3f/Gustave_Dor%C3%A9_-_Ludgate_Hill.jpg">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script>
+    try {
+      const saved = JSON.parse(localStorage.getItem('pereplet-settings') || '{}');
+      if (['paper', 'light', 'night'].includes(saved.theme)) document.documentElement.dataset.theme = saved.theme;
+    } catch (_) {}
+  </script>
+  <style>
+    :root {
+      --paper: #f5f2e9; --surface: #fbf9f3; --ink: #30352e; --muted: #797c72;
+      --accent: #944b37; --accent-hover: #793b2b; --line: #dcdcd0; --soft: #eae7dc;
+      --header-height: 82px; --reader-size: 20px; --reader-line: 1.85; --reading-width: 720px;
+      --reading-font: 'Literata', Georgia, serif; --display: 'Cormorant Garamond', Georgia, serif;
+      color-scheme: light;
+    }
+    :root[data-theme="light"] { --paper: #fffefa; --surface: #fff; --soft: #f1f0ea; --line: #e4e3dc; }
+    :root[data-theme="night"] {
+      --paper: #202521; --surface: #282e28; --ink: #e4e2d5; --muted: #a4aa9e;
+      --accent: #d89a7d; --accent-hover: #e4b399; --line: #3b433b; --soft: #30372f; color-scheme: dark;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 110px; scrollbar-gutter: stable; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: 'Golos Text', Arial, sans-serif; font-size: 14px; -webkit-font-smoothing: antialiased; transition: background .25s, color .25s; }
+    body.modal-open { overflow: hidden; }
+    button, a, input, select { -webkit-tap-highlight-color: transparent; }
+    button, input, select { font: inherit; }
+    button, a { touch-action: manipulation; }
+    button { color: inherit; cursor: pointer; }
+    button { background: none; border: 0; }
+    a { color: inherit; text-decoration: none; }
+    button:disabled { opacity: .45; cursor: not-allowed; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+    ::selection { background: #c9976a50; }
+    [hidden] { display: none !important; }
+    h1, h2, h3, p { margin: 0; }
+    .container { width: min(1184px, calc(100% - 112px)); max-width: 1184px; margin-inline: auto; }
+    .icon { width: 19px; height: 19px; flex: 0 0 auto; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+    .skip-link { position: fixed; top: -70px; left: 20px; z-index: 100; padding: 12px 20px; background: var(--ink); color: var(--paper); }
+    .skip-link:focus { top: 10px; }
+    .site-header { height: var(--header-height); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 30; background: var(--paper); }
+    .header-inner { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+    .brand { display: inline-flex; align-items: center; gap: 11px; flex-shrink: 0; }
+    .brand-mark { width: 32px; height: 36px; color: var(--accent); fill: none; stroke: currentColor; stroke-width: 1.4; }
+    .brand-name { display: block; font-family: var(--display); font-size: 31px; font-weight: 600; line-height: .92; letter-spacing: -.8px; }
+    .brand-caption { display: block; margin-top: 7px; color: var(--muted); font-size: 7px; letter-spacing: 1.7px; }
+    .main-nav { display: flex; gap: 31px; margin-left: 38px; }
+    .main-nav a { position: relative; padding: 10px 0; font-size: 12px; color: #5e655b; transition: color .2s; }
+    [data-theme="night"] .main-nav a { color: var(--muted); }
+    .main-nav a::after { content: ''; position: absolute; height: 1px; bottom: 3px; left: 0; right: 100%; background: var(--accent); transition: right .25s; }
+    .main-nav a:hover, .main-nav a[aria-current] { color: var(--accent); }
+    .main-nav a:hover::after, .main-nav a[aria-current]::after { right: 0; }
+    .header-tools { display: flex; align-items: center; gap: 18px; }
+    .bookmark-nav { display: flex; align-items: center; gap: 8px; padding: 10px 0; font-size: 12px; }
+    .bookmark-nav:hover { color: var(--accent); }
+    .tool-divider { width: 1px; height: 22px; background: var(--line); }
+    .icon-button { display: inline-flex; justify-content: center; align-items: center; width: 36px; height: 38px; border-radius: 3px; transition: color .2s, background .2s; }
+    .icon-button:hover { color: var(--accent); background: var(--soft); }
+    .type-button { font-family: var(--display); font-size: 24px; font-weight: 600; letter-spacing: -1px; }
+    .mobile-menu-button { display: none; }
+    .cover { position: relative; isolation: isolate; overflow: hidden; border-bottom: 1px solid var(--line); }
+    .cover-art { position: absolute; inset: 0; z-index: -2; overflow: hidden; }
+    .cover-art img { position: absolute; right: -3%; top: -7%; width: 69%; height: 116%; object-fit: cover; object-position: center 42%; filter: grayscale(1) sepia(.28); mix-blend-mode: multiply; opacity: .64; animation: engraving-in 2s ease-out both; mask-image: linear-gradient(90deg, transparent 0%, #000 34%); }
+    .cover-art::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, var(--paper) 28%, transparent 66%), linear-gradient(0deg, var(--paper) 0%, transparent 23%, transparent 87%, var(--paper) 100%); }
+    [data-theme="night"] .cover-art img { mix-blend-mode: screen; filter: grayscale(1) invert(1); opacity: .3; }
+    .cover-content { position: relative; padding: 88px 0 52px; }
+    .breadcrumb { position: absolute; top: 28px; display: flex; align-items: center; gap: 11px; color: var(--muted); font-size: 10px; }
+    .breadcrumb svg { width: 11px; height: 11px; opacity: .65; }
+    .breadcrumb a:hover { color: var(--accent); }
+    .author-line { display: flex; align-items: center; gap: 13px; margin-bottom: 23px; color: #626b5c; font-size: 11px; font-weight: 500; letter-spacing: 2px; animation: rise-in .7s ease-out both; }
+    .author-line::before { content: ''; height: 1px; width: 30px; background: #92987c; }
+    [data-theme="night"] .author-line { color: var(--muted); }
+    .author-line a:hover { color: var(--accent); }
+    .cover h1 { max-width: 740px; font-family: var(--display); font-size: clamp(58px, 5.35vw, 75px); font-weight: 500; letter-spacing: -2px; line-height: .995; }
+    .cover h1 span { display: block; animation: rise-in .85s cubic-bezier(.2,.7,.3,1) both; }
+    .cover h1 span:nth-child(2) { animation-delay: .1s; }
+    .cover h1 span:nth-child(3) { color: var(--accent); font-style: italic; animation-delay: .2s; }
+    .cover-description { margin-top: 26px; font-size: 14px; line-height: 1.85; color: #687064; max-width: 425px; animation: rise-in .85s .25s both; }
+    [data-theme="night"] .cover-description { color: var(--muted); }
+    .cover-actions { display: flex; align-items: center; gap: 29px; margin-top: 30px; animation: rise-in .85s .35s both; }
+    .primary-button { display: inline-flex; align-items: center; justify-content: center; gap: 27px; min-height: 50px; padding: 14px 24px; color: #fffcf4; background: #944b37; border: 1px solid #944b37; border-radius: 3px; font-size: 12px; font-weight: 500; transition: background .2s, transform .2s; }
+    .primary-button:hover { background: #793b2b; border-color: #793b2b; transform: translateY(-2px); }
+    .primary-button .icon { width: 17px; height: 17px; transition: transform .2s; }
+    .primary-button:hover .icon { transform: translateX(3px); }
+    .text-link { display: inline-flex; align-items: center; gap: 9px; font-size: 12px; padding: 10px 0; transition: color .2s; }
+    .text-link:hover { color: var(--accent); }
+    .text-link .icon { width: 16px; height: 16px; }
+    .contents-section { padding-top: 43px; padding-bottom: 46px; scroll-margin-top: 90px; }
+    .section-heading { display: flex; align-items: center; justify-content: space-between; gap: 22px; margin-bottom: 25px; }
+    .section-heading h2 { font-family: var(--display); font-size: 37px; line-height: 1.1; font-weight: 500; letter-spacing: -.6px; }
+    .section-caption { margin-top: 9px; font-size: 12px; color: var(--muted); }
+    .reading-duration { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 10px; }
+    .reading-duration .icon { width: 15px; height: 15px; }
+    .chapter-list { list-style: none; margin: 0; padding: 0; display: grid; grid-auto-flow: column; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(5, auto); column-gap: 67px; }
+    .chapter-list li { min-width: 0; border-bottom: 1px solid var(--line); }
+    .chapter-link { display: grid; grid-template-columns: 24px 1fr auto 17px; align-items: center; gap: 13px; min-height: 70px; padding: 15px 2px; }
+    .chapter-number { font-size: 10px; color: #9a9b8e; font-variant-numeric: tabular-nums; }
+    .chapter-title { font-family: var(--display); font-size: 22px; font-weight: 500; line-height: 1.15; transition: transform .25s, color .25s; }
+    .chapter-time { font-size: 9px; color: var(--muted); white-space: nowrap; }
+    .chapter-link > .icon { width: 15px; height: 15px; color: #9da18e; transition: transform .25s, color .25s; }
+    .chapter-link:hover .chapter-title { color: var(--accent); transform: translateX(3px); }
+    .chapter-link:hover > .icon { color: var(--accent); transform: translateX(4px); }
+    .chapter-link.is-read .chapter-number, .chapter-link.is-read .chapter-time { color: var(--accent); }
+    .contents-foot { display: flex; justify-content: space-between; align-items: center; gap: 20px; margin-top: 24px; color: var(--muted); font-size: 10px; }
+    .contents-foot .text-link { font-size: 10px; padding: 0; }
+    .home-progress { width: 170px; }
+    .home-progress-label { display: flex; justify-content: space-between; font-size: 10px; color: var(--muted); margin-bottom: 9px; }
+    .progress-track { height: 2px; background: var(--line); overflow: hidden; }
+    .progress-fill { width: 0; height: 100%; background: var(--accent); transition: width .3s; }
+    .quiet-note { display: grid; grid-template-columns: 1fr 1.1fr; column-gap: 90px; border-top: 1px solid var(--line); padding: 50px 0 18px; margin-top: 5px; }
+    .quiet-note h2 { font-family: var(--display); font-weight: 400; font-size: 35px; line-height: 1.15; }
+    .quiet-note h2 em { font-weight: 400; color: var(--accent); }
+    .quiet-note p { color: var(--muted); font-size: 12px; line-height: 1.9; max-width: 430px; }
+    .quiet-note .text-link { margin-top: 8px; }
+    .site-footer { margin-top: 66px; border-top: 1px solid var(--line); }
+    .footer-inner { min-height: 108px; display: flex; align-items: center; justify-content: space-between; gap: 22px; }
+    .footer-wordmark { font-family: var(--display); font-size: 24px; font-weight: 600; }
+    .footer-message { margin-top: 4px; color: var(--muted); font-size: 9px; }
+    .footer-links { display: flex; gap: 27px; align-items: center; font-size: 10px; color: var(--muted); }
+    .footer-links a:hover, .footer-links button:hover { color: var(--accent); }
+    .download-button { display: inline-flex; align-items: center; gap: 7px; padding: 8px 0; }
+    .download-button .icon { width: 15px; height: 15px; }
+    .view-enter { animation: page-in .35s ease-out; }
+    .reader-toolbar { position: sticky; top: var(--header-height); z-index: 20; background: var(--paper); border-bottom: 1px solid var(--line); }
+    .reader-toolbar-inner { min-height: 57px; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+    .reader-toolbar .text-link { font-size: 11px; }
+    .chapter-menu-button { display: flex; align-items: center; justify-content: center; gap: 12px; padding: 10px; color: var(--muted); font-size: 11px; }
+    .chapter-menu-button .icon { width: 13px; height: 13px; }
+    .reader-save { display: flex; align-items: center; gap: 8px; padding: 9px 0; font-size: 11px; }
+    .reader-save[aria-pressed="true"] { color: var(--accent); }
+    .reader-save[aria-pressed="true"] .icon { fill: var(--accent); stroke: var(--accent); }
+    .reader-sheet { width: min(var(--reading-width), calc(100% - 48px)); margin-inline: auto; padding: 68px 0 45px; }
+    .reader-heading { text-align: center; margin-bottom: 49px; }
+    .eyebrow { color: var(--accent); font-size: 10px; letter-spacing: 2.5px; text-transform: uppercase; }
+    .reader-heading h1 { font-family: var(--display); font-size: clamp(38px, 4.2vw, 55px); font-weight: 500; line-height: 1.12; letter-spacing: -.8px; margin: 16px 0; }
+    .reader-heading .chapter-info { color: var(--muted); font-size: 10px; }
+    .chapter-ornament { display: flex; align-items: center; justify-content: center; gap: 13px; margin-top: 27px; color: var(--accent); }
+    .chapter-ornament::before, .chapter-ornament::after { content: ''; width: 35px; height: 1px; background: var(--line); }
+    .chapter-ornament svg { width: 8px; height: 12px; fill: currentColor; }
+    .reader-body { font-family: var(--reading-font); font-size: var(--reader-size); line-height: var(--reader-line); overflow-wrap: break-word; hyphens: auto; }
+    .reader-body > p { margin-bottom: 1.15em; scroll-margin-top: 162px; }
+    .reader-body > p:first-child::first-letter { float: left; font-family: var(--display); font-size: 4.2em; line-height: .81; padding-top: .1em; padding-right: .1em; color: var(--accent); }
+    .reader-body > p.text-note { border-top: 1px solid var(--line); margin-top: 35px; padding-top: 20px; font-size: .8em; color: var(--muted); }
+    .reader-body > p.is-bookmarked { border-left: 2px solid var(--accent); padding-left: 17px; margin-left: -19px; }
+    .reader-body > p.bookmark-target { animation: paragraph-glow 2.5s ease-out; }
+    .reader-navigation { border-top: 1px solid var(--line); margin-top: 55px; padding-top: 29px; display: flex; justify-content: space-between; align-items: center; gap: 25px; }
+    .reader-navigation .previous-link { max-width: 45%; font-size: 12px; }
+    .reader-navigation .primary-button { max-width: 60%; gap: 16px; text-align: left; }
+    .reader-shortcuts { text-align: center; color: var(--muted); font-size: 9px; margin-top: 30px; }
+    .reading-status { position: fixed; bottom: 0; left: 0; right: 0; z-index: 25; background: var(--paper); }
+    .reading-status .progress-track { height: 2px; }
+    .reading-status-inner { display: flex; align-items: center; justify-content: space-between; min-height: 35px; width: min(1184px, calc(100% - 48px)); margin: auto; font-size: 9px; color: var(--muted); }
+    .is-reading .site-footer { margin-bottom: 35px; }
+    .load-state { padding: 35px 0 65px; text-align: center; color: var(--muted); font-family: 'Golos Text', Arial, sans-serif; font-size: 13px; line-height: 1.9; }
+    .load-state p { margin-bottom: 18px; }
+    .load-line { width: 80px; height: 2px; overflow: hidden; background: var(--line); margin: 0 auto 24px; }
+    .load-line::after { content: ''; width: 35px; height: 2px; background: var(--accent); display: block; animation: load-slide 1.2s ease-in-out infinite; }
+    .info-page { padding-top: 41px; padding-bottom: 25px; max-width: 960px; }
+    .back-link { color: var(--muted); margin-bottom: 45px; }
+    .info-page h1 { font-family: var(--display); font-size: clamp(44px, 6vw, 72px); font-weight: 500; letter-spacing: -1.5px; line-height: 1.05; margin: 18px 0 30px; max-width: 850px; }
+    .info-page h1 em { color: var(--accent); font-weight: 400; }
+    .info-copy { max-width: 715px; }
+    .info-copy > p { font-family: 'Literata', Georgia, serif; font-size: 17px; line-height: 1.95; margin-bottom: 22px; }
+    .info-copy h2 { font-family: var(--display); font-weight: 500; font-size: 32px; margin: 45px 0 18px; }
+    .edition-details { margin: 33px 0; border-top: 1px solid var(--line); }
+    .edition-details > div { display: grid; grid-template-columns: 180px 1fr; gap: 20px; padding: 15px 0; border-bottom: 1px solid var(--line); font-size: 12px; line-height: 1.7; }
+    .edition-details dt { color: var(--muted); }
+    .edition-details dd { margin: 0; }
+    .info-copy .small-copy { font-family: 'Golos Text', Arial, sans-serif; font-size: 11px; color: var(--muted); line-height: 1.9; }
+    .source-link { color: var(--accent); text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--line); }
+    .source-link:hover { text-decoration-color: var(--accent); }
+    .people-list { padding: 0; list-style: none; margin: 28px 0 0; }
+    .people-list li { display: grid; grid-template-columns: 35px 1fr; gap: 16px; border-top: 1px solid var(--line); padding: 25px 0; }
+    .people-list .person-number { font-size: 10px; color: var(--accent); padding-top: 8px; }
+    .people-list h2 { margin: 0 0 8px; font-size: 28px; }
+    .people-list p { font-size: 13px; line-height: 1.8; color: var(--muted); }
+    dialog { background: var(--surface); color: var(--ink); padding: 0; border: 1px solid var(--line); border-radius: 5px; max-height: calc(100dvh - 55px); box-shadow: 0 20px 90px #15211820; }
+    dialog::backdrop { background: #16201840; backdrop-filter: blur(3px); }
+    dialog[open] { animation: dialog-in .23s ease-out; }
+    .dialog-header { display: flex; justify-content: space-between; align-items: center; gap: 18px; padding: 25px 28px 18px; }
+    .dialog-header h2 { font-family: var(--display); font-size: 29px; font-weight: 500; }
+    .dialog-body { padding: 0 28px 28px; }
+    .dialog-intro { color: var(--muted); font-size: 11px; line-height: 1.8; margin-bottom: 24px; }
+    .settings-dialog { width: 360px; max-height: calc(100dvh - 120px); margin: 95px max(24px, calc((100vw - 1184px)/2)) auto auto; }
+    .setting-group { border-top: 1px solid var(--line); padding: 20px 0; }
+    .setting-group > label, .setting-label { display: block; color: var(--muted); font-size: 10px; margin-bottom: 13px; }
+    .theme-options { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; }
+    .theme-option { border: 1px solid var(--line); border-radius: 3px; min-height: 68px; padding: 9px 5px; transition: border .2s; }
+    .theme-option > span { font-family: Georgia, serif; display: block; font-size: 23px; margin-bottom: 6px; }
+    .theme-option > small { font-size: 9px; }
+    .theme-option[data-theme-choice="paper"] { background: #f5f2e9; color: #30352e; }
+    .theme-option[data-theme-choice="light"] { background: #fffefa; color: #30352e; }
+    .theme-option[data-theme-choice="night"] { background: #202521; color: #e4e2d5; }
+    .theme-option[aria-pressed="true"] { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .setting-row { display: flex; justify-content: space-between; align-items: center; gap: 15px; }
+    .setting-row .setting-label { margin-bottom: 0; }
+    .size-controls { display: flex; align-items: center; gap: 16px; }
+    .size-controls button { width: 31px; height: 31px; border: 1px solid var(--line); border-radius: 3px; font-family: Georgia, serif; }
+    .size-controls output { font-size: 11px; font-variant-numeric: tabular-nums; min-width: 20px; text-align: center; }
+    .segmented { display: flex; border: 1px solid var(--line); border-radius: 3px; overflow: hidden; }
+    .segmented button { flex: 1; padding: 11px 8px; font-size: 11px; }
+    .segmented button + button { border-left: 1px solid var(--line); }
+    .segmented button[aria-pressed="true"] { background: var(--soft); color: var(--accent); }
+    .font-serif { font-family: Georgia, serif; }
+    .range-row { display: flex; align-items: center; gap: 15px; }
+    .range-row input { accent-color: var(--accent); width: 100%; }
+    .range-row output { font-size: 11px; min-width: 27px; }
+    .reset-settings { width: 100%; color: var(--muted); font-size: 10px; padding: 9px; }
+    .reset-settings:hover { color: var(--accent); }
+    .list-dialog { width: min(600px, calc(100% - 32px)); margin: auto; }
+    .list-dialog .chapter-list { display: block; }
+    .list-dialog .chapter-link { min-height: 58px; }
+    .list-dialog .chapter-title { font-size: 21px; }
+    .empty-bookmarks { text-align: center; padding: 34px 10px 40px; }
+    .empty-bookmarks > .icon { width: 33px; height: 39px; margin: 0 auto 21px; color: var(--accent); }
+    .empty-bookmarks h3 { font-family: var(--display); font-weight: 500; font-size: 27px; margin-bottom: 11px; }
+    .empty-bookmarks p { color: var(--muted); font-size: 12px; line-height: 1.85; max-width: 310px; margin: auto; }
+    .bookmark-item { padding: 20px 0; border-top: 1px solid var(--line); display: flex; align-items: flex-start; gap: 15px; }
+    .bookmark-item a { display: block; flex: 1; }
+    .bookmark-item a:hover h3 { color: var(--accent); }
+    .bookmark-item small { color: var(--accent); font-size: 9px; }
+    .bookmark-item h3 { font-family: var(--display); font-size: 25px; font-weight: 500; margin: 6px 0 7px; }
+    .bookmark-item p { font-family: Georgia, serif; color: var(--muted); font-size: 13px; line-height: 1.7; }
+    .mobile-nav-links { display: flex; flex-direction: column; border-top: 1px solid var(--line); }
+    .mobile-nav-links a { padding: 17px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+    .toast { position: fixed; bottom: 28px; left: 50%; transform: translate(-50%, 16px); z-index: 100; background: var(--ink); color: var(--paper); border-radius: 4px; box-shadow: 0 5px 30px #17201115; padding: 15px 22px; font-size: 12px; line-height: 1.6; text-align: center; width: max-content; max-width: calc(100% - 36px); opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; }
+    .toast.visible { opacity: 1; transform: translate(-50%, 0); }
+    .is-reading .toast { bottom: 57px; }
+    .motion-ready .reveal { opacity: 0; transform: translateY(16px); transition: opacity .7s, transform .7s; }
+    .motion-ready .reveal.is-visible { opacity: 1; transform: translateY(0); }
+    @keyframes rise-in { from { opacity: 0; transform: translateY(17px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes engraving-in { from { opacity: 0; transform: scale(1.04); } to { transform: scale(1); } }
+    @keyframes page-in { from { opacity: 0; transform: translateY(7px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes dialog-in { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes paragraph-glow { from { background: #c9976a30; } to { background: transparent; } }
+    @keyframes load-slide { 0%, 100% { transform: translateX(-35px); } 50% { transform: translateX(80px); } }
+    @media (min-width: 1500px) { .cover-content { padding-top: 111px; padding-bottom: 77px; } .cover-art img { width: 66%; } }
+    @media (max-width: 1100px) {
+      .container { width: calc(100% - 72px); }
+      .main-nav { gap: 21px; margin-left: 0; }
+      .header-tools { gap: 10px; }
+      .bookmark-nav span { display: none; }
+      .chapter-list { column-gap: 38px; }
+      .chapter-link { gap: 10px; }
+      .chapter-title { font-size: 21px; }
+      .cover-art img { width: 74%; right: -10%; }
+      .cover h1 { font-size: 67px; }
+      .cover-content { padding-top: 97px; }
+    }
+    @media (max-width: 760px) {
+      :root { --header-height: 71px; }
+      .container { width: calc(100% - 40px); }
+      .main-nav { display: none; }
+      .mobile-menu-button { display: inline-flex; }
+      .brand-name { font-size: 28px; }
+      .brand-caption { font-size: 6px; letter-spacing: 1.3px; }
+      .brand-mark { width: 27px; }
+      .header-inner { gap: 10px; }
+      .header-tools { gap: 6px; }
+      .tool-divider, .quick-theme { display: none; }
+      .bookmark-nav { width: 32px; justify-content: center; }
+      .cover-content { padding-top: 95px; padding-bottom: 57px; }
+      .breadcrumb { top: 25px; font-size: 9px; }
+      .cover h1 { font-size: clamp(44px, 8.4vw, 66px); letter-spacing: -1.3px; }
+      .cover-art img { width: 100%; height: 100%; right: -17%; top: 0; opacity: .32; mask-image: linear-gradient(90deg, transparent 10%, #000 80%); }
+      .cover-art::after { background: linear-gradient(90deg, var(--paper) 1%, transparent 90%), linear-gradient(0deg, var(--paper), transparent 47%); }
+      .author-line { font-size: 9px; letter-spacing: 1.6px; gap: 9px; }
+      .author-line::before { width: 21px; }
+      .cover-description { font-size: 12px; max-width: 315px; }
+      .cover-actions { gap: 22px; }
+      .primary-button { padding-inline: 19px; gap: 20px; font-size: 11px; }
+      .cover-actions .text-link { font-size: 11px; }
+      .contents-section { padding-top: 34px; }
+      .section-heading h2 { font-size: 34px; }
+      .reading-duration { font-size: 9px; }
+      .reading-duration .icon { display: none; }
+      .section-caption { font-size: 11px; }
+      .chapter-list { display: block; }
+      .chapter-link { min-height: 67px; grid-template-columns: 26px 1fr auto 17px; gap: 12px; }
+      .chapter-title { font-size: 23px; }
+      .chapter-time { font-size: 10px; }
+      .contents-foot { align-items: flex-start; line-height: 1.7; font-size: 9px; }
+      .quiet-note { grid-template-columns: 1fr; gap: 24px; padding-top: 35px; }
+      .quiet-note h2 { font-size: 34px; }
+      .quiet-note p { max-width: 100%; }
+      .site-footer { margin-top: 45px; }
+      .footer-inner { padding: 25px 0; align-items: flex-start; gap: 25px; }
+      .footer-links { flex-direction: column; align-items: flex-end; gap: 10px; font-size: 9px; }
+      .footer-links .download-button { padding: 0; }
+      .reader-toolbar-inner { min-height: 54px; gap: 6px; }
+      .reader-toolbar .text-link { font-size: 10px; }
+      .reader-save span { display: none; }
+      .reader-save { width: 30px; justify-content: center; }
+      .chapter-menu-button { font-size: 10px; gap: 7px; }
+      .reader-sheet { padding-top: 48px; width: calc(100% - 40px); }
+      .reader-heading { margin-bottom: 36px; }
+      .reader-body { font-size: var(--reader-size); }
+      .reader-body > p.is-bookmarked { margin-left: -12px; padding-left: 10px; }
+      .reader-navigation { gap: 16px; }
+      .reader-navigation .primary-button { padding: 12px 15px; gap: 9px; }
+      .reader-navigation .previous-link { font-size: 10px; }
+      .reader-shortcuts { display: none; }
+      .info-page { padding-top: 25px; }
+      .back-link { margin-bottom: 29px; }
+      .info-copy > p { font-size: 16px; }
+      .edition-details > div { grid-template-columns: 110px 1fr; gap: 14px; font-size: 11px; }
+      .settings-dialog { width: min(360px, calc(100% - 30px)); max-height: calc(100dvh - 30px); margin: auto; }
+      .home-progress { width: 125px; }
+      .home-progress-label { font-size: 9px; }
+    }
+    @media (max-width: 390px) {
+      .header-tools { gap: 1px; }
+      .brand { gap: 7px; }
+      .brand-name { font-size: 26px; }
+      .cover h1 { font-size: 42px; }
+      .cover-actions { gap: 18px; }
+      .cover-actions .text-link .icon { display: none; }
+      .reading-duration { max-width: 80px; text-align: right; }
+      .chapter-title { font-size: 21px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      .motion-ready .reveal { opacity: 1; transform: none; }
+    }
+    @media print {
+      .site-header, .site-footer, .reader-toolbar, .reading-status, .reader-navigation, .reader-shortcuts, dialog, .toast { display: none !important; }
+      :root { --paper: #fff; --ink: #000; --reading-width: 100%; --reader-size: 12pt; }
+      .reader-sheet { width: 100%; padding: 0; }
+      .reader-body > p { orphans: 3; widows: 3; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти к содержанию</a>
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 5c-3-2-6-2-10-1v15c4-1 7-1 10 1 3-2 6-2 10-1V4c-4-1-7-1-10 1Zm0 0v15"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M20 12H5m6-6-6 6 6 6"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4V3Z"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 14.2A8.8 8.8 0 0 1 9.8 3.5a8.8 8.8 0 1 0 10.7 10.7Z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.1M3 12h.1M3 18h.1"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M4 16v5h16v-5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 6h16M9 6V3h6v3M6 6l1 15h10l1-15M10 10v7m4-7v7"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#book.html" aria-label="Переплёт. На обложку книги">
+        <svg class="brand-mark" viewBox="0 0 36 40" aria-hidden="true"><path d="M18 11C13 7 7 8 3 9v23c5-2 10-1 15 3 5-4 10-5 15-3V9c-4-1-10-2-15 2Zm0 0v24"/><path d="M8 14c2.5-.3 4.5.3 6.5 1.5M8 19c2.5-.3 4.5.3 6.5 1.5M8 24c2.5-.3 4.5.3 6.5 1.5m7-10c2-1.2 4-1.8 6.5-1.5m-6.5 6.5c2-1.2 4-1.8 6.5-1.5m-6.5 6.5c2-1.2 4-1.8 6.5-1.5"/></svg>
+        <span><span class="brand-name">Переплёт</span><span class="brand-caption">ДЛЯ НЕСПЕШНОГО ЧТЕНИЯ</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#contents" data-nav="contents">Оглавление</a>
+        <a href="#about.html" data-nav="about.html">О книге</a>
+        <a href="#characters.html" data-nav="characters.html">Герои и места</a>
+      </nav>
+      <div class="header-tools">
+        <button class="bookmark-nav" data-action="bookmarks" aria-label="Мои закладки" title="Мои закладки"><svg class="icon"><use href="#i-bookmark"/></svg><span>Мои закладки</span></button>
+        <span class="tool-divider" aria-hidden="true"></span>
+        <button class="icon-button type-button" data-action="settings" aria-label="Настройки чтения" title="Настройки чтения">Aa</button>
+        <button class="icon-button quick-theme" data-action="theme" aria-label="Включить ночную тему" title="Сменить тему"><svg class="icon"><use id="theme-icon" href="#i-moon"/></svg></button>
+        <button class="icon-button mobile-menu-button" data-action="menu" aria-label="Открыть меню"><svg class="icon"><use href="#i-list"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <div id="home-view" data-view="home">
+      <section class="cover" aria-labelledby="book-title">
+        <div class="cover-art"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Gustave_Dor%C3%A9_-_Ludgate_Hill.jpg" alt="Викторианский Лондон. Ладгейт-хилл на гравюре Гюстава Доре, 1872 год" width="1011" height="1288" fetchpriority="high"></div>
+        <div class="container cover-content">
+          <div class="breadcrumb"><a href="#book.html">Библиотека</a><svg class="icon"><use href="#i-chevron"/></svg><span>Английская классика</span></div>
+          <p class="author-line"><a href="#author.html">РОБЕРТ ЛЬЮИС СТИВЕНСОН</a></p>
+          <h1 id="book-title"><span>Странная история</span><span>доктора Джекила</span><span>и мистера Хайда</span></h1>
+          <p class="cover-description">Готическая повесть о двойственной природе человека<br class="desktop-break"> и тьме, которая живёт в каждом из нас.</p>
+          <div class="cover-actions">
+            <a href="#chapter-1.html" class="primary-button" id="start-reading"><span id="start-reading-label">Начать чтение</span><svg class="icon"><use href="#i-arrow"/></svg></a>
+            <a href="#contents" class="text-link"><svg class="icon"><use href="#i-list"/></svg>К оглавлению</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="container contents-section" id="contents" aria-labelledby="contents-title">
+        <div class="section-heading">
+          <div><h2 id="contents-title">Оглавление</h2><p class="section-caption">Десять глав. Одна тёмная тайна.</p></div>
+          <div class="reading-duration" id="book-duration"><svg class="icon"><use href="#i-clock"/></svg><span>Около 2 часов чтения</span></div>
+          <div class="home-progress" id="home-progress" hidden><div class="home-progress-label"><span>Вы прочитали</span><span id="home-percent">0%</span></div><div class="progress-track"><div class="progress-fill" id="home-progress-fill"></div></div></div>
+        </div>
+        <ol class="chapter-list" id="home-chapters">
+          <li><a class="chapter-link" href="#chapter-1.html" data-chapter="0"><span class="chapter-number">01</span><span class="chapter-title">История двери</span><span class="chapter-time">11 мин</span><svg class="icon"><use href="#i-arrow"/></svg></a></li>
+          <li><a class="chapter-link" href="#chapter-2.html" data-chapter="1"><span class="chapter-number">02</span><span class="chapter-title">Поиски мистера Хайда</span><span class="chapter-time">14 мин</span><svg class="icon"><use href="#i-arrow"/></svg></a></li>
+          <li><a class="chapter-link" href="#chapter-3.html" data-chapter="2"><span class="chapter-number">03</span><span class="chapter-title">Доктор Джекиль спокоен</span><span class="chapter-time">4 мин</span><svg class="icon"><use href="#i-arrow"/></svg></a></li>
+          <li><a class="chapter-link" href="#chapter-4.html" data-chapter="3"><span class="chapter-number">04</span><span class="chapter-title">Убийство Керью</span><span class="chapter-time">8 мин</span><svg class="icon"><use href="#i-arrow"/></svg></a></li>
+          <li><a class="chapter-link" href="#chapter-5.html" data-chapter="4"><span class="chapter-number">05</span><span class="chapter-title">Случай с письмом</span><span class="chapter-time">8 мин</span><svg class="icon"><use href="#i-arrow"/></svg></a></li>
+          <li><a class="chapter-link" href="#chapter-6.html" data-chapter="5"><span class="chapter-number">06</span><span class="chapter-title">Происшествие с доктором Ленайоном</span><span class="chapter-time">7 мин</span><svg class="icon"><use href="#i-arrow"/></svg></a></li>
+          <li><a class="chapter-link" href="#chapter-7.html" data-chapter="6"><span class="chapter-number">07</span><span class="chapter-title">Встреча у окна</span><span class="chapter-time">3 мин</span><svg class="icon"><use href="#i-arrow"/></svg></a></li>
+          <li><a class="chapter-link" href="#chapter-8.html" data-chapter="7"><span class="chapter-number">08</span><span class="chapter-title">Последняя ночь</span><span class="chapter-time">23 мин</span><svg class="icon"><use href="#i-arrow"/></svg></a></li>
+          <li><a class="chapter-link" href="#chapter-9.html" data-chapter="8"><span class="chapter-number">09</span><span class="chapter-title">Рассказ Ленайона</span><span class="chapter-time">12 мин</span><svg class="icon"><use href="#i-arrow"/></svg></a></li>
+          <li><a class="chapter-link" href="#chapter-10.html" data-chapter="9"><span class="chapter-number">10</span><span class="chapter-title">Объяснение Генри Джекиля</span><span class="chapter-time">30 мин</span><svg class="icon"><use href="#i-arrow"/></svg></a></li>
+        </ol>
+        <div class="contents-foot"><span>Первое издание: 1886 · Перевод Е. М. Чистяковой-Вэр</span><a class="text-link" href="#about.html">Об этом издании<svg class="icon"><use href="#i-arrow"/></svg></a></div>
+      </section>
+      <section class="container quiet-note reveal" aria-labelledby="note-title">
+        <h2 id="note-title">У каждой истории<br>есть <em>другая сторона.</em></h2>
+        <div><p>Туманный Лондон, запертая дверь и завещание, которое невозможно объяснить. История, в которой самое страшное скрывается не на тёмных улицах, а в человеческой душе.</p><a class="text-link" href="#about.html">Несколько слов о книге<svg class="icon"><use href="#i-arrow"/></svg></a></div>
+      </section>
+    </div>
+
+    <div id="reader-view" data-view="reader" hidden>
+      <div class="reader-toolbar"><div class="container reader-toolbar-inner">
+        <a href="#book.html" class="text-link"><svg class="icon"><use href="#i-back"/></svg>К книге</a>
+        <button class="chapter-menu-button" data-action="contents"><span id="chapter-counter">Глава 1 из 10</span><svg class="icon"><use href="#i-down"/></svg></button>
+        <button class="reader-save" id="save-bookmark" data-action="save-bookmark" aria-label="Добавить закладку на текущем месте" aria-pressed="false"><svg class="icon"><use href="#i-bookmark"/></svg><span>Поставить закладку</span></button>
+      </div></div>
+      <article class="reader-sheet">
+        <header class="reader-heading"><p class="eyebrow" id="chapter-eyebrow">Глава первая</p><h1 id="reader-title" tabindex="-1">История двери</h1><p class="chapter-info" id="chapter-info">Роберт Льюис Стивенсон · 11 минут чтения</p><div class="chapter-ornament" aria-hidden="true"><svg viewBox="0 0 8 12"><path d="m4 0 4 6-4 6-4-6Z"/></svg></div></header>
+        <div class="reader-body" id="reader-body"></div>
+        <nav class="reader-navigation" id="reader-navigation" aria-label="Переход между главами"><a id="previous-chapter" class="text-link previous-link" href="#contents"><svg class="icon"><use href="#i-back"/></svg><span>Оглавление</span></a><a id="next-chapter" class="primary-button" href="#chapter-2.html" data-action="complete-chapter"><span>Следующая глава</span><svg class="icon"><use href="#i-arrow"/></svg></a></nav>
+        <p class="reader-shortcuts">Стрелки на клавиатуре переключают главы · B ставит закладку · Aa настраивает текст</p>
+      </article>
+    </div>
+
+    <section class="container info-page" id="about-view" data-view="about" hidden>
+      <a class="text-link back-link" href="#book.html"><svg class="icon"><use href="#i-back"/></svg>Вернуться к книге</a>
+      <p class="eyebrow">О произведении</p><h1>За безупречным<br><em>фасадом.</em></h1>
+      <div class="info-copy" id="about-copy">
+        <p>Лондонский адвокат Утерсон привык доверять разуму и не торопиться с выводами. Но новое завещание его друга, доктора Генри Джекиля, ставит его в тупик: всё состояние должно достаться загадочному мистеру Хайду.</p>
+        <p>Почему у неприятного незнакомца есть ключ от дома уважаемого врача? Что связывает двух столь разных людей? Осторожное расследование ведёт Утерсона к тайне, которую лучше было бы не раскрывать.</p>
+        <p>Опубликованная в 1886 году, эта небольшая готическая повесть соединяет детектив, фантастическую историю и размышление об ответственности человека за собственные поступки.</p>
+        <h2>Об этом издании</h2>
+        <dl class="edition-details"><div><dt>Автор</dt><dd>Роберт Льюис Стивенсон (1850-1894)</dd></div><div><dt>Оригинальное название</dt><dd lang="en">Strange Case of Dr Jekyll and Mr Hyde</dd></div><div><dt>Первая публикация</dt><dd>Лондон, 1886</dd></div><div><dt>Русский перевод</dt><dd>Е. М. Чистякова-Вэр, 1900</dd></div><div><dt>Состав</dt><dd>Десять авторских глав, без сокращений</dd></div><div><dt>Гравюра на обложке</dt><dd>Гюстав Доре. Ладгейт-хилл, 1872</dd></div></dl>
+        <p class="small-copy">Использован перевод из общественного достояния. В тексте сохранены исторические варианты имён: Джекиль, Утерсон, Ленайон. Текст предоставлен <a class="source-link" href="https://ru.wikisource.org/?curid=1014815" target="_blank" rel="noopener noreferrer">Викитекой</a>. Гравюра из собрания <a class="source-link" href="https://commons.wikimedia.org/wiki/File:Gustave_Dor%C3%A9_-_Ludgate_Hill.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> находится в общественном достоянии.</p>
+        <h2>Читайте в своём ритме</h2>
+        <p class="small-copy">Меняйте тему, размер шрифта и ширину строки с помощью кнопки Aa. Место чтения и закладки сохраняются в этом браузере. Первая глава доступна сразу; для первой загрузки остальных глав нужен интернет. После загрузки текст сохраняется на устройстве, если браузер разрешает локальное хранение.</p>
+        <p class="small-copy">Чтобы забрать книгу с собой, скачайте издание. В архиве будут обложка, десять отдельных страниц глав, сведения об авторе и книге, а также словарь героев и мест. Распакуйте архив и откройте страницу с оглавлением. Текст и настройки чтения работают без интернета.</p>
+      </div>
+      <button class="primary-button" data-action="download"><svg class="icon"><use href="#i-download"/></svg><span>Скачать издание</span></button>
+    </section>
+
+    <section class="container info-page" id="characters-view" data-view="characters" hidden>
+      <a class="text-link back-link" href="#book.html"><svg class="icon"><use href="#i-back"/></svg>Вернуться к книге</a>
+      <p class="eyebrow">Спутник читателя</p><h1>Герои <em>и места.</em></h1>
+      <div class="info-copy" id="characters-copy">
+        <p>Краткий путеводитель по викторианскому Лондону Стивенсона. Без раскрытия главной тайны.</p>
+        <ul class="people-list">
+          <li><span class="person-number">01</span><div><h2>Габриэль Джон Утерсон</h2><p>Лондонский адвокат, давний друг и поверенный доктора Джекиля. Сдержанный, верный и рассудительный человек, который постепенно распутывает загадку.</p></div></li>
+          <li><span class="person-number">02</span><div><h2>Доктор Генри Джекиль</h2><p>Состоятельный врач, учёный и уважаемый член общества. Его необычные научные взгляды отдаляют его от старых друзей.</p></div></li>
+          <li><span class="person-number">03</span><div><h2>Мистер Эдуард Хайд</h2><p>Таинственный протеже Джекиля. Невысокий, неприметный человек, чьё присутствие вызывает у окружающих необъяснимую неприязнь.</p></div></li>
+          <li><span class="person-number">04</span><div><h2>Доктор Ленайон</h2><p>Врач и старый знакомый Джекиля и Утерсона. Приверженец традиционной науки, не одобряющий экспериментов своего коллеги.</p></div></li>
+          <li><span class="person-number">05</span><div><h2>Ричард Энфильд</h2><p>Дальний родственник Утерсона и его спутник на воскресных прогулках. Именно с его рассказа о странной двери начинается повесть.</p></div></li>
+          <li><span class="person-number">06</span><div><h2>Пуль</h2><p>Преданный дворецкий доктора Джекиля, прослуживший у него много лет. Хорошо знает привычки хозяина и первым замечает тревожные перемены.</p></div></li>
+        </ul>
+        <h2>На карте Лондона</h2>
+        <dl class="edition-details"><div><dt>Сохо</dt><dd>Район Лондона, где находится квартира мистера Хайда. В повести это лабиринт мрачных улиц и сомнительных заведений.</dd></div><div><dt>Кавендиш-сквер</dt><dd>Респектабельная площадь, где живёт и принимает пациентов доктор Ленайон.</dd></div><div><dt>Дом Джекиля</dt><dd>Благопристойный фасад, уютная гостиная и лаборатория с отдельной дверью в переулок. Одно здание словно принадлежит двум разным мирам.</dd></div><div><dt>Риджентс-парк</dt><dd>Лондонский парк. Здесь, среди зимней тишины, произойдёт одно из решающих событий повести.</dd></div></dl>
+      </div>
+    </section>
+
+    <section class="container info-page" id="author-view" data-view="author" hidden>
+      <a class="text-link back-link" href="#book.html"><svg class="icon"><use href="#i-back"/></svg>Вернуться к книге</a>
+      <p class="eyebrow">1850-1894</p><h1>Роберт Льюис<br><em>Стивенсон.</em></h1>
+      <div class="info-copy" id="author-copy">
+        <p>Шотландский писатель, поэт и путешественник. Родился в Эдинбурге в семье инженеров, строивших маяки. Изучал инженерное дело, затем право, но своим призванием выбрал литературу.</p>
+        <p>Стивенсон умел рассказывать захватывающие истории и одновременно исследовать сложную природу человека. За приключениями его героев часто стоит вопрос: что на самом деле делает нас добрыми или злыми?</p>
+        <p>«Остров сокровищ», «Похищенный» и «Странная история доктора Джекила и мистера Хайда» стали классикой мировой литературы. Последние годы жизни писатель провёл на Самоа, где местные жители называли его Туситала, рассказчиком историй.</p>
+        <h2>Не только история о двойнике</h2>
+        <p>В повести о Джекиле и Хайде Стивенсон превращает знакомые лондонские улицы в пространство тревоги. Он почти не объясняет ужас напрямую, позволяя читателю замечать следы, слушать чужие рассказы и самому приближаться к разгадке.</p>
+      </div>
+      <a class="primary-button" href="#chapter-1.html">Открыть первую главу<svg class="icon"><use href="#i-arrow"/></svg></a>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><div><a href="#book.html" class="footer-wordmark">Переплёт</a><p class="footer-message">Хорошие истории не торопят.</p></div><div class="footer-links"><a href="#author.html">Об авторе</a><a href="#about.html">Об издании</a><button class="download-button" data-action="download"><svg class="icon"><use href="#i-download"/></svg><span>Скачать книгу</span></button></div></div></footer>
+  <div class="reading-status" id="reading-status" hidden><div class="progress-track"><div class="progress-fill" id="reader-progress-fill"></div></div><div class="reading-status-inner"><span id="reading-status-title">История двери</span><span id="reading-status-percent">0% книги</span></div></div>
+
+  <dialog class="settings-dialog" id="settings-dialog" aria-labelledby="settings-title">
+    <div class="dialog-header"><h2 id="settings-title">Настройки чтения</h2><button class="icon-button" data-action="close-dialog" aria-label="Закрыть настройки"><svg class="icon"><use href="#i-close"/></svg></button></div>
+    <div class="dialog-body">
+      <p class="dialog-intro">Чтобы между вами и книгой ничего не стояло.</p>
+      <div class="setting-group"><span class="setting-label">Тема оформления</span><div class="theme-options" aria-label="Тема оформления"><button class="theme-option" data-theme-choice="paper" aria-pressed="true"><span>Aa</span><small>Бумага</small></button><button class="theme-option" data-theme-choice="light" aria-pressed="false"><span>Aa</span><small>Светлая</small></button><button class="theme-option" data-theme-choice="night" aria-pressed="false"><span>Aa</span><small>Ночная</small></button></div></div>
+      <div class="setting-group setting-row"><span class="setting-label">Размер текста</span><div class="size-controls"><button data-action="font-smaller" aria-label="Уменьшить текст">A-</button><output id="font-size-output">20</output><button data-action="font-larger" aria-label="Увеличить текст">A+</button></div></div>
+      <div class="setting-group"><span class="setting-label">Шрифт</span><div class="segmented"><button class="font-serif" data-font="serif" aria-pressed="true">Книжный</button><button data-font="sans" aria-pressed="false">Современный</button></div></div>
+      <div class="setting-group"><label for="line-height">Межстрочный интервал</label><div class="range-row"><input id="line-height" type="range" min="1.5" max="2.2" step="0.05" value="1.85"><output id="line-height-output" for="line-height">1.85</output></div></div>
+      <div class="setting-group"><span class="setting-label">Ширина строки</span><div class="segmented"><button data-width="600" aria-pressed="false">Уже</button><button data-width="720" aria-pressed="true">Обычная</button><button data-width="860" aria-pressed="false">Шире</button></div></div>
+      <button class="reset-settings" data-action="reset-settings">Вернуть исходные настройки</button>
+    </div>
+  </dialog>
+  <dialog class="list-dialog" id="bookmarks-dialog" aria-labelledby="bookmarks-title"><div class="dialog-header"><h2 id="bookmarks-title">Мои закладки</h2><button class="icon-button" data-action="close-dialog" aria-label="Закрыть закладки"><svg class="icon"><use href="#i-close"/></svg></button></div><div class="dialog-body" id="bookmarks-content"></div></dialog>
+  <dialog class="list-dialog" id="contents-dialog" aria-labelledby="dialog-contents-title"><div class="dialog-header"><h2 id="dialog-contents-title">Оглавление</h2><button class="icon-button" data-action="close-dialog" aria-label="Закрыть оглавление"><svg class="icon"><use href="#i-close"/></svg></button></div><div class="dialog-body" id="dialog-chapters"></div></dialog>
+  <dialog class="list-dialog" id="menu-dialog" aria-labelledby="menu-title"><div class="dialog-header"><h2 id="menu-title">Переплёт</h2><button class="icon-button" data-action="close-dialog" aria-label="Закрыть меню"><svg class="icon"><use href="#i-close"/></svg></button></div><nav class="dialog-body mobile-nav-links" aria-label="Мобильная навигация"><a href="#book.html">Обложка книги</a><a href="#contents">Оглавление</a><a href="#about.html">О книге</a><a href="#characters.html">Герои и места</a><a href="#author.html">Об авторе</a></nav></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  <noscript><p style="padding:30px;text-align:center">Для переключения глав включите JavaScript. <a href="https://ru.wikisource.org/?curid=1014815">Полный текст также доступен в Викитеке.</a></p></noscript>
+
+  <script type="text/plain" id="opening-text">
+Адвокат мистер Утерсон казался суровым, его лицо никогда не освещалось улыбкой; говорил он холодно, кратко, скупясь на слова и нередко подыскивая выражения. Чувств своих Утерсон не любил показывать. Он был высокий, худощавый, угрюмый, человек, но все-таки до известной степени привлекательный. Во время дружеских пирушек, в особенности же, когда вино приходилось по вкусу Утерсону, в его глазах мелькало что-то мягкое, человечное, что-то, никогда не проскальзывающее в его речах, но проявлявшееся не в одних молчаливых взглядах после обеда; чаще и сильнее выражалась мягкость адвоката в его поступках и образе жизни. Он был суров к себе; пил джин, когда бывал один, чтобы заглушить пристрастие к вину, и, хотя любил спектакли, в течение двадцати лет не переступил порога ни одного из театров. Зато Утерсон был очень снисходителен к другим; адвокат иногда почти с завистью говорил о силе духа, скрывавшейся в проступках людей, и вообще охотнее помогал падшим, нежели осуждал их.
+
+- Я склоняюсь к Каиновой ереси, - замечал Утерсон, - я позволяю моему брату отправляться к дьяволу, как он сам того желает.
+
+Ему случалось быть последним порядочным знакомым, последним хорошим советчиком погибавших людей. И пока они бывали у него, он не менялся по отношению к ним. Такая ровность обращения ничего не стоила Утерсону, потому что он был по натуре сдержан и так добродушен, что даже и дружил только с добродушными людьми.
+
+Каждый истинно скромный человек вступает в тот дружеский круг, который посылает ему судьба. Так действовал и Утерсон. Друзьями адвоката делались его родственники или очень старинные знакомые. Привязанность Утерсона разрасталась как плющ с течением времени и не зависела от его сходства с избранным им другом. Этим, без сомнения, объяснялось, почему Утерсон мог сойтись с Энфильдом, своим дальним родственником и довольно известным в городе человеком. Многие ломали себе голову над тем, что общего было у них, что привлекало их друг к другу. Все встречавшие Ричарда Энфильда и Утерсона во время их воскресных прогулок, говорили, что оба они бродили молчаливо, казались невеселыми и точно с облегчением обращались к каждому встречному знакомому. Несмотря на все это, и Утерсон, и Энфильд очень ценили воскресные прогулки, считали их лучшим украшением каждой недели и, желая без помехи наслаждаться ими, не только отказывались от других удовольствий, но откладывали даже и деловые свидания.
+
+Как-то раз они зашли в глухую улицу торговой части Лондона. Эта узкая улица была, что называется, очень спокойной, однако в течение недели на ней кипела торговля. Ее обитатели, по-видимому, жили недурно и надеялись со временем зажить еще лучше. Избыток доходов они тратили на украшение лавок, которые действительно казались приветливы и походили на ряд улыбающихся продавщиц. Даже в воскресенье, когда закрывались привлекательные витрины, улица представлялась красивой в сравнении со своими грязными соседками, и сияла, точно огонь в лесу. Она нравилась прохожему заново выкрашенными ставнями своих домов, хорошо вычищенной медной отделкой дверей и окон, вообще чистотой.
+
+Идя по торговой улице в восточном направлении, прохожий мог заметить, что через два подъезда от угла левая линия ее домов прерывалась входом во двор, в глубине которого стояло мрачное, неуклюжее здание. В его фасаде, обращенном к улице, не блестело окон, и была только одна дверь; второй этаж представлял собой глухую, побуревшую от времени стену. Все здание носило на себе следы полного запустения. Входная дверь, без звонка или молота, сильно покоробилась и была покрыта пятнами. В ее нише ютились оборванцы, зажигавшие спички о ее порог; дети играли на ступенях, которые вели к ней; школьник пробовал нож на украшениях стен старого дома, и никто не прогонял этих случайных посетителей и не поправлял следов причиненной ими порчи.
+
+Мистер Энфильд и адвокат были на другой стороне улицы, но когда они поравнялись со входом во двор, Энфильд указал тростью на мрачный дом и спросил:
+
+- Замечали ли вы когда-нибудь эту дверь?
+
+Утерсон ответил утвердительно, и Энфильд прибавил:
+
+- В моем уме она соединяется с очень странной историей.
+
+- Неужели? - сказал Утерсон слегка изменившимся голосом. - А в чем дело?
+
+- Вот в чем, - ответил мистер Энфильд. - Однажды я возвращался домой издалека; было около трех часов утра; погода стояла хмурая, темная, только бесконечные фонари мерцали во мгле. Из улицы я переходил в улицу, все они были освещены, точно в ожидании процессии, и пусты как церковь; наконец я пришел в такое настроение, когда начинаешь прислушиваться к малейшему шороху и желать встретить полицейского. И вот я увидел две человеческие фигуры: крошечный человечек шел на восток очень быстрой походкой, а вдоль поперечной улицы бежала девочка лет восьми или десяти. И вот, сэр, они столкнулись на углу; тогда-то произошло нечто ужасное: прохожий спокойно наступил на упавшую девочку и пошел дальше, не обращая внимания на ее стоны. Слышать об этом одно, но действительная картина произвела на меня адское впечатление. Прохожий показался мне не человеком, а каким-то отвратительным чудовищем. Я закричал, схватил за ворот моего джентльмена и привел его обратно к месту происшествия, где вокруг стонавшего ребенка уже собралась толпа. Он был совершенно спокоен, не сопротивлялся и только взглянул на меня таким отталкивающим взглядом, что холодный пот покатился по моему лицу. Люди, окружавшие девочку, были ее родственниками; вскоре появился и доктор, за которым бежала бедная малютка. Ребенку было не особенно худо, он больше перепугался. Вы, вероятно, думаете, что этим дело и кончилось? Однако следует упомянуть об одном странном обстоятельстве. С первого взгляда мой джентльмен внушил мне отвращение. Был противен он и семейству девочки, что было вполне естественно. Но меня поразил доктор. Он походил на обыкновенного аптекаря; ни его лета, ни его наружность не заставляли обращать на него особенного внимания; говорил он с сильным эдинбургским акцентом и казался отзывчивым, как волынка. Слушайте же, сэр. Доктор Соубонс разделял всеобщие чувства и каждый раз, когда он взглядывал на моего пленника, то бледнел от желания убить его. Я понимал, что происходило в его уме, как он понимал, что творилось у меня в душе. Но так как об убийстве не могло быть и речи, мы поступили иначе: сказали моему джентльмену, что поднимем такой скандал, который опозорит его имя во всем Лондоне. Мы объявили ему, что если у него есть друзья и честное имя, он потеряет их после огласки истории. Говоря ему все это с большим жаром, мы в то же время старались не подпускать к нему женщин, потому что они были раздражены, как гарпии. Я никогда в жизни не видывал столько лиц, полных ненависти; и посреди их стоял странный человек с выражением какого-то мрачного, насмешливого спокойствия на лице. Я видел, что он испуган, что он скрывал свое чувство, точно сатана.
+
+«Если вы хотите воспользоваться этим случаем и нажить капитал, - сказал он, - я, конечно, бессилен. Всякий порядочный человек избегает подобных историй. Скажите вашу цифру».
+
+Ну-с, мы и назначили ему сто фунтов в пользу семьи ребенка; он, очевидно, хотел поторговаться, но в глазах многих из окружавших его людей светилась такая злоба, что он наконец согласился. Теперь следовало получить деньги. И куда бы, вы думали, он провел нас? К этому дому, к этой двери! Он вынул из кармана ключ, открыл им дверь, вошел в здание и сейчас же вернулся назад с десятью фунтами золота и чеком на банк Коутса, на подателя. Чек был подписан именем, которого я назвать не могу, хотя в этом-то и заключается одна из важнейших сторон моей истории. Следует только заметить, что это очень известное имя, часто повторяемое в печати. Мы назначили крупную сумму, но с такой подписью можно было получить гораздо больше. Я осмелился заметить незнакомцу, что дело походит на обман, что в обыкновенной жизни люди не входят в погреба в четыре часа утра и не возвращаются оттуда с чужими чеками. Однако он не смутился и насмешливо сказал:
+
+«Будьте спокойны, я останусь с вами до открытия банка и сам получу деньги по чеку».
+
+Итак, все мы: доктор, отец девочки, наш приятель и я сам, отправились ко мне и провели остаток ночи в моей квартире. Когда настало утро, мы позавтракали у меня и пошли в банк. Я сам подал чек и сказал, что имею все причины думать, что подпись подделана. Ничуть не бывало. Чек оказался настоящим.
+
+- Эге!.. - произнес Утерсон.
+
+- Я вижу, что вы разделяете мои тогдашние чувства, - сказал Энфильд. - Да, это скверная история; с таким дурным человеком, казалось бы, никто порядочный не мог иметь дела, а между тем личность, подписавшая чек, очень известна, даже знаменита, и, что еще хуже, принадлежит к числу людей, делающих добро. Предполагаю интригу, честный человек платит за какой-нибудь грех своей юности. Поэтому я называю этот глухой дом с дверью - домом интриг. Впрочем, даже это предположение не объясняет всего, - прибавил Энфильд и задумался.
+
+Внезапный вопрос Утерсона вывел его из раздумья. Адвокат спросил:
+
+- А вы знаете, живет ли здесь человек, принесший чек?
+
+- Здесь? Нет, - возразил мистер Энфильд. - Но мне случилось узнать его адрес.
+
+- И вы никогда не расспрашивали об этом доме с дверью? - спросил Утерсон.
+
+- Нет, сэр, я деликатен; я остерегаюсь расспросов; расспросы слишком напоминают судебное разбирательство. Заданный вопрос - то же самое, что брошенный с горы камень. Вы спокойно сидите на вершине холма; камень катится вниз, сшибает другие камни; и вот какая-нибудь кроткая старая птица (о которой вы и не думали) убита в своем собственном саду, и ее семье приходится менять имя. Нет, сэр, вот какое у меня правило: чем страннее обстоятельства дела, тем меньше я спрашиваю.
+
+- Очень хорошее правило, - заметил адвокат.
+
+- Но я сам осматривал здание, - продолжал Энфильд. - Едва ли это жилой дом; в нем нет второй двери, и я не замечал, чтобы кто-нибудь входил в него, кроме моего незнакомца, да и он является не часто. В верхнем этаже три окна во двор, внизу ни одного; окна всегда заперты, но чисты. Затем, одна труба почти постоянно дымится, так что, вероятно, там кто-нибудь живет. Но я в этом не уверен, потому что все строения на этом дворе так скученны, что трудно сказать, где кончается одно и начинается другое.
+
+Некоторое время друзья шли молча, наконец Утерсон сказал:
+
+- Энфильд, ваше правило очень хорошо.
+
+- Мне кажется, да, - ответил Энфильд.
+
+- Тем не менее, - продолжал адвокат, - мне нужно задать вам один вопрос: я хотел бы знать имя господина, который наступил на ребенка.
+
+- Что же, - сказал Энфильд, - я не вижу, чтобы это могло принести кому-нибудь вред. Его зовут мистер Хайд.
+
+- Гм… - произнес Утерсон. - А каков он на вид?
+
+- Его не легко описать. В наружности Хайда есть что-то нехорошее, что-то неприятное, что-то прямо отталкивающее. Я никогда на свете не видывал человека, который был бы мне противен до такой степени, но я с трудом могу сказать, почему именно. Вероятно, в Хайде есть какое-нибудь уродство; он производит впечатление урода, но определить, в чем заключается его безобразие, не могу. У него очень странная наружность, но я не в силах указать на ее особенности. Нет, сэр, невозможно, я не могу описать его. И это не вследствие недостатка памяти, потому что я так и вижу мистера Хайда!
+
+Мистер Утерсон опять замолчал и некоторое время шел в глубоком раздумье.
+
+- Вы уверены, что он открыл дверь ключом? - наконец спросил адвокат.
+
+- Мой дорогой сэр… - начал Энфильд вне себя от изумления.
+
+- Да, я знаю, - сказал Утерсон, - я знаю, мой вопрос должен казаться вам странным. Дело в том, что я не спрашиваю у вас другого имени, потому что уже знаю его. Вы видите, Ричард, ваша история сделала круг… Если вы были не педантично точны хоть в чем-нибудь, вам следует исправить эту неточность.
+
+- Я думаю, вы могли бы предупредить меня, - сказал Энфильд с тенью обиды в голосе, - но я был педантично точен, выражаясь вашими словами. У этого человека был ключ, больше - этот ключ у него и до сих пор. Я видел, как неделю тому назад он открыл ключом таинственную дверь.
+
+Утерсон тяжело вздохнул, но не вымолвил ни слова. Молодой человек произнес следующее заключение:
+
+- Вот новое подтверждение правила ничего не говорить. Мне стыдно за свой длинный язык. Согласимся никогда более не возвращаться к этому предмету.
+
+- Согласен от всего сердца, - сказал адвокат, - вот вам моя рука, Ричард.
+  </script>
+
+  <script>
+  (() => {
+    'use strict';
+    const $ = (selector, root = document) => root.querySelector(selector);
+    const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+    const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
+    const icon = (name) => `<svg class="icon" aria-hidden="true"><use href="#i-${name}"/></svg>`;
+    const defaults = { theme: 'paper', size: 20, font: 'serif', line: 1.85, width: 720 };
+    const roman = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
+    const ordinals = ['первая', 'вторая', 'третья', 'четвёртая', 'пятая', 'шестая', 'седьмая', 'восьмая', 'девятая', 'десятая'];
+    const chapters = $$('#home-chapters .chapter-link').map((link, index) => ({
+      title: $('.chapter-title', link).textContent,
+      minutes: parseInt($('.chapter-time', link).textContent, 10),
+      file: `chapter-${String(index + 1).padStart(2, '0')}.html`
+    }));
+    const storage = {
+      get(key, fallback) { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch (_) { return fallback; } },
+      set(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); return true; } catch (_) { return false; } }
+    };
+    const rawSettings = storage.get('pereplet-settings', {});
+    let settings = {
+      theme: ['paper', 'light', 'night'].includes(rawSettings?.theme) ? rawSettings.theme : defaults.theme,
+      size: Number.isFinite(rawSettings?.size) ? clamp(rawSettings.size, 16, 28) : defaults.size,
+      font: rawSettings?.font === 'sans' ? 'sans' : 'serif',
+      line: Number.isFinite(rawSettings?.line) ? clamp(rawSettings.line, 1.5, 2.2) : defaults.line,
+      width: [600, 720, 860].includes(rawSettings?.width) ? rawSettings.width : defaults.width
+    };
+    const rawProgress = storage.get('pereplet-progress', {});
+    let progress = { last: Number.isInteger(rawProgress?.last) ? clamp(rawProgress.last, 0, 9) : null, positions: {} };
+    for (let i = 0; i < 10; i++) {
+      const position = rawProgress?.positions?.[i];
+      if (position && Number.isFinite(position.p) && Number.isFinite(position.fraction)) {
+        progress.positions[i] = { p: Math.max(0, Math.floor(position.p)), within: clamp(Number(position.within) || 0, 0, 1), fraction: clamp(position.fraction, 0, 1), max: clamp(Number(position.max) || 0, 0, 1) };
+      }
+    }
+    const savedBookmarks = storage.get('pereplet-bookmarks', []);
+    let bookmarks = Array.isArray(savedBookmarks) ? savedBookmarks.filter(b => b && Number.isInteger(b.chapter) && b.chapter >= 0 && b.chapter < 10 && Number.isInteger(b.p) && b.p >= 0 && typeof b.quote === 'string').slice(0, 200) : [];
+    const validBook = (value) => Array.isArray(value) && value.length === 10 && value.every(part => Array.isArray(part) && part.length > 0 && part.every(p => typeof p === 'string') && part.join(' ').length > 500);
+    const cachedBook = storage.get('pereplet-jekyll-text-v1', null);
+    let book = validBook(cachedBook) ? cachedBook : Array.from({ length: 10 }, (_, i) => i === 0 ? $('#opening-text').textContent.trim().split(/\n\s*\n/) : null);
+    let bookRequest = null;
+    let currentChapter = -1;
+    let readerParagraphs = [];
+    let routeVersion = 0;
+    let restoring = false;
+    let saveTimer;
+    let toastTimer;
+    let downloadBusy = false;
+
+    function updateDurations() {
+      if (!validBook(book)) return;
+      book.forEach((paragraphs, i) => { chapters[i].minutes = Math.max(2, Math.ceil(paragraphs.join(' ').split(/\s+/).length / 185)); });
+    }
+
+    function toast(message) {
+      clearTimeout(toastTimer);
+      $('#toast').textContent = message;
+      $('#toast').classList.add('visible');
+      toastTimer = setTimeout(() => $('#toast').classList.remove('visible'), 4200);
+    }
+
+    function openDialog(id) {
+      $$('dialog[open]').forEach(dialog => dialog.close());
+      const dialog = document.getElementById(id);
+      document.body.classList.add('modal-open');
+      dialog.showModal();
+    }
+
+    $$('dialog').forEach(dialog => {
+      dialog.addEventListener('close', () => {
+        if (!$('dialog[open]')) document.body.classList.remove('modal-open');
+      });
+      dialog.addEventListener('click', event => {
+        if (event.target !== dialog) return;
+        const bounds = dialog.getBoundingClientRect();
+        if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) dialog.close();
+      });
+    });
+
+    function capturePosition() {
+      if (currentChapter < 0 || !readerParagraphs.length) return null;
+      const readingTop = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--header-height')) + 78;
+      let p = 0;
+      for (let i = 0; i < readerParagraphs.length; i++) {
+        if (readerParagraphs[i].getBoundingClientRect().top <= readingTop) p = i;
+        else break;
+      }
+      const bounds = readerParagraphs[p].getBoundingClientRect();
+      const within = clamp((readingTop - bounds.top) / Math.max(1, bounds.height), 0, 1);
+      const articleBounds = $('#reader-body').getBoundingClientRect();
+      let fraction = clamp((readingTop - articleBounds.top) / Math.max(1, articleBounds.height), 0, 1);
+      if (articleBounds.bottom <= window.innerHeight - 58 && articleBounds.top < readingTop) fraction = 1;
+      return { p, within, fraction, max: Math.max(progress.positions[currentChapter]?.max || 0, fraction) };
+    }
+
+    function savePosition() {
+      if (restoring) return;
+      const position = capturePosition();
+      if (!position) return;
+      progress.positions[currentChapter] = position;
+      progress.last = currentChapter;
+      storage.set('pereplet-progress', progress);
+      updateProgress();
+      updateBookmarkButton();
+    }
+
+    function restorePosition(position, explicit = false) {
+      const version = routeVersion;
+      restoring = true;
+      requestAnimationFrame(() => {
+        if (version !== routeVersion) return;
+        if (position && readerParagraphs.length && (explicit || position.fraction > 0)) {
+          const paragraph = readerParagraphs[clamp(position.p, 0, readerParagraphs.length - 1)];
+          const top = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--header-height')) + 78;
+          const bounds = paragraph.getBoundingClientRect();
+          window.scrollTo({ top: window.scrollY + bounds.top - top + (position.within || 0) * bounds.height, behavior: 'instant' });
+          if (explicit) {
+            paragraph.classList.remove('bookmark-target');
+            void paragraph.offsetWidth;
+            paragraph.classList.add('bookmark-target');
+          }
+        } else window.scrollTo({ top: 0, behavior: 'instant' });
+        requestAnimationFrame(() => {
+          if (version !== routeVersion) return;
+          restoring = false;
+          updateBookmarkButton();
+        });
+      });
+    }
+
+    function updateProgress() {
+      const totalWeight = chapters.reduce((sum, chapter) => sum + chapter.minutes, 0);
+      const completed = chapters.reduce((sum, chapter, i) => sum + chapter.minutes * (progress.positions[i]?.max || 0), 0);
+      const percent = clamp(Math.round(completed / totalWeight * 100), 0, 100);
+      $('#reader-progress-fill').style.width = `${percent}%`;
+      $('#home-progress-fill').style.width = `${percent}%`;
+      $('#reading-status-percent').textContent = `${percent}% книги`;
+      $('#home-percent').textContent = `${percent}%`;
+      const started = progress.last !== null;
+      $('#home-progress').hidden = !started;
+      $('#book-duration').hidden = started;
+      $('#start-reading-label').textContent = started ? 'Продолжить чтение' : 'Начать чтение';
+      $('#start-reading').href = `#chapter-${(progress.last ?? 0) + 1}.html`;
+      $$('[data-chapter]').forEach(link => {
+        const i = Number(link.dataset.chapter);
+        const done = (progress.positions[i]?.max || 0) >= .99;
+        link.classList.toggle('is-read', done);
+        const time = $('.chapter-time', link);
+        if (time) time.textContent = done ? 'Прочитано' : `${chapters[i].minutes} мин`;
+      });
+    }
+
+    function applySettings(preserve = false) {
+      const position = preserve ? capturePosition() : null;
+      const root = document.documentElement;
+      root.dataset.theme = settings.theme;
+      root.style.setProperty('--reader-size', `${settings.size}px`);
+      root.style.setProperty('--reader-line', settings.line);
+      root.style.setProperty('--reading-width', `${settings.width}px`);
+      root.style.setProperty('--reading-font', settings.font === 'serif' ? "'Literata', Georgia, serif" : "'Golos Text', Arial, sans-serif");
+      $$('[data-theme-choice]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.themeChoice === settings.theme)));
+      $$('[data-font]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.font === settings.font)));
+      $$('[data-width]').forEach(button => button.setAttribute('aria-pressed', String(Number(button.dataset.width) === settings.width)));
+      $('#font-size-output').textContent = settings.size;
+      $('[data-action="font-smaller"]').disabled = settings.size <= 16;
+      $('[data-action="font-larger"]').disabled = settings.size >= 28;
+      $('#line-height').value = settings.line;
+      $('#line-height-output').textContent = settings.line.toFixed(2);
+      $('#theme-icon').setAttribute('href', settings.theme === 'night' ? '#i-sun' : '#i-moon');
+      $('[data-action="theme"]').setAttribute('aria-label', settings.theme === 'night' ? 'Включить бумажную тему' : 'Включить ночную тему');
+      $('meta[name="theme-color"]').content = settings.theme === 'night' ? '#202521' : settings.theme === 'light' ? '#fffefa' : '#f5f2e9';
+      storage.set('pereplet-settings', settings);
+      if (position) restorePosition(position, true);
+    }
+
+    // Only paragraph text enters the document; remote markup is never injected.
+    function parseBook(markup) {
+      const source = new DOMParser().parseFromString(markup, 'text/html');
+      const result = Array.from({ length: 10 }, () => []);
+      const notes = Array.from({ length: 10 }, () => new Set());
+      const cleanText = node => node.textContent.replace(/[\u00a0\u2000-\u200a\u202f]/g, ' ').replace(/\u2014/g, '-').replace(/\s+/g, ' ').trim();
+      let index = -1;
+      source.querySelectorAll('h2, h3, p').forEach(node => {
+        if (node.tagName !== 'P') {
+          const match = node.textContent.trim().match(/^Глава\s+([IVX]+)\./);
+          index = match ? roman.indexOf(match[1]) : -1;
+          return;
+        }
+        if (index < 0 || node.closest('table, figure, .thumb, .reflist, .licenseContainer, .mw-editsection, .printfooter, .catlinks, nav')) return;
+        const paragraph = node.cloneNode(true);
+        paragraph.querySelectorAll('sup.reference a[href^="#"]').forEach(reference => {
+          const note = source.getElementById(reference.getAttribute('href').slice(1));
+          if (!note) return;
+          const copy = note.cloneNode(true);
+          copy.querySelectorAll('.mw-cite-backlink').forEach(backlink => backlink.remove());
+          const text = cleanText(copy);
+          if (text) notes[index].add(text);
+        });
+        paragraph.querySelectorAll('sup.reference, .mw-editsection, style, script').forEach(item => item.remove());
+        const text = cleanText(paragraph);
+        if (text) result[index].push(text);
+      });
+      notes.forEach((items, i) => items.forEach(text => result[i].push(`Примечание к тексту: ${text}`)));
+      if (!validBook(result)) throw new Error('The source did not contain all ten chapters.');
+      return result;
+    }
+
+    async function loadFullBook() {
+      if (validBook(book)) return book;
+      if (bookRequest) return bookRequest;
+      bookRequest = (async () => {
+        const controller = new AbortController();
+        const timeout = setTimeout(() => controller.abort(), 22000);
+        try {
+          const params = new URLSearchParams({ action: 'parse', pageid: '1014815', prop: 'text', parser: 'legacy', format: 'json', formatversion: '2', origin: '*', disableeditsection: '1', disablelimitreport: '1' });
+          const response = await fetch(`https://ru.wikisource.org/w/api.php?${params}`, { signal: controller.signal, credentials: 'omit' });
+          if (!response.ok) throw new Error(`Source returned ${response.status}`);
+          const data = await response.json();
+          if (!data.parse?.text) throw new Error('Missing source text.');
+          book = parseBook(data.parse.text);
+          storage.set('pereplet-jekyll-text-v1', book);
+          updateDurations();
+          updateProgress();
+          return book;
+        } finally {
+          clearTimeout(timeout);
+          bookRequest = null;
+        }
+      })();
+      return bookRequest;
+    }
+
+    function paintParagraphs(index) {
+      const fragment = document.createDocumentFragment();
+      book[index].forEach((text, p) => {
+        const paragraph = document.createElement('p');
+        paragraph.textContent = text;
+        paragraph.id = `paragraph-${p}`;
+        paragraph.dataset.paragraph = p;
+        if (text.startsWith('Примечание к тексту:')) paragraph.classList.add('text-note');
+        if (bookmarks.some(bookmark => bookmark.chapter === index && bookmark.p === p)) paragraph.classList.add('is-bookmarked');
+        fragment.append(paragraph);
+      });
+      $('#reader-body').replaceChildren(fragment);
+      $('#reader-body').removeAttribute('aria-busy');
+      readerParagraphs = $$('#reader-body > p');
+      $('#save-bookmark').disabled = false;
+      $('#reader-navigation').hidden = false;
+      $('#chapter-info').textContent = `Роберт Льюис Стивенсон · ${chapters[index].minutes} мин чтения`;
+    }
+
+    async function showChapter(index, query, version) {
+      currentChapter = index;
+      readerParagraphs = [];
+      const chapter = chapters[index];
+      $('#reader-title').textContent = chapter.title;
+      $('#chapter-counter').textContent = `Глава ${index + 1} из 10`;
+      $('#chapter-eyebrow').textContent = `Глава ${ordinals[index]}`;
+      $('#chapter-info').textContent = `Роберт Льюис Стивенсон · ${chapter.minutes} мин чтения`;
+      $('#reading-status-title').textContent = chapter.title;
+      $('#previous-chapter').href = index > 0 ? `#chapter-${index}.html` : '#contents';
+      $('#previous-chapter span').textContent = index > 0 ? 'Предыдущая глава' : 'Оглавление';
+      $('#next-chapter').href = index < 9 ? `#chapter-${index + 2}.html` : '#contents';
+      $('#next-chapter span').textContent = index < 9 ? 'Следующая глава' : 'Завершить чтение';
+      document.title = `${chapter.title} | Джекил и Хайд | Переплёт`;
+      const savedPosition = progress.positions[index] ? { ...progress.positions[index] } : null;
+      const requestedP = query.has('p') && /^\d+$/.test(query.get('p')) ? Number(query.get('p')) : null;
+      window.scrollTo({ top: 0, behavior: 'instant' });
+      if (!book[index]) {
+        $('#save-bookmark').disabled = true;
+        $('#reader-navigation').hidden = true;
+        $('#reader-body').setAttribute('aria-busy', 'true');
+        $('#reader-body').innerHTML = '<div class="load-state" role="status"><div class="load-line"></div><p>Открываем следующую страницу...</p><span>Загружаем полный текст из Викитеки.</span></div>';
+        try { await loadFullBook(); }
+        catch (_) {
+          if (version !== routeVersion) return;
+          $('#reader-body').removeAttribute('aria-busy');
+          $('#reader-body').innerHTML = '<div class="load-state"><p>Не удалось загрузить текст.<br>Проверьте подключение и попробуйте ещё раз.</p><button class="primary-button" data-action="retry">Повторить загрузку</button><p style="margin-top:20px"><a class="source-link" href="https://ru.wikisource.org/?curid=1014815" target="_blank" rel="noopener noreferrer">Открыть текст в Викитеке</a></p></div>';
+          return;
+        }
+      }
+      if (version !== routeVersion) return;
+      paintParagraphs(index);
+      progress.last = index;
+      storage.set('pereplet-progress', progress);
+      updateProgress();
+      $('#reader-title').focus({ preventScroll: true });
+      restorePosition(requestedP !== null ? { p: requestedP, within: 0, fraction: 0 } : savedPosition, requestedP !== null);
+    }
+
+    function route() {
+      clearTimeout(saveTimer);
+      savePosition();
+      const version = ++routeVersion;
+      restoring = false;
+      const hash = location.hash.slice(1) || 'book.html';
+      const [path, search = ''] = hash.split('?');
+      const match = path.match(/^chapter-(\d+)\.html$/);
+      const index = match ? Number(match[1]) - 1 : -1;
+      const isChapter = index >= 0 && index < 10;
+      const views = { 'about.html': 'about', 'characters.html': 'characters', 'author.html': 'author' };
+      const view = isChapter ? 'reader' : (Object.hasOwn(views, path) ? views[path] : 'home');
+      currentChapter = -1;
+      readerParagraphs = [];
+      $$('[data-view]').forEach(element => {
+        element.hidden = element.dataset.view !== view;
+        element.classList.remove('view-enter');
+      });
+      const visible = $(`[data-view="${view}"]`);
+      if (view !== 'home') { void visible.offsetWidth; visible.classList.add('view-enter'); }
+      document.body.classList.toggle('is-reading', isChapter);
+      $('#reading-status').hidden = !isChapter;
+      $$('[data-nav]').forEach(link => {
+        if (link.dataset.nav === path || (isChapter && link.dataset.nav === 'contents')) link.setAttribute('aria-current', 'page');
+        else link.removeAttribute('aria-current');
+      });
+      $$('dialog[open]').forEach(dialog => dialog.close());
+      if (isChapter) showChapter(index, new URLSearchParams(search), version);
+      else {
+        document.title = view === 'home' ? 'Доктор Джекил и мистер Хайд | Переплёт' : `${{ about: 'О книге', characters: 'Герои и места', author: 'Роберт Льюис Стивенсон' }[view]} | Переплёт`;
+        requestAnimationFrame(() => {
+          if (version !== routeVersion) return;
+          if (path === 'contents') $('#contents').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start' });
+          else window.scrollTo({ top: 0, behavior: 'instant' });
+        });
+        updateProgress();
+      }
+    }
+
+    function navigate(hash) {
+      if (location.hash === hash) route();
+      else location.hash = hash;
+    }
+
+    function updateBookmarkButton() {
+      if (currentChapter < 0) return;
+      const position = capturePosition();
+      const marked = position && bookmarks.some(bookmark => bookmark.chapter === currentChapter && bookmark.p === position.p);
+      $('#save-bookmark').setAttribute('aria-pressed', String(Boolean(marked)));
+      $('#save-bookmark span').textContent = marked ? 'Закладка сохранена' : 'Поставить закладку';
+      $('#save-bookmark').setAttribute('aria-label', marked ? 'Удалить закладку с текущего места' : 'Добавить закладку на текущем месте');
+    }
+
+    function toggleBookmark() {
+      const position = capturePosition();
+      if (!position) return;
+      const existing = bookmarks.findIndex(bookmark => bookmark.chapter === currentChapter && bookmark.p === position.p);
+      if (existing >= 0) {
+        bookmarks.splice(existing, 1);
+        readerParagraphs[position.p].classList.remove('is-bookmarked');
+        toast('Закладка удалена');
+      } else {
+        if (bookmarks.length >= 200) { toast('Сохранено 200 закладок. Удалите ненужные, чтобы добавить новую.'); return; }
+        bookmarks.unshift({ id: `${Date.now()}-${currentChapter}-${position.p}`, chapter: currentChapter, p: position.p, quote: readerParagraphs[position.p].textContent.slice(0, 145) });
+        readerParagraphs[position.p].classList.add('is-bookmarked');
+        toast('Закладка сохранена. Вы сможете вернуться к этой строке.');
+      }
+      if (!storage.set('pereplet-bookmarks', bookmarks)) toast('Закладка добавлена на время сеанса. Браузер запретил сохранение.');
+      updateBookmarkButton();
+    }
+
+    function renderBookmarks() {
+      const container = $('#bookmarks-content');
+      container.replaceChildren();
+      if (!bookmarks.length) {
+        container.innerHTML = `<div class="empty-bookmarks">${icon('bookmark')}<h3>Здесь будет ваше место</h3><p>Во время чтения нажмите на значок закладки. Любимая строка останется под рукой.</p></div>`;
+        return;
+      }
+      const intro = document.createElement('p');
+      intro.className = 'dialog-intro';
+      intro.textContent = 'Сохранённые места в этой книге. Нажмите на запись, чтобы продолжить чтение.';
+      container.append(intro);
+      bookmarks.forEach(bookmark => {
+        const row = document.createElement('div');
+        row.className = 'bookmark-item';
+        const link = document.createElement('a');
+        link.href = `#chapter-${bookmark.chapter + 1}.html?p=${bookmark.p}`;
+        const label = document.createElement('small');
+        label.textContent = `ГЛАВА ${roman[bookmark.chapter]}`;
+        const heading = document.createElement('h3');
+        heading.textContent = chapters[bookmark.chapter].title;
+        const quote = document.createElement('p');
+        quote.textContent = bookmark.quote + (bookmark.quote.length >= 145 ? '...' : '');
+        link.append(label, heading, quote);
+        const remove = document.createElement('button');
+        remove.className = 'icon-button';
+        remove.dataset.deleteBookmark = String(bookmark.id);
+        remove.setAttribute('aria-label', `Удалить закладку: ${chapters[bookmark.chapter].title}`);
+        remove.innerHTML = icon('trash');
+        row.append(link, remove);
+        container.append(row);
+      });
+    }
+
+    function completeChapter() {
+      if (currentChapter < 0 || !readerParagraphs.length) return;
+      savePosition();
+      const position = progress.positions[currentChapter] || { p: 0, within: 0, fraction: 0 };
+      progress.positions[currentChapter] = { ...position, max: 1 };
+      storage.set('pereplet-progress', progress);
+      if (currentChapter === 9) toast('Последняя страница. Спасибо, что читаете с нами.');
+    }
+
+    const paragraphMarkup = paragraphs => paragraphs.map((text, i) => {
+      const p = document.createElement('p');
+      p.id = `p${i}`;
+      p.textContent = text;
+      return p.outerHTML;
+    }).join('\n');
+
+    function offlinePage(title, content, filename, navigation = '') {
+      const offlineScript = `
+        (() => {
+          const root = document.documentElement, key = 'pereplet-offline-settings';
+          let prefs = { theme: 'paper', size: 20 }, position = 0;
+          try { prefs = Object.assign(prefs, JSON.parse(localStorage.getItem(key) || '{}')); position = Number(localStorage.getItem('read-' + location.pathname)) || 0; } catch (_) {}
+          const apply = () => { root.dataset.theme = ['paper','light','night'].includes(prefs.theme) ? prefs.theme : 'paper'; root.style.setProperty('--size', Math.max(16, Math.min(28, Number(prefs.size) || 20)) + 'px'); document.querySelector('#theme').value = root.dataset.theme; try { localStorage.setItem(key, JSON.stringify(prefs)); } catch (_) {} };
+          apply();
+          document.querySelector('#theme').addEventListener('change', e => { prefs.theme = e.target.value; apply(); });
+          document.querySelectorAll('[data-size]').forEach(b => b.addEventListener('click', () => { prefs.size = Math.max(16, Math.min(28, prefs.size + Number(b.dataset.size))); apply(); }));
+          if (!location.hash) requestAnimationFrame(() => scrollTo(0, position));
+          let timer; addEventListener('scroll', () => { clearTimeout(timer); timer = setTimeout(() => { try { localStorage.setItem('read-' + location.pathname, scrollY); } catch (_) {} }, 200); }, { passive: true });
+          const mark = document.querySelector('#mark');
+          if (mark) mark.addEventListener('click', () => { const paragraphs = [...document.querySelectorAll('article > p')]; const p = paragraphs.find(p => p.getBoundingClientRect().bottom > 100); if (p) { history.replaceState(null, '', '#' + p.id); mark.textContent = 'Место отмечено'; } });
+        })();`;
+      return `<!DOCTYPE html><html lang="ru" data-theme="paper"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title} | Переплёт</title><style>
+        :root{--bg:#f5f2e9;--ink:#30352e;--muted:#797c72;--line:#dcdcd0;--accent:#944b37;--size:20px;color-scheme:light}*{box-sizing:border-box}html{scroll-padding-top:100px}html[data-theme=night]{--bg:#202521;--ink:#e4e2d5;--muted:#a4aa9e;--line:#3b433b;--accent:#d89a7d;color-scheme:dark}html[data-theme=light]{--bg:#fffefa}body{background:var(--bg);color:var(--ink);margin:0;font-family:Georgia,serif}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}header{padding:18px 24px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:16px;position:sticky;top:0;background:var(--bg);font:13px Arial,sans-serif}.brand{font:25px Georgia,serif}main{max-width:760px;margin:60px auto;padding:0 24px}h1{font-size:clamp(34px,6vw,52px);font-weight:400;line-height:1.15;margin:16px 0 40px}h2{font-size:29px;font-weight:400;margin-top:40px}.eyebrow{font:11px Arial,sans-serif;letter-spacing:2px;color:var(--accent)}article{font-size:var(--size);line-height:1.85;overflow-wrap:break-word}p{margin:0 0 1.1em}.tools{display:flex;gap:9px;align-items:center}button,select{color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:3px;padding:8px;font:12px Arial,sans-serif;cursor:pointer}nav{display:flex;justify-content:space-between;gap:20px;border-top:1px solid var(--line);margin-top:45px;padding-top:25px;font:14px Arial,sans-serif}.toc{list-style:none;padding:0}.toc a{display:block;border-bottom:1px solid var(--line);padding:18px 0;font-size:22px}.toc small{font:11px Arial,sans-serif;color:var(--muted);margin-right:15px}footer{border-top:1px solid var(--line);padding:25px 0;margin-top:50px;color:var(--muted);font:11px/1.8 Arial,sans-serif}.edition-details>div{display:grid;grid-template-columns:140px 1fr;gap:15px;border-top:1px solid var(--line);padding:15px 0;font:13px/1.7 Arial,sans-serif}dd{margin:0}.small-copy{font:13px/1.9 Arial,sans-serif;color:var(--muted)}.people-list{list-style:none;padding:0}.people-list li{border-top:1px solid var(--line);padding:18px 0}.person-number{font:11px Arial,sans-serif;color:var(--accent)}:focus-visible{outline:2px solid var(--accent);outline-offset:4px}:target{background:#c9976a20}@media(max-width:500px){header{padding:13px 16px}.tools{gap:5px}.brand{font-size:21px}main{margin-top:40px}.edition-details>div{grid-template-columns:100px 1fr}#mark{display:none}}@media print{header,.tools,nav{display:none}main{max-width:none;margin:0}article{font-size:12pt}}</style></head><body><header><a class="brand" href="index.html">Переплёт</a><div class="tools"><button data-size="-1" aria-label="Уменьшить текст">A-</button><button data-size="1" aria-label="Увеличить текст">A+</button><select id="theme" aria-label="Тема оформления"><option value="paper">Бумага</option><option value="light">Светлая</option><option value="night">Ночная</option></select>${filename.startsWith('chapter') ? '<button id="mark">Отметить место</button>' : ''}</div></header><main><p class="eyebrow">РОБЕРТ ЛЬЮИС СТИВЕНСОН</p><h1>${title}</h1><article>${content}</article>${navigation}<footer>Перевод Е. М. Чистяковой-Вэр, 1900. Текст из общественного достояния.<br>Источник: <a href="https://ru.wikisource.org/?curid=1014815">Викитека</a>. Издание «Переплёт».<br><a href="index.html">Оглавление</a> · <a href="about.html">О книге</a> · <a href="characters.html">Герои и места</a> · <a href="author.html">Об авторе</a></footer></main><script>${offlineScript}<\/script></body></html>`;
+    }
+
+    // A small, uncompressed ZIP writer keeps the multi-page export dependency-free.
+    function makeZip(files) {
+      const encoder = new TextEncoder();
+      const crcTable = Array.from({ length: 256 }, (_, n) => {
+        let value = n;
+        for (let k = 0; k < 8; k++) value = value & 1 ? 0xedb88320 ^ (value >>> 1) : value >>> 1;
+        return value >>> 0;
+      });
+      const crc32 = bytes => {
+        let crc = 0xffffffff;
+        for (const byte of bytes) crc = crcTable[(crc ^ byte) & 255] ^ (crc >>> 8);
+        return (crc ^ 0xffffffff) >>> 0;
+      };
+      const parts = [], directory = [];
+      let offset = 0, directorySize = 0;
+      const now = new Date();
+      const dosDate = ((Math.max(1980, now.getFullYear()) - 1980) << 9) | ((now.getMonth() + 1) << 5) | now.getDate();
+      const dosTime = (now.getHours() << 11) | (now.getMinutes() << 5) | (now.getSeconds() >> 1);
+      for (const file of files) {
+        const name = encoder.encode(file.name), data = encoder.encode(file.content), crc = crc32(data);
+        const local = new Uint8Array(30 + name.length);
+        const l = new DataView(local.buffer);
+        l.setUint32(0, 0x04034b50, true); l.setUint16(4, 20, true); l.setUint16(6, 0x0800, true);
+        l.setUint16(10, dosTime, true); l.setUint16(12, dosDate, true); l.setUint32(14, crc, true);
+        l.setUint32(18, data.length, true); l.setUint32(22, data.length, true); l.setUint16(26, name.length, true);
+        local.set(name, 30);
+        const central = new Uint8Array(46 + name.length), c = new DataView(central.buffer);
+        c.setUint32(0, 0x02014b50, true); c.setUint16(4, 20, true); c.setUint16(6, 20, true); c.setUint16(8, 0x0800, true);
+        c.setUint16(12, dosTime, true); c.setUint16(14, dosDate, true); c.setUint32(16, crc, true);
+        c.setUint32(20, data.length, true); c.setUint32(24, data.length, true); c.setUint16(28, name.length, true); c.setUint32(42, offset, true);
+        central.set(name, 46);
+        parts.push(local, data); directory.push(central);
+        offset += local.length + data.length; directorySize += central.length;
+      }
+      const end = new Uint8Array(22), e = new DataView(end.buffer);
+      e.setUint32(0, 0x06054b50, true); e.setUint16(8, files.length, true); e.setUint16(10, files.length, true);
+      e.setUint32(12, directorySize, true); e.setUint32(16, offset, true);
+      return new Blob([...parts, ...directory, end], { type: 'application/zip' });
+    }
+
+    async function downloadEdition() {
+      if (downloadBusy) return;
+      downloadBusy = true;
+      const buttons = $$('[data-action="download"]');
+      buttons.forEach(button => { button.disabled = true; button.setAttribute('aria-busy', 'true'); });
+      toast('Подготавливаем полное издание для чтения без интернета...');
+      try {
+        await loadFullBook();
+        const toc = `<p>Странная история доктора Джекила и мистера Хайда. Полный текст повести в десяти главах.</p><ol class="toc">${chapters.map((chapter, i) => `<li><a href="${chapter.file}"><small>${String(i + 1).padStart(2, '0')}</small>${chapter.title}</a></li>`).join('')}</ol>`;
+        const files = [{ name: 'index.html', content: offlinePage('Странная история доктора Джекила и мистера Хайда', toc, 'index.html') }];
+        chapters.forEach((chapter, index) => {
+          const prev = index > 0 ? chapters[index - 1].file : 'index.html';
+          const next = index < 9 ? chapters[index + 1].file : 'index.html';
+          const nav = `<nav><a href="${prev}">${index > 0 ? 'Предыдущая глава' : 'Оглавление'}</a><a href="${next}">${index < 9 ? 'Следующая глава' : 'Вернуться к оглавлению'}</a></nav>`;
+          files.push({ name: chapter.file, content: offlinePage(`Глава ${roman[index]}. ${chapter.title}`, paragraphMarkup(book[index]), chapter.file, nav) });
+        });
+        for (const [name, title] of [['about', 'О книге и издании'], ['characters', 'Герои и места'], ['author', 'Роберт Льюис Стивенсон']]) {
+          const copy = document.getElementById(`${name}-copy`).cloneNode(true);
+          if (name === 'about') {
+            const lastHeading = $$('h2', copy).at(-1);
+            if (lastHeading) { while (lastHeading.nextSibling) lastHeading.nextSibling.remove(); lastHeading.remove(); }
+          }
+          files.push({ name: `${name}.html`, content: offlinePage(title, copy.innerHTML, `${name}.html`) });
+        }
+        const url = URL.createObjectURL(makeZip(files));
+        const anchor = document.createElement('a');
+        anchor.href = url; anchor.download = 'jekyll-and-hyde-pereplet.zip';
+        document.body.append(anchor); anchor.click(); anchor.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 60000);
+        toast('Издание готово: 14 страниц. Распакуйте архив и откройте оглавление.');
+      } catch (_) {
+        toast('Не удалось получить полный текст. Проверьте интернет и повторите скачивание.');
+      } finally {
+        downloadBusy = false;
+        buttons.forEach(button => { button.disabled = false; button.removeAttribute('aria-busy'); });
+      }
+    }
+
+    document.addEventListener('click', event => {
+      const theme = event.target.closest('[data-theme-choice]');
+      if (theme) { settings.theme = theme.dataset.themeChoice; applySettings(); return; }
+      const font = event.target.closest('[data-font]');
+      if (font) { settings.font = font.dataset.font; applySettings(true); return; }
+      const width = event.target.closest('[data-width]');
+      if (width) { settings.width = Number(width.dataset.width); applySettings(true); return; }
+      const deletion = event.target.closest('[data-delete-bookmark]');
+      if (deletion) {
+        bookmarks = bookmarks.filter(bookmark => String(bookmark.id) !== deletion.dataset.deleteBookmark);
+        storage.set('pereplet-bookmarks', bookmarks);
+        readerParagraphs.forEach((paragraph, p) => paragraph.classList.toggle('is-bookmarked', bookmarks.some(b => b.chapter === currentChapter && b.p === p)));
+        renderBookmarks(); updateBookmarkButton(); toast('Закладка удалена'); return;
+      }
+      const control = event.target.closest('[data-action]');
+      if (control && !control.disabled) {
+        const action = control.dataset.action;
+        if (action !== 'complete-chapter') event.preventDefault();
+        switch (action) {
+          case 'settings': openDialog('settings-dialog'); break;
+          case 'bookmarks': renderBookmarks(); openDialog('bookmarks-dialog'); break;
+          case 'contents': openDialog('contents-dialog'); break;
+          case 'menu': openDialog('menu-dialog'); break;
+          case 'close-dialog': control.closest('dialog')?.close(); break;
+          case 'theme': settings.theme = settings.theme === 'night' ? 'paper' : 'night'; applySettings(); break;
+          case 'font-smaller': settings.size = clamp(settings.size - 1, 16, 28); applySettings(true); break;
+          case 'font-larger': settings.size = clamp(settings.size + 1, 16, 28); applySettings(true); break;
+          case 'reset-settings': settings = { ...defaults }; applySettings(true); break;
+          case 'save-bookmark': toggleBookmark(); break;
+          case 'complete-chapter': completeChapter(); break;
+          case 'retry': route(); break;
+          case 'download': downloadEdition(); break;
+        }
+      }
+      const link = event.target.closest('a[href^="#"]');
+      if (link && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
+        event.preventDefault();
+        if (link.getAttribute('href') === '#main-content') { $('#main-content').focus(); return; }
+        navigate(link.getAttribute('href'));
+      }
+    });
+
+    $('#line-height').addEventListener('input', event => { settings.line = Number(event.target.value); applySettings(true); });
+    window.addEventListener('hashchange', route);
+    window.addEventListener('scroll', () => { if (currentChapter >= 0 && !restoring) { clearTimeout(saveTimer); saveTimer = setTimeout(savePosition, 130); } }, { passive: true });
+    window.addEventListener('pagehide', savePosition);
+    document.addEventListener('visibilitychange', () => { if (document.hidden) savePosition(); });
+    document.addEventListener('keydown', event => {
+      if (currentChapter < 0 || $('dialog[open]') || event.target.closest('input, select, textarea, [contenteditable="true"]') || event.ctrlKey || event.metaKey || event.altKey) return;
+      if (event.key === 'ArrowRight' && currentChapter < 9) { event.preventDefault(); navigate(`#chapter-${currentChapter + 2}.html`); }
+      if (event.key === 'ArrowLeft' && currentChapter > 0) { event.preventDefault(); navigate(`#chapter-${currentChapter}.html`); }
+      if (event.key.toLowerCase() === 'b' || event.key.toLowerCase() === 'и') { event.preventDefault(); toggleBookmark(); }
+    });
+
+    $('#dialog-chapters').append($('#home-chapters').cloneNode(true));
+    $('#dialog-chapters > ol').removeAttribute('id');
+    applySettings();
+    updateDurations();
+    updateProgress();
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    route();
+    if ('IntersectionObserver' in window) {
+      document.documentElement.classList.add('motion-ready');
+      const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+        if (entry.isIntersecting) { entry.target.classList.add('is-visible'); observer.unobserve(entry.target); }
+      }), { threshold: .08 });
+      $$('.reveal').forEach(element => observer.observe(element));
+    }
+    if (document.fonts) document.fonts.load('20px Literata').catch(() => {});
+    setTimeout(() => loadFullBook().catch(() => {}), 1000);
+  })();
+  </script>
+</body>
+</html>
