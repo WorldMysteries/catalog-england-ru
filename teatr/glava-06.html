@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Глава 6. Лето в Тэплоу: усадьба и Роджер — Театр — Сомерсет Моэм</title>
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("theatre_reader_theme");
+          if (t === "paper" || t === "sepia" || t === "night") {
+            document.documentElement.setAttribute("data-theme", t);
+          }
+          var fs = parseInt(localStorage.getItem("theatre_reader_fontsize"), 10);
+          if (fs >= 15 && fs <= 24) {
+            document.documentElement.style.setProperty("--reader-font-size", fs + "px");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="reader.js" defer></script>
+  </head>
+  <body>
+    <div class="reading-progress" aria-hidden="true">
+      <div class="reading-progress__fill" id="reading-progress-fill"></div>
+    </div>
+
+    <header class="topbar">
+      <div class="topbar__inner">
+        <div class="topbar__brand">
+          <a class="topbar__home" href="index.html">Театр</a>
+          <nav class="topbar__nav" aria-label="Разделы издания">
+            <a class="topbar__link" href="index.html">Оглавление</a>
+            <a class="topbar__link" href="personazhi.html">Герои и места</a>
+            <a class="topbar__link" href="o-romane.html">О романе</a>
+          </nav>
+        </div>
+
+        <div class="topbar__controls" aria-label="Настройки чтения">
+          <div class="control-group" role="group" aria-label="Тема оформления">
+            <button type="button" class="ctrl-btn" data-theme-btn="paper" aria-pressed="true" title="Светлая бумага">
+              <span class="theme-dot theme-dot--paper" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Бумага</span>
+            </button>
+            <button type="button" class="ctrl-btn" data-theme-btn="sepia" aria-pressed="false" title="Тёплая сепия">
+              <span class="theme-dot theme-dot--sepia" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Сепия</span>
+            </button>
+            <button type="button" class="ctrl-btn" data-theme-btn="night" aria-pressed="false" title="Вечерний зал">
+              <span class="theme-dot theme-dot--night" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Вечер</span>
+            </button>
+          </div>
+
+          <div class="control-group" role="group" aria-label="Размер шрифта">
+            <button type="button" class="ctrl-btn" data-font-down aria-label="Уменьшить шрифт">A−</button>
+            <span class="ctrl-btn" data-font-label style="pointer-events:none;min-width:2.7rem;justify-content:center">19px</span>
+            <button type="button" class="ctrl-btn" data-font-up aria-label="Увеличить шрифт">A+</button>
+          </div>
+
+          <button type="button" class="bookmark-btn" data-bookmark-btn aria-pressed="false">
+            <span aria-hidden="true">🔖</span>
+            <span data-bookmark-text>Закладка</span>
+          </button>
+
+          <button type="button" class="bookmark-btn" data-drawer-open aria-label="Открыть быстрое оглавление">
+            <span aria-hidden="true">≡</span>
+            <span class="ctrl-label-hide-sm">Главы</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <article class="reading-column">
+        <header class="chapter-header">
+          <div class="chapter-meta">
+            <span data-chapter-label>Акт II · Глава 6 из 12</span>
+            <span class="chapter-meta__sep" aria-hidden="true">•</span>
+            <span class="chapter-meta__sub">Главы XVI–XVIII романа · ~5 мин чтения</span>
+          </div>
+          <h1 class="chapter-title" data-chapter-title>Лето в Тэплоу: усадьба и Роджер</h1>
+          <p class="chapter-subtitle">Загородный отпуск на берегах Темзы, юношеское братство и мучительные ночи унижения</p>
+          <blockquote class="chapter-epigraph">
+            «В городе она казалась ему богиней; здесь, среди зелёных лужаек и смеха ровесников, она внезапно стала всего лишь матерью Роджера».
+          </blockquote>
+        </header>
+
+        <div class="prose">
+          <p>
+            Когда театральный сезон закрывается на летние каникулы, семья Госселинов переезжает в загородную усадьбу в Тэплоу, неподалёку от Темзы. Для Джулии эта поездка — заветная мечта: ей удаётся убедить Майкла пригласить Тома провести с ними две недели отпуска. В мечтах она уже рисует тайные прогулки по тенистым тропинкам, горячие свидания и долгие ночные минуты, когда весь дом спит. Но загородная жизнь оказывается жестоким зеркалом, разрушающим лондонский мираж.
+          </p>
+          <p>
+            Почти ровесник Тома, восемнадцатилетний сын Джулии Роджер только что окончил Итон и готовится к переходу в Кембридж. Высокий, насмешливый, спортивный юноша сразу находит общий язык с молодым бухгалтером. С утра до вечера они пропадают вместе: играют в теннис, плавают в реке, спорят о боксе и автомобилях, гогочут над шутками, в которых сорокашестилетняя женщина остаётся посторонней. Том словно сбрасывает с себя светскую учтивость лондонских гостиных и превращается в простого, счастливого мальчишку, которому куда интереснее гонять мяч с Роджером, чем томно вздыхать в шезлонге рядом с хозяйкой дома.
+          </p>
+          <p>
+            Даже Майкл искренне доволен, видя, как славно поладили юноши, и берёт обоих на площадку для гольфа. А Джулия остаётся в кресле на веранде, сжигаемая бессильной ревностью — не столько к Роджеру, сколько к собственной беспощадной зрелости. Том при ней становится до тошноты благовоспитанным: подаёт подушку, приносит чай, говорит со спокойной сыновней почтительностью. В эти минуты в ней вскипает глухая ярость: ведь она по-прежнему готова на всё ради одного его взгляда!
+          </p>
+          <p>
+            Апогеем унижения становятся долгие летние ночи. Улучив минуту на лестнице, Джулия в отчаянии шепчет Тому, чтобы он пришёл к ней в спальню после полуночи, когда Майкл уснёт в своём крыле дома. Но Том уходит спать с таким лёгким и здоровым спокойствием, будто напрочь забыл о приглашении. Час за часом Джулия лежит с открытыми глазами, прислушиваясь к каждому скрипу половиц, затем сама в шёлковом халате крадётся по тёмному коридору — и слышит из-за его двери ровное безмятежное дыхание крепко спящего юноши. Никогда в жизни великая Джулия Лэмберт не чувствовала себя столь жалкой.
+          </p>
+        </div>
+
+        <section class="scene-box" aria-label="Ключевая сцена главы">
+          <p class="scene-box__label">Ключевая сцена</p>
+          <h2 class="scene-box__title">На краю теннисного корта</h2>
+          <p>
+            В яркий полдень Джулия сидит под полосатым тентом, делая вид, что читает пьесу. Перед ней на солнечной траве мелькают два загорелых тела — Роджер и Том. Они кричат друг другу очки, смеются, брызгаются водой из кувшина.
+          </p>
+          <p>
+            Ни тот ни другой даже не оборачиваются к террасе. Когда игра кончается, оба весело бросаются в душ и к ужину спускаются с волчьим аппетитом. Смотря на их крепкие плечи и лёгкую походку, Джулия впервые с леденящей ясностью понимает: молодость тянется к молодости по закону природы, против которого бессильны даже гений и королевская слава.
+          </p>
+        </section>
+
+        <div class="commentary-box">
+          <button
+            type="button"
+            class="commentary-box__toggle"
+            data-note-toggle
+            aria-expanded="false"
+            aria-controls="note-06"
+          >
+            <span>Комментарий к главе: смена декораций как проверка чувств</span>
+            <span data-note-icon>Показать</span>
+          </button>
+          <div class="commentary-box__body" id="note-06" hidden>
+            <p>
+              Лондонский полумрак гримёрной и светских гостиных защищал роман Джулии иллюзией театральности. На открытом дневном воздухе Тэплоу условности рампы перестают действовать: рядом с восемнадцатилетним сыном сразу виден истинный возраст Тома и естественное место Джулии в семейной иерархии. Для героини это первый серьёзный кризис самолюбия.
+            </p>
+          </div>
+        </div>
+
+        <section class="cast-section" aria-label="Лица и места этой главы">
+          <h2 class="cast-section__title">Лица и места этой главы</h2>
+          <div class="cast-chips">
+            <a class="cast-chip" href="personazhi.html#julia">Джулия Лэмберт</a>
+            <a class="cast-chip" href="personazhi.html#tom">Том Феннел</a>
+            <a class="cast-chip" href="personazhi.html#roger">Роджер Лэмберт</a>
+            <a class="cast-chip" href="personazhi.html#michael">Майкл Госселин</a>
+            <a class="cast-chip" href="personazhi.html#taplow">Усадьба в Тэплоу</a>
+          </div>
+        </section>
+
+        <nav class="chapter-pager" aria-label="Навигация по главам">
+          <a class="pager-card" href="glava-05.html" data-prev-chapter>
+            <span class="pager-card__dir">← Предыдущая</span>
+            <span class="pager-card__name">Глава 5. Молодость взаймы: подарки и свет</span>
+          </a>
+          <a class="pager-card pager-card--center" href="index.html">Оглавление</a>
+          <a class="pager-card pager-card--next" href="glava-07.html" data-next-chapter>
+            <span class="pager-card__dir">Далее →</span>
+            <span class="pager-card__name">Глава 7. Оскорбительное письмо и примирение</span>
+          </a>
+        </nav>
+
+        <p class="keyboard-hint">Для перелистывания можно использовать клавиши ← и →</p>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <p>«Театр» — Уильям Сомерсет Моэм (1937). Акт II, глава 6.</p>
+        <nav class="site-footer__nav" aria-label="Нижняя навигация">
+          <a href="index.html">Оглавление</a>
+          <a href="personazhi.html">Герои и места</a>
+          <a href="o-romane.html">О романе</a>
+          <a href="epilog.html">Послесловие</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

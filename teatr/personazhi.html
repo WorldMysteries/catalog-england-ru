@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Действующие лица и места — Театр — Сомерсет Моэм</title>
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("theatre_reader_theme");
+          if (t === "paper" || t === "sepia" || t === "night") {
+            document.documentElement.setAttribute("data-theme", t);
+          }
+          var fs = parseInt(localStorage.getItem("theatre_reader_fontsize"), 10);
+          if (fs >= 15 && fs <= 24) {
+            document.documentElement.style.setProperty("--reader-font-size", fs + "px");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="reader.js" defer></script>
+  </head>
+  <body>
+    <div class="reading-progress" aria-hidden="true">
+      <div class="reading-progress__fill" id="reading-progress-fill"></div>
+    </div>
+
+    <header class="topbar">
+      <div class="topbar__inner">
+        <div class="topbar__brand">
+          <a class="topbar__home" href="index.html">Театр</a>
+          <nav class="topbar__nav" aria-label="Разделы издания">
+            <a class="topbar__link" href="index.html">Оглавление</a>
+            <a class="topbar__link" href="personazhi.html" aria-current="page">Герои и места</a>
+            <a class="topbar__link" href="o-romane.html">О романе</a>
+          </nav>
+        </div>
+
+        <div class="topbar__controls" aria-label="Настройки чтения">
+          <div class="control-group" role="group" aria-label="Тема оформления">
+            <button type="button" class="ctrl-btn" data-theme-btn="paper" aria-pressed="true" title="Светлая бумага">
+              <span class="theme-dot theme-dot--paper" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Бумага</span>
+            </button>
+            <button type="button" class="ctrl-btn" data-theme-btn="sepia" aria-pressed="false" title="Тёплая сепия">
+              <span class="theme-dot theme-dot--sepia" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Сепия</span>
+            </button>
+            <button type="button" class="ctrl-btn" data-theme-btn="night" aria-pressed="false" title="Вечерний зал">
+              <span class="theme-dot theme-dot--night" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Вечер</span>
+            </button>
+          </div>
+
+          <div class="control-group" role="group" aria-label="Размер шрифта">
+            <button type="button" class="ctrl-btn" data-font-down aria-label="Уменьшить шрифт">A−</button>
+            <span class="ctrl-btn" data-font-label style="pointer-events:none;min-width:2.7rem;justify-content:center">19px</span>
+            <button type="button" class="ctrl-btn" data-font-up aria-label="Увеличить шрифт">A+</button>
+          </div>
+
+          <button type="button" class="bookmark-btn" data-drawer-open aria-label="Открыть быстрое оглавление">
+            <span aria-hidden="true">≡</span>
+            <span class="ctrl-label-hide-sm">Главы</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <div class="reading-column">
+        <header class="chapter-header">
+          <div class="chapter-meta">
+            <span>Справочник романа</span>
+          </div>
+          <h1 class="chapter-title">Действующие лица и места</h1>
+          <p class="chapter-subtitle">Актёры, меценаты, поклонники и география Вест-Энда и Франции</p>
+        </header>
+
+        <div class="glossary-controls">
+          <div class="glossary-filters" role="group" aria-label="Фильтр категорий">
+            <button type="button" class="filter-btn" data-glossary-filter="all" aria-pressed="true">Все</button>
+            <button type="button" class="filter-btn" data-glossary-filter="troupe" aria-pressed="false">Семья и театр</button>
+            <button type="button" class="filter-btn" data-glossary-filter="society" aria-pressed="false">Свет и страсть</button>
+            <button type="button" class="filter-btn" data-glossary-filter="places" aria-pressed="false">Места</button>
+          </div>
+
+          <input
+            type="search"
+            class="glossary-search"
+            data-glossary-search
+            placeholder="Поиск имени или места…"
+            aria-label="Поиск по героям и местам"
+          />
+        </div>
+
+        <section class="glossary-group" data-glossary-group="troupe">
+          <h2 class="glossary-group__title">Семья и труппа «Сиддонс-театра»</h2>
+          <div class="glossary-grid">
+            <article class="glossary-card" id="julia">
+              <div class="glossary-card__head">
+                <h3 class="glossary-card__name">Джулия Лэмберт</h3>
+                <span class="glossary-card__role">Примадонна, 46 лет</span>
+              </div>
+              <p class="glossary-card__desc">
+                Первая драматическая актриса Англии, родом с острова Джерси, дочь ветеринара. Прошла школу репертуарного театра в Мидлпуле. Сочетает в себе железный профессионализм, безошибочное сценическое чутьё, тщеславие, самоиронию и страстную жажду жизни, порой превращая даже повседневное общение в серию безупречно сыгранных ролей.
+              </p>
+            </article>
+
+            <article class="glossary-card" id="michael">
+              <div class="glossary-card__head">
+                <h3 class="glossary-card__name">Майкл Госселин</h3>
+                <span class="glossary-card__role">Муж Джулии, директор театра</span>
+              </div>
+              <p class="glossary-card__desc">
+                Сын отставного полковника из Челтенхема, выпускник Кембриджа и ветеран Первой мировой войны. Обладатель классической мужской красоты и безупречных манер, но посредственный актёр без подлинного огня. Зато в качестве антрепренёра и режиссёра «Сиддонс-театра» проявляет расчётливость, бережливость и преданность карьере жены.
+              </p>
+            </article>
+
+            <article class="glossary-card" id="roger">
+              <div class="glossary-card__head">
+                <h3 class="glossary-card__name">Роджер Лэмберт</h3>
+                <span class="glossary-card__role">Сын Джулии и Майкла, 18 лет</span>
+              </div>
+              <p class="glossary-card__desc">
+                Выпускник Итона, собирающийся поступать в Кембридж. В отличие от простодушного отца, обладает острым взглядом на мир и первым решается прямо сказать матери, что её жизнь состоит из бесконечных масок. Его присутствие в Тэплоу и откровенный разговор перед премьерой «В наше время» приводят Джулию к внутреннему перелому.
+              </p>
+            </article>
+
+            <article class="glossary-card" id="dolly">
+              <div class="glossary-card__head">
+                <h3 class="glossary-card__name">Долли де Фриз</h3>
+                <span class="glossary-card__role">Совладелица театра и меценат</span>
+              </div>
+              <p class="glossary-card__desc">
+                Богатая немолодая вдова с решительным нравом и безоглядной преданностью театру и лично Джулии. Именно её деньги помогли Госселинам открыть собственный театр в Лондоне. Проницательна в делах, не даёт Майклу выкупить свой пай и первой предупреждает Джулию о тщеславном бахвальстве Тома.
+              </p>
+            </article>
+
+            <article class="glossary-card" id="evie">
+              <div class="glossary-card__head">
+                <h3 class="glossary-card__name">Иви</h3>
+                <span class="glossary-card__role">Камеристка и костюмерша</span>
+              </div>
+              <p class="glossary-card__desc">
+                Худая, рыжеволосая кокни с резким языком и двумя выбитыми передними зубами, верная спутница Джулии ещё со времён Мидлпула. Единственный человек, который не поддаётся чарам актрисы и видит все её уловки насквозь, оставаясь при этом безгранично преданной хозяйке.
+              </p>
+            </article>
+
+            <article class="glossary-card" id="jimmie">
+              <div class="glossary-card__head">
+                <h3 class="glossary-card__name">Джимми Лэнгтон</h3>
+                <span class="glossary-card__role">Режиссёр в Мидлпуле</span>
+              </div>
+              <p class="glossary-card__desc">
+                Эксцентричный, тучный, краснощёкий человек сорока пяти лет, одержимый подлинным драматическим искусством. Именно он открыл талант молодой Джулии, вылепил из неё звезду на ролях Ибсена и Шоу и сразу разгадал актёрскую ограниченность красавца Майкла.
+              </p>
+            </article>
+
+            <article class="glossary-card" id="family">
+              <div class="glossary-card__head">
+                <h3 class="glossary-card__name">Мать Джулии и тётя Керри</h3>
+                <span class="glossary-card__role">Родня на Джерси и в Сен-Мало</span>
+              </div>
+              <p class="glossary-card__desc">
+                Проницательная нормандка-мать и её сестра тётушка Керри, в молодости бывшая провинциальной актрисой. Тётя дала Джулии первые уроки сценической речи, а в третьем акте спокойное равнодушие обеих старушек к лондонским лаврам исцеляет героиню от любовного угара.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="glossary-group" data-glossary-group="society">
+          <h2 class="glossary-group__title">Любовь, свет и соперничество</h2>
+          <div class="glossary-grid">
+            <article class="glossary-card" id="tom">
+              <div class="glossary-card__head">
+                <h3 class="glossary-card__name">Томас (Том) Феннел</h3>
+                <span class="glossary-card__role">Молодой бухгалтер, 23 года</span>
+              </div>
+              <p class="glossary-card__desc">
+                Ученик аудиторской конторы «Лоренс и Хэмфри», приведённый Майклом для проверки счетов. Восторженный поклонник, в порыве дерзости ставший тайным любовником Джулии. Тщеславен, охотно пользуется её связями и подарками, но быстро тяготится неравной разницей в возрасте и увлекается ровесницей Эвис Крайтон.
+              </p>
+            </article>
+
+            <article class="glossary-card" id="charles">
+              <div class="glossary-card__head">
+                <h3 class="glossary-card__name">Лорд Чарльз Тэммерли</h3>
+                <span class="glossary-card__role">Верный аристократический поклонник</span>
+              </div>
+              <p class="glossary-card__desc">
+                Утончённый светский джентльмен, более двадцати лет хранящий к Джулии возвышенную платоническую привязанность. Приносит ей розы, угадывает её настроения, но бережно уклоняется от близости, боясь разрушить безупречный образ богини, сохранённый в сердце.
+              </p>
+            </article>
+
+            <article class="glossary-card" id="avice">
+              <div class="glossary-card__head">
+                <h3 class="glossary-card__name">Эвис Крайтон</h3>
+                <span class="glossary-card__role">Начинающая актриса</span>
+              </div>
+              <p class="glossary-card__desc">
+                Миловидная, пустоватая и бездарная дебютантка, которой Том надеется пробить дорогу на большую сцену через связи с Джулией. Получив роль в пьесе «В наше время», оказывается совершенно беспомощной на премьере, когда Джулия в полную силу разворачивает свой гений.
+              </p>
+            </article>
+
+            <article class="glossary-card" id="joan">
+              <div class="glossary-card__head">
+                <h3 class="glossary-card__name">Джоан Денвер</h3>
+                <span class="glossary-card__role">Молодая актриса, подруга Роджера</span>
+              </div>
+              <p class="glossary-card__desc">
+                Бойкая старлетка, побывавшая на шумной вечеринке в квартире Тома вместе с Роджером и затем явившаяся к Джулии просить место дублёрши. Её визит открывает актрисе глаза на взросление сына и легкомысленный быт её молодого возлюбленного.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="glossary-group" data-glossary-group="places">
+          <h2 class="glossary-group__title">Театры, дома и города</h2>
+          <div class="glossary-grid">
+            <article class="glossary-card" id="siddons">
+              <div class="glossary-card__head">
+                <h3 class="glossary-card__name">«Сиддонс-театр»</h3>
+                <span class="glossary-card__role">Лондон, Вест-Энд</span>
+              </div>
+              <p class="glossary-card__desc">
+                Собственный театр Джулии и Майкла, названный в честь легендарной английской трагической актрисы Сары Сиддонс. Здесь в кабинете с портретами и гравюрами начинается действие романа и здесь же в финале гремит премьера «В наше время».
+              </p>
+            </article>
+
+            <article class="glossary-card" id="stanhope">
+              <div class="glossary-card__head">
+                <h3 class="glossary-card__name">Дом на Стэнхоуп-плейс</h3>
+                <span class="glossary-card__role">Лондонская резиденция</span>
+              </div>
+              <p class="glossary-card__desc">
+                Богатый, со вкусом обставленный особняк Госселинов в престижном районе у Гайд-парка: место блестящих воскресных приёмов, встреч с аристократией и тяжелого разговора Джулии с Роджером.
+              </p>
+            </article>
+
+            <article class="glossary-card" id="tavistock">
+              <div class="glossary-card__head">
+                <h3 class="glossary-card__name">Квартира на Тэвисток-сквер</h3>
+                <span class="glossary-card__role">Блумсбери, Лондон</span>
+              </div>
+              <p class="glossary-card__desc">
+                Скромные комнаты Тома Феннела, куда Джулия сперва заезжает ради любопытства, а позже — с отчаянной просьбой о примирении. Символ закрытого, недолговременного тайного романа.
+              </p>
+            </article>
+
+            <article class="glossary-card" id="middlepool">
+              <div class="glossary-card__head">
+                <h3 class="glossary-card__name">Мидлпул</h3>
+                <span class="glossary-card__role">Провинциальный репертуарный театр</span>
+              </div>
+              <p class="glossary-card__desc">
+                Вымышленный промышленный город на севере Англии, где под началом Джимми Лэнгтона сложилась актриса Джулия Лэмберт и где вспыхнула её первая страсть к Майклу.
+              </p>
+            </article>
+
+            <article class="glossary-card" id="taplow">
+              <div class="glossary-card__head">
+                <h3 class="glossary-card__name">Усадьба в Тэплоу</h3>
+                <span class="glossary-card__role">Летний дом на Темзе</span>
+              </div>
+              <p class="glossary-card__desc">
+                Зелёная загородная вилла семьи с теннисным кортом и выходом к реке — место, где летние каникулы превращаются для Джулии в мучительное испытание ревностью.
+              </p>
+            </article>
+
+            <article class="glossary-card" id="jersey">
+              <div class="glossary-card__head">
+                <h3 class="glossary-card__name">Джерси и Сен-Мало</h3>
+                <span class="glossary-card__role">Нормандский берег</span>
+              </div>
+              <p class="glossary-card__desc">
+                Остров детства Джулии и старинный французский портовый город, где доживают свой век её мать и тётя. Тихая пристань, возвращающая героине трезвый взгляд на суету столичной славы.
+              </p>
+            </article>
+
+            <article class="glossary-card" id="berkeley">
+              <div class="glossary-card__head">
+                <h3 class="glossary-card__name">Ресторан «Беркли»</h3>
+                <span class="glossary-card__role">Пикадилли, Лондон</span>
+              </div>
+              <p class="glossary-card__desc">
+                Аристократический лондонский ресторан, в малом зале которого Джулия в финале ужинает одна после триумфальной премьеры, празднуя возвращение к самой себе.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <nav class="chapter-pager" aria-label="Навигация">
+          <a class="pager-card" href="epilog.html" data-prev-chapter>
+            <span class="pager-card__dir">← Назад</span>
+            <span class="pager-card__name">Послесловие</span>
+          </a>
+          <a class="pager-card pager-card--center" href="index.html">Оглавление</a>
+          <a class="pager-card pager-card--next" href="o-romane.html" data-next-chapter>
+            <span class="pager-card__dir">Далее →</span>
+            <span class="pager-card__name">О романе: замысел и воплощения</span>
+          </a>
+        </nav>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <p>«Театр» — Уильям Сомерсет Моэм (1937). Действующие лица и места.</p>
+        <nav class="site-footer__nav" aria-label="Нижняя навигация">
+          <a href="index.html">Оглавление</a>
+          <a href="glava-01.html">Начать чтение</a>
+          <a href="epilog.html">Послесловие</a>
+          <a href="o-romane.html">О романе</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

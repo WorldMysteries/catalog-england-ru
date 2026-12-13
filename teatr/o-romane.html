@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>О романе — Театр — Сомерсет Моэм</title>
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("theatre_reader_theme");
+          if (t === "paper" || t === "sepia" || t === "night") {
+            document.documentElement.setAttribute("data-theme", t);
+          }
+          var fs = parseInt(localStorage.getItem("theatre_reader_fontsize"), 10);
+          if (fs >= 15 && fs <= 24) {
+            document.documentElement.style.setProperty("--reader-font-size", fs + "px");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="reader.js" defer></script>
+  </head>
+  <body>
+    <div class="reading-progress" aria-hidden="true">
+      <div class="reading-progress__fill" id="reading-progress-fill"></div>
+    </div>
+
+    <header class="topbar">
+      <div class="topbar__inner">
+        <div class="topbar__brand">
+          <a class="topbar__home" href="index.html">Театр</a>
+          <nav class="topbar__nav" aria-label="Разделы издания">
+            <a class="topbar__link" href="index.html">Оглавление</a>
+            <a class="topbar__link" href="personazhi.html">Герои и места</a>
+            <a class="topbar__link" href="o-romane.html" aria-current="page">О романе</a>
+          </nav>
+        </div>
+
+        <div class="topbar__controls" aria-label="Настройки чтения">
+          <div class="control-group" role="group" aria-label="Тема оформления">
+            <button type="button" class="ctrl-btn" data-theme-btn="paper" aria-pressed="true" title="Светлая бумага">
+              <span class="theme-dot theme-dot--paper" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Бумага</span>
+            </button>
+            <button type="button" class="ctrl-btn" data-theme-btn="sepia" aria-pressed="false" title="Тёплая сепия">
+              <span class="theme-dot theme-dot--sepia" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Сепия</span>
+            </button>
+            <button type="button" class="ctrl-btn" data-theme-btn="night" aria-pressed="false" title="Вечерний зал">
+              <span class="theme-dot theme-dot--night" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Вечер</span>
+            </button>
+          </div>
+
+          <div class="control-group" role="group" aria-label="Размер шрифта">
+            <button type="button" class="ctrl-btn" data-font-down aria-label="Уменьшить шрифт">A−</button>
+            <span class="ctrl-btn" data-font-label style="pointer-events:none;min-width:2.7rem;justify-content:center">19px</span>
+            <button type="button" class="ctrl-btn" data-font-up aria-label="Увеличить шрифт">A+</button>
+          </div>
+
+          <button type="button" class="bookmark-btn" data-drawer-open aria-label="Открыть быстрое оглавление">
+            <span aria-hidden="true">≡</span>
+            <span class="ctrl-label-hide-sm">Главы</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <article class="reading-column">
+        <header class="chapter-header">
+          <div class="chapter-meta">
+            <span>Литературный очерк</span>
+          </div>
+          <h1 class="chapter-title">О романе «Театр»</h1>
+          <p class="chapter-subtitle">Уильям Сомерсет Моэм, мир лондонского Вест-Энда 1930-х годов и сценическая судьба книги</p>
+        </header>
+
+        <section class="essay-section">
+          <h2>Автор и время создания</h2>
+          <p>
+            Уильям Сомерсет Моэм (1874–1965) написал «Театр» в зрелую пору своего мастерства, когда за его плечами уже были «Бремя страстей человеческих», «Луна и грош», «Разрисованная вуаль», «Пироги и пиво», а главное — почти тридцать лет триумфальной работы драматурга. В 1933 году, после премьеры пьесы «Шеппи», Моэм официально простился со сценой. Выйдя из-за кулис, он обратил накопленный за десятилетия опыт постановщика, репетиций, премьерных волнений и закулисных нравов в изящную прозу. Роман увидел свет в 1937 году одновременно в лондонском издательстве William Heinemann и в нью-йоркском Doubleday, Doran.
+          </p>
+        </section>
+
+        <section class="essay-section">
+          <h2>Вопрос о прототипах</h2>
+          <p>
+            Едва книга появилась на прилавках Лондона, в светских и театральных кругах зашептались о прототипах Джулии Лэмберт и Майкла Госселина. Одни узнавали в примадонне черты знаменитой Глэдис Купер, другие называли Грейс Джордж или великую Сибил Торндайк, чей муж Льюис Кассон руководил постановками. Однако в предисловии к последующему изданию 1939 года Моэм категорически отверг домыслы, подчеркнув, что Джулия — образ совершенно вымышленный, а не портрет какой-либо реальной звезды. При этом житейская и профессиональная атмосфера Вест-Энда — контракты, гастроли, репетиционная кухня, меценатство — выписана с документальной зоркостью очевидца.
+          </p>
+        </section>
+
+        <section class="essay-section">
+          <h2>Поэтика и ирония</h2>
+          <p>
+            Как в классической трёхактной пьесе, сюжет романа движется от завязки благополучной видимости через испытание страстью к очищающей развязке на подмостках. Моэм выдерживает безупречный баланс между язвительной иронией и искренним сочувствием к героине: автор видит каждую уловку Джулии, каждую фальшивую слезу и мелочный расчёт, но в решающую минуту всегда становится на сторону таланта, труда и жизненной силы. Недаром в русском переводе Галины Островской книга прочно вошла в круг самой читаемой зарубежной прозы XX века.
+          </p>
+        </section>
+
+        <section class="essay-section">
+          <h2>Сценические и экранные воплощения</h2>
+          <p>
+            Роман о театре сам оказался удивительно сценичным. Уже в 1941 году Гай Болтон в соавторстве с самим Моэмом превратил его в бродвейскую пьесу с Корнелией Отис Скиннер в заглавной роли. Особую славу произведение снискало в 1978 году благодаря двухсерийному фильму Яниса Стрейча (Рижская киностудия), где Вия Артмане создала незабываемый, искрящийся образ Джулии, а сам фильм по праву стал классикой кинематографа. В 2004 году венгерский режиссёр Иштван Сабо снял картину «Быть Джулией» (Being Julia), принёсшую Аннетт Бенинг номинацию на «Оскар» и премию «Золотой глобус».
+          </p>
+        </section>
+
+        <section class="essay-section">
+          <h2>Об этом издании</h2>
+          <p>
+            Перед вами многостраничное издание-путеводитель по роману «Театр»: двадцать девять глав оригинала сгруппированы в три акта и двенадцать связных эпизодов, дополненных послесловием, словарём действующих лиц и мест. Каждая глава снабжена ключевой сценой, комментарием и прямыми отсылками к героям. Выбранное оформление, размер шрифта, прочитанные главы и закладка сохраняются локально и работают автономно.
+          </p>
+        </section>
+
+        <nav class="chapter-pager" aria-label="Навигация">
+          <a class="pager-card" href="personazhi.html" data-prev-chapter>
+            <span class="pager-card__dir">← Назад</span>
+            <span class="pager-card__name">Действующие лица и места</span>
+          </a>
+          <a class="pager-card pager-card--center" href="index.html">Оглавление</a>
+          <a class="pager-card pager-card--next" href="glava-01.html" data-next-chapter>
+            <span class="pager-card__dir">К чтению →</span>
+            <span class="pager-card__name">Глава 1. Кабинет в «Сиддонс-театре»</span>
+          </a>
+        </nav>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <p>«Театр» — Уильям Сомерсет Моэм (1937). О романе.</p>
+        <nav class="site-footer__nav" aria-label="Нижняя навигация">
+          <a href="index.html">Оглавление</a>
+          <a href="glava-01.html">Глава 1</a>
+          <a href="epilog.html">Послесловие</a>
+          <a href="personazhi.html">Герои и места</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

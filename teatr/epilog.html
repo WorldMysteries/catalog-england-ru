@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Послесловие. Маска, реальность и судьба романа — Театр — Сомерсет Моэм</title>
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("theatre_reader_theme");
+          if (t === "paper" || t === "sepia" || t === "night") {
+            document.documentElement.setAttribute("data-theme", t);
+          }
+          var fs = parseInt(localStorage.getItem("theatre_reader_fontsize"), 10);
+          if (fs >= 15 && fs <= 24) {
+            document.documentElement.style.setProperty("--reader-font-size", fs + "px");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="reader.js" defer></script>
+  </head>
+  <body>
+    <div class="reading-progress" aria-hidden="true">
+      <div class="reading-progress__fill" id="reading-progress-fill"></div>
+    </div>
+
+    <header class="topbar">
+      <div class="topbar__inner">
+        <div class="topbar__brand">
+          <a class="topbar__home" href="index.html">Театр</a>
+          <nav class="topbar__nav" aria-label="Разделы издания">
+            <a class="topbar__link" href="index.html">Оглавление</a>
+            <a class="topbar__link" href="personazhi.html">Герои и места</a>
+            <a class="topbar__link" href="o-romane.html">О романе</a>
+          </nav>
+        </div>
+
+        <div class="topbar__controls" aria-label="Настройки чтения">
+          <div class="control-group" role="group" aria-label="Тема оформления">
+            <button type="button" class="ctrl-btn" data-theme-btn="paper" aria-pressed="true" title="Светлая бумага">
+              <span class="theme-dot theme-dot--paper" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Бумага</span>
+            </button>
+            <button type="button" class="ctrl-btn" data-theme-btn="sepia" aria-pressed="false" title="Тёплая сепия">
+              <span class="theme-dot theme-dot--sepia" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Сепия</span>
+            </button>
+            <button type="button" class="ctrl-btn" data-theme-btn="night" aria-pressed="false" title="Вечерний зал">
+              <span class="theme-dot theme-dot--night" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Вечер</span>
+            </button>
+          </div>
+
+          <div class="control-group" role="group" aria-label="Размер шрифта">
+            <button type="button" class="ctrl-btn" data-font-down aria-label="Уменьшить шрифт">A−</button>
+            <span class="ctrl-btn" data-font-label style="pointer-events:none;min-width:2.7rem;justify-content:center">19px</span>
+            <button type="button" class="ctrl-btn" data-font-up aria-label="Увеличить шрифт">A+</button>
+          </div>
+
+          <button type="button" class="bookmark-btn" data-bookmark-btn aria-pressed="false">
+            <span aria-hidden="true">🔖</span>
+            <span data-bookmark-text>Закладка</span>
+          </button>
+
+          <button type="button" class="bookmark-btn" data-drawer-open aria-label="Открыть быстрое оглавление">
+            <span aria-hidden="true">≡</span>
+            <span class="ctrl-label-hide-sm">Главы</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <article class="reading-column">
+        <header class="chapter-header">
+          <div class="chapter-meta">
+            <span data-chapter-label>Послесловие издания</span>
+            <span class="chapter-meta__sep" aria-hidden="true">•</span>
+            <span class="chapter-meta__sub">Смысл и наследие · ~4 мин чтения</span>
+          </div>
+          <h1 class="chapter-title" data-chapter-title>Послесловие. Маска, реальность и судьба романа</h1>
+          <p class="chapter-subtitle">Как перевёрнутая формула Шекспира стала ключом к самой очаровательной героине Моэма</p>
+        </header>
+
+        <div class="prose">
+          <p>
+            Когда затихают аплодисменты в «Сиддонс-театре» и Джулия Лэмберт остаётся в одиночестве перед тарелкой бифштекса в ресторане «Беркли», перед читателем открывается главный парадокс романа. Внешне финал звучит как безусловная победа искусства над прозой быта: Джулия отстояла свою сцену, раздавила соперницу, избавилась от унизительной страсти и вернула себе свободу. Но Моэм слишком тонкий наблюдатель, чтобы поставить однозначный восклицательный знак.
+          </p>
+          <p>
+            Вся интрига строится на споре двух правд — правды Роджера и правды Джулии. Сын обвиняет мать в пустоте: для него человек, всю жизнь играющий чужие страсти, теряет собственное «я» и превращается в зеркало, отражающее лишь ожидания зрителей. В этом упрёке звучит горькая правота: ведь и свою юношескую любовь к Майклу, и материнскую заботу, и даже позднюю попытку авантюры на Эджвер-роуд Джулия неизменно сверяла с театральным эффектом. Ей трудно переживать обыденное чувство без воображаемого партера перед глазами.
+          </p>
+          <p>
+            И всё же в финале Джулия переворачивает старинную шекспировскую сентенцию «Весь мир — театр». Если обычные люди, рассуждает она, точно так же разыгрывают перед собой и близкими заученные роли — верности, власти, приличий, романтической влюблённости, — но делают это неуклюже и слепо, то великий артист сознательно собирает хаос человеческих страстей в совершенную форму. Его притворство честнее бытовой фальши именно потому, что оно преображает сырой материал жизни в красоту.
+          </p>
+          <p>
+            Именно эта двойственность и сделала «Театр» одной из самых любимых книг Сомерсета Моэма. Джулия Лэмберт в равной мере тщеславна, расчётлива, беззащитна в своей страсти, беспощадна к слабым и невероятно обаятельна в своей искренней любви к ремеслу. Она не святая и не злодейка — она настоящая хозяйка своей сцены, умеющая в конце концов посмеяться и над собственным величием, и над всем миром за кружкой пива в «Беркли».
+          </p>
+        </div>
+
+        <section class="scene-box" aria-label="Ключевой тезис финала">
+          <p class="scene-box__label">Итог книги</p>
+          <h2 class="scene-box__title">Комедия или драма?</h2>
+          <p>
+            Критики не раз отмечали удивительное свойство «Театра»: в зависимости от угла зрения этот роман читается либо как светлая комедия освобождения, где талант одерживает блестящий верх над возрастной тревогой, либо как грустная притча о цене артистического бессмертия, обрекающего человека на вечное одиночество за собственным столиком.
+          </p>
+        </section>
+
+        <nav class="chapter-pager" aria-label="Навигация по разделам">
+          <a class="pager-card" href="glava-12.html" data-prev-chapter>
+            <span class="pager-card__dir">← Предыдущая</span>
+            <span class="pager-card__name">Глава 12. Премьера, разгром соперницы и ужин в «Беркли»</span>
+          </a>
+          <a class="pager-card pager-card--center" href="index.html">Оглавление</a>
+          <a class="pager-card pager-card--next" href="personazhi.html" data-next-chapter>
+            <span class="pager-card__dir">Справочник →</span>
+            <span class="pager-card__name">Действующие лица и места</span>
+          </a>
+        </nav>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <p>«Театр» — Уильям Сомерсет Моэм (1937). Послесловие.</p>
+        <nav class="site-footer__nav" aria-label="Нижняя навигация">
+          <a href="index.html">Оглавление</a>
+          <a href="glava-01.html">К началу книги</a>
+          <a href="personazhi.html">Герои и места</a>
+          <a href="o-romane.html">О романе</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

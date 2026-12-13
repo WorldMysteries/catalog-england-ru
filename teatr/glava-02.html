@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Глава 2. Мидлпул и Джимми Лэнгтон — Театр — Сомерсет Моэм</title>
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("theatre_reader_theme");
+          if (t === "paper" || t === "sepia" || t === "night") {
+            document.documentElement.setAttribute("data-theme", t);
+          }
+          var fs = parseInt(localStorage.getItem("theatre_reader_fontsize"), 10);
+          if (fs >= 15 && fs <= 24) {
+            document.documentElement.style.setProperty("--reader-font-size", fs + "px");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="reader.js" defer></script>
+  </head>
+  <body>
+    <div class="reading-progress" aria-hidden="true">
+      <div class="reading-progress__fill" id="reading-progress-fill"></div>
+    </div>
+
+    <header class="topbar">
+      <div class="topbar__inner">
+        <div class="topbar__brand">
+          <a class="topbar__home" href="index.html">Театр</a>
+          <nav class="topbar__nav" aria-label="Разделы издания">
+            <a class="topbar__link" href="index.html">Оглавление</a>
+            <a class="topbar__link" href="personazhi.html">Герои и места</a>
+            <a class="topbar__link" href="o-romane.html">О романе</a>
+          </nav>
+        </div>
+
+        <div class="topbar__controls" aria-label="Настройки чтения">
+          <div class="control-group" role="group" aria-label="Тема оформления">
+            <button type="button" class="ctrl-btn" data-theme-btn="paper" aria-pressed="true" title="Светлая бумага">
+              <span class="theme-dot theme-dot--paper" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Бумага</span>
+            </button>
+            <button type="button" class="ctrl-btn" data-theme-btn="sepia" aria-pressed="false" title="Тёплая сепия">
+              <span class="theme-dot theme-dot--sepia" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Сепия</span>
+            </button>
+            <button type="button" class="ctrl-btn" data-theme-btn="night" aria-pressed="false" title="Вечерний зал">
+              <span class="theme-dot theme-dot--night" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Вечер</span>
+            </button>
+          </div>
+
+          <div class="control-group" role="group" aria-label="Размер шрифта">
+            <button type="button" class="ctrl-btn" data-font-down aria-label="Уменьшить шрифт">A−</button>
+            <span class="ctrl-btn" data-font-label style="pointer-events:none;min-width:2.7rem;justify-content:center">19px</span>
+            <button type="button" class="ctrl-btn" data-font-up aria-label="Увеличить шрифт">A+</button>
+          </div>
+
+          <button type="button" class="bookmark-btn" data-bookmark-btn aria-pressed="false">
+            <span aria-hidden="true">🔖</span>
+            <span data-bookmark-text>Закладка</span>
+          </button>
+
+          <button type="button" class="bookmark-btn" data-drawer-open aria-label="Открыть быстрое оглавление">
+            <span aria-hidden="true">≡</span>
+            <span class="ctrl-label-hide-sm">Главы</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <article class="reading-column">
+        <header class="chapter-header">
+          <div class="chapter-meta">
+            <span data-chapter-label>Акт I · Глава 2 из 12</span>
+            <span class="chapter-meta__sep" aria-hidden="true">•</span>
+            <span class="chapter-meta__sub">Главы II–V романа · ~5 мин чтения</span>
+          </div>
+          <h1 class="chapter-title" data-chapter-title>Мидлпул и Джимми Лэнгтон</h1>
+          <p class="chapter-subtitle">Остров Джерси, первые уроки ремесла, бурная провинциальная слава и юношеская любовь к Майклу</p>
+          <blockquote class="chapter-epigraph">
+            «У неё была внешность, которой легко пренебречь на улице, — пока огонь рампы не превращал её лицо в волшебство».
+          </blockquote>
+        </header>
+
+        <div class="prose">
+          <p>
+            Оставив скромного бухгалтера у порога, повествование переносится на четверть века назад — к истокам карьеры и брака героев. Джулия Лэмберт выросла на острове Джерси, в семье ветеринара. От природы она была худенькой, с длинными ногами и чуть широким ртом, но обладала поразительной пластичностью лица и голоса. Первой её учительницей стала сестра матери, тётя Керри, когда-то подвизавшаяся на провинциальных подмостках во Франции и в Англии: она ставила племяннице дыхание, учила французской декламации и вкладывала в голову девочки веру в сцену как в единственное достойное призвание.
+          </p>
+          <p>
+            В шестнадцать лет Джулия поступила в Королевскую академию драматического искусства в Лондоне, затем прозябала на гастролях в третьесортных мелодрамах, пока судьба не свела её с Джимми Лэнгтоном. Толстый, лысый, краснощёкий, похожий на рубенсовского бюргера, Джимми держал репертуарный театр в Мидлпуле и был одержим искусством до самозабвения. Именно он разглядел в двадцатитрёхлетней актрисе редчайший инстинкт перевоплощения. Под его беспощадным, крикливым, но вдохновенным руководством Джулия за год выросла из статистки в сенсацию города: она с триумфом сыграла Магду, Нору в «Кукольном доме», Энн в «Человеке и сверхчеловеке» и Гедду Габлер.
+          </p>
+          <p>
+            Тем временем в труппе появляется новый актёр — Майкл Госселин. Сын отставного полковника из Челтенхема, выпускник Кембриджа, три года отслуживший в шекспировской труппе Бенсона, он поражал всех античной красотой, высоким ростом и мягким благородным баритоном. Женщины дежурили у служебного входа в Мидлпуле, чтобы только увидеть, как он уходит домой. Вспыльчивый Джимми скоро понял, что у красавца нет настоящего актёрского темперамента — он не умел ни страдать на сцене, ни терять голову, — зато в жизни Майкл держался с безукоризненным джентльменским достоинством.
+          </p>
+          <p>
+            Джулия влюбилась в него мгновенно, жарко, всем существом. На пасхальных каникулах Майкл привёз её в Челтенхем к родителям, заранее попросив говорить, будто её отец «врач», не упоминая про лошадей и коров. Поняв, какой невесты ждут старый полковник и его робкая супруга, Джулия в ту же секунду блестяще сыграла перед ними чистую, скромную провинциальную барышню. Майкл сделал ей предложение, но вскоре получил заманчивый контракт в Америку на целый год. Боясь потерять любимого, Джулия в отчаянии бросилась к Джимми Лэнгтону, требуя отговорить Майкла, — и их разговор завершился бурной потасовкой, в которой старый режиссёр отвесил ей пощёчину и в сердцах назвал Майкла «сладким болваном». Когда же спустя год Майкл вернулся из Нью-Йорка, не снискав там большого успеха, Джулия встретила его на причале в Ливерпуле, и они обвенчались.
+          </p>
+        </div>
+
+        <section class="scene-box" aria-label="Ключевая сцена главы">
+          <p class="scene-box__label">Ключевая сцена</p>
+          <h2 class="scene-box__title">Экзамен в гостиной полковника Госселина</h2>
+          <p>
+            В тихом челтенхемском доме, среди выцветшего фарфора и разговоров о полковых традициях, Джулия без единой репетиции преображается. Ни резкого жеста, ни театрального смешка — только скромный взгляд, ровный тихий голос и очаровательная застенчивость девушки из хорошей семьи.
+          </p>
+          <p>
+            Старый полковник растроганно жмёт ей руку, миссис Госселин украдкой вытирает слёзы, а сама Джулия, уже предчувствуя победу, с тайным восторгом актрисы отмечает про себя, насколько точно выбрана интонация. Именно в Челтенхеме впервые проступает её главный дар: она покоряет людей, угадывая, какой именно они хотят её видеть.
+          </p>
+        </section>
+
+        <div class="commentary-box">
+          <button
+            type="button"
+            class="commentary-box__toggle"
+            data-note-toggle
+            aria-expanded="false"
+            aria-controls="note-02"
+          >
+            <span>Комментарий к главе: школа репертуарного театра</span>
+            <span data-note-icon>Показать</span>
+          </button>
+          <div class="commentary-box__body" id="note-02" hidden>
+            <p>
+              Джимми Лэнгтон — один из самых тёплых и правдивых портретов во всём романе. Моэм, сам отдавший английской сцене почти три десятилетия, высоко ценил провинциальные репертуарные труппы начала XX века (вроде знаменитой школы мисс Хорниман в Манчестере), где актёры каждую неделю учили новую пьесу Ибсена или Шоу, не рассчитывая на дешёвый лондонский лоск. Всё подлинное мастерство Джулии — оттуда, из мидлпулской черновой работы.
+            </p>
+          </div>
+        </div>
+
+        <section class="cast-section" aria-label="Лица и места этой главы">
+          <h2 class="cast-section__title">Лица и места этой главы</h2>
+          <div class="cast-chips">
+            <a class="cast-chip" href="personazhi.html#julia">Джулия Лэмберт</a>
+            <a class="cast-chip" href="personazhi.html#michael">Майкл Госселин</a>
+            <a class="cast-chip" href="personazhi.html#jimmie">Джимми Лэнгтон</a>
+            <a class="cast-chip" href="personazhi.html#family">Тётя Керри</a>
+            <a class="cast-chip" href="personazhi.html#middlepool">Мидлпул</a>
+            <a class="cast-chip" href="personazhi.html#jersey">Остров Джерси</a>
+          </div>
+        </section>
+
+        <nav class="chapter-pager" aria-label="Навигация по главам">
+          <a class="pager-card" href="glava-01.html" data-prev-chapter>
+            <span class="pager-card__dir">← Предыдущая</span>
+            <span class="pager-card__name">Глава 1. Кабинет в «Сиддонс-театре»</span>
+          </a>
+          <a class="pager-card pager-card--center" href="index.html">Оглавление</a>
+          <a class="pager-card pager-card--next" href="glava-03.html" data-next-chapter>
+            <span class="pager-card__dir">Далее →</span>
+            <span class="pager-card__name">Глава 3. Долли де Фриз и рождение «Сиддонса»</span>
+          </a>
+        </nav>
+
+        <p class="keyboard-hint">Для перелистывания можно использовать клавиши ← и →</p>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <p>«Театр» — Уильям Сомерсет Моэм (1937). Акт I, глава 2.</p>
+        <nav class="site-footer__nav" aria-label="Нижняя навигация">
+          <a href="index.html">Оглавление</a>
+          <a href="personazhi.html">Герои и места</a>
+          <a href="o-romane.html">О романе</a>
+          <a href="epilog.html">Послесловие</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

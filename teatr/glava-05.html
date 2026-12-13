@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Глава 5. Молодость взаймы: подарки и свет — Театр — Сомерсет Моэм</title>
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("theatre_reader_theme");
+          if (t === "paper" || t === "sepia" || t === "night") {
+            document.documentElement.setAttribute("data-theme", t);
+          }
+          var fs = parseInt(localStorage.getItem("theatre_reader_fontsize"), 10);
+          if (fs >= 15 && fs <= 24) {
+            document.documentElement.style.setProperty("--reader-font-size", fs + "px");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="reader.js" defer></script>
+  </head>
+  <body>
+    <div class="reading-progress" aria-hidden="true">
+      <div class="reading-progress__fill" id="reading-progress-fill"></div>
+    </div>
+
+    <header class="topbar">
+      <div class="topbar__inner">
+        <div class="topbar__brand">
+          <a class="topbar__home" href="index.html">Театр</a>
+          <nav class="topbar__nav" aria-label="Разделы издания">
+            <a class="topbar__link" href="index.html">Оглавление</a>
+            <a class="topbar__link" href="personazhi.html">Герои и места</a>
+            <a class="topbar__link" href="o-romane.html">О романе</a>
+          </nav>
+        </div>
+
+        <div class="topbar__controls" aria-label="Настройки чтения">
+          <div class="control-group" role="group" aria-label="Тема оформления">
+            <button type="button" class="ctrl-btn" data-theme-btn="paper" aria-pressed="true" title="Светлая бумага">
+              <span class="theme-dot theme-dot--paper" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Бумага</span>
+            </button>
+            <button type="button" class="ctrl-btn" data-theme-btn="sepia" aria-pressed="false" title="Тёплая сепия">
+              <span class="theme-dot theme-dot--sepia" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Сепия</span>
+            </button>
+            <button type="button" class="ctrl-btn" data-theme-btn="night" aria-pressed="false" title="Вечерний зал">
+              <span class="theme-dot theme-dot--night" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Вечер</span>
+            </button>
+          </div>
+
+          <div class="control-group" role="group" aria-label="Размер шрифта">
+            <button type="button" class="ctrl-btn" data-font-down aria-label="Уменьшить шрифт">A−</button>
+            <span class="ctrl-btn" data-font-label style="pointer-events:none;min-width:2.7rem;justify-content:center">19px</span>
+            <button type="button" class="ctrl-btn" data-font-up aria-label="Увеличить шрифт">A+</button>
+          </div>
+
+          <button type="button" class="bookmark-btn" data-bookmark-btn aria-pressed="false">
+            <span aria-hidden="true">🔖</span>
+            <span data-bookmark-text>Закладка</span>
+          </button>
+
+          <button type="button" class="bookmark-btn" data-drawer-open aria-label="Открыть быстрое оглавление">
+            <span aria-hidden="true">≡</span>
+            <span class="ctrl-label-hide-sm">Главы</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <article class="reading-column">
+        <header class="chapter-header">
+          <div class="chapter-meta">
+            <span data-chapter-label>Акт II · Глава 5 из 12</span>
+            <span class="chapter-meta__sep" aria-hidden="true">•</span>
+            <span class="chapter-meta__sub">Главы XIV–XV романа · ~5 мин чтения</span>
+          </div>
+          <h1 class="chapter-title" data-chapter-title>Молодость взаймы: подарки и свет</h1>
+          <p class="chapter-subtitle">Воскресные ужины на Стэнхоуп-плейс, дорогие портные, расчётливое тщеславие Тома и первые тени тревоги</p>
+          <blockquote class="chapter-epigraph">
+            «Джулия была проницательна и видела, что он не любит её по-настоящему; но что ж — она любила за двоих».
+          </blockquote>
+        </header>
+
+        <div class="prose">
+          <p>
+            Первые недели страсти наполняют жизнь Джулии опьяняющим теплом. После долгих лет размеренного брака и сдержанной светской славы она словно заново ощущает вкус крови в жилах: поёт за роялем, смеётся без причины, часами вглядывается в утреннее зеркало, с тревогой и радостью отыскивая следы ушедшей свежести. Она даже сама предлагает Майклу позвать «его молодого бухгалтера» на воскресный ужин на Стэнхоуп-плейс — не хватает одного кавалера. Майкл искренне рад проявить радушие и с тем же безмятежным простодушием знакомит Тома со своими именитыми гостями.
+          </p>
+          <p>
+            Очень скоро Джулия замечает то, от чего другая женщина отпрянула бы, но что в ней лишь разжигает покровительственную нежность: Том Феннел — завзятый сноб. Он замирает при встрече с графами, драматургами и светскими красавицами, которых раньше видел только на страницах иллюстрированных еженедельников. Джулия с улыбкой решает подарить ему весь этот блестящий мир. Она берёт юношу с собой на модные ужины, просит Долли де Фриз включать его в списки приглашённых и с поразительной лёгкостью оплачивает ему то, чего не может позволить себе скромный ученик-клерк: заказы у первоклассного портного на Сэвил-роу, вечерний фрак, золотые запонки, серебряный портсигар, деньги на мелкие долги.
+          </p>
+          <p>
+            Привыкшая быть королевой даже в мелочах, Джулия втягивается в опасную игру. Она устраивает тайные встречи после дневных спектаклей, придумывает предлоги, чтобы забежать на Тэвисток-сквер, и при каждом взгляде на гладкую кожу и беспечный смех Тома теряет остатки природной трезвости. Внутренний голос, воспитанный Джимми Лэнгтоном и годами сцены, всё ещё подсказывает ей неприятную правду: мальчику льстит связь с прославленной актрисой, он охотно пользуется её щедростью и связями, но не испытывает глубокого чувства.
+          </p>
+          <p>
+            И всё же Джулия отмахивается от этой догадки. Ей хочется верить, что деньги и светские выходы — лишь невинный способ привязать юность к себе, сгладить пропасть в двадцать три года. Она тщательно скрывает роман от Майкла и от посторонних глаз, чувствуя себя одновременно хитрой заговорщицей и влюблённой школьницей. Она не подозревает только одного: чем усерднее она выводит Тома в большой свет и чем роскошнее его одевает, тем увереннее и независимее становится её недавний робкий поклонник — и тем меньше он нуждается в своей покровительнице.
+          </p>
+        </div>
+
+        <section class="scene-box" aria-label="Ключевая сцена главы">
+          <p class="scene-box__label">Ключевая сцена</p>
+          <h2 class="scene-box__title">Новый фрак и зеркало на Стэнхоуп-плейс</h2>
+          <p>
+            Когда Том впервые является на большой званый ужин в сшитом по мерке фраке, с безукоризненным пробором и чуть заученной небрежностью манер, Джулия смотрит на него через весь зал с двойственным трепетом гордости и страха.
+          </p>
+          <p>
+            Он разговаривает с известным критиком так свободно, будто вырос в закрытых клубах Пэлл-Мэлл. Джулия замечает, что сама же вылепила эту уверенность — как ставят на сцену способного новичка. И впервые в глубине её торжества звучит холодная нота: ученик оказался слишком способным, а свет, куда она его ввела, полон молодых лиц.
+          </p>
+        </section>
+
+        <div class="commentary-box">
+          <button
+            type="button"
+            class="commentary-box__toggle"
+            data-note-toggle
+            aria-expanded="false"
+            aria-controls="note-05"
+          >
+            <span>Комментарий к главе: анатомия неравного романа</span>
+            <span data-note-icon>Показать</span>
+          </button>
+          <div class="commentary-box__body" id="note-05" hidden>
+            <p>
+              Моэм с почти медицинской точностью описывает психологическую асимметрию между зрелой, состоявшейся женщиной и молодым человеком из среднего класса, жаждущим социального подъёма. Джулия надеется, что щедрость вызовет благодарность и преданность, но в реальности подарки лишь подчёркивают её возраст и ставят Тома в двусмысленное положение, рождая у него подспудное раздражение.
+            </p>
+          </div>
+        </div>
+
+        <section class="cast-section" aria-label="Лица и места этой главы">
+          <h2 class="cast-section__title">Лица и места этой главы</h2>
+          <div class="cast-chips">
+            <a class="cast-chip" href="personazhi.html#julia">Джулия Лэмберт</a>
+            <a class="cast-chip" href="personazhi.html#tom">Том Феннел</a>
+            <a class="cast-chip" href="personazhi.html#michael">Майкл Госселин</a>
+            <a class="cast-chip" href="personazhi.html#dolly">Долли де Фриз</a>
+            <a class="cast-chip" href="personazhi.html#stanhope">Дом на Стэнхоуп-плейс</a>
+            <a class="cast-chip" href="personazhi.html#tavistock">Тэвисток-сквер</a>
+          </div>
+        </section>
+
+        <nav class="chapter-pager" aria-label="Навигация по главам">
+          <a class="pager-card" href="glava-04.html" data-prev-chapter>
+            <span class="pager-card__dir">← Предыдущая</span>
+            <span class="pager-card__name">Глава 4. Чай в гримёрной и квартира Тома</span>
+          </a>
+          <a class="pager-card pager-card--center" href="index.html">Оглавление</a>
+          <a class="pager-card pager-card--next" href="glava-06.html" data-next-chapter>
+            <span class="pager-card__dir">Далее →</span>
+            <span class="pager-card__name">Глава 6. Лето в Тэплоу: усадьба и Роджер</span>
+          </a>
+        </nav>
+
+        <p class="keyboard-hint">Для перелистывания можно использовать клавиши ← и →</p>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <p>«Театр» — Уильям Сомерсет Моэм (1937). Акт II, глава 5.</p>
+        <nav class="site-footer__nav" aria-label="Нижняя навигация">
+          <a href="index.html">Оглавление</a>
+          <a href="personazhi.html">Герои и места</a>
+          <a href="o-romane.html">О романе</a>
+          <a href="epilog.html">Послесловие</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

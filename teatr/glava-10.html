@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Глава 10. Опыт с Чарльзом и ночной Лондон — Театр — Сомерсет Моэм</title>
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("theatre_reader_theme");
+          if (t === "paper" || t === "sepia" || t === "night") {
+            document.documentElement.setAttribute("data-theme", t);
+          }
+          var fs = parseInt(localStorage.getItem("theatre_reader_fontsize"), 10);
+          if (fs >= 15 && fs <= 24) {
+            document.documentElement.style.setProperty("--reader-font-size", fs + "px");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="reader.js" defer></script>
+  </head>
+  <body>
+    <div class="reading-progress" aria-hidden="true">
+      <div class="reading-progress__fill" id="reading-progress-fill"></div>
+    </div>
+
+    <header class="topbar">
+      <div class="topbar__inner">
+        <div class="topbar__brand">
+          <a class="topbar__home" href="index.html">Театр</a>
+          <nav class="topbar__nav" aria-label="Разделы издания">
+            <a class="topbar__link" href="index.html">Оглавление</a>
+            <a class="topbar__link" href="personazhi.html">Герои и места</a>
+            <a class="topbar__link" href="o-romane.html">О романе</a>
+          </nav>
+        </div>
+
+        <div class="topbar__controls" aria-label="Настройки чтения">
+          <div class="control-group" role="group" aria-label="Тема оформления">
+            <button type="button" class="ctrl-btn" data-theme-btn="paper" aria-pressed="true" title="Светлая бумага">
+              <span class="theme-dot theme-dot--paper" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Бумага</span>
+            </button>
+            <button type="button" class="ctrl-btn" data-theme-btn="sepia" aria-pressed="false" title="Тёплая сепия">
+              <span class="theme-dot theme-dot--sepia" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Сепия</span>
+            </button>
+            <button type="button" class="ctrl-btn" data-theme-btn="night" aria-pressed="false" title="Вечерний зал">
+              <span class="theme-dot theme-dot--night" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Вечер</span>
+            </button>
+          </div>
+
+          <div class="control-group" role="group" aria-label="Размер шрифта">
+            <button type="button" class="ctrl-btn" data-font-down aria-label="Уменьшить шрифт">A−</button>
+            <span class="ctrl-btn" data-font-label style="pointer-events:none;min-width:2.7rem;justify-content:center">19px</span>
+            <button type="button" class="ctrl-btn" data-font-up aria-label="Увеличить шрифт">A+</button>
+          </div>
+
+          <button type="button" class="bookmark-btn" data-bookmark-btn aria-pressed="false">
+            <span aria-hidden="true">🔖</span>
+            <span data-bookmark-text>Закладка</span>
+          </button>
+
+          <button type="button" class="bookmark-btn" data-drawer-open aria-label="Открыть быстрое оглавление">
+            <span aria-hidden="true">≡</span>
+            <span class="ctrl-label-hide-sm">Главы</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <article class="reading-column">
+        <header class="chapter-header">
+          <div class="chapter-meta">
+            <span data-chapter-label>Акт III · Глава 10 из 12</span>
+            <span class="chapter-meta__sep" aria-hidden="true">•</span>
+            <span class="chapter-meta__sub">Главы XXIV–XXV романа · ~5 мин чтения</span>
+          </div>
+          <h1 class="chapter-title" data-chapter-title>Опыт с Чарльзом и ночной Лондон</h1>
+          <p class="chapter-subtitle">Несостоявшееся вознаграждение за двадцать лет верности и смешная прогулка по Эджвер-роуд</p>
+          <blockquote class="chapter-epigraph">
+            «Единственный мужчина, который всё-таки решился к ней заговорить, протянул блокнот и вежливо попросил автограф».
+          </blockquote>
+        </header>
+
+        <div class="prose">
+          <p>
+            Вернувшись в Лондон бодрой и отдохнувшей, Джулия полна решимости навсегда захлопнуть дверь перед Томом Феннелом — а заодно проверить собственную женскую силу. Первым в её смелом плане становится самый верный рыцарь — лорд Чарльз Тэммерли. Подумав о том, что этот благородный человек двадцать с лишним лет обожал её бескорыстно и терпеливо, Джулия в порыве щедрой благодарности решает подарить ему то, о чём он, как ей кажется, тайно мечтал четверть века.
+          </p>
+          <p>
+            Она приглашает Чарльза на уединённый ужин на Стэнхоуп-плейс, велит прислуге разойтись и с деликатной откровенностью даёт понять, что сегодня перед ним нет преград. Смущённый, тронутый до слёз и вместе с тем напуганный сэр Чарльз вежливо, с безукоризненным джентльменским тактом уклоняется. Для него Джулия навсегда осталась прекрасным, почти бесплотным видением на пьедестале: земная близость разрушила бы возвышенный культ, которым он жил все эти годы. Проводив его, Джулия не знает, смеяться ей или досадовать — порядочный мужчина оказался ещё более театральным в своём рыцарстве, чем она сама.
+          </p>
+          <p>
+            Но женское любопытство не даёт покоя: неужели она утратила простую, земную привлекательность и для мужчин существует только как «великая миссис Лэмберт»? Закусив удила, Джулия решается на отчаянный эксперимент. Наложив более яркий, чем обычно, грим и надев броское платье, она одна в сумерках отправляется пешком по шумной, не слишком фешенебельной Эджвер-роуд — проверить, обернётся ли на неё случайный прохожий как на просто красивую незнакомку.
+          </p>
+          <p>
+            Увы, прозаический Лондон даёт блестящий комический ответ. Молодые люди торопятся мимо, пожилые погружены в вечерние газеты; лишь один прилично одетый господин долго колеблется у витрины, наконец догоняет её и вежливо приподнимает шляпу. Джулия уже готовит снисходительный отказ — как вдруг незнакомец с восхищением произносит её имя, достаёт авторучку и просит расписаться на обороте театральной программки для своей жены. Джулия расписывается, возвращается домой и хохочет вместе с Иви до слёз: снять с себя корону первой актрисы Англии ей уже не под силу.
+          </p>
+        </div>
+
+        <section class="scene-box" aria-label="Ключевая сцена главы">
+          <p class="scene-box__label">Ключевая сцена</p>
+          <h2 class="scene-box__title">Под фонарями Эджвер-роуд</h2>
+          <p>
+            На тротуаре сгущаются сумерки, горят витрины мелочных лавок, мимо течёт разношёрстная толпа. Джулия замедляет шаг, ловя в зеркале витрины свой подкрашенный профиль — совсем как в старой авантюрной комедии.
+          </p>
+          <p>
+            Когда почтительный господин с программкой вместо любовного приключения просит «пару слов на память от несравненной миссис Лэмберт», самоирония мгновенно берёт верх над разочарованием. В этот вечер она окончательно хоронит иллюзии юности: её настоящая магия живёт не в уличных приключениях, а под жёлтым светом рампы.
+          </p>
+        </section>
+
+        <div class="commentary-box">
+          <button
+            type="button"
+            class="commentary-box__toggle"
+            data-note-toggle
+            aria-expanded="false"
+            aria-controls="note-10"
+          >
+            <span>Комментарий к главе: лёгкость комедии положений</span>
+            <span data-note-icon>Показать</span>
+          </button>
+          <div class="commentary-box__body" id="note-10" hidden>
+            <p>
+              Две эти парные сцены — отказ Чарльза Тэммерли и фиаско на Эджвер-роуд — резко меняют тональность романа: тяжёлая любовная драма сменяется блестящей моэмовской сатирой. Писатель мягко посмеивается и над викторианским платонизмом лорда Чарльза, и над актрисой, которая, выходя на улицу «простой женщиной», всё равно наносит грим и играет роль авантюристки.
+            </p>
+          </div>
+        </div>
+
+        <section class="cast-section" aria-label="Лица и места этой главы">
+          <h2 class="cast-section__title">Лица и места этой главы</h2>
+          <div class="cast-chips">
+            <a class="cast-chip" href="personazhi.html#julia">Джулия Лэмберт</a>
+            <a class="cast-chip" href="personazhi.html#charles">Лорд Чарльз Тэммерли</a>
+            <a class="cast-chip" href="personazhi.html#evie">Иви</a>
+            <a class="cast-chip" href="personazhi.html#stanhope">Дом на Стэнхоуп-плейс</a>
+          </div>
+        </section>
+
+        <nav class="chapter-pager" aria-label="Навигация по главам">
+          <a class="pager-card" href="glava-09.html" data-prev-chapter>
+            <span class="pager-card__dir">← Предыдущая</span>
+            <span class="pager-card__name">Глава 9. Сен-Мало и «старая» правда матери</span>
+          </a>
+          <a class="pager-card pager-card--center" href="index.html">Оглавление</a>
+          <a class="pager-card pager-card--next" href="glava-11.html" data-next-chapter>
+            <span class="pager-card__dir">Далее →</span>
+            <span class="pager-card__name">Глава 11. «В наше время» и правда Роджера</span>
+          </a>
+        </nav>
+
+        <p class="keyboard-hint">Для перелистывания можно использовать клавиши ← и →</p>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <p>«Театр» — Уильям Сомерсет Моэм (1937). Акт III, глава 10.</p>
+        <nav class="site-footer__nav" aria-label="Нижняя навигация">
+          <a href="index.html">Оглавление</a>
+          <a href="personazhi.html">Герои и места</a>
+          <a href="o-romane.html">О романе</a>
+          <a href="epilog.html">Послесловие</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

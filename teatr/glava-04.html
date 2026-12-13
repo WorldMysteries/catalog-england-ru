@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Глава 4. Чай в гримёрной и квартира Тома — Театр — Сомерсет Моэм</title>
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("theatre_reader_theme");
+          if (t === "paper" || t === "sepia" || t === "night") {
+            document.documentElement.setAttribute("data-theme", t);
+          }
+          var fs = parseInt(localStorage.getItem("theatre_reader_fontsize"), 10);
+          if (fs >= 15 && fs <= 24) {
+            document.documentElement.style.setProperty("--reader-font-size", fs + "px");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="reader.js" defer></script>
+  </head>
+  <body>
+    <div class="reading-progress" aria-hidden="true">
+      <div class="reading-progress__fill" id="reading-progress-fill"></div>
+    </div>
+
+    <header class="topbar">
+      <div class="topbar__inner">
+        <div class="topbar__brand">
+          <a class="topbar__home" href="index.html">Театр</a>
+          <nav class="topbar__nav" aria-label="Разделы издания">
+            <a class="topbar__link" href="index.html">Оглавление</a>
+            <a class="topbar__link" href="personazhi.html">Герои и места</a>
+            <a class="topbar__link" href="o-romane.html">О романе</a>
+          </nav>
+        </div>
+
+        <div class="topbar__controls" aria-label="Настройки чтения">
+          <div class="control-group" role="group" aria-label="Тема оформления">
+            <button type="button" class="ctrl-btn" data-theme-btn="paper" aria-pressed="true" title="Светлая бумага">
+              <span class="theme-dot theme-dot--paper" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Бумага</span>
+            </button>
+            <button type="button" class="ctrl-btn" data-theme-btn="sepia" aria-pressed="false" title="Тёплая сепия">
+              <span class="theme-dot theme-dot--sepia" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Сепия</span>
+            </button>
+            <button type="button" class="ctrl-btn" data-theme-btn="night" aria-pressed="false" title="Вечерний зал">
+              <span class="theme-dot theme-dot--night" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Вечер</span>
+            </button>
+          </div>
+
+          <div class="control-group" role="group" aria-label="Размер шрифта">
+            <button type="button" class="ctrl-btn" data-font-down aria-label="Уменьшить шрифт">A−</button>
+            <span class="ctrl-btn" data-font-label style="pointer-events:none;min-width:2.7rem;justify-content:center">19px</span>
+            <button type="button" class="ctrl-btn" data-font-up aria-label="Увеличить шрифт">A+</button>
+          </div>
+
+          <button type="button" class="bookmark-btn" data-bookmark-btn aria-pressed="false">
+            <span aria-hidden="true">🔖</span>
+            <span data-bookmark-text>Закладка</span>
+          </button>
+
+          <button type="button" class="bookmark-btn" data-drawer-open aria-label="Открыть быстрое оглавление">
+            <span aria-hidden="true">≡</span>
+            <span class="ctrl-label-hide-sm">Главы</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <article class="reading-column">
+        <header class="chapter-header">
+          <div class="chapter-meta">
+            <span data-chapter-label>Акт I · Глава 4 из 12</span>
+            <span class="chapter-meta__sep" aria-hidden="true">•</span>
+            <span class="chapter-meta__sub">Главы IX–XIII романа · ~5 мин чтения</span>
+          </div>
+          <h1 class="chapter-title" data-chapter-title>Чай в гримёрной и квартира Тома</h1>
+          <p class="chapter-subtitle">Завтрак у Долли, сэр Чарльз Тэммерли, прогулка по Оксфорд-стрит и неожиданное падение обороны</p>
+          <blockquote class="chapter-epigraph">
+            «Она шла к нему с уверенностью снисходительной богини — и вышла из его комнаты потрясённой женщиной».
+          </blockquote>
+        </header>
+
+        <div class="prose">
+          <p>
+            Перед тем как закрутить узел главной интриги, Моэм показывает привычный светский круг Джулии. На блестящем завтраке у Долли де Фриз собираются знаменитости и аристократы; там же — сэр Чарльз Тэммерли, самый давний и преданный из поклонников актрисы. Более двадцати лет он влюблён в неё тихой, почти рыцарской любовью: заказывает для неё розы, выводит к изысканным ленчам и при этом оберегает её покой, не смея перейти черту. На этом приёме Джулия покоряет общество блестящим номером: сперва произносит монолог из «Федры» в патетической манере «Комеди Франсез», а затем тут же передразнивает, как ту же тираду отчеканила бы старательная студентка лондонской Академии.
+          </p>
+          <p>
+            Опьянённая успехом, она идёт домой пешком вдоль Оксфорд-стрит, наслаждаясь узнающими её взглядами прохожих. И вдруг вспоминает о застенчивом бухгалтере. Вскоре, из любопытства и желания позабавиться поклонением юности, Джулия соглашается заглянуть к нему на Тэвисток-сквер: она сама предлагает заехать «как-нибудь на чай». Дешёвая меблированная комната с газовой плитой, потёртой мебелью и скромными книгами на мгновение возвращает её в пору собственной бедной молодости. Джулия смеётся, пьёт жидкий чай из дешёвой чашки и играет роль недосягаемой светской покровительницы.
+          </p>
+          <p>
+            Внезапная перемена происходит несколькими днями позже. Когда мистер Феннел звонит ей, Джулия — в полушутливом желании вежливо остудить его пыл — назначает ему встречу в своей просторной театральной уборной в половине шестого, после утреннего отдыха и перед вечерним спектаклем. Она лежит на диване в изящном домашнем платье, вспоминает строчки Верлена и строит планы, как мягко, с улыбкой взрослой сестры поставит юношу на место.
+          </p>
+          <p>
+            Но едва Том переступает порог, всё идёт не по написанному ею сценарию. Без робкого предисловия, задыхаясь от отчаянной решимости, двадцатитрёхлетний молодой человек падает перед ней на колени, сжимает в объятиях и начинает страстно целовать. Джулия пытается возмутиться, напоминает об Иви, которая вот-вот войдёт с подносом, — и вдруг чувствует, как ледяная светская броня рассыпается. С удивлением, в котором смешались смех и головокружительная нежность, она отвечает на его поцелуи. Уже через минуту в дверь стучит Иви с чаем, и Джулия велит ей не мешать: игра в снисходительность превратилась в настоящий роман.
+          </p>
+        </div>
+
+        <section class="scene-box" aria-label="Ключевая сцена главы">
+          <p class="scene-box__label">Ключевая сцена</p>
+          <h2 class="scene-box__title">Половина шестого в уборной</h2>
+          <p>
+            — Ради Бога, сядьте, Иви сейчас принесёт чай! — шепчет Джулия, пытаясь сохранить тон хозяйки положения.
+          </p>
+          <p>
+            Но Том впервые не слушается: «Скажите ей, чтобы она нас не беспокоила». В его грубом, безрассудном порыве нет ни капли того уважительного трепета, к которому Джулия привыкла у лорда Чарльза и своих светских поклонников. Когда он целует её губы, ей на мгновение кажется смешной собственная сорокашестилетняя слабость — и тут же она ощущает себя двадцатилетней, словно время потекло вспять.
+          </p>
+        </section>
+
+        <div class="commentary-box">
+          <button
+            type="button"
+            class="commentary-box__toggle"
+            data-note-toggle
+            aria-expanded="false"
+            aria-controls="note-04"
+          >
+            <span>Комментарий к главе: контраст Чарльза и Тома</span>
+            <span data-note-icon>Показать</span>
+          </button>
+          <div class="commentary-box__body" id="note-04" hidden>
+            <p>
+              То, что сближению с Томом предшествует обед с сэром Чарльзом Тэммерли, не случайно. Чарльз благоговеет перед неприступным идеалом, превращая Джулию в мраморную статую; Том же видит перед собой живую, желанную женщину и берёт то, чего не смеет требовать утончённый аристократ. Этим коротким стыком Моэм закладывает психологическую пружину для будущих метаний героини во втором и третьем актах.
+            </p>
+          </div>
+        </div>
+
+        <section class="cast-section" aria-label="Лица и места этой главы">
+          <h2 class="cast-section__title">Лица и места этой главы</h2>
+          <div class="cast-chips">
+            <a class="cast-chip" href="personazhi.html#julia">Джулия Лэмберт</a>
+            <a class="cast-chip" href="personazhi.html#tom">Том Феннел</a>
+            <a class="cast-chip" href="personazhi.html#charles">Лорд Чарльз Тэммерли</a>
+            <a class="cast-chip" href="personazhi.html#dolly">Долли де Фриз</a>
+            <a class="cast-chip" href="personazhi.html#evie">Иви</a>
+            <a class="cast-chip" href="personazhi.html#tavistock">Тэвисток-сквер</a>
+          </div>
+        </section>
+
+        <nav class="chapter-pager" aria-label="Навигация по главам">
+          <a class="pager-card" href="glava-03.html" data-prev-chapter>
+            <span class="pager-card__dir">← Предыдущая</span>
+            <span class="pager-card__name">Глава 3. Долли де Фриз и рождение «Сиддонса»</span>
+          </a>
+          <a class="pager-card pager-card--center" href="index.html">Оглавление</a>
+          <a class="pager-card pager-card--next" href="glava-05.html" data-next-chapter>
+            <span class="pager-card__dir">Акт II · Далее →</span>
+            <span class="pager-card__name">Глава 5. Молодость взаймы: подарки и свет</span>
+          </a>
+        </nav>
+
+        <p class="keyboard-hint">Для перелистывания можно использовать клавиши ← и →</p>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <p>«Театр» — Уильям Сомерсет Моэм (1937). Акт I, глава 4.</p>
+        <nav class="site-footer__nav" aria-label="Нижняя навигация">
+          <a href="index.html">Оглавление</a>
+          <a href="personazhi.html">Герои и места</a>
+          <a href="o-romane.html">О романе</a>
+          <a href="epilog.html">Послесловие</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Глава 11. «В наше время» и правда Роджера — Театр — Сомерсет Моэм</title>
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("theatre_reader_theme");
+          if (t === "paper" || t === "sepia" || t === "night") {
+            document.documentElement.setAttribute("data-theme", t);
+          }
+          var fs = parseInt(localStorage.getItem("theatre_reader_fontsize"), 10);
+          if (fs >= 15 && fs <= 24) {
+            document.documentElement.style.setProperty("--reader-font-size", fs + "px");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="reader.js" defer></script>
+  </head>
+  <body>
+    <div class="reading-progress" aria-hidden="true">
+      <div class="reading-progress__fill" id="reading-progress-fill"></div>
+    </div>
+
+    <header class="topbar">
+      <div class="topbar__inner">
+        <div class="topbar__brand">
+          <a class="topbar__home" href="index.html">Театр</a>
+          <nav class="topbar__nav" aria-label="Разделы издания">
+            <a class="topbar__link" href="index.html">Оглавление</a>
+            <a class="topbar__link" href="personazhi.html">Герои и места</a>
+            <a class="topbar__link" href="o-romane.html">О романе</a>
+          </nav>
+        </div>
+
+        <div class="topbar__controls" aria-label="Настройки чтения">
+          <div class="control-group" role="group" aria-label="Тема оформления">
+            <button type="button" class="ctrl-btn" data-theme-btn="paper" aria-pressed="true" title="Светлая бумага">
+              <span class="theme-dot theme-dot--paper" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Бумага</span>
+            </button>
+            <button type="button" class="ctrl-btn" data-theme-btn="sepia" aria-pressed="false" title="Тёплая сепия">
+              <span class="theme-dot theme-dot--sepia" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Сепия</span>
+            </button>
+            <button type="button" class="ctrl-btn" data-theme-btn="night" aria-pressed="false" title="Вечерний зал">
+              <span class="theme-dot theme-dot--night" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Вечер</span>
+            </button>
+          </div>
+
+          <div class="control-group" role="group" aria-label="Размер шрифта">
+            <button type="button" class="ctrl-btn" data-font-down aria-label="Уменьшить шрифт">A−</button>
+            <span class="ctrl-btn" data-font-label style="pointer-events:none;min-width:2.7rem;justify-content:center">19px</span>
+            <button type="button" class="ctrl-btn" data-font-up aria-label="Увеличить шрифт">A+</button>
+          </div>
+
+          <button type="button" class="bookmark-btn" data-bookmark-btn aria-pressed="false">
+            <span aria-hidden="true">🔖</span>
+            <span data-bookmark-text>Закладка</span>
+          </button>
+
+          <button type="button" class="bookmark-btn" data-drawer-open aria-label="Открыть быстрое оглавление">
+            <span aria-hidden="true">≡</span>
+            <span class="ctrl-label-hide-sm">Главы</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <article class="reading-column">
+        <header class="chapter-header">
+          <div class="chapter-meta">
+            <span data-chapter-label>Акт III · Глава 11 из 12</span>
+            <span class="chapter-meta__sep" aria-hidden="true">•</span>
+            <span class="chapter-meta__sub">Главы XXVI–XXVII романа · ~5 мин чтения</span>
+          </div>
+          <h1 class="chapter-title" data-chapter-title>«В наше время» и правда Роджера</h1>
+          <p class="chapter-subtitle">Репетиции вполсилы, флирт Майкла с молодой актрисой и самый беспощадный разговор в жизни Джулии</p>
+          <blockquote class="chapter-epigraph">
+            «Когда я видел, как вы входите в пустую комнату, мне порой хотелось резко распахнуть дверь — но я боялся не найти там никого».
+          </blockquote>
+        </header>
+
+        <div class="prose">
+          <p>
+            Осенью в «Сиддонс-театре» начинаются репетиции новой пьесы «В наше время». Как и обещала, Джулия устроила на важную роль юной соперницы Эвис Крайтон — ту самую девушку, ради которой Том Феннел пренебрёг ею. Но на репетициях происходит нечто странное: Джулия сознательно играет вяло, тускло, вполсилы. Она позволяет неопытной Эвис чувствовать себя победительницей в главной парной сцене второго акта, где молодой героине по замыслу драматурга отведены самые эффектные реплики. Даже Майкл замечает беспомощность дебютантки и хочет расторгнуть с ней контракт, однако Джулия с ангельским терпением уговаривает мужа не торопиться и поработать с девушкой отдельно. Польщённый доверчивой кротостью Эвис, немолодой красавец Майкл с удовольствием начинает обучать её интонациям и жестам, не подозревая, какую ловушку готовит его супруга к премьере.
+          </p>
+          <p>
+            В разгар репетиций из Австрии, где он провёл несколько недель в Вене и на озёрах Каринтии, на пару дней возвращается Роджер. Майкл просит жену мягко поговорить с сыном о будущем — пора выбирать между дипломатической службой и адвокатурой, а главное, не допустить, чтобы юноша пошёл в театр.
+          </p>
+          <p>
+            Во время ужина вдвоём в гостиной на Стэнхоуп-плейс Джулия пускает в ход всё своё обаяние заботливой матери. И вдруг натыкается на глухую, холодную стену. Роджер смотрит на неё спокойным задумчивым взглядом и признаётся: он сам не знает, чего хочет, потому что с детства жил в выдуманном мире, где родители не переставали играть роли даже дома. Четырнадцатилетним мальчиком, стоя за кулисами и глядя, как Джулия потрясает зрительный зал, он испытал леденящий ужас, поняв, что точно такие же «настоящие» слёзы она проливает и за завтраком.
+          </p>
+          <p>
+            Слова сына ранят Джулию глубже всех обид Тома. Впервые в жизни она не знает, какую маску надеть и какую реплику произнести. Впервые ей становится по-настоящему страшно — неужели за блеском её ста ролей действительно нет живой души? От мучительного разговора её спасает только шум подъехавшего автомобиля и бодрый голос вернувшегося из театра Майкла.
+          </p>
+        </div>
+
+        <section class="scene-box" aria-label="Ключевая сцена главы">
+          <p class="scene-box__label">Ключевая сцена</p>
+          <h2 class="scene-box__title">Обед с сыном: зеркало без рампы</h2>
+          <p>
+            — Я вовсе не верю ни единому вашему слову, мама, — тихо говорит Роджер, не отводя спокойных глаз. — Вы играете не тогда, когда выходите на сцену, вы играете каждую минуту жизни.
+          </p>
+          <p>
+            Джулия пытается улыбнуться, бросается к проверенным нотам нежности, оскорблённой материнской гордости, усталого великодушия — и с ужасом видит, как юноша безошибочно угадывает каждый переход. Когда он добавляет: «Мне всё время казалось, что если открыть за вами дверь в пустую комнату, там никого не окажется», — у королевы английской сцены впервые перехватывает дыхание.
+          </p>
+        </section>
+
+        <div class="commentary-box">
+          <button
+            type="button"
+            class="commentary-box__toggle"
+            data-note-toggle
+            aria-expanded="false"
+            aria-controls="note-11"
+          >
+            <span>Комментарий к главе: главный философский вопрос книги</span>
+            <span data-note-icon>Показать</span>
+          </button>
+          <div class="commentary-box__body" id="note-11" hidden>
+            <p>
+              Беседа с Роджером — смысловой нерв романа «Театр». До этого момента книга могла читаться как остроумная светская история о запоздалой влюблённости; теперь же Моэм поднимает серьёзную экзистенциальную проблему: где кончается творческое перевоплощение и начинается распад личности? Чтобы ответить сыну — и самой себе, — Джулии остаётся единственный аргумент: сама премьера.
+            </p>
+          </div>
+        </div>
+
+        <section class="cast-section" aria-label="Лица и места этой главы">
+          <h2 class="cast-section__title">Лица и места этой главы</h2>
+          <div class="cast-chips">
+            <a class="cast-chip" href="personazhi.html#julia">Джулия Лэмберт</a>
+            <a class="cast-chip" href="personazhi.html#roger">Роджер Лэмберт</a>
+            <a class="cast-chip" href="personazhi.html#michael">Майкл Госселин</a>
+            <a class="cast-chip" href="personazhi.html#avice">Эвис Крайтон</a>
+            <a class="cast-chip" href="personazhi.html#siddons">Театр «Сиддонс»</a>
+          </div>
+        </section>
+
+        <nav class="chapter-pager" aria-label="Навигация по главам">
+          <a class="pager-card" href="glava-10.html" data-prev-chapter>
+            <span class="pager-card__dir">← Предыдущая</span>
+            <span class="pager-card__name">Глава 10. Опыт с Чарльзом и ночной Лондон</span>
+          </a>
+          <a class="pager-card pager-card--center" href="index.html">Оглавление</a>
+          <a class="pager-card pager-card--next" href="glava-12.html" data-next-chapter>
+            <span class="pager-card__dir">Далее →</span>
+            <span class="pager-card__name">Глава 12. Премьера, разгром соперницы и ужин в «Беркли»</span>
+          </a>
+        </nav>
+
+        <p class="keyboard-hint">Для перелистывания можно использовать клавиши ← и →</p>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <p>«Театр» — Уильям Сомерсет Моэм (1937). Акт III, глава 11.</p>
+        <nav class="site-footer__nav" aria-label="Нижняя навигация">
+          <a href="index.html">Оглавление</a>
+          <a href="personazhi.html">Герои и места</a>
+          <a href="o-romane.html">О романе</a>
+          <a href="epilog.html">Послесловие</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

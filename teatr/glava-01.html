@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Глава 1. Кабинет в «Сиддонс-театре» — Театр — Сомерсет Моэм</title>
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("theatre_reader_theme");
+          if (t === "paper" || t === "sepia" || t === "night") {
+            document.documentElement.setAttribute("data-theme", t);
+          }
+          var fs = parseInt(localStorage.getItem("theatre_reader_fontsize"), 10);
+          if (fs >= 15 && fs <= 24) {
+            document.documentElement.style.setProperty("--reader-font-size", fs + "px");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="reader.js" defer></script>
+  </head>
+  <body>
+    <div class="reading-progress" aria-hidden="true">
+      <div class="reading-progress__fill" id="reading-progress-fill"></div>
+    </div>
+
+    <header class="topbar">
+      <div class="topbar__inner">
+        <div class="topbar__brand">
+          <a class="topbar__home" href="index.html">Театр</a>
+          <nav class="topbar__nav" aria-label="Разделы издания">
+            <a class="topbar__link" href="index.html">Оглавление</a>
+            <a class="topbar__link" href="personazhi.html">Герои и места</a>
+            <a class="topbar__link" href="o-romane.html">О романе</a>
+          </nav>
+        </div>
+
+        <div class="topbar__controls" aria-label="Настройки чтения">
+          <div class="control-group" role="group" aria-label="Тема оформления">
+            <button type="button" class="ctrl-btn" data-theme-btn="paper" aria-pressed="true" title="Светлая бумага">
+              <span class="theme-dot theme-dot--paper" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Бумага</span>
+            </button>
+            <button type="button" class="ctrl-btn" data-theme-btn="sepia" aria-pressed="false" title="Тёплая сепия">
+              <span class="theme-dot theme-dot--sepia" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Сепия</span>
+            </button>
+            <button type="button" class="ctrl-btn" data-theme-btn="night" aria-pressed="false" title="Вечерний зал">
+              <span class="theme-dot theme-dot--night" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Вечер</span>
+            </button>
+          </div>
+
+          <div class="control-group" role="group" aria-label="Размер шрифта">
+            <button type="button" class="ctrl-btn" data-font-down aria-label="Уменьшить шрифт">A−</button>
+            <span class="ctrl-btn" data-font-label style="pointer-events:none;min-width:2.7rem;justify-content:center">19px</span>
+            <button type="button" class="ctrl-btn" data-font-up aria-label="Увеличить шрифт">A+</button>
+          </div>
+
+          <button type="button" class="bookmark-btn" data-bookmark-btn aria-pressed="false">
+            <span aria-hidden="true">🔖</span>
+            <span data-bookmark-text>Закладка</span>
+          </button>
+
+          <button type="button" class="bookmark-btn" data-drawer-open aria-label="Открыть быстрое оглавление">
+            <span aria-hidden="true">≡</span>
+            <span class="ctrl-label-hide-sm">Главы</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <article class="reading-column">
+        <header class="chapter-header">
+          <div class="chapter-meta">
+            <span data-chapter-label>Акт I · Глава 1 из 12</span>
+            <span class="chapter-meta__sep" aria-hidden="true">•</span>
+            <span class="chapter-meta__sub">Глава I романа · ~4 мин чтения</span>
+          </div>
+          <h1 class="chapter-title" data-chapter-title>Кабинет в «Сиддонс-театре»</h1>
+          <p class="chapter-subtitle">Майкл Госселин, секретарша Марджори, старые гравюры и смущённый юный аудитор</p>
+          <blockquote class="chapter-epigraph">
+            «Так, верно, чувствовали себя те, кого представляли самой Саре Сиддонс».
+          </blockquote>
+        </header>
+
+        <div class="prose">
+          <p>
+            Роман открывается в безупречно обставленном кабинете антрепренёра лондонского «Сиддонс-театра». Майкл Госселин разбирает утреннюю почту, когда дверь отворяется и входит его жена Джулия Лэмберт. С первого же движения — лёгкого поворота изящной головки в сторону приёмной, с выверенной актрисой интонации и привычки приурочивать жест к слову — читатель сразу видит женщину, прожившую на сцене всю жизнь и ни на секунду не оставляющую её законов. Ей сорок шесть лет, она признана первой драматической актрисой Англии, богата, хороша собой и играет в собственном театре.
+          </p>
+          <p>
+            Кабинет Майкла — маленькая энциклопедия его тщеславия. Стены обшиты дубовыми панелями (конечно же, заказанными у первоклассного декоратора «по себестоимости»), их украшают театральные гравюры Зоффани и де Уайльда, на письменном столе в массивных серебряных рамках стоят портреты Джулии и их восемнадцатилетнего сына Роджера, а на плотной почтовой бумаге вытиснена фамильная эмблема — кабанья голова и гордый девиз: «Nemo me impune lacessit». Джулия знает эту комнату, как и самого Майкла, вдоль и поперёк; за безупречно красивым лицом мужа, которое она когда-то обожала, ей давно открылось добродушное самодовольство безупречного администратора.
+          </p>
+          <p>
+            В соседней комнате третий день работает молодой клерк из аудиторской фирмы «Лоренс и Хэмфри» — Том Феннел. Майкл в восторге от юноши: тот помог законно сократить подоходный налог, восхитился порядком в театральных книгах и признался, что трижды ходил на последний спектакль Джулии. Желая сделать доброе дело, Майкл предлагает пригласить скромного ученика по контракту на скорый ленч на Стэнхоуп-плейс. Джулия сперва отвечает с едва заметной светской иронией, но, выйдя в приёмную и увидев, как мальчик мгновенно вспыхивает румянцем, а его ладонь становится влажной от волнения, она испытывает знакомое, почти материнско-королевское удовольствие от собственной власти.
+          </p>
+          <p>
+            У подъезда ждёт длинный чёрный с хромом автомобиль, отделанный серебристой кожей и украшенный гербом Майкла на дверцах. Джулия усаживается сзади и с ленивой благосклонностью зовёт Тома рядом с собой — Майкл садится за руль. За столом на Стэнхоуп-плейс, в присутствии дворецкого и лакеев, Джулия бережно поощряет смущённого гостя вопросами о его семье и скромной конторе, а он краснеет так густо, что у него дёргается кадык на тонкой шее. Пока Майкл рассказывает ему о пьесах и театральной бухгалтерии, никто из троих ещё не догадывается, чем обернётся эта минутная снисходительность примадонны.
+          </p>
+        </div>
+
+        <section class="scene-box" aria-label="Ключевая сцена главы">
+          <p class="scene-box__label">Ключевая сцена</p>
+          <h2 class="scene-box__title">Знакомство в приёмной</h2>
+          <p>
+            — Разрешите познакомить вас с миссис Лэмберт, — торжественно произносит Майкл с видом посла, представляющего атташе царственной особе.
+          </p>
+          <p>
+            На привычную, безотказно тёплую улыбку Джулии юноша отвечает деревянной гримасой и неловким поклоном. Почувствовав, как покорно дрогнула его рука, Джулия мгновенно меняет сухой тон и, словно небрежным взмахом отгоняя скуку, вкладывает в голос ласковое радушие: «Может быть, вы не откажетесь поехать с нами перекусить?» Для неё это всего лишь бесплатный выход на поклон; для Тома Феннела — приглашение в сказку.
+          </p>
+        </section>
+
+        <div class="commentary-box">
+          <button
+            type="button"
+            class="commentary-box__toggle"
+            data-note-toggle
+            aria-expanded="false"
+            aria-controls="note-01"
+          >
+            <span>Комментарий к главе: двойная оптика Моэма</span>
+            <span data-note-icon>Показать</span>
+          </button>
+          <div class="commentary-box__body" id="note-01" hidden>
+            <p>
+              Уже на первых страницах Моэм задаёт ироничный ракурс всего романа: почти все вещи в мире Майкла и Джулии имеют театральный привкус «декорации» — даже кресла Чиппендейл оказываются добротной подделкой, а серебряная ваза для цветов выиграна в актёрском турнире по гольфу. Имя же театра «Сиддонс» отсылает к прославленной английской трагической актрисе XVIII века Саре Сиддонс — символу недосягаемого величия британской сцены.
+            </p>
+          </div>
+        </div>
+
+        <section class="cast-section" aria-label="Лица и места этой главы">
+          <h2 class="cast-section__title">Лица и места этой главы</h2>
+          <div class="cast-chips">
+            <a class="cast-chip" href="personazhi.html#julia">Джулия Лэмберт</a>
+            <a class="cast-chip" href="personazhi.html#michael">Майкл Госселин</a>
+            <a class="cast-chip" href="personazhi.html#tom">Том Феннел</a>
+            <a class="cast-chip" href="personazhi.html#siddons">Театр «Сиддонс»</a>
+            <a class="cast-chip" href="personazhi.html#stanhope">Дом на Стэнхоуп-плейс</a>
+          </div>
+        </section>
+
+        <nav class="chapter-pager" aria-label="Навигация по главам">
+          <a class="pager-card" href="index.html" data-prev-chapter>
+            <span class="pager-card__dir">← Назад</span>
+            <span class="pager-card__name">Титул и оглавление</span>
+          </a>
+          <a class="pager-card pager-card--center" href="index.html">Оглавление</a>
+          <a class="pager-card pager-card--next" href="glava-02.html" data-next-chapter>
+            <span class="pager-card__dir">Далее →</span>
+            <span class="pager-card__name">Глава 2. Мидлпул и Джимми Лэнгтон</span>
+          </a>
+        </nav>
+
+        <p class="keyboard-hint">Для перелистывания можно использовать клавиши ← и →</p>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <p>«Театр» — Уильям Сомерсет Моэм (1937). Акт I, глава 1.</p>
+        <nav class="site-footer__nav" aria-label="Нижняя навигация">
+          <a href="index.html">Оглавление</a>
+          <a href="personazhi.html">Герои и места</a>
+          <a href="o-romane.html">О романе</a>
+          <a href="epilog.html">Послесловие</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

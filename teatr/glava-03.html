@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Глава 3. Долли де Фриз и рождение «Сиддонса» — Театр — Сомерсет Моэм</title>
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("theatre_reader_theme");
+          if (t === "paper" || t === "sepia" || t === "night") {
+            document.documentElement.setAttribute("data-theme", t);
+          }
+          var fs = parseInt(localStorage.getItem("theatre_reader_fontsize"), 10);
+          if (fs >= 15 && fs <= 24) {
+            document.documentElement.style.setProperty("--reader-font-size", fs + "px");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="reader.js" defer></script>
+  </head>
+  <body>
+    <div class="reading-progress" aria-hidden="true">
+      <div class="reading-progress__fill" id="reading-progress-fill"></div>
+    </div>
+
+    <header class="topbar">
+      <div class="topbar__inner">
+        <div class="topbar__brand">
+          <a class="topbar__home" href="index.html">Театр</a>
+          <nav class="topbar__nav" aria-label="Разделы издания">
+            <a class="topbar__link" href="index.html">Оглавление</a>
+            <a class="topbar__link" href="personazhi.html">Герои и места</a>
+            <a class="topbar__link" href="o-romane.html">О романе</a>
+          </nav>
+        </div>
+
+        <div class="topbar__controls" aria-label="Настройки чтения">
+          <div class="control-group" role="group" aria-label="Тема оформления">
+            <button type="button" class="ctrl-btn" data-theme-btn="paper" aria-pressed="true" title="Светлая бумага">
+              <span class="theme-dot theme-dot--paper" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Бумага</span>
+            </button>
+            <button type="button" class="ctrl-btn" data-theme-btn="sepia" aria-pressed="false" title="Тёплая сепия">
+              <span class="theme-dot theme-dot--sepia" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Сепия</span>
+            </button>
+            <button type="button" class="ctrl-btn" data-theme-btn="night" aria-pressed="false" title="Вечерний зал">
+              <span class="theme-dot theme-dot--night" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Вечер</span>
+            </button>
+          </div>
+
+          <div class="control-group" role="group" aria-label="Размер шрифта">
+            <button type="button" class="ctrl-btn" data-font-down aria-label="Уменьшить шрифт">A−</button>
+            <span class="ctrl-btn" data-font-label style="pointer-events:none;min-width:2.7rem;justify-content:center">19px</span>
+            <button type="button" class="ctrl-btn" data-font-up aria-label="Увеличить шрифт">A+</button>
+          </div>
+
+          <button type="button" class="bookmark-btn" data-bookmark-btn aria-pressed="false">
+            <span aria-hidden="true">🔖</span>
+            <span data-bookmark-text>Закладка</span>
+          </button>
+
+          <button type="button" class="bookmark-btn" data-drawer-open aria-label="Открыть быстрое оглавление">
+            <span aria-hidden="true">≡</span>
+            <span class="ctrl-label-hide-sm">Главы</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <article class="reading-column">
+        <header class="chapter-header">
+          <div class="chapter-meta">
+            <span data-chapter-label>Акт I · Глава 3 из 12</span>
+            <span class="chapter-meta__sep" aria-hidden="true">•</span>
+            <span class="chapter-meta__sub">Главы VI–VIII романа · ~5 мин чтения</span>
+          </div>
+          <h1 class="chapter-title" data-chapter-title>Долли де Фриз и рождение «Сиддонса»</h1>
+          <p class="chapter-subtitle">Война, внезапное охлаждение, капитал богатой вдовы и верная камеристка Иви</p>
+          <blockquote class="chapter-epigraph">
+            «В ту самую минуту, с ужасом и сладостным чувством мести, она поняла, что больше не любит его».
+          </blockquote>
+        </header>
+
+        <div class="prose">
+          <p>
+            Первая мировая война разделила молодых супругов почти сразу после свадьбы. Майкл ушёл на фронт офицером, Джулия осталась играть в Лондоне и родила сына Роджера. Всякий раз, когда муж приезжал в короткий отпуск, она с прежней страстью бросалась к нему, мучилась от его сдержанности и ревновала к каждому взгляду. Но в самом конце войны, в один из пасмурных утренних часов, глядя на спавшего рядом безукоризненного Майкла, Джулия вдруг почувствовала странную пустоту — а следом пьянящее облегчение. Муки любви иссякли. Она обрела свободу и с прохладным любопытством начала наблюдать, как легко управлять человеком, которому больше не подчинено её сердце.
+          </p>
+          <p>
+            После демобилизации небольшое наследство от умерших родителей Майкла позволило супругам задуматься о собственном деле. Недостающие средства дала миссис Долли де Фриз — невысокая, полная богатая вдова с выразительным лицом и неистовой страстью к театру, а ещё сильнее — к самой Джулии. Ещё со времён Мидлпула Долли поддерживала труппу Джимми Лэнгтона; теперь она охотно стала компаньоном четы Госселинов. Первая же постановка принесла кассовый фурор, вторая закрепила славу, и вскоре они взяли в аренду прославленный «Сиддонс-театр».
+          </p>
+          <p>
+            Майкл оказался создан для роли директора и постановщика. Поняв, что актёрское первенство принадлежит жене, он с благородной готовностью отступил на второй план, оставив за собой удобные небольшие роли и железный контроль над расходами. Зато когда дела пошли в гору, расчётливый Майкл дважды пытался выкупить долю Долли де Фриз — и оба раза натолкнулся на её каменную улыбку: деловая вдова понимала, что половина пая гарантирует ей право быть рядом с Джулией, приносить огромные корзины цветов на каждую премьеру и сотый спектакль и царствовать на закулисных ужинах.
+          </p>
+          <p>
+            Ещё одной неизменной спутницей примадонны оставалась её камеристка Иви. Худая, угловатая кокни с вечно растрёпанными рыжими волосами и двумя недостающими передними зубами (вставить новые за счёт хозяйки она упрямо отказывалась), Иви пришла к Джулии ещё в Мидлпуле. Острая на язык, ворчливая и безгранично преданная, она одна смела говорить знаменитой миссис Лэмберт всё, что думает, не поддаваясь ни на её сценические слёзы, ни на величественные паузы. Возвращаясь домой со Стэнхоуп-плейс после дневного сеанса массажа у мисс Филлипс, Джулия находила в своей гримёрной тихий оплот — пока однажды вечером на туалетном столике не заметила букет чужих свежих цветов.
+          </p>
+        </div>
+
+        <section class="scene-box" aria-label="Ключевая сцена главы">
+          <p class="scene-box__label">Ключевая сцена</p>
+          <h2 class="scene-box__title">Визитная карточка среди цветов</h2>
+          <p>
+            Сев к зеркалу перед выходом на сцену, Джулия сразу замечает вазу с цветами, присланными явно не от Долли де Фриз — та присылает целые корзины, а тут скромный, но выбранный со вкусом букет.
+          </p>
+          <p>
+            — Там есть карточка, — роняет Иви. Джулия читает незнакомую строчку: «Мистер Томас Феннел. Тэвисток-сквер». «Верно, какой-нибудь бедняга, которого ваша роковая красота стукнула обухом по голове», — фыркает камеристка. Джулия лениво усмехается, но с тем же инстинктивным желанием не упустить ни одного зрителя садится за стол и наводит мостик благодарной запиской.
+          </p>
+        </section>
+
+        <div class="commentary-box">
+          <button
+            type="button"
+            class="commentary-box__toggle"
+            data-note-toggle
+            aria-expanded="false"
+            aria-controls="note-03"
+          >
+            <span>Комментарий к главе: цена финансового партнёрства</span>
+            <span data-note-icon>Показать</span>
+          </button>
+          <div class="commentary-box__body" id="note-03" hidden>
+            <p>
+              Моэм удивительно трезво описывает устройство лондонского Вест-Энда 1920–1930-х годов: за блистательными афишами, бархатными портьерами и именами звёзд всегда стоят расчёт, аренда зала, поиск ангелов-инвесторов и строгий учёт каждого шиллинга. Именно в этой деловой атмосфере брак Джулии и Майкла превращается в идеальное коммерческое предприятие — прочное, приносящее славу, но лишённое живого жара.
+            </p>
+          </div>
+        </div>
+
+        <section class="cast-section" aria-label="Лица и места этой главы">
+          <h2 class="cast-section__title">Лица и места этой главы</h2>
+          <div class="cast-chips">
+            <a class="cast-chip" href="personazhi.html#julia">Джулия Лэмберт</a>
+            <a class="cast-chip" href="personazhi.html#michael">Майкл Госселин</a>
+            <a class="cast-chip" href="personazhi.html#dolly">Долли де Фриз</a>
+            <a class="cast-chip" href="personazhi.html#evie">Иви</a>
+            <a class="cast-chip" href="personazhi.html#tom">Том Феннел</a>
+            <a class="cast-chip" href="personazhi.html#siddons">Театр «Сиддонс»</a>
+          </div>
+        </section>
+
+        <nav class="chapter-pager" aria-label="Навигация по главам">
+          <a class="pager-card" href="glava-02.html" data-prev-chapter>
+            <span class="pager-card__dir">← Предыдущая</span>
+            <span class="pager-card__name">Глава 2. Мидлпул и Джимми Лэнгтон</span>
+          </a>
+          <a class="pager-card pager-card--center" href="index.html">Оглавление</a>
+          <a class="pager-card pager-card--next" href="glava-04.html" data-next-chapter>
+            <span class="pager-card__dir">Далее →</span>
+            <span class="pager-card__name">Глава 4. Чай в гримёрной и квартира Тома</span>
+          </a>
+        </nav>
+
+        <p class="keyboard-hint">Для перелистывания можно использовать клавиши ← и →</p>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <p>«Театр» — Уильям Сомерсет Моэм (1937). Акт I, глава 3.</p>
+        <nav class="site-footer__nav" aria-label="Нижняя навигация">
+          <a href="index.html">Оглавление</a>
+          <a href="personazhi.html">Герои и места</a>
+          <a href="o-romane.html">О романе</a>
+          <a href="epilog.html">Послесловие</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

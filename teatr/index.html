@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Театр — Уильям Сомерсет Моэм</title>
+    <meta
+      name="description"
+      content="Роман Уильяма Сомерсета Моэма «Театр» (1937): двенадцать глав-эпизодов, послесловие, словарь действующих лиц и очерк о замысле книги."
+    />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("theatre_reader_theme");
+          if (t === "paper" || t === "sepia" || t === "night") {
+            document.documentElement.setAttribute("data-theme", t);
+          }
+          var fs = parseInt(localStorage.getItem("theatre_reader_fontsize"), 10);
+          if (fs >= 15 && fs <= 24) {
+            document.documentElement.style.setProperty("--reader-font-size", fs + "px");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="reader.js" defer></script>
+  </head>
+  <body>
+    <div class="reading-progress" aria-hidden="true">
+      <div class="reading-progress__fill" id="reading-progress-fill"></div>
+    </div>
+
+    <header class="topbar">
+      <div class="topbar__inner">
+        <div class="topbar__brand">
+          <a class="topbar__home" href="index.html">Театр</a>
+          <nav class="topbar__nav" aria-label="Разделы издания">
+            <a class="topbar__link" href="index.html" aria-current="page">Оглавление</a>
+            <a class="topbar__link" href="personazhi.html">Герои и места</a>
+            <a class="topbar__link" href="o-romane.html">О романе</a>
+          </nav>
+        </div>
+
+        <div class="topbar__controls" aria-label="Настройки чтения">
+          <div class="control-group" role="group" aria-label="Тема оформления">
+            <button type="button" class="ctrl-btn" data-theme-btn="paper" aria-pressed="true" title="Светлая бумага">
+              <span class="theme-dot theme-dot--paper" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Бумага</span>
+            </button>
+            <button type="button" class="ctrl-btn" data-theme-btn="sepia" aria-pressed="false" title="Тёплая сепия">
+              <span class="theme-dot theme-dot--sepia" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Сепия</span>
+            </button>
+            <button type="button" class="ctrl-btn" data-theme-btn="night" aria-pressed="false" title="Вечерний зал">
+              <span class="theme-dot theme-dot--night" aria-hidden="true"></span>
+              <span class="ctrl-label-hide-sm">Вечер</span>
+            </button>
+          </div>
+
+          <div class="control-group" role="group" aria-label="Размер шрифта">
+            <button type="button" class="ctrl-btn" data-font-down aria-label="Уменьшить шрифт" title="Уменьшить шрифт">A−</button>
+            <span class="ctrl-btn" data-font-label style="pointer-events:none;min-width:2.7rem;justify-content:center">19px</span>
+            <button type="button" class="ctrl-btn" data-font-up aria-label="Увеличить шрифт" title="Увеличить шрифт">A+</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <section class="hero">
+        <div>
+          <p class="hero__eyebrow">Уильям Сомерсет Моэм</p>
+          <h1 class="hero__title">
+            Театр<span class="hero__year">1937</span>
+          </h1>
+          <p class="hero__lead">
+            Ироничный и глубокий роман о блеске лондонского Вест-Энда, страсти на склоне сорока шести лет, холодной власти таланта и вечном споре между жизнью и игрой. Двенадцать глав-эпизодов — от кабинета в «Сиддонс-театре» до одинокого ужина в ресторане «Беркли», — послесловие и подробный словарь действующих лиц.
+          </p>
+          <blockquote class="hero__epigraph">
+            <p>
+              «Все остальные люди — лишь наше сырьё. Мы извлекаем смысл из их суетного существования. Мы берём их неловкие чувства и облекаем в красоту… Только мы, артисты, подлинно реальны».
+            </p>
+          </blockquote>
+
+          <div class="hero__actions">
+            <a class="btn-primary" href="glava-01.html">Начать чтение</a>
+            <a class="btn-secondary" href="glava-01.html" data-resume-btn hidden>Продолжить с закладки</a>
+            <a class="btn-secondary" href="personazhi.html">Герои и театр «Сиддонс»</a>
+          </div>
+        </div>
+
+        <figure class="hero__illustration" aria-label="Лондонская сцена: занавес, рампа и луч прожектора">
+          <svg viewBox="0 0 400 270" role="img" aria-label="Сцена театра Сиддонс: алый занавес, арочный портал, луч рампы, зеркало в гримёрной и роза">
+            <rect x="0" y="0" width="400" height="270" rx="8" fill="var(--svg-stage)" />
+            <!-- Spotlight cone -->
+            <polygon points="200,18 92,226 308,226" fill="var(--svg-beam)" />
+            <!-- Proscenium arch -->
+            <path
+              d="M28 242 V64 C28 32 95 16 200 16 C305 16 372 32 372 64 V242"
+              fill="none"
+              stroke="var(--svg-gold)"
+              stroke-width="2.5"
+            />
+            <path
+              d="M40 242 V72 C40 44 102 28 200 28 C298 28 360 44 360 72 V242"
+              fill="none"
+              stroke="var(--svg-gold)"
+              stroke-width="1"
+              opacity="0.7"
+            />
+            <!-- Draped curtains -->
+            <path d="M18 14 H145 C132 82 95 128 56 172 V245 H18 Z" fill="var(--svg-curtain)" />
+            <path d="M18 14 H88 C78 72 52 124 18 158 Z" fill="var(--svg-curtain-dark)" opacity="0.5" />
+            <path d="M382 14 H255 C268 82 305 128 344 172 V245 H382 Z" fill="var(--svg-curtain)" />
+            <path d="M382 14 H312 C322 72 348 124 382 158 Z" fill="var(--svg-curtain-dark)" opacity="0.5" />
+            <!-- Valance -->
+            <path d="M18 14 Q110 56 200 32 Q290 56 382 14 Z" fill="var(--svg-curtain-dark)" />
+            <!-- Stage floor -->
+            <line x1="20" y1="226" x2="380" y2="226" stroke="var(--svg-gold)" stroke-width="1.6" />
+            <path d="M18 226 H382 V256 H18 Z" fill="var(--svg-ink)" opacity="0.08" />
+            <!-- Dressing mirror / theatre emblem -->
+            <ellipse cx="200" cy="126" rx="34" ry="48" fill="none" stroke="var(--svg-gold)" stroke-width="2.2" />
+            <ellipse cx="200" cy="126" rx="28" ry="41" fill="none" stroke="var(--svg-gold)" stroke-width="0.9" opacity="0.7" />
+            <!-- Stylized comedy & tragedy silhouettes inside / beside -->
+            <path d="M184 114 q8 -5 14 0" fill="none" stroke="var(--svg-ink)" stroke-width="1.8" stroke-linecap="round" />
+            <path d="M204 114 q7 -5 12 0" fill="none" stroke="var(--svg-ink)" stroke-width="1.8" stroke-linecap="round" />
+            <path d="M188 136 q12 10 24 0" fill="none" stroke="var(--svg-curtain)" stroke-width="2" stroke-linecap="round" />
+            <!-- Footlights -->
+            <circle cx="130" cy="226" r="3" fill="var(--svg-gold)" />
+            <circle cx="165" cy="226" r="3.4" fill="var(--svg-gold)" />
+            <circle cx="200" cy="226" r="4" fill="var(--svg-gold)" />
+            <circle cx="235" cy="226" r="3.4" fill="var(--svg-gold)" />
+            <circle cx="270" cy="226" r="3" fill="var(--svg-gold)" />
+            <!-- Red silk handkerchief / rose on stage -->
+            <path d="M245 218 q10 -12 20 -2 q-8 8 -20 2 Z" fill="var(--svg-curtain)" />
+            <path d="M254 220 l18 4" stroke="var(--svg-gold)" stroke-width="1.4" stroke-linecap="round" />
+          </svg>
+        </figure>
+      </section>
+
+      <div class="progress-banner" aria-label="Ход чтения">
+        <div class="progress-banner__meter">
+          <span>Прочитано разделов: <strong data-read-count>0</strong> из <strong data-read-total>13</strong></span>
+          <div class="progress-bar-inline" aria-hidden="true">
+            <div class="progress-bar-inline__fill" data-read-bar></div>
+          </div>
+        </div>
+        <button type="button" class="progress-reset" data-reset-progress>Сбросить отметки</button>
+      </div>
+
+      <section class="toc" id="toc" aria-label="Оглавление">
+        <section class="toc__act" data-group="act-1">
+          <h2 class="toc__act-title">
+            <span>Акт I. Примадонна и бухгалтер</span>
+            <span class="toc__act-meta">Главы I–XIII романа</span>
+          </h2>
+          <ol class="toc__list">
+            <li>
+              <a class="toc__link" href="glava-01.html">
+                <span class="toc__num">01</span>
+                <span class="toc__body">
+                  <span class="toc__title">Кабинет в «Сиддонс-театре»</span>
+                  <span class="toc__desc">Сорокашестилетняя Джулия Лэмберт на вершине славы; самодовольный Майкл Госселин и застенчивый молодой бухгалтер Том Феннел, приглашённый на ленч.</span>
+                </span>
+                <span class="toc__aside">
+                  <span>глава 1</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="toc__link" href="glava-02.html">
+                <span class="toc__num">02</span>
+                <span class="toc__body">
+                  <span class="toc__title">Мидлпул и Джимми Лэнгтон</span>
+                  <span class="toc__desc">Детство на острове Джерси, уроки тётушки Керри, суровая репертуарная школа Джимми Лэнгтона и пылкая юная влюблённость в красавца Майкла.</span>
+                </span>
+                <span class="toc__aside">
+                  <span>главы 2–5</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="toc__link" href="glava-03.html">
+                <span class="toc__num">03</span>
+                <span class="toc__body">
+                  <span class="toc__title">Долли де Фриз и рождение «Сиддонса»</span>
+                  <span class="toc__desc">Возвращение с фронта, угасшее чувство к мужу, меценатство влюблённой в театр Долли де Фриз, покорение Вест-Энда и преданная камеристка Иви.</span>
+                </span>
+                <span class="toc__aside">
+                  <span>главы 6–8</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="toc__link" href="glava-04.html">
+                <span class="toc__num">04</span>
+                <span class="toc__body">
+                  <span class="toc__title">Чай в гримёрной и квартира Тома</span>
+                  <span class="toc__desc">Белые цветы от поклонника, прогулка с лордом Чарльзом Тэммерли и неожиданная буря страсти в скромной холостяцкой комнате двадцатитрёхлетнего клерка.</span>
+                </span>
+                <span class="toc__aside">
+                  <span>главы 9–13</span>
+                </span>
+              </a>
+            </li>
+          </ol>
+        </section>
+
+        <section class="toc__act" data-group="act-2">
+          <h2 class="toc__act-title">
+            <span>Акт II. Поклонение, тщеславие и ревность</span>
+            <span class="toc__act-meta">Главы XIV–XXI романа</span>
+          </h2>
+          <ol class="toc__list">
+            <li>
+              <a class="toc__link" href="glava-05.html">
+                <span class="toc__num">05</span>
+                <span class="toc__body">
+                  <span class="toc__title">Молодость взаймы: подарки и свет</span>
+                  <span class="toc__desc">Джулия вводит Тома в лондонские гостиные, заказывает ему фраки и оплачивает счета — а в зеркале всё чаще слышит шепот тревоги о разнице лет.</span>
+                </span>
+                <span class="toc__aside">
+                  <span>главы 14–15</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="toc__link" href="glava-06.html">
+                <span class="toc__num">06</span>
+                <span class="toc__body">
+                  <span class="toc__title">Лето в Тэплоу: усадьба и Роджер</span>
+                  <span class="toc__desc">Загородные каникулы приносят унижение: Том предпочитает теннис, гольф и беседы с восемнадцатилетним Роджером ночным ожиданиям Джулии.</span>
+                </span>
+                <span class="toc__aside">
+                  <span>главы 16–18</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="toc__link" href="glava-07.html">
+                <span class="toc__num">07</span>
+                <span class="toc__body">
+                  <span class="toc__title">Оскорбительное письмо и примирение</span>
+                  <span class="toc__desc">Язвительное послание Джулии оборачивается бунтом: Том возвращает чеки, запонки и портсигар, заставляя гордую звезду самой искать примирения.</span>
+                </span>
+                <span class="toc__aside">
+                  <span>главы 19–20</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="toc__link" href="glava-08.html">
+                <span class="toc__num">08</span>
+                <span class="toc__body">
+                  <span class="toc__title">Джоан Денвер и Эвис Крайтон</span>
+                  <span class="toc__desc">Признание Роджера, убогий дневной спектакль, на котором Том любуется молоденькой Эвис Крайтон, и коварное обещание Джулии дать сопернице роль.</span>
+                </span>
+                <span class="toc__aside">
+                  <span>глава 21</span>
+                </span>
+              </a>
+            </li>
+          </ol>
+        </section>
+
+        <section class="toc__act" data-group="act-3">
+          <h2 class="toc__act-title">
+            <span>Акт III. Испытание сценой и триумф в «Беркли»</span>
+            <span class="toc__act-meta">Главы XXII–XXIX романа</span>
+          </h2>
+          <ol class="toc__list">
+            <li>
+              <a class="toc__link" href="glava-09.html">
+                <span class="toc__num">09</span>
+                <span class="toc__body">
+                  <span class="toc__title">Сен-Мало и «старая» правда матери</span>
+                  <span class="toc__desc">Болезненная игра разрушает спектакль; Джулия бежит во Францию к матери и тётушке Керри, но в тихой гостиной её лондонская слава не стоит и гроша.</span>
+                </span>
+                <span class="toc__aside">
+                  <span>главы 22–23</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="toc__link" href="glava-10.html">
+                <span class="toc__num">10</span>
+                <span class="toc__body">
+                  <span class="toc__title">Опыт с Чарльзом и ночной Лондон</span>
+                  <span class="toc__desc">Джулия пытается отдаться преданному сэру Чарльзу Тэммерли, а затем в гриме уличной женщины выходит в сумерки — но встречает лишь просьбу об автографе.</span>
+                </span>
+                <span class="toc__aside">
+                  <span>главы 24–25</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="toc__link" href="glava-11.html">
+                <span class="toc__num">11</span>
+                <span class="toc__body">
+                  <span class="toc__title">«В наше время» и правда Роджера</span>
+                  <span class="toc__desc">Репетиции новой пьесы и тяжёлый разговор с сыном: «Вы всегда играете, мама. Я боялся открыть дверь в пустую комнату и никого там не найти».</span>
+                </span>
+                <span class="toc__aside">
+                  <span>главы 26–27</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="toc__link" href="glava-12.html">
+                <span class="toc__num">12</span>
+                <span class="toc__body">
+                  <span class="toc__title">Премьера, разгром соперницы и ужин в «Беркли»</span>
+                  <span class="toc__desc">Холодное прощание с Томом, гениальная импровизация с красным платком, десять выходов на бис и одинокий бифштекс с пивом — торжество подлинного искусства.</span>
+                </span>
+                <span class="toc__aside">
+                  <span>главы 28–29</span>
+                </span>
+              </a>
+            </li>
+          </ol>
+        </section>
+
+        <section class="toc__act" data-group="act-fin">
+          <h2 class="toc__act-title">
+            <span>Послесловие и справочник</span>
+            <span class="toc__act-meta">Контекст и путеводитель</span>
+          </h2>
+          <ol class="toc__list">
+            <li>
+              <a class="toc__link" href="epilog.html">
+                <span class="toc__num">★</span>
+                <span class="toc__body">
+                  <span class="toc__title">Послесловие. Маска, реальность и судьба романа</span>
+                  <span class="toc__desc">Зачем Моэм перевернул шекспировскую формулу, почему победа Джулии двойственна и как «Театр» жил на сцене и в кино.</span>
+                </span>
+                <span class="toc__aside">
+                  <span>послесловие</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="toc__link" href="personazhi.html">
+                <span class="toc__num">§</span>
+                <span class="toc__body">
+                  <span class="toc__title">Действующие лица и места</span>
+                  <span class="toc__desc">Словарь всех героев, театральных фигур и географии романа — от Мидлпула и Джерси до Сент-Джеймс-стрит и Тэплоу.</span>
+                </span>
+                <span class="toc__aside">
+                  <span>справочник</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="toc__link" href="o-romane.html">
+                <span class="toc__num">¶</span>
+                <span class="toc__body">
+                  <span class="toc__title">О романе: история создания и поэтика</span>
+                  <span class="toc__desc">От последнего занавеса драматурга Моэма к прозе 1937 года, спор о прототипах, отклики критики и классические экранизации.</span>
+                </span>
+                <span class="toc__aside">
+                  <span>очерк</span>
+                </span>
+              </a>
+            </li>
+          </ol>
+        </section>
+
+        <p class="toc__note">
+          Роман Сомерсета Моэма состоит из двадцати девяти глав; в этом издании они собраны в двенадцать связных актовых эпизодов с ключевыми сценами, комментариями и перекрёстным указателем героев.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <p>
+          <strong>«Театр»</strong> (Theatre) — Уильям Сомерсет Моэм, 1937. Многостраничное литературное издание-путеводитель: три акта, двенадцать глав-эпизодов, послесловие, словарь персонажей и очерк о романе.
+        </p>
+        <p>
+          Настройки темы оформления, размер шрифта, прочитанные главы и закладка сохраняются локально и работают без подключения к сети.
+        </p>
+        <nav class="site-footer__nav" aria-label="Нижняя навигация">
+          <a href="index.html">Оглавление</a>
+          <a href="glava-01.html">Глава 1</a>
+          <a href="glava-12.html">Финал</a>
+          <a href="epilog.html">Послесловие</a>
+          <a href="personazhi.html">Герои и места</a>
+          <a href="o-romane.html">О романе</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
