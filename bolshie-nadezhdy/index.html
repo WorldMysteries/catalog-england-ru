@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Большие надежды — Чарльз Диккенс · читальное издание</title>
+<meta name="description" content="Чарльз Диккенс, «Большие надежды». Выпуск первый: Кентские болота, главы I–VI. Удобное чтение с настройкой полосы, четырьмя оформлениями, закладками и словарём эпохи.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500;1,700&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/reader.css">
+<script>
+  try {
+    var s = JSON.parse(localStorage.getItem('ge:settings:v1') || '{}');
+    if (s.theme) document.documentElement.dataset.theme = s.theme;
+    if (s.size) document.documentElement.style.setProperty('--rd-size', s.size + 'px');
+    if (s.width) document.documentElement.style.setProperty('--rd-measure', s.width + 'rem');
+  } catch (e) {}
+</script>
+<style>
+  .hero-art{filter:saturate(.92)}
+  .hero-inner{position:relative}
+  .edition-note{
+    display:grid; grid-template-columns:auto 1fr; gap:20px; align-items:center;
+    border:1px solid var(--rule); background:var(--surface); padding:22px 24px; margin-top:26px;
+  }
+  .edition-note .seal{
+    width:74px; height:74px; border-radius:50%; display:grid; place-items:center; text-align:center;
+    border:1px dashed var(--oxblood); color:var(--oxblood); font-family:var(--display); font-size:12px; line-height:1.2;
+    background:radial-gradient(circle at 40% 30%,color-mix(in srgb,var(--brass) 22%,transparent),transparent 70%);
+  }
+  .edition-note p{margin:0; font-size:14.5px; color:var(--ink-2); line-height:1.65}
+  .feature-num{font-family:var(--display); font-size:13px; color:var(--brass); letter-spacing:.2em}
+  @media (max-width:860px){ .edition-note{grid-template-columns:1fr} }
+</style>
+</head>
+<body data-page="home">
+
+<main>
+  <!-- ОБЛОЖКА -->
+  <section class="hero">
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#1d2b33"/>
+            <stop offset="42%" stop-color="#3b3a3a"/>
+            <stop offset="70%" stop-color="#7b4a34"/>
+            <stop offset="100%" stop-color="#2b2a2c"/>
+          </linearGradient>
+          <linearGradient id="river" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#b8a68c"/><stop offset="100%" stop-color="#5d5a55"/>
+          </linearGradient>
+          <linearGradient id="marshGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#26332f"/><stop offset="100%" stop-color="#141b1a"/>
+          </linearGradient>
+          <radialGradient id="glow"><stop offset="0%" stop-color="#ffce7a" stop-opacity=".85"/><stop offset="100%" stop-color="#ffce7a" stop-opacity="0"/></radialGradient>
+          <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+          <filter id="soft2"><feGaussianBlur stdDeviation="34"/></filter>
+        </defs>
+
+        <rect width="1600" height="900" fill="url(#sky)"/>
+        <circle cx="1210" cy="330" r="180" fill="url(#glow)" opacity=".55"/>
+        <circle cx="1210" cy="330" r="46" fill="#f0c078" opacity=".8"/>
+        <g opacity=".5" fill="#8e2a20">
+          <rect x="820" y="286" width="780" height="9" rx="4"/>
+          <rect x="960" y="316" width="640" height="6" rx="3"/>
+          <rect x="700" y="352" width="900" height="12" rx="6" opacity=".7"/>
+          <rect x="1040" y="386" width="560" height="7" rx="3" opacity=".8"/>
+        </g>
+        <g opacity=".38" fill="#12181c">
+          <rect x="640" y="240" width="960" height="14" rx="7"/>
+          <rect x="880" y="204" width="720" height="10" rx="5"/>
+        </g>
+        <!-- дальний берег и река -->
+        <path d="M0 452h1600v14H0z" fill="#3a3c3c"/>
+        <path d="M0 466h1600v40H0z" fill="url(#river)" opacity=".75"/>
+        <!-- болота -->
+        <path d="M0 500c220-16 380 12 620 6s420-26 640-10 340 8 340 8v396H0z" fill="url(#marshGrad)"/>
+        <path d="M0 560c260 22 520-18 760-4s520 34 840 6v338H0z" fill="#101614" opacity=".85"/>
+        <!-- дамба -->
+        <path d="M120 900c180-160 300-240 520-330" stroke="#2c332e" stroke-width="16" fill="none" opacity=".7"/>
+        <!-- батарея -->
+        <path d="M980 520c60-34 150-36 210-4l6 22H974z" fill="#1a221f"/>
+        <rect x="1064" y="498" width="52" height="12" rx="5" fill="#0d1211"/>
+        <!-- маяк -->
+        <g>
+          <rect x="1418" y="404" width="8" height="106" fill="#0e1413"/>
+          <rect x="1402" y="382" width="40" height="26" rx="4" fill="#0e1413"/>
+          <circle class="beacon" cx="1422" cy="394" r="30" fill="url(#glow)"/>
+        </g>
+        <!-- виселица -->
+        <g fill="#0b100f">
+          <rect x="1268" y="356" width="9" height="158"/>
+          <rect x="1268" y="356" width="66" height="8"/>
+          <rect x="1327" y="364" width="3" height="34"/>
+          <path d="M1322 398c8-4 14 2 12 10s-10 12-14 6 0-14 2-16z"/>
+          <path d="M1328 404c-6 12-4 26 2 36" stroke="#0b100f" stroke-width="3" fill="none"/>
+        </g>
+        <!-- церковь -->
+        <g fill="#0d1312">
+          <rect x="196" y="392" width="76" height="122"/>
+          <path d="M196 392l38-42 38 42z"/>
+          <rect x="228" y="330" width="6" height="24"/>
+          <rect x="218" y="338" width="26" height="5"/>
+          <rect x="150" y="452" width="180" height="62"/>
+          <path d="M150 452l90-32 90 32z" opacity=".9"/>
+        </g>
+        <!-- ограда и надгробия -->
+        <g fill="#0a0f0e">
+          <rect x="60" y="556" width="620" height="6"/>
+          <g>
+            <path d="M110 556v-46a17 17 0 0 1 34 0v46z"/>
+            <path d="M186 556v-58a20 20 0 0 1 40 0v58z"/>
+            <path d="M262 556v-30a12 12 0 0 1 24 0v30z"/>
+            <path d="M300 556v-26a11 11 0 0 1 22 0v26z"/>
+            <path d="M336 556v-30a12 12 0 0 1 24 0v30z"/>
+            <path d="M374 556v-25a10 10 0 0 1 20 0v25z"/>
+            <path d="M410 556v-28a11 11 0 0 1 22 0v28z"/>
+          </g>
+        </g>
+        <!-- фигура мальчика -->
+        <g fill="#07100e" opacity=".95">
+          <ellipse cx="486" cy="540" rx="9" ry="10"/>
+          <path d="M478 550h17l6 34h-9l-3-18-4 18h-10z"/>
+        </g>
+        <!-- туман -->
+        <g filter="url(#soft2)" opacity=".5">
+          <ellipse class="fog" cx="700" cy="530" rx="620" ry="42" fill="#c9c2b2"/>
+          <ellipse class="fog f2" cx="1180" cy="580" rx="540" ry="36" fill="#b9b3a4"/>
+          <ellipse class="fog f3" cx="400" cy="620" rx="520" ry="46" fill="#a9a396"/>
+        </g>
+        <g filter="url(#soft)" opacity=".28">
+          <ellipse class="fog f2" cx="900" cy="700" rx="700" ry="60" fill="#8f8a7e"/>
+        </g>
+        <!-- птицы -->
+        <g stroke="#0e1413" stroke-width="3" fill="none" opacity=".75">
+          <path d="M900 250c8-8 14-8 22 0M922 250c8-8 14-8 22 0"/>
+          <path d="M1010 214c6-6 11-6 17 0M1027 214c6-6 11-6 17 0"/>
+        </g>
+      </svg>
+    </div>
+    <div class="hero-veil"></div>
+
+    <div class="wrap hero-grid">
+      <div class="hero-inner">
+        <p class="eyebrow">Чарльз Диккенс · 1860–1861 · Great Expectations</p>
+        <h1 class="hero-title">Большие<em>надежды</em></h1>
+        <p class="hero-sub">Роман воспитания о мальчике с кентских болот, о цепи на чужой ноге и о цене чужого покровительства. Выпуск первый — шесть глав, от погоста в сочельник до факелов, погасших в чёрной воде.</p>
+        <div class="hero-meta">
+          <span class="chip"><span class="dot"></span> Выпуск I · <b>Кентские болота</b></span>
+          <span class="chip">Главы <b>I–VI</b></span>
+          <span class="chip"><b id="stat-time">73 мин</b> чтения</span>
+          <span class="chip">Классический русский перевод</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn" id="btn-continue" href="glava-1.html">Начать чтение</a>
+          <a class="btn ghost" href="#oglavlenie">Оглавление выпуска</a>
+          <a class="btn ghost" href="slovar.html">Словарь эпохи</a>
+        </div>
+        <blockquote class="hero-quote">
+          «…что плоская тёмная даль за оградой, вся изрезанная дамбами, плотинами и шлюзами, — это болота; что замыкающая их свинцовая полоска — река; далёкое логово, где родится свирепый ветер, — море».
+          <span>Глава I · первое впечатление от мира</span>
+        </blockquote>
+      </div>
+
+      <aside class="cover-card" id="cover" aria-label="Обложка выпуска">
+        <div class="cover-lantern" aria-hidden="true"></div>
+        <div style="position:relative;z-index:2">
+          <div class="cc-top">Charles Dickens</div>
+          <h3>Большие<em>надежды</em></h3>
+          <div class="cc-line"></div>
+          <p>Выпуск первый<br>Кентские болота · главы I–VI</p>
+        </div>
+        <div style="position:relative;z-index:2">
+          <div class="cc-line"></div>
+          <div class="cc-foot"><span>All the Year Round</span><span>1860</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ПОЛОСА СТАТИСТИКИ -->
+  <section class="wrap" style="padding-bottom:10px">
+    <div class="stat-strip reveal">
+      <div class="stat">
+        <b id="stat-progress">0%</b><span>Ваш прогресс</span>
+        <div class="mini-bar" style="width:100%;margin-top:12px"><i id="stat-progress-bar"></i></div>
+      </div>
+      <div class="stat"><b id="stat-minutes">0</b><span>Минут прочитано</span><i>считается, пока открыта глава</i></div>
+      <div class="stat"><b id="stat-bm">0</b><span>Закладок</span><i><a href="zakladki.html">открыть тетрадь →</a></i></div>
+      <div class="stat"><b id="stat-words">13,2 тыс.</b><span>Слов в выпуске</span><i>шесть глав, один рождественский день</i></div>
+    </div>
+  </section>
+
+  <!-- ОГЛАВЛЕНИЕ -->
+  <section class="sec" id="oglavlenie">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">Оглавление</p>
+          <h2>Шесть глав одного Рождества</h2>
+          <p>Каждая глава — отдельная страница с постоянным местом чтения, настройкой полосы и словарными сносками прямо в тексте.</p>
+        </div>
+        <a class="btn ghost" href="o-romane.html">Как выходил роман</a>
+      </div>
+
+      <div class="search-box reveal" style="margin-bottom:26px">
+        <svg class="s-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg>
+        <input id="search" type="search" placeholder="Поиск по изданию: паштет, подпилок, Памблчук, баржа…" aria-label="Поиск по изданию" autocomplete="off">
+        <button class="s-clear" id="search-clear" type="button" style="display:none" aria-label="Очистить">×</button>
+      </div>
+      <div class="search-results" id="search-results"></div>
+
+      <div class="toc-list" style="margin-top:26px">
+        <a class="toc-item reveal" href="glava-1.html" data-ch="1">
+          <span class="num">I<small>глава</small></span>
+          <span>
+            <h3>Могилы и человек с цепью</h3>
+            <p>Сочельник на кентском погосте. Пип разглядывает надгробия родителей — и из-за паперти вырастает беглый каторжник, которому нужны подпилок и еда.</p>
+            <span class="meta"><span>Церковный погост у болот</span><span>·</span><span>зимний вечер</span><span>·</span><em>8 мин</em></span>
+          </span>
+          <span class="toc-side"><span class="state-pill">Не начато</span><span class="mini-bar"><i></i></span>
+            <button class="bm-toggle" data-bm-ch="1" type="button" title="Закладка на главу" aria-label="Закладка на главу I"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></button>
+          </span>
+        </a>
+
+        <a class="toc-item reveal" href="glava-2.html" data-ch="2">
+          <span class="num">II<small>глава</small></span>
+          <span>
+            <h3>Хлеб с маслом и Щекотун</h3>
+            <p>Кузница, очаг и «воспитание своими руками». Пип прячет ломоть в штанину, глотает дегтярную воду и месит рождественский пудинг с грузом на ноге.</p>
+            <span class="meta"><span>Дом и кузница Джо Гарджери</span><span>·</span><span>тот же вечер</span><span>·</span><em>14 мин</em></span>
+          </span>
+          <span class="toc-side"><span class="state-pill">Не начато</span><span class="mini-bar"><i></i></span>
+            <button class="bm-toggle" data-bm-ch="2" type="button" title="Закладка на главу" aria-label="Закладка на главу II"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></button>
+          </span>
+        </a>
+
+        <a class="toc-item reveal" href="glava-3.html" data-ch="3">
+          <span class="num">III<small>глава</small></span>
+          <span>
+            <h3>Туман, паштет и подпилок</h3>
+            <p>Кража из кладовой, бег сквозь туман, чужой каторжник в широкополой шляпе — и завтрак на старой батарее, во время которого беглец узнаёт о своём враге.</p>
+            <span class="meta"><span>Болота, старая батарея</span><span>·</span><span>рождественское утро</span><span>·</span><em>11 мин</em></span>
+          </span>
+          <span class="toc-side"><span class="state-pill">Не начато</span><span class="mini-bar"><i></i></span>
+            <button class="bm-toggle" data-bm-ch="3" type="button" title="Закладка на главу" aria-label="Закладка на главу III"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></button>
+          </span>
+        </a>
+
+        <a class="toc-item reveal" href="glava-4.html" data-ch="4">
+          <span class="num">IV<small>глава</small></span>
+          <span>
+            <h3>Рождественский обед</h3>
+            <p>Гости, поучения о свинине и неблагодарных детях, дёготь в бренди дяди Памблчука. Праздник кончается, когда в дверях вырастают солдаты с наручниками.</p>
+            <span class="meta"><span>Кухня и парадная гостиная</span><span>·</span><span>рождественский полдень</span><span>·</span><em>17 мин</em></span>
+          </span>
+          <span class="toc-side"><span class="state-pill">Не начато</span><span class="mini-bar"><i></i></span>
+            <button class="bm-toggle" data-bm-ch="4" type="button" title="Закладка на главу" aria-label="Закладка на главу IV"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></button>
+          </span>
+        </a>
+
+        <a class="toc-item reveal" href="glava-5.html" data-ch="5">
+          <span class="num">V<small>глава</small></span>
+          <span>
+            <h3>Облава на болотах</h3>
+            <p>Джо чинит наручники, отряд уходит в сумерки, а в канаве дерутся двое беглецов. Пип боится, что его сочтут доносчиком, — и молча просит прощения.</p>
+            <span class="meta"><span>Кузница, болота, канава у реки</span><span>·</span><span>от полудня до ночи</span><span>·</span><em>16 мин</em></span>
+          </span>
+          <span class="toc-side"><span class="state-pill">Не начато</span><span class="mini-bar"><i></i></span>
+            <button class="bm-toggle" data-bm-ch="5" type="button" title="Закладка на главу" aria-label="Закладка на главу V"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></button>
+          </span>
+        </a>
+
+        <a class="toc-item reveal" href="glava-6.html" data-ch="6">
+          <span class="num">VI<small>глава</small></span>
+          <span>
+            <h3>Молчание у очага</h3>
+            <p>Каторжник берёт кражу на себя. Факелы гаснут в воде, Пип засыпает на плече у Джо — и решает никогда не признаваться в том, что сделал.</p>
+            <span class="meta"><span>Пристань, плавучая тюрьма, кухня</span><span>·</span><span>ночь Рождества</span><span>·</span><em>9 мин</em></span>
+          </span>
+          <span class="toc-side"><span class="state-pill">Не начато</span><span class="mini-bar"><i></i></span>
+            <button class="bm-toggle" data-bm-ch="6" type="button" title="Закладка на главу" aria-label="Закладка на главу VI"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></button>
+          </span>
+        </a>
+      </div>
+
+      <div class="edition-note reveal">
+        <div class="seal">ВЫПУСК<br>ПЕРВЫЙ</div>
+        <p>«Большие надежды» выходили еженедельными выпусками в журнале Диккенса «Круглый год» с 1 декабря 1860 по 3 августа 1861 года. Издание следует этому ритму: первый выпуск — болотное детство Пипа, главы I–VI, где ещё не названо ни одно имя будущего покровителя. Продолжение — <a href="o-romane.html#timeline">в хронике публикации</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- УДОБСТВО ЧТЕНИЯ -->
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">Читальная комната</p>
+          <h2>Страница подстраивается под вас</h2>
+          <p>Панель настройки всегда рядом с текстом: всё меняется на лету и запоминается до следующего раза.</p>
+        </div>
+        <a class="btn" href="glava-1.html">Открыть главу I</a>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal">
+          <div class="glyph"><svg viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h10M18 18h2"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="16" cy="18" r="2"/></svg></div>
+          <span class="feature-num">01</span>
+          <h3>Полоса набора</h3>
+          <p>Кегль, интерлиньяж, длина строки, четыре гарнитуры, выключка по формату, красная строка и переносы. Двенадцать настроек, ни одной спрятанной в глубине меню.</p>
+        </article>
+        <article class="card reveal">
+          <div class="glyph"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2"/></svg></div>
+          <span class="feature-num">02</span>
+          <h3>Четыре оформления</h3>
+          <p>Бумага, сепия, ночь и контраст — плюс регулятор тёплого света для вечернего чтения. Клавиша <span class="kbd">T</span> переключает их по кругу.</p>
+        </article>
+        <article class="card reveal">
+          <div class="glyph"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></div>
+          <span class="feature-num">03</span>
+          <h3>Закладки и цитаты</h3>
+          <p>Выделите фразу — и она ляжет в тетрадь с указанием главы и места. Тетрадь выгружается файлом и возвращается обратно.</p>
+        </article>
+        <article class="card reveal">
+          <div class="glyph"><svg viewBox="0 0 24 24"><path d="M3 4.5h6a3 3 0 0 1 3 3V21a2.5 2.5 0 0 0-2.5-2.5H3z"/><path d="M21 4.5h-6a3 3 0 0 0-3 3V21a2.5 2.5 0 0 1 2.5-2.5H21z"/></svg></div>
+          <span class="feature-num">04</span>
+          <h3>Словарь эпохи</h3>
+          <p>Подпилок, Щекотун, дёгтярная вода, плавучая тюрьма. Слова, отмеченные пунктиром, раскрываются прямо в тексте — восемнадцать статей с отсылками к главам.</p>
+        </article>
+        <article class="card reveal">
+          <div class="glyph"><svg viewBox="0 0 24 24"><path d="M7 4.5l12 7.5-12 7.5z"/></svg></div>
+          <span class="feature-num">05</span>
+          <h3>Автопрокрутка и линейка</h3>
+          <p>Текст может идти сам, с любой скоростью от 12 до 150 точек в секунду, а линейка чтения удерживает строку. Любое движение руки ставит прокрутку на паузу.</p>
+        </article>
+        <article class="card reveal">
+          <div class="glyph"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg></div>
+          <span class="feature-num">06</span>
+          <h3>Место чтения</h3>
+          <p>Издание помнит абзац, на котором вы остановились, считает минуты и проценты по каждой главе и возвращает вас туда же — без регистраций и серверов.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ЦИТАТА -->
+  <section class="quote-band">
+    <div class="wrap">
+      <blockquote>«Я бы шиллинга не пожалел, если бы им удалось удрать, Пип».</blockquote>
+      <cite>Джо Гарджери · глава V</cite>
+    </div>
+  </section>
+
+  <!-- ПЕРСОНАЖИ -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">Действующие лица</p>
+          <h2>Кто говорит в первом выпуске</h2>
+          <p>Десять голосов: кухня, деревня, болото и корона. Ни одного благодетеля — пока.</p>
+        </div>
+        <a class="btn ghost" href="personazhi.html">Все персонажи</a>
+      </div>
+      <div class="grid-3">
+        <article class="person reveal" data-c="ox"><div class="mono">П</div><div>
+          <h3>Пип</h3><div class="role">Рассказчик</div>
+          <p>Сирота семи лет, который вычитал своих родителей из формы букв на надгробиях — и впервые соврал взрослым, чтобы накормить чужого человека.</p>
+        </div></article>
+        <article class="person reveal" data-c="br"><div class="mono">Дж</div><div>
+          <h3>Джо Гарджери</h3><div class="role">Кузнец</div>
+          <p>«Геркулес и по силе своей, и по слабости». Единственный взрослый, который разговаривает с мальчиком как с равным.</p>
+        </div></article>
+        <article class="person reveal" data-c="ga"><div class="mono">К</div><div>
+          <h3>Беглый каторжник</h3><div class="role">Человек с цепью на ноге</div>
+          <p>Голодный, хромой, страшный — и единственный, кто в этом Рождестве скажет правду вслух, чтобы спасти ребёнка.</p>
+        </div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- О РОМАНЕ -->
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="grid-2">
+        <div class="reveal">
+          <p class="eyebrow">О романе</p>
+          <h2 style="font-size:clamp(26px,3.4vw,38px);margin:14px 0 18px">Роман, написанный против уныния</h2>
+          <div class="prose" style="font-size:16px">
+            <p>Осенью 1860 года Диккенс писал другу, что журнал «Круглый год» теряет читателей из-за слишком длинного романа с продолжением. Он решил спасти его короткой вещью — и за несколько недель переписал начало «Больших надежд», превратив комедию в историю, рассказанную голосом взрослого, который помнит свой детский стыд.</p>
+            <p>Первые шесть глав — образец этой интонации: болото, виселица и плавучая тюрьма даны глазами ребёнка, а смешное и страшное в них неразделимы.</p>
+          </div>
+          <a class="btn ghost" style="margin-top:20px" href="o-romane.html">Хроника, карта и два финала</a>
+        </div>
+        <div class="reveal">
+          <div class="timeline">
+            <div class="tl-item"><b>1 декабря 1860</b><span>Первый выпуск</span><p>В журнале «Круглый год» выходит начало романа — погост, каторжник и обещание принести подпилок.</p></div>
+            <div class="tl-item"><b>3 августа 1861</b><span>Последний выпуск</span><p>Тридцать шесть еженедельных частей. К этому времени у книги уже два финала: написанный первым и переписанный после совета Бульвер-Литтона.</p></div>
+            <div class="tl-item" style="padding-bottom:0"><b>1861 и далее</b><span>По-русски</span><p>Роман печатают в «Отечественных записках» уже в 1861 году; в XX веке его заново переводят А. Кривцова и Е. Ланн, М. Лорие.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="foot"></footer>
+
+<script src="assets/reader.js"></script>
+<script>
+  // Обложка: лёгкий наклон за указателем и параллакс болот
+  (function () {
+    var cover = document.getElementById('cover');
+    var art = document.querySelector('.hero-art');
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce || !cover) return;
+    var raf = null, tx = 0, ty = 0;
+    window.addEventListener('mousemove', function (e) {
+      tx = (e.clientX / window.innerWidth - .5);
+      ty = (e.clientY / window.innerHeight - .5);
+      if (raf) return;
+      raf = requestAnimationFrame(function () {
+        raf = null;
+        cover.style.transform = 'rotate(-1.4deg) rotateY(' + (tx * 7).toFixed(2) + 'deg) rotateX(' + (-ty * 5).toFixed(2) + 'deg) translateY(' + (-ty * 6).toFixed(1) + 'px)';
+        if (art) art.style.transform = 'translate3d(' + (-tx * 16).toFixed(1) + 'px,' + (-ty * 10).toFixed(1) + 'px,0) scale(1.04)';
+      });
+    }, { passive: true });
+    window.addEventListener('scroll', function () {
+      var y = Math.min(window.scrollY, 700);
+      if (art) art.style.opacity = String(Math.max(0, 1 - y / 760));
+    }, { passive: true });
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,2330 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Большие надежды · Чарльз Диккенс</title>
+  <meta name="description" content="Читать роман Чарльза Диккенса «Большие надежды» на русском языке. Три части, 59 глав, указатель героев и мест.">
+  <meta name="theme-color" content="#faf8f1">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23234f43'/%3E%3Cpath d='M16 12Q11 8 5 8V22Q11 22 16 25Q21 22 27 22V8Q21 8 16 12V25' fill='none' stroke='%23fbf9f3' stroke-width='1.7'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Golos+Text:wght@400;500;600&family=PT+Serif:ital@0;1&display=swap">
+  <style id="styles">
+    :root {
+      color-scheme: light;
+      --paper: #fbf9f3;
+      --cover: #f6f1e5;
+      --surface: #fffdf7;
+      --ink: #1d342e;
+      --body: #303932;
+      --muted: #74776c;
+      --rule: #d9d8cc;
+      --faint: #eae6da;
+      --tint: #f0eee4;
+      --pine: #234f43;
+      --on-pine: #fffdf4;
+      --copper: #965832;
+      --gilt: #b57a46;
+      --art: none;
+      --display: 'Cormorant Garamond', 'Times New Roman', serif;
+      --serif: 'PT Serif', Georgia, 'Times New Roman', serif;
+      --sans: 'Golos Text', 'Segoe UI', Arial, sans-serif;
+      --reading-font: var(--serif);
+      --reading-size: 21px;
+      --reading-line: 1.75;
+      --reading-width: 704px;
+      --head: 76px;
+      --page: min(81%, 1160px);
+    }
+    :root[data-theme="sepia"] {
+      --paper: #f1e3c8; --cover: #ecdcbd; --surface: #f6ebd3;
+      --ink: #463323; --body: #4c3925; --muted: #7a644c; --rule: #cebd9e;
+      --faint: #dfcfb3; --tint: #e7d7b9; --pine: #644227; --copper: #8b481f;
+      --art: sepia(.44) brightness(.94);
+    }
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --paper: #182521; --cover: #1b2824; --surface: #202f2a;
+      --ink: #f1ead9; --body: #dfddce; --muted: #a9b5aa; --rule: #40524b;
+      --faint: #30403b; --tint: #283a33; --pine: #b8d9be; --on-pine: #1c302a;
+      --copper: #e2ab77; --gilt: #d09b6b;
+      --art: brightness(.63) saturate(.8);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    html { min-width: 304px; scroll-padding-top: var(--head); scrollbar-color: var(--rule) var(--paper); }
+    body, h1, h2, h3, h4, p, ol, ul, dl, dd, blockquote { margin: 0; padding: 0; }
+    body { font: 400 16px/1.5 var(--sans); background: var(--paper); color: var(--ink); -webkit-font-smoothing: antialiased; }
+    body, .site-head, .cover { transition: color .25s, background-color .25s; }
+    a { text-decoration: none; color: inherit; }
+    button, input { font: inherit; color: inherit; letter-spacing: inherit; }
+    button { background: none; border: 0; padding: 0; cursor: pointer; line-height: inherit; }
+    button:disabled { opacity: .42; cursor: default; }
+    button, a, input, summary { -webkit-tap-highlight-color: transparent; }
+    button, a { touch-action: manipulation; }
+    ::selection { background: #cca36966; }
+    :focus-visible { outline: 2px solid var(--gilt); outline-offset: 4px; border-radius: 3px; }
+    h1, h2, h3 { font-family: var(--display); font-weight: 600; line-height: 1.04; }
+    svg { display: block; flex-shrink: 0; }
+    .i { width: 22px; height: 22px; stroke: currentColor; fill: none; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
+    .wrap { width: var(--page); margin-inline: auto; }
+    .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+    .icon-btn { min-width: 40px; min-height: 40px; border-radius: 50%; display: inline-grid; place-items: center; flex-shrink: 0; transition: color .18s, background-color .18s; }
+    .text-btn { display: inline-flex; align-items: center; gap: 9px; font-size: 15px; line-height: 1.4; font-weight: 500; min-height: 42px; transition: color .2s; }
+    .text-btn .i { width: 20px; height: 20px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; gap: 23px; padding: 0 27px; min-height: 54px; color: var(--on-pine); background: var(--pine); font: 500 16px/1.2 var(--sans); border-radius: 7px; transition: filter .2s, transform .2s; }
+    .button .i { transition: transform .26s cubic-bezier(.2,.75,.2,1); width: 23px; height: 23px; }
+    .button:active { transform: translateY(1px); }
+    .site-head { position: sticky; top: 0; z-index: 5; background: var(--paper); border-bottom: 1px solid var(--rule); }
+    .head-inner { height: calc(var(--head) - 1px); width: min(88.6%, 1320px); margin: auto; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 24px; }
+    .brand { display: inline-flex; gap: 11px; align-items: center; justify-self: start; color: var(--ink); font: 700 32px/1 var(--display); letter-spacing: -.035em; }
+    .brand svg { width: 42px; height: 41px; color: var(--pine); }
+    .main-nav, .tools, .read-nav, .chapter-switch { display: flex; align-items: center; }
+    .main-nav, .tools, .read-nav { font-size: 15px; line-height: 1.3; }
+    .main-nav { height: 100%; gap: clamp(26px, 3.05vw, 52px); }
+    .main-nav a { display: flex; align-items: center; height: 100%; position: relative; transition: color .2s; }
+    .main-nav a::after { content: ''; position: absolute; bottom: -1px; left: 0; right: 0; height: 2px; transform: scaleX(0); background: currentColor; transition: transform .25s; }
+    .main-nav a[aria-current] { color: var(--pine); font-weight: 500; }
+    .main-nav a[aria-current]::after { transform: none; }
+    .tools { justify-self: end; gap: 7px; white-space: nowrap; margin-right: -8px; }
+    .tools .text-btn { font-size: inherit; font-weight: 400; }
+    .tools .i { stroke-width: 1.75; }
+    .sep { background: var(--rule); width: 1px; height: 23px; margin: 0 9px 0 16px; }
+    .type-btn { font: 400 24px/1 'Times New Roman', serif; letter-spacing: -.05em; padding-bottom: 1px; }
+    .menu-btn { display: none; }
+    .is-reader .menu-btn { display: inline-grid; }
+    .read-nav { gap: 8px; }
+    .read-nav .i { width: 19px; height: 19px; }
+    .chapter-switch { gap: 11px; padding: 10px; font-weight: 500; white-space: nowrap; border-radius: 6px; }
+    .chapter-switch .i:last-child { width: 15px; }
+    .progress { position: absolute; height: 3px; bottom: -2px; left: 0; right: 0; transform-origin: left; transform: scaleX(0); background: var(--gilt); pointer-events: none; }
+    .save[aria-pressed="true"] { color: var(--copper); }
+    .save[aria-pressed="true"] .i { fill: currentColor; }
+    .cover { isolation: isolate; position: relative; display: flex; align-items: center; min-height: clamp(482px, 37.15vw, 580px); background: var(--cover); overflow: hidden; }
+    .landscape { position: absolute; inset: 0; z-index: -2; pointer-events: none; }
+    .landscape canvas { width: 100%; height: 100%; display: block; filter: var(--art); transition: filter .35s; }
+    .landscape::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, var(--cover) 0%, var(--cover) 17%, transparent 55%); }
+    .cover::after { content: ''; position: absolute; inset: 0; opacity: .14; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 195 195' xmlns='http://www.w3.org/2000/svg' width='195' height='195'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23fff' filter='url(%23n)' d='M0 0h195v195H0z'/%3E%3C/svg%3E"); mix-blend-mode: multiply; z-index: -1; pointer-events: none; }
+    .cover-text { padding: 49px 0 53px; animation: appear .63s ease-out both; }
+    .kicker { color: var(--copper); font: 500 13px/1.45 var(--sans); letter-spacing: .175em; text-transform: uppercase; display: flex; gap: 14px; align-items: center; }
+    .author { font-size: clamp(13px, 1.01vw, 16px); letter-spacing: .205em; gap: 17px; }
+    .flourish { width: 44px; height: 1px; background: var(--gilt); position: relative; }
+    .flourish::after { content: ''; position: absolute; right: 0; top: -2px; width: 5px; height: 5px; transform: rotate(45deg); background: var(--gilt); }
+    .cover h1 { color: var(--ink); margin: 20px 0 24px -.035em; font-size: clamp(93px, 7.75vw, 122px); line-height: .865; letter-spacing: -.034em; }
+    .subtitle { color: var(--body); font: 400 clamp(18px, 1.31vw, 20px)/1.5 var(--serif); max-width: 23.6em; text-wrap: balance; }
+    .cta { display: flex; align-items: center; gap: clamp(24px, 2.4vw, 38px); margin-top: clamp(27px, 2.24vw, 35px); }
+    .cta .text-btn { gap: 10px; }
+    .toc { padding-top: 44px; padding-bottom: 68px; }
+    .toc-top { display: flex; align-items: stretch; justify-content: space-between; border-bottom: 1px solid var(--rule); gap: 16px; }
+    .toc-label { display: flex; align-items: baseline; gap: 18px; padding-bottom: 21px; }
+    .toc h2 { font-size: clamp(42px, 3.4vw, 52px); letter-spacing: -.039em; }
+    .toc-label span { font-size: 14px; color: var(--muted); }
+    .part-nav { display: flex; align-items: stretch; gap: clamp(20px, 2.8vw, 46px); }
+    .part { font-size: 16px; font-weight: 400; position: relative; padding: 3px 1px 19px; color: var(--muted); transition: color .25s; }
+    .part::after { content: ''; position: absolute; bottom: -1px; height: 2px; left: 0; right: 0; background: var(--pine); transform: scaleX(0); transition: transform .25s ease-out; }
+    .part[aria-pressed="true"] { color: var(--pine); font-weight: 500; }
+    .part[aria-pressed="true"]::after { transform: scaleX(1); }
+    .search-wrap { display: flex; align-items: center; padding-bottom: 16px; gap: 18px; margin: 0 -8px 0 -10px; }
+    .search-wrap::before { content: ''; width: 1px; height: 21px; background: var(--rule); }
+    .chapters { list-style: none; margin: 4px 0 0; animation: appear .35s ease-out; }
+    .chapter-row { display: flex; align-items: center; gap: 25px; position: relative; min-height: 75px; border-bottom: 1px solid var(--faint); }
+    .chapter-link { flex: 1; display: flex; align-items: center; gap: 12px; padding: 17px 0; min-height: 74px; }
+    .chapter-number { min-width: clamp(100px, 9vw, 138px); font: 400 18px/1.4 var(--serif); color: var(--copper); }
+    .chapter-name { font: 400 21px/1.42 var(--serif); transition: transform .25s ease, color .2s; }
+    .time { margin-left: auto; padding-left: 8px; color: var(--muted); font-size: 14px; white-space: nowrap; display: inline-flex; align-items: center; gap: 8px; }
+    .time .i { width: 16px; height: 16px; }
+    .chapter-row .save { margin-right: -8px; color: var(--muted); }
+    .chapter-row .save[aria-pressed="true"] { color: var(--copper); }
+    .chapter-row .i { stroke-width: 1.55; }
+    .chapter-row .tiny { width: 18px; height: 18px; color: var(--pine); }
+    .chapter-row .in-progress { color: var(--pine); font-weight: 500; }
+    .toc-bottom { display: flex; align-items: center; justify-content: space-between; padding-top: 28px; gap: 15px; }
+    .bottom { border-top: 1px solid var(--rule); font-size: 14px; color: var(--muted); }
+    .bottom .wrap { padding: 29px 0 36px; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+    .bottom .text-btn { font-size: 14px; font-weight: 400; min-height: 32px; }
+    .inner { width: min(calc(100% - 44px), var(--reading-width)); margin-inline: auto; padding: clamp(46px, 5vw, 78px) 0 76px; animation: appear .38s ease; }
+    .story { animation: dim .28s ease-out; }
+    .title-block { text-align: center; margin: 0 auto 42px; }
+    .title-block .kicker { justify-content: center; gap: 16px; flex-wrap: wrap; }
+    .title-block .kicker::after, .title-block .kicker::before { content: ''; height: 1px; width: 30px; background: var(--gilt); }
+    .title-block h1 { font-size: clamp(46px, 4.45vw, 68px); line-height: 1.02; margin: 17px auto 27px; letter-spacing: -.033em; text-wrap: balance; hyphens: auto; overflow-wrap: break-word; }
+    .ornament { display: block; width: 92px; height: 19px; margin-inline: auto; color: var(--gilt); }
+    .prose, .sample { font-family: var(--reading-font); font-size: var(--reading-size); line-height: var(--reading-line); color: var(--body); overflow-wrap: break-word; }
+    .prose p { margin: 0 0 .67em; hanging-punctuation: first; hyphens: auto; }
+    .prose p:last-child { margin-bottom: 0; }
+    .prose.drop p:first-child::first-letter { font-family: var(--display); float: left; font-size: 3.93em; line-height: .78; margin: .06em .095em 0 -.025em; color: var(--pine); font-weight: 600; }
+    .prose .found { animation: found 3.4s ease-out; }
+    .story-end { margin: 50px auto; }
+    .summary { border-block: 1px solid var(--rule); }
+    summary { font-weight: 500; display: flex; align-items: center; justify-content: space-between; padding: 20px 0; cursor: pointer; list-style: none; }
+    summary::-webkit-details-marker { display: none; }
+    summary .i { transition: transform .25s; width: 18px; }
+    [open] summary .i { transform: rotate(180deg); }
+    .summary .prose { padding: 8px 0 24px; font-size: calc(.92 * var(--reading-size)); }
+    .end-nav { display: flex; justify-content: space-between; align-items: center; margin: 34px 0 0; gap: 16px; }
+    .end-nav .button { gap: 12px; font-size: 15px; padding: 0 21px; }
+    .source { border-bottom: 1px solid var(--gilt); color: var(--copper); }
+    .reading-note { font-size: 15px; color: var(--muted); margin: 15px 0 28px; text-align: center; line-height: 1.55; }
+    .reading-note button { color: var(--pine); text-decoration: underline; padding: 5px 0; }
+    .info .prose h2, .dictionary h2 { margin: 1.2em 0 .5em; font-size: 1.8em; letter-spacing: -.024em; color: var(--ink); }
+    .info .prose p { margin: 0 0 1.1em; }
+    .info .cta { margin-top: 38px; }
+    .dictionary h2 { font-size: 38px; }
+    .dictionary dt { font: 500 18px/1.5 var(--sans); margin: 26px 0 7px; }
+    .dictionary dd { border-bottom: 1px solid var(--faint); padding: 0 0 22px; }
+    .dictionary .text-btn { margin-top: 8px; font-weight: 400; min-height: 26px; color: var(--copper); }
+    html:has(dialog[open]) { overflow: hidden; }
+    dialog { margin: auto; padding: 0; border: none; width: min(460px, 100% - 32px); border-radius: 12px; color: var(--ink); background: var(--surface); box-shadow: 0 18px 80px #10261e26; max-height: 90svh; overscroll-behavior: contain; }
+    dialog[open] { animation: enter .24s ease; }
+    dialog::backdrop { background: #101e1a5e; animation: dim .18s ease; }
+    dialog.side { margin: 0 0 0 auto; width: min(443px, 100%); height: 100%; max-height: 100dvh; border-radius: 0; }
+    dialog.side[open] { animation: drawer .29s cubic-bezier(.24,.72,.19,1); }
+    .sheet-title { position: sticky; z-index: 2; top: 0; background: var(--surface); display: flex; align-items: center; justify-content: space-between; padding: 26px 22px 20px 30px; }
+    .sheet-title h2 { font-size: 35px; letter-spacing: -.032em; }
+    .sheet-body { padding: 0 30px 30px; }
+    .sheet-body > p { color: var(--body); margin: 0 0 19px; }
+    .sheet-body .button { font-size: 15px; gap: 12px; min-height: 48px; }
+    .sample { max-height: 138px; padding: 15px; overflow: auto; border: 1px solid var(--rule); border-radius: 6px; background: var(--paper); margin-bottom: 6px; }
+    .pref-row { display: flex; justify-content: space-between; align-items: center; gap: 15px; padding: 13px 0; font-size: 15px; border-bottom: 1px solid var(--faint); }
+    .pref-row:last-child { border: 0; }
+    .pref-row > div { display: inline-flex; align-items: center; gap: 6px; }
+    .pref-row button { min-height: 39px; min-width: 42px; padding: 0 10px; display: grid; place-items: center; border-radius: 6px; border: 1px solid var(--rule); }
+    .pref-row button[aria-pressed="true"] { color: var(--on-pine); border-color: var(--pine); background: var(--pine); }
+    .pref-row .swatch { border-radius: 50%; min-height: 32px; min-width: 32px; background: var(--color) !important; border: 1px solid #928c805c !important; margin: 4px 6px; }
+    .pref-row .swatch[aria-pressed="true"] { outline: 2px solid var(--pine); outline-offset: 3px; }
+    .pref-row .serif { font: 400 20px var(--serif); }
+    .pref-row .sans { font: 400 18px var(--sans); }
+    .pref-row output { text-align: center; min-width: 44px; font-variant-numeric: tabular-nums; }
+    .pref-row .i { width: 18px; }
+    .reset { display: block; margin: 15px auto 0; padding: 6px 0; color: var(--muted); text-decoration: underline; text-underline-offset: 4px; font-size: 14px; }
+    .sheet-item, .sheet-link { display: flex; align-items: center; gap: 10px; border-bottom: 1px solid var(--faint); width: 100%; text-align: left; }
+    .sheet-item > a, .sheet-link { padding: 17px 0; flex: 1; }
+    .sheet-item .i { width: 19px; height: 19px; }
+    .sheet-item a[aria-current] { color: var(--copper); }
+    .sheet-item small { font-size: 13px; display: block; color: var(--copper); margin-bottom: 4px; }
+    .sheet-item b { display: block; font: 400 19px/1.32 var(--serif); }
+    .sheet-item p { font-size: 14px; color: var(--muted); margin-top: 8px; overflow-wrap: anywhere; }
+    .sheet-item > button { color: var(--muted); margin-right: -9px; }
+    .sheet-link { justify-content: space-between; font-size: 17px; }
+    .sheet-link .i { width: 18px; }
+    .sheet-body h3 { margin: 24px 0 8px; font-size: 25px; }
+    .sheet-body .empty { color: var(--muted); }
+    .search-field { position: sticky; top: 85px; background: var(--surface); padding-bottom: 14px; z-index: 1; }
+    .search-field input { padding: 11px 14px; display: block; width: 100%; border: 1px solid var(--rule); border-radius: 6px; background: var(--paper); }
+    .search-field input:focus { outline: 1px solid var(--pine); outline-offset: 0; }
+    mark { color: var(--ink); background: #b68e5355; }
+    .toast { position: fixed; z-index: 8; bottom: 26px; left: 50%; transform: translate(-50%, 18px); padding: 12px 21px; background: var(--ink); color: var(--paper); border-radius: 6px; font-size: 14px; pointer-events: none; opacity: 0; transition: transform .2s, opacity .2s; max-width: 90%; width: max-content; }
+    .toast.show { opacity: 1; transform: translate(-50%,0); }
+    @keyframes appear { from { opacity: .25; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+    @keyframes enter { from { opacity: .1; transform: scale(.98) translateY(5px); } }
+    @keyframes dim { from { opacity: 0; } }
+    @keyframes drawer { from { transform: translateX(80%); opacity: .5; } }
+    @keyframes found { 0%,35% { background-color: #c6995247; } }
+    @media (hover:hover) {
+      .text-btn:hover, .main-nav a:hover, .part:hover, .sheet-item a:hover, .sheet-link:hover, .reset:hover { color: var(--copper); }
+      .icon-btn:hover:not(:disabled), .chapter-switch:hover, .pref-row button:not([aria-pressed=true], :disabled):hover { background: var(--tint); color: var(--pine); }
+      .button:hover:not(:disabled) { filter: brightness(1.12); }
+      .button:hover .i { transform: translateX(4px); }
+      .chapter-link:hover .chapter-name { color: var(--copper); transform: translateX(4px); }
+    }
+    @media (min-width: 1750px) {
+      :root { --page: min(80%, 1360px); }
+      .head-inner { width: min(90%, 1520px); }
+      .cover { min-height: 605px; }
+      .landscape::after { background: linear-gradient(90deg,var(--cover) 14%,var(--cover) 22%,transparent 57%); }
+    }
+    @media (max-width: 1140px) {
+      :root { --page: 86%; --head: 70px; }
+      .head-inner { width: 91%; gap: 12px; }
+      .main-nav { gap: 24px; }
+      .main-nav, .tools, .read-nav { font-size: 14px; }
+      .brand { font-size: 29px; gap: 8px; }
+      .brand svg { width: 38px; }
+      .tools { gap: 4px; }
+      .sep { margin: 0 6px 0 11px; }
+      .cover { min-height: 457px; }
+      .cover-text { padding-block: 47px; }
+      .cover h1 { font-size: 88px; }
+      .subtitle { font-size: 17px; max-width: 22.9em; }
+      .landscape::after { background: linear-gradient(90deg,var(--cover) 13%, color-mix(in srgb,var(--cover) 96%,transparent) 31%, transparent 58%); }
+      .part-nav { gap: 27px; }
+      .part { font-size: 15px; }
+      .search-wrap { gap: 11px; margin-left: -8px; }
+      .toc { padding-top: 39px; }
+    }
+    @media (max-width: 940px) {
+      :root { --page: 89%; }
+      .mark-label { display: none; }
+      .tools .text-btn { justify-content: center; min-width: 38px; }
+      .tools { gap: 0; }
+      .sep { margin: 0 7px; }
+      .landscape::after { background: linear-gradient(90deg,var(--cover) 18%,color-mix(in srgb,var(--cover) 93%,transparent) 34%,transparent 64%); }
+      .cover h1 { font-size: clamp(72px, 9vw, 84px); }
+      .subtitle { max-width: 20em; }
+      .cover { min-height: 420px; }
+      .cover .button { min-height: 49px; gap: 14px; padding-inline: 20px; font-size: 15px; }
+      .cta { gap: 20px; }
+      .cta .text-btn { font-size: 14px; gap: 8px; }
+      .part-nav { gap: 20px; }
+      .toc-label { gap: 13px; }
+      .toc-label span { font-size: 13px; }
+      .chapter-row { min-height: 67px; gap: 17px; }
+      .chapter-link { min-height: 66px; }
+    }
+    @media (max-width: 810px) {
+      :root { --head: 64px; }
+      .main-nav { display: none; }
+      .menu-btn { display: inline-grid; }
+      .head-inner { display: flex; justify-content: space-between; }
+      .tools { gap: 4px; }
+      .tools .mark-label { display: inline; }
+      .part-nav { gap: 25px; }
+      .toc-label span { display: none; }
+      .toc-label { padding-bottom: 15px; }
+      .toc h2 { font-size: 38px; }
+      .part { font-size: 14px; padding-bottom: 13px; }
+      .search-wrap { padding-bottom: 10px; }
+      .chapter-number { font-size: 16px; }
+      .chapter-name { font-size: 19px; }
+      .is-reader .tools .mark-label, .is-reader .brand span { display: none; }
+      .is-reader .tools { gap: 0; }
+      .is-reader .read-nav { margin-right: auto; }
+      .is-reader .head-inner { gap: 15px; }
+    }
+    @media (max-width: 730px) {
+      :root { --page: calc(100% - 48px); }
+      .head-inner { width: var(--page); }
+      .tools { gap: 1px; }
+      .tools .mark-label, .tools .sep { display: none; }
+      .cover { display: block; }
+      .cover-text { position: relative; padding: 37px 0 clamp(252px, 56vw, 360px); }
+      .author { font-size: 12px; gap: 13px; }
+      .flourish { width: 31px; }
+      .cover h1 { font-size: clamp(63px, 12.9vw, 82px); letter-spacing: -.038em; margin: 14px 0 18px -.03em; line-height: .88; }
+      .landscape { top: auto; height: clamp(303px, 67vw, 437px); }
+      .landscape::after { background: linear-gradient(to bottom, var(--cover) 0%, transparent 29%), radial-gradient(ellipse 81% 39% at 4% 0%, var(--cover) 14%, transparent 100%); }
+      .subtitle { max-width: 23em; line-height: 1.47; }
+      .cta { margin-top: 22px; gap: 24px; }
+      .toc { padding: 28px 0 45px; }
+      .toc-top { display: block; position: relative; }
+      .toc-label { padding: 0 0 20px; gap: 13px; }
+      .toc-label span { display: block; }
+      .part-nav { width: max-content; max-width: 100%; gap: clamp(18px, 7.5vw, 55px); }
+      .part { padding: 2px 0 13px; font-size: 15px; white-space: nowrap; }
+      .search-wrap { position: absolute; right: 0; top: 0; padding: 0; }
+      .search-wrap::before { display: none; }
+      .chapter-link { display: grid; grid-template-columns: 1fr auto; column-gap: 12px; row-gap: 4px; }
+      .chapter-name { grid-row: 2; }
+      .chapter-number { font: 500 13px/1.3 var(--sans); }
+      .time { grid-column: 2; grid-row: 1/3; font-size: 12px; gap: 6px; padding: 0; }
+      .time .i { width: 14px; height: 14px; }
+      .chapter-row { gap: 10px; }
+      .toc-bottom .text-btn { font-size: 14px; }
+      .inner { padding: 38px 0 48px; }
+      .title-block { margin-bottom: 28px; }
+      .title-block h1 { font-size: clamp(40px, 7vw, 48px); margin: 15px auto 20px; }
+      .title-block .kicker { font-size: 11px; letter-spacing: .13em; gap: 10px; }
+      .title-block .kicker::before, .title-block .kicker::after { width: 23px; }
+      .end-nav .text-btn { font-size: 14px; gap: 6px; }
+      .end-nav .button { min-height: 45px; padding: 0 15px; font-size: 14px; gap: 9px; }
+      .bottom .wrap { font-size: 13px; padding: 22px 0; }
+      .bottom .text-btn { font-size: 13px; }
+    }
+    @media (max-width: 560px) {
+      :root { --page: calc(100% - 40px); --head: 60px; }
+      .head-inner { gap: 6px; }
+      .tools { gap: 0; }
+      .brand { font-size: 26px; gap: 7px; }
+      .brand svg { width: 34px; height: 34px; }
+      .icon-btn, .tools .text-btn { min-width: 38px; min-height: 40px; }
+      .tools .i { width: 21px; height: 21px; }
+      .type-btn { font-size: 23px; }
+      .read-nav { gap: 0; }
+      .is-reader .brand, .read-nav > a, .read-nav > .icon-btn { display: none; }
+      .chapter-switch { padding: 10px 0; gap: 7px; }
+      .chapter-switch .i:first-child { width: 22px; height: 22px; }
+      .chapter-switch .i:last-child { width: 13px; }
+      .cover-text { padding-top: 32px; }
+      .cover h1 { font-size: clamp(63px, 16.5vw, 78px); }
+      .subtitle { font-size: 16px; max-width: min(21.6em, 98%); text-wrap: pretty; }
+      .cover .button, .info .button { min-height: 48px; gap: 14px; padding: 0 19px; font-size: 15px; }
+      .button .i { width: 20px; height: 20px; }
+      .part-nav { width: 100%; justify-content: space-between; gap: 10px; }
+      .part { font-size: 14px; }
+      .toc-label { padding-bottom: 22px; }
+      .chapter-name { font-size: 18px; line-height: 1.32; }
+      .chapter-row { gap: 6px; }
+      .time .i { display: none; }
+      .sheet-title { padding: 22px 14px 18px 21px; }
+      .sheet-title h2 { font-size: 31px; }
+      .sheet-body { padding: 0 21px 24px; }
+      .search-field { top: 79px; }
+      .pref-row { font-size: 14px; gap: 4px; }
+      .pref-row button { padding: 0 7px; min-width: 39px; }
+      .pref-row > div { gap: 5px; }
+      .bottom .wrap { gap: 12px; }
+      .bottom .text-btn { white-space: nowrap; }
+      .summary summary { font-size: 15px; }
+      .end-nav .button { font-size: 13px; padding: 0 11px; gap: 7px; }
+      .end-nav .text-btn { font-size: 13px; }
+      .end-nav { gap: 12px; }
+      .end-nav .i { width: 16px; }
+    }
+    @media (max-width: 430px) {
+      .cta .extra { display: none; }
+      .cta .button, .cta .text-btn { white-space: nowrap; }
+      .is-reader .bottom .optional { display: none; }
+      .is-reader .head-inner { gap: 5px; }
+    }
+    @media (max-width: 385px) {
+      :root { --page: calc(100% - 32px); }
+      .part { font-size: 13px; }
+      .type-btn { font-size: 21px; }
+      .brand { font-size: 24px; }
+      .brand svg { width: 30px; }
+      .read-nav { font-size: 13px; }
+      .chapter-switch .i:last-child { display: none; }
+      .cover h1 { font-size: 60px; }
+      .cta { gap: 17px; }
+      .cta .text-btn { gap: 6px; }
+      .cta .button { padding-inline: 14px; font-size: 14px; }
+      .end-nav .text-btn .i, .optional { display: none; }
+      .pref-row { font-size: 13px; }
+      .pref-row button { min-width: 33px; }
+      .pref-row .swatch { margin-inline: 3px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition-duration: 0s !important; scroll-behavior: auto !important; }
+    }
+    @media print {
+      .site-head, .bottom, .summary, dialog, .toast, .end-nav, .cta, .save, .toc-bottom, .part-nav { display: none; }
+      .inner { width: auto; padding: 0; }
+      .prose { font-size: 12pt; line-height: 1.45; }
+      html, body, .prose, .title-block { color: black !important; background: white !important; }
+    }
+  </style>
+</head>
+<body>
+  <svg id="symbols" aria-hidden="true" width="0" height="0" style="position:absolute;overflow:hidden" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="book" viewBox="0 0 44 40">
+        <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M22 35C16 31 9 30 1.5 31V9.5l3 .4M22 35C28 31 35 30 42.5 31V9.5l-3 .4"/>
+          <path d="M22 34c-3-5-10.5-7.5-16-7.5V5.2C12.5 5.8 18.3 9 22 14c3.7-5 9.5-8.2 16-8.8v21.3C32.5 26.5 25 29 22 34Z"/>
+          <path d="M22 14v20M10 10c3.9.7 6 2.3 8.5 4.5M34 10c-3.9.7-6 2.3-8.5 4.5" stroke-width="1.2"/>
+        </g>
+        <path fill="var(--gilt)" d="M22 0c.8 3.4 1.5 4.4 4.5 5.4-3 .6-3.9 2-4.5 5.1-.6-3.1-1.5-4.5-4.5-5.1C20.5 4.4 21.2 3.4 22 0Z"/>
+      </symbol>
+      <symbol id="bookmark" viewBox="0 0 24 24"><path d="M6.8 3h10.4A1.8 1.8 0 0 1 19 4.8V21l-7-4.6L5 21V4.8A1.8 1.8 0 0 1 6.8 3Z"/></symbol>
+      <symbol id="moon" viewBox="0 0 24 24"><path d="M20.9 14A9.2 9.2 0 0 1 10 3a9.2 9.2 0 1 0 10.9 11Z"/></symbol>
+      <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.5 1.5m11.2 11.2 1.5 1.5M19.1 4.9l-1.5 1.5M6.4 17.6l-1.5 1.5"/></symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-7-7 7 7-7 7"/></symbol>
+      <symbol id="back" viewBox="0 0 24 24"><path d="M22 12H3m7-7-7 7 7 7"/></symbol>
+      <symbol id="up" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></symbol>
+      <symbol id="download" viewBox="0 0 24 24"><path d="M12 2.5v13m-5-5 5 5 5-5M3 15v4a1.5 1.5 0 0 0 1.5 1.5h15A1.5 1.5 0 0 0 21 19v-4"/></symbol>
+      <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.4"/><path d="M12 6.5V12l3.6 2.3"/></symbol>
+      <symbol id="search" viewBox="0 0 24 24"><circle cx="10.4" cy="10.4" r="7.2"/><path d="m15.6 15.6 5.2 5.2"/></symbol>
+      <symbol id="menu" viewBox="0 0 24 24"><path d="M2.5 5h19m-19 7h19m-19 7h19"/></symbol>
+      <symbol id="list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.2M3 12h.2M3 19h.2" stroke-width="2"/></symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+      <symbol id="down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+      <symbol id="left" viewBox="0 0 24 24"><path d="m14.5 5-7 7 7 7"/></symbol>
+      <symbol id="right" viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7"/></symbol>
+      <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5.5 5.5L20 6.7"/></symbol>
+      <symbol id="minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+      <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+      <symbol id="ornament" viewBox="0 0 92 19">
+        <path d="M0 9h34m24 0h34M46 3l4.5 6-4.5 6-4.5-6Z" stroke="currentColor" fill="none"/>
+        <path d="M32 5q7-2 7 5-3-3-7-5m27 0q-7-2-7 5 3-3 7-5M30 14q8 1 9-5-3 2-9 5m31 0q-8 1-9-5 3 2 9 5M46 7l2 2-2 2-2-2Z" fill="currentColor"/>
+      </symbol>
+    </defs>
+  </svg>
+  <header id="header" class="site-head"></header>
+  <main id="main" tabindex="-1"></main>
+  <noscript>
+    <article class="inner info">
+      <div class="title-block"><p class="kicker">Чарльз Диккенс</p><h1>Большие надежды</h1></div>
+      <p class="prose"><a class="source" href="https://ru.wikisource.org/?curid=1011164">Читать роман в Викитеке</a></p>
+    </article>
+  </noscript>
+  <footer class="bottom" id="footer"></footer>
+  <dialog aria-labelledby="sheet-heading" id="sheet"></dialog>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script id="illustration">
+  // A fixed seed keeps the pen strokes and the trees in the same places on every visit.
+  function paintMarsh(canvas) {
+    const size = canvas.getBoundingClientRect();
+    if (!size.width || !size.height) return;
+    const phone = matchMedia('(max-width: 730px)').matches;
+    const w = Math.round(Math.max(phone ? 675 : 1040, Math.min(1970, 540 * size.width / size.height)));
+    const left = Math.round(990 - w * (phone ? .474 : w > 1690 ? .66 : .685));
+    const right = left + w;
+    const scale = Math.min(2.1, Math.max(1.55, devicePixelRatio * size.height / 540));
+    const cacheKey = w + ':' + left + ':' + scale.toFixed(1);
+    if (canvas.dataset.painted === cacheKey) return;
+    canvas.dataset.painted = cacheKey;
+    canvas.width = Math.round(w * scale);
+    canvas.height = Math.round(540 * scale);
+    const c = canvas.getContext('2d', {alpha: false, willReadFrequently: true});
+    if (!c) return;
+    c.setTransform(canvas.width/w, 0, 0, canvas.height/540, -left*canvas.width/w, 0);
+    c.lineCap = 'round';
+    c.lineJoin = 'round';
+    let seed = 7121861;
+    const rand = () => (seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 4294967296;
+    const between = (lo,hi) => lo + (hi-lo)*rand();
+    const one = array => array[Math.floor(rand()*array.length)];
+    const mix = (a,b,m) => a+(b-a)*m;
+    const unit = t => Math.min(1,Math.max(0,t));
+    const field = Float32Array.from({length: 65536}, () => rand() * 2 - 1);
+    function noise(x,y) {
+      const X = Math.floor(x), Y = Math.floor(y);
+      let fx = x-X, fy = y-Y;
+      fx = fx*fx*(3-2*fx); fy = fy*fy*(3-2*fy);
+      const p = X + Y*256;
+      return mix(mix(field[p&65535],field[(p+1)&65535],fx), mix(field[(p+256)&65535],field[(p+257)&65535],fx), fy);
+    }
+    function grad(x,y,X,Y,colors) {
+      const g = c.createLinearGradient(x,y,X,Y);
+      colors.forEach((color,i) => g.addColorStop(i/(colors.length-1),color));
+      return g;
+    }
+    function box(x,y,dx,dy,color) {
+      c.fillStyle = color;
+      c.fillRect(x,y,dx,dy);
+    }
+    function haze(x,y,rx,ry,tone) {
+      c.save(); c.translate(x,y); c.scale(rx,ry);
+      const wash=c.createRadialGradient(0,0,0,0,0,1);
+      wash.addColorStop(0,tone); wash.addColorStop(1,tone.slice(0,7)+'00');
+      box(-1,-1,2,2,wash); c.restore();
+    }
+    function dot(x,y,r,color) {
+      if (r <= 0) return;
+      c.fillStyle = color;
+      c.beginPath(); c.arc(x,y,r,0,Math.PI*2); c.fill();
+    }
+    function line(x,y,X,Y,color,width=.65) {
+      c.strokeStyle = color; c.lineWidth = width;
+      c.beginPath(); c.moveTo(x,y); c.lineTo(X,Y); c.stroke();
+    }
+    function path(d,fill,ink,thickness=.65) {
+      const p = typeof d === 'string' ? new Path2D(d) : d;
+      if (fill) { c.fillStyle=fill; c.fill(p); }
+      if (ink) { c.strokeStyle=ink; c.lineWidth=thickness; c.stroke(p); }
+      return p;
+    }
+    function shape(points,fill,ink,thickness) {
+      const p = new Path2D();
+      p.moveTo(points[0][0],points[0][1]);
+      for (let a=1; a<points.length; a++) p.lineTo(points[a][0],points[a][1]);
+      p.closePath();
+      return path(p,fill,ink,thickness);
+    }
+    function hatch(p,x,y,dx,dy,step,slant,color,thickness=.5) {
+      c.save(); c.clip(p);
+      for (let a=x-Math.abs(slant); a<x+dx+Math.abs(slant); a+=step*between(.73,1.25)) {
+        line(a,y,a+slant+between(-1,1),y+dy,color,between(.45,1.3)*thickness);
+      }
+      c.restore();
+    }
+
+    // Soft washes behind the sharper engraved foreground.
+    const sky = document.createElement('canvas');
+    sky.width = w; sky.height = 300;
+    const s = sky.getContext('2d');
+    const image = s.createImageData(w,300);
+    const pixels = image.data;
+    let i=0;
+    for (let y=0; y<300; y++) {
+      const t = unit(y/248);
+      for (let x=left; x<right; x++) {
+        const d = Math.sqrt((x-849)**2 + (y-162)**2);
+        const sun = unit(1.6-d/128);
+        const glow = unit(1.15-d/410);
+        const disk = unit(59.5 - d);
+        const n = noise(x/190+2,y/70+3)*.51 + noise(x/78,y/25)*.31 + noise(x/28,y/12)*.18 + noise(x/9,y/4)*.085 + noise(x/2.6,y/1.8)*.035;
+        const streamer = noise(x/180,y/10)*.45 + noise(x/80,y/3.5)*.14 + noise(x/22,y/3)*.05;
+        const vapor = unit((n+streamer*.3-.024)*2.52);
+        const high = unit(1.08 - x/1120);
+        const shade = unit(.91 - t*1.05 - glow*.32 - high + n*.32);
+        const thin = unit((streamer*.48+n*.36 + (y-180)/360)*2.2);
+        const mist = unit(vapor*.32 + thin*.58);
+        const light = Math.max(0,streamer)*6 + noise(x/23,y/8)*1.25;
+        let red = 238 - shade*81 + glow*12 + sun*4;
+        let green = 227 - shade*51 - t*10 + glow*7 + sun*3;
+        let blue = 203 - shade*27 - t*29 - glow*11 - sun*6;
+        red = mix(red,243,disk); green=mix(green,165+t*31,disk); blue=mix(blue,81+t*34,disk);
+        pixels[i++]= mix(red,252,mist)+light;
+        pixels[i++]= mix(green,238,mist)+light;
+        pixels[i++]= mix(blue,211,mist)+light;
+        pixels[i++]= 255;
+      }
+    }
+    s.putImageData(image,0,0);
+    c.drawImage(sky,left,0);
+    for (let k=0;k<360;k++) {
+      const x=between(390,1540),y=between(41,252);
+      const l=between(7,93);
+      if (noise(x/125,y/38)>.25 || y>171) {
+        line(x,y,x+l,y+between(-1.5,1.5),one(['#fff3d939','#aa804c12','#fff9dd50']),between(.2,1.5));
+      }
+    }
+    function ridge(y,amp,period,tone,offset,jag=1) {
+      const points = [[left,301]];
+      for (let x=left-1;x<right+3;x+=2) {
+        const v= noise(x/period,offset)+.34*noise(x/36,offset+3)+.12*noise(x/9,offset+5);
+        points.push([x,y+v*amp+between(-jag,jag)-Math.abs(x-838)*.041]);
+      }
+      points.push([right+2,301]);
+      shape(points,tone);
+    }
+    ridge(240,18,164,'#b4ab8890',16);
+    ridge(249,18,98,'#9f9d81aa',23);
+    ridge(263,9,73,'#909886',64,2.3);
+    box(left,208,w,73,grad(0,208,0,281,['#f8e7c300','#f7e8c397','#fce5b7f5']));
+
+    function bird(x,y,k,tilt,color) {
+      c.save(); c.translate(x,y); c.rotate(tilt); c.scale(k,k);
+      path('M-12 -6Q-9 -6 -6 -5L-.5 -.9Q4 -5.7 9 -4.8L13 -4Q7 -4 4 -1.9L1 1 .3 2 -1 1Q-5 -4 -12 -6Z',color);
+      c.restore();
+    }
+    [[609,154,.57,.16],[640,122,.82,.23],[667,132,.42,-.13],[693,93,1.16,-.27],[731,103,.65,.22],[761,70,.43,-.12],[774,89,.34,.25],[968,124,.48,-.11],[988,115,.7,.12],[1000,132,.38,.3]].forEach(([x,y,k,a])=>bird(x,y,k,a,k>.69?'#38423a':'#525945'));
+
+    // Irregular leaf masses, with the lit edges broken up by small flecks.
+    function tuft(x,y,rx,ry,color) {
+      const p = new Path2D();
+      for (let j=0;j<17;j++) {
+        const a = j * .3696, f=between(.64,1.23);
+        const xx = x+Math.cos(a)*rx*f, yy = y+Math.sin(a)*ry*f;
+        if (j===0) p.moveTo(xx,yy); else p.lineTo(xx,yy);
+      }
+      p.closePath(); path(p,color);
+    }
+    const distant = ['#777f6d','#8e9379','#a9a782','#b9ae83'];
+    const forest = ['#354e45','#54654d','#77794d','#af975b'];
+    const bronze = ['#544e33','#806738','#a17e3d','#c4944b'];
+    const shade = ['#1e3833','#2c4840','#4b5e46','#7e7649'];
+    const near = ['#122c29','#203b34','#3e5140','#8f824e'];
+    function bush(x,y,rx,ry,col,detail=1) {
+      tuft(x,y,rx*.93,ry*.93,col[0]);
+      for (let j=0;j<16*detail;j++) {
+        const a=rand()*Math.PI*2, l=between(.32,.95), u=Math.cos(a)*l,v=Math.sin(a)*l;
+        const dx=rx*u,dy=ry*v;
+        const tone = u+v+between(-1,.8);
+        tuft(x+dx,y+dy,rx*between(.21,.43),ry*between(.17,.42),col[tone< -1.3?2:tone<.1?1:0]);
+      }
+      for(let j=0;j<rx*detail*2.4;j++) {
+        const a=rand()*Math.PI*2, l=between(.19,1.17),u=Math.cos(a)*l,v=Math.sin(a)*l;
+        const X=x+u*rx,Y=y+v*ry;
+        const colIndex=u+v+between(-.8,1)<-1.05?one([1,2,3]):one([0,0,1,2]);
+        line(X,Y,X+between(.4,rx*.125),Y-between(.4,1.8),col[colIndex],between(.25,1.3));
+      }
+    }
+    function branch(x,y,len,angle,thickness,depth,color,wind=0) {
+      const a=angle+between(-.2,.2), A=a+between(-.33,.33);
+      const x1=x+Math.cos(a)*len*.54,y1=y+Math.sin(a)*len*.54;
+      const x2=x1+Math.cos(A)*len*.46,y2=y1+Math.sin(A)*len*.46;
+      const nx=Math.sin(a)*thickness*.5, ny=-Math.cos(a)*thickness*.5;
+      if (thickness>1) {
+        shape([[x+nx,y+ny],[x1+nx*.82,y1+ny*.82],[x2+nx*.46,y2+ny*.46],[x2-nx*.46,y2-ny*.46],[x1-nx*.9,y1-ny*.9],[x-nx,y-ny]],color);
+        if (thickness>4) line(x+nx*.6,y+ny*.6,x1+nx*.54,y1+ny*.54,'#ccab7152',thickness*.09);
+      } else {
+        line(x,y,x1,y1,color,Math.max(.23,thickness));
+        line(x1,y1,x2,y2,color,Math.max(.21,thickness*.72));
+      }
+      if (depth<=0 || len<2) return;
+      const turn=one([-1,1]);
+      branch(x2,y2,len*between(.63,.86),A+wind+between(-.32,.16)*turn,thickness*.65,depth-1,color,wind);
+      branch(x1,y1,len*between(.42,.74),a+wind+turn*between(.4,.96),thickness*.53,depth-1,color,wind);
+      if (rand()<.55) branch(x2,y2,len*between(.34,.68),A-turn*between(.48,1),thickness*.45,depth-1,color,wind);
+    }
+    function tree(x,y,h,col,bare=false) {
+      const tx=x+h*between(-.06,.06);
+      if (!bare) bush(tx,y-h*.63,h*between(.23,.36),h*.34,col,.84);
+      branch(x,y,h*.34,-1.57,h*.049,bare?6:4,col[0]);
+      if (!bare) {
+        bush(tx-h*.13,y-h*.68,h*.15,h*.19,col,.85);
+        bush(tx+h*.1,y-h*.55,h*.19,h*.21,col,.8);
+      }
+    }
+
+    // A distant village on the far bank, in the haze below the sun.
+    ridge(279,5,68,'#89927b',27,2);
+    for(let j=0;j<92;j++) {
+      const x=between(475,1070),h=between(3,11);
+      tuft(x,273+noise(x/69,80)*4,h*between(.75,1.7),h,'#8c8e73');
+    }
+    for(let j=0;j<51;j++) {
+      const x=between(528,781),y=between(248,269),b=between(9,28),h=between(4,9);
+      const gray = one(['#7d7965','#726f5a','#696d5b','#7e806b']);
+      box(x,y,b,h+9,'#aaa07a');
+      shape([[x-2,y+1],[x+h*.6,y-h],[x+b-3,y-h],[x+b+2,y+1]],gray);
+      box(x+3,y-h-4,between(1.3,2.8),7,gray);
+      for (let q=3;q<b;q+=5) box(x+q,y+3,1.6,3,gray);
+    }
+    c.save();c.translate(687,255);
+    path('M-36 12V-3L-24 -15H23L36 -4V13ZM-13 2V-43H7V8Z','#747865');
+    path('M-15 -41L-10 -50 -3 -87 5 -50 9 -41Z','#505d52');
+    path('M-14 -41L-10 -50 -3 -87 -5 -43Z','#a09b73');
+    path('M-13 -42H-4V-14H-13Z','#a39671');
+    for (let q of [-12,-7,0,4]) { box(q,-40,1.5,8,'#48574e'); line(q,-44,q,-49,'#566152'); }
+    path('M-37 -3L-24 -16H24L36 -3Z','#626956');
+    box(-15,-43,24,1.5,'#4c5a4c');
+    dot(-3,-89,1.4,'#5a614f'); line(-3,-82,-3,-97,'#535f4e'); line(-6,-93,0,-93,'#535f4e');
+    for (let x=-27;x<=26;x+=8) box(x,0,3,8,'#4a574b');
+    c.restore();
+    for(let x=490; x<825; x+=between(12,28)) tree(x,279,between(13,37),distant);
+    box(left,222,w,64,grad(0,222,0,284,['#efdfb600','#f4e5bd31','#f9e3bfbf']));
+
+    // Water and the low islands in the estuary.
+    box(left,278,w,264,grad(0,278,0,540,['#e4d5ac','#c3c3a5','#89a69c','#677e72']));
+    box(602,279,480,254,grad(602,0,1082,0,['#f5e4bc00','#ffdaa85c','#ffecbdec','#ffdb9754','#f2e3c000']));
+    for(let k=0;k<3100;k++) {
+      const x=between(445,1193), y=between(278,534),t=(y-278)/255;
+      const r=rand()*rand()*(14+t*53);
+      const warm = Math.abs(x-848+noise(2,y/7)*5)<between(14,69)+t*20;
+      line(x-r*.5,y,x+r*.5,y+between(-.42,.42),warm ? one(['#fff9dc','#ffce7b','#ffffdfbd','#b7995d68']):one(['#576f645e','#657b6d28','#ffffe09a','#fff0c891']),between(.25,.84+t*.76));
+    }
+    function spit(x1,x2,y,h,col) {
+      const edge=[];
+      for(let x=x1;x<x2;x+=2) {
+        const k=Math.sin((x-x1)/(x2-x1)*Math.PI);
+        edge.push([x,y-k*(.76+noise(x/45,y)*.23+noise(x/10,y)*.08)*h-rand()*1.5]);
+      }
+      edge.push([x2,y],[x1,y]); shape(edge,col);
+      for(let q=0;q<13;q++) {
+        const x = between(x1,x2);
+        line(x,y+rand()*4,Math.min(x2+13,x+rand()*72),y+rand()*2,col,between(.38,1.4));
+      }
+    }
+    spit(344,813,289,9,'#9f9670');spit(738,829,296,3,'#a69a70');
+    spit(891,1346,292,29,'#87876a'); spit(906,1212,299,7,'#9b936b');
+    spit(469,731,310,17,'#798268'); spit(440,766,314,9,'#6c765e');
+    for(let x=504;x<729;x+=between(10,24)) {
+      tree(x,305+between(0,6),between(11,33)*(1-(x-618)/243),['#647360','#77816a','#8b8864','#b09760']);
+    }
+    for (let j=0;j<360;j++) {
+      const x=between(521,729),y=314+rand()**2*33;
+      line(x,y,x+between(1,19),y,'#606c5647',between(.4,2.3));
+    }
+    function boat(x,y,k,white) {
+      c.save(); c.translate(x,y); c.scale(k,k);
+      path('M-28 -6Q-12 -3 26 -5L20 -1 13 1-18 1Z','#425248');
+      path('M-3 -4L-3 -54M-1 -43L21 -4M-4 -45L-24 -4',null,'#49574b',1);
+      path('M-5 -44L-6 -9 -21 -9Q-10 -29 -5 -44Z',white?'#eee2b9':'#98683e','#726744',.55);
+      path('M-1 -40Q1 -16 1 -9L16 -9Z',white?'#edcf94':'#bb8552');
+      line(-3,-52,6,-50,'#9d5429',1.6);
+      for(let j=0;j<35;j++) {
+        const v=rand()*32;
+        line(between(-21,-5)+v*.29,v,between(1,27)-v*.22,v,one(['#67624739','#bd7d3f3d','#ffedb949']),between(.2,1.2));
+      }
+      c.restore();
+    }
+    boat(873,296,.33,true);boat(895,295,.25,false);boat(757,345,.82,true);
+    spit(438,623,393,34,'#656c4e');spit(439,673,408,28,'#696745');
+    for (let x=455;x<663;x+=6) line(x,405,x+between(-4,3),405-between(3,27),'#626642',between(.5,2.5));
+    for (let x=937;x<1460;x+=between(6,22)) {
+      const y=278-unit((x-922)/222)*65;
+      const h=between(20,72)*(.55+unit((x-964)/142));
+      tree(x,y+12,h,distant,rand()<.14);
+    }
+    for (let x=1003;x<1430;x+=between(12,26)) {
+      const y=285-unit((x-973)/158)*50;
+      tree(x,y,between(33,93),one([forest,forest,bronze]),rand()<.2);
+    }
+    haze(1180,222,306,83,'#e9d3ada8');
+
+    // Satis House: brickwork, slate roofs, grouped chimneys and leaded windows.
+    function mansion() {
+      c.save();
+      const k = right < 1360 ? .84 : .94;
+      c.translate(1085,254-186*k);c.scale(k,k);
+      const outline='#344a42', tile='#445851',shadeTile='#344b48';
+      const stone='#b6a786',side='#747967',light='#d6bd8d';
+      function wall(x,y,b,h,tone) {
+        box(x,y,b,h,tone);
+        for(let j=0;j<b*h/29;j++) {
+          const u=between(x,x+b),v=y+Math.floor(rand()*h/2.8)*2.8;
+          line(u,v,Math.min(x+b,u+between(1.5,7)),v,one(['#2a37332d','#fffacf3a','#55351e50']),between(.22,1.35));
+        }
+        box(x,y,1.7,h,'#e0cda366');box(x+b-2,y,2,h,'#29372a59');
+        line(x,y,x,y+h,outline,.8);line(x+b,y,x+b,y+h,outline,.8);
+        box(x,y,b,4,'#373c305e');box(x,y,b,1.25,tile);
+      }
+      function windowPane(x,y,b,h,count=2,illuminated=false) {
+        box(x-1,y-1,b+2,h+3,'#c4b287');
+        box(x,y,b,h,'#2e433f');
+        for(let u=0;u<count;u++) {
+          if (illuminated || rand()<.16) box(x+1+(b-1)*u/count,y+2,b/count-1.4,h-4,one(['#f2c379','#c79550','#e6ad65']));
+          if (u>0) line(x+b*u/count,y,x+b*u/count,y+h,'#b1a383',1);
+        }
+        line(x,y+h*.42,x+b,y+h*.42,'#a39775',.84);
+        line(x-2,y-2,x+b+1,y-2,outline,1.25);
+        line(x-2,y+h,x+b+1,y+h,light,1.4);
+        line(x-1,y+h+1.5,x+b+2,y+h+1.5,outline,1.4);
+      }
+      function stack(x,y,h,num) {
+        for(let a=0;a<num;a++) {
+          const xx=x+7.5*a, yy=y+rand()*3;
+          wall(xx,yy,6,h,one(['#695d47','#7a624d','#73664d']));
+          box(xx-.9,yy,8,2.2,outline); box(xx-.6,yy+5.5,7.4,1.1,outline);
+          box(xx+.9,yy+2,.9,h-2,light);box(xx+4,yy+2,1.3,h-2,'#34403480');
+          box(xx-.2,yy-3,5.6,3,'#484237');
+        }
+      }
+      function roof(x,y,b,h,tone) {
+        const p=shape([[x-1,y],[x+h*.61,y-h],[x+b-h*.61,y-h],[x+b+2,y]],tone,outline,.9);
+        hatch(p,x-1,y-h,b+4,h,2.2,-12,'#d3c08844',.62);
+        c.save(); c.clip(p);
+        for(let t=0;t<h;t+=4) line(x,y-t,x+b,y-t,'#1a2d2992',.7);
+        c.restore();
+        line(x-2,y,x+b+2,y,'#283d36',2.2);
+        line(x+h*.61,y-h,x+b-h*.61,y-h,outline,2.5);
+      }
+      function gable(x,y,b,h,tone,depth) {
+        const mid=x+b*.5, slope=b*.78, top=y-slope;
+        if(depth) {
+          wall(x+b,y-4,depth,h+5,side);
+          const r=shape([[mid,top],[mid+depth,top-3],[x+b+depth+2,y-3],[x+b,y+2]],shadeTile,outline);
+          hatch(r,mid,top-4,depth+b*.5+4,slope+8,2.5,19,'#ceb47e52');
+          if(depth>14) { windowPane(x+b+4,y+13,7,17);windowPane(x+b+4,y+44,7,21); }
+        }
+        wall(x,y,b,h,tone);
+        shape([[x,y+4],[x,y],[mid,top],[x+b,y],[x+b,y+4]],tone);
+        line(x-2,y,mid,top-3,outline,3.5);line(mid,top-3,x+b+2,y,outline,3);
+        line(x,y,mid,top,light,1.3);line(mid,top,x+b,y,'#c2b892',1.3);
+        line(mid,top-12,mid,top,outline,1.15);dot(mid,top-9,1.5,outline);
+        line(x-1,y+1,x+b+1,y+1,'#524f39',1.2);
+        windowPane(mid-4.7,y-17,9.4,13);
+        for(let v=y+10;v<y+h-9;v+=33) {
+          if (b>36) {
+            windowPane(x+6,v,11,19,2);
+            windowPane(x+b-17,v,11,19,2);
+          } else windowPane(mid-7,v,14,19,3);
+          line(x,v+23,x+b,v+23,'#584b3b96',1.1);
+        }
+      }
+      stack(17,58,61,2);stack(71,18,67,3);stack(161,32,47,2);stack(225,41,66,3);
+      wall(12,97,242,82,'#92876d');roof(7,98,254,45,tile);
+      for (let x=22;x<237;x+=22) { windowPane(x,108,11,20);windowPane(x,142,11,20); }
+      for (let x=71;x<192;x+=37) {
+        wall(x,79,12,16,stone);shape([[x-2,80],[x+6,66],[x+15,80]],tile,outline);windowPane(x+2,81,8,11);
+      }
+      gable(-1,123,36,60,side,18);
+      gable(28,92,44,91,stone,18);
+      gable(108,80,48,103,'#aa9978',24);
+      wall(116,134,35,49,'#947d5b');roof(112,134,43,12,shadeTile);
+      path('M125 178V150Q133 135 142 150V178Z','#283933');
+      wall(188,53,37,128,'#ab9a7c');wall(225,53,17,127,'#657064');
+      roof(183,53,62,40,shadeTile);
+      line(211,14,211,1,outline,1.1);line(215,14,215,6,outline,1.1);
+      dot(211,4,1.5,outline);
+      for(let j=0;j<3;j++) {
+        const y=64+j*35;
+        windowPane(196,y,21,21,4,j===1);windowPane(230,y,7,17);
+        line(187,y+25,242,y+25,outline,1.3);line(187,y+26,225,y+26,light,1.2);
+      }
+      for(const q of [187,222,240]) { box(q,52,3,116,side);line(q,52,q,168,light,1.05); }
+      gable(224,111,42,71,'#8e8163',11);
+      haze(159,186,188,88,'#2a413adb');
+      c.restore();
+    }
+    mansion();
+    for(let j=0;j<380;j++) {
+      const y=between(316,393),x=between(897+(y-317)*1.6,1200);
+      line(x,y,x+rand()*54,y+between(-.7,.7),one(['#435e50a8','#2d514739','#5664498c']),between(.3,2.8));
+    }
+    path('M885 315Q932 305 974 280T1093 248L1165 224 1302 221 1512 207 1701 204 1701 357 1220 353Q982 323 885 315Z','#626645');
+    const slope = x => 315-82*unit((x-890)/274)+noise(x/47,78)*8;
+    for(let x=906;x<1580;x+=between(6,14)) {
+      const y=slope(x),h=between(15,46)*unit((x-896)/155);
+      bush(x,y,h*.72,h*.5,one([forest,bronze,forest,shade]),.85);
+    }
+    tree(1100,279,98,forest,true);tree(1057,286,62,forest);
+    tree(1320,258,91,forest);tree(1360,279,116,shade,true);
+    for(let j=0;j<900;j++) {
+      const x=between(915,1550), y=slope(x)+between(8,61);
+      if(y>318) continue;
+      const col=one(['#c9a259','#958246','#d8b168','#303e2a','#766e38']);
+      line(x,y,x+rand()*19,y-between(.8,4),col,between(.17,1.6));
+    }
+    spit(887,1600,317,9,'#536044');
+    for(let j=0;j<27;j++) {
+      const x=between(1024,1450),h=between(10,38);
+      bush(x,313-h*.39,h*.95,h*.58,one([forest,forest,shade,bronze]));
+    }
+    spit(944,1451,345,26,'#4e6045');
+    haze(1149,311,288,64,'#e2d5ac41');
+    path('M1019 382Q1142 351 1181 315L1450 273 1810 241V418L1334 411 1227 397Z','#68683d');
+    for(let x=1050;x<1661;x+=between(8,22)) {
+      const y=381-unit((x-1030)/400)*95, h=between(9,49)*(.34+unit((x-1065)/180));
+      bush(x,y,h,h*.79,one([forest,bronze,shade,shade]));
+    }
+    for(let j=0;j<740;j++) {
+      const x=between(1070,1510),y=396-unit((x-1050)/365)*63+between(-14,27);
+      line(x,y,x+between(2,17),y-between(0,7),one(['#bf923f','#c59852','#3c5032','#8c702f','#d9aa64']),between(.3,1.5));
+    }
+    for(let q=0;q<14;q++) {
+      const x=1094+q*17, y=389-q*4.3;
+      line(x,y,x+between(-3,3),y-19,'#4c482c',2.2);
+      line(x,y-13,x+17,y-17.3,'#4c482c',1.6);
+    }
+    spit(1032,1600,389,5,'#343f2b');
+    for(let x=1038;x<1510;x+=between(8,22)) bush(x,391+noise(x/153,76)*9,between(12,29),between(8,20),one([forest,shade,bronze]));
+    const trunk = Math.max(1372,Math.min(1490,right+10));
+    tree(trunk-58,322,212,shade,true);
+    tree(trunk+46,301,227,forest,false);
+    for (let x=trunk-109; x<right+80; x+=26) bush(x,between(228,369),between(32,57),between(33,65),one([forest,shade,shade,bronze]));
+
+    // The old ash frames the high right edge of the illustration.
+    c.save();c.translate(trunk,0);
+    const bark='#1c302a';
+    const trunkPath=path('M-120 422C-92 397 -52 389 -51 327L-60 278Q-50 219 -64 203C-55 134 -94 124 -80 85Q-61 38 -102 -17L-30 -27Q-14 30 -29 103L-17 150Q-7 192 7 216C23 286 3 323 86 402L85 469Z',bark);
+    path('M-43 169Q-89 104 -121 98L-140 73C-210 49 -181 49 -223 43L-285 16 -217 36 -184 37 -137 61 -115 82Q-73 99 -53 103ZM-60 73L-117 22 -150 -48 -87 -11 -37 56Z',bark);
+    path('M-33 202C-98 170 -78 151 -133 139L-161 110 -197 100 -161 105 -127 128 -96 135 -54 169Z',bark);
+    path('M-67 296Q-34 189 65 109L102 98 38 192Q-7 237 -3 313Z',bark);
+    c.save(); c.clip(trunkPath);
+    for(let j=0;j<95;j++) {
+      const x=between(-83,33),y=between(-92,376);
+      path(`M${x} ${y}q${between(3,16)} 33 ${between(-15,9)} ${between(42,136)}`,null,one(['#485438','#9c814339','#102721','#a99a5c2f']),between(.4,2.7));
+    }
+    c.restore();
+    const sticks=[[-112,92,57,-2.17,9,7],[-151,61,69,-2.97,6,7],[-208,40,64,3.37,4,6],[-130,135,43,-1.97,7,6],[-153,110,45,-2.77,4,6],[-64,202,51,-2.4,5,6],[-98,36,57,3.07,6,7],[-47,269,70,-2.75,5,6],[-120,96,48,-1.39,4,6],[-109,31,59,-2.5,8,7],[-28,204,92,-.78,11,6],[-11,266,70,-.65,8,6],[-172,46,48,-3.54,3,6]];
+    for (const coords of sticks) branch(...coords, bark);
+    for (let j=0;j<115;j++) {
+      const a=between(0,Math.PI*.58), x=-Math.sin(a)*between(55,372), y=Math.cos(a)*between(54,155)-37;
+      if (x< -135 && y>57) continue;
+      if (j<37) bush(x,y,between(10,42),between(10,33),one([shade,near,forest,near]));
+      for(let q=0;q<33;q++) {
+        const tx=x+between(-31,30),ty=y+between(-24,28);
+        line(tx,ty,tx+between(-2,6),ty+between(-4,1),one(['#253f32','#24342b','#745326','#73723d','#c08946']),between(.41,2.4));
+      }
+    }
+    c.restore();
+
+    function grass(x,y,h,tone,width,head=false) {
+      const bend=between(-.54,.66)*h, off=h*between(-.19,.19);
+      c.fillStyle=tone; c.beginPath(); c.moveTo(x,y);
+      c.quadraticCurveTo(x+bend*.35+off,y-h*.68,x+bend,y-h);
+      c.quadraticCurveTo(x+bend*.35+off+width*.63,y-h*.68,x+width,y);
+      c.fill();
+      if(head) {
+        const topx=x+bend, topy=y-h;
+        line(topx,topy,topx+bend*.18-off*.08,topy-h*.14,tone,Math.max(.8,width*.9));
+      }
+    }
+    const straw=['#bb8842','#dbab60','#a7883e','#747342','#483f27','#a96431'];
+    const darkGrass=['#192f26','#2a402b','#4e4c29','#33432a','#8c612c'];
+    const bankY= x=> 443-(x-889)*.175+noise(x/74,17)*6+noise(x/18,14)*2;
+    const bank=[[310,558]];
+    for(let x=310;x<1820;x++) bank.push([x,bankY(x)-rand()*4]);
+    bank.push([1821,558]);shape(bank,grad(0,381,0,549,['#5a532c','#8b713a','#3c4329']));
+    for(let j=0;j<2000;j++) {
+      const x=between(370,right+24),y=bankY(x)+between(-1,29);
+      const height=between(5,36)*(x>905 && x<1070 ? .63 : 1.08);
+      grass(x,y,height,one(rand()<.55?straw:darkGrass),between(.38,2.45),rand()<.16);
+    }
+    const road=path('M845 552Q908 514 931 498C955 476 920 471 961 452Q997 436 1061 433C1170 423 1120 411 1233 379L1245 381C1158 409 1188 435 1084 443C1000 449 1006 478 1043 494L1121 552Z',grad(0,406,0,544,['#ba975e','#cca56c','#a87b43']));
+    c.save(); c.clip(road);
+    for(let j=0;j<1700;j++) {
+      const x=between(844,1252), y=between(379,542),q=(y-350)/140;
+      line(x,y,x+rand()**2*35*q,y+between(-4,2),one(['#4e4127a8','#f5ce7baa','#85613e','#ffcf7944']),between(.18,2.6*q));
+    }
+    c.restore();
+    for(let q=0;q<4300;q++) {
+      const x=between(376,right+40), y=between(bankY(x)+4,554);
+      const onRoad=c.isPointInPath(road,(x-left)*canvas.width/w,y*canvas.height/540);
+      if(onRoad && rand()>.055) continue;
+      const tone=one(rand()<.55 ? straw : darkGrass);
+      if(q%3) grass(x,y,between(2,17),tone,between(.48,2));
+      else line(x,y,x+between(0,12),y-between(1,5),tone,between(.28,3.2));
+    }
+    for (let x=1151;x<right+100;x+=between(13,35)) {
+      const y=441-unit((x-1150)/284)*102;
+      if(x>1237) bush(x,y,between(13,51),between(14,43),one([near,shade,bronze]));
+      for(let q=0;q<70;q++) grass(x+between(-15,29),y+rand()*45,between(8,50),one(darkGrass),between(.42,2));
+    }
+    for(let q=0;q<25;q++) {
+      const x=between(543,844);
+      bush(x,bankY(x)+between(15,57),between(12,46),between(12,38),one([forest,near,shade,bronze]));
+    }
+    // Crooked fence on the rising path.
+    const posts=[[1158,509,102,-11],[1243,455,85,3],[1307,417,66,-4],[1364,395,60,8],[1419,363,49,-2],[1465,342,45,1],[1508,327,41,-3]];
+    for(let j=0;j<posts.length-1;j++) {
+      const [x,y,h,b]=posts[j], [u,v,H,B]=posts[j+1];
+      for(const level of [.41,.79]) {
+        const px=x+level*b,py=y-h*level,pu=u+level*B,pv=v-H*level;
+        const rail=shape([[px,py],[pu,pv],[pu,pv+H*.105],[px,py+h*.108]],'#343828','#202d22',.94);
+        line(px,py,pu,pv,'#ad8952',1.6);line(px,py+4,pu,pv+4,'#131d1c',.97);
+        hatch(rail,px-4,pv,pu-px+9,py-pv+12,3.7,-5,'#c2af6a5e');
+      }
+    }
+    for(const [x,y,h,b] of posts) {
+      const d=h*.083, X=x+b,Y=y-h;
+      shape([[x-d,y],[X-d,Y],[X+d,Y-5],[x+d,y]],'#202e24','#22312b');
+      shape([[x-d,y],[X-d,Y],[X-.4*d,Y-2],[x-.6*d,y]],'#846339');
+      line(X-d,Y,X+d,Y-5,'#d5ad66',1.5);
+      for (let k=0;k<7;k++) {
+        const dx=between(-d,d);
+        line(X+dx,Y+4,x+dx+between(-2,2),y,one(['#d6ad625c','#1c211a','#58542d99']));
+      }
+    }
+    for(let q=0;q<1030;q++) {
+      const x=between(1072,1601), y=553-(x-1072)*.42+between(-13,72);
+      grass(x,y,between(15,72),one(rand()>.36?darkGrass:straw),between(.45,3.1),rand()<.27);
+    }
+
+    // Pip, seen from behind at the bend in the track.
+    function traveller() {
+      c.save(); c.translate(990,253);
+      path('M-30 209Q-14 197 17 203L76 231 127 268 155 299H70L2 222Z','#352f21a8');
+      for (let j=0;j<115;j++) {
+        const x=between(-27,37),y=between(202,215);
+        line(x,y,x+between(7,85),y+between(3,35),'#3a321c43',between(.3,1.52));
+      }
+      const deep='#101e1c',cloth='#1b2c28',rust='#a13e1a',edge='#c68b48';
+      path('M-19 181L-22 198 -31 204 -31 208Q-24 212 -7 207L-6 201 -9 182ZM6 180L9 193 6 202 7 208 22 207 22 204 17 197 19 183Z','#161c16','#171a16',1.6);
+      path('M-30 204L-22 198 -19 180M-29 207L-14 206M8 204L10 196 7 188M17 193L17 188',null,'#ba8c4b',1.35);
+      const trousers=path('M-24 113L24 112 22 143 18 153 21 157 18 165 19 178 22 184 20 189 6 191 5 181 2 157-1 146-5 163-4 171-7 176-5 182-7 189-23 188-25 184-23 179-25 167-20 145Z',grad(-29,0,21,0,['#776444','#3f3d2e','#19231e','#403b27','#24281e']),deep,1.25);
+      hatch(trousers,-27,115,54,77,2,-7,'#081812b3',.85);
+      path('M-20 149L-11 160-22 156M-24 176L-14 180-22 180M-7 169L-17 171-7 173M6 151L18 145 12 151M5 173L19 167 10 173M7 180L19 183 12 185Z',deep);
+      path('M-23 182L-22 168-19 149M-23 184L-10 188M7 190L19 186M4 167L7 154',null,'#b88742',.9);
+      const coat=path('M-14 43Q-22 47 -27 52C-31 64 -32 78 -30 91L-34 109-30 116-25 119-29 133-5 138 0 126 2 139C11 139 30 139 38 132L32 112 36 111 33 90Q33 68 27 53L12 42Z',grad(-34,63,32,68,['#657059','#2f443e','#172927','#21342d','#11201d']),deep,1.8);
+      hatch(coat,-36,41,75,101,2.3,-20,'#8a9b7829',.6);
+      path('M-18 66Q-14 81-20 99L-28 126-25 115-32 110-24 97ZM19 65L25 87 29 113 25 107 31 132 11 137 15 102 2 97 15 96 4 93 18 91ZM-8 103L-17 132-20 133-15 119ZM-5 47L11 57 18 61 19 67-5 53Z','#10211fcc');
+      path('M-29 60L-27 54-15 45M-26 61L-29 83-32 99M-24 74L-21 89M-24 96L-29 100M-26 133L-7 136M3 136L30 134M19 52L26 57M28 75L29 86M0 59L-1 99 0 122M-13 97Q-2 101 19 98',null,'#667463',1.05);
+      path('M-15 46L-23 50-28 56-30 69M-30 80L-31 94-34 103M-29 118L-31 127M-27 132L-24 133M-16 51L-20 53',null,'#d2a460',1.65);
+      path('M-20 94Q2 99 22 93L24 99Q8 106-21 100Z',cloth,deep,1);
+      line(-14,96,21,95,'#6c6f51');dot(-12,98,1.45,'#9d7841');dot(16,98,1.4,'#887445');
+      path('M-13 45Q-12 39 -16 33L-19 29-17 24-20 12Q-7 0 10 9L17 18 13 31 10 43 1 49Z','#94552c','#332619',1);
+      path('M-17 19L-7 7 13 11 18 22 16 28 19 32 14 32 16 37 11 36 10 41 7 39 2 43-5 42-8 37-12 39-11 31-15 34-13 27-18 25Z','#271e16');
+      for(let j=0;j<56;j++) {
+        const x=between(-13,17),y=between(17,32);
+        path(`M${x} ${y}q-4 3 ${between(-3,5)} ${between(2,8)}`,null,one(['#131915','#191914','#63482a','#312d20']),between(.4,1.6));
+      }
+      path('M-17 32Q-18 24-14 26L-12 30M-18 22L-18 29-15 34',null,'#db944d',1.25);
+      const cap=path('M-23 16L-20 8-14 5Q-7 -1 4 1C12 2 20 10 20 15L18 23Q8 18 -9 21L-12 24-18 22-28 22Z',grad(-24,9,17,12,['#85724a','#4e5542','#28352d','#14221e']),'#131d18',1.4);
+      hatch(cap,-27,0,50,24,1.6,9,'#132018b5',.84);
+      path('M-28 22Q-17 15-1 17L16 19 20 24Q1 19-12 24L-18 22Z','#15251f');
+      path('M-24 16L-20 9-7 2 2 0M-25 20L-14 17M1 2Q-7 8-6 15M0 2Q12 8 13 17',null,'#c0914f',1.02);
+      dot(-1,.8,1.55,'#302e24');
+      path('M16 48Q-5 72-34 105L-29 111Q2 78 22 52Z','#633e24','#111e19',1.8);
+      path('M17 49Q0 69-31 105M20 52L1 76',null,'#b07841',1.3);
+      path('M-9 74L-1 80-8 87-15 82Z',null,edge,1.1);
+      const bag=path('M-39 98L-10 104-14 136-42 130Z','#53391f','#1d2118',1.9);
+      hatch(bag,-44,97,36,40,2,15,'#d095483b',.83);
+      path('M-39 98L-7 103-12 116Q-24 118-41 110Z','#734220','#261e13',1.1);
+      path('M-39 99L-8 104M-40 113L-41 127M-39 110L-25 115',null,'#bd8b4a',1.55);
+      path('M-26 109L-22 110-24 123-28 122Z','#422818','#221f11');dot(-25,118,1.45,'#bf9455');
+      path('M10 44C37 40 40 60 58 55S83 63 95 55L86 65C64 57 53 72 39 63L9 50Z','#803015','#482916',1);
+      path('M12 43C37 41 42 55 55 52Q73 45 95 56C68 50 63 61 49 60Q42 60 12 47Z','#be501e');
+      path('M10 46C37 47 32 70 65 73L59 79Q38 75 33 66L15 54Z','#9b3b14');
+      path('M-16 38L-9 38Q1 41 12 37L19 40 18 48 13 53Q-11 46-16 49L-19 45Z',rust,'#5c3019',1);
+      path('M-17 40L-5 42 12 39 18 41 1 46-18 44ZM-15 48L-10 45 8 49-4 49Z','#d56424');
+      path('M-18 43L-16 39-5 41M12 40Q26 40 35 47M51 54Q63 50 73 52',null,'#ffa34e',1.1);
+      c.restore();
+    }
+    traveller();
+    for(let q=0;q<620;q++) {
+      const x=between(747,1084), y=bankY(x)+between(22,118);
+      if (x>946 && x<1025 && y<485) continue;
+      if(c.isPointInPath(road,(x-left)*canvas.width/w,y*canvas.height/540)) continue;
+      grass(x,y,between(4,31),one(rand()>.57?darkGrass:straw),between(.48,2.1),q%9===0);
+    }
+    for(let j=0;j<1700;j++) {
+      let x=between(438,906);
+      if(j%2) x=between(1117,1600);
+      const y=between(514,586) - (x>1117?(x-1120)*.24:0);
+      const h=between(22,105) * (x>827 && x<1118 ? .52 : 1);
+      grass(x,y,h,one(rand()<.25?straw:darkGrass),between(.6,3.1),j%6===0);
+    }
+    for (const [x,y,h] of [[1286,559,87],[1393,522,102],[1164,560,71],[720,574,97],[556,556,112],[829,572,53]]) {
+      branch(x,y,h*.46,-1.7,3.2,5,'#1b3024');
+    }
+    if(!phone) {
+      const edge=grad(left+w*.24,0,left+w*.528,0,['#f6f1e5f0','#f6f1e575','#f6f1e500']);
+      box(left,0,w,540,edge);
+    }
+    // Fine paper tooth and variations in pigment soften the geometric pen lines.
+    const texture = c.getImageData(0,0,canvas.width,canvas.height);
+    const rgb = texture.data;
+    for(let row=0,p=0;row<canvas.height;row++) {
+      for(let col=0;col<canvas.width;col++,p+=4) {
+        const variation = (rand()+rand()-1)*19 + noise(col/5,row/4)*3.7 + noise(col/23,row/18)*3;
+        const a = 1.7-rgb[p+1]/260;
+        const grain = variation*a;
+        rgb[p]+=grain;rgb[p+1]+=grain;rgb[p+2]+=grain*.95;
+      }
+    }
+    c.putImageData(texture,0,0);
+  }
+  </script>
+  <script id="guide">
+  const chapters = [null,
+    ['Встреча на кладбище', 6,
+      'Настоящее имя Пипа, Филипп Пиррип, в детстве никак ему не давалось. Родителей он не помнит и пытается угадать, как они выглядели, по очертаниям букв на могильных плитах. Однажды в канун Рождества из-за одной такой плиты выходит человек с железом на ноге.',
+      'Он отнимает у Пипа корку хлеба. Узнав, что мальчик живёт у кузнеца, незнакомец велит ему принести напильник и еды. А чтобы Пип никому не проболтался, рассказывает о страшном сообщнике. Убегая, Пип оглядывается: человек бредёт по болоту, обхватив себя руками, будто боится развалиться на части.'],
+    ['В доме кузнеца', 11,
+      'У дома Пипа ждёт Джо Гарджери. Кузнец предупреждает, что его жена, старшая сестра Пипа, вышла на поиски братца со своей неизменной тростью. Джо с Пипом привыкли выручать друг друга. Тем тяжелее Пипу впервые готовить что-то втайне от друга.',
+      'За чаем Пип прячет хлеб, а Джо в ужасе решает, что мальчик проглотил целый ломоть. Вечером со стороны реки доносится выстрел: с плавучей тюрьмы сбежал ещё один каторжник. На рассвете Пип набирает припасов в кладовой, берёт в кузнице напильник и бежит к болотам.'],
+    ['Туман над болотами', 6,
+      'В тумане даже быки смотрят на Пипа с укором. У канавы мальчик замечает согнутую спину в серой одежде. Человек вскакивает, и Пип понимает, что обознался. У этого беглеца разбито лицо и на голове шляпа.',
+      'Вчерашний знакомый ждёт Пипа у старой батареи. Он ест так жадно и торопливо, что мальчик забывает о собственном страхе. Пип желает ему приятного аппетита. Но стоит упомянуть о другом человеке в кандалах, как беглец бросает завтрак и с яростью принимается за работу напильником.'],
+    ['Рождественский обед', 10,
+      'Дома пропажи пока не заметили. Гости сходятся к праздничному столу, и разговор, как всегда, заходит о том, насколько неблагодарны дети. Только Джо старается утешить Пипа, подливая ему побольше подливки.',
+      'Дядюшка Памблчук отпивает из бутылки, которую Пип долил водой из кувшина. Оказывается, в кувшине была дегтярная вода. Едва все оправляются от потрясения, хозяйка идёт за пирогом. Пип бросается к двери и попадает прямо в объятия солдата, который держит в руках наручники.'],
+    ['Погоня', 12,
+      'Солдатам нужен кузнец. Пока Джо чинит наручники, гости успевают напоить весь отряд. Потом кузнец и несколько соседей отправляются за солдатами на болота, а Пип едет на плечах Джо.',
+      'Из канавы доносится крик. Двое беглецов сцепились так, что их едва удаётся разнять. Знакомец Пипа мог бы уйти, но предпочёл выдать своего врага. Перед тем как его увозят, беглец признаётся Джо, что сам забрался в кладовую и унёс еду. Пип молча слушает.'],
+    ['Тайна Пипа', 3,
+      'На обратном пути Пип засыпает на плечах у Джо. В кухне гости наперебой объясняют, каким образом каторжник проник в кладовую. Памблчук предлагает особенно сложный путь через крышу и дымоход.',
+      'Казалось бы, теперь достаточно сказать Джо одно слово, чтобы избавиться от мук совести. Но именно доброта Джо мешает признанию. Мальчик боится, что за каждым обедом друг будет смотреть на него и гадать, не побывал ли он снова в кладовой.'],
+    ['Вечерняя школа', 12,
+      'Пип ходит в школу к двоюродной бабушке мистера Уопсла. Больше всего там ему помогает Бидди. Однажды он пишет Джо настоящее письмо и с удивлением узнаёт, как мало его друг умеет читать.',
+      'Джо рассказывает, почему ему самому в детстве пришлось обойтись без школы и как он был рад принять в дом маленького Пипа. Их разговор у огня прерывает новость: богатая затворница мисс Хэвишем хочет, чтобы к ней привели мальчика поиграть. Дядюшка Памблчук уже предложил Пипа.'],
+    ['Остановившиеся часы', 14,
+      'За запертыми воротами старого дома Пипа встречает девочка со свечой. Её зовут Эстелла. Она проводит гостя в комнату, где пожилая женщина в пожелтевшем свадебном платье сидит перед зеркалом. Стрелки часов замерли без двадцати девять.',
+      'Хозяйка велит детям поиграть в карты. Эстелла смеётся над грубыми руками Пипа и его толстыми башмаками. Выйдя во двор, он прячется, чтобы поплакать. До этого утра ни руки, ни башмаки не казались ему дурными.'],
+    ['Рассказ для Джо', 8,
+      'Дома Пипа засыпают вопросами. Он не в силах говорить об увиденном и вместо правды сочиняет историю о бархатной карете, собаках и серебряной корзине. Памблчук с важностью подтверждает правдоподобие подробностей.',
+      'Наедине с Джо мальчик признаётся во лжи и рассказывает, каким обыкновенным показался он Эстелле. По мнению Джо, ложь никак не поможет стать необыкновенным человеком. Они расстаются друзьями, но привычный мир уже выглядит для Пипа иначе.'],
+    ['Незнакомец в трактире', 8,
+      'Пип принимается за учение с новым рвением и просит Бидди научить его всему, что она знает. Однажды вечером сестра посылает его за Джо в деревенский трактир.',
+      'У камина сидит незнакомец, который пристально смотрит на Пипа. Помешивая напиток, он вместо ложки нарочно показывает мальчику напильник Джо. На прощание незнакомец дарит Пипу шиллинг. Дома выясняется, что монета завёрнута в две банкноты по одному фунту.'],
+    ['Бледный молодой джентльмен', 15,
+      'У мисс Хэвишем день рождения. Собравшиеся родственники уверяют друг друга, что ничуть не думают о наследстве. В затенённой столовой Пип видит покрытый паутиной свадебный пирог, а хозяйка показывает, где однажды будет стоять её гроб.',
+      'В саду бледный мальчик с безукоризненной вежливостью вызывает Пипа на поединок. Несмотря на все приготовления противника, Пип одерживает лёгкую победу. У ворот Эстелла неожиданно позволяет победителю поцеловать её в щёку.'],
+    ['Приглашение для кузнеца', 7,
+      'Пип напрасно ждёт наказания за драку. Он по-прежнему бывает в старом доме, возит мисс Хэвишем в кресле из комнаты в комнату и поёт ей песню кузнецов. День за днём она расспрашивает его об Эстелле.',
+      'Сестра и Памблчук строят догадки о том, чем кончатся визиты. Наконец мисс Хэвишем спрашивает, не пора ли мальчику поступить в учение. В следующий раз она просит его прийти с Джо.'],
+    ['Ученический договор', 9,
+      'В праздничном костюме Джо до того смущён, что отвечает даже на прямые вопросы мисс Хэвишем через Пипа. Хозяйка отдаёт мальчику двадцать пять гиней в награду за его услуги и объявляет, что его визиты закончены.',
+      'Ученический договор оформлен. В честь такого события устраивают обед в трактире и вечерний поход в театр. Теперь у Пипа есть всё, о чём он когда-то мечтал. Ему предстоит работать вместе с Джо, и вдруг это представляется ему страшным несчастьем.'],
+    ['Старая кузница', 3,
+      'Пип вспоминает, как прежде видел перед собой широкую дорогу в будущее, когда смотрел на дверь кузницы. Теперь вместо дороги он видит только тяжёлую работу, закопчённые стены и грубую одежду.',
+      'Вместе с тем он по-прежнему любит Джо и честно трудится. Просто всякий раз, когда у двери мелькает чья-нибудь тень, ему мерещится Эстелла, которая пришла посмотреть на мальчика с чёрными от сажи руками.'],
+    ['Выходной день', 13,
+      'После года ученичества Пип уговаривает Джо отпустить его на полдня в город. Подмастерье Орлик тоже требует отдыха. Вспыхивает ссора с миссис Джо, и кузнец вынужден вступиться за жену.',
+      'Мисс Хэвишем сообщает Пипу, что Эстелла уехала за границу. Домой он возвращается поздно. В деревне суматоха: кто-то напал на его сестру в пустой кухне. На полу рядом с ней нашли тяжёлое железо.'],
+    ['Знак на грифельной доске', 6,
+      'Пип узнаёт в найденной улике часть старых кандалов и снова чувствует себя виноватым. Следователи уезжают, так и не выяснив, кто напал на его сестру.',
+      'Миссис Джо поправляется медленно. Ей трудно говорить, и она пытается объясняться знаками. В дом переселяется Бидди, которая понимает больную лучше других. Она догадывается, что похожий на молоток знак означает Орлика. Ко всеобщему удивлению, миссис Джо встречает его очень ласково.'],
+    ['Разговор с Бидди', 10,
+      'Бидди успевает вести хозяйство, ухаживать за больной и учиться всему, чему учится Пип. Однажды во время воскресной прогулки вдоль реки он рассказывает ей о своём желании стать джентльменом.',
+      'Бидди спрашивает, для чего ему это нужно: чтобы отомстить Эстелле или понравиться ей? Пип сам не знает ответа. По дороге домой их догоняет Орлик. Пипу совсем не по душе, как тот смотрит на Бидди.'],
+    ['Большие надежды', 15,
+      'В трактире появляется лондонский адвокат Джеггерс. В нём Пип узнаёт человека, которого когда-то встретил на лестнице у мисс Хэвишем. Адвокат хочет поговорить с ним и Джо наедине.',
+      'У Пипа есть благодетель, желающий воспитать его джентльменом. Условия таковы: он должен сохранить имя Пип и не доискиваться, кто подарил ему состояние. Джо без колебаний отпускает ученика и отказывается от вознаграждения. Пипу кажется, что он уже разгадал тайну.'],
+    ['Дорога в Лондон', 16,
+      'Портной, прежде едва замечавший Пипа, теперь готов снять с него мерки хоть сейчас. Памблчук тоже осыпает его любезностями. В новом платье Пип едет проститься с мисс Хэвишем. Она не подтверждает его догадок, но и не спешит их опровергнуть.',
+      'Пип просит, чтобы Джо не провожал его до экипажа. Только когда деревня скрывается за поворотом, он понимает, как ему хотелось бы сейчас увидеть знакомое лицо. Впереди открывается дорога в Лондон.'],
+    ['Контора мистера Джеггерса', 10,
+      'Лондон оказывается гораздо грязнее и теснее, чем представлял себе Пип. В ожидании опекуна он осматривает мрачную контору, попадает на скотный рынок и знакомится с окрестностями Ньюгейтской тюрьмы.',
+      'На улице мистера Джеггерса поджидают просители. Он разбирается с ними по пути в контору, а затем объясняет Пипу денежные дела. Его клерк Уэммик должен показать новому подопечному дорогу на квартиру.'],
+    ['Первый вечер в столице', 6,
+      'По пути Уэммик обращает внимание Пипа на городские достопримечательности. Ни одна из них не готовит его к виду обшарпанного двора, в котором ему предстоит жить. Особенно неприветливым это место кажется под дождём.',
+      'Хозяин комнаты Герберт Покет возвращается с пакетом фруктов к ужину. Они успевают обменяться несколькими любезностями и вдруг узнают друг друга. Перед Пипом его давний противник из сада мисс Хэвишем.'],
+    ['История несостоявшейся свадьбы', 15,
+      'За ужином Герберт учит Пипа светским манерам, не ставя его в неловкое положение. Он придумывает новому другу домашнее имя Гендель и рассказывает, как мисс Хэвишем получила в наследство пивоварню.',
+      'Жених мисс Хэвишем выманивал у неё деньги. Единственный родственник, осмелившийся предостеречь невесту, был изгнан. В день свадьбы без двадцати девять вместо жениха появилось письмо. С тех пор часы в доме стоят. Эстелла появилась там позднее, уже приёмной дочерью.'],
+    ['Семейство Покетов', 10,
+      'В доме учителя Мэтью Покета всё перевёрнуто вверх дном. Хозяйка, гордая своим происхождением, читает книги о знатных фамилиях. Дети присматривают за младшими детьми, а прислуга распоряжается взрослыми.',
+      'Пип знакомится с другими учениками. Бентли Драмл богат и угрюм, Стартоп мягок и приветлив. Сам учитель время от времени хватает себя за волосы, словно пытаясь таким способом приподняться над семейной неразберихой.'],
+    ['Два слепка', 7,
+      'Пип решает делить время между домом учителя и лондонской квартирой Герберта. Джеггерс разрешает потратиться на обстановку и вслух прикидывает, какая сумма должна удовлетворить подопечного.',
+      'Уэммик показывает Пипу контору и объясняет происхождение двух страшных слепков над шкафом. Позже Пип идёт в суд посмотреть на опекуна за работой. Адвокат так ведёт допрос, что не только свидетелю, но и всем присутствующим становится не по себе.'],
+    ['Замок Уэммика', 9,
+      'Пип отправляется к Уэммику в Уолворт. Там его ждёт крошечный замок с подъёмным мостом, огородом и настоящим рвом. Суровый конторский служащий здесь оказывается изобретательным хозяином и нежным сыном.',
+      'Особое удовольствие его глухому отцу доставляет вечерний салют. Утром на обратной дороге Пип видит, как с каждой милей исчезает домашний Уэммик. К дверям конторы снова подходит деловитый и бесстрастный клерк.'],
+    ['Обед у опекуна', 9,
+      'Джеггерс приглашает учеников Покета к обеду. Он внимательно наблюдает за молодыми людьми, особенно за Драмлом, которого прозвал Пауком. Застольная беседа превращается в состязание в силе.',
+      'Адвокат заставляет свою экономку Молли показать гостям запястья. На одном из них Пип замечает глубокие шрамы. Прощаясь с Пипом, Джеггерс советует ему держаться от Драмла подальше, хотя признаётся, что сам находит его необыкновенно интересным.'],
+    ['Джо приезжает в Лондон', 8,
+      'Бидди пишет о скором приезде Джо. Вместо радости Пип испытывает смущение. За завтраком оно передаётся кузнецу, который никак не может пристроить шляпу и то и дело называет старого друга сэром.',
+      'Джо приехал передать, что Эстелла вернулась и мисс Хэвишем ждёт Пипа. На прощание он говорит просто и с достоинством: если Пип захочет увидеть его в настоящем виде, пусть заглянет в кузницу. К тому времени, как Пип бросается следом, Джо уже ушёл.'],
+    ['Попутчики', 7,
+      'Пип едет в родные края. С каждым часом у него находится всё больше доводов в пользу ночлега в гостинице, а не у Джо. Часть пути с ним на крыше дилижанса едут двое арестантов.',
+      'В одном из них Пип узнаёт незнакомца с напильником. Из случайно услышанного разговора он узнаёт и о том, кто когда-то передал ему через этого человека два фунта. До конца пути Пип сидит как на иголках.'],
+    ['Снова в старом доме', 13,
+      'У ворот Пипа встречает новый привратник Орлик. В комнате мисс Хэвишем Пип не сразу узнаёт в изящной молодой женщине Эстеллу. Она предлагает ему пройтись по саду, где когда-то так больно задела его самолюбие.',
+      'Эстелла предупреждает Пипа, что у неё нет сердца. Мисс Хэвишем между тем страстно убеждает его любить Эстеллу, сколько бы страданий это ему ни стоило. В тот вечер Пип проходит мимо дороги к кузнице, не повидав Джо.'],
+    ['Признание Герберту', 9,
+      'Пип рассказывает Джеггерсу, почему считает Орлика неподходящим привратником. Адвокат обещает уладить дело. По дороге в Лондон Пипу снова досаждает мальчишка, когда-то служивший в лавке портного.',
+      'Дома он решается признаться Герберту в любви к Эстелле. Друг давно об этом знает и осторожно спрашивает, не лучше ли отказаться от безнадёжной привязанности. У самого Герберта тоже есть тайна: он помолвлен с девушкой по имени Клара.'],
+    ['Дебют Гамлета', 7,
+      'Пип и Герберт отправляются в театр. В роли принца Датского выступает их старый знакомый мистер Уопсл. Зрители не желают ограничиваться аплодисментами и наперебой дают Гамлету советы.',
+      'После представления друзья заглядывают за кулисы. Уопсл готов до утра обсуждать чужие промахи и собственные открытия. Он ужинает с приятелями, а ночью в тревожных снах Пипа герои трагедии смешиваются с обитателями дома мисс Хэвишем.'],
+    ['В ожидании Эстеллы', 7,
+      'Короткое письмо Эстеллы приводит Пипа на станцию за много часов до прибытия экипажа. Там он встречает Уэммика, который зовёт его скоротать время в Ньюгейтской тюрьме.',
+      'Клерк свободно беседует с заключёнными и по пути собирает поручения. Вернувшись на улицу, Пип пытается стряхнуть с одежды тюремную пыль. Из окна подъезжающей кареты ему уже машет рука Эстеллы.'],
+    ['Дорога в Ричмонд', 8,
+      'Эстелла приехала в Лондон, чтобы войти в свет. Пип должен проводить её в Ричмонд, где она поселится у знакомой дамы. Эстелла распоряжается поездкой точно так же, как когда-то распоряжалась их детскими играми.',
+      'Она рассказывает Пипу о родственниках мисс Хэвишем, которые пытаются настроить хозяйку против него. Впервые Пип узнаёт, что Эстелла иногда выступает на его стороне. Ему достаточно этого слабого знака, чтобы снова предаться мечтам.'],
+    ['Подведение счетов', 7,
+      'Жизнь на широкую ногу обходится Пипу дорого, а Герберту, который старается от него не отставать, ещё дороже. Периодически они запираются дома и устраивают торжественную проверку счетов.',
+      'Письменные принадлежности, аккуратные столбцы и обед на заказ создают ощущение, будто долги уже наполовину погашены. Однажды посреди этих занятий Пип получает письмо с чёрной печатью. Его сестра умерла.'],
+    ['Возвращение в деревню', 9,
+      'Похоронами миссис Джо распоряжается местный портной. Его заботят прежде всего траурные ленты, размер процессии и впечатление, которое она произведёт на деревню.',
+      'Когда гости расходятся, Бидди рассказывает Пипу о последних минутах сестры и своём намерении работать в школе. Пип обещает часто бывать у Джо. Спокойное сомнение Бидди обижает его, хотя уже по дороге в Лондон он догадывается, что она права.'],
+    ['Совершеннолетие', 7,
+      'В день двадцатиоднолетия Пип приходит к опекуну. Он ждёт, что теперь наконец узнает имя благодетеля. Вместо этого Джеггерс вручает ему крупную сумму и назначает ежегодное содержание в пятьсот фунтов.',
+      'Пип решает употребить часть денег на помощь Герберту. Уэммик в конторе встречает эту мысль крайне неодобрительно. Помня о двух сторонах характера клерка, Пип собирается задать ему тот же вопрос в Уолворте.'],
+    ['Доброе дело по секрету', 8,
+      'В замке Уэммика Пип знакомится с мисс Скиффинс и проводит воскресенье в обществе старика. Здесь хозяин совсем иначе выслушивает план помощи Герберту. У брата мисс Скиффинс как раз есть подходящие деловые связи.',
+      'Пипу удаётся договориться с купцом Кларикером о месте для Герберта с перспективой стать компаньоном. Единственное условие Пипа состоит в том, чтобы Герберт никогда не узнал, кто внёс за него деньги.'],
+    ['Эстелла и её поклонники', 14,
+      'Пип часто сопровождает Эстеллу в свете. Ему выпадает честь вести её в гости, чтобы потом весь вечер наблюдать, как она очаровывает других. Во время поездки в старый дом он впервые слышит ссору Эстеллы с приёмной матерью.',
+      'Мисс Хэвишем жалуется на холодность дочери. Эстелла напоминает, чьим урокам обязана этим качеством. А на одном из лондонских балов Пип замечает, что среди всех поклонников Эстелла выказывает особое расположение Бентли Драмлу.'],
+    ['Ночной гость', 13,
+      'Пипу двадцать три года. В ненастный вечер он слышит на лестнице шаги. Вошедший пожилой человек радостно протягивает ему руки. Наконец Пип узнаёт каторжника с болот.',
+      'В Австралии этот человек нажил состояние и все эти годы посылал деньги на воспитание Пипа. Он вернулся в Англию, рискуя жизнью, чтобы увидеть своего джентльмена. В одну ночь рушатся все догадки Пипа о мисс Хэвишем и надежды на брак с Эстеллой.'],
+    ['Под чужим именем', 13,
+      'Ночью на тёмной лестнице Пип спотыкается о какого-то человека. Утром он уже не уверен, что за гостем не следили. Беглец называет своё настоящее имя, Абель Магвич, но для посторонних решено представить его дядей Провисом.',
+      'Пип снимает жильё неподалёку и пытается изменить внешность Магвича с помощью новой одежды. Джеггерс подтверждает происхождение денег, предусмотрительно рассуждая о своём клиенте как о человеке, который остаётся в Австралии.'],
+    ['Совет двух друзей', 6,
+      'Вернувшийся Герберт даёт обещание хранить тайну. Наедине с ним Пип впервые может говорить без обиняков: принять от Магвича ещё хоть пенни он не в силах, но как сообщить об этом самому благодетелю?',
+      'Друзья решают сперва позаботиться о безопасности гостя. Пип вывезет его за границу, и только там они поговорят о деньгах. Прежде чем выбрать путь, нужно узнать, кому может быть выгодно выдать Магвича.'],
+    ['Рассказ Магвича', 8,
+      'Магвич вырос без семьи. Сколько он себя помнит, ему приходилось воровать или попрошайничать. Однажды он познакомился с образованным и обходительным Компесоном, который охотно оставлял сообщникам самую опасную часть любой работы.',
+      'На суде приличная наружность Компесона помогла ему получить меньший срок. Именно его Магвич преследовал на болотах в то рождественское утро. Пока Магвич говорит, Герберт передаёт Пипу записку: Компесон был женихом мисс Хэвишем.'],
+    ['У камина в гостинице', 5,
+      'Пип хочет увидеть Эстеллу перед отъездом и отправляется в родной город. В гостинице «Синий кабан» ему приходится делить место у камина с Драмлом. Ни один не желает уступить другому ни пяди.',
+      'Драмл нарочно даёт Пипу понять, у кого сегодня обедает. Когда соперник садится на лошадь, человек, подающий ему огонь, на мгновение напоминает Пипу Орлика. Сам Пип пешком идёт к дому мисс Хэвишем.'],
+    ['Последняя просьба', 8,
+      'Пип говорит мисс Хэвишем, что узнал правду о своём состоянии. Для себя он ничего не просит, но умоляет помочь Герберту. Затем он поворачивается к Эстелле и впервые прямо говорит о своей любви.',
+      'Эстелла решила выйти замуж за Драмла. Пип не может спасти её от этого брака. Он идёт пешком до самого Лондона. У ворот дома его останавливает привратник и вручает короткую записку от Уэммика с предупреждением не возвращаться к себе.'],
+    ['Предостережение', 9,
+      'Пип проводит беспокойную ночь в гостинице. На обоях, на потолке, даже на спине слуги ему чудятся слова записки. Рано утром он спешит в Уолворт.',
+      'Уэммик узнал, что за квартирой следят и в городе видели Компесона. Герберт уже успел перевезти Магвича в дом своей невесты у самой реки. Теперь друзьям нужно выждать время и не привлекать к себе внимания.'],
+    ['Дом у мельничного пруда', 9,
+      'В доме на берегу Пип наконец знакомится с Кларой. Она ухаживает за своим отцом, отставным моряком, который с верхнего этажа требует к себе внимания топотом и громкими возгласами.',
+      'Магвич живёт наверху под именем мистера Кэмпбелла. Из окна видна Темза. Друзья решают, что Пип будет регулярно выходить на лодке, чтобы в день побега его появление на воде никому не показалось необычным.'],
+    ['Зритель во втором ряду', 8,
+      'Пип приучает себя к долгим прогулкам на вёслах. Деньги у него заканчиваются. Однажды вечером, чтобы отвлечься от тревог, он решает заглянуть в театр, где снова играет Уопсл.',
+      'После спектакля актёр спрашивает, с кем Пип сидел в зале. Пип был один. Но Уопсл хорошо разглядел лицо человека за его спиной и узнал второго каторжника, которого солдаты схватили на болотах много лет назад.'],
+    ['Знакомые руки', 8,
+      'За обедом у Джеггерса Пип замечает странное сходство между движениями рук экономки и жестами Эстеллы. Он вспоминает глаза Молли и с каждой минутой всё больше убеждается в своей догадке.',
+      'По пути домой Уэммик рассказывает ему о давнем процессе. Молли судили по обвинению в убийстве женщины. Благодаря искусной защите Джеггерса её оправдали. Тогда же ходили слухи, что у неё была маленькая дочь, которая бесследно исчезла.'],
+    ['Огонь в старом доме', 8,
+      'Мисс Хэвишем соглашается внести недостающие деньги за Герберта. Она просит у Пипа прощения. Теперь, увидев его отчаяние, она впервые осознала, что сделала с ним и с Эстеллой.',
+      'Уже простившись, Пип почему-то решает ещё раз заглянуть в комнату. На его глазах платье мисс Хэвишем вспыхивает от огня камина. Пип сбивает пламя, заворачивая её в пальто и скатерть. Руки его сильно обожжены.'],
+    ['Что узнал Герберт', 4,
+      'Пока Герберт меняет повязки на руках друга, он пересказывает ему недавний разговор с Магвичем. Много лет назад у того была любимая дочка. После ссоры мать поклялась, что он никогда больше не увидит ребёнка.',
+      'Отец не стал свидетельствовать против женщины, когда её судили за убийство соперницы. Пип сопоставляет два рассказа. Теперь он знает, кем Магвич приходится Эстелле.'],
+    ['Предположение адвоката', 8,
+      'Пип приходит в контору Джеггерса за подтверждением своей догадки. Адвокат не привык отвечать на подобные вопросы. Лишь когда Уэммик обнаруживает перед хозяином свою домашнюю сторону, беседа меняет направление.',
+      'Джеггерс предлагает представить себе адвоката, который мог спасти ребёнка от улицы, отдав его богатой даме. Зачем теперь разрушать четыре жизни, открывая тайну? Новостью для самого адвоката оказывается имя отца Эстеллы.'],
+    ['Два письма', 6,
+      'Будущее Герберта обеспечено. От Уэммика приходит весть: на этой неделе можно попытаться вывезти Магвича. Поскольку рука Пипа ещё не зажила, вторым гребцом решено взять Стартопа.',
+      'Перед самым отъездом Пип получает анонимное письмо. Человек, которому что-то известно о дяде Провисе, назначает ему встречу у старой печи для обжига извести. Никому ничего не объяснив, Пип спешит к почтовой карете.'],
+    ['На старой известковой печи', 13,
+      'На болотах темнеет. Едва Пип входит в пустую хижину, как кто-то набрасывает на него петлю. Перед ним Орлик. Он обвиняет Пипа во всех своих неудачах и признаётся, что именно он напал на его сестру.',
+      'Больше всего Пип страшится, что Джо и Магвич так и не узнают, как он к ним относится. На его крик вбегают Герберт, Стартоп и их проводник Трабб-младший. Друзья нашли обронённое Пипом письмо и успели к нему на помощь.'],
+    ['Вниз по Темзе', 15,
+      'На рассвете друзья садятся в лодку. Они забирают Магвича и идут вниз по течению, намереваясь пересесть на пароход. После ночёвки в прибрежной гостинице Пип замечает людей, которые осматривают их лодку.',
+      'Уже виден пароход, когда наперерез выходит другая лодка. В ней полицейские и Компесон. После короткой схватки оба давних врага оказываются в воде. Магвича поднимают на борт тяжело раненным. Пип больше не испытывает к нему ни тени отвращения.'],
+    ['Неожиданная прогулка', 8,
+      'Герберт уезжает в Каир и предлагает Пипу место в своей фирме. Пип пока не может оставить заключённого. Уэммик объясняет, что имущество Магвича теперь, скорее всего, отойдёт казне, и приглашает Пипа прогуляться.',
+      'По случайному на вид стечению обстоятельств они оказываются у церкви. Там уже ждут старик и мисс Скиффинс. Так Пип без всякой подготовки становится свидетелем на свадьбе Уэммика.'],
+    ['У постели Магвича', 5,
+      'Пип каждый день посещает больного в тюремном лазарете. В суде Магвич выслушивает смертный приговор спокойно. Пип пишет прошения о помиловании и не перестаёт надеяться на ответ.',
+      'С каждым днём Магвич слабеет. Когда ему уже трудно говорить, Пип склоняется к нему и успевает рассказать, что его дочь жива, что она стала прекрасной дамой и что он сам её любит. Магвич прижимает руку Пипа к губам.'],
+    ['Старый друг', 11,
+      'После смерти Магвича Пип тяжело заболевает. В лихорадке ему повсюду мерещится Джо. Постепенно он начинает различать знакомый голос и понимает, что кузнец действительно здесь и всё это время ухаживал за ним.',
+      'Пока Пип слаб, они снова так же близки, как в детстве. По мере выздоровления Джо становится всё сдержаннее. Однажды утром Пип находит прощальную записку и квитанцию: Джо заплатил долг, за который Пипа собирались арестовать.'],
+    ['Белые занавески', 8,
+      'Пип возвращается в деревню. Он едет к Джо с просьбой о прощении, а Бидди надеется предложить руку и сердце. В кузнице тихо, в окнах дома белые занавески, комнаты украшены цветами. Сегодня Джо и Бидди обвенчались.',
+      'Пип обнимает друзей и благодарит их. Вскоре он отправляется к Герберту в Каир. Начав конторщиком, он платит долги и со временем становится компаньоном. Прежние суждения о деловых способностях Герберта теперь кажутся ему странными.'],
+    ['Вечерний туман', 5,
+      'Спустя одиннадцать лет Пип входит в кухню Джо и видит на своём старом стульчике маленького мальчика. Сына Джо и Бидди назвали Пипом. Вместе они идут на кладбище к знакомым с детства плитам.',
+      'Вечером Пип посещает развалины дома мисс Хэвишем. На садовой дорожке ему навстречу идёт Эстелла, приехавшая проститься с этим местом. Впервые они говорят как друзья. Взявшись за руки, они выходят за ворота, и над ними поднимается туман.']
+  ];
+  const people = [
+    ['Пип', 'Филипп Пиррип, рассказчик. В детстве сам придумал себе короткое имя, потому что не выговаривал полное. Растёт в деревне у болот.', 1],
+    ['Абель Магвич', 'Беглый каторжник, которого Пип встречает в канун Рождества. Имя незнакомца с кладбища читатель узнает гораздо позже.', 1],
+    ['Джо Гарджери', 'Деревенский кузнец и муж сестры Пипа. Обладает огромной физической силой и на редкость кротким нравом. Лучший друг Пипа.', 2],
+    ['Миссис Джо', 'Сестра Пипа, старше него на двадцать лет. Ведёт дом в строгости и никогда не упускает случая напомнить, сколько сил потратила на брата.', 2],
+    ['Мистер Памблчук', 'Дядя Джо, торговец семенами. Любит давать советы и проверять познания Пипа в арифметике.', 4],
+    ['Мистер Уопсл', 'Приходской причетник с глубоким голосом и пристрастием к декламации. Мечтает о сцене.', 4],
+    ['Бидди', 'Сирота, как и Пип. Помогает в вечерней школе, где учится мальчик, и становится его первой настоящей учительницей.', 7],
+    ['Мисс Хэвишем', 'Богатая наследница, давно не выходящая из своего поместья. В её комнатах при свете свечей остановились все часы.', 8],
+    ['Эстелла', 'Приёмная дочь мисс Хэвишем. Открывает Пипу ворота старого дома и сразу даёт ему почувствовать разницу в их положении.', 8],
+    ['Орлик', 'Подмастерье Джо. Замкнутый и обидчивый, он привык считать Пипа своим соперником.', 15],
+    ['Мистер Джеггерс', 'Лондонский адвокат с поразительной властью над собеседниками. Никогда не отвечает на вопросы о чужих тайнах.', 18],
+    ['Джон Уэммик', 'Клерк мистера Джеггерса. Служебные дела оставляет за порогом своего дома в Уолворте.', 21],
+    ['Герберт Покет', 'Молодой лондонец, мечтающий о большой торговле. Учит Пипа хорошим манерам и даёт ему прозвище Гендель.', 21],
+    ['Мэтью Покет', 'Отец Герберта, родственник мисс Хэвишем. Занимается образованием молодых людей у себя в Хаммерсмите.', 23],
+    ['Бентли Драмл', 'Соученик Пипа, наследник баронета. Джеггерс сравнивает его с пауком.', 23],
+    ['Стартоп', 'Ещё один ученик Покета. Дружелюбный молодой человек и увлечённый гребец.', 23],
+    ['Молли', 'Молчаливая экономка Джеггерса. Пип впервые видит её за обедом в доме опекуна.', 26],
+    ['Компесон', 'Человек с манерами джентльмена, о котором Магвич рассказывает Пипу и Герберту.', 42]
+  ];
+  const places = [
+    ['Болота Кента', 'Низменный берег устья Темзы, изрезанный канавами и насыпями. Считается, что прообразом кладбища из первой главы стал церковный двор в Кулинге.', 1],
+    ['Кузница', 'Дом Джо и Пипа. Из кухни через одну дверь можно попасть прямо в кузницу, а из другой выбежать на дорогу к болотам.', 2],
+    ['Сатис-Хаус', 'Усадьба мисс Хэвишем со старой пивоварней и заброшенным садом. Латинское satis означает «довольно».', 8],
+    ['Литл-Бритен', 'Улица в лондонском Сити неподалёку от суда и Ньюгейтской тюрьмы. Здесь работает Джеггерс.', 20],
+    ['Барнардс-Инн', 'Старое лондонское подворье, где Пип и Герберт делят скромную квартиру.', 21],
+    ['Уолворт', 'Предместье к югу от Темзы. В собственном миниатюрном замке Уэммик живёт вместе с отцом.', 25],
+    ['Ричмонд', 'Зелёный пригород Лондона, куда Эстелла приезжает после возвращения из-за границы.', 33],
+    ['Темпл', 'Лондонский квартал юристов. Окна новой квартиры друзей выходят прямо на реку.', 39]
+  ];
+  </script>
+  <script id="edition">
+  const opening = {
+    1: `Фамилия моего отца была Пиррип, мне же дали христианское имя Филиппа. Я на своём детском языке соединял оба эти имени вместе, и таким образом получилось одно более короткое и лёгкое, а именно Пип. Сам я звал себя Пипом, и все меня звали Пипом.
+Подтверждением того, что отца моего звали Пиррип, может служить надпись на его надгробном памятнике, а затем показание сестры моей, миссис Джо Гарджери, которая была замужем за кузнецом.
+Я никогда не видел ни отца, ни матери, ни даже их портретов (они жили ещё до изобретения фотографии), и представление об их наружности составилось в моём детском воображении по надгробным памятникам. Форма букв на могиле отца внушила мне странную мысль, что он был коренастый, сильный и смуглый мужчина с чёрными вьющимися волосами. По характеру надписи на могиле матери («Джорджиана, жена вышереченного») я по-детски заключил, что мать моя была женщина больная, а лицо у неё было покрыто веснушками.
+Пять маленьких камней ромбоидальной формы в полтора фута длины каждый, которые стояли рядом позади их могилы и были посвящены памяти моих пяти маленьких братьев, в самом ещё нежном возрасте отказавшихся от участия в житейской борьбе, внушили мне странную мысль, которую я с благоговением поддерживал в себе, что все они родились, лёжа на спине и заложив руки в карманы своих панталон, да так и не вынимали их всю жизнь.
+Жили мы в болотистой местности, недалеко от реки и в двадцати милях от моря. Первое самое живое и глубокое впечатление, полученное мною о некоторых явлениях жизни, относится к одному достопамятному сырому вечеру, когда я в первый раз узнал, что мрачное, заросшее крапивой место было кладбище; что Филипп Пиррип, принадлежавший к этому приходу, и Джорджиана, жена вышереченного, умерли и погребены; что Александр, Варфоломей, Авраам, Товит и Роджер, дети вышереченных, умерли и погребены; что мрачное пустынное место позади кладбища, перерезанное по всем направлениям канавами, плотинами, запрудами, где виднелся повсюду пасущийся скот, – болото; что отливающая свинцом извилистая полоса вдали – река; что находящееся на далёком расстоянии логовище, откуда несётся ветер, – море; что маленький, дрожащий от страха при виде всего этого и плачущий комочек – Пип.
+– Перестань реветь! – крикнул чей-то ужасный голос, и из-за могилы вблизи церковного портика вынырнул вдруг какой-то человек. – Тише, маленький чертёнок, не то я перережу тебе горло.
+Ужасный человек в грубой серой одежде и с большой железной колодкой на ноге. Человек без шляпы, в стоптанных башмаках и со старой грязной тряпкой, обмотанной вокруг головы. Человек, промокший насквозь, испачканный грязью, изрезанный камнями, обожжённый крапивой и исколотый шиповником. Он хромал и дрожал всем телом, глаза его сверкали и зубы его стучали, когда он схватил меня за шиворот.
+– О, сэр, не перерезывайте мне горло! – молил я его с ужасом. – О, пожалуйста, сэр, не делайте этого!
+– Как тебя зовут? – сказал человек. – Живей!
+– Пип, сэр!
+– А далее, – сказал человек, уставившись на меня. – Да говори же!
+– Пип… Пип, сэр!
+– Где ты живёшь? – сказал человек. – Укажи пальцем!
+Я указал в ту сторону, где была наша деревня, находившаяся на берегу реки, на расстоянии одной мили или более от церкви, и окружённая ольховыми деревьями.
+Человек смотрел с минуту на меня, затем перевернул меня вдруг вниз головой и опустошил мои карманы. Он ничего не нашёл там, кроме куска хлеба. Когда церковь пришла в прежнее положение… – когда он внезапно схватил меня за ноги и перевернул меня головой вниз, мне показалось, будто шпиц её находится у меня под ногами, – когда церковь пришла в прежнее положение, я сидел на высокой надгробной плите и дрожал всем телом, пока он ел мой кусок хлеба.
+– Ну, щенок, – сказал он, облизывая губы, – и щёки же у тебя!
+Да, щёки у меня были, кажется, пухлые, хотя я был вообще слабый и для своих лет малорослый ребёнок.
+– Чёрт меня возьми, если я не съем их, – сказал он, с угрозой качая своей головой, – да, отчего бы и не съесть!
+Я серьёзно выразил ему свою надежду, что он не сделает этого, и ещё крепче ухватился за надгробную плиту, на которую он посадил меня, частью чтобы удержаться на ней, частью чтобы удержаться от слёз.
+– Слушай, ты! – сказал человек. – Где твоя мать?
+– Здесь, сэр! – отвечал я.
+Он вздрогнул, отбежал на несколько шагов, затем остановился и стал смотреть на меня через плечо.
+– Вот здесь, сэр! – робко сказал я ему. – «Тож, Джорджиана». Это моя мать.
+– О! – сказал он, возвращаясь ко мне. – Так это, значит, твой отец рядом с твоею матерью?
+– Да, сэр! – сказал я. – Он также принадлежал к этому приходу.
+– Ага! – пробормотал он с задумчивым видом. – У кого же ты живёшь?… Если предположить, что ты останешься в живых… так как я этого не решил ещё.
+– У моей сестры, сэр!.. У миссис Джо Гарджери… жены Джо Гарджери, кузнеца, сэр!
+– Кузнеца?! – воскликнул он и взглянул на свою ногу.
+Мрачно посматривал он несколько раз то на свою ногу, то на меня и вдруг подошёл к надгробной плите, где я сидел, схватил меня за обе руки и, держа за них, опрокинул меня назад, как только мог, так что глаза его грозно смотрели на меня сверху вниз, а я беспомощно смотрел на него снизу вверх.
+– Ну, слушай! – сказал он. – Дело идёт о том, оставить ли мне тебя в живых или нет? Знаешь ты, что такое напилок?
+– Да, сэр!
+– А съестное знаешь?
+– Да, сэр!
+При каждом вопросе он опрокидывал меня всё больше и больше с тою целью, вероятно, чтобы внушить мне мысль о моей беспомощности и опасности, которой я подвергался.
+– Ты достанешь мне напилок! – Он наклонил меня ещё ниже. – Ты принесёшь мне чего-нибудь съестного! – Ещё ниже. – Принесёшь то и другое мне! – Ещё ниже. – А не принесёшь, так я вырву из тебя сердце твоё и печёнку. – Ещё ниже.
+Я так испугался и у меня так закружилась голова, что я изо всех сил уцепился за него руками и сказал:
+– Не будете ли так добры, сэр, поставить меня головой вверх… быть может, голова моя перестанет тогда кружиться и мне легче будет слушать вас.
+В ответ на это он так меня перекувыркнул, что мне показалось, будто даже церковь перепрыгнула через свой собственный шпиц. После этого он схватил меня за руки, поставил на надгробную плиту и обратился ко мне со следующими ужасными словами:
+– Завтра рано утром ты принесёшь мне напилок и чего-нибудь поесть. Всё это ты принесёшь мне вот на ту старую батарею. Ты это сделаешь и затем никогда ни единым словом, ни единым знаком не покажешь никому, что ты видел такого человека, как я, или вообще кого-нибудь, и тогда только ты останешься в живых. Смей только не послушаться меня и обмолвись хоть одним словечком, так сейчас у тебя вырежут сердце и печёнку и съедят.
+Не думай, что я здесь один. Тут вместе со мной прячется ещё один молодой человек, а в сравнении с этим молодым человеком я настоящий ангел. Он слышит каждое слово, что я тебе говорю. Молодой человек этот отлично знает, как справиться с таким мальчиком, как ты, и с его сердцем, и с его печёнкой. Напрасно такому мальчику прятаться от этого молодого человека. Пусть себе мальчик запирает двери на замок, пусть забирается в тёплую постель, пусть закутывается со всех сторон своим одеялом, пусть считает, что он в полной безопасности, молодой человек всё-таки тихонько, тихонько проберётся к нему и вытащит из дому. Мне большого, большого труда стоило удержать этого молодого человека, чтобы он не расправился с тобою. Ах, как трудно было не пускать его к тебе! Ну, что ты скажешь на это?
+Я сказал ему, что завтра рано утром принесу ему напилок и разных кусочков еды, какие только найду.
+– Скажи: «Убей меня Бог, если я не приду!»
+Я повторил эти слова, и он поставил меня на землю.
+– Смотри же! – продолжал он. – Помни, что тебе надо сделать, и не забывай молодого человека. Ступай теперь домой!
+– Спо… спокойной ночи, сэр! – еле пролепетал я.
+– Именно так!… – сказал он, окидывая взором сырую, болотистую местность. – Тут только одного и можно пожелать… стать лягушкой или рыбой!
+Дрожа всем телом, он обхватил себя обеими руками, как бы для того, чтобы не развалиться на части, и направился, прихрамывая, к низкой церковной ограде. Я смотрел на него, когда он пробирался среди крапивы и колючих кустарников, которые росли по краям зелёной насыпи, и мне казалось, что он нарочно обходит могилы из боязни, чтобы оттуда не высунулись руки мертвецов, которые схватят его за ноги и потащат к себе в могилы.
+Дойдя до церковной ограды, он перелез через неё, как человек, у которого ноги окоченели и не сгибаются; тут он остановился и взглянул в мою сторону. Как только я увидел это, так тотчас пустился во все лопатки домой. Продолжая бежать, я на некотором расстоянии оглянулся назад через плечо и увидел, что он идёт к реке, по-прежнему обхватив себя обеими руками и с трудом переступая больной ногой по огромным камням, которые разбросаны там и сям для удобства пешеходов во время проливных дождей и разливов реки.
+Болото виднелось на горизонте и казалось теперь длинной чёрной полосой, когда я снова остановился, чтобы взглянуть на него; река также казалась горизонтальной полосой, но только далеко не такой широкой и не такой чёрной, а небо позади них превратилось в целый ряд красных полос с промежуточными между ними чёрными.
+На самой окраине реки я еле различал всего только два чернеющих предмета, которые стояли прямо; один из них была веха, подле которой причаливали рыбаки; это была крайне безобразная штука, представлявшая собою шест, на верхушке которого торчала опрокинутая вверх дном бочка без обручей. Другой предмет была виселица и на ней остатки цепей, на которых был когда-то повешен пират.
+Человек шёл по направлению к последней, как будто он был этим пиратом, который вернулся к жизни и явился сюда, чтобы его снова повесили. Мысль эта привела меня в неописанный ужас, и мне показалось, будто коровы также подняли головы и смотрели вслед ему, хотя я не понимал, о чём они собственно могли думать. Я оглянулся кругом, нет ли где по соседству ужасного молодого человека, но нигде не увидел ни малейших признаков его присутствия. На меня снова напал ужас и я, не останавливаясь ни на минуту, пустился бежать домой.`,
+    2: `Сестра моя, миссис Джо Гарджери, была на двадцать лет старше меня и пользовалась большой известностью среди своих соседей, потому что воспитала меня «рукой». В это время я пытался много раз объяснить себе значение такого странного выражения и, зная, как тяжела и сильна её рука и как часто накладывала она эту руку на своего мужа и на меня, я пришёл к тому заключению, что рукой своей она воспитывает не только меня, но и Джо Гарджери.
+Не очень-то она была добродушная на вид женщина, моя сестра, и производила на меня такое впечатление, что она «рукой» женила на себе Джо Гарджери. Джо был очень красивый мужчина, с вьющимися белокурыми волосами, окаймлявшими его лицо, с глазами неопределённого голубого цвета, который как бы сливался с белизной его белков. Это был чрезвычайно мягкий, добродушный, нежный, весёлый человек и хороший товарищ, Геркулес по физическому сложению, как и по слабости своего характера.
+У сестры моей, миссис Джо, были чёрные волосы и чёрные глаза и при этом необыкновенно красное лицо; мне часто приходило в голову, что она вместо мыла моется мускатным цветом. Она была высокая и костлявая и носила всегда грубый передник, завязанный назади двумя петлями, с четырёхугольным нагрудником впереди, который был весь утыкан иголками и булавками. Передник этот она вменяла себе в особенную заслугу и постоянно упрекала Джо в том, что она его носила. Не знаю только, право, зачем она, собственно, его носила, а если ей нужно было носить, то почему именно она целый день не снимала его.
+Кузница Джо примыкала к нашему дому, построенному из дерева, как и большинство зданий нашей местности в то время. Когда я прибежал домой с кладбища, то кузница была уже заперта, а Джо сидел один в кухне. Мы с Джо были товарищами по страданию и жили друг с другом по-товарищески. И на этот раз, не успел я поднять щеколду в дверях и заглянуть в кухню, где у камина сидел Джо, как он тотчас же по-товарищески сообщил мне:
+– Миссис Джо раз двенадцать выходила из дому искать тебя, Пип! Только, только что вот вышла опять.
+– Да?
+– Да, Пип, – сказал Джо, – а хуже всего то, что и щекоталку взяла с собой.
+При этом неприятном известии я с отчаянием уставился на огонь и принялся крутить единственную пуговицу на своём сюртуке до тех пор, пока она не оторвалась совсем. Щекоталкою мы называли камышевую трость с тонким кончиком, которая стала мягкой от частого соприкосновения с моей бренной оболочкой.
+– Она то садилась, – говорил Джо, – то вскакивала, хваталась за щекоталку и рвала, и метала. Вот что она делала, – сказал Джо, медленно мешая кочергой в камине. – Да, Пип, рвала и метала!
+– А давно она вышла, Джо?
+Я всегда обращался с ним, как со старшим ребёнком или просто-запросто, как с равным.
+– Да, – отвечал Джо, поглядывая на часы, – прошло пять минут с тех пор, как она рвала и метала, Пип! Идёт!… Спрячься скорей за дверь, дружище!… Туда, за полотенце!
+Я послушался его. Моя сестра, миссис Джо, быстро распахнула дверь и, почувствовав в то же время какое-то препятствие за ней, сразу догадалась, в чём дело, и пустила в ход щекоталку. В заключение она швырнула меня к Джо, – я частенько служил ей супружеским метательным снарядом, – и Джо, всегда довольный возможностью поддержать меня, поставил меня под защиту камина и прикрыл меня собой.
+– Где ты пропадал, обезьянья морда? – сказала миссис Джо, топая ногой. – Сейчас говори, где пропадал? Ты что это? А? Беспокоить меня вздумал? Пугать меня вздумал? Вот вытащу вас обоих оттуда, хотя бы вас там было пятьдесят Пипов и пятьсот Гарджери.
+– Я был только на кладбище, – отвечал я со своего стула, продолжая плакать и потирать себе тело.
+– На кладбище! – повторила моя сестра. – Не будь меня, давно бы ты был уже на кладбище вместо того, чтобы стоять здесь! Кто воспитал тебя «вручную»?
+– Вы, – отвечал я.
+– А как я делала это, хотелось бы мне знать? – воскликнула моя сестра.
+– Не знаю, – прохныкал я.
+– Не знаю! – сказала моя сестра. – Ну, а я знаю, что уж больше никогда не сделаю этого. Смело могу сказать, что ни разу не снимала этого передника с тех пор, как ты родился. Достаточно с меня и того, что я жена кузнеца (обращаясь к Гарджери), а тут ещё будь твоей матерью.
+Я уныло смотрел на огонь, и разные мысли мелькали у меня в голове. Я думал о беглом с железным кольцом на ноге, о таинственном молодом человеке, о напилке, о съестном, о гнетущем меня ужасе, под влиянием которого я собирался обокрасть людей, давших мне приют, и мне казалось, что даже раскалённые угли в камине укоризненно смотрят на меня.
+– Ах! – сказала миссис Джо, ставя камышинку на обычное место. – Кладбище… да! О чём же вам и говорить как не о кладбище, вам двоим! (Один из нас ни единого слова не сказал о кладбище.) Уж вы рано или поздно уложите меня на кладбище, уложите!… Прекрасная парочка выйдет из вас без меня, нечего сказать!
+Пока миссис Джо занималась приготовлениями к чаю, Джо внимательно смотрел на меня, как бы мысленно рассуждая о том, какая, действительно, выйдет из нас пара, если, паче чаяния, случится вдруг вышеупомянутое печальное обстоятельство. Затем он продолжал сидеть в прежней позе, поглаживая правой рукой свои кудри и бакенбарды и внимательно следя голубыми глазами за всеми движениями миссис Джо, что он делал всегда, когда она бывала в таком состоянии духа.
+Сестра моя всегда одним и тем же способом приготовляла нам хлеб с маслом. Она крепко-накрепко прижимала хлеб к своему нагруднику, вследствие чего туда попадали то иголки, то булавки, которые затем попадали нам в рот. После этого она брала ножом масло (не очень много) и намазывала им хлеб на аптекарский манер, как пластырь, пользуясь для этого обеими сторонами ножа с необыкновенной ловкостью и проворством и искусно счищая масло вкруг корки. Проведя в последний раз ножом по краям пластыря, она отрезала толстый кусок и, не снимая его со всего хлеба, разделяла его пополам, после чего одну половину передавала Джо, а другую мне.
+Сегодня я, несмотря на то, что был голоден, не решался есть своей порции. Я чувствовал, что должен оставить что-нибудь в запасе для своего ужасного знакомого и его союзника ужасного молодого человека. Я знал, как аккуратно вела своё хозяйство миссис Джо, и предполагал, что самые тщательные поиски мои не доставят мне ничего годного для пищи, а потому решил спрятать свой кусок хлеба с маслом, пропустив его между штанами и ногой.
+Нелегко, ой, как нелегко было исполнить это намерение! Легче было бы мне спрыгнуть с крыши самого высокого дома или нырнуть в самую глубокую воду. Но ещё труднее было сделать это так, чтобы не заметил Джо. Выше я упоминал уже, кажется, что мы с ним, как товарищи по страданию, всегда очень дружески относились друг к другу и по вечерам имели привычку сравнивать, кто из нас скорее ест свой кусок, молча показывая их время от времени друг другу и как бы взаимно поощряя этим друг друга.
+И на этот раз Джо также несколько раз показывал мне свой быстро уменьшающийся ломоть, приглашая меня приступить к нашему обычному дружескому состязанию, но всякий раз, к своему удивлению, замечал, что я сижу по-прежнему, держа на одном колене жёлтую кружку с чаем, а на другом нетронутый кусок хлеба с маслом. Придя, наконец, в отчаяние, я решил, что это должно быть сделано во что бы то ни стало, а потому надо это сделать наиболее правдоподобным образом, приноравливаясь к обстоятельствам. Воспользовавшись тем моментом, когда Джо, взглянув на меня, снова отвернулся, я пропустил хлеб в штаны.
+Джо был видимо расстроен тем, что у меня пропал аппетит, и задумчиво, без всякого удовольствия откусывал кусок за куском. Он медленнее обыкновенного жевал его, останавливаясь по временам, и затем проглатывал, как пилюлю. Он собирался откусить ещё один кусок и даже наклонил набок голову, чтобы это было удобнее сделать, когда взор его упал на меня и он увидел, что мой кусок хлеба куда-то исчез.
+Джо был до того удивлён и ошеломлен случившимся, что так и остался с ломтем во рту, выпялив на меня глаза, что не могло, само собою разумеется, ускользнуть от внимания сестры.
+– В чём дело? – спросила она, ставя на стол чашку.
+– Слушай ты, – бормотал мне Джо, кивая головой с видом упрёка. – Пип, дружище! Беды себе ты наделаешь. Он застрянет где-нибудь у тебя… Ты ведь не успел пережевать его, Пип!
+– Да что там случилось такое? – спросила сестра ещё более резким тоном на этот раз.
+– Если ты можешь откашляться, Пип, то, пожалуйста, сделай это, – сказал Джо, приходя постепенно в ужас. – Шутки шутками, а здоровье здоровьем.
+Сестра окончательно вышла из себя и, набросившись на Джо, раза два дёрнула его за бакенбарды и ударила затылком об стену; я сидел неподвижно на месте, чувствуя себя виноватым во всём происшедшем.
+– Ну, теперь, надеюсь, ты скажешь мне, в чём дело, боров толстомясый! – сказала сестра, задыхаясь от волнения.
+Джо с беспомощным видом взглянул на неё, а затем с таким же беспомощным видом взглянул и на меня.
+– Знаешь что, Пип, – сказал он торжественно, держа последний кусок хлеба за щекой и говоря со мной таким дружеским тоном, как будто мы были с ним одни, – я и ты, мы всегда были друзьями, и я последний человек, который способен был бы что-либо сказать на тебя. Но сделать такой… – он подвинул свой стул, взглянул на пол между нами, потом снова на меня и продолжал, – такой необыкновенный глоток!!…
+– Всё сразу проглотил… да? – крикнула моя сестра.
+– Знаешь, дружище, – сказал Джо, продолжая держать за щекой кусок хлеба и обращаясь ко мне, а не к миссис Джо, – проделывал и я такие штуки, когда был твоих лет… и частенько… на пари с такими же мальчишками… но я никогда не видел, чтобы кто-нибудь глотал такие куски, Пип!… И как, как только ты не умер!
+Сестра моя, как безумная, бросилась ко мне, схватила меня за волосы и ничего больше не сказала, кроме следующих ужасных слов:
+– Ступай сюда и пей лекарство!
+Какая-то медицинская бестия ввела в то время в употребление дегтярную воду, как лекарство против всех болезней, и миссис Джо всегда имела в своём шкафу значительное количество этого средства; она верила, что целебные свойства его вполне соответствуют его невероятно мерзкому вкусу. Целебный эликсир, как укрепляющее средство, много раз уже вливался в меня и в таком количестве, что от меня начинало нести дёгтем, как от заново осмолённого забора.
+В этот вечер доза, предназначенная для меня, дошла до целой пинты, которую миссис Джо вливала мне в рот прямо из бутылки, стиснув мою голову у себя под рукой. Джо отделался полупинтой лекарства, которое его заставили проглотить за то, что «его тошнит». Судя по себе, я могу, действительно, сказать, что меня тошнило не только после приёма лекарства, но и до приёма его.
+Нет ничего ужаснее угрызений совести, которые мучат взрослого человека или мальчика, но когда к этим угрызениям совести присоединяется ещё тяжкое бремя, скрытое в штанах, то они (могу подтвердить собственным опытом) являются тогда величайшим наказанием в мире.
+Сознание, что я собираюсь обокрасть миссис Джо – у меня ни разу не мелькнуло в голове, что я обокрадываю и Джо, ибо всё, что касалось хозяйства, я никогда не считал его собственностью, – соединённое с необходимостью придерживать рукой хлеб с маслом, когда я сидел или когда я вынужден был почему-либо пройти через кухню, приводило меня положительно в отчаяние.
+Когда ветер, дувший с болота, попадал в камин, заставляя огонь разгораться ярче и сильнее, мне казалось, что я слышу откуда-то извне голос человека с железной колодкой на ноге, который говорит мне, что он не намерен голодать до завтра и хочет, чтобы ему сейчас же дали есть. Затем я начинал думать: что если молодой человек, которого с таким трудом удержали, чтобы он не набросился на меня, потеряет вдруг терпение или ошибётся во времени и сочтёт себя в полном праве, не дожидаясь завтрашнего дня, завладеть моим сердцем и печёнкой? Если правда, что волосы становятся дыбом, то уж мои, наверное, должны были бы подняться дыбом. А впрочем, быть может, этого никогда и ни с кем не случалось?
+Был канун Рождества, и меня заставили мешать пудинг, предназначенный для завтрашнего дня, и мешал я его ровно от семи до восьми часов вечера. Я делал это с тяжёлым бременем у ноги (что заставляло меня неустанно думать о человеке с железной колодкой) и всё время чувствовал, как хлеб с маслом сползает к лодыжке при малейшем движении моём, что в конце концов стало для меня положительно нестерпимым. По счастью мне удалось выбрать удобную минуту и проскользнуть в свою комнатку на чердаке.
+– Что это! – воскликнул я, сидя у камина, чтобы погреться немного перед тем, как идти спать. – Из большой пушки?.. Слышишь, Джо?
+– А… – отвечал он. – Опять какой-нибудь колодник убежал.
+– Что это значит, Джо? – спросил я.
+Миссис Джо, имевшая привычку всюду вмешиваться со своими объяснениями, крикнула таким же грубым голосом, каким она обыкновенно предлагала дозу дегтярной воды:
+– Убежал! Убежал!
+И сказав это, миссис Джо снова принялась за вязанье, а я, воспользовавшись этим, приложился ртом к уху Джо и спросил:
+– Что такое колодник?
+Джо сложил свои губы, как это делают, чтобы ответить тихо, но из всего его ответа я понял одно только слово «Пип».
+– Вчера вечером, – продолжал он громко, – после захода солнца убежал колодник! Вчера стреляли, чтобы дать знать о побеге. А теперь верно убежал другой.
+– Кто стрелял? – спросил я.
+– Что за противный мальчишка! – вмешалась моя сестра, мрачно поглядывая на меня из-за своего вязанья. – Только и знает, что лезет со своими вопросами. Не спрашивай, и никто тебе лгать не будет.
+Я подумал про себя, что не особенно хорошо с её стороны говорить, что будто она будет мне лгать, если я стану лезть к ней с вопросами. Но она вообще никогда и ни при ком не стеснялась в своих выражениях.
+В эту минуту Джо ещё сильнее подстрекнул моё любопытство, стараясь с величайшими усилиями открыть пошире рот и придать губам такую форму, чтобы вышло какое-то слово, которое мне показалось похожим на слово «дуется». Я, само собою разумеется, кивнул незаметно в сторону миссис Джо и приложил палец ко рту, как бы говоря: «Она?» Но Джо не слушал меня и, открыв широко рот, придал ему форму какого-то невероятного слова. Увы! Я не понял его.
+– Миссис Джо, – сказал я, обращаясь к ней, как к последнему источнику, – мне хотелось бы знать, если вы не рассердитесь, откуда был этот выстрел?
+– Ах ты, Божий младенец, – воскликнула моя сестра таким голосом, как будто бы сказала одно, а думала сказать совсем обратное. – С понтона!
+– О! – сказал я, глядя на Джо. – Понтон!
+Джо кашлянул с оттенком упрёка, как бы говоря:
+– Говорил же я тебе!
+– А что такое понтон?
+– Ну, как вам нравится этот мальчишка! – воскликнула моя сестра, указывая на меня спицей и с негодованием качая головой. – Ответь ему на один вопрос, он тебя закидает другими. Понтоны это тюремные суда, что стоят там, далеко, за болотом.
+– Хотелось бы мне знать, кого туда сажают и за что сажают? – продолжал я с решимостью отчаяния.
+Этого уж было слишком много для миссис Джо, и она вскочила со своего места.
+– Слушай, мальчишка! Не для того воспитала я тебя «врукопашную», чтобы ты мучил людей своими глупыми вопросами! Велика заслуга, нечего сказать! Всякий был бы вправе порицать меня тогда. На понтоны, видишь ли, отправляют таких людей, которые убивают, грабят, делают фальшивые монеты и всякое зло людям. Такие люди начинают всегда с того, что мучат всех своими вопросами, а потому вон, сию же минуту, и в постель!
+Мне никогда не давали свечи, когда я шёл ложиться спать, а потому я подымался по лестнице среди полной тьмы; в голове у меня слышался шум и звон вследствие того, вероятно, что миссис Джо сопровождала последние слова аккомпанементом, который она исполнила с помощью напёрстка на моей голове. Но ещё больший ужас овладел мною при мысли о том, что я предназначен судьбою для понтонов. Я видел теперь ясно этот путь перед собою. Я начал с вопросов, а теперь собирался ограбить миссис Джо.
+С этого времени, которое осталось далеко позади меня, я часто думал о том, как мало понимают люди, до чего может довести ребёнка ужас. Не в том дело, благоразумна ли причина, порождающая этот ужас, или нет, а именно в самом ужасе. Я чувствовал смертельный ужас при мысли о молодом человеке, жаждущем моего сердца и печёнки; я чувствовал смертельный ужас при мысли о его товарище с железной колодкой; я ужасался самого себя за то, что дал такое ужасное обещание. А между тем я не смел надеяться на помощь своей всемогущей сестры, которая всегда и во всякое время готова была оттолкнуть меня. Я с ужасом думаю о том, на что я мог быть способен благодаря такому ужасу.
+Всякий раз, когда я засыпал в эту ночь, мне представлялось во сне, что сильным течением меня несёт по реке прямо к понтонам и что в ту самую минуту, когда я плыву мимо виселицы, призрак пирата кричит мне в трубу, чтобы я лучше теперь же плыл к берегу, где меня повесят, чем откладывать это на будущее время.
+Я боялся уснуть, несмотря на то, что мне хотелось спать; я знал, что должен совершить покражу с первыми проблесками дня. Ночью я ничего не мог сделать, потому что огонь в то время добывался не так просто; я должен был для этого взять огниво и кремень, а это произвело бы шум, сходный с лязгом цепей самого пирата.
+Когда чёрный бархатный покров ночи, видневшийся за моим окном, подёрнулся сероватым цветом, я вскочил с постели и спустился вниз по лестнице. Малейший треск или шум, когда я шёл по ступенькам, казалось, говорили мне: «Держи вора!» или «Вставай, мистер Джо!»
+В кладовой, где было заготовлено множество припасов по случаю наступивших праздников, я страшно испугался при виде висевшего зайца, который, вообразилось мне, подмигнул мне в ту самую минуту, когда я стоял к нему вполоборота. Но мне не было времени проверять свои впечатления, не было времени для размышлений, ни для чего не было времени, ибо я должен был пользоваться каждой минуточкой его.
+Я стащил кусок хлеба и сыру, полгоршка мелко изрубленного мяса, завязав его в платок вместе со вчерашним куском хлеба с маслом, отлил водки из каменной бутыли в приготовленную для этого стеклянную бутылку и затем долил каменную бутылку из кружки, стоявшей в кухонном шкафу, захватил, кроме того, кость с небольшим количеством мяса на ней и прекрасный круглый пирог со свининой. Я едва не ушёл без этого пирога, но мне захотелось осмотреть полку, нет ли там ещё чего-нибудь подходящего, и тут я увидел круглое глиняное блюдо, закрытое сверху; заглянув туда, я увидел пирог и поспешил воспользоваться им, в надежде, что он не так скоро понадобится, а потому пропажа не будет сразу замечена.
+В кухне находилась дверь, сообщавшаяся с кузницей; я открыл дверь и отыскал напилок между инструментами Джо. Закрыв за собою дверь в кузницу, я вышел через ту дверь, через которую вернулся вчера с кладбища, запер и её и пустился бежать к болоту.`,
+    3: `Утро было пасмурное и туманное. Наружная сторона моего маленького окна вся была покрыта осевшими на него каплями сырости, и можно было подумать, что какой-нибудь лесной дух проплакал над ним всю ночь и всё время пользовался им, как платком. Всё кругом покрыто было сыростью, которая лежала на обнажённых изгородях и на скудной траве, подобно самому грубому сорту паутины, какую можно видеть между ветвями и былинками.
+Такая же клейкая сырость лежала на заборах и воротах, а с болота подымался до того густой туман, что я до тех пор не видел деревянного пальца, указывавшего путь в нашу деревню (куда, впрочем, никто и никогда не заходил), пока не подошёл совсем близко к нему. Когда же я взглянул на него и увидел, как туман, осаждаясь на нём, капля за каплей спускался вниз, то он показался мне призраком, посылающим меня на понтоны.
+Туман становился всё гуще и гуще по мере того, как я подвигался вперёд по болоту, так что теперь не я уже бежал к окружающим меня предметам, а они надвигались на меня. Виновная совесть ещё больше увеличивала неприятность моего путешествия. И ворота, и насыпи, и канавы, всё рвалось ко мне сквозь туман, всё кричало мне: «Мальчик с чем-то вроде пирога со свининой! Остановите его!»
+С такою же неожиданностью появлялся предо мной и рогатый скот, раздувая ноздри, из которых валил пар. «Эй, ты, маленький воришка!» Чёрный бык с белым пятном на шее, которое казалось моей виновной совести похожим на пасторский галстух, упорно уставился в меня глазами и с таким укоризненным видом замотал головой, что я не выдержал и громко заревел: «Я тут ни при чём, сэр! Я сделал это не для себя!» В ответ на это он наклонил голову, выпустил целое облако пару из ноздрей, поднял кверху хвост и, лягнув задними ногами, мгновенно исчез из виду.
+Всё это время я шёл по направлению к реке. Несмотря на то, что я быстро двигался вперёд, ноги мои никак не могли согреться; холод и сырость так же плотно окружали их, как плотно окружала железная колодка ногу человека, к которому я бежал. Я хорошо знал дорогу на батарею, так как по воскресеньям ходил туда вместе с Джо, который, сидя как-то раз со мной на старой пушке, сказал мне, что мы частенько будем вместе с ним удирать сюда, когда я сделаюсь его учеником.
+А между тем я вследствие слишком густого тумана уклонился вправо от прямого пути и вынужден был потом идти назад вдоль реки по грязному берегу, покрытому скользкими камнями и вехами, указывавшими место, до которого доходил разлив реки. Торопясь вперёд с возможною для моих ног быстротою, я перешёл канал, который находился вблизи батареи, и взбирался уже по насыпи, находившейся по другую сторону канала, когда увидел вдруг сидевшего человека. Он сидел ко мне спиной со сложенными руками и, низко склонившись вперёд, крепко спал.
+Я подумал, что он очень обрадуется, когда таким неожиданным образом получит завтрак, а потому осторожно подошёл к нему и слегка тронул его за плечо. Он мгновенно вскочил на ноги и… я увидел не своего колодника, а какого-то другого человека.
+Но и на нём была такая же грубая серая одежда, такая же большая железная колодка, он также хромал, говорил хрипло, дрожал от холода, и всё в нём было, как и у того человека, за исключением лица и плоской, широкополой шляпы на голове. Всё это я рассмотрел в одну минуту, да больше минуты у меня и не хватило бы на это, потому что он с ужасным проклятием бросился ко мне, собираясь нанести мне удар, но не попал в меня, а поскользнулся и едва не упал, после чего пустился бежать от меня и, споткнувшись ещё два-три раза, скрылся среди тумана.
+«Никак это и есть тот самый молодой человек», – подумал я, и сердце моё забилось при этой мысли. Могу прибавить, что я бы почувствовал даже боль в печёнке, знай я только, где она находится.
+Вскоре после этого я был у батареи и нашёл там своего вчерашнего колодника, который в ожидании меня ковылял взад и вперёд, обхватив себя руками, так что можно было подумать, будто он всю ночь прохромал взад и вперёд таким образом. Ему, по-видимому, было ужасно холодно. Я был уверен, что он вот-вот грохнется на землю и умрёт от холода на моих глазах.
+Глаза его горели алчным голодом, и когда я подал ему напилок, то он хладнокровно отложил его в сторону на траву и всё внимание своё обратил на узелок в моих руках. На этот раз он не кувыркал меня вниз головой, а стоял спокойно и смотрел, как я опоражнивал свои карманы.
+– Что у тебя в бутылке, мальчик? – спросил он.
+– Водка.
+Он уже ел принесённое мною мелко изрубленное мясо, запихивая его в рот не как человек, утоляющий свой голод, а как человек, который впопыхах прячет свои вещи в мешок. Он остановился только на минуту, чтобы выпить несколько глотков водки. Он дрожал всем телом, и мне казалось, что он откусит и проглотит горлышко бутылки.
+– У вас, верно, лихорадка? – спросил я.
+– Я того же мнения, мой мальчик! – отвечал он.
+– Здесь нездоровое место, – сказал я ему. – Вы лежали на земле, а здесь болото и бывают часто лихорадка… и ревматизм.
+– Ну, я ещё успею позавтракать, пока смерть придёт за мною, – сказал он. – И буду завтракать, хотя бы после этого меня потащили даже на виселицу. Нет, я одолею эту дрожь, одолею… готов биться об заклад с тобою, мальчик!
+И он жадно глотал мелко изрубленное мясо, хлеб, сыр, пирог со свининой, всё без разбору, одно за другим, с тревогой всматриваясь в туман, окружавший нас, и даже временами переставая жевать, чтобы прислушаться. Каждый действительный или воображаемый звук, или лязг железа на реке, или фырканье какого-нибудь животного на болоте пугали его, и тогда он спрашивал меня:
+– Не вздумал ли ты, чертёнок, надуть меня? Ты никого не привёл с собой?
+– Нет, сэр! Нет!
+– И полиции не доносил?
+– Нет!
+– Ну, хорошо, – сказал он, – верю тебе. И то правда! Куда мог бы годиться такой щенок, как ты, если бы ты в свои годы вздумал помогать другим травить насмерть такое жалкое создание, как я.
+Что-то странное зазвенело у него в горле при этих словах, и он вытер себе глаза изорванным, грубым рукавом.
+Мне было очень жаль его, и я, наблюдая за тем, как он постепенно добрался до пирога со свининой, сказал ему наконец:
+– Я очень рад, что пирог нравится вам.
+– Что ты сказал?
+– Я рад, что пирог нравится вам.
+– Спасибо, мой мальчик! Да, он нравится мне.
+Я часто наблюдал за тем, как ела свой корм наша дворовая собака, и нашёл большое сходство между тем, как ела она и как ел этот человек, который таким же способом сразу откусывал куски, как и собака. Он отхватывал их и поспешно, почти не пережёвывая, глотал, озираясь в то же время во все стороны и как бы опасаясь, что вот явится кто-нибудь и вырвет у него пирог. Он находился вообще в таком возбуждённом состоянии, что вряд ли мог оценить достоинство пирога, хотя никому не позволил бы разделить его с собой, не оскалив зубы на непрошеного посетителя. В этом он был несомненно сходен с нашей собакой.
+– Боюсь, что вы ничего не оставите для него, – робко заметил я после непродолжительного молчания, во время которого я размышлял, будет ли вежливо с моей стороны сделать такое замечание. – Там больше ничего не осталось, где я взял его.
+Только уверенность в истине последнего факта побудила меня обратиться к нему с таким вопросом.
+– Оставить для него? Для кого? – спросил мой друг, переставая жевать корку пирога.
+– Для молодого человека… о котором вы говорили… который скрывался вместе с вами.
+– О… о! – воскликнул он с чем-то вроде подавленного смеха. – Ему? Да, да! Он побудет и без еды; он ничего не хочет.
+– А мне показалось, что он голодный, – отвечал я.
+Он перестал есть и уставился на меня с величайшим удивлением и в то же время недоверием.
+– Показалось? Когда?
+– Сейчас вот.
+– Где?
+– А вот там! – сказал я. – Он сидел и спал, а я подумал, что это вы.
+Он схватил меня за шиворот и так взглянул на меня, что мне пришло сразу в голову, не вернулось ли к нему его прежнее желание перерезать мне горло.
+– Он был, знаете, одет, как вы, только с шляпой на голове, – продолжал я, дрожа от страха, – и… и… – мне хотелось выразиться поделикатнее, – и у него были те же причины желать напилка. Слышали вы сегодня ночью пушку?
+– Да, пожалуй, – сказал он про себя, – как будто палили.
+– Странно, почему вы не уверены в этом, – отвечал я. – Мы слышали дома… а это дальше от нас и двери у нас были заперты.
+– Видишь ли, – сказал он, – когда человеку приходится слоняться по этому болоту с пустой головой и пустым желудком, когда он погибает от холода и голода, он всю ночь ничего больше не слышит, кроме выстрелов и голосов, которые зовут его. Он видит солдат в красных сюртуках и с факелами в руках… видит, как они всё больше и больше смыкаются кругом него. Слышит, как кричат его номер и зовут по имени, как стучат их мушкеты и как раздаётся команда: «Пли!» Прицелились и… ничего! Не одну партию, чёрт их возьми, видел я сегодня ночью, а сотни… Раз, два! Раз, два! А что до выстрелов!… Видел я, как дрожал туман и не переставал дрожать даже после рассвета… Но этот человек, – до сих пор он говорил, как будто совсем забыв о моём присутствии, – заметил ты у него что-нибудь особенное?
+– Всё лицо у него было в синяках, – сказал я, стараясь припомнить, что я заметил.
+– Не здесь ли? – воскликнул он, изо всей силы ударив левую щёку ладонью своей руки.
+– Да, здесь!
+– Где он? – спросил он, пряча остатки съестного за пазуху своей серой куртки. – Укажи мне, какой дорогой он пошёл. Я выслежу его не хуже собаки-ищейки. Чёрт бы побрал колодку на моей ноге. Подай сюда напилок, мой мальчик!
+Я указал ему направление, по которому убежал тот человек, и он с минуту внимательно смотрел в ту сторону. Затем он опустился на сырую траву и, как безумный, принялся распиливать свою колодку, забыв, по-видимому, о моём присутствии и обращая внимание лишь на свою собственную ногу; на ней была окровавленная рана, но он так грубо обращался с ней, что можно было подумать, будто она так же нечувствительна, как и напилок.
+Видя, с какой жестокостью он обращается с собственной своей ногой, я снова пришёл в ужас и почувствовал, что слишком далеко нахожусь от дома. Я сказал ему, что мне пора уходить, но он даже не взглянул на меня, а потому я счёл за лучшее поскорее улизнуть от него. Спустя несколько минут я обернулся и увидел, что он сидит, склонив голову над коленом, и с бешенством пилит свои оковы, осыпая проклятиями и их, и ногу. Последнее, что я услышал, когда туман скрыл его от меня и я остановился, чтобы прислушаться, был визг напилка.`,
+    59: `Одиннадцать лет прошло с тех пор, как я расстался с Джо и Бидди. Хотя я их так долго и не видел, но часто о них думал. Наконец, в один прекрасный декабрьский вечер, я очутился опять на родине, у дверей старой кузницы. Отворив тихонько дверь, я заглянул в кухню. На своём прежнем месте, покуривая трубку, сидел Джо; он нисколько не изменился, только немного поседел. Около него, на моём маленьком стульчике, сидел… я сам, прежним ребёнком.
+– Мы его назвали Пипом, в честь тебя, старый дружище, – сказал Джо с восторгом, пока я усаживался подле мальчика, – мы надеялись, что он будет походить на тебя; и, кажется, не ошиблись.
+Я вполне с этим согласился. На другое утро я с Пипом пошёл гулять, и мы болтали очень много, отлично понимая друг друга. Я повёл его на кладбище и посадил отдохнуть на столь памятный мне камень. С этого возвышения он мне показал плиту, на которой была высечена надпись: Филипп Пиррип, тож Джорджиана, жена вышереченного.
+– Бидди, – сказал я, разговаривая с нею после обеда, пока она убаюкивала свою маленькую девочку, – вы должны мне отдать Пипа, если не навсегда, то хоть на время.
+– Нет, нет, – отвечала нежно Бидди, – вы должны жениться.
+– Это говорят мне и Герберт с Кларою, но я не думаю, чтоб я когда-нибудь женился. Я стал уж таким старым холостяком, и так привык жить с ними, что право и не помышляю о женитьбе.
+Бидди посмотрела на своего ребёнка, поцеловала его ручку и молча взяла меня за руку. Этот жест и лёгкое прикосновение её обручального кольца были красноречивее всяких слов.
+– Милый Пип, – сказала она, наконец, – уверены ли вы, что больше её не любите?
+– Да, милая Бидди, мне кажется.
+– Скажите мне, как старому другу. Вы её совсем забыли?
+– Милая Бидди, я ничего не забыл из своей жизни. Но мои бедные грёзы, как я их тогда называл, рассеялись навеки.
+Несмотря на мои слова, я очень хорошо знал, говоря это, что твёрдо намерен в тот же день посетить Сатис-Гоуз. И то лишь ради Эстеллы.
+Я слышал, что она была очень несчастлива в замужестве и жила врозь с мужем, который очень жестоко с ней обходился и стал известен, как первый подлец, скряга и тиран во всём околотке. Наконец, я узнал, что он года два тому назад умер, упав с лошади. Более я о ней ничего не знал, может быть, она уже была вторично замужем.
+Обедали мы так рано, что я не торопился и продолжал разговаривать с Бидди, полагая, что всегда успею до ночи посетить Сатис-Гоуз. Но я так тихо шёл, на каждом шагу останавливаясь и вспоминая былое, что достиг памятного мне места, когда уже начинало темнеть.
+Уже не существовало ни старого дома, ни пивоварни, ни других строений; уцелела только садовая стена. Всё место было обнесено забором; посмотрев через забор, я увидел, что старый плющ дал новые ростки и вился по грудам развалин. Калитка была открыта, и потому я вошёл. Ночь была не тёмная, хотя луна ещё не показалась и не рассеяла поднявшегося тумана; но он был так редок, что яркие звёзды виднелись сквозь него. Я обошёл места, где прежде стояли дом, пивоварня, ворота и самые бочки, по которым я некогда бегал. Идя по заглохшей дорожке сада, я вдруг заметил какую-то фигуру, шедшую мне навстречу.
+Фигура эта, заметив меня, остановилась. Подойдя ближе, я увидел, что это женщина. Она было хотела повернуть в сторону, но потом вдруг вся задрожала и назвала меня по имени.
+– Эстелла! – воскликнул я.
+– Я очень изменилась, – сказала она. – Я удивляюсь, как вы меня узнали.
+Действительно, свежесть красоты её исчезла, но она была так же обворожительна и величественно хороша. Эти качества в ней были мне давно знакомы; но чего я никогда не видал, это – нежности её взгляда, всегда столь гордого и непреклонного; чего я никогда не чувствовал, это – дружеского пожатия некогда столь холодной руки.
+Мы сели на ближнюю скамейку.
+– Как странно, – начал я, – что мы встретились снова, Эстелла, после стольких лет, на том же самом месте, где увидели друг друга в первый раз. Вы часто сюда приходите?
+– Я здесь ни разу ещё не была.
+– И я также.
+Луна теперь начала всходить, и я вспомнил последний взгляд Магвича, последнее его пожатие руки.
+Эстелла первая прервала молчание.
+– Я часто желала прийти сюда, но меня удерживали важные причины. Бедный старый дом!
+Первые лучи месяца пробились сквозь туман и отразились в слезе на её чудных глазах. Не зная, что я заметил её слезы, она старалась всеми силами себя переломить и спокойно сказала:
+– Вы, вероятно, удивлялись, расхаживая тут, каким образом это место пришло в такое положение?
+– Конечно, Эстелла.
+– Оно принадлежит мне. Это единственный угол, который у меня остался. Всё другое мало-помалу отошло, но с этим местом я не хотела ни за что расстаться, и во все эти несчастные годы это единственный случай сопротивления с моей стороны.
+– Здесь будут строить?
+– Да. Я пришла проститься с этими местами, прежде чем начнутся постройки. А вы всё ещё живёте за границей? – спросила она с нежным участием.
+– Да.
+– Надеюсь, что ваши дела идут хорошо?
+– Я работаю много, и у меня есть кусок хлеба, следовательно, дела мои идут хорошо.
+– Я часто о вас думала, – сказала Эстелла.
+– Неужели?
+– Особенно в это последнее время, – продолжала она. – Я долго, долго не позволяла себе вспоминать о том, чем я пренебрегла, не зная ему цены. Но с тех пор, как это горькое время прошло, и долг мой более не велит отталкивать своих воспоминаний, я дала им место в своём сердце.
+– Вы никогда не теряли вашего места в моём сердце, – сказал я. И мы опять замолчали.
+– Мало я думала, – начала опять Эстелла, – что, прощаясь с этими местами, прощусь и с вами. Я очень этому рада.
+– Рады опять расстаться со мною, Эстелла? Мне же горько расставаться! Я до сих пор вспоминаю с горечью наше последнее расставание.
+– Но вы сказали мне тогда, – отвечала с живостью Эстелла, – «да благословит вас Господь, да простит он вам!» Если вы могли сказать это тогда, то вам не трудно будет повторить то же и теперь, теперь, когда горе научило меня оценить вашу прежнюю привязанность. Горе и несчастье сломили, изменили меня, – надеюсь, что к лучшему. Будьте ко мне так же добры, как прежде, и скажите: мы друзья?
+– Мы друзья, – повторил я, наклоняясь к ней.
+– Да, мы расстанемся друзьями и никогда друг друга не забудем, – сказала Эстелла, вставая.
+Я взял её руку, и мы вместе вышли из запустевшего места. Вечерний туман подымался теперь, как некогда подымался утренний, когда я покидал кузницу, и в его светлой, прозрачной пелене я видел что-то, говорившее мне, что мы никогда не расстанемся с Эстеллой.`
+  };
+  </script>
+  <script id="library">
+  const api = 'https://ru.wikisource.org/w/api.php?action=parse&pageid=1011164&prop=text&format=json&formatversion=2&origin=*';
+  let bookRequest=null;
+  function updateSpelling(value) {
+    const oldLetters={'і':'и','І':'И','ѣ':'е','Ѣ':'Е','ѳ':'ф','Ѳ':'Ф','ѵ':'и','Ѵ':'И'};
+    return value.replace(/[\u00ad\u200b\u200e\u200f]/g,'').replace(/\s+/g,' ').trim()
+      .replace(/\u2014/g,'–').replace(/[ъЪ](?![а-яА-ЯёЁіІѣѢ])/g,'')
+      .replace(/(^|[^а-яёіѣ])([оО])нѣ(?![а-яёіѣ])/gi,'$1$2ни')
+      .replace(/[іІѣѢѳѲѵѴ]/g,l=>oldLetters[l])
+      .replace(/(^|[^а-яё])([нН]?)ея(?![а-яё])/g,'$1$2её')
+      .replace(/([а-яё]{2,})аго(?![а-яё])/gi,(word,stem)=>/благо$/i.test(word)?word:stem+(/[шщжч]$/i.test(stem)?'его':'ого'))
+      .replace(/([а-яё]+)яго(?![а-яё])/gi,'$1его')
+      .replace(/ыя(?![а-яё])/gi,'ые').replace(/([шщчжкх])ия(?![а-яё])/gi,'$1ие')
+      .replace(/(^|[^а-яё])([бБ]е|[рР]а|[иИ]|[вВ]о|[вВ]|[нН]и)з(?=[кпстфхцчшщ])/g,'$1$2с')
+      .replace(/чорт/g,'чёрт').replace(/Чорт/g,'Чёрт').replace(/придти/g,'прийти')
+      .replace(/мистрисс/g,'миссис').replace(/Мистрисс/g,'Миссис').replace(/баттаре/g,'батаре');
+  }
+  function pageText(html) {
+    // Keep the source inert. Only text from the chapter headings and paragraphs is used.
+    const template=document.createElement('template');
+    template.innerHTML=html;
+    const fragment=template.content;
+    fragment.querySelectorAll('script,style,nav,.ws-noexport,.mw-editsection,.reference,.references,sub,.printfooter,.catlinks').forEach(node=>node.remove());
+    const sections=[[]];
+    for(const element of fragment.querySelectorAll('h3,p')) {
+      if(element.tagName==='H3') {
+        if(/^Глава\s/i.test(element.textContent.trim())) sections.push([]);
+        continue;
+      }
+      if(sections.length<2) continue;
+      const paragraph=updateSpelling(element.textContent);
+      if(/^КОНЕЦ\.?$/i.test(paragraph)) break;
+      if(paragraph) sections[sections.length-1].push(paragraph);
+    }
+    return sections.slice(1).map(lines=>lines.join('\n'));
+  }
+  function wikiText(raw) {
+    const parts=raw.split(/^[ \t]*===[ \t]*Глава[^\n]*?===[ \t]*$/gim).slice(1);
+    return parts.map(part=>part.split(/^\s*КОНЕЦЪ?\.?\s*$/m)[0]
+      .replace(/<ref\b[^>]*>[\s\S]*?<\/ref>/gi,'').replace(/<[^>]+>|'{2,5}|\{\{[^{}]*\}\}/g,'')
+      .replace(/\[\[(?:[^\]|]*\|)?([^\]]+)\]\]/g,'$1').split(/\n+/).map(updateSpelling).filter(Boolean).join('\n'));
+  }
+  function storeBook(parts) {
+    const result=Object.fromEntries(parts.map((value,i)=>[i+1,value]));
+    if(parts.length!==total || !usable(result) || !result[1].includes('Пип')) throw new Error('Неполный текст');
+    Object.assign(book,result,opening);
+    storage('text',book);
+    sourceState='ready';
+  }
+  async function fetchEdition() {
+    for(const format of ['text','wikitext']) {
+      const controller=new AbortController();
+      const timeout=setTimeout(()=>controller.abort(),11000);
+      try {
+        const response=await fetch(api.replace('prop=text','prop='+format),{signal:controller.signal,credentials:'omit'});
+        if(!response.ok) throw new Error(String(response.status));
+        const data=(await response.json()).parse[format];
+        storeBook(format==='text'?pageText(data):wikiText(data));
+        return;
+      } catch {
+        if(!navigator.onLine) break;
+      } finally { clearTimeout(timeout); }
+    }
+    sourceState='error';
+  }
+  function requestBook() {
+    if(bookRequest || sourceState==='ready') return;
+    sourceState='pending';
+    bookRequest=fetchEdition().finally(()=>{
+      bookRequest=null;
+      sourceChanged();
+    });
+  }
+  function showDownload() {
+    let body;
+    if(sourceState==='ready') {
+      body=`<p>В архиве 59 глав, оглавление, указатель героев и мест и страница о романе. Все страницы можно читать без интернета.</p>
+        <p>Распакуйте архив в одну папку и откройте в браузере файл «index».</p>
+        <button class="button" data-action="save-zip">${icon('download')}Скачать архив ZIP</button>`;
+    } else if(sourceState==='error') {
+      body=`<p>Не удалось получить весь текст из Викитеки. Проверьте соединение или выберите сохранённую страницу романа.</p>
+        <button class="button" data-action="retry">Попробовать снова</button>
+        <p style="margin-top:20px"><a class="source" href="${sourceURL}" target="_blank" rel="noopener">Открыть роман в Викитеке</a></p>
+        <label class="text-btn" style="cursor:pointer">${icon('up')}Выбрать страницу с устройства<input id="import-book" class="sr-only" type="file" accept=".html,.htm,.json"></label>
+        <p id="import-error" role="alert"></p>
+        <p class="empty">Пока доступны главы I–III и LIX целиком и краткие пересказы всех 59 глав.</p>
+        <button class="text-btn" data-action="save-zip">${icon('download')}Скачать сокращённое издание</button>`;
+    } else body='<p role="status">Загружаем главы романа из Викитеки…</p>';
+    openPanel('download','Скачать книгу',body,false);
+  }
+  async function readSavedBook(file) {
+    if(!file) return;
+    try {
+      if(file.size>24000000) throw new Error();
+      const data=await file.text();
+      if(data.trimStart().startsWith('{')) {
+        const parsed=JSON.parse(data).parse;
+        storeBook(parsed.text?pageText(parsed.text):wikiText(parsed.wikitext));
+      } else storeBook(pageText(data));
+      sourceChanged();
+    } catch {
+      if($('import-error')) $('import-error').textContent='В этом файле не получилось найти все 59 глав. Сохраните полную страницу по ссылке выше.';
+    }
+  }
+
+  // An uncompressed ZIP needs only the file headers, checksums and directory.
+  // Every document includes its own styles and script, so no local server is needed.
+  function makeZip(files) {
+    const table=new Uint32Array(256);
+    for(let n=0;n<256;n++) {
+      let c=n;
+      for(let bit=0;bit<8;bit++) c=c&1 ? 0xedb88320^(c>>>1) : c>>>1;
+      table[n]=c;
+    }
+    const encoder=new TextEncoder(), bodies=[], directory=[];
+    const now=new Date();
+    const dosDay=((now.getFullYear()-1980)<<9)|((now.getMonth()+1)<<5)|now.getDate();
+    const dosTime=(now.getHours()<<11)|(now.getMinutes()<<5)|(now.getSeconds()>>1);
+    let offset=0,dirSize=0;
+    for(const [filename,html] of files) {
+      const name=encoder.encode(filename), data=encoder.encode(html);
+      let checksum=0xffffffff;
+      for(let k=0;k<data.length;k++) checksum=table[(checksum^data[k])&255]^(checksum>>>8);
+      checksum=(checksum^0xffffffff)>>>0;
+      const local=new Uint8Array(30), view=new DataView(local.buffer);
+      view.setUint32(0,0x04034b50,true);
+      view.setUint16(4,20,true); view.setUint16(6,0x800,true);
+      view.setUint16(10,dosTime,true); view.setUint16(12,dosDay,true);
+      view.setUint32(14,checksum,true);
+      view.setUint32(18,data.length,true); view.setUint32(22,data.length,true);
+      view.setUint16(26,name.length,true);
+      const central=new Uint8Array(46), cv=new DataView(central.buffer);
+      cv.setUint32(0,0x02014b50,true); cv.setUint16(4,20,true);
+      central.set(local.subarray(4),6);
+      cv.setUint32(42,offset,true);
+      directory.push(central,name); bodies.push(local,name,data);
+      offset+=30+name.length+data.length;
+      dirSize+=46+name.length;
+    }
+    const end=new DataView(new ArrayBuffer(22));
+    end.setUint32(0,0x06054b50,true);
+    end.setUint16(8,files.length,true); end.setUint16(10,files.length,true);
+    end.setUint32(12,dirSize,true); end.setUint32(16,offset,true);
+    return new Blob([...bodies,...directory,end.buffer],{type:'application/zip'});
+  }
+  function standalonePages() {
+    const pages=['index',...Array.from({length:total},(_,i)=>i+1),'geroi','o-knige'];
+    const indexData=document.createElement('script');
+    indexData.type='application/json';indexData.id='local-data';
+    indexData.textContent=JSON.stringify(book).replace(/</g,'\\u003c');
+    const style=$('styles').outerHTML, symbols=$('symbols').outerHTML;
+    const scripts=$('guide').outerHTML+$('reader').outerHTML;
+    const cover=$('illustration').outerHTML+indexData.outerHTML;
+    const full=usable(book)?'yes':'no';
+    const readerState=state,part=activePart;
+    try {
+      packing=true;
+      state=userState(null); activePart=0;
+      return pages.map(page=>[fileName(page),`<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#faf8f1">
+<title>${titleFor(page)}</title>${style}</head><body data-page="${fileName(page)}" data-full="${full}">
+${symbols}<header id="header" class="site-head"></header><main id="main" tabindex="-1">${contentHTML(page)}</main>
+<footer class="bottom" id="footer"></footer><dialog aria-labelledby="sheet-heading" id="sheet"></dialog><div class="toast" id="toast" role="status"></div>
+${page==='index'?cover:''}${scripts}</body></html>`]);
+    } finally { packing=false; state=readerState; activePart=part; }
+  }
+  function saveArchive() {
+    try {
+      const files=standalonePages();
+      const zip=makeZip(files);
+      const a=document.createElement('a');
+      a.download=usable(book)?'bolshie-nadezhdy.zip':'bolshie-nadezhdy-kratko.zip';
+      a.href=URL.createObjectURL(zip);
+      document.body.append(a); a.click(); a.remove();
+      setTimeout(()=>URL.revokeObjectURL(a.href),60000);
+      sheet.close(); notice('Архив подготовлен');
+    } catch { openPanel('failed','Скачать книгу','<p>Не удалось собрать архив. Освободите память устройства и попробуйте снова.</p><button class="button" data-action="download">Вернуться</button>',false); }
+  }
+  </script>
+  <script id="reader">
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const main = $('main'), header = $('header'), sheet = $('sheet');
+  const total = chapters.length-1;
+  const archived = !!document.body.dataset.page;
+  const fileCopy = archived && location.protocol === 'file:';
+  const sourceURL = 'https://ru.wikisource.org/?curid=1011164';
+  const ranges = [[1,19],[20,39],[40,59]];
+  const partNames = ['Часть первая','Часть вторая','Часть третья'];
+  const bookTitle = 'Большие надежды · Чарльз Диккенс';
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const coverCanvas = document.createElement('canvas');
+  const valid = n => Number.isInteger(n) && n>0 && n<=total;
+  const partOf = n => n<20 ? 0 : n<40 ? 1 : 2;
+  const bound = (n,a,b) => Math.min(b, Math.max(a,Number(n)||0));
+  const short = (text, length=100) => text.length>length ? text.substring(0,length).trimEnd()+'…' : text;
+  const partList = p => Array.from({length:ranges[p][1]-ranges[p][0]+1},(_,k)=>ranges[p][0]+k);
+  const roman = n => ['','X','XX','XXX','XL','L'][Math.floor(n/10)]+['','I','II','III','IV','V','VI','VII','VIII','IX'][n%10];
+  const label = n => 'Глава '+roman(n);
+  const icon = (name,cls='i') => `<svg class="${cls}" aria-hidden="true"><use href="#${name}"></use></svg>`;
+  const ornament = icon('ornament','ornament');
+  const fileName = page => valid(page) ? 'glava-'+String(page).padStart(2,'0')+'.html' : page+'.html';
+  const textNode = document.createElement('span');
+  function safe(str) {
+    textNode.textContent=str;
+    return textNode.innerHTML;
+  }
+  const paragraphHTML = text => text.split('\n').map(line=>`<p>${safe(line)}</p>`).join('');
+  let packing = false;
+  function href(page='index',parameters='') {
+    const files = archived || packing;
+    return (files ? '' : '#') + fileName(page) + (parameters ? (files?'#':'?')+parameters : '');
+  }
+  function getRoute() {
+    const raw = location.hash.slice(1);
+    const [slug,params] = archived ? [document.body.dataset.page,raw] : raw.split('?');
+    const chapter = Number(/^glava-(\d{1,2})\.html$/.exec(slug)?.[1]);
+    const id = valid(chapter) ? chapter : slug==='geroi.html' ? 'geroi' : slug==='o-knige.html' ? 'o-knige' : 'index';
+    return {id, query: new URLSearchParams(params)};
+  }
+  function titleFor(page) {
+    if(valid(page)) return `${label(page)}. ${chapters[page][0]} · ${bookTitle}`;
+    return (page==='geroi'?'Герои и места · ':page==='o-knige'?'О книге · ':'')+bookTitle;
+  }
+  function storage(key,value) {
+    try {
+      const name='pip.1909.v2.'+key;
+      if (value!==undefined) localStorage.setItem(name,JSON.stringify(value));
+      else return JSON.parse(localStorage.getItem(name));
+    } catch { return null; }
+  }
+  const defaults = {theme:'light',font:'serif',size:innerWidth<630?19:21,lines:1.75,width:704};
+  function checkedPoint(input) {
+    if (!valid(input?.n)) return null;
+    return {n:input.n, p: Number.isInteger(input.p)?input.p:-1, f:bound(input.f,0,1), ratio:bound(input.ratio,0,1)};
+  }
+  function userState(data) {
+    const cfg = data?.prefs || {};
+    return {
+      prefs: {
+        theme:['light','sepia','dark'].includes(cfg.theme)?cfg.theme:'light',
+        font:cfg.font==='sans'?'sans':'serif',
+        size:bound(cfg.size||defaults.size,16,30),
+        lines:[1.5,1.75,2].includes(cfg.lines)?cfg.lines:defaults.lines,
+        width:[600,704,824].includes(cfg.width)?cfg.width:defaults.width
+      },
+      last:checkedPoint(data?.last),
+      marks:Array.isArray(data?.marks)?data.marks.map(checkedPoint).filter(Boolean).slice(0,total):[],
+      finished:Array.isArray(data?.finished)?data.finished.filter(valid):[]
+    };
+  }
+  function readUser() {
+    // Browsers can give each local file a separate storage area. Carry the reading
+    // position and formatting between the files, never the text of the book.
+    if(fileCopy) {
+      const params=getRoute().query;
+      if(params.has('state')) {
+        try {
+          const restored=userState(JSON.parse(params.get('state')));
+          storage('reader',restored);
+          params.delete('state');
+          try { history.replaceState(null,'',location.pathname+(params.size?'#'+params:'')); } catch {}
+          return restored;
+        } catch {}
+      }
+    }
+    return userState(storage('reader'));
+  }
+  let state=readUser(), writeTimer;
+  const saveUser=()=>storage('reader',state);
+  function setAppearance() {
+    const {theme,font,size,lines,width}=state.prefs;
+    const root=document.documentElement;
+    root.dataset.theme=theme;
+    root.style.setProperty('--reading-font',`var(--${font})`);
+    root.style.setProperty('--reading-size',size+'px');
+    root.style.setProperty('--reading-line',lines);
+    root.style.setProperty('--reading-width',width+'px');
+    document.querySelector('meta[name=theme-color]')?.setAttribute('content',getComputedStyle(root).getPropertyValue('--paper').trim());
+    const toggle=$('theme-toggle');
+    if(toggle) {
+      const night=theme==='dark';
+      toggle.innerHTML=icon(night?'sun':'moon');
+      toggle.title=night?'Включить светлую тему':'Включить ночную тему';
+      toggle.setAttribute('aria-label',toggle.title);
+    }
+  }
+  function usable(data) {
+    return data && chapters.slice(1).every((item,i)=>typeof data[i+1]==='string' && data[i+1].length>1200);
+  }
+  function initialBook() {
+    if(!archived) {
+      const stored=storage('text');
+      return usable(stored) ? {...stored,...opening} : {...opening};
+    }
+    if($('local-data')) return JSON.parse($('local-data').textContent);
+    if($('prose')?.dataset.full==='yes') {
+      return {[getRoute().id]:Array.from($('prose').querySelectorAll('p'),p=>p.textContent).join('\n')};
+    }
+    return {};
+  }
+  const book=initialBook();
+  let sourceState=archived ? 'local' : usable(book) ? 'ready' : 'pending';
+  let route, current, activePart=partOf(state.last?.n||1), restoring=false;
+  let toastTimer, resizeTimer;
+  function notice(message) {
+    $('toast').textContent=message;
+    $('toast').classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(()=>$('toast').classList.remove('show'),2200);
+  }
+  const bookmarkAt=n=>state.marks.find(item=>item.n===n);
+  const actionButton=(action,name,caption,cls='')=>`<button type="button" class="icon-btn ${cls}" aria-label="${caption}" title="${caption}" data-action="${action}">${icon(name)}</button>`;
+  function markButton(n,tools=false) {
+    const added=!!bookmarkAt(n);
+    const caption=added?'Удалить закладку':tools?'Добавить закладку на этом месте':'Добавить закладку';
+    return `<button type="button" class="save ${tools?'text-btn':'icon-btn'}" data-mark="${n}" aria-pressed="${added}" aria-label="${caption}: ${label(n)}" title="${caption}">${icon('bookmark')}${tools?`<span class="mark-label">${added?'Сохранено':'В закладки'}</span>`:''}</button>`;
+  }
+  function navArrow(next) {
+    const to=current+(next?1:-1),alt=next?'Следующая глава':'Предыдущая глава';
+    const img=icon(next?'right':'left');
+    return valid(to)?`<a href="${href(to,'start=1')}" class="icon-btn" aria-label="${alt}" title="${label(to)}. ${chapters[to][0]}">${img}</a>`:`<button class="icon-btn" disabled aria-label="${alt}">${img}</button>`;
+  }
+  function buildHeader() {
+    const reading=valid(current);
+    const nav = reading ? `<nav class="read-nav" aria-label="Навигация по книге">
+        ${navArrow(false)}
+        <button class="chapter-switch" data-action="chapters" aria-label="Оглавление. Глава ${current} из ${total}">${icon('list')}Глава ${current} из ${total}${icon('down')}</button>
+        ${navArrow(true)}
+      </nav>` : `<nav class="main-nav" aria-label="Книга">
+        <a href="${href('index','toc=1')}" ${current==='index'?'aria-current="page"':''}>Оглавление</a>
+        <a href="${href('geroi')}" ${current==='geroi'?'aria-current="page"':''}>Герои и места</a>
+        <a href="${href('o-knige')}" ${current==='o-knige'?'aria-current="page"':''}>О книге</a>
+      </nav>`;
+    header.innerHTML=`<div class="head-inner">
+      <a class="brand" aria-label="Переплёт. На обложку" href="${href()}">${icon('book','brand-symbol')}<span>Переплёт</span></a>
+      ${nav}
+      <div class="tools">
+        ${reading?markButton(current,true):`<button type="button" class="text-btn" data-action="marks" aria-label="Закладки" title="Закладки">${icon('bookmark')}<span class="mark-label">Закладки</span></button>`}
+        <span class="sep"></span>
+        <button class="type-btn icon-btn" data-action="appearance" aria-label="Настройки чтения" title="Настройки чтения">Аа</button>
+        <button class="icon-btn" id="theme-toggle" data-action="night" aria-label="Сменить тему">${icon('moon')}</button>
+        ${actionButton('menu','menu','Меню','menu-btn')}
+      </div>
+    </div>${reading?'<div class="progress" id="progress" role="progressbar" aria-label="Прогресс главы" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>':''}`;
+    document.body.classList.toggle('is-reader',reading);
+    setAppearance();
+  }
+  function buildFooter() {
+    $('footer').innerHTML=`<div class="wrap"><a href="${href()}">Чарльз Диккенс<span class="optional"> · Большие надежды</span></a>
+      ${valid(current)?`<a class="text-btn" href="${href('index','toc=1')}">${icon('list')}Оглавление</a>`:''}
+      <button data-action="top" class="text-btn">Наверх${icon('up')}</button></div>`;
+  }
+  function callToAction() {
+    const finished=state.last?.n===total && state.last.ratio>=.99;
+    const n=finished?1:(state.last?.n||1);
+    const text=finished?'Читать заново':state.last?'<span>Продолжить<span class="extra"> чтение</span></span>':'Начать читать';
+    return `<div class="cta">
+      <a class="button" href="${href(n,finished?'start=1':'continue=1')}" title="${label(n)}. ${chapters[n][0]}">${text}${icon('arrow')}</a>
+      ${archived||packing?'':`<button class="text-btn" type="button" data-action="download" aria-label="Скачать книгу">${icon('download')}<span>Скачать<span class="optional"> книгу</span></span></button>`}
+    </div>`;
+  }
+  function readingTime(n) {
+    if(state.finished.includes(n)) return icon('check','tiny i')+'Прочитано';
+    if(state.last?.n===n && state.last.ratio>.005) {
+      return `<span class="in-progress" title="Прогресс главы">${Math.min(99,Math.round(state.last.ratio*100))}%</span>`;
+    }
+    return icon('clock')+chapters[n][1]+' мин';
+  }
+  function chapterRows(p) {
+    return `<ol class="chapters" aria-label="${partNames[p]}" start="${ranges[p][0]}">${partList(p).map(n=>`<li class="chapter-row">
+      <a class="chapter-link" href="${href(n)}">
+        <span class="chapter-number">${label(n)}</span>
+        <span class="chapter-name">${chapters[n][0]}</span>
+        <span class="time">${readingTime(n)}</span>
+      </a>
+      ${markButton(n)}
+    </li>`).join('')}</ol>
+    <div class="toc-bottom">
+      ${p>0 ? `<button class="text-btn" data-part="${p-1}">${icon('back')}${partNames[p-1]}</button>` : `<a class="text-btn" href="${href('geroi')}">Герои и места</a>`}
+      ${p<2 ? `<button class="text-btn" data-part="${p+1}">${partNames[p+1]}${icon('arrow')}</button>` : `<a class="text-btn" href="${href('o-knige')}">О книге${icon('arrow')}</a>`}
+    </div>`;
+  }
+  function homeHTML() {
+    return `<section class="cover" aria-labelledby="book-name">
+      <div class="landscape" id="landscape" role="img" aria-label="Пип на берегу реки. За туманными болотами Кента видны деревня и старое поместье."></div>
+      <div class="wrap cover-text">
+        <p class="author kicker"><span class="flourish"></span>Чарльз Диккенс</p>
+        <h1 id="book-name">Большие <br>надежды</h1>
+        <p class="subtitle">Встреча с беглым каторжником на болотах Кента навсегда меняет жизнь сироты Пипа.</p>
+        ${callToAction()}
+      </div>
+    </section>
+    <section class="toc wrap" id="contents" aria-labelledby="toc-label">
+      <div class="toc-top">
+        <div class="toc-label"><h2 id="toc-label">Оглавление</h2><span>${total} глав</span></div>
+        <div class="part-nav" role="group" aria-label="Части романа">
+          ${partNames.map((part,index)=>`<button type="button" class="part" data-part="${index}" aria-controls="chapter-list" aria-pressed="${index===activePart}">${part}</button>`).join('')}
+          <div class="search-wrap">${actionButton('search','search','Поиск по книге')}</div>
+        </div>
+      </div>
+      <div id="chapter-list">${chapterRows(activePart)}</div>
+    </section>`;
+  }
+  function goToContents(smooth=true) {
+    const toc=$('contents');
+    if(toc) scrollTo({top:scrollY+toc.getBoundingClientRect().top-header.offsetHeight,behavior:smooth&&!reduced.matches?'smooth':'auto'});
+  }
+  function selectPart(p,jump) {
+    activePart=p;
+    document.querySelectorAll('.part').forEach((tab,index)=>tab.setAttribute('aria-pressed',String(p===index)));
+    $('chapter-list').innerHTML=chapterRows(p);
+    if(jump) {
+      goToContents(false);
+      document.querySelector(`.part[data-part="${p}"]`).focus({preventScroll:true});
+    }
+  }
+  const titleBlock=(eyebrow,title)=>`<div class="title-block"><p class="kicker">${eyebrow}</p><h1>${title}</h1>${ornament}</div>`;
+  function chapterHTML(n) {
+    const full = !!book[n], waiting=!packing && sourceState==='pending';
+    const summary=chapters[n].slice(2).join('\n');
+    let article;
+    if(full) {
+      article=`<div id="prose" data-full="yes" class="prose ${/^[А-ЯЁ]/.test(book[n])?'drop':''}">${paragraphHTML(book[n])}</div>
+        <div class="story-end">${ornament}</div>`;
+    } else if(waiting) {
+      article='<div class="reading-note" role="status">Загружаем текст главы…</div>';
+    } else {
+      article=`<div class="reading-note">Краткое содержание главы</div>
+        <div id="prose" data-full="no" class="prose">${paragraphHTML(summary)}</div>
+        ${archived||packing?'':`<div class="reading-note">Полный текст главы пока недоступен.<br><button data-action="retry">Повторить загрузку</button> · <a class="source" href="${sourceURL}" target="_blank" rel="noopener">Открыть в Викитеке</a></div>`}`;
+    }
+    return `<article class="inner story" id="story">
+      ${titleBlock(`${partNames[partOf(n)]} · ${label(n)}`,chapters[n][0])}
+      ${article}
+      ${full||waiting?`<details class="summary"><summary>Краткое содержание главы${icon('down')}</summary><div class="prose">${paragraphHTML(summary)}</div></details>`:''}
+      <nav class="end-nav" aria-label="Переход между главами">
+        ${n>1?`<a class="text-btn" href="${href(n-1,'start=1')}">${icon('back')}Предыдущая глава</a>`:`<a class="text-btn" href="${href('index','toc=1')}">${icon('back')}Оглавление</a>`}
+        ${n<total?`<a class="button" href="${href(n+1,'start=1')}">Следующая глава${icon('arrow')}</a>`:`<a class="button" href="${href()}">К обложке${icon('arrow')}</a>`}
+      </nav>
+    </article>`;
+  }
+  function aboutHTML() {
+    const guideOnly=(archived && document.body.dataset.full==='no')||(packing&&!usable(book));
+    return `<article class="inner info">${titleBlock('Чарльз Диккенс','О книге')}
+      <div class="prose">
+        <p>«Большие надежды» (<i lang="en">Great Expectations</i>) Диккенс писал для собственного еженедельника <i lang="en">All the Year Round</i>. С декабря 1860 года по август 1861-го каждую неделю читатели получали новую порцию истории Пипа. Летом 1861 года роман вышел отдельным изданием в трёх томах.</p>
+        <p>Взрослый Пип возвращается к самым ранним воспоминаниям. Вот буквы на могильных плитах, по которым он когда-то угадывал лица родителей. Вот кусок хлеба, который он не решается съесть. А вот собственные руки, на которые он впервые смотрит чужими глазами.</p>
+        <p>У мальчика и рассказчика не всегда одинаковый взгляд на вещи. Там, где мальчик видит благородство и успех, взрослый Пип иногда замечает смешное, а иногда с трудом прощает себя.</p>
+        <h2>Три части романа</h2>
+        <p><a class="source" href="${href(1,'start=1')}">Главы I–XIX</a>. Детство у кузницы, туманные болота, знакомство с Эстеллой и первая поездка в Лондон.</p>
+        <p><a class="source" href="${href(20,'start=1')}">Главы XX–XXXIX</a>. Лондонская жизнь, дружба с Гербертом и загадка покровителя Пипа.</p>
+        <p><a class="source" href="${href(40,'start=1')}">Главы XL–LIX</a>. Возвращение прошлого и решения, которые Пипу предстоит принять самому.</p>
+        <h2>Об этом издании</h2>
+        <p>Русский перевод М. П. Волошиновой и соавтора, указанного в издании как «***», под редакцией М. А. Орлова. Санкт-Петербург, издательство П. П. Сойкина, 1909 год. Электронный текст: <a class="source" href="${sourceURL}" target="_blank" rel="noopener">Викитека</a>.</p>
+        <p>Дореформенная орфография частично приведена к современной. В оцифровке могут встречаться опечатки. У Диккенса главы пронумерованы. Заголовки, краткие пересказы и <a class="source" href="${href('geroi')}">указатель героев и мест</a> добавлены для удобства чтения.</p>
+        ${guideOnly?'<p>Это сокращённое издание: полный текст глав I–III и LIX и пересказы всех 59 глав.</p>':''}
+      </div>
+      ${callToAction()}
+    </article>`;
+  }
+  function dictionaryHTML() {
+    const entries=list=>list.map(([name,body,n])=>`<dt>${name}</dt><dd><p class="prose">${body}</p><a class="text-btn" href="${href(n,'start=1')}">${label(n)}${icon('arrow')}</a></dd>`).join('');
+    return `<article class="inner dictionary">${titleBlock('Большие надежды','Герои и места')}
+      <p class="reading-note">В порядке появления в романе. Написание имён в переводе 1909 года может отличаться от современного.</p>
+      <h2>Герои</h2><dl>${entries(people)}</dl>
+      <h2>Места</h2><dl>${entries(places)}</dl>
+      ${callToAction()}
+    </article>`;
+  }
+  function contentHTML(page) {
+    if(valid(page)) return chapterHTML(page);
+    if(page==='o-knige') return aboutHTML();
+    if(page==='geroi') return dictionaryHTML();
+    return homeHTML();
+  }
+
+  function position() {
+    const area=$('prose');
+    const point={n:current,p:-1,f:0,ratio:0};
+    if(!area || !valid(current) || area.dataset.full!=='yes') return point;
+    const line=header.offsetHeight+16;
+    const bounds=area.getBoundingClientRect();
+    const end=scrollY+bounds.bottom-innerHeight+32;
+    point.ratio=Math.round(bound(scrollY/Math.max(end,1),0,1)*10000)/10000;
+    if(bounds.top>line) return point;
+    // Mark a paragraph and the fraction read within it so font changes can reflow the page.
+    const paragraphs=area.children;
+    let a=0,b=paragraphs.length-1;
+    while(a<b) {
+      const m=Math.floor((a+b)/2);
+      if(paragraphs[m].getBoundingClientRect().bottom<line) a=m+1;
+      else b=m;
+    }
+    const rect=paragraphs[a].getBoundingClientRect();
+    point.p=a;
+    point.f=Math.round(bound((line-rect.top)/rect.height,0,1)*1000)/1000;
+    return point;
+  }
+  function showPosition(pt,highlight=false) {
+    const area=$('prose');
+    let y=0;
+    if(area && pt?.n===current && area.dataset.full==='yes') {
+      const target=area.children[pt.p];
+      if(target) {
+        const rect=target.getBoundingClientRect();
+        y=scrollY+rect.top+rect.height*pt.f-header.offsetHeight-16;
+        if(highlight) target.classList.add('found');
+      } else y=pt.ratio*Math.max(0,scrollY+area.getBoundingClientRect().bottom-innerHeight+32);
+    }
+    scrollTo(0,Math.max(0,y));
+  }
+  function remember() {
+    if(restoring || !valid(current) || !$('prose')) return;
+    const pt=position();
+    state.last=pt;
+    if(pt.ratio>=.999 && !state.finished.includes(pt.n)) state.finished.push(pt.n);
+    $('progress').style.transform=`scaleX(${pt.ratio})`;
+    $('progress').setAttribute('aria-valuenow',String(Math.round(pt.ratio*100)));
+    clearTimeout(writeTimer);
+    writeTimer=setTimeout(()=>{
+      saveUser();
+      if(current===pt.n && renderedHash===location.hash) saveView(pt);
+    },220);
+  }
+  function rerenderMarks(n) {
+    document.querySelectorAll(`[data-mark="${n}"]`).forEach(el=>{
+      const hadFocus=el===document.activeElement;
+      const node=el.parentElement;
+      el.outerHTML=markButton(n,!!el.closest('header'));
+      if(hadFocus) node.querySelector(`[data-mark="${n}"]`)?.focus({preventScroll:true});
+    });
+  }
+  function toggleMark(n) {
+    if(!valid(n)) return;
+    const exists=bookmarkAt(n);
+    if(exists) state.marks=state.marks.filter(point=>point.n!==n);
+    else {
+      const pt=n===current ? position() : state.last?.n===n ? state.last : {n,p:-1,f:0,ratio:0};
+      state.marks.unshift({...pt});
+    }
+    saveUser(); rerenderMarks(n);
+    if(sheet.open && sheet.dataset.panel==='marks') {
+      const y=sheet.scrollTop;
+      showMarks(); sheet.scrollTop=y;
+    } else notice(exists?'Закладка удалена':'Закладка добавлена');
+  }
+  function openPanel(name,heading,html,side=true) {
+    sheet.className=side?'side':'';
+    sheet.dataset.panel=name;
+    sheet.innerHTML=`<div class="sheet-title"><h2 id="sheet-heading">${heading}</h2>${actionButton('close','close','Закрыть')}</div><div class="sheet-body">${html}</div>`;
+    if(!sheet.open) sheet.showModal();
+    sheet.scrollTop=0;
+  }
+  function showMarks() {
+    const html=state.marks.map(({n,p,ratio})=>{
+      const quote=p>=0 && book[n]?.split('\n')[p];
+      return `<div class="sheet-item"><a href="${href(n,'bookmark=1')}"><small>${label(n)}${ratio?' · '+Math.round(ratio*100)+'%':''}</small><b>${chapters[n][0]}</b>${quote?`<p>${safe(short(quote,98))}</p>`:''}</a>
+      <button class="icon-btn" data-remove="${n}" aria-label="Удалить закладку: ${label(n)}" title="Удалить закладку">${icon('close')}</button></div>`;
+    }).join('');
+    openPanel('marks','Закладки',html || `<p class="empty">Здесь появятся сохранённые места. Нажмите на значок закладки рядом с главой или во время чтения.</p>
+      ${valid(current)?'<button class="button" data-action="mark-here">Сохранить это место</button>':`<a class="text-btn" href="${href('index','toc=1')}">К оглавлению${icon('arrow')}</a>`}`);
+  }
+  function showChapters() {
+    openPanel('chapters','Оглавление',`<a class="text-btn" href="${href('index','toc=1')}">${icon('back')}К полному оглавлению</a>`+partNames.map((name,index)=>`<h3>${name}</h3>`+partList(index).map(n=>`<div class="sheet-item">
+      <a href="${href(n,'start=1')}" ${current===n?'id="active-chapter" aria-current="page"':''}><small>${label(n)}</small><b>${chapters[n][0]}</b></a>
+      ${n===current?icon('check'):bookmarkAt(n)?icon('bookmark'):''}</div>`).join('')).join(''));
+    const active=$('active-chapter');
+    if(active && active.getBoundingClientRect().bottom>sheet.clientHeight) sheet.scrollTop=active.offsetTop-sheet.clientHeight*.43;
+  }
+  function showMenu() {
+    const link=(address,text)=>`<a class="sheet-link" href="${address}">${text}${icon('right')}</a>`;
+    const btn=(type,text,img)=>`<button class="sheet-link" data-action="${type}">${text}${icon(img)}</button>`;
+    openPanel('menu','Большие надежды',`
+      ${link(href(),'Обложка')}
+      ${link(href('index','toc=1'),'Оглавление')}
+      ${btn('marks','Закладки','bookmark')}
+      ${archived && current!=='index'?link(href('index','find=1'),'Поиск по книге'):btn('search','Поиск по книге','search')}
+      ${link(href('geroi'),'Герои и места')}
+      ${link(href('o-knige'),'О книге')}
+      ${archived?'':btn('download','Скачать книгу','download')}`);
+  }
+  function showSettings() {
+    const choice=(prop,value,text,tip,cls='')=>`<button data-option="${prop}" data-value="${value}" title="${tip}" aria-label="${tip}" class="${cls}">${text}</button>`;
+    const swatch=(theme,tip,color)=>`<button data-option="theme" data-value="${theme}" class="swatch" style="--color:${color}" title="${tip}" aria-label="${tip}"></button>`;
+    const lineIcon=(dx,dy)=>`<svg aria-hidden="true" viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M${12-dx} ${12-dy}h${dx*2} M${12-dx} 12h${dx*2} M${12-dx} ${12+dy}h${dx*2}"/></svg>`;
+    openPanel('settings','Настройки чтения',`
+      <p class="sample" id="sample">Жили мы в болотистой местности, недалеко от реки и в двадцати милях от моря.</p>
+      <div class="pref-row"><span>Оформление</span><div>${swatch('light','Светлая тема','#fbf9f3')}${swatch('sepia','Сепия','#e9d3ac')}${swatch('dark','Ночная тема','#1a2a25')}</div></div>
+      <div class="pref-row"><span>Шрифт</span><div>${choice('font','serif','Аа','С засечками','serif')}${choice('font','sans','Аа','Без засечек','sans')}</div></div>
+      <div class="pref-row"><span>Размер букв</span><div>${choice('size',-1,icon('minus'),'Уменьшить шрифт')}<output id="font-size"></output>${choice('size',1,icon('plus'),'Увеличить шрифт')}</div></div>
+      <div class="pref-row"><span>Интервал</span><div>${choice('lines',1.5,lineIcon(8,4),'Плотный')}${choice('lines',1.75,lineIcon(8,6),'Обычный')}${choice('lines',2,lineIcon(8,8),'Свободный')}</div></div>
+      ${innerWidth>670?`<div class="pref-row"><span>Ширина текста</span><div>${choice('width',600,lineIcon(5,6),'Узкая')}${choice('width',704,lineIcon(8,6),'Средняя')}${choice('width',824,lineIcon(11,6),'Широкая')}</div></div>`:''}
+      <button class="reset" data-action="reset">Сбросить настройки</button>`,false);
+    updateControls();
+  }
+  function updateControls() {
+    const p=state.prefs;
+    $('font-size').value=String(p.size);
+    sheet.querySelectorAll('[data-option]').forEach(btn=>{
+      const {option,value}=btn.dataset;
+      if(option==='size') btn.disabled=value==='1'?p.size>=30:p.size<=16;
+      else btn.setAttribute('aria-pressed',String(String(p[option])===value));
+    });
+  }
+  let daytime=state.prefs.theme==='dark'?'light':state.prefs.theme;
+  function changeOption(key,val) {
+    const point=position();
+    const prefs=state.prefs;
+    if(key==='reset') state.prefs={...defaults};
+    else if(key==='size') prefs.size=bound(prefs.size+Number(val),16,30);
+    else if(key==='theme'||key==='font') prefs[key]=val;
+    else prefs[key]=Number(val);
+    if(state.prefs.theme!=='dark') daytime=state.prefs.theme;
+    saveUser(); setAppearance();
+    if(sheet.open && sheet.dataset.panel==='settings') updateControls();
+    if(valid(current) && point.p>=0 && key!=='theme') showPosition(point);
+  }
+  function showSearch() {
+    openPanel('search','Поиск по книге',`<div class="search-field"><input id="search-input" type="search" autocomplete="off" spellcheck="false" placeholder="Слово, фраза или номер главы" aria-label="Поиск по тексту и главам" maxlength="120"></div>
+      <div id="results" aria-live="polite"></div>`);
+    $('search-input').focus(); searchBook();
+  }
+  const fold = v => v.toLowerCase().replace(/ё/g,'е');
+  function searchBook() {
+    if(!sheet.open || sheet.dataset.panel!=='search') return;
+    const query=fold($('search-input').value.trim());
+    const area=$('results');
+    if(!query) {
+      area.innerHTML='<p class="empty">Введите название главы, её номер или фразу из романа.</p>';
+      return;
+    }
+    const number=query.replace(/^глава\s*/,'');
+    const numeric=/^\d+$|^[xivl]+$/.test(number);
+    let found='';
+    for(let n=1;n<=total;n++) {
+      const title=chapters[n][0], titleMatch=numeric ? (Number(number)===n || number===roman(n).toLowerCase()) : fold(title).includes(query);
+      if(!titleMatch && numeric) continue;
+      const paragraphs=book[n]?.split('\n')||chapters[n].slice(2);
+      let p=-1,snippet='';
+      if(!titleMatch) {
+        p=paragraphs.findIndex(txt=>fold(txt).includes(query));
+        if(p<0) continue;
+        const line=paragraphs[p], idx=fold(line).indexOf(query),end=idx+query.length;
+        snippet=`<p>${idx>45?'…':''}${safe(line.slice(Math.max(0,idx-45),idx))}<mark>${safe(line.slice(idx,end))}</mark>${safe(short(line.slice(end),65))}</p>`;
+      }
+      found+=`<div class="sheet-item"><a href="${href(n,p>=0 && book[n]?'p='+p:'start=1')}"><small>${label(n)}</small><b>${title}</b>${snippet}</a></div>`;
+    }
+    const status=sourceState==='pending'?'Загружаем текст для поиска…':sourceState==='error'||(archived && document.body.dataset.full==='no')?'Поиск по доступным главам и пересказам.':'';
+    area.innerHTML=(status?`<p class="empty">${status}</p>`:'')+(found||'<p class="empty">Совпадений нет. Попробуйте другое слово.</p>');
+  }
+
+  let generation=0, renderedHash, readingTarget=null;
+  function readerDestination(saved) {
+    const query=route.query;
+    const point=checkedPoint(saved?.point);
+    if(point && point.n===current) return point;
+    if(query.has('p')) return {n:current,p:Math.floor(bound(query.get('p'),0,3000)),f:0,ratio:0};
+    if(query.has('bookmark')) return bookmarkAt(current);
+    if(!query.has('start') && state.last?.n===current) return state.last;
+    return null;
+  }
+  function positionStory() {
+    const id=++generation;
+    restoring=true;
+    const flash=route.query.has('p')||route.query.has('bookmark');
+    showPosition(readingTarget,flash);
+    const y=scrollY;
+    restoring=false;
+    remember();
+    if(document.fonts && readingTarget && y>0) {
+      document.fonts.ready.then(()=>{
+        if(generation!==id || Math.abs(scrollY-y)>12) return;
+        showPosition(readingTarget); remember();
+      });
+    }
+  }
+  function sourceChanged() {
+    if(valid(current) && $('prose')?.dataset.full!=='yes') {
+      main.innerHTML=chapterHTML(current);
+      positionStory();
+    }
+    if(sheet.open && sheet.dataset.panel==='download') showDownload();
+    if(sheet.open && sheet.dataset.panel==='search') searchBook();
+  }
+  function paint() {
+    if(current==='index' && coverCanvas.isConnected) paintMarsh(coverCanvas);
+  }
+  function renderPage(saved=null,animate=false) {
+    if(sheet.open) sheet.close();
+    generation++;
+    const previous=current;
+    renderedHash=location.hash;
+    route=getRoute(); current=route.id;
+    if(saved?.page!==current) saved=null;
+    if(valid(current)) activePart=partOf(current);
+    if(current==='index' && [0,1,2].includes(saved?.part)) activePart=saved.part;
+    document.title=titleFor(current);
+    buildHeader(); buildFooter();
+    const stay=previous==='index' && current==='index' && animate;
+    if(!stay) main.innerHTML=contentHTML(current);
+    if(previous!==undefined && !stay) main.focus({preventScroll:true});
+    if(valid(current)) {
+      readingTarget=readerDestination(saved);
+      positionStory();
+    } else {
+      if(current==='index') {
+        if(!stay) $('landscape').append(coverCanvas);
+        paint();
+      }
+      if(saved && Number.isFinite(saved.y)) scrollTo(0,saved.y);
+      else if(route.query.has('toc')) goToContents(stay);
+      else scrollTo({top:0,behavior:stay&&!reduced.matches?'smooth':'auto'});
+    }
+    if(route.query.has('find')) showSearch();
+  }
+  function saveView(point) {
+    const view={page:current,part:activePart,y:scrollY};
+    if(valid(current)) view.point=point;
+    try { history.replaceState(view,''); } catch {}
+  }
+  function snapshot() {
+    remember(); saveUser(); clearTimeout(writeTimer);
+    saveView(position());
+  }
+  function visit(address) {
+    if(sheet.open) sheet.close();
+    snapshot();
+    if(archived) {
+      const [file,hash]=address.split('#');
+      if(file!==fileName(current)) {
+        const params=new URLSearchParams(hash);
+        if(fileCopy) params.set('state',JSON.stringify(state));
+        location.assign(file+(params.toString()?'#'+params:''));
+        return;
+      }
+      address=hash?'#'+hash:'#';
+    }
+    if(address!==location.hash) {
+      try { history.pushState(null,'',address); }
+      catch { location.hash=address.slice(1); return; }
+    }
+    renderPage(null,true);
+  }
+  function action(key) {
+    switch(key) {
+      case 'close': sheet.close(); break;
+      case 'top': scrollTo({top:0,behavior:reduced.matches?'auto':'smooth'}); break;
+      case 'night': changeOption('theme',state.prefs.theme==='dark'?daytime:'dark'); break;
+      case 'menu': showMenu(); break;
+      case 'marks': showMarks(); break;
+      case 'mark-here': toggleMark(current); break;
+      case 'chapters': showChapters(); break;
+      case 'appearance': showSettings(); break;
+      case 'reset': changeOption('reset'); break;
+      case 'search': showSearch(); break;
+      case 'download': if(!archived) showDownload(); break;
+      case 'save-zip': if(!archived) saveArchive(); break;
+      case 'retry':
+        if(!archived) { requestBook(); sourceChanged(); }
+        break;
+    }
+  }
+  document.addEventListener('click',event=>{
+    const el=event.target.closest('button,a,dialog');
+    if(!el) return;
+    if(el===sheet) {
+      const box=sheet.getBoundingClientRect();
+      if(event.clientX<box.left || event.clientX>box.right || event.clientY<box.top || event.clientY>box.bottom) sheet.close();
+      return;
+    }
+    if(el.tagName==='A') {
+      if(el.hasAttribute('download') || el.target || event.ctrlKey || event.shiftKey || event.metaKey || event.altKey || event.button!==0) return;
+      const address=el.getAttribute('href');
+      if(!address || (!archived && !address.startsWith('#')) || (archived && !/^[\w-]+\.html(?:#|$)/.test(address))) return;
+      event.preventDefault(); visit(address);
+      return;
+    }
+    const data=el.dataset;
+    if(data.action) action(data.action);
+    else if(data.option) changeOption(data.option,data.value);
+    else if(data.mark || data.remove) toggleMark(Number(data.mark || data.remove));
+    else if(data.part!==undefined) selectPart(Number(data.part),!el.classList.contains('part'));
+  });
+  sheet.addEventListener('input',event=>{
+    if(event.target.id==='search-input') searchBook();
+  });
+  sheet.addEventListener('change',event=>{
+    if(event.target.id==='import-book' && !archived) readSavedBook(event.target.files[0]);
+  });
+  document.addEventListener('keydown',event=>{
+    if(sheet.open || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || event.repeat) return;
+    if(event.key==='/' && (current==='index'||!archived)) {
+      event.preventDefault();showSearch(); return;
+    }
+    if(!valid(current) || !window.getSelection()?.isCollapsed) return;
+    const n=current+(event.key==='ArrowLeft'?-1:event.key==='ArrowRight'?1:0);
+    if(n!==current && valid(n)) {event.preventDefault();visit(href(n,'start=1'));}
+  });
+  let scrolled=false;
+  addEventListener('scroll',()=>{
+    if(!valid(current)||scrolled||restoring) return;
+    scrolled=true;
+    requestAnimationFrame(()=>{scrolled=false;remember();});
+  },{passive:true});
+  addEventListener('resize',()=>{
+    clearTimeout(resizeTimer);
+    resizeTimer=setTimeout(()=>{paint();remember();},160);
+  });
+  addEventListener('popstate',event=>renderPage(event.state));
+  addEventListener('hashchange',()=>{if(renderedHash!==location.hash)renderPage();});
+  addEventListener('pagehide',()=>{remember();saveUser();});
+  addEventListener('pageshow',event=>{
+    if(event.persisted && !fileCopy) { state=readUser();renderPage(history.state); }
+  });
+  document.addEventListener('visibilitychange',()=>{if(document.hidden){ remember();saveUser(); }});
+  addEventListener('online',()=>{ if(!archived && sourceState==='error') requestBook(); });
+  if('scrollRestoration' in history) history.scrollRestoration='manual';
+  renderPage(history.state);
+  if(sourceState==='pending') requestBook();
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</body>
+</html>

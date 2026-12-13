@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>О романе — Большие надежды</title>
+<meta name="description" content="История «Больших надежд»: журнальные выпуски 1860–1861 годов, два финала, карта кентских болот, темы и русские переводы.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500;1,700&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/reader.css">
+<script>
+  try {
+    var s = JSON.parse(localStorage.getItem('ge:settings:v1') || '{}');
+    if (s.theme) document.documentElement.dataset.theme = s.theme;
+  } catch (e) {}
+</script>
+<style>
+  .page-head{padding:calc(var(--head-h) + 46px) 0 6px}
+  .mp{cursor:pointer}
+  .mp circle.hit{fill:transparent}
+  .mp .pin{fill:var(--oxblood); stroke:var(--paper-2); stroke-width:2; transition:r .2s, fill .2s}
+  .mp text{font-family:var(--ui); font-size:12.5px; fill:var(--ink-2); transition:fill .2s}
+  .mp:hover .pin,.mp.on .pin{fill:var(--brass); r:10}
+  .mp:hover text,.mp.on text{fill:var(--ink); font-weight:600}
+  .mp:focus{outline:none}
+  .mp:focus .pin{fill:var(--marsh)}
+  .route{stroke-dasharray:7 7; animation:march 3.4s linear infinite}
+  @keyframes march{to{stroke-dashoffset:-28}}
+  #map-detail{min-height:104px}
+  #map-detail b{font-family:var(--display); font-size:21px; display:block; margin-bottom:8px}
+  .legend-list{display:grid; gap:8px; margin-top:16px}
+  .legend-list button{
+    text-align:left; background:var(--surface); border:1px solid var(--rule-soft); border-left:3px solid var(--brass);
+    padding:10px 14px; font-size:13.5px; color:var(--ink-2); cursor:pointer; transition:transform .18s, background .18s;
+  }
+  .legend-list button:hover{transform:translateX(4px); background:var(--overlay)}
+  .legend-list button.on{border-left-color:var(--oxblood); color:var(--ink); font-weight:600}
+  .endings{display:grid; grid-template-columns:1fr 1fr; gap:18px}
+  @media (max-width:820px){ .endings{grid-template-columns:1fr} }
+</style>
+</head>
+<body data-page="about">
+
+<main>
+  <div class="wrap page-head">
+    <p class="eyebrow">Справка</p>
+    <h1 style="font-size:clamp(34px,5.4vw,60px);margin:16px 0 12px">О романе и об издании</h1>
+    <div class="prose" style="margin-top:20px">
+      <p>«Большие надежды» — тринадцатый роман Чарльза Диккенса и одна из двух его книг, рассказанных от первого лица. Замысел был почти издательским: осенью 1860 года тираж его еженедельника «Круглый год» падал, и Диккенс решил спасти журнал короткой, цепкой историей. Он собирался написать «смешную книжку в двадцать глав», но, показав начало другу, переписал его — и вместо комедии получился рассказ взрослого о собственном детском стыде.</p>
+      <p>Действие первых глав происходит примерно за полвека до их написания: болотный край у устья Темзы, зима, канун Рождества. Здесь ещё нет ни Лондона, ни наследства — есть кузница, кладовая, погост и две вертикали на горизонте: маяк и виселица.</p>
+    </div>
+  </div>
+
+  <!-- ХРОНИКА -->
+  <section class="sec" id="timeline">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="eyebrow">Хроника</p><h2>Как выходила книга</h2>
+        <p>Ритм издания повторяет журнальный: сначала выпуски, потом книга.</p></div>
+      </div>
+      <div class="grid-2">
+        <div class="timeline">
+          <div class="tl-item"><b>Осень 1860</b><span>Замысел</span><p>Диккенс пишет Уилки Коллинзу и Джону Форстеру о «маленькой книге», которую придумал ради спасения тиража. Первый вариант начала — комический; автор его уничтожает и начинает заново, с погоста.</p></div>
+          <div class="tl-item"><b>1 декабря 1860</b><span>Первый выпуск</span><p>В «Круглом годе» выходит начало романа: надгробия, каторжник, обещание принести подпилок и еду. Читатель ждёт продолжения неделю.</p></div>
+          <div class="tl-item"><b>Зима 1860–1861</b><span>Успех</span><p>Тираж журнала растёт, роман читают вслух в семьях и обсуждают в прессе; в Америке за выпусками следят по пароходной почте.</p></div>
+          <div class="tl-item"><b>Июнь 1861</b><span>Два финала</span><p>Дописав последнюю сцену, Диккенс показывает её Эдварду Бульвер-Литтону. Тот находит развязку слишком печальной — и автор переписывает финал за несколько дней.</p></div>
+        </div>
+        <div class="timeline">
+          <div class="tl-item"><b>Июль 1861</b><span>Книга</span><p>Ещё до окончания журнальной публикации роман выходит отдельным изданием в трёх томах.</p></div>
+          <div class="tl-item"><b>3 августа 1861</b><span>Последний выпуск</span><p>Тридцать шесть еженедельных частей. К этому времени у романа уже два конца — и спор о том, какой из них настоящий, не закончился до сих пор.</p></div>
+          <div class="tl-item"><b>1861</b><span>По-русски</span><p>Роман печатают в «Отечественных записках» — почти одновременно с английским изданием, в дореформенной орфографии и без имени переводчика.</p></div>
+          <div class="tl-item" style="padding-bottom:0"><b>XX век</b><span>Новые переводы</span><p>«Большие надежды» заново переводят А. Кривцова и Е. Ланн, М. Лорие; эти версии до сих пор переиздаются и лежат в основе большинства школьных хрестоматий.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- КАРТА -->
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="eyebrow">Место действия</p><h2>Карта кентских болот</h2>
+        <p>Схема маршрута Пипа в рождественское утро и вечерней облавы. Нажмите на точку — или выберите место в списке.</p></div>
+      </div>
+      <div class="map-frame">
+        <svg viewBox="0 0 900 470" role="img" aria-label="Схема кентских болот: деревня, церковь, батарея, виселица, маяк, плавучая тюрьма">
+          <defs>
+            <linearGradient id="water" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#4d6f78"/><stop offset="100%" stop-color="#2f5d52"/>
+            </linearGradient>
+            <pattern id="reeds" width="26" height="26" patternUnits="userSpaceOnUse">
+              <path d="M6 22c0-8 2-12 2-16M14 22c0-6 3-10 3-14" stroke="currentColor" stroke-width="1" fill="none" opacity=".35"/>
+            </pattern>
+          </defs>
+          <rect width="900" height="470" fill="var(--surface-2)"/>
+          <g color="var(--marsh)"><rect width="900" height="470" fill="url(#reeds)"/></g>
+          <path d="M-10 372C160 356 300 330 470 322s280-26 440-52" stroke="url(#water)" stroke-width="46" fill="none" opacity=".85" stroke-linecap="round"/>
+          <path d="M-10 372C160 356 300 330 470 322s280-26 440-52" stroke="var(--paper-2)" stroke-width="1.5" fill="none" opacity=".5" stroke-dasharray="3 9"/>
+          <text x="700" y="352" font-family="Golos Text, sans-serif" font-size="13" fill="var(--ink-3)" transform="rotate(-8 700 352)">река · двадцать миль до моря</text>
+          <!-- дамбы -->
+          <g stroke="var(--rule)" stroke-width="2" fill="none" opacity=".9">
+            <path d="M60 120C180 180 240 240 300 300"/>
+            <path d="M180 60C300 120 420 150 560 170"/>
+            <path d="M420 420C480 360 520 300 600 250"/>
+          </g>
+          <!-- маршрут -->
+          <path class="route" d="M150 150L268 214L470 236L648 208" stroke="var(--oxblood)" stroke-width="2.4" fill="none"/>
+          <!-- точки -->
+          <g class="mp" data-place="village" tabindex="0" role="button" aria-label="Деревня и кузница">
+            <circle class="hit" cx="150" cy="150" r="26"/><circle class="pin" cx="150" cy="150" r="8"/>
+            <text x="150" y="130" text-anchor="middle">Деревня и кузница</text>
+          </g>
+          <g class="mp" data-place="church" tabindex="0" role="button" aria-label="Церковь и погост">
+            <circle class="hit" cx="268" cy="214" r="26"/><circle class="pin" cx="268" cy="214" r="8"/>
+            <text x="268" y="194" text-anchor="middle">Церковь и погост</text>
+          </g>
+          <g class="mp" data-place="battery" tabindex="0" role="button" aria-label="Старая батарея">
+            <circle class="hit" cx="470" cy="236" r="26"/><circle class="pin" cx="470" cy="236" r="8"/>
+            <text x="470" y="216" text-anchor="middle">Старая батарея</text>
+          </g>
+          <g class="mp" data-place="ditch" tabindex="0" role="button" aria-label="Канава, где схватили беглецов">
+            <circle class="hit" cx="648" cy="208" r="26"/><circle class="pin" cx="648" cy="208" r="8"/>
+            <text x="648" y="188" text-anchor="middle">Канава</text>
+          </g>
+          <g class="mp" data-place="gibbet" tabindex="0" role="button" aria-label="Виселица">
+            <circle class="hit" cx="592" cy="286" r="26"/><circle class="pin" cx="592" cy="286" r="8"/>
+            <text x="592" y="266" text-anchor="middle">Виселица</text>
+          </g>
+          <g class="mp" data-place="jetty" tabindex="0" role="button" aria-label="Пристань и караульня">
+            <circle class="hit" cx="742" cy="300" r="26"/><circle class="pin" cx="742" cy="300" r="8"/>
+            <text x="742" y="280" text-anchor="middle">Пристань</text>
+          </g>
+          <g class="mp" data-place="hulk" tabindex="0" role="button" aria-label="Плавучая тюрьма">
+            <circle class="hit" cx="828" cy="344" r="26"/><circle class="pin" cx="828" cy="344" r="8"/>
+            <text x="828" y="324" text-anchor="middle">Баржа</text>
+          </g>
+          <g class="mp" data-place="beacon" tabindex="0" role="button" aria-label="Маяк">
+            <circle class="hit" cx="862" cy="196" r="26"/><circle class="pin" cx="862" cy="196" r="8"/>
+            <text x="852" y="176" text-anchor="middle">Маяк</text>
+          </g>
+          <!-- роза ветров -->
+          <g transform="translate(72,404)" stroke="var(--ink-3)" fill="none" stroke-width="1.4">
+            <circle r="22"/><path d="M0-28v56M-28 0h56"/>
+            <path d="M0-28l6 12h-12z" fill="var(--oxblood)" stroke="none"/>
+            <text x="0" y="-32" font-family="Golos Text, sans-serif" font-size="11" fill="var(--ink-3)" text-anchor="middle" stroke="none">С</text>
+          </g>
+          <text x="120" y="440" font-family="Golos Text, sans-serif" font-size="12" fill="var(--ink-3)">Схема редакционная: расстояния в романе даны словами «добрая миля» и «двадцать миль до моря».</text>
+        </svg>
+        <div class="map-legend">
+          <span><i style="background:var(--oxblood)"></i>путь Пипа</span>
+          <span><i style="background:var(--marsh)"></i>вода и камыш</span>
+          <span><i style="background:var(--brass)"></i>выбранное место</span>
+        </div>
+      </div>
+      <div class="grid-2" style="margin-top:18px;align-items:start">
+        <div class="card" id="map-detail">
+          <b>Церковь и погост</b>
+          <p>Начало романа: пять маленьких надгробий рядом с могилами родителей. Отсюда в сочельник Пип бежит домой, а наутро — обратно, к батарее.</p>
+        </div>
+        <div class="legend-list" id="map-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ДВА ФИНАЛА -->
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="eyebrow">Текстология</p><h2>Два финала</h2>
+        <p>Единственный случай, когда Диккенс переписал конец книги по чужому совету. Без подробностей — только устройство развязки.</p></div>
+      </div>
+      <div class="endings">
+        <div class="card">
+          <span class="k">Первый, написанный</span>
+          <h3>Короткая встреча в городе</h3>
+          <p>Герой и героиня видятся спустя годы на лондонской улице. Разговор короткий, вежливый; у неё другая жизнь, у него — своя. Они расстаются, и рассказчик не делает из этого утешения. Диккенс считал такой конец правдивым: «Ветер разлуки уже сделал своё дело».</p>
+        </div>
+        <div class="card">
+          <span class="k">Второй, напечатанный</span>
+          <h3>Сумерки в развалинах</h3>
+          <p>Встреча происходит не в городе, а на месте снесённого дома, вечером, при восходящей луне. Тон примирительный: два человека выходят из ворот вместе, и последняя фраза отказывается видеть впереди новую разлуку. Именно этот вариант печатается почти во всех изданиях.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ТЕМЫ -->
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="eyebrow">Что читать между строк</p><h2>Четыре темы выпуска</h2></div>
+      </div>
+      <div class="grid-3">
+        <article class="card"><span class="k">01</span><h3>Воспитание «своими руками»</h3><p>Взрослые уверены, что делают ребёнку добро, и говорят о нём в третьем лице, сидя с ним за одним столом. Рождественский обед — образцовая сцена такого насилия вежливостью.</p></article>
+        <article class="card"><span class="k">02</span><h3>Стыд сильнее страха</h3><p>Каторжник пугает мальчика смертью, а миссис Джо — неблагодарностью. В итоге страшнее всего оказывается мысль, что Джо перестанет считать его другом.</p></article>
+        <article class="card"><span class="k">03</span><h3>Джентльмен и преступник</h3><p>Второго беглеца называют джентльменом, и слово звучит как насмешка. Вопрос о том, что делает человека благородным, задан уже здесь — задолго до наследства.</p></article>
+        <article class="card"><span class="k">04</span><h3>Империя за болотом</h3><p>Баржа, цепи, пушка, ссылка — весь механизм каторги виден с детского крыльца. Он не фон, а часть пейзажа: виселица стоит рядом с маяком.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ОБ ИЗДАНИИ -->
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="grid-2">
+        <div>
+          <p class="eyebrow">Об этом издании</p>
+          <h2 style="font-size:clamp(26px,3.4vw,36px);margin:14px 0 16px">Как оно устроено</h2>
+          <div class="prose" style="font-size:16px">
+            <p>Текст первых шести глав приводится в классическом русском переводе, без сокращений; деление на абзацы сохранено. Названия глав — редакционные: у Диккенса они пронумерованы, но не озаглавлены.</p>
+            <p>Словарные справки, карта, хроника и характеристики персонажей написаны для этого издания и не выдают событий следующих выпусков. Место чтения, закладки и настройки хранятся только в вашем браузере — их можно выгрузить файлом в <a href="zakladki.html">тетради закладок</a>.</p>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px">
+            <a class="btn" href="glava-1.html">Читать главу I</a>
+            <a class="btn ghost" href="slovar.html">Словарь эпохи</a>
+          </div>
+        </div>
+        <div class="card">
+          <span class="k">Коротко</span>
+          <h3 style="margin-bottom:14px">Паспорт книги</h3>
+          <table class="progress-table" style="font-size:14px">
+            <tbody>
+              <tr><td style="color:var(--ink-3)">Оригинал</td><td>Great Expectations</td></tr>
+              <tr><td style="color:var(--ink-3)">Автор</td><td>Чарльз Диккенс (1812–1870)</td></tr>
+              <tr><td style="color:var(--ink-3)">Публикация</td><td>1 декабря 1860 — 3 августа 1861, «Круглый год»</td></tr>
+              <tr><td style="color:var(--ink-3)">Жанр</td><td>Роман воспитания, повествование от первого лица</td></tr>
+              <tr><td style="color:var(--ink-3)">Место</td><td>Кент, болота у устья Темзы; далее Лондон</td></tr>
+              <tr><td style="color:var(--ink-3)">В выпуске</td><td>Главы I–VI, около 13 тысяч слов</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="foot"></footer>
+<script src="assets/reader.js"></script>
+<script>
+  (function () {
+    var PLACES = {
+      village: { t: 'Деревня и кузница', d: 'Дом Гарджери: кухня, кладовая, каморка под крышей и кузница, где Джо чинит наручники. Отсюда до церкви — «добрая миля».' },
+      church: { t: 'Церковь и погост', d: 'Начало романа: пять маленьких надгробий рядом с могилами родителей. Отсюда в сочельник Пип бежит домой, а наутро — обратно, к батарее.' },
+      battery: { t: 'Старая батарея', d: 'Заброшенное земляное укрепление с пушкой. Здесь происходит завтрак с паштетом и здесь беглец принимается пилить кольцо на ноге.' },
+      ditch: { t: 'Канава', d: 'Восточнее батареи. Сюда вечером приходит отряд: двое беглецов схватились в воде, и первый сдал второго сам, чтобы не дать ему уйти.' },
+      gibbet: { t: 'Виселица', d: 'Столб с обрывками цепей на берегу: на нём когда-то повесили пирата. Один из двух чёрных предметов, которые мальчик различает на горизонте.' },
+      jetty: { t: 'Пристань и караульня', d: 'Деревянное строение у воды: табак, известь, нары и барабан. Отсюда лодки отвозят каторжников обратно на баржу.' },
+      hulk: { t: 'Плавучая тюрьма', d: 'Старый корабль на якоре, «проклятый богом Ноев ковчег», опутанный якорными цепями. С неё стреляют, оповещая округу о побеге.' },
+      beacon: { t: 'Маяк', d: 'Второй чёрный предмет на горизонте — «словно бочка, надетая на шест». По нему держат курс корабли; для Пипа это просто ориентир.' }
+    };
+    var detail = document.getElementById('map-detail');
+    var list = document.getElementById('map-list');
+    var keys = Object.keys(PLACES);
+    list.innerHTML = keys.map(function (k) {
+      return '<button type="button" data-go="' + k + '">' + PLACES[k].t + '</button>';
+    }).join('');
+    function select(key) {
+      var p = PLACES[key]; if (!p) return;
+      detail.innerHTML = '<b>' + p.t + '</b><p>' + p.d + '</p>';
+      document.querySelectorAll('.mp').forEach(function (g) { g.classList.toggle('on', g.dataset.place === key); });
+      document.querySelectorAll('#map-list button').forEach(function (b) { b.classList.toggle('on', b.dataset.go === key); });
+    }
+    document.querySelectorAll('.mp').forEach(function (g) {
+      g.addEventListener('click', function () { select(g.dataset.place); });
+      g.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); select(g.dataset.place); }
+      });
+    });
+    list.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (b) select(b.dataset.go);
+    });
+    select('church');
+  })();
+</script>
+</body>
+</html>

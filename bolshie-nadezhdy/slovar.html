@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Словарь эпохи — Большие надежды</title>
+<meta name="description" content="Подпилок, Щекотун, дёгтярная вода, плавучая тюрьма, батарея и виселица: словарь вещей и понятий первых глав «Больших надежд».">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500;1,700&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/reader.css">
+<script>
+  try {
+    var s = JSON.parse(localStorage.getItem('ge:settings:v1') || '{}');
+    if (s.theme) document.documentElement.dataset.theme = s.theme;
+  } catch (e) {}
+</script>
+<style>
+  .page-head{padding:calc(var(--head-h) + 46px) 0 6px}
+  .gl-search{position:relative; max-width:420px; margin-bottom:18px}
+  .gl-search input{
+    width:100%; padding:13px 16px 13px 42px; font:inherit; font-size:14.5px; color:var(--ink);
+    background:var(--surface); border:1px solid var(--rule); border-radius:2px; outline:none;
+  }
+  .gl-search input:focus{border-color:var(--brass); box-shadow:0 0 0 3px color-mix(in srgb,var(--brass) 22%,transparent)}
+  .gl-search svg{position:absolute; left:14px; top:50%; transform:translateY(-50%); width:17px; height:17px; fill:none; stroke:var(--ink-3); stroke-width:1.7}
+</style>
+</head>
+<body data-page="glossary">
+
+<main>
+  <div class="wrap page-head">
+    <p class="eyebrow">Приложение к выпуску</p>
+    <h1 style="font-size:clamp(34px,5.4vw,60px);margin:16px 0 12px">Словарь эпохи</h1>
+    <p style="max-width:62ch;color:var(--ink-2);font-size:16px;margin:0 0 26px">Вещи, деньги, наказания и словечки, без которых рождество 1810-х годов на кентских болотах читается наполовину. В тексте глав эти слова подчёркнуты пунктиром — нажмите, чтобы прочесть справку, не отрываясь от чтения.</p>
+    <div class="gl-search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg>
+      <input id="gl-search" type="search" placeholder="Найти слово или объяснение…" aria-label="Поиск по словарю" autocomplete="off">
+    </div>
+    <div class="filter-row" id="gl-filters"></div>
+    <p style="font-size:12.5px;color:var(--ink-3);letter-spacing:.1em;text-transform:uppercase" id="gl-count">—</p>
+  </div>
+
+  <section class="sec" style="padding-top:14px">
+    <div class="wrap">
+      <div class="gl-grid" id="gl-grid"></div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="card" style="max-width:none">
+        <span class="k">Как пользоваться</span>
+        <h3>Справка прямо в тексте</h3>
+        <p style="margin-top:8px">Откройте <a href="glava-1.html">главу I</a> — слово «подпилок» будет подчёркнуто пунктиром. Нажатие открывает короткую справку с переходом сюда. Клавиша <span class="kbd">Esc</span> закрывает её, а место чтения при этом не теряется.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="foot"></footer>
+<script src="assets/reader.js"></script>
+</body>
+</html>
