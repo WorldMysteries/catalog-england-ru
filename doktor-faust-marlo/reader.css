@@ -1,0 +1,259 @@
+/* Трагическая история доктора Фауста — Стили читательского интерфейса */
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-title: 'Cinzel', 'Cormorant Garamond', Georgia, serif;
+
+  /* Светлая тема (Благородная книжная бумага) */
+  --bg-page: #fbf9f4;
+  --bg-surface: #ffffff;
+  --bg-panel: #f3efe6;
+  --bg-hover: #ece6d8;
+  --text-main: #232220;
+  --text-muted: #67635a;
+  --text-faint: #9c9588;
+  --border-color: #e5dec9;
+  --border-accent: #c8bba0;
+  --accent-primary: #8f1d1d; /* Кроваво-рубиновый */
+  --accent-hover: #701414;
+  --accent-gold: #b38428; /* Золото алхимиков */
+  --accent-gold-soft: #fcf6e8;
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 8px 24px rgba(45, 30, 15, 0.08);
+  --progress-bg: #e2dbca;
+  --reader-width: 740px;
+}
+
+/* Сепия (Антикварный пергамент) */
+[data-theme="sepia"] {
+  --bg-page: #f4ecda;
+  --bg-surface: #faf3e5;
+  --bg-panel: #ebdfc5;
+  --bg-hover: #dfcfaf;
+  --text-main: #2f251d;
+  --text-muted: #6f5f4d;
+  --text-faint: #9e8a73;
+  --border-color: #d9c7a7;
+  --border-accent: #beaa86;
+  --accent-primary: #943216;
+  --accent-hover: #77260e;
+  --accent-gold: #a6731e;
+  --accent-gold-soft: #ebdabb;
+  --shadow-sm: 0 2px 6px rgba(60, 40, 20, 0.06);
+  --shadow-md: 0 8px 24px rgba(60, 40, 20, 0.12);
+  --progress-bg: #d9c8aa;
+}
+
+/* Тёмная (Кабинет схоласта) */
+[data-theme="dark"] {
+  --bg-page: #151619;
+  --bg-surface: #1e2024;
+  --bg-panel: #26282e;
+  --bg-hover: #31343c;
+  --text-main: #e2e4e8;
+  --text-muted: #9aa0ac;
+  --text-faint: #626875;
+  --border-color: #2e323b;
+  --border-accent: #444a57;
+  --accent-primary: #e04545;
+  --accent-hover: #f05e5e;
+  --accent-gold: #d4a243;
+  --accent-gold-soft: #2d2618;
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 8px 28px rgba(0, 0, 0, 0.45);
+  --progress-bg: #2b2e37;
+}
+
+/* Гримуар / Чернокнижие (Оккультная бездна) */
+[data-theme="grimoire"] {
+  --bg-page: #0d0c0f;
+  --bg-surface: #141318;
+  --bg-panel: #1c1922;
+  --bg-hover: #272330;
+  --text-main: #ded6c9;
+  --text-muted: #9b8f80;
+  --text-faint: #5e5449;
+  --border-color: #2a2024;
+  --border-accent: #522d36;
+  --accent-primary: #c92a2a;
+  --accent-hover: #e03131;
+  --accent-gold: #c69234;
+  --accent-gold-soft: #251e17;
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 8px 30px rgba(0, 0, 0, 0.7);
+  --progress-bg: #201a24;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  font-family: var(--font-serif);
+  line-height: 1.8;
+  transition: background-color 0.25s ease, color 0.25s ease;
+  overflow-x: hidden;
+}
+
+/* Шрифт без засечек при переключении */
+body.font-sans-mode {
+  font-family: var(--font-sans);
+  line-height: 1.7;
+}
+
+.font-ui {
+  font-family: var(--font-sans);
+}
+
+.font-title {
+  font-family: var(--font-title);
+  letter-spacing: 0.04em;
+}
+
+/* Верхняя полоса прогресса чтения */
+#reading-progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0%;
+  background: linear-gradient(90deg, var(--accent-primary), var(--accent-gold));
+  z-index: 100;
+  transition: width 0.1s linear;
+}
+
+/* Читательская колонка */
+.reader-container {
+  max-width: var(--reader-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+/* Размеры шрифта контента */
+.reading-content {
+  font-size: 1.18rem;
+}
+@media (min-width: 768px) {
+  .reading-content {
+    font-size: 1.25rem;
+  }
+}
+
+/* Буквица в начале главы */
+.reading-content > p:first-of-type::first-letter,
+.dropcap::first-letter {
+  float: left;
+  font-family: var(--font-title);
+  font-size: 3.8em;
+  line-height: 0.8;
+  padding-top: 0.1em;
+  padding-right: 0.15em;
+  padding-bottom: 0.05em;
+  color: var(--accent-primary);
+  text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.1);
+}
+
+/* Стилизация реплик драмы */
+.speech {
+  margin-bottom: 1.5rem;
+}
+
+.speech-speaker {
+  font-family: var(--font-title);
+  font-weight: 700;
+  font-size: 0.9em;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent-primary);
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.stage-direction {
+  font-style: italic;
+  color: var(--text-muted);
+  font-size: 0.92em;
+  margin: 1.2rem 0;
+  padding-left: 1rem;
+  border-left: 2px solid var(--border-accent);
+}
+
+.verse-line {
+  display: block;
+  line-height: 1.7;
+}
+
+.verse-block {
+  margin-left: 1.2rem;
+  margin-top: 0.25rem;
+  margin-bottom: 0.6rem;
+}
+
+/* Интерактивные сноски и комментарии */
+.footnote-term {
+  position: relative;
+  border-bottom: 1px dotted var(--accent-gold);
+  color: var(--text-main);
+  cursor: help;
+  font-style: italic;
+  transition: all 0.2s;
+}
+
+.footnote-term:hover {
+  background-color: var(--accent-gold-soft);
+  color: var(--accent-primary);
+}
+
+.footnote-badge {
+  font-size: 0.72em;
+  font-family: var(--font-sans);
+  vertical-align: super;
+  color: var(--accent-gold);
+  font-weight: 700;
+  margin-left: 2px;
+  cursor: pointer;
+}
+
+/* Книжные разделители */
+.ornament-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin: 2.5rem 0;
+  color: var(--accent-gold);
+}
+.ornament-divider::before,
+.ornament-divider::after {
+  content: "";
+  height: 1px;
+  background-color: var(--border-color);
+  flex: 1;
+  max-width: 140px;
+}
+
+/* Модальное окно и выдвижные панели */
+.glass-overlay {
+  background: rgba(10, 10, 14, 0.65);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+/* Кастомный скроллбар */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-page);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-accent);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}

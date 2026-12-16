@@ -1,0 +1,1582 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Кристофер Марло, «Трагическая история доктора Фауста»: издание для чтения из тринадцати страниц — от кабинета в Виттенберге до последнего часа, с героями, закладками и настройками текста.">
+<title>Доктор Фауст — Кристофер Марло</title>
+<script>
+try {
+  var saved = JSON.parse(localStorage.getItem('faustus-reader-v1') || '{}');
+  if (saved.theme) document.documentElement.dataset.theme = saved.theme;
+} catch (e) {}
+</script>
+<style>
+  :root{
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Times New Roman",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    --reader-font:Georgia,"Iowan Old Style","Times New Roman",serif;
+    --reader-size:20px;
+    --reader-leading:1.78;
+    --measure:740px;
+    --ease:cubic-bezier(.22,1,.36,1);
+  }
+  html[data-theme="paper"]{
+    --bg:#f5f1e8; --bg2:#ece3d2; --surface:#fbf8f1; --ink:#211c16; --muted:#726655;
+    --line:#d9cdb7; --accent:#8d2d23; --accent2:#a87f35; --soft:#eae0cd;
+    --inverse:#201914; --inverse-text:#f1e8d7; --shadow:0 24px 60px rgba(62,45,24,.14);
+  }
+  html[data-theme="sepia"]{
+    --bg:#e7d9bc; --bg2:#dcc8a2; --surface:#f0e3c8; --ink:#34261a; --muted:#77644a;
+    --line:#c7ad82; --accent:#7e2a1e; --accent2:#8f6d27; --soft:#ddc9a3;
+    --inverse:#2b2014; --inverse-text:#f0e2c6; --shadow:0 24px 60px rgba(74,54,22,.2);
+  }
+  html[data-theme="night"]{
+    --bg:#141210; --bg2:#1b1813; --surface:#1e1a15; --ink:#ece1cd; --muted:#a99b84;
+    --line:#3a3327; --accent:#d0715c; --accent2:#c69a4f; --soft:#282119;
+    --inverse:#ece1cd; --inverse-text:#191510; --shadow:0 24px 60px rgba(0,0,0,.45);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+    transition:background .35s var(--ease),color .35s var(--ease);
+  }
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;
+    background-image:radial-gradient(color-mix(in srgb,var(--ink) 5%,transparent) 1px,transparent 1px);
+    background-size:7px 7px;
+  }
+  body.locked{overflow:hidden}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  ::selection{background:color-mix(in srgb,var(--accent) 28%,transparent)}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+  main,footer{position:relative;z-index:1}
+  .wrap{width:min(1280px,calc(100% - 48px));margin:0 auto}
+
+  /* ---------- шапка ---------- */
+  #progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:200;transition:width .12s linear}
+  .site-header{
+    position:sticky;top:0;z-index:100;border-bottom:1px solid var(--line);
+    background:color-mix(in srgb,var(--bg) 88%,transparent);
+    backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  }
+  .header-inner{width:min(1320px,calc(100% - 40px));margin:0 auto;height:72px;display:flex;align-items:center;gap:18px}
+  .brand{display:flex;align-items:center;gap:13px;flex-shrink:0}
+  .seal{
+    width:43px;height:43px;border:1px solid var(--ink);border-radius:50%;display:grid;place-items:center;
+    font-family:var(--serif);font-style:italic;font-size:22px;position:relative;line-height:1;
+  }
+  .seal::after{content:"";position:absolute;inset:3px;border:1px solid var(--line);border-radius:50%}
+  .brand small{display:block;font-size:9.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);font-weight:700}
+  .brand strong{display:block;font-family:var(--serif);font-size:19px;font-weight:600;letter-spacing:.01em;margin-top:2px}
+  .main-nav{margin-left:auto;display:flex;gap:30px}
+  .main-nav a{font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:650;color:var(--muted);padding:8px 0;position:relative;transition:color .2s}
+  .main-nav a::after{content:"";position:absolute;left:0;bottom:2px;height:1px;width:0;background:var(--accent);transition:width .3s var(--ease)}
+  .main-nav a:hover,.main-nav a.active{color:var(--ink)}
+  .main-nav a:hover::after,.main-nav a.active::after{width:100%}
+  .header-actions{display:flex;gap:5px;margin-left:26px}
+  .icon-btn{
+    width:41px;height:41px;border-radius:50%;display:grid;place-items:center;position:relative;
+    border:1px solid transparent;color:var(--muted);transition:all .2s;
+  }
+  .icon-btn:hover{color:var(--ink);border-color:var(--line);background:var(--surface)}
+  .icon-btn svg{width:19px;height:19px}
+  .badge{
+    position:absolute;top:1px;right:0;min-width:17px;height:17px;padding:0 4px;border-radius:99px;
+    background:var(--accent);color:#fff;font-size:10px;font-weight:750;display:grid;place-items:center;
+  }
+  .badge[hidden]{display:none}
+
+  /* ---------- общие элементы ---------- */
+  .eyebrow{
+    display:flex;align-items:center;gap:12px;color:var(--accent);font-size:11px;font-weight:750;
+    letter-spacing:.22em;text-transform:uppercase;
+  }
+  .eyebrow::before{content:"";width:30px;height:1px;background:var(--accent);flex-shrink:0}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;padding:13px 21px;border-radius:99px;
+    border:1px solid var(--ink);font-size:14px;font-weight:650;transition:all .25s var(--ease);white-space:nowrap;
+  }
+  .btn svg{width:17px;height:17px}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-dark{background:var(--ink);color:var(--bg)}
+  .btn-dark:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+  .btn-ghost{background:transparent}
+  .btn-ghost:hover{background:var(--surface)}
+  .btn.is-active{background:var(--accent);border-color:var(--accent);color:#fff}
+  .btn.is-active svg{fill:currentColor}
+  .bar{height:6px;background:var(--soft);border-radius:99px;overflow:hidden}
+  .bar span{display:block;height:100%;background:var(--accent);border-radius:99px;transition:width .6s var(--ease)}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  .rise{animation:rise .65s var(--ease) both}
+
+  /* ---------- обложка ---------- */
+  .hero{padding:74px 0 0;position:relative;overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:50px;align-items:center}
+  .hero h1{
+    font-family:var(--serif);font-weight:500;font-size:clamp(3.1rem,6.6vw,6.4rem);
+    line-height:.94;letter-spacing:-.032em;margin:26px 0 28px;
+  }
+  .hero h1 em{font-style:italic;color:var(--accent)}
+  .hero .lead{font-family:var(--serif);font-size:clamp(1.08rem,1.6vw,1.28rem);line-height:1.65;color:var(--muted);max-width:600px;margin:0}
+  .hero .lead strong{color:var(--ink);font-weight:600}
+  .hero-buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:36px}
+  .hero-quote{margin-top:44px;padding-left:20px;border-left:2px solid var(--accent2);max-width:520px}
+  .hero-quote p{font-family:var(--serif);font-style:italic;font-size:1.12rem;line-height:1.55;margin:0}
+  .hero-quote cite{display:block;margin-top:9px;font-style:normal;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:700}
+  .dial-wrap{display:flex;flex-direction:column;align-items:center;gap:6px}
+  .dial{width:min(450px,88vw);height:auto;color:var(--ink)}
+  .dial .ring{transform-origin:220px 220px;animation:spin 140s linear infinite}
+  .dial .needle{transform-origin:220px 220px;transition:transform 1.2s var(--ease)}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .dial-caption{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:700;text-align:center}
+  .hero-stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:70px}
+  .hero-stats div{padding:24px 26px;border-left:1px solid var(--line)}
+  .hero-stats div:first-child{border-left:0;padding-left:0}
+  .hero-stats strong{display:block;font-family:var(--serif);font-size:2.15rem;font-weight:500;line-height:1}
+  .hero-stats strong i{font-style:italic;color:var(--accent);font-size:1.35rem}
+  .hero-stats span{display:block;margin-top:9px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700;line-height:1.6}
+  .resume{
+    margin-top:26px;display:flex;align-items:center;gap:22px;padding:20px 24px;background:var(--surface);
+    border:1px solid var(--line);border-left:3px solid var(--accent);
+  }
+  .resume svg{width:22px;height:22px;color:var(--accent);flex-shrink:0}
+  .resume p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.55}
+  .resume p strong{color:var(--ink);font-family:var(--serif);font-size:1.08rem}
+  .resume .btn{margin-left:auto}
+
+  /* ---------- оглавление ---------- */
+  .section{padding:92px 0}
+  .contents-grid{display:grid;grid-template-columns:300px 1fr;gap:76px;align-items:start}
+  .sticky-intro{position:sticky;top:112px}
+  .section-title{font-family:var(--serif);font-weight:500;font-size:clamp(2.4rem,4vw,3.7rem);line-height:.98;letter-spacing:-.025em;margin:20px 0 18px}
+  .section-title em{font-style:italic;color:var(--accent)}
+  .sticky-intro>p{color:var(--muted);line-height:1.72;font-size:15px;margin:0 0 28px}
+  .progress-card{background:var(--surface);border:1px solid var(--line);padding:22px}
+  .progress-card .pc-top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}
+  .progress-card .pc-top strong{font-family:var(--serif);font-size:1.7rem;font-weight:500}
+  .progress-card .pc-top span{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
+  .progress-card p{font-size:13px;color:var(--muted);line-height:1.65;margin:14px 0 0}
+  .text-link{display:inline-flex;align-items:center;gap:8px;color:var(--accent);font-weight:700;font-size:13.5px;margin-top:18px;padding:0}
+  .text-link svg{width:16px;height:16px}
+  .text-link:hover{text-decoration:underline;text-underline-offset:4px}
+  .group-head{display:flex;align-items:baseline;gap:18px;margin:58px 0 6px}
+  .group-head:first-child{margin-top:4px}
+  .group-num{font-family:var(--serif);font-style:italic;color:var(--accent);font-size:1.5rem}
+  .group-head h3{font-family:var(--serif);font-weight:500;font-size:2rem;margin:0;letter-spacing:-.015em}
+  .group-head p{margin:0 0 0 auto;text-align:right;color:var(--muted);font-size:13.5px;line-height:1.6;max-width:310px}
+  .chapter-row{
+    display:grid;grid-template-columns:58px 1fr auto;gap:24px;padding:27px 16px 27px 8px;
+    border-top:1px solid var(--line);align-items:start;transition:background .25s,padding .3s var(--ease);
+  }
+  .chapter-row:last-child{border-bottom:1px solid var(--line)}
+  .chapter-row:hover{background:var(--surface);padding-left:20px}
+  .row-num{font-family:var(--serif);font-size:1.05rem;color:var(--muted);padding-top:5px}
+  .chapter-row.is-read .row-num{color:var(--accent)}
+  .row-label{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:750}
+  .row-title{font-family:var(--serif);font-weight:560;font-size:1.72rem;letter-spacing:-.015em;margin:6px 0 8px;line-height:1.12}
+  .row-dek{color:var(--muted);line-height:1.68;font-size:14.5px;margin:0;max-width:660px}
+  .row-side{display:flex;flex-direction:column;align-items:flex-end;gap:14px;padding-top:4px}
+  .row-meta{font-size:11.5px;color:var(--muted);letter-spacing:.06em;text-align:right;white-space:nowrap}
+  .row-arrow{width:38px;height:38px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;transition:all .25s var(--ease)}
+  .row-arrow svg{width:16px;height:16px}
+  .chapter-row:hover .row-arrow{background:var(--accent);border-color:var(--accent);color:#fff;transform:translateX(3px)}
+  .row-status{display:flex;gap:7px;color:var(--accent)}
+  .row-status svg{width:16px;height:16px}
+
+  /* ---------- полоса-цитата и справочные карточки ---------- */
+  .quote-band{background:var(--inverse);color:var(--inverse-text);padding:96px 0;text-align:center;position:relative;z-index:1}
+  .quote-band .fleu{color:var(--accent2);font-size:20px;letter-spacing:.5em}
+  .quote-band blockquote{
+    font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(1.9rem,4vw,3.4rem);
+    line-height:1.22;letter-spacing:-.015em;margin:26px auto 20px;max-width:900px;
+  }
+  .quote-band p{color:color-mix(in srgb,var(--inverse-text) 68%,transparent);font-size:14.5px;line-height:1.7;max-width:560px;margin:0 auto}
+  .ref-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
+  .ref-card{
+    background:var(--surface);border:1px solid var(--line);padding:30px;min-height:258px;
+    display:flex;flex-direction:column;transition:all .3s var(--ease);
+  }
+  .ref-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+  .ref-card .card-num{font-family:var(--serif);font-style:italic;color:var(--accent);font-size:1.15rem}
+  .ref-card h3{font-family:var(--serif);font-weight:560;font-size:1.85rem;margin:38px 0 10px;letter-spacing:-.015em}
+  .ref-card p{color:var(--muted);line-height:1.7;font-size:14.5px;margin:0}
+  .ref-card .card-link{margin-top:auto;padding-top:26px;color:var(--accent);font-weight:700;font-size:13.5px;display:flex;align-items:center;gap:8px}
+  .ref-card .card-link svg{width:16px;height:16px;transition:transform .25s var(--ease)}
+  .ref-card:hover .card-link svg{transform:translateX(4px)}
+  .editor-note{margin-top:52px;display:grid;grid-template-columns:220px 1fr;gap:40px;padding-top:34px;border-top:1px solid var(--line)}
+  .editor-note h4{margin:0;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+  .editor-note p{margin:0;color:var(--muted);line-height:1.78;font-size:14.5px;max-width:820px}
+
+  /* ---------- страница чтения ---------- */
+  .read-shell{padding:48px 0 110px}
+  .read-layout{display:grid;grid-template-columns:252px minmax(0,1fr);gap:76px;align-items:start}
+  .side{
+    position:sticky;top:102px;max-height:calc(100vh - 132px);overflow-y:auto;padding-right:16px;
+    scrollbar-width:thin;scrollbar-color:var(--line) transparent;
+  }
+  .side-title{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:750;margin:4px 0 14px}
+  .side-progress{margin-bottom:22px}
+  .side-progress p{font-size:12.5px;color:var(--muted);margin:9px 0 0}
+  .side nav{border-top:1px solid var(--line)}
+  .side nav a{
+    display:grid;grid-template-columns:30px 1fr auto;gap:8px;align-items:baseline;
+    padding:10px 9px;font-size:13.5px;line-height:1.35;color:var(--muted);
+    border-bottom:1px solid color-mix(in srgb,var(--line) 55%,transparent);
+    border-left:2px solid transparent;transition:all .2s;
+  }
+  .side nav a .n{font-family:var(--serif);font-size:12px}
+  .side nav a:hover{color:var(--ink);background:var(--surface)}
+  .side nav a.current{color:var(--ink);border-left-color:var(--accent);background:var(--surface);font-weight:650}
+  .side nav a svg{width:13px;height:13px;color:var(--accent);align-self:center}
+  .side-extra{display:flex;flex-direction:column;gap:4px;margin-top:22px}
+  .side-extra a{font-size:13px;color:var(--muted);padding:6px 9px}
+  .side-extra a:hover{color:var(--accent)}
+  .article{width:100%;max-width:var(--measure);justify-self:center;transition:max-width .35s var(--ease)}
+  .breadcrumb{display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:650}
+  .breadcrumb a:hover{color:var(--accent)}
+  .breadcrumb .sep{color:var(--line)}
+  .chapter-head{position:relative;padding:34px 0 8px}
+  .watermark{
+    position:absolute;right:-14px;top:-46px;font-family:var(--serif);font-size:11.5rem;line-height:1;
+    color:transparent;-webkit-text-stroke:1px var(--line);opacity:.75;pointer-events:none;user-select:none;
+  }
+  .chapter-head>*:not(.watermark){position:relative}
+  .chapter-head h1{
+    font-family:var(--serif);font-weight:500;font-size:clamp(2.7rem,5.4vw,4.6rem);
+    line-height:1.0;letter-spacing:-.028em;margin:22px 0 20px;max-width:12em;
+  }
+  .chapter-head h1 em{font-style:italic;color:var(--accent)}
+  .dek{font-family:var(--serif);font-size:1.32rem;line-height:1.58;color:var(--muted);margin:0;max-width:620px}
+  .meta-grid{display:grid;grid-template-columns:1fr 1fr 1.35fr;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:40px}
+  .meta-grid>div{padding:18px 20px 18px 0}
+  .meta-grid>div+div{border-left:1px solid var(--line);padding-left:20px}
+  .meta-label{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:750;margin-bottom:8px}
+  .meta-value{font-family:var(--serif);font-size:1.05rem;line-height:1.4}
+  .chips{display:flex;flex-wrap:wrap;gap:6px}
+  .chips a{border:1px solid var(--line);border-radius:99px;padding:5px 11px;font-size:12px;background:var(--surface);transition:all .2s}
+  .chips a:hover{border-color:var(--accent);color:var(--accent)}
+  .key-quote{margin:46px 0 6px;padding:36px 40px 32px 58px;background:var(--surface);border:1px solid var(--line);position:relative}
+  .key-quote::before{content:"“";position:absolute;left:18px;top:2px;font-family:var(--serif);font-size:4.6rem;color:var(--accent);line-height:1}
+  .quote-en{font-family:var(--serif);font-style:italic;font-size:1.52rem;line-height:1.48;margin:0;letter-spacing:-.005em}
+  .quote-ru{color:var(--muted);line-height:1.7;font-size:14.5px;margin:16px 0 0;max-width:560px}
+  .quote-who{margin-top:14px;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:750}
+  .article-body{margin-top:44px}
+  .article-body>p{
+    font-family:var(--reader-font);font-size:var(--reader-size);line-height:var(--reader-leading);
+    margin:0 0 1.35em;
+  }
+  .article-body>p:first-child::first-letter{
+    float:left;font-family:var(--serif);font-size:4.35em;line-height:.76;
+    padding:8px 14px 0 0;color:var(--accent);font-weight:500;
+  }
+  .article-body h2{
+    font-family:var(--serif);font-weight:560;font-size:1.95rem;letter-spacing:-.015em;
+    margin:2em 0 .85em;display:flex;align-items:center;gap:16px;line-height:1.2;
+  }
+  .article-body h2::before{content:"❧";color:var(--accent2);font-size:1.2rem;flex-shrink:0}
+  .article-body h2::after{content:"";flex:1;height:1px;background:var(--line)}
+  .note{margin:46px 0;padding:25px 28px;border-left:3px solid var(--accent);background:var(--soft)}
+  .note-label{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:800;margin-bottom:10px}
+  .note h3{font-family:var(--serif);font-size:1.28rem;margin:0 0 8px;font-weight:600}
+  .note p{margin:0;font-size:14.5px;line-height:1.75;color:color-mix(in srgb,var(--ink) 82%,var(--muted))}
+  .end-mark{text-align:center;color:var(--accent2);letter-spacing:.6em;margin:54px 0 0;font-size:15px}
+  .finish{
+    margin-top:36px;padding:26px 28px;border:1px solid var(--line);background:var(--surface);
+    display:flex;align-items:center;gap:24px;flex-wrap:wrap;
+  }
+  .finish p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.6;max-width:280px}
+  .finish p strong{display:block;color:var(--ink);font-family:var(--serif);font-size:1.1rem;margin-bottom:3px}
+  .finish-actions{display:flex;gap:9px;flex-wrap:wrap;margin-left:auto}
+  .finish-actions .btn{padding:10px 16px;font-size:13px}
+  .pager{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+  .pager a{
+    border:1px solid var(--line);padding:26px;min-height:158px;display:flex;flex-direction:column;
+    transition:all .3s var(--ease);background:transparent;
+  }
+  .pager a:hover{background:var(--surface);border-color:color-mix(in srgb,var(--accent) 45%,var(--line));transform:translateY(-3px)}
+  .pager .next{text-align:right;align-items:flex-end}
+  .pager .dir{display:flex;align-items:center;gap:9px;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:800}
+  .pager .dir svg{width:15px;height:15px}
+  .pager h3{font-family:var(--serif);font-weight:560;font-size:1.55rem;margin:auto 0 6px;padding-top:26px;letter-spacing:-.012em;line-height:1.15}
+  .pager p{margin:0;color:var(--muted);font-size:13px;line-height:1.6}
+  .kbd-hint{text-align:center;color:var(--muted);font-size:12px;margin-top:26px}
+  .kbd-hint kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:1px 7px;font-family:var(--sans);background:var(--surface);font-size:11px}
+  .mobile-toc{display:none;margin-bottom:26px}
+
+  /* ---------- справочные страницы ---------- */
+  .page-head{padding:82px 0 46px;max-width:880px}
+  .page-head h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.9rem,6vw,5.4rem);line-height:.98;letter-spacing:-.03em;margin:24px 0 22px}
+  .page-head h1 em{font-style:italic;color:var(--accent)}
+  .page-head>p{font-family:var(--serif);font-size:1.25rem;line-height:1.62;color:var(--muted);margin:0;max-width:680px}
+  .filter-box{display:flex;align-items:center;gap:13px;border:1px solid var(--line);background:var(--surface);padding:0 20px;max-width:520px;margin-top:38px}
+  .filter-box svg{width:18px;height:18px;color:var(--muted);flex-shrink:0}
+  .filter-box input{flex:1;border:0;background:transparent;padding:16px 0;font:inherit;font-size:15px;color:var(--ink);outline:none;min-width:0}
+  .filter-box input::placeholder{color:var(--muted)}
+  .char-group{margin:34px 0 76px}
+  .char-group-head{display:flex;align-items:baseline;gap:18px;margin-bottom:24px}
+  .char-group-head h2{font-family:var(--serif);font-weight:500;font-size:2.1rem;margin:0;letter-spacing:-.015em}
+  .char-group-head span{color:var(--muted);font-size:13px}
+  .char-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .char-card{background:var(--surface);border:1px solid var(--line);padding:27px;min-height:236px;display:flex;flex-direction:column;transition:all .3s var(--ease)}
+  .char-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .char-card[hidden]{display:none}
+  .char-card .role{font-size:10.5px;letter-spacing:.17em;text-transform:uppercase;color:var(--accent);font-weight:800}
+  .char-card h3{font-family:var(--serif);font-weight:580;font-size:1.68rem;margin:12px 0 10px;letter-spacing:-.012em;line-height:1.12}
+  .char-card p{color:var(--muted);line-height:1.72;font-size:14.5px;margin:0}
+  .char-link{margin-top:auto;padding-top:22px;color:var(--accent);font-weight:700;font-size:13px;display:inline-flex;gap:7px;align-items:center}
+  .char-link svg{width:14px;height:14px}
+  .char-link:hover{text-decoration:underline;text-underline-offset:4px}
+  @keyframes flash{0%,55%{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 30%,transparent)}100%{}}
+  .char-card.flash{animation:flash 2.4s var(--ease)}
+  .about-grid{display:grid;grid-template-columns:1fr 380px;gap:80px;align-items:start;padding-bottom:110px}
+  .prose p{font-family:var(--reader-font);font-size:calc(var(--reader-size) - 1px);line-height:var(--reader-leading);margin:0 0 1.3em}
+  .prose h2{font-family:var(--serif);font-weight:560;font-size:2rem;letter-spacing:-.015em;margin:2.1em 0 .8em}
+  .prose h2:first-child{margin-top:0}
+  .prose ul{margin:0 0 1.4em;padding:0;list-style:none}
+  .prose li{font-family:var(--reader-font);font-size:calc(var(--reader-size) - 2px);line-height:1.7;padding:14px 0 14px 30px;border-top:1px solid var(--line);position:relative}
+  .prose li::before{content:"—";position:absolute;left:0;color:var(--accent)}
+  .timeline-card{position:sticky;top:102px;background:var(--surface);border:1px solid var(--line);padding:30px}
+  .timeline-card h3{font-family:var(--serif);font-size:1.6rem;margin:0 0 8px;font-weight:580}
+  .time-row{display:grid;grid-template-columns:74px 1fr;gap:18px;padding:17px 0;border-top:1px solid var(--line)}
+  .time-row:first-of-type{margin-top:14px}
+  .time-row .year{font-family:var(--serif);color:var(--accent);font-size:1.08rem;font-style:italic}
+  .time-row p{margin:0;font-size:13.5px;line-height:1.65;color:var(--muted)}
+  .time-row p strong{color:var(--ink);display:block;font-size:14px;margin-bottom:2px}
+
+  /* ---------- панели, поиск, всплывающие подсказки ---------- */
+  #overlay{position:fixed;inset:0;background:rgba(24,17,10,.5);backdrop-filter:blur(3px);z-index:300;opacity:0;pointer-events:none;transition:opacity .3s}
+  #overlay.open{opacity:1;pointer-events:auto}
+  #drawer{
+    position:fixed;top:0;right:0;height:100dvh;width:min(430px,94vw);background:var(--bg);z-index:310;
+    border-left:1px solid var(--line);transform:translateX(103%);transition:transform .45s var(--ease);
+    display:flex;flex-direction:column;box-shadow:var(--shadow);
+  }
+  #drawer.open{transform:none}
+  .drawer-head{display:flex;align-items:center;gap:16px;padding:24px 28px 20px;border-bottom:1px solid var(--line)}
+  .drawer-head h2{font-family:var(--serif);font-size:1.7rem;margin:0;font-weight:580;letter-spacing:-.012em}
+  .drawer-head .icon-btn{margin-left:auto}
+  .drawer-body{overflow-y:auto;padding:24px 28px 40px;flex:1}
+  .drawer-body .hint{color:var(--muted);font-size:13.5px;line-height:1.7;margin:0 0 22px}
+  .drawer-link{display:grid;grid-template-columns:34px 1fr auto;gap:10px;align-items:baseline;padding:14px 8px;border-bottom:1px solid var(--line);transition:background .2s}
+  .drawer-link:hover{background:var(--surface)}
+  .drawer-link .n{font-family:var(--serif);color:var(--muted);font-size:13px}
+  .drawer-link strong{font-family:var(--serif);font-size:1.12rem;font-weight:580;display:block;line-height:1.25}
+  .drawer-link small{color:var(--muted);font-size:11.5px;letter-spacing:.06em}
+  .drawer-link svg{width:15px;height:15px;color:var(--accent);align-self:center}
+  .drawer-sub{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:800;margin:28px 0 8px}
+  .drawer-sub:first-child{margin-top:0}
+  .empty{text-align:center;padding:54px 18px;color:var(--muted)}
+  .empty svg{width:34px;height:34px;color:var(--line);margin-bottom:16px}
+  .empty p{line-height:1.7;font-size:14.5px;margin:0}
+  .bookmark-item{display:flex;gap:12px;align-items:flex-start;padding:17px 0;border-bottom:1px solid var(--line)}
+  .bookmark-item a{flex:1}
+  .bookmark-item strong{font-family:var(--serif);font-size:1.18rem;display:block;line-height:1.25}
+  .bookmark-item small{color:var(--muted);font-size:12px;line-height:1.6;display:block;margin-top:5px}
+  .setting-block{margin-bottom:34px}
+  .setting-block>h3{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:0 0 14px;font-weight:800}
+  .theme-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .theme-opt{border:1px solid var(--line);padding:16px 10px 13px;text-align:center;font-size:12.5px;font-weight:650;transition:all .2s;background:var(--surface)}
+  .theme-opt:hover{transform:translateY(-2px)}
+  .theme-opt.active{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+  .swatch{width:38px;height:38px;border-radius:50%;margin:0 auto 10px;border:1px solid var(--line);display:grid;place-items:center;font-family:var(--serif);font-size:17px}
+  .segmented{display:flex;border:1px solid var(--line);background:var(--surface)}
+  .segmented button{flex:1;padding:12px 6px;font-size:12.5px;font-weight:650;color:var(--muted);transition:all .2s}
+  .segmented button+button{border-left:1px solid var(--line)}
+  .segmented button.active{background:var(--ink);color:var(--bg)}
+  .size-row{display:flex;align-items:center;gap:14px}
+  .size-btn{width:48px;height:48px;border:1px solid var(--line);border-radius:50%;background:var(--surface);font-family:var(--serif);display:grid;place-items:center;transition:all .2s}
+  .size-btn:hover{border-color:var(--accent);color:var(--accent)}
+  .size-btn.small{font-size:15px}.size-btn.big{font-size:23px}
+  .size-value{flex:1;text-align:center;font-family:var(--serif);font-size:1.3rem}
+  .size-value small{display:block;font-family:var(--sans);font-size:11px;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;margin-top:2px}
+  .preview{border:1px solid var(--line);background:var(--surface);padding:22px;font-family:var(--reader-font);font-size:var(--reader-size);line-height:var(--reader-leading)}
+  .danger{color:var(--accent);font-size:13px;font-weight:700;padding:0;text-decoration:underline;text-underline-offset:4px}
+  #search-modal{position:fixed;inset:0;z-index:320;display:none;background:rgba(24,17,10,.55);backdrop-filter:blur(5px)}
+  #search-modal.open{display:block}
+  .search-box{width:min(730px,calc(100% - 32px));margin:8vh auto 0;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);animation:rise .4s var(--ease) both;overflow:hidden}
+  .search-input-wrap{display:flex;align-items:center;gap:16px;padding:6px 12px 6px 26px;border-bottom:1px solid var(--line)}
+  .search-input-wrap>svg{width:21px;height:21px;color:var(--accent);flex-shrink:0}
+  .search-input-wrap input{flex:1;border:0;background:transparent;padding:19px 0;font-family:var(--serif);font-size:1.35rem;color:var(--ink);outline:none;min-width:0}
+  .search-input-wrap input::placeholder{color:var(--muted)}
+  .search-results{max-height:62vh;overflow-y:auto}
+  .search-results .s-hint{padding:24px 26px;color:var(--muted);font-size:14px;line-height:1.7}
+  .s-chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+  .s-chips button{border:1px solid var(--line);border-radius:99px;padding:7px 14px;font-size:13px;background:var(--bg)}
+  .s-chips button:hover{border-color:var(--accent);color:var(--accent)}
+  .search-item{display:block;padding:18px 26px;border-bottom:1px solid var(--line)}
+  .search-item:hover{background:var(--bg)}
+  .search-item small{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:800}
+  .search-item strong{font-family:var(--serif);font-size:1.2rem;display:block;margin:4px 0 5px}
+  .search-item p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.65}
+  mark{background:color-mix(in srgb,var(--accent2) 38%,transparent);color:inherit;padding:0 2px}
+  #toast{
+    position:fixed;bottom:26px;left:50%;transform:translate(-50%,18px);opacity:0;pointer-events:none;z-index:400;
+    background:var(--ink);color:var(--bg);padding:13px 20px;border-radius:99px;font-size:13.5px;font-weight:650;
+    transition:all .35s var(--ease);box-shadow:var(--shadow);max-width:calc(100% - 32px);text-align:center;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+
+  footer{border-top:1px solid var(--line);padding:62px 0 46px}
+  .footer-grid{display:grid;grid-template-columns:1.3fr .7fr .7fr;gap:50px}
+  footer .f-title{font-family:var(--serif);font-size:1.7rem;margin:0 0 12px;font-weight:580}
+  footer p{color:var(--muted);font-size:13.5px;line-height:1.75;margin:0;max-width:430px}
+  footer h4{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin:4px 0 16px}
+  footer .f-links{display:flex;flex-direction:column;gap:10px}
+  footer .f-links a{color:var(--muted);font-size:14px}
+  footer .f-links a:hover{color:var(--accent)}
+  .footer-bottom{margin-top:52px;padding-top:22px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:var(--muted);font-size:12px}
+
+  @media (max-width:1080px){
+    .read-layout{grid-template-columns:1fr;gap:0}
+    .side{display:none}
+    .mobile-toc{display:inline-flex}
+    .contents-grid{grid-template-columns:1fr;gap:44px}
+    .sticky-intro{position:static;max-width:620px}
+    .about-grid{grid-template-columns:1fr;gap:56px}
+    .timeline-card{position:static}
+    .char-grid{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:840px){
+    .main-nav{display:none}
+    .header-actions{margin-left:auto}
+    .hero{padding-top:52px}
+    .hero-grid{grid-template-columns:1fr;gap:44px}
+    .dial-wrap{order:2}
+    .hero-stats{grid-template-columns:repeat(2,1fr);margin-top:54px}
+    .hero-stats div{padding:20px}
+    .hero-stats div:nth-child(odd){border-left:0;padding-left:0}
+    .hero-stats div:nth-child(n+3){border-top:1px solid var(--line)}
+    .section{padding:66px 0}
+    .ref-grid{grid-template-columns:1fr}
+    .ref-card{min-height:0}
+    .ref-card h3{margin-top:22px}
+    .editor-note{grid-template-columns:1fr;gap:14px}
+    .group-head{flex-wrap:wrap}
+    .group-head p{margin-left:0;text-align:left;width:100%}
+    .footer-grid{grid-template-columns:1fr;gap:36px}
+    .meta-grid{grid-template-columns:1fr 1fr}
+    .meta-grid>div:last-child{grid-column:1/-1;border-left:0;padding-left:0;border-top:1px solid var(--line)}
+  }
+  @media (max-width:600px){
+    .wrap{width:calc(100% - 36px)}
+    .brand small{display:none}
+    .brand strong{font-size:17px}
+    .header-actions{gap:1px}
+    .icon-btn{width:38px;height:38px}
+    .chapter-row{grid-template-columns:38px 1fr;gap:14px;padding:23px 4px}
+    .chapter-row:hover{padding-left:8px}
+    .row-side{display:none}
+    .row-title{font-size:1.45rem}
+    .char-grid{grid-template-columns:1fr}
+    .pager{grid-template-columns:1fr}
+    .pager a{min-height:126px}
+    .watermark{font-size:7.5rem;top:-26px;right:0}
+    .key-quote{padding:32px 24px 28px 44px}
+    .quote-en{font-size:1.3rem}
+    .article-body>p{font-size:calc(var(--reader-size) - 1px)}
+    .resume{flex-wrap:wrap}
+    .resume .btn{margin-left:0}
+    .finish-actions{margin-left:0}
+    .kbd-hint{display:none}
+    .page-head{padding-top:56px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important}
+    html{scroll-behavior:auto}
+  }
+  @media print{
+    .site-header,.side,.finish,.pager,.kbd-hint,footer,#progress,.mobile-toc{display:none!important}
+    body{background:#fff;color:#000}
+    .read-layout{grid-template-columns:1fr}
+    .article{max-width:680px}
+  }
+</style>
+</head>
+<body>
+<div id="progress"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#/index.html" aria-label="Доктор Фауст — оглавление">
+      <span class="seal">F</span>
+      <span><small>Кристофер Марло</small><strong>Доктор Фауст</strong></span>
+    </a>
+    <nav class="main-nav" aria-label="Основная навигация">
+      <a href="#/index.html" data-nav="index.html">Оглавление</a>
+      <a href="#/personazhi.html" data-nav="personazhi.html">Герои и места</a>
+      <a href="#/o-piese.html" data-nav="o-piese.html">О пьесе</a>
+    </nav>
+    <div class="header-actions" id="header-actions"></div>
+  </div>
+</header>
+
+<main id="app" tabindex="-1"></main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="f-title">Трагическая история<br>доктора Фауста</p>
+        <p>Кристофер Марло, начало 1590-х годов. Издание-путеводитель по пьесе: подробный редакционный пересказ по раннему тексту 1604 года, ключевые строки оригинала в новом переводе и словарь героев и мест.</p>
+      </div>
+      <div>
+        <h4>Чтение</h4>
+        <div class="f-links">
+          <a href="#/index.html">Оглавление</a>
+          <a href="#/prolog.html">Начать с пролога</a>
+          <a href="#/polnoch.html">Последний час</a>
+          <a href="#/posleslovie.html">Послесловие</a>
+        </div>
+      </div>
+      <div>
+        <h4>Справочное</h4>
+        <div class="f-links">
+          <a href="#/personazhi.html">Герои и места</a>
+          <a href="#/o-piese.html">О пьесе и авторе</a>
+          <a href="#/kabinet.html">Сцена в кабинете</a>
+          <a href="#/elena.html">Елена Троянская</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Оригинальный текст Марло находится в общественном достоянии; пересказ и перевод цитат здесь — редакционные.</span>
+      <span>Terminat hora diem</span>
+    </div>
+  </div>
+</footer>
+
+<div id="overlay"></div>
+<aside id="drawer" aria-hidden="true" aria-label="Панель"></aside>
+<div id="search-modal" role="dialog" aria-modal="true" aria-label="Поиск по изданию"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+'use strict';
+
+/* ================================================================
+   Значки
+================================================================ */
+var svg = function (inner) {
+  return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + inner + '</svg>';
+};
+var I = {
+  search: svg('<circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/>'),
+  bookmark: svg('<path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.5L5 21V4a1 1 0 0 1 1-1Z"/>'),
+  sliders: svg('<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/>'),
+  list: svg('<path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/>'),
+  x: svg('<path d="M6 6l12 12M18 6 6 18"/>'),
+  check: svg('<path d="m4.5 12.5 5 5L20 6.5"/>'),
+  arrowR: svg('<path d="M4 12h15M13 5l7 7-7 7"/>'),
+  arrowL: svg('<path d="M20 12H5M11 5l-7 7 7 7"/>'),
+  book: svg('<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14Z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/>'),
+  clock: svg('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/>'),
+  link: svg('<path d="M10 14a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 10a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/>')
+};
+
+/* ================================================================
+   Содержание: тринадцать страниц чтения
+   Деление следует действию раннего текста (текст А, 1604).
+================================================================ */
+var GROUPS = [
+  { num:'I',   title:'Договор',                text:'Учёный, которому мало всех наук, вызывает дьявола — и очень быстро получает именно то, о чём просил.' },
+  { num:'II',  title:'Двадцать четыре года',   text:'Небо, Рим, дворы императора и герцога. Чудеса становятся всё мельче, а срок — всё короче.' },
+  { num:'III', title:'Расплата',               text:'Елена, старик с сосудом благодати и один час, который Фауст пытается растянуть на вечность.' },
+  { num:'❧',   title:'Послесловие',            text:'От немецкой народной книги и двух несогласных текстов пьесы — до легенд о настоящих дьяволах на сцене.' }
+];
+
+var CHAPTERS = [
+{
+  slug:'prolog.html', group:0, label:'Пролог', title:'Восковые крылья',
+  dek:'Хор заранее объявляет конец: учёный поднимется выше возможного — и упадёт. Остаётся узнать, как именно человек распорядится ценой, которую уже назвал.',
+  place:'Перед занавесом', time:'До начала действия', cast:['Хор','Фауст'],
+  quote:{ en:'His waxen wings did mount above his reach,|And, melting, heavens conspired his overthrow.',
+          ru:'Восковые крылья вознесли его выше возможного — и, тая, навлекли на него приговор небес.', who:'Хор · пролог' },
+  mid:'Финал известен заранее',
+  paras:[
+    'Хор выходит к зрителям и первым делом перечисляет то, чего сегодня не будет. Муза не пойдёт походом в поля Тразимены, где Марс когда-то сошёлся с карфагенянами; не будет придворной любви и блеска дерзких подвигов, которыми Марло только что прославился в «Тамерлане». Предмет куда уже и опаснее: судьба одного человека — «благая или злая», как осторожно говорит Хор, хотя зал, слышавший фамилию Фауста на афише, и так всё знает.',
+    'Биография укладывается в несколько строк. Иоганн Фауст родился в городке Родс в простой семье, юношей уехал в Виттенберг и с помощью родных выучился там так, что превзошёл всех богословов в диспутах. Докторская степень, слава первого учёного Германии — и тут же, без перехода, гордыня: раздувшись от знаний, он пресытился «золотыми дарами» учёности и взялся за проклятое чернокнижие, которое предпочёл спасению собственной души.',
+    'Сравнение с Икаром задаёт пьесе её главный образ. Крылья у Фауста не настоящие, а восковые — сделанные из книг, памяти и честолюбия, — но летит он на них всерьёз. Марло не оставляет сомнения в исходе, и потому напряжение трагедии совсем не в том, погибнет ли герой. Интереснее другое: что человек будет делать со временем, которое купил такой ценой, и сумеет ли он хоть раз произнести слово «раскаяние» так, чтобы поверить самому себе.',
+    'В этом прологе встречаются два театра. Хор говорит языком старой моральной пьесы, где грешника показывают залу в назидание и заранее осуждают. Но герой, которого Хор представляет, слишком велик для назидания: его жажда знаний звучит у Марло не как порок из списка, а как самая живая человеческая сила. Зритель весь вечер будет разрываться между приговором, объявленным в прологе, и восхищением тем, кого приговорили.',
+    'Закончив, Хор просит внимательно смотреть — и открывает кабинет. Фауст сидит один среди книг, и первое, что мы о нём узнаем без посредников, это скука человека, который дошёл до конца сразу всех наук.'
+  ],
+  note:{ title:'Родс — не остров', text:'Родину героя английская народная книга называет Rhode; обычно её отождествляют с саксонской Родой, а вовсе не с греческим Родосом. Виттенберг важнее: это университет Лютера и Меланхтона, так что богослов, продающий душу, — для первой публики почти домашний скандал.' }
+},
+{
+  slug:'kabinet.html', group:0, label:'Сцена I', title:'Кабинет: все науки слишком малы',
+  dek:'Фауст по очереди закрывает логику, медицину, право и богословие — каждая наука честно обещает слишком мало. Открытой остаётся только книга магии.',
+  place:'Виттенберг, кабинет Фауста', time:'День выбора', cast:['Фауст','Вагнер','Добрый и Злой ангелы','Вальдес и Корнелий'],
+  quote:{ en:'A sound magician is a demi-god:|Here tire my brains to get a deity.',
+          ru:'Настоящий маг — полубог: здесь я изнурю ум, чтобы добыть себе божество.', who:'Фауст · сцена I' },
+  mid:'Полубог, а не учёный',
+  paras:[
+    'Монолог, открывающий пьесу, устроен как ревизия библиотеки. Фауст берёт Аристотеля: цель логики — хорошо рассуждать, а он рассуждает лучше всех, значит, логика кончилась. Гален: цель медицины — здоровье, его рецепты спасли города от чумы, но умерших он не воскрешает и бессмертия не даёт. Юстиниан с его правом — мелкая возня о наследстве и убытках, занятие для наёмников. Каждая книга закрывается с почётом и презрением одновременно: Фауста раздражает не то, что науки ложны, а то, что они конечны.',
+    'С богословием он расправляется самым учёным способом — цитатами. «Возмездие за грех — смерть»; «если говорим, что не имеем греха, обманываем самих себя». Вывод по всем правилам силлогизма: мы должны грешить и должны умереть — вечной смертью. «Что будет, то будет. Прощай, богословие!» Холодно отметим приём: оба стиха оборваны ровно перед продолжением о благодати и прощении. Первый богослов Германии читает Писание так, чтобы оно разрешило ему отчаяние.',
+    'Зато некромантия обещает без меры. Линии, круги, знаки и буквы заклинаний приводят Фауста в восторг, и воображение тут же разворачивает программу: духи принесут золото из Индии и жемчуг со дна океана, перероют Европу, вымостят море, обнесут Германию латунной стеной. Но любопытное соседствует с великим — он хочет ещё и «странной философии», тайн всех чужеземных королей. Жажда власти и жажда знания у Марло не разделяются, и в этом честность портрета.',
+    'Стоит Фаусту позвать Вагнера и велеть привести друзей-чернокнижников, как появляются два ангела. Добрый просит бросить проклятую книгу и читать Писание; Злой советует идти дальше и стать на земле тем, кем Юпитер является на небе. Это прямая цитата из моральной пьесы, но Фауст слушает ангелов так, как слушал науки: он уже выбрал ответ и теперь подбирает доводы. «Как сладко это звучит!» — отзывается он, понятно, не доброму.',
+    'Вальдес и Корнелий приходят с практической стороной дела. Они обещают, что духи стихий будут служить, как львы и немецкие рейтары, учат заклинаниям и назначают ночную встречу в роще. Фауст горит нетерпением: в эту же ночь он испробует, чего стоит его искусство. Кабинетная сцена заканчивается, а вместе с ней заканчивается и единственное в пьесе время, когда Фауст ещё полностью свободен.'
+  ],
+  note:{ title:'Оборванные цитаты', text:'Римлянам 6:23 продолжается словами «а дар Божий — жизнь вечная», а Первое послание Иоанна — обещанием прощения исповедавшемуся. Публика, знавшая Писание на слух, слышала эти купюры. Фауст не ошибается в логике — он подделывает посылки.' }
+},
+{
+  slug:'krug.html', group:0, label:'Сцены II–III', title:'Круг в роще',
+  dek:'Ночное заклинание срабатывает, но не так, как думает Фауст: Мефистофель приходит не по приказу, а за душой, которая сама себя предложила.',
+  place:'Роща под Виттенбергом', time:'Ночь вызова', cast:['Фауст','Мефистофель','Учёные','Вагнер'],
+  quote:{ en:'Why, this is hell, nor am I out of it.',
+          ru:'Но это и есть ад, и я из него не выходил.', who:'Мефистофель · сцена III' },
+  mid:'Ад, который носят с собой',
+  paras:[
+    'Перед рощей Марло даёт короткую уличную сцену: учёные коллеги ищут Фауста, а Вагнер издевается над ними школярской логикой, прежде чем сообщить, что хозяин обедает с Вальдесом и Корнелием. Шутка мгновенно гаснет. Коллеги прекрасно понимают, что значит такое общество, и уходят с решением молиться за друга. С этого момента Виттенберг в пьесе — хор людей, которые всё поняли раньше героя, но не могут его остановить.',
+    'Ночью Фауст чертит жезлом круг, в который вписаны имя Иеговы в анаграммах, имена святых, знаки зодиака и блуждающие звёзды. Латинское заклинание при громе вызывает дьявола — но тот слишком безобразен, и Фауст приказывает ему вернуться во францисканской рясе: священный облик, замечает он, как раз подобает бесу. Дьявол послушно переодевается, и заклинатель торжествует. Кажется, искусство работает безотказно.',
+    'Мефистофель тут же отнимает у него это удовольствие. Заклинание было причиной его прихода лишь per accidens, по случайности: духи просто слетаются туда, где слышат, что человек отрекается от Бога, — в надежде получить его душу. Это важнейшая поправка пьесы. Магия у Марло не даёт власти над адом; она работает как объявление о том, что душа выставлена на продажу, а покупатель приходит вполне добровольно.',
+    'Дальше следует разговор, ради которого стоит читать всю трагедию. Мефистофель, бывший ангел, рассказывает об аде без котлов и вил: ад не ограничен стенами и не находится в одном месте — «где мы, там и ад, а где ад, там мы должны быть вечно». Он сам, видевший лик Бога, мучается тем, что лишён вечного блаженства, и просит Фауста перестать расспрашивать, потому что вопросы терзают его. Дьявол оказывается единственным серьёзным богословом в пьесе — и единственным, кто честно пытается героя отговорить.',
+    'Фауст слушает это как бабьи сказки. Он объявляет, что ада не боится, что Элизиум и древние мудрецы ему милее, и передаёт Люциферу условия: двадцать четыре года жизни в сласти, Мефистофель в услужении, исполнение всех желаний — в обмен на душу. Срок назван буднично, почти по-деловому. Пьеса ещё заставит нас почувствовать, как коротки двадцать четыре года, когда они уже потрачены.'
+  ],
+  note:{ title:'Священный облик', text:'Францисканская ряса Мефистофеля — антикатолическая шутка для лондонского зала, но и точный образ: зло в пьесе почти всегда приходит переодетым в то, что герой готов уважать. Под конец оно придёт в образе Елены Троянской.' }
+},
+{
+  slug:'krov.html', group:0, label:'Сцены IV–V', title:'Кровь и пергамент',
+  dek:'Рука сопротивляется дольше, чем душа: кровь сворачивается, на коже проступают слова «Homo, fuge!» — но договор всё равно будет подписан.',
+  place:'Кабинет Фауста', time:'Полночь договора', cast:['Фауст','Мефистофель','Добрый и Злой ангелы','Вагнер','Робин и Рейф'],
+  quote:{ en:'My blood congeals, and I can write no more.',
+          ru:'Кровь густеет, и я не могу писать дальше.', who:'Фауст · сцена V' },
+  mid:'Тело сопротивляется раньше души',
+  paras:[
+    'Сначала — пародия. Вагнер, нахватавшись хозяйских замашек, угрозами затаскивает голодного клоуна в услужение на семь лет и для убедительности вызывает двух дьяволов, Балиола и Белчера. Сцена смешная, но устроена как точное зеркало главной: те же сроки, те же угрозы, та же сделка с голодом — только цена меньше и ставки видны яснее. У Марло комические слуги всё время будут делать то же, что хозяин, и этим его разоблачать.',
+    'Фауст между тем колеблется. «Теперь ты осуждён, и нет тебе спасения», — говорит он себе, хотя договор ещё не подписан, и тут же спорит с собственным отчаянием. Ангелы возвращаются: Добрый напоминает, что каяться не поздно, Злой — что за раскаяние дьяволы разорвут его в клочья. Заметим механику соблазна: Фауста удерживает не столько желание магии, сколько убеждённость, что возвращаться уже некуда. Отчаяние в пьесе страшнее самого греха.',
+    'Мефистофель приносит согласие Люцифера и требует письменного обязательства, скреплённого кровью: в аду такой порядок. Фауст колет руку — и кровь сворачивается, перо не пишет. Мефистофель уходит за углями, чтобы растопить её, а на руке героя проступают латинские слова «Homo, fuge!» — «Человек, беги!» Фауст читает надпись вслух и задаёт вопрос, на который у него нет ответа: куда мне бежать? Если к Богу, тот швырнёт его в ад. Предостережение истолковано как приговор, и сделка спасается.',
+    'Условия зачитываются с юридической тщательностью: Фауст станет духом по виду и существу, Мефистофель будет его слугой, будет исполнять приказы, приносить, что велено, и появляться невидимым. В обмен через двадцать четыре года Люцифер получит душу и тело, плоть и кровь Иоганна Фауста из Виттенберга, доктора. Марло любит эту канцелярскую точность: чем страшнее предмет, тем ровнее почерк.',
+    '«Consummatum est» — «совершилось», — произносит Фауст слова Христа на кресте, подписывая договор с дьяволом. Для первого зала это звучало как чистое кощунство; для нас важнее другое. Герой всё время будет говорить о своей судьбе чужим священным языком, потому что собственного языка для раскаяния у него не находится.'
+  ],
+  note:{ title:'Homo, fuge!', text:'Надпись на руке Марло взял из народной книги, где она тоже появляется в момент подписи. В пьесе она работает сильнее: предостережение буквально написано на теле, и Фауст читает его — но читать и послушаться оказывается разным умением.' }
+},
+{
+  slug:'grehi.html', group:0, label:'Сцены V–VII', title:'Книга, жена и семь грехов',
+  dek:'Первые просьбы к аду — жена, книга заклинаний и устройство неба. На главный вопрос, кто сотворил мир, Фаусту вместо ответа показывают представление.',
+  place:'Кабинет Фауста', time:'Первые дни срока', cast:['Фауст','Мефистофель','Люцифер и Вельзевул','Семь смертных грехов','Добрый и Злой ангелы'],
+  quote:{ en:'Talk not of paradise or creation,|But mark this show.',
+          ru:'Не говори о рае и творении — смотри представление.', who:'Люцифер · сцена VII' },
+  mid:'Вместо ответа — представление',
+  paras:[
+    'Договор подписан, и первое желание Фауста неожиданно бытовое: он требует жену, самую прекрасную девушку Германии, потому что он «распутен и похотлив». Мефистофель в замешательстве — брак есть таинство, ад таким не занимается, — и присылает вместо жены дьявола в женском платье с фейерверком. Фауст в ярости, а Мефистофель утешает его философией: брак всего лишь церемониальная игрушка, куртизанок будет сколько угодно, хоть Пенелопу по целомудрию и Савскую царицу по мудрости. Так задаётся закон всей пьесы: ад не даёт настоящего, он даёт заменитель по заказу.',
+    'Дальше идут книга заклинаний, вызывающих бури и войска, и расспросы об устройстве мира. Но небесная механика в изложении Мефистофеля оказывается учебником, который Фауст читал и без дьявола: сферы, планеты, знаки. «Это знает любой первокурсник», — раздражается доктор и задаёт настоящий вопрос: кто сотворил мир? Вот тут слуга замолкает. Говорить о Творце ему запрещено; он предлагает думать об аде и уходит, оставив хозяина наедине с выводом, которого тот страшился.',
+    'Ангелы появляются снова, и Фауст почти решается: он произносит имя Христа и просит Люцифера о пощаде — то есть снова обращается не по адресу. Ответом служат сами Люцифер и Вельзевул. Они не карают отступника, а показывают ему, как выразится хозяин ада, «нечто, что усладит твой ум»: парад семи смертных грехов, каждый с автопортретом. Сомнение лечится зрелищем, и это лекарство будет применяться до самого конца.',
+    'Грехи — лучшая комическая сцена пьесы. Гордость не желает говорить, пока не постелют ковёр; Скупость родилась в старом кожаном кошельке; Гнев выпрыгнул изо рта льва; Зависть тощая от чтения чужих книг; Чревоугодие ведёт родословную от окорока и бочки кларета; Лень просит унести её обратно на солнечный берег; Похоть представляется одной буквой. Фауст хохочет: «О, как это зрелище усладило мою душу!» Слово «душа» здесь звучит особенно дорого.',
+    'Люцифер оставляет ему ещё одну книгу, в которой можно принять любой облик, и обещает явиться в полночь. Обратите внимание на бухгалтерию: за душу пока получены две книги, фейерверк и домашний спектакль. Фауст доволен, и именно это довольство — а не грядущие котлы — Марло показывает как настоящий ад в действии.'
+  ],
+  note:{ title:'«Кто сотворил мир?»', text:'Отказ Мефистофеля — переломный момент для чтения пьесы. Знание, ради которого продана душа, оказывается огорожено: можно знать всё, кроме главного. Остальные двадцать четыре года Фауст будет заполнять этот запрет фокусами.' }
+},
+{
+  slug:'rim.html', group:1, label:'Хор и сцена VIII', title:'Небо и Рим',
+  dek:'Колесница, запряжённая драконами, восемь дней среди планет — а затем невидимка за папским обедом таскает блюда и отвешивает пощёчины.',
+  place:'Небесные сферы; Рим', time:'Большое путешествие', cast:['Фауст','Мефистофель','Вагнер','Папа и кардинал Лотарингский'],
+  quote:{ en:'Bell, book, and candle — candle, book, and bell,|Forward and backward, to curse Faustus to hell!',
+          ru:'Колокол, книга и свеча — свеча, книга и колокол: вперёд и назад Фауста проклясть в ад!', who:'Фауст · сцена VIII' },
+  mid:'Космос заканчивается обедом папы',
+  paras:[
+    'О самом великом путешествии героя пьеса сообщает устами Вагнера, и это, конечно, издевательство над ожиданиями. В огненной колеснице, влекомой драконами, Фауст поднялся к вершине Олимпа, оглядел облака, планеты и звёзды, тропики и зоны неба вплоть до Перводвигателя — и за восемь дней вернулся домой, чтобы мозг не лопнул от чрезмерного труда. То, ради чего продавалась душа, происходит за сценой и пересказывается слугой в десяти строках.',
+    'Зато земную часть путешествия нам показывают подробно. Трир, Париж, Рейн, Неаполь, Венеция, Падуя — и, наконец, Рим, который Мефистофель описывает как экскурсовод: семь холмов, Тибр, мосты, замок Святого Ангела с пушками. Фауст хочет видеть памятники и дворцы, но соглашается на предложение получше: папа как раз празднует день святого Петра, и можно невидимым проникнуть в его покои.',
+    'Дальше — чистый фарс, от которого лондонский зал наверняка умирал со смеху. Невидимый Фауст выхватывает у папы блюда и кубок, отвешивает ему пощёчину, когда тот крестится, и устраивает свалку, в которой монахи с кардиналом Лотарингским не понимают, какой дух их посетил. Космический путешественник ведёт себя как школьник, дорвавшийся до учительской, и Марло не делает вид, что это случайно.',
+    'Монахи отвечают торжественным проклятием с колоколом, книгой и свечой, а Фауст передразнивает формулу, переворачивая её задом наперёд. Сцена читается двояко, и в этом её сила. Для протестантской публики это сатира на римские обряды; для внимательного зрителя — портрет человека, который обменял астрономию на возможность безнаказанно безобразничать. Срок идёт, а чудеса мельчают, и мельчание это и есть сюжет второй половины пьесы.',
+    'Поздний текст 1616 года сильно расширит римский эпизод: там появятся пленённый Бруно, интриги и парадное шествие. Ранняя версия честнее и злее. В ней Рим — не политика, а обед, с которого герой утащил жаркое.'
+  ],
+  note:{ title:'Колокол, книга и свеча', text:'Так называлась торжественная форма отлучения: гасили свечу, закрывали книгу и звонили в колокол. Фауст, уже отлучённый по собственному договору, — единственный человек в зале, которому эта церемония действительно ничего не может прибавить.' }
+},
+{
+  slug:'kubok.html', group:1, label:'Сцены VI и IX', title:'Украденный кубок',
+  dek:'Робин утащил у хозяина книгу заклинаний — и выясняется, что магией может пользоваться кто угодно. Разница между доктором и конюхом оказывается не в роде, а в масштабе.',
+  place:'Трактирный двор', time:'Пока хозяин в отъезде', cast:['Робин и Рейф','Виноторговец','Мефистофель'],
+  quote:{ en:'From Constantinople am I hither come|Only for pleasure of these cursed slaves.',
+          ru:'Я явился сюда из Константинополя — и всё ради прихоти этих проклятых рабов.', who:'Мефистофель · сцена IX' },
+  mid:'Та же магия, другой масштаб',
+  paras:[
+    'Пока Фауст путешествует, его конюх Робин крадёт одну из книг заклинаний и показывает приятелю Рейфу. У них свои планы на сверхъестественное: духи будут приносить вино, а все девушки прихода — плясать по приказу. Сцена написана прозой, как все комические эпизоды пьесы, и язык сам подсказывает регистр. Но прислушайтесь к желаниям: вино, женщины, власть над соседями. Это ровно та же программа, что у доктора, только без латыни и латунной стены вокруг Германии.',
+    'Расплата за мелкое воровство приходит скоро. Виноторговец обвиняет приятелей в краже серебряного кубка, обыскивает их — и Робин, загнанный в угол, чертит круг и читает заклинание из украденной книги. К всеобщему ужасу, оно срабатывает. Мефистофель является собственной персоной, сердитый до крайности: его выдернули из Константинополя, где он прислуживал Фаусту, ради трактирной ссоры из-за кубка.',
+    'Комические сцены «Фауста» долго считались вставками для толпы, и часть их, возможно, дописали другие руки. Но в построении пьесы они работают безупречно. Мефистофель уже объяснял, что заклинания не приказывают духам, а лишь сообщают о готовности к сделке, — и вот доказательство: книга действует в руках конюха так же, как в руках доктора богословия. Учёность Фауста не давала ему никакой особой власти. Он продал душу за то, что Робин получил бесплатно.',
+    'Мефистофель превращает Робина в обезьяну, а Рейфа — в собаку, и это наказание приятелей скорее радует: обезьяне достанутся орехи и яблоки от мальчишек. Фарс заканчивается довольством, как и сцена семи грехов, только здесь довольство безобидно. Никто из клоунов не подписывал договора, и потому их превращения — шутка, а не приговор.',
+    'После трактирного двора пьеса вернётся к дворам настоящим: Фауст прославился по всей Европе, и его требует к себе император. Но зритель теперь вооружён знанием, которое герою недоступно, — мы только что видели, чего стоит его искусство в чужих руках.'
+  ],
+  note:{ title:'Рейф или Дик', text:'В тексте 1604 года приятеля Робина зовут Рейфом, в расширенном тексте 1616 года — Диком. Такие мелочи — следы театральной жизни пьесы: роли переписывались под труппу, а комические сцены росли от возобновления к возобновлению.' }
+},
+{
+  slug:'imperator.html', group:1, label:'Сцена X', title:'Двор императора',
+  dek:'Карл V просит показать Александра Великого. Фауст показывает тень — и едва успевает остановить императора, который тянется её обнять.',
+  place:'Двор императора Карла V', time:'Годы славы', cast:['Фауст','Мефистофель','Император и рыцарь'],
+  quote:{ en:'My gracious lord, you do forget yourself;|These are but shadows, not substantial.',
+          ru:'Государь, вы забываетесь: это лишь тени, в них нет существа.', who:'Фауст · сцена X' },
+  mid:'Тени, а не люди',
+  paras:[
+    'Хор сообщает, что Фауст вернулся домой знаменитым: его искусство обсуждает вся Германия, и император Карл V приглашает доктора ко двору. Просьба у императора приличная и понятная — он много слышал об Александре Великом, своём знаменитом предшественнике, и хотел бы увидеть его и его возлюбленную в их настоящем облике. При дворе, впрочем, есть рыцарь, который вполголоса сомневается: этот человек похож на заклинателя не больше, чем он сам. Фауст слышит и запоминает.',
+    'Мефистофель уходит за духами, и доктор честно предупреждает заказчика об условиях: настоящих тел, давно обратившихся в прах, не будет — явятся духи, принявшие облик Александра и его спутницы. Это важное уточнение, которое легко пропустить за зрелищем. Магия в пьесе никогда не воскрешает; она показывает картинки, и Фауст знает об этом лучше всех.',
+    'Под музыку Александр с возлюбленной проходят через сцену, и император, забывшись, бросается обнять великого завоевателя. Фаусту приходится его удерживать: это лишь тени. Сцена держится несколько секунд, но в ней вся трагедия в миниатюре. Потом, в последней части пьесы, сам Фауст протянет руки к такой же тени — Елене — и рядом не окажется никого, кто удержал бы его.',
+    'Сомневавшийся рыцарь возвращается с рогами на голове, к удовольствию двора, но император просит доктора смилостивиться. Фауст снимает рога и читает рыцарю нотацию: впредь отзываться об учёных почтительнее. Задетое самолюбие профессора — вот что обслуживает адская машинерия в годы славы. Тамерлан у Марло завоёвывал царства; Фауст наказывает придворного за реплику.',
+    'Император обещает щедрую награду, и слава героя достигает вершины. Но обратите внимание, чего нет в этой сцене: Фауст не задаёт духам вопросов, не узнаёт ничего нового и не просит ничего для себя. Он стал придворным артистом с одним номером — показывать тени великих людей тем, кто может заплатить.'
+  ],
+  note:{ title:'Рога рыцаря', text:'В позднем тексте обиженный рыцарь получит имя Бенволио, соберёт друзей и попытается убить Фауста в засаде — все обзаведутся рогами. Ранняя версия короче и потому грустнее: император просто просит снять рога, и представление заканчивается вежливо.' }
+},
+{
+  slug:'loshad.html', group:1, label:'Сцена XI', title:'Лошадь из сена',
+  dek:'Барышник покупает у доктора лошадь за сорок талеров и, вопреки предупреждению, ведёт её в пруд. Самая смешная сцена пьесы — и первая, где герой говорит о сроке.',
+  place:'Луг; дом Фауста', time:'Срок подходит к концу', cast:['Фауст','Барышник','Вагнер'],
+  quote:{ en:'Tush, Christ did call the thief upon the cross;|Then rest thee, Faustus, quiet in conceit.',
+          ru:'Полно: Христос призвал и разбойника на кресте. Так отдохни, Фауст, и успокойся этой мыслью.', who:'Фауст · сцена XI' },
+  mid:'Шутка на краю срока',
+  paras:[
+    'Барышник пристаёт к Фаусту с просьбой продать лошадь, и доктор, поломавшись для вида, соглашается на сорок талеров. Одно условие: не води её в воду. Барышник, человек опытный, мгновенно соображает, что у лошади какой-то скрытый порок — иначе зачем предупреждение? — и первым делом направляет её в пруд, чтобы порок обнаружить. Посреди пруда лошадь исчезает, и всадник остаётся сидеть на вязанке сена.',
+    'Фокус взят прямо из народной книги, где таких проделок десятки, и на сцене он работает как чистый балаган. Но Марло ставит рядом с ним сцену, от которой смех застревает в горле. Оставшись один, Фауст говорит себе: что ты такое, как не человек, осуждённый умереть? Роковой срок подходит к концу, отчаяние гонит в мысли неверие. И тут же сам себя утешает: Христос призвал и разбойника на кресте — значит, можно пока поспать.',
+    'Это самая точная формула героя во всей пьесе. Фауст знает богословие лучше своих ангелов: да, покаяться можно в последний момент. Но знание он использует не для раскаяния, а для отсрочки, как студент, которому известно, что экзамен можно пересдать. Разбойник на кресте становится снотворным. Марло показывает, как учёность, которой герой так гордился, обслуживает его гибель до последнего дня.',
+    'Мокрый барышник тем временем приходит требовать деньги обратно и находит доктора спящим. Растолкать его не удаётся, барышник тянет спящего за ногу — и нога отрывается. Вопль «убивают!», бегство с ногой под мышкой, а Фауст, проснувшись окончательно, хохочет: нога, разумеется, на месте. Зрители XVI века обожали этот трюк с приставной конечностью; современному читателю труднее смеяться, зная, что спал герой после монолога о собственной смерти.',
+    'Вагнер приносит новое приглашение: Фауста просят ко двору герцога Ванхольта. Представления продолжаются по расписанию, и никто — ни барышник, ни герцог, ни сам доктор — не собирается отменять следующее из-за того, что срок почти вышел.'
+  ],
+  note:{ title:'Сорок «долларов»', text:'В английском тексте барышник платит dollars — так англичане называли немецкие талеры, от которых позже произошло и название американской валюты. Душа доктора и лошадь из сена оценены в одной и той же системе расчётов.' }
+},
+{
+  slug:'vinograd.html', group:1, label:'Сцена у Ванхольтов', title:'Виноград в январе',
+  dek:'Герцогиня просит спелого винограда посреди зимы, и Мефистофель приносит блюдо за минуту. Последнее чудо Фауста — деликатес не по сезону.',
+  place:'Двор герцога Ванхольта', time:'Последний год срока', cast:['Фауст','Мефистофель','Герцог и герцогиня Ванхольт'],
+  quote:{ en:'When it is winter with us,|In the contrary circle it is summer.',
+          ru:'Когда у нас зима, в противоположном круге мира стоит лето.', who:'Фауст · сцена у Ванхольтов' },
+  mid:'Чудо по заказу',
+  paras:[
+    'У Ванхольтов Фауста принимают как европейскую знаменитость. Представление уже состоялось за сценой, герцог с герцогиней в восторге, и доктор любезно предлагает исполнить любое желание хозяйки. Желание оказывается скромным и очень человеческим: сейчас январь, а ей, как ни странно, больше всего хочется спелого винограда. В народной книге прихоть герцогини объясняется беременностью; Марло оставляет просто прихоть, и от этого сцена только точнее.',
+    'Мефистофель исчезает и возвращается с блюдом винограда быстрее, чем герцог успевает удивиться. Фауст, однако, не может просто принять аплодисменты: профессор берёт в нём верх, и он читает короткую лекцию. Год разделён на два круга; когда у нас зима, в противоположном полушарии, в Индии и Сабе, стоит лето, а быстрый дух принёс гроздья оттуда. Заметим: это единственное чудо пьесы, которое герой объясняет научно, и объяснение совершенно верно.',
+    'Сцена короткая, но в её краткости и есть смысл. Двадцать четыре года Марло сжимает в монтаж: небо, Рим, император, барышник, виноград. Между эпизодами проходят годы, о которых нечего рассказать, потому что в них повторялось то же самое — дворы, заказы, тени, угощения. Человек, обещавший обнести Германию латунной стеной и узнать тайны всех королей, заканчивает карьеру поставщиком несезонных фруктов.',
+    'Важно и то, чьим желаниям теперь служит магия. В кабинете Фауст мечтал о собственном могуществе; у Ванхольтов он исполняет чужие прихоти и получает за это комплименты. Ад, как выяснилось, не сделал его господином мира — он сделал его самым востребованным слугой Европы. Мефистофель прислуживает Фаусту, Фауст прислуживает всем остальным.',
+    'Герцог обещает награду, доктор откланивается. Следующий раз мы увидим его дома, в Виттенберге, где Вагнер сообщит залу тревожную новость: хозяин раздал всё имущество и, похоже, собирается умирать. Но сначала будет пир с учёными и последняя, самая знаменитая из всех теней.'
+  ],
+  note:{ title:'Где находится Ванхольт', text:'Такого герцогства на карте нет; обычно считают, что английская народная книга переиначила Анхальт. Для пьесы это неважно: Ванхольт — любой двор Европы, где знаменитого доктора покормят, похвалят и попросят что-нибудь показать.' }
+},
+{
+  slug:'elena.html', group:2, label:'Сцена XII', title:'Елена',
+  dek:'Учёные просят показать Елену Троянскую, старик умоляет Фауста покаяться — а Фауст вместо раскаяния требует Елену себе в возлюбленные.',
+  place:'Дом Фауста, Виттенберг', time:'Накануне последнего дня', cast:['Фауст','Мефистофель','Учёные','Старик','Елена'],
+  quote:{ en:'Was this the face that launch’d a thousand ships|And burnt the topless towers of Ilium?',
+          ru:'Это ли лицо спустило на воду тысячу кораблей и сожгло высокие башни Илиона?', who:'Фауст · сцена XII' },
+  mid:'Последняя настоящая встреча',
+  paras:[
+    'Вагнер открывает сцену сообщением, от которого зал затихает: хозяин отдал ему всё своё имущество и, видно, скоро умрёт — хотя сейчас он пирует с учёными так весело, как никогда. Коллеги после обеда просят об одолжении, о котором давно мечтали: показать им Елену Греческую, прекраснейшую женщину мира. Фауст соглашается с одним условием — молчать, что бы они ни увидели. Елена проходит через сцену, учёные в восторге благодарят и уходят. Тени по-прежнему работают безотказно.',
+    'И тут, когда гости разошлись, входит старик. У него нет имени, как у ангелов, но говорит он не формулами моральной пьесы, а с настоящей болью: он видит над головой Фауста ангела с сосудом драгоценной благодати, готового влить её герою в душу. Попроси пощады, говорит старик, и Бог простит. Впервые за всю пьесу Фауст потрясён по-настоящему; он просит оставить его одного подумать о своих грехах.',
+    'Одного его, разумеется, не оставляют. Мефистофель, двадцать четыре года бывший вежливым слугой, впервые показывает зубы: изменник, я разорву тебя в клочья, если ты отступишься. Угроза действует мгновенно. Фауст кается — но перед Люцифером; обещает скрепить обет кровью заново и в доказательство верности просит наказать старика. Даже здесь ад честен: его вера велика, отвечает Мефистофель, душе его я ничего сделать не могу.',
+    'Остаётся заглушить то, что старик разбудил, и Фауст находит средство по себе: пусть Елена станет его возлюбленной, её поцелуи заглушат мысли. Следует самый знаменитый монолог Марло. «Это ли лицо спустило на воду тысячу кораблей?» — спрашивает герой и просит Елену сделать его бессмертным поцелуем, обещает быть Парисом, сжечь Виттенберг вместо Трои, сразиться с Ахиллом. Стихи огромны, а ситуация жалка: Елена не произносит ни слова, потому что она дух, а возможно — переодетый дьявол.',
+    'Сцена устроена как зеркало всей пьесы. Фаусту предложили благодать и тень, и он, как всегда, выбрал тень — но выбрал её так красиво, что четыреста лет читатели помнят монолог лучше, чем старика. Марло, кажется, на это и рассчитывал: соблазн, который не прекрасен, никого бы не погубил.'
+  ],
+  note:{ title:'Молчание Елены', text:'У Елены в пьесе нет ни одной реплики. Вся поэзия сцены принадлежит Фаусту: он влюблён не в женщину и даже не в призрак, а в собственный монолог о ней. Греческая мифология, которой он начитан, подменяет ему живого человека в последний раз.' }
+},
+{
+  slug:'polnoch.html', group:2, label:'Сцена XIII и эпилог', title:'Последний час',
+  dek:'Фауст признаётся учёным во всём, остаётся один — и проживает на сцене час от одиннадцати до полуночи, величайший монолог английского театра до Шекспира.',
+  place:'Дом Фауста, Виттенберг', time:'От одиннадцати до полуночи', cast:['Фауст','Учёные','Вагнер','Хор'],
+  quote:{ en:'Stand still, you ever-moving spheres of heaven,|That time may cease and midnight never come.',
+          ru:'Остановитесь, вечно движущиеся сферы небес, пусть прекратится время и полночь никогда не наступит.', who:'Фауст · последний монолог' },
+  mid:'Час, который нельзя растянуть',
+  paras:[
+    'Последним вечером Фауст, наконец, говорит правду. Учёные видят, что с ним что-то не так, и он признаётся во всём: проклятое чернокнижие, договор, двадцать четыре года, которые истекут этой ночью. Коллеги в ужасе спрашивают, почему он молчал раньше, — священники молились бы за него. Я часто хотел рассказать, отвечает Фауст, но дьявол грозил разорвать меня в клочья, если я помяну Бога. Угроза, сработавшая вчера со стариком, оказывается биографией длиной в двадцать четыре года.',
+    'Учёные предлагают остаться с ним, но Фауст отсылает их в соседнюю комнату молиться: он не хочет, чтобы они погибли вместе с ним, — едва ли не единственный бескорыстный поступок героя за всю пьесу. Часы бьют одиннадцать. Зритель теперь знает расписание точнее, чем когда-либо: один час жизни, и Марло заставит нас прожить его почти в настоящем времени, с боем половины и полуночи.',
+    'Монолог начинается с приказа, который уже никто не исполнит: «Остановитесь, вечно движущиеся сферы небес». Фауст торгуется со временем, как торговался с Люцифером: пусть час станет годом, месяцем, неделей, днём — лишь бы успеть покаяться. Он видит в небе кровь Христа, и одна капля, пол капли спасли бы его; он зовёт Христа — и тут же умоляет Люцифера пощадить. Это не неверие и не гордыня: человек может произнести все правильные слова, но не может совершить само действие, и Марло показывает это с беспощадной ясностью.',
+    'Бьёт половина, и торг продолжается на новых условиях. Фауст готов отсидеть в аду тысячу лет, сто тысяч лет, лишь бы потом его выпустили; просит горы упасть на него, землю — разверзнуться, душу — превратиться в капли воды или подняться туманом к облакам. Библия, астрономия и мифология, вся его учёность идёт в ход как набор отмычек, и ни одна не подходит. Часы бьют двенадцать. «Я сожгу свои книги!» — кричит герой, когда дьяволы уже на сцене, и это его последняя реплика: обещание, данное ровно на секунду позже, чем было можно.',
+    'Хор закрывает пьесу тем же голосом, что открывал: срезана ветвь, которая могла вырасти прямой, сожжён лавровый сук Аполлона. Мудрым людям предлагается дивиться судьбе Фауста и не испытывать то, что запрещает небо. Но зал только что видел не назидательный пример, а человека, и мораль пролога уже не вмещает увиденного. В этом зазоре между приговором и состраданием «Доктор Фауст» живёт до сих пор.'
+  ],
+  note:{ title:'Чего нет в раннем тексте', text:'В расширенной версии 1616 года учёные утром находят растерзанные останки доктора и обещают ему погребение. Текст 1604 года обрывает историю в полночь и сразу даёт слово Хору. Отсутствие тела делает финал страшнее: остался только монолог.' }
+},
+{
+  slug:'posleslovie.html', group:3, label:'Послесловие', title:'Судьба текста',
+  dek:'Немецкая народная книга, один убитый в таверне поэт, две несогласные между собой пьесы и легенды о том, что на представлениях дьяволов бывало на одного больше.',
+  place:'Франкфурт · Лондон · сцена', time:'1587 — наши дни', cast:['Хор','Фауст','Мефистофель'],
+  quote:{ en:'Cut is the branch that might have grown full straight,|And burned is Apollo’s laurel bough.',
+          ru:'Срезана ветвь, что могла вырасти прямой, и сожжён лавровый сук Аполлона.', who:'Хор · эпилог' },
+  mid:'Две пьесы под одним названием',
+  paras:[
+    'История началась не в театре, а в типографии. В 1587 году во Франкфурте вышла «Historia von D. Johann Fausten» — народная книга о реально жившем, по-видимому, бродячем учёном и шарлатане, обросшем легендами. Книга сочетала лютеранскую проповедь с увлекательным каталогом проделок: виноград в январе, лошадь из сена, обед у папы — всё это Марло нашёл готовым. Вскоре появился английский перевод, подписанный инициалами P. F.; самое раннее сохранившееся издание — 1592 года.',
+    'Марло взял из народной книги сюжет и выбросил почти всё остальное. Вместо десятков розыгрышей он оставил несколько, зато дал герою монологи, ради которых пьесу смотрят до сих пор, и дьявола, который говорит об аде как богослов. Точную дату мы не знаем: пьесу относят к концу 1580-х или началу 1590-х. В мае 1593 года Марло был убит в Дептфорде, и «Фауст» вышел в печать только через одиннадцать лет после его смерти. Дневник антрепренёра Хенсло записывает представления «доктора Фостоса» с октября 1594 года; труппа адмирала играла пьесу регулярно, а в описи реквизита значится дракон.',
+    'Дальше начинается текстологическая драма. В 1604 году вышел короткий текст, который называют текстом А; в 1616-м — текст В, примерно на треть длиннее: с расширенным Римом, засадой Бенволио, утренними останками героя и множеством вставных шуток. Известно, что в 1602 году Хенсло заплатил четыре фунта Сэмюэлу Роули и Уильяму Бёрду за «дополнения» к пьесе, и поздняя версия во многом, по-видимому, их работа. Спор о том, какой текст ближе к Марло, шёл весь XX век; сегодня большинство издателей опирается на ранний, и наше издание идёт тем же путём.',
+    'Даже одно слово в двух текстах меняет богословие. У ангелов в версии 1604 года сказано: покаяться «никогда не поздно, если Фауст может раскаяться»; в 1616-м — «если Фауст захочет». «Может» оставляет герою способность и делает трагедию историей паралича воли; «захочет» упрощает её до упрямства. Редакторы до сих пор выбирают между этими двумя пьесами в каждой такой строке.',
+    'Сценическая жизнь быстро обросла собственными легендами: рассказывали, что в старом Театре во время «Фауста» треснула балка и перепугала зал, а в Эксетере дьяволов на сцене оказалось на одного больше, чем актёров в труппе. Сюжет тем временем ушёл дальше — через народные книги и кукольные представления к Гёте, у которого Фауст, в отличие от героя Марло, будет спасён. Но первый большой Фауст европейской литературы остаётся лондонским: человеком, который всё понял и всё равно не успел.'
+  ],
+  note:{ title:'Как устроено это издание', text:'Страницы делят пьесу по действию, а не строго по сценам: нумерация в разных изданиях расходится, потому что кварто 1604 года её не содержало вовсе. Короткие комические эпизоды стоят рядом с теми сценами, которые они зеркалят, — так, как их обычно расставляют современные редакторы.' }
+}
+];
+
+/* ================================================================
+   Герои и места
+================================================================ */
+var CHARACTERS = [
+  { group:'Виттенберг', sub:'Университет, кабинет и люди, которые всё поняли раньше', items:[
+    { id:'faust', name:'Фауст', role:'Доктор богословия', link:'kabinet.html',
+      text:'Первый учёный Германии, которому стало тесно во всех науках сразу. Продаёт душу за двадцать четыре года услуг Мефистофеля и тратит их на путешествия, дворцовые представления и отсрочку раскаяния. Шедевр Марло в том, что герой до конца умён: он точно знает, что с ним происходит.' },
+    { id:'wagner', name:'Вагнер', role:'Слуга и ученик', link:'krug.html',
+      text:'Студент при Фаусте: приводит гостей, пересказывает залу путешествия хозяина и учится у него быстрее, чем следовало бы. Клоуна он затаскивает в услужение угрозами и дьяволами — в миниатюре повторяя главную сделку пьесы. Ему достанется всё имущество доктора.' },
+    { id:'valdes', name:'Вальдес и Корнелий', role:'Друзья-чернокнижники', link:'kabinet.html',
+      text:'Те, кто давно звал Фауста в магию и, наконец, дождался. Учат заклинаниям, назначают ночную встречу в роще — и исчезают из пьесы. В имени Корнелия зрители могли слышать отзвук Агриппы Неттесгеймского, знаменитого оккультиста века.' },
+    { id:'scholars', name:'Учёные', role:'Коллеги по университету', link:'polnoch.html',
+      text:'Сначала пугаются общества, в которое попал друг, потом просят показать им Елену, а в последнюю ночь выслушивают признание и уходят в соседнюю комнату молиться. Хор обычных людей: они не могут спасти Фауста, но они единственные, кто этого хотел.' },
+    { id:'oldman', name:'Старик', role:'Без имени', link:'elena.html',
+      text:'Появляется один раз, накануне конца, и говорит то, чего не сказали ангелы: над Фаустом парит сосуд благодати. Мефистофель признаёт, что вере старика ад ничего сделать не может. Самая тихая сцена пьесы — и последняя развилка в ней.' },
+    { id:'chorus', name:'Хор', role:'Рассказчик', link:'prolog.html',
+      text:'Один актёр, который открывает и закрывает пьесу, а между действиями сообщает, сколько лет прошло. Говорит языком моральной пьесы и заранее выносит приговор; зритель весь вечер спорит с ним молча.' }
+  ]},
+  { group:'Силы за пределами кабинета', sub:'Ад, который приходит переодетым, и ангелы, которых не слушают', items:[
+    { id:'meph', name:'Мефистофель', role:'Дух в услужении', link:'krug.html',
+      text:'Бывший ангел во францисканской рясе. Вежлив, точен и честнее всех: объясняет, что ад — не место, а состояние, и пытается отговорить Фауста раньше ангелов. Двадцать четыре года прислуживает безупречно — и показывает зубы ровно один раз, когда герой готов покаяться.' },
+    { id:'lucifer', name:'Люцифер и Вельзевул', role:'Хозяева ада', link:'grehi.html',
+      text:'Являются не карать, а развлекать: на сомнение Фауста отвечают парадом семи грехов и новой книгой. Их метод — не угрозы, а зрелища, и он ни разу не даёт сбоя.' },
+    { id:'angels', name:'Добрый и Злой ангелы', role:'Наследие моральной пьесы', link:'kabinet.html',
+      text:'Приходят в минуты выбора и говорят короткими формулами: брось книгу — иди дальше; кайся — тебя разорвут. Фауст слушает обоих и каждый раз выбирает того, кто подтверждает уже принятое решение.' },
+    { id:'sins', name:'Семь смертных грехов', role:'Домашний спектакль Люцифера', link:'grehi.html',
+      text:'Гордость, Скупость, Гнев, Зависть, Чревоугодие, Лень и Похоть — каждый с комическим автопортретом. Фауст хохочет над ними, не замечая, что смотрит не представление, а опись собственной биографии.' },
+    { id:'helen', name:'Елена', role:'Тень', link:'elena.html',
+      text:'Прекраснейшая женщина мира, показанная дважды: сначала учёным, потом самому Фаусту как возлюбленная. Не произносит ни слова. Вся поэзия знаменитой сцены принадлежит не ей, а человеку, который говорит с призраком.' }
+  ]},
+  { group:'Дворы, дороги и трактиры', sub:'Заказчики чудес и комические двойники доктора', items:[
+    { id:'robin', name:'Робин и Рейф', role:'Конюх и его приятель', link:'kubok.html',
+      text:'Крадут книгу заклинаний и вызывают Мефистофеля из Константинополя ради трактирной ссоры. Доказывают главное: магия работает в любых руках, а значит, учёность Фауста не давала ему особой власти.' },
+    { id:'pope', name:'Папа и кардинал Лотарингский', role:'Рим', link:'rim.html',
+      text:'Хозяева обеда в день святого Петра, с которого невидимый Фауст таскает блюда. Для лондонского зала — сатира на Рим; для пьесы — первая остановка на пути от космоса к фокусам.' },
+    { id:'emperor', name:'Император и рыцарь', role:'Двор Карла V', link:'imperator.html',
+      text:'Император просит показать Александра Великого и чуть не обнимает тень. Сомневавшийся рыцарь получает рога за реплику вполголоса — и урок почтительности к учёным.' },
+    { id:'courser', name:'Барышник', role:'Покупатель лошади', link:'loshad.html',
+      text:'Платит сорок талеров, нарушает единственное условие и остаётся посреди пруда на вязанке сена. Приходит за деньгами — и уносит ногу спящего доктора. Комический эпизод, поставленный вплотную к монологу о смерти.' },
+    { id:'vanholt', name:'Герцог и герцогиня Ванхольт', role:'Последний двор', link:'vinograd.html',
+      text:'Принимают знаменитого доктора и просят спелого винограда в январе. Их вежливый восторг — финальная форма славы Фауста: ад сделал его не господином мира, а самым востребованным слугой Европы.' },
+    { id:'vintner', name:'Виноторговец', role:'Трактирный двор', link:'kubok.html',
+      text:'Обвиняет Робина и Рейфа в краже серебряного кубка и тем самым заставляет их испробовать украденную книгу. Маленькая роль с большими последствиями для смысла пьесы.' }
+  ]},
+  { group:'Места', sub:'От кабинета, где всё решено, до ада, у которого нет адреса', items:[
+    { id:'study', name:'Кабинет в Виттенберге', role:'Начало и конец', link:'kabinet.html',
+      text:'Книги, которые закрывают по одной, договор, подписанный кровью, и последний час. Пьеса объезжает небо и Европу, чтобы вернуться в ту же комнату.' },
+    { id:'grove', name:'Роща', role:'Ночь вызова', link:'krug.html',
+      text:'Круг с анаграммами имени Иеговы, знаками зодиака и латинским заклинанием при громе. Место, где Фауст думает, что приказывает, — а на деле объявляет о продаже.' },
+    { id:'rome', name:'Рим', role:'Семь холмов и один обед', link:'rim.html',
+      text:'Тибр, мосты, замок Святого Ангела — и покои папы. Космический путешественник ведёт себя здесь как школьник, дорвавшийся до учительской.' },
+    { id:'court', name:'Двор императора', role:'Вершина славы', link:'imperator.html',
+      text:'Сцена, где показывают тень Александра и снимают рога с рыцаря. Слава Фауста достигает пика ровно тогда, когда он окончательно становится придворным артистом.' },
+    { id:'vanholt-place', name:'Ванхольт', role:'Вымышленное герцогство', link:'vinograd.html',
+      text:'На карте такого места нет; обычно его связывают с Анхальтом. В пьесе это любой европейский двор, где доктора покормят, похвалят и попросят что-нибудь показать.' },
+    { id:'hell', name:'Ад', role:'Не место', link:'krug.html',
+      text:'«Где мы, там и ад», — объясняет Мефистофель в первую же ночь. Пьеса не показывает котлов: её ад — это двадцать четыре года заменителей и час, когда правильные слова не превращаются в действие.' }
+  ]}
+];
+
+/* ================================================================
+   Состояние читателя
+================================================================ */
+var STORE_KEY = 'faustus-reader-v1';
+var state = {
+  theme:'paper', font:20, leading:'normal', width:'normal', typeface:'serif',
+  bookmarks:[], read:[], last:null, positions:{}
+};
+try {
+  var raw = JSON.parse(localStorage.getItem(STORE_KEY) || '{}');
+  for (var k in raw) if (k in state) state[k] = raw[k];
+} catch (e) {}
+
+function save(){ try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) {} }
+
+function applySettings(){
+  var r = document.documentElement;
+  r.dataset.theme = state.theme;
+  r.style.setProperty('--reader-size', state.font + 'px');
+  r.style.setProperty('--reader-leading', {compact:'1.62', normal:'1.78', spacious:'1.95'}[state.leading] || '1.78');
+  r.style.setProperty('--measure', {narrow:'660px', normal:'740px', wide:'830px'}[state.width] || '740px');
+  r.style.setProperty('--reader-font', state.typeface === 'sans'
+    ? '-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif'
+    : 'Georgia,"Iowan Old Style","Times New Roman",serif');
+}
+
+/* ================================================================
+   Помощники
+================================================================ */
+function esc(s){
+  return String(s).replace(/[&<>"']/g, function(c){
+    return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+  });
+}
+function chapterBySlug(slug){
+  for (var i = 0; i < CHAPTERS.length; i++) if (CHAPTERS[i].slug === slug) return { ch:CHAPTERS[i], i:i };
+  return null;
+}
+function minutes(ch){
+  var words = ch.paras.join(' ').split(/\s+/).length + ch.dek.split(/\s+/).length;
+  return Math.max(2, Math.round(words / 160));
+}
+function plural(n, forms){
+  var a = Math.abs(n) % 100, b = a % 10;
+  if (a > 10 && a < 20) return forms[2];
+  if (b > 1 && b < 5) return forms[1];
+  if (b === 1) return forms[0];
+  return forms[2];
+}
+function mins(ch){ var m = minutes(ch); return m + ' ' + plural(m, ['минута','минуты','минут']); }
+function pad(n){ return (n < 10 ? '0' : '') + n; }
+function isRead(slug){ return state.read.indexOf(slug) > -1; }
+function isMarked(slug){ return state.bookmarks.indexOf(slug) > -1; }
+function readCount(){ return CHAPTERS.filter(function(c){ return isRead(c.slug); }).length; }
+
+function castLink(name){
+  var found = null;
+  CHARACTERS.forEach(function(g){ g.items.forEach(function(c){
+    if (!found && (c.name === name || c.name.indexOf(name) > -1)) found = c;
+  }); });
+  return found ? '#/personazhi.html?focus=' + found.id : '#/personazhi.html';
+}
+
+var toastTimer = null;
+function toast(msg){
+  var t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2600);
+}
+
+/* ================================================================
+   Циферблат: двадцать четыре года одним кругом
+================================================================ */
+function dialSVG(){
+  var cx = 220, cy = 220, s = '', i, a;
+  var pt = function(r, deg){
+    var rad = (deg - 90) * Math.PI / 180;
+    return (cx + r * Math.cos(rad)).toFixed(1) + ' ' + (cy + r * Math.sin(rad)).toFixed(1);
+  };
+  var xy = function(r, deg){
+    var rad = (deg - 90) * Math.PI / 180;
+    return [ (cx + r * Math.cos(rad)).toFixed(1), (cy + r * Math.sin(rad)).toFixed(1) ];
+  };
+  s += '<svg class="dial" viewBox="0 0 440 440" role="img" aria-label="Циферблат договора: двадцать четыре года одним кругом">';
+  s += '<defs><path id="dial-path" d="M 220,32 a 188,188 0 1,1 -0.1,0"/></defs>';
+  s += '<circle cx="220" cy="220" r="212" fill="none" stroke="var(--line)"/>';
+  s += '<circle cx="220" cy="220" r="206" fill="none" stroke="var(--line)" stroke-width=".6"/>';
+  s += '<g class="ring"><circle cx="220" cy="220" r="176" fill="none" stroke="var(--accent2)" stroke-width="1" stroke-dasharray="2 7" opacity=".8"/></g>';
+  s += '<text font-family="var(--serif)" font-size="12.5" letter-spacing="5.5" fill="var(--muted)"><textPath href="#dial-path">VIGINTI QUATTUOR ANNI · TERMINAT HORA DIEM · HOMO FUGE ·</textPath></text>';
+  for (i = 0; i < 60; i++){
+    a = i * 6;
+    var long = i % 5 === 0;
+    var p1 = xy(long ? 158 : 164, a), p2 = xy(171, a);
+    s += '<line x1="' + p1[0] + '" y1="' + p1[1] + '" x2="' + p2[0] + '" y2="' + p2[1] + '" stroke="' + (i === 0 ? 'var(--accent)' : 'var(--muted)') + '" stroke-width="' + (long ? 1.6 : .7) + '" opacity="' + (long ? .95 : .55) + '"/>';
+  }
+  var roman = ['XII','I','II','III','IV','V','VI','VII','VIII','IX','X','XI'];
+  for (i = 0; i < 12; i++){
+    var p = xy(140, i * 30);
+    s += '<text x="' + p[0] + '" y="' + p[1] + '" text-anchor="middle" dominant-baseline="central" font-family="var(--serif)" font-size="' + (i === 0 ? 17 : 13.5) + '" fill="' + (i === 0 ? 'var(--accent)' : 'var(--ink)') + '">' + roman[i] + '</text>';
+  }
+  s += '<circle cx="220" cy="220" r="118" fill="none" stroke="var(--line)"/>';
+  s += '<circle cx="220" cy="220" r="112" fill="none" stroke="var(--line)" stroke-width=".6"/>';
+  var order = [0,2,4,1,3], star = '';
+  order.forEach(function(n, j){ star += (j ? 'L' : 'M') + pt(112, n * 72) + ' '; });
+  s += '<path d="' + star + 'Z" fill="none" stroke="var(--accent2)" stroke-width="1" opacity=".75"/>';
+  for (i = 0; i < 5; i++){
+    var q = xy(112, i * 72);
+    s += '<circle cx="' + q[0] + '" cy="' + q[1] + '" r="2.6" fill="var(--accent2)"/>';
+  }
+  var frac = readCount() / CHAPTERS.length;
+  s += '<g class="needle" style="transform:rotate(' + (frac * 360).toFixed(1) + 'deg)">';
+  s += '<line x1="220" y1="252" x2="220" y2="72" stroke="var(--accent)" stroke-width="2"/>';
+  s += '<path d="M220 58 L226 78 L214 78 Z" fill="var(--accent)"/></g>';
+  s += '<circle cx="220" cy="220" r="47" fill="var(--bg)" stroke="var(--line)"/>';
+  s += '<text x="220" y="212" text-anchor="middle" font-family="var(--serif)" font-size="40" fill="var(--ink)">24</text>';
+  s += '<text x="220" y="240" text-anchor="middle" font-family="var(--sans)" font-size="9.5" letter-spacing="3" fill="var(--muted)">ГОДА</text>';
+  s += '</svg>';
+  return s;
+}
+
+/* ================================================================
+   Обложка и оглавление
+================================================================ */
+function chapterRow(ch, i){
+  var status = '';
+  if (isRead(ch.slug)) status += '<span title="Прочитано">' + I.check + '</span>';
+  if (isMarked(ch.slug)) status += '<span title="В закладках">' + I.bookmark + '</span>';
+  return '<a class="chapter-row' + (isRead(ch.slug) ? ' is-read' : '') + '" href="#/' + ch.slug + '">'
+    + '<span class="row-num">' + pad(i + 1) + '</span>'
+    + '<span><span class="row-label">' + ch.label + ' · ' + ch.place + '</span>'
+    + '<span class="row-title" style="display:block">' + ch.title + '</span>'
+    + '<p class="row-dek">' + ch.dek + '</p></span>'
+    + '<span class="row-side"><span class="row-meta">' + mins(ch) + ' чтения</span>'
+    + (status ? '<span class="row-status">' + status + '</span>' : '')
+    + '<span class="row-arrow">' + I.arrowR + '</span></span></a>';
+}
+
+function homeHTML(){
+  var last = state.last && chapterBySlug(state.last.slug);
+  var done = readCount();
+  var groups = GROUPS.map(function(g, gi){
+    var rows = CHAPTERS.map(function(ch, i){ return ch.group === gi ? chapterRow(ch, i) : ''; }).join('');
+    return '<div class="group-head"><span class="group-num">' + g.num + '</span><h3>' + g.title + '</h3><p>' + g.text + '</p></div>' + rows;
+  }).join('');
+
+  return ''
+  + '<section class="hero"><div class="wrap">'
+  +   '<div class="hero-grid">'
+  +     '<div class="rise">'
+  +       '<p class="eyebrow">Кристофер Марло · начало 1590-х</p>'
+  +       '<h1>Трагическая<br>история<br><em>доктора Фауста</em></h1>'
+  +       '<p class="lead">Тринадцать страниц чтения о человеке, которому стало тесно во всех науках сразу: от кабинета в Виттенберге и подписи кровью — через Рим, императорский двор и виноград в январе — <strong>до последнего часа, который он пытается растянуть на вечность.</strong></p>'
+  +       '<div class="hero-buttons">'
+  +         (last
+              ? '<button class="btn btn-dark" data-action="continue">' + I.book + 'Продолжить чтение</button><a class="btn btn-ghost" href="#/prolog.html">Начать сначала</a>'
+              : '<a class="btn btn-dark" href="#/prolog.html">' + I.book + 'Начать с пролога</a><button class="btn btn-ghost" data-action="scroll-contents">Смотреть содержание</button>')
+  +       '</div>'
+  +       '<div class="hero-quote"><p>«Но это и есть ад, и я из него не выходил».</p><cite>Мефистофель — Фаусту, в первую же ночь</cite></div>'
+  +     '</div>'
+  +     '<div class="dial-wrap rise">' + dialSVG()
+  +       '<p class="dial-caption">' + (done ? 'Прочитано ' + done + ' из ' + CHAPTERS.length + ' · стрелка движется' : 'Срок договора · один круг') + '</p>'
+  +     '</div>'
+  +   '</div>'
+  +   (last ? '<div class="resume">' + I.bookmark + '<p>Вы остановились на странице<br><strong>' + last.ch.title + '</strong></p>'
+              + '<button class="btn btn-ghost" data-action="continue">Вернуться к месту' + I.arrowR + '</button></div>' : '')
+  +   '<div class="hero-stats">'
+  +     '<div><strong>13</strong><span>Страниц чтения<br>и послесловие</span></div>'
+  +     '<div><strong>24 <i>года</i></strong><span>Срок договора<br>с Люцифером</span></div>'
+  +     '<div><strong>A / B</strong><span>Два текста пьесы<br>1604 и 1616</span></div>'
+  +     '<div><strong>1 <i>час</i></strong><span>От одиннадцати<br>до полуночи</span></div>'
+  +   '</div>'
+  + '</div></section>'
+
+  + '<section class="section" id="contents"><div class="wrap"><div class="contents-grid">'
+  +   '<div class="sticky-intro">'
+  +     '<p class="eyebrow">Содержание</p>'
+  +     '<h2 class="section-title">Пьеса по <em>страницам</em></h2>'
+  +     '<p>Каждая страница — подробный пересказ эпизода с ключевой сценой, действующими лицами и строками оригинала. Читайте подряд или заходите с любого места: стрелки на клавиатуре листают страницы, а закладки хранят то, к чему хочется вернуться.</p>'
+  +     '<div class="progress-card"><div class="pc-top"><strong>' + done + ' / ' + CHAPTERS.length + '</strong><span>прочитано</span></div>'
+  +     '<div class="bar"><span style="width:' + Math.round(done / CHAPTERS.length * 100) + '%"></span></div>'
+  +     '<p>' + (done === CHAPTERS.length
+            ? 'Срок истёк, и пьеса дочитана. Последнюю страницу стоит перечитать — она того стоит.'
+            : 'Страница отмечается прочитанной сама, когда вы доходите до её конца. Прогресс, закладки и настройки текста хранятся в вашем браузере.')
+  +     '</p><button class="text-link" data-action="open-settings">' + I.sliders + 'Настроить чтение</button></div>'
+  +   '</div>'
+  +   '<div>' + groups + '</div>'
+  + '</div></div></section>'
+
+  + '<section class="quote-band"><div class="wrap">'
+  +   '<div class="fleu">✦ ✦ ✦</div>'
+  +   '<blockquote>Was this the face that launch’d a thousand ships<br>And burnt the topless towers of Ilium?</blockquote>'
+  +   '<p>Самые знаменитые строки Марло обращены к тени, которая не произносит в ответ ни слова. В этом — вся пьеса.</p>'
+  + '</div></section>'
+
+  + '<section class="section"><div class="wrap">'
+  +   '<p class="eyebrow">Справочное</p>'
+  +   '<h2 class="section-title">Рядом <em>с текстом</em></h2>'
+  +   '<div class="ref-grid">'
+  +     '<a class="ref-card" href="#/personazhi.html"><span class="card-num">№ 1</span><h3>Герои и места</h3>'
+  +       '<p>Виттенберг, ад и европейские дворы: от Вагнера и старика без имени до Робина с украденной книгой. У каждой карточки — сцена, где герой появляется.</p>'
+  +       '<span class="card-link">Открыть словарь' + I.arrowR + '</span></a>'
+  +     '<a class="ref-card" href="#/o-piese.html"><span class="card-num">№ 2</span><h3>О пьесе и авторе</h3>'
+  +       '<p>Кто такой Марло, почему магия в пьесе даёт только заменители, зачем нужны комические сцены и что стоит держать в голове во время чтения.</p>'
+  +       '<span class="card-link">Читать о пьесе' + I.arrowR + '</span></a>'
+  +     '<a class="ref-card" href="#/posleslovie.html"><span class="card-num">№ 3</span><h3>Послесловие</h3>'
+  +       '<p>Немецкая народная книга 1587 года, два несогласных текста и легенды о представлениях, где дьяволов на сцене бывало на одного больше.</p>'
+  +       '<span class="card-link">Судьба текста' + I.arrowR + '</span></a>'
+  +   '</div>'
+  +   '<div class="editor-note"><h4>От редакции</h4>'
+  +     '<p>Деление на страницы — редакционное: кварто 1604 года не делило пьесу ни на акты, ни на сцены, и нумерация в современных изданиях расходится. Страницы содержат подробный пересказ по раннему тексту А и ключевые строки оригинала в новом переводе; полного текста русского перевода здесь нет. Цитаты сверены с кварто 1604 года, орфография осовременена.</p>'
+  +   '</div>'
+  + '</div></section>';
+}
+
+/* ================================================================
+   Страница чтения
+================================================================ */
+function sideTOC(current){
+  var done = readCount();
+  var links = CHAPTERS.map(function(ch, i){
+    return '<a href="#/' + ch.slug + '" class="' + (ch.slug === current ? 'current' : '') + '">'
+      + '<span class="n">' + pad(i + 1) + '</span><span>' + ch.title + '</span>'
+      + (isRead(ch.slug) ? I.check : '<span></span>') + '</a>';
+  }).join('');
+  return '<aside class="side" aria-label="Содержание издания">'
+    + '<p class="side-title">Содержание</p>'
+    + '<div class="side-progress"><div class="bar"><span style="width:' + Math.round(done / CHAPTERS.length * 100) + '%"></span></div>'
+    + '<p>Прочитано ' + done + ' из ' + CHAPTERS.length + ' страниц</p></div>'
+    + '<nav>' + links + '</nav>'
+    + '<div class="side-extra"><a href="#/personazhi.html">Герои и места</a><a href="#/o-piese.html">О пьесе и авторе</a><a href="#/index.html">На обложку</a></div>'
+    + '</aside>';
+}
+
+function chapterHTML(ch, i){
+  var prev = i > 0 ? CHAPTERS[i - 1] : null;
+  var next = i < CHAPTERS.length - 1 ? CHAPTERS[i + 1] : null;
+  var paras = ch.paras;
+  var body = '<p>' + paras[0] + '</p><p>' + paras[1] + '</p>'
+    + '<h2>' + ch.mid + '</h2>'
+    + paras.slice(2, 4).map(function(p){ return '<p>' + p + '</p>'; }).join('')
+    + '<div class="note"><p class="note-label">Деталь текста</p><h3>' + ch.note.title + '</h3><p>' + ch.note.text + '</p></div>'
+    + paras.slice(4).map(function(p){ return '<p>' + p + '</p>'; }).join('');
+
+  var pager = '<div class="pager">'
+    + (prev
+        ? '<a href="#/' + prev.slug + '"><span class="dir">' + I.arrowL + 'Предыдущая · ' + prev.label + '</span><h3>' + prev.title + '</h3><p>' + prev.place + ' · ' + mins(prev) + '</p></a>'
+        : '<a href="#/index.html"><span class="dir">' + I.arrowL + 'Обложка</span><h3>Оглавление</h3><p>Все тринадцать страниц и справочное</p></a>')
+    + (next
+        ? '<a class="next" href="#/' + next.slug + '"><span class="dir">Следующая · ' + next.label + I.arrowR + '</span><h3>' + next.title + '</h3><p>' + next.place + ' · ' + mins(next) + '</p></a>'
+        : '<a class="next" href="#/personazhi.html"><span class="dir">Справочное' + I.arrowR + '</span><h3>Герои и места</h3><p>Виттенберг, ад и европейские дворы</p></a>')
+    + '</div>';
+
+  return '<section class="read-shell"><div class="wrap"><div class="read-layout">'
+    + sideTOC(ch.slug)
+    + '<article class="article rise">'
+    +   '<button class="btn btn-ghost mobile-toc" data-action="open-toc">' + I.list + 'Содержание · страница ' + (i + 1) + ' из ' + CHAPTERS.length + '</button>'
+    +   '<nav class="breadcrumb" aria-label="Путь"><a href="#/index.html">Оглавление</a><span class="sep">/</span><span>' + GROUPS[ch.group].title + '</span><span class="sep">/</span><span>Страница ' + (i + 1) + '</span></nav>'
+    +   '<header class="chapter-head"><span class="watermark" aria-hidden="true">' + pad(i + 1) + '</span>'
+    +     '<p class="eyebrow">' + ch.label + ' · ' + mins(ch) + ' чтения</p>'
+    +     '<h1>' + ch.title + '</h1>'
+    +     '<p class="dek">' + ch.dek + '</p>'
+    +   '</header>'
+    +   '<div class="meta-grid">'
+    +     '<div><p class="meta-label">Место</p><p class="meta-value">' + ch.place + '</p></div>'
+    +     '<div><p class="meta-label">Время</p><p class="meta-value">' + ch.time + '</p></div>'
+    +     '<div><p class="meta-label">Действующие лица</p><div class="chips">'
+    +       ch.cast.map(function(n){ return '<a href="' + castLink(n) + '">' + n + '</a>'; }).join('')
+    +     '</div></div>'
+    +   '</div>'
+    +   '<figure class="key-quote" style="margin-left:0;margin-right:0">'
+    +     '<blockquote class="quote-en" style="margin:0">' + ch.quote.en.split('|').join('<br>') + '</blockquote>'
+    +     '<p class="quote-ru">' + ch.quote.ru + '</p>'
+    +     '<figcaption class="quote-who">' + ch.quote.who + ' · текст 1604 года</figcaption>'
+    +   '</figure>'
+    +   '<div class="article-body">' + body + '</div>'
+    +   '<p class="end-mark" aria-hidden="true">✦ ✦ ✦</p>'
+    +   '<div class="finish"><p><strong>Страница ' + (i + 1) + ' из ' + CHAPTERS.length + '</strong>'
+    +     (next ? 'Дальше — «' + next.title + '».' : 'На этом срок договора и издание заканчиваются.') + '</p>'
+    +     '<div class="finish-actions">'
+    +       '<button class="btn btn-ghost' + (isMarked(ch.slug) ? ' is-active' : '') + '" data-action="bookmark" data-slug="' + ch.slug + '">' + I.bookmark + (isMarked(ch.slug) ? 'В закладках' : 'В закладки') + '</button>'
+    +       '<button class="btn btn-ghost' + (isRead(ch.slug) ? ' is-active' : '') + '" id="read-btn" data-action="read-toggle" data-slug="' + ch.slug + '">' + I.check + (isRead(ch.slug) ? 'Прочитано' : 'Отметить прочитанной') + '</button>'
+    +       '<button class="btn btn-ghost" data-action="copy-link" title="Скопировать ссылку на страницу">' + I.link + '</button>'
+    +     '</div></div>'
+    +   pager
+    +   '<p class="kbd-hint">Листайте страницы клавишами <kbd>←</kbd> и <kbd>→</kbd> · поиск — <kbd>/</kbd></p>'
+    + '</article>'
+    + '</div></div></section>';
+}
+
+/* ================================================================
+   Герои и места
+================================================================ */
+function charactersHTML(){
+  var groups = CHARACTERS.map(function(g){
+    var cards = g.items.map(function(c){
+      var target = chapterBySlug(c.link);
+      return '<article class="char-card" id="card-' + c.id + '" data-search="' + esc((c.name + ' ' + c.role + ' ' + c.text).toLowerCase()) + '">'
+        + '<p class="role">' + c.role + '</p><h3>' + c.name + '</h3><p>' + c.text + '</p>'
+        + '<a class="char-link" href="#/' + c.link + '">' + (target ? target.ch.title : 'К тексту') + I.arrowR + '</a></article>';
+    }).join('');
+    return '<section class="char-group"><div class="char-group-head"><h2>' + g.group + '</h2><span>' + g.sub + '</span></div>'
+      + '<div class="char-grid">' + cards + '</div></section>';
+  }).join('');
+
+  return '<div class="wrap">'
+    + '<header class="page-head rise"><p class="eyebrow">Словарь издания</p>'
+    + '<h1>Герои <em>и места</em></h1>'
+    + '<p>Виттенберг, силы за пределами кабинета и европейские дворы, где заказывают чудеса. Последняя группа — места, включая то единственное, у которого, по словам Мефистофеля, нет адреса.</p>'
+    + '<label class="filter-box">' + I.search + '<input id="char-filter" type="search" placeholder="Найти героя или место…" aria-label="Найти героя или место"></label>'
+    + '</header>'
+    + groups
+    + '<div class="editor-note" style="margin-bottom:90px"><h4>Примечание</h4><p>Имена даны в привычной русской форме: Мефистофель вместо английского Mephistopheles, Вельзевул, Вальдес, Ванхольт. Действующие лица поздних вставок — Бенволио, пленённый Бруно, возчики из трактира — в словарь не вошли: издание следует раннему тексту 1604 года.</p></div>'
+    + '</div>';
+}
+
+/* ================================================================
+   О пьесе
+================================================================ */
+function aboutHTML(){
+  var timeline = [
+    ['1587', 'Народная книга', 'Во Франкфурте выходит «Historia von D. Johann Fausten» — проповедь и каталог проделок в одном переплёте.'],
+    ['1592', 'Английский перевод', 'Самое раннее сохранившееся издание перевода, подписанного инициалами P. F. Отсюда Марло берёт сюжет.'],
+    ['ок. 1592', 'Пьеса', 'Точная дата неизвестна: «Фауста» относят к концу 1580-х или началу 1590-х, к последним годам Марло.'],
+    ['1593', 'Смерть Марло', 'Поэт двадцати девяти лет убит в Дептфорде при обстоятельствах, о которых спорят до сих пор.'],
+    ['1594', 'Сцена', 'Дневник Хенсло: труппа адмирала регулярно играет «доктора Фостоса»; позже в описи её реквизита появится дракон.'],
+    ['1602', 'Дополнения', 'Хенсло платит четыре фунта Роули и Бёрду за вставки к пьесе. Комические сцены начинают расти.'],
+    ['1604', 'Текст А', 'Первое издание, короткий текст. На нём основано наше чтение.'],
+    ['1616', 'Текст В', 'Расширенная версия, примерно на треть длиннее. Спор о том, какая ближе к Марло, шёл весь XX век.']
+  ].map(function(t){
+    return '<div class="time-row"><span class="year">' + t[0] + '</span><p><strong>' + t[1] + '</strong>' + t[2] + '</p></div>';
+  }).join('');
+
+  return '<div class="wrap">'
+    + '<header class="page-head rise"><p class="eyebrow">О пьесе и авторе</p>'
+    + '<h1>Человек, которому<br>мало <em>всех наук</em></h1>'
+    + '<p>Кристофер Марло прожил двадцать девять лет и успел изменить английский театр так, что Шекспиру осталось продолжить. «Доктор Фауст» — его самая личная пьеса: трагедия учёного, написанная учёным.</p>'
+    + '</header>'
+    + '<div class="about-grid"><div class="prose">'
+    +   '<h2>Марло</h2>'
+    +   '<p>Сын кентерберийского сапожника, Марло получил стипендию в Кембридже и должен был стать священником — вместо этого он стал драматургом и, по некоторым данным, человеком Тайного совета: университету однажды пришлось напомнить, что его отлучки были на пользу королеве. «Тамерлан» сделал его знаменитым раньше, чем Шекспир написал первую пьесу; белый стих Марло современники называли «могучей строкой», и это не метафора вежливости.</p>'
+    +   '<p>В мае 1593 года его арестовали по обвинению в вольнодумстве, а через десять дней он был убит ножом в дептфордском доме вдовы Булл. Официальная версия — ссора из-за счёта; остальные версии заполняют уже четыреста лет. Для «Фауста» важно другое: пьесу о цене запретного знания написал человек, который точно знал, как выглядят настоящие обвинения.</p>'
+    +   '<h2>Что обещает магия и что она даёт</h2>'
+    +   '<p>Главный приём пьесы — бухгалтерия. В кабинете Фауст мечтает о латунной стене вокруг Германии и тайнах всех королей; получает он две книги, домашний спектакль грехов, обед у папы, тень Александра, сорок талеров за лошадь из сена и блюдо винограда. Ад ни разу не нарушает договор — он просто исполняет желания буквально и в виде заменителей. Жены не будет, будут куртизанки; воскресения не будет, будут тени; ответа о Творце не будет, будет представление.</p>'
+    +   '<p>Поэтому трагедия Марло не о том, что герой захотел слишком многого. Она о том, как быстро человек соглашается на меньшее и называет это довольством. «О, как это зрелище усладило мою душу!» — говорит Фауст после парада грехов, и зал понимает: срок ещё почти цел, а душа уже разменена.</p>'
+    +   '<h2>Зачем нужны клоуны</h2>'
+    +   '<p>Комические сцены долго считали балластом для толпы, и часть их действительно дописали другие руки. Но в построении пьесы они необходимы. Вагнер затаскивает клоуна в услужение на семь лет — пародия на договор. Робин с украденной книгой вызывает Мефистофеля из Константинополя — доказательство, что учёность не давала доктору особой власти. Смех в «Фаусте» работает как зеркало, поставленное под углом: в нём герой виден без латыни.</p>'
+    +   '<h2>Что держать в голове</h2>'
+    +   '<ul>'
+    +     '<li>Отчаяние страшнее греха. Фауста удерживает не магия, а убеждённость, что возвращаться некуда, — хотя старик и ангелы твердят обратное.</li>'
+    +     '<li>Мефистофель не врёт. Проверьте: дьявол в пьесе ни разу не говорит неправды, в отличие от героя, который подделывает цитаты с первой сцены.</li>'
+    +     '<li>Время — настоящее действующее лицо. Двадцать четыре года сжимаются в монтаж фокусов, а последний час длится почти по-настоящему.</li>'
+    +     '<li>Мораль не вмещает человека. Хор выносит приговор в прологе и эпилоге, но между ними Марло заставляет зал сострадать осуждённому.</li>'
+    +   '</ul>'
+    +   '<h2>Как читать это издание</h2>'
+    +   '<p>Страницы идут за действием раннего текста 1604 года и делят пьесу на эпизоды, а не на акты: кварто делений не содержало, и современные издатели расставляют их по-разному. Ключевые строки даны в оригинале с новым переводом; если захочется самого текста целиком, логично продолжить с русских переводов Натальи Амосовой или Евгении Бируковой — а потом вернуться к последнему монологу по-английски.</p>'
+    +   '<a class="btn btn-dark" href="#/prolog.html">' + I.book + 'Перейти к прологу</a>'
+    + '</div>'
+    + '<aside class="timeline-card"><p class="eyebrow">Хроника</p><h3 style="margin-top:16px">От народной книги<br>до двух текстов</h3>' + timeline + '</aside>'
+    + '</div></div>';
+}
+
+function notFoundHTML(){
+  return '<div class="wrap"><header class="page-head" style="padding-bottom:110px">'
+    + '<p class="eyebrow">Такой страницы нет</p><h1>Круг <em>разомкнут</em></h1>'
+    + '<p>Адрес не совпал ни с одной страницей издания. Возможно, Мефистофель снова явился не туда — с ним это случалось.</p>'
+    + '<div class="hero-buttons"><a class="btn btn-dark" href="#/index.html">К оглавлению</a>'
+    + '<button class="btn btn-ghost" data-action="open-search">Найти по тексту</button></div>'
+    + '</header></div>';
+}
+
+/* ================================================================
+   Маршрутизация: у каждой страницы свой адрес
+================================================================ */
+var currentSlug = 'index.html';
+var pendingResume = null;
+
+function parseRoute(){
+  var h = location.hash.replace(/^#\/?/, '');
+  var parts = h.split('?');
+  return { slug: parts[0] || 'index.html', params: new URLSearchParams(parts[1] || '') };
+}
+
+function render(opts){
+  opts = opts || {};
+  var route = parseRoute();
+  currentSlug = route.slug;
+  closeOverlays();
+  var app = document.getElementById('app');
+  var found = chapterBySlug(route.slug);
+  var title = 'Доктор Фауст — Кристофер Марло';
+
+  if (route.slug === 'index.html') app.innerHTML = homeHTML();
+  else if (found){
+    app.innerHTML = chapterHTML(found.ch, found.i);
+    title = found.ch.title + ' — Доктор Фауст · Марло';
+    state.last = { slug: found.ch.slug, at: Date.now() };
+    save();
+  }
+  else if (route.slug === 'personazhi.html'){ app.innerHTML = charactersHTML(); title = 'Герои и места — Доктор Фауст · Марло'; }
+  else if (route.slug === 'o-piese.html'){ app.innerHTML = aboutHTML(); title = 'О пьесе и авторе — Доктор Фауст · Марло'; }
+  else app.innerHTML = notFoundHTML();
+
+  document.title = title;
+  updateHeader();
+
+  if (typeof opts.keepScroll === 'number') window.scrollTo(0, opts.keepScroll);
+  else if (pendingResume === route.slug && state.positions[route.slug]){
+    window.scrollTo(0, state.positions[route.slug]);
+  } else window.scrollTo(0, 0);
+  pendingResume = null;
+
+  /* боковое содержание подкручивается к текущей странице */
+  var side = app.querySelector('.side'), cur = app.querySelector('.side a.current');
+  if (side && cur) side.scrollTop = Math.max(0, cur.offsetTop - 150);
+
+  /* переход к карточке героя из главы */
+  var focus = route.params.get('focus');
+  if (focus){
+    var card = document.getElementById('card-' + focus);
+    if (card) setTimeout(function(){
+      card.scrollIntoView({ behavior:'smooth', block:'center' });
+      card.classList.add('flash');
+    }, 60);
+  }
+  var filter = document.getElementById('char-filter');
+  if (filter) filter.addEventListener('input', function(){
+    var q = filter.value.trim().toLowerCase();
+    document.querySelectorAll('.char-card').forEach(function(c){
+      c.hidden = !!q && c.dataset.search.indexOf(q) === -1;
+    });
+    document.querySelectorAll('.char-group').forEach(function(g){
+      g.style.display = g.querySelector('.char-card:not([hidden])') ? '' : 'none';
+    });
+  });
+  updateProgress();
+}
+
+function updateHeader(){
+  document.getElementById('header-actions').innerHTML =
+      '<button class="icon-btn" data-action="open-search" aria-label="Поиск по изданию" title="Поиск (/)">' + I.search + '</button>'
+    + '<button class="icon-btn" data-action="open-bookmarks" aria-label="Закладки" title="Закладки">' + I.bookmark
+    +   '<span class="badge"' + (state.bookmarks.length ? '' : ' hidden') + '>' + state.bookmarks.length + '</span></button>'
+    + '<button class="icon-btn" data-action="open-settings" aria-label="Настройки чтения" title="Тема и размер текста">' + I.sliders + '</button>'
+    + '<button class="icon-btn" data-action="open-toc" aria-label="Содержание" title="Содержание">' + I.list + '</button>';
+  document.querySelectorAll('[data-nav]').forEach(function(a){
+    a.classList.toggle('active', a.dataset.nav === currentSlug || (a.dataset.nav === 'index.html' && !!chapterBySlug(currentSlug)));
+  });
+}
+
+/* ================================================================
+   Панели: содержание, закладки, настройки
+================================================================ */
+var drawerMode = null;
+
+function openDrawer(mode){
+  drawerMode = mode;
+  renderDrawer();
+  document.getElementById('overlay').classList.add('open');
+  var d = document.getElementById('drawer');
+  d.classList.add('open');
+  d.setAttribute('aria-hidden', 'false');
+  document.body.classList.add('locked');
+}
+function closeOverlays(){
+  drawerMode = null;
+  document.getElementById('overlay').classList.remove('open');
+  var d = document.getElementById('drawer');
+  d.classList.remove('open');
+  d.setAttribute('aria-hidden', 'true');
+  document.getElementById('search-modal').classList.remove('open');
+  document.body.classList.remove('locked');
+}
+
+function segmented(key, options){
+  return '<div class="segmented">' + options.map(function(o){
+    return '<button data-action="setting" data-key="' + key + '" data-value="' + o[0] + '" class="' + (state[key] === o[0] ? 'active' : '') + '">' + o[1] + '</button>';
+  }).join('') + '</div>';
+}
+
+function renderDrawer(){
+  var d = document.getElementById('drawer');
+  var head = function(t){
+    return '<div class="drawer-head"><h2>' + t + '</h2><button class="icon-btn" data-action="close" aria-label="Закрыть">' + I.x + '</button></div>';
+  };
+  if (drawerMode === 'toc'){
+    var body = GROUPS.map(function(g, gi){
+      return '<p class="drawer-sub">' + g.num + ' · ' + g.title + '</p>'
+        + CHAPTERS.map(function(ch, i){
+            if (ch.group !== gi) return '';
+            return '<a class="drawer-link" href="#/' + ch.slug + '"><span class="n">' + pad(i + 1) + '</span>'
+              + '<span><strong>' + ch.title + '</strong><small>' + ch.label + ' · ' + mins(ch) + '</small></span>'
+              + (isRead(ch.slug) ? I.check : '<span></span>') + '</a>';
+          }).join('');
+    }).join('');
+    d.innerHTML = head('Содержание') + '<div class="drawer-body">'
+      + '<p class="hint">Тринадцать страниц от пролога до послесловия. Галочка — страница прочитана.</p>'
+      + body
+      + '<p class="drawer-sub">Справочное</p>'
+      + '<a class="drawer-link" href="#/personazhi.html"><span class="n">✦</span><span><strong>Герои и места</strong><small>Словарь издания</small></span><span></span></a>'
+      + '<a class="drawer-link" href="#/o-piese.html"><span class="n">✦</span><span><strong>О пьесе и авторе</strong><small>Марло, хроника, как читать</small></span><span></span></a>'
+      + '<a class="drawer-link" href="#/index.html"><span class="n">✦</span><span><strong>Обложка и оглавление</strong><small>Начало издания</small></span><span></span></a>'
+      + '</div>';
+  }
+  else if (drawerMode === 'bookmarks'){
+    var items = state.bookmarks.map(function(slug){
+      var f = chapterBySlug(slug);
+      if (!f) return '';
+      return '<div class="bookmark-item"><a href="#/' + slug + '"><strong>' + f.ch.title + '</strong>'
+        + '<small>' + f.ch.label + ' · ' + f.ch.place + '<br>' + f.ch.dek + '</small></a>'
+        + '<button class="icon-btn" data-action="bookmark" data-slug="' + slug + '" aria-label="Убрать закладку">' + I.x + '</button></div>';
+    }).join('');
+    d.innerHTML = head('Закладки') + '<div class="drawer-body">'
+      + (items
+          ? '<p class="hint">Страницы, к которым вы решили вернуться. В отличие от Фауста, вы можете сделать это в любой момент.</p>' + items
+          : '<div class="empty">' + I.bookmark + '<p>Пока пусто.<br>Кнопка «В закладки» стоит в конце каждой страницы чтения.</p></div>')
+      + '</div>';
+  }
+  else if (drawerMode === 'settings'){
+    var themes = [
+      ['paper','Светлая','#f5f1e8','#211c16'],
+      ['sepia','Бумага','#e7d9bc','#34261a'],
+      ['night','Ночь','#191611','#ece1cd']
+    ].map(function(t){
+      return '<button class="theme-opt' + (state.theme === t[0] ? ' active' : '') + '" data-action="setting" data-key="theme" data-value="' + t[0] + '">'
+        + '<span class="swatch" style="background:' + t[2] + ';color:' + t[3] + '">Аа</span>' + t[1] + '</button>';
+    }).join('');
+    d.innerHTML = head('Настройки чтения') + '<div class="drawer-body">'
+      + '<p class="hint">Всё применяется сразу и запоминается — в том числе на завтра.</p>'
+      + '<div class="setting-block"><h3>Тема</h3><div class="theme-grid">' + themes + '</div></div>'
+      + '<div class="setting-block"><h3>Размер текста</h3><div class="size-row">'
+      +   '<button class="size-btn small" data-action="font" data-delta="-1" aria-label="Мельче">А</button>'
+      +   '<div class="size-value">' + state.font + '<small>пунктов</small></div>'
+      +   '<button class="size-btn big" data-action="font" data-delta="1" aria-label="Крупнее">А</button></div></div>'
+      + '<div class="setting-block"><h3>Интервал между строками</h3>'
+      +   segmented('leading', [['compact','Плотный'],['normal','Обычный'],['spacious','Просторный']]) + '</div>'
+      + '<div class="setting-block"><h3>Ширина колонки</h3>'
+      +   segmented('width', [['narrow','Узкая'],['normal','Обычная'],['wide','Широкая']]) + '</div>'
+      + '<div class="setting-block"><h3>Шрифт текста</h3>'
+      +   segmented('typeface', [['serif','С засечками'],['sans','Без засечек']]) + '</div>'
+      + '<div class="setting-block"><h3>Так будет выглядеть страница</h3>'
+      +   '<div class="preview">Срок идёт, а чудеса мельчают, и мельчание это и есть сюжет второй половины пьесы.</div></div>'
+      + '<button class="danger" data-action="clear-progress">Сбросить прогресс и закладки</button>'
+      + '</div>';
+  }
+}
+
+/* ================================================================
+   Поиск по страницам и словарю
+================================================================ */
+function highlight(text, q){
+  var e = esc(text);
+  var pattern = esc(q).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return e.replace(new RegExp('(' + pattern + ')', 'gi'), '<mark>$1</mark>');
+}
+function snippet(text, q){
+  var idx = text.toLowerCase().indexOf(q.toLowerCase());
+  if (idx < 0) return text.slice(0, 170) + '…';
+  var start = Math.max(0, idx - 75), end = Math.min(text.length, idx + q.length + 110);
+  return (start > 0 ? '…' : '') + text.slice(start, end).trim() + (end < text.length ? '…' : '');
+}
+function searchResults(q){
+  q = q.trim();
+  if (q.length < 2){
+    return '<div class="s-hint">Ищет по всем тринадцати страницам и словарю героев. Попробуйте, например:'
+      + '<div class="s-chips">' + ['Елена','кровь','виноград','ад','старик','полночь','тени'].map(function(w){
+          return '<button data-action="search-chip" data-q="' + w + '">' + w + '</button>';
+        }).join('') + '</div></div>';
+  }
+  var low = q.toLowerCase(), out = [];
+  CHAPTERS.forEach(function(ch, i){
+    var text = [ch.title, ch.dek, ch.place, ch.cast.join(', '), ch.paras.join(' '), ch.note.title, ch.note.text, ch.quote.en, ch.quote.ru].join(' ');
+    if (text.toLowerCase().indexOf(low) > -1){
+      var body = ch.paras.join(' ');
+      out.push('<a class="search-item" href="#/' + ch.slug + '"><small>Страница ' + (i + 1) + ' · ' + ch.label + '</small>'
+        + '<strong>' + highlight(ch.title, q) + '</strong><p>' + highlight(snippet(body.toLowerCase().indexOf(low) > -1 ? body : ch.dek, q), q) + '</p></a>');
+    }
+  });
+  CHARACTERS.forEach(function(g){ g.items.forEach(function(c){
+    if ((c.name + ' ' + c.role + ' ' + c.text).toLowerCase().indexOf(low) > -1){
+      out.push('<a class="search-item" href="#/personazhi.html?focus=' + c.id + '"><small>Герои и места · ' + g.group + '</small>'
+        + '<strong>' + highlight(c.name, q) + '</strong><p>' + highlight(snippet(c.text, q), q) + '</p></a>');
+    }
+  }); });
+  return out.length ? out.slice(0, 14).join('')
+    : '<div class="s-hint">Ничего не нашлось. Мефистофель в таких случаях показывает представление, а мы честно скажем: попробуйте другое слово.</div>';
+}
+function openSearch(){
+  var m = document.getElementById('search-modal');
+  m.innerHTML = '<div class="search-box"><div class="search-input-wrap">' + I.search
+    + '<input id="search-input" type="search" placeholder="Поиск по пьесе…" aria-label="Поиск по пьесе" autocomplete="off">'
+    + '<button class="icon-btn" data-action="close" aria-label="Закрыть поиск">' + I.x + '</button></div>'
+    + '<div class="search-results" id="search-results">' + searchResults('') + '</div></div>';
+  m.classList.add('open');
+  document.body.classList.add('locked');
+  var input = document.getElementById('search-input');
+  input.focus();
+  input.addEventListener('input', function(){
+    document.getElementById('search-results').innerHTML = searchResults(input.value);
+  });
+  m.onclick = function(e){ if (e.target === m) closeOverlays(); };
+}
+
+/* ================================================================
+   Действия
+================================================================ */
+document.addEventListener('click', function(e){
+  var link = e.target.closest('a[href^="#/"]');
+  if (link) closeOverlays();
+
+  var b = e.target.closest('[data-action]');
+  if (!b) return;
+  var action = b.dataset.action;
+
+  if (action === 'open-search') openSearch();
+  else if (action === 'open-toc') openDrawer('toc');
+  else if (action === 'open-bookmarks') openDrawer('bookmarks');
+  else if (action === 'open-settings') openDrawer('settings');
+  else if (action === 'close') closeOverlays();
+  else if (action === 'scroll-contents'){
+    var c = document.getElementById('contents');
+    if (c) c.scrollIntoView({ behavior:'smooth' });
+  }
+  else if (action === 'continue' && state.last){
+    pendingResume = state.last.slug;
+    if (currentSlug === state.last.slug) render();
+    else location.hash = '/' + state.last.slug;
+  }
+  else if (action === 'bookmark'){
+    var slug = b.dataset.slug, at = state.bookmarks.indexOf(slug);
+    if (at > -1){ state.bookmarks.splice(at, 1); toast('Закладка убрана'); }
+    else { state.bookmarks.push(slug); toast('Страница сохранена в закладки'); }
+    save(); updateHeader();
+    if (drawerMode) renderDrawer(); else render({ keepScroll: window.scrollY });
+  }
+  else if (action === 'read-toggle'){
+    var s2 = b.dataset.slug, at2 = state.read.indexOf(s2);
+    if (at2 > -1) state.read.splice(at2, 1); else state.read.push(s2);
+    save(); render({ keepScroll: window.scrollY });
+  }
+  else if (action === 'copy-link'){
+    var url = location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('Ссылка на страницу скопирована'); },
+        function(){ toast(url); });
+    } else toast(url);
+  }
+  else if (action === 'setting'){
+    state[b.dataset.key] = b.dataset.value;
+    save(); applySettings(); renderDrawer();
+  }
+  else if (action === 'font'){
+    state.font = Math.min(24, Math.max(17, state.font + Number(b.dataset.delta)));
+    save(); applySettings(); renderDrawer();
+  }
+  else if (action === 'search-chip'){
+    var input = document.getElementById('search-input');
+    input.value = b.dataset.q;
+    document.getElementById('search-results').innerHTML = searchResults(b.dataset.q);
+    input.focus();
+  }
+  else if (action === 'clear-progress'){
+    if (confirm('Сбросить прочитанные страницы, закладки и место чтения?')){
+      state.read = []; state.bookmarks = []; state.last = null; state.positions = {};
+      save(); closeOverlays(); render(); toast('Прогресс сброшен — срок начался заново');
+    }
+  }
+});
+document.getElementById('overlay').addEventListener('click', closeOverlays);
+
+document.addEventListener('keydown', function(e){
+  var typing = /INPUT|TEXTAREA/.test(document.activeElement.tagName);
+  if (e.key === 'Escape'){ closeOverlays(); return; }
+  if (typing) return;
+  if (e.key === '/'){ e.preventDefault(); openSearch(); return; }
+  var f = chapterBySlug(currentSlug);
+  if (!f || drawerMode || document.getElementById('search-modal').classList.contains('open')) return;
+  if (e.key === 'ArrowRight' && f.i < CHAPTERS.length - 1) location.hash = '/' + CHAPTERS[f.i + 1].slug;
+  if (e.key === 'ArrowLeft' && f.i > 0) location.hash = '/' + CHAPTERS[f.i - 1].slug;
+});
+
+/* ================================================================
+   Прогресс прокрутки, автоотметка и запоминание места
+================================================================ */
+var ticking = false;
+function updateProgress(){
+  var h = document.documentElement;
+  var max = h.scrollHeight - h.clientHeight;
+  var pct = max > 0 ? Math.min(100, Math.max(0, window.scrollY / max * 100)) : 0;
+  document.getElementById('progress').style.width = pct + '%';
+
+  var f = chapterBySlug(currentSlug);
+  if (f && max > 300){
+    state.positions[currentSlug] = Math.round(window.scrollY);
+    if (pct > 86 && !isRead(currentSlug)){
+      state.read.push(currentSlug);
+      var btn = document.getElementById('read-btn');
+      if (btn){ btn.classList.add('is-active'); btn.innerHTML = I.check + 'Прочитано'; }
+      toast('Страница ' + (f.i + 1) + ' прочитана · ' + readCount() + ' из ' + CHAPTERS.length);
+    }
+    save();
+  }
+}
+window.addEventListener('scroll', function(){
+  if (!ticking){
+    ticking = true;
+    requestAnimationFrame(function(){ updateProgress(); ticking = false; });
+  }
+}, { passive:true });
+
+/* ================================================================
+   Запуск
+================================================================ */
+applySettings();
+if (!location.hash) history.replaceState(null, '', '#/index.html');
+window.addEventListener('hashchange', function(){ render(); });
+render();
+</script>
+</body>
+</html>
