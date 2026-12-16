@@ -1,0 +1,14 @@
+:root{--bg:#111a2b;--fg:#d9dde4;--mut:#8d9ab0;--line:#2b3852;--acc:#d8b56a;--s:19px;color-scheme:dark}
+:root.light{--bg:#e8ebef;--fg:#1c2433;--mut:#566178;--line:#c2c9d4;--acc:#7a2331;color-scheme:light}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:var(--s)/1.7 "Old Standard TT",Georgia,serif;min-height:100vh;display:flex;flex-direction:column}
+a{color:var(--acc)}header,.pager{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;padding:14px 5vw;font-size:16px;border-bottom:1px solid var(--line)}
+nav{display:flex;flex-wrap:wrap;gap:12px;align-items:center}button{font:inherit;background:none;color:inherit;border:1px solid var(--line);border-radius:4px;cursor:pointer}
+main{flex:1;width:100%;max-width:38em;margin:auto;padding:32px 20px}h1{font-weight:400;line-height:1.2;text-align:center}
+article p{margin:0;text-indent:1.5em;text-align:justify;hyphens:auto}.poem{margin:1em 2em;font-style:italic}.poem p{text-indent:0;text-align:left}a.note{font-size:.7em;vertical-align:super}
+.pager{border:0;border-top:1px solid var(--line)}.bar{height:4px}.bar i{display:block;height:100%;background:var(--stain,#a3222f)}
+.hero{display:flex;flex-wrap:wrap;gap:36px;justify-content:center;align-items:center;text-align:center}.hero img{width:230px;max-width:80%;box-shadow:0 0 60px #9fb8e055}.hero h1{font-size:2.4em;max-width:8em}
+.btn{display:inline-block;border:1px solid var(--acc);padding:6px 18px;margin:4px;text-decoration:none}.btn[hidden]{display:none}.title{text-align:center}
+.grid{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:24px}.grid a{min-width:46px;border:1px solid var(--line);text-align:center;text-decoration:none}
+.toc{list-style:none;padding:0}.toc li{display:flex;gap:18px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.stain{display:inline-block;width:26px;height:21px;background:var(--stain);border-radius:58% 42% 63% 37%/45% 60% 40% 55%}
+.c1,.c2{--stain:#a3222f}.c3{--stain:#7d1f2b}.c4{--stain:#c4475a}.c5{--stain:#6e3b7e}.c6{--stain:#2f8f63}.c7{--stain:#8a5a3c}
