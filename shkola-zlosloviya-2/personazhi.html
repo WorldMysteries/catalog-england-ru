@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Герои и места — Школа злословия — Ричард Бринсли Шеридан</title>
+  <meta name="description" content="Подробный путеводитель по характерам комедии, расшифровка английских «говорящих» фамилий, светские кварталы Лондона и нравы георгианской эпохи.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;0,7..72,700;1,7..72,400&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('sheridan_theme');
+        if (t === 'sepia' || t === 'dark' || t === 'light') {
+          document.documentElement.setAttribute('data-theme', t);
+        }
+        var f = parseInt(localStorage.getItem('sheridan_font_size'), 10);
+        if (!isNaN(f) && f >= 15 && f <= 23) {
+          document.documentElement.style.setProperty('--reader-size', f + 'px');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/reader.css">
+</head>
+<body data-sheridan-page="personazhi" data-page-slug="personazhi" data-page-file="personazhi.html" data-page-title="Герои и места" data-reading-page="true">
+  
+    <div class="reading-progress-track" aria-hidden="true">
+      <div class="reading-progress-fill" id="progress-fill"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="brand-group">
+          <a class="brand-link" href="oglavlenie.html">
+            <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+            </svg>
+            <span>Школа злословия</span>
+          </a>
+          <nav class="header-nav" aria-label="Разделы издания">
+            <a href="oglavlenie.html" >Оглавление</a>
+            <a href="personazhi.html" aria-current="page">Герои и места</a>
+            <a href="o-piese.html" >О пьесе</a>
+          </nav>
+        </div>
+
+        <div class="header-controls">
+          <span class="page-counter" aria-label="Положение в книге">17 / 17</span>
+          <button type="button" class="ctrl-btn" data-drawer-open="true" aria-label="Открыть содержание">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="14" y2="17" />
+            </svg>
+            <span class="ctrl-label">Содержание</span>
+          </button>
+          
+      <button type="button" class="ctrl-btn" id="bookmark-toggle" aria-pressed="false" title="Сохранить закладку">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+        </svg>
+        <span class="ctrl-label">Закладка</span>
+      </button>
+          <div class="font-group" role="group" aria-label="Размер шрифта">
+            <button type="button" class="font-btn" id="font-dec" title="Уменьшить шрифт" aria-label="Уменьшить шрифт">A−</button>
+            <button type="button" class="font-btn" id="font-inc" title="Увеличить шрифт" aria-label="Увеличить шрифт">A+</button>
+          </div>
+          <div class="theme-pills" role="group" aria-label="Тема чтения">
+            <button type="button" class="theme-dot" data-set-theme="light" title="Светлая бумага" aria-label="Светлая тема">А</button>
+            <button type="button" class="theme-dot" data-set-theme="sepia" title="Тёплая сепия" aria-label="Сепия">А</button>
+            <button type="button" class="theme-dot" data-set-theme="dark" title="Ночной режим" aria-label="Тёмная тема">А</button>
+          </div>
+        </div>
+      </div>
+    </header>
+  
+  
+    <div class="drawer-backdrop" id="drawer-backdrop"></div>
+    <aside class="toc-drawer" id="toc-drawer" aria-hidden="true" aria-label="Содержание издания">
+      <div class="drawer-head">
+        <h2 class="drawer-title">Содержание</h2>
+        <button type="button" class="drawer-close" data-drawer-close="true" aria-label="Закрыть содержание">&times;</button>
+      </div>
+      <div class="drawer-body">
+        <p class="drawer-group-label">Издание</p>
+        <ul class="drawer-links">
+          <li>
+            <a class="drawer-link " href="oglavlenie.html">
+              <span>Обложка и оглавление</span>
+              <span class="drawer-status">главная</span>
+            </a>
+          </li>
+        </ul>
+        
+      <p class="drawer-group-label">Посвящение и Пролог</p>
+      <ul class="drawer-links">
+          <li>
+            <a class="drawer-link " href="prolog.html" data-page-slug="prolog">
+              <span>Пролог</span>
+              <span class="drawer-status">4 мин</span>
+            </a>
+          </li></ul>
+    
+      <p class="drawer-group-label">Действие I · Салон клеветы и старый муж</p>
+      <ul class="drawer-links">
+          <li>
+            <a class="drawer-link " href="dejstvie-1-1.html" data-page-slug="dejstvie-1-1">
+              <span>I.1 · Уборная леди Снируэлл</span>
+              <span class="drawer-status">6 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link " href="dejstvie-1-2.html" data-page-slug="dejstvie-1-2">
+              <span>I.2 · Горести сэра Питера</span>
+              <span class="drawer-status">4 мин</span>
+            </a>
+          </li></ul>
+    
+      <p class="drawer-group-label">Действие II · Супруги Тизл и урок злословия</p>
+      <ul class="drawer-links">
+          <li>
+            <a class="drawer-link " href="dejstvie-2-1.html" data-page-slug="dejstvie-2-1">
+              <span>II.1 · Ссора супругов Тизл</span>
+              <span class="drawer-status">5 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link " href="dejstvie-2-2.html" data-page-slug="dejstvie-2-2">
+              <span>II.2 · Урок злословия</span>
+              <span class="drawer-status">6 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link " href="dejstvie-2-3.html" data-page-slug="dejstvie-2-3">
+              <span>II.3 · Возвращение сэра Оливера</span>
+              <span class="drawer-status">4 мин</span>
+            </a>
+          </li></ul>
+    
+      <p class="drawer-group-label">Действие III · Возвращение дяди и мир повес</p>
+      <ul class="drawer-links">
+          <li>
+            <a class="drawer-link " href="dejstvie-3-1.html" data-page-slug="dejstvie-3-1">
+              <span>III.1 · Замысел с масками</span>
+              <span class="drawer-status">6 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link " href="dejstvie-3-2.html" data-page-slug="dejstvie-3-2">
+              <span>III.2 · Слуга Трип и ростовщик</span>
+              <span class="drawer-status">4 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link " href="dejstvie-3-3.html" data-page-slug="dejstvie-3-3">
+              <span>III.3 · Застолье у Чарльза</span>
+              <span class="drawer-status">6 мин</span>
+            </a>
+          </li></ul>
+    
+      <p class="drawer-group-label">Действие IV · Аукцион предков и сцена у ширмы</p>
+      <ul class="drawer-links">
+          <li>
+            <a class="drawer-link " href="dejstvie-4-1.html" data-page-slug="dejstvie-4-1">
+              <span>IV.1 · Аукцион предков</span>
+              <span class="drawer-status">6 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link " href="dejstvie-4-2.html" data-page-slug="dejstvie-4-2">
+              <span>IV.2 · Дар бедному Стэнли</span>
+              <span class="drawer-status">4 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link " href="dejstvie-4-3.html" data-page-slug="dejstvie-4-3">
+              <span>IV.3 · Сцена с ширмой</span>
+              <span class="drawer-status">9 мин</span>
+            </a>
+          </li></ul>
+    
+      <p class="drawer-group-label">Действие V · Маски сброшены</p>
+      <ul class="drawer-links">
+          <li>
+            <a class="drawer-link " href="dejstvie-5-1.html" data-page-slug="dejstvie-5-1">
+              <span>V.1 · Испытание Джозефа</span>
+              <span class="drawer-status">5 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link " href="dejstvie-5-2.html" data-page-slug="dejstvie-5-2">
+              <span>V.2 · Выдуманная дуэль</span>
+              <span class="drawer-status">6 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link " href="dejstvie-5-3.html" data-page-slug="dejstvie-5-3">
+              <span>V.3 · Развязка интриги</span>
+              <span class="drawer-status">6 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link " href="epilog.html" data-page-slug="epilog">
+              <span>Эпилог и послесловие</span>
+              <span class="drawer-status">4 мин</span>
+            </a>
+          </li></ul>
+    
+      <p class="drawer-group-label">Справочник издания</p>
+      <ul class="drawer-links">
+          <li>
+            <a class="drawer-link is-current" href="personazhi.html" data-page-slug="personazhi">
+              <span>Герои и места</span>
+              <span class="drawer-status">6 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link " href="o-piese.html" data-page-slug="o-piese">
+              <span>О пьесе</span>
+              <span class="drawer-status">5 мин</span>
+            </a>
+          </li></ul>
+    
+      </div>
+    </aside>
+  
+  
+    <main class="page-main">
+      <article class="reader-article">
+        <header class="article-header">
+          <nav class="article-breadcrumb" aria-label="Путь чтения">
+            <a href="oglavlenie.html">Оглавление</a>
+            <span aria-hidden="true">/</span>
+            <span>Справочник к комедии</span>
+          </nav>
+          <p class="article-eyebrow">Справочник к комедии</p>
+          <h1 class="article-title">Действующие лица, говорящие имена и Лондон 1770-х</h1>
+          
+        </header>
+
+        <div class="article-body">
+          
+      <div class="filter-bar" role="group" aria-label="Фильтр по группам">
+        <button type="button" class="filter-pill is-active" data-char-filter="all">Все персонажи и места</button>
+        <button type="button" class="filter-pill" data-char-filter="scandal">Школа злословия</button>
+        <button type="button" class="filter-pill" data-char-filter="surface">Семья Сэрфес</button>
+        <button type="button" class="filter-pill" data-char-filter="teazle">Дом Тизлов</button>
+        <button type="button" class="filter-pill" data-char-filter="london">Лондон 1770-х</button>
+      </div>
+
+      <section class="directory-group" data-char-group="scandal">
+        <h2 class="directory-heading">Кружок «Школы злословия»</h2>
+        <ul class="directory-grid">
+          <li class="directory-card" id="sneerwell">
+            <h3>Леди Снируэлл</h3>
+            <p class="directory-role">Sneerwell — «Язвительная насмешница»</p>
+            <p>Богатая молодая вдова и глава салона. Оскорблённая клеветой в юности, мстит всему миру, разрушая чужие союзы с помощью газетных уток и подложных писем; тайно влюблена в Чарльза.</p>
+          </li>
+          <li class="directory-card" id="candour">
+            <h3>Миссис Кэндер</h3>
+            <p class="directory-role">Candour — «Притворное чистосердечие»</p>
+            <p>Мастерство высшей светской клеветы: уничтожает репутации с кроткой улыбкой и слезой сочувствия, уверяя всех, что «ненавидит сплетни».</p>
+          </li>
+          <li class="directory-card" id="backbite">
+            <h3>Сэр Бенджамен Бэкбайт</h3>
+            <p class="directory-role">Backbite — «Кусающий за глаза»</p>
+            <p>Жеманный стихоплёт, претендент на руку Марии и соавтор злых эпиграмм, которые он с гордостью зачитывает в каждом доме.</p>
+          </li>
+          <li class="directory-card" id="crabtree">
+            <h3>Крэбтри</h3>
+            <p class="directory-role">Crabtree — «Дикая яблоня / колючий брюзга»</p>
+            <p>Язвительный дядюшка сэра Бенджамена, обожающий покровительствовать племяннику и превращать любую догадку в красочную небылицу о дуэлях и банкротствах.</p>
+          </li>
+          <li class="directory-card" id="snake">
+            <h3>Снейк</h3>
+            <p class="directory-role">Snake — «Змей»</p>
+            <p>Наёмный агент леди Снируэлл: подделывает письма и поставляет скандалы в «Таун энд Кантри». В финале перекупается вдвое дороже за правду — и умоляет не портить его репутацию негодяя.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="directory-group" data-char-group="surface">
+        <h2 class="directory-heading">Семья Сэрфес и друзья</h2>
+        <ul class="directory-grid">
+          <li class="directory-card" id="joseph">
+            <h3>Джозеф Сэрфес</h3>
+            <p class="directory-role">Surface — «Поверхность, видимость»</p>
+            <p>Старший брат, стяжавший славу «человека возвышенных чувств» и добродетели. На деле — холодный лицемер, охотник за приданым Марии и соблазнитель леди Тизл.</p>
+          </li>
+          <li class="directory-card" id="charles">
+            <h3>Чарльз Сэрфес</h3>
+            <p class="directory-role">Surface — «Незапятнанная прямота за блеском кутежей»</p>
+            <p>Младший брат: прослыл мотом, картёжником и должником, но обладает живым, верным и бескорыстным сердцем. Отказывается продать портрет дяди Оливера и отдаёт последние деньги бедняку Стэнли.</p>
+          </li>
+          <li class="directory-card" id="sir-oliver">
+            <h3>Сэр Оливер Сэрфес</h3>
+            <p class="directory-role">Дядя из Ост-Индии · «Премиум» и «Стэнли»</p>
+            <p>Богатый и добродушный набоб, вернувшийся в Англию после шестнадцати лет разлуки. Испытывает племянников в масках ростовщика Премиума и нищего родственника Стэнли.</p>
+          </li>
+          <li class="directory-card" id="careless">
+            <h3>Кэйрлесс и сэр Гарри Бэмпер</h3>
+            <p class="directory-role">Careless — «Беззаботный» · Bumper — «Полная чаша»</p>
+            <p>Весёлые приятели Чарльза по пирушкам. Кэйрлесс мастерски ведёт аукцион фамильных портретов со свёрнутой родословной в руках, а Бэмпер затягивает застольные здравицы.</p>
+          </li>
+          <li class="directory-card" id="moses">
+            <h3>Мозес и Трип</h3>
+            <p class="directory-role">Маклер и слуга Чарльза</p>
+            <p>Честный маклер Мозес помогает сэру Оливеру разыграть проверку; изысканный камердинер Трип (от <em>trip</em> — обмолвка, финт) пародирует барскую жизнь в долг, закладывая собственные кружева.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="directory-group" data-char-group="teazle">
+        <h2 class="directory-heading">Дом сэра Питера Тизла</h2>
+        <ul class="directory-grid">
+          <li class="directory-card" id="sir-peter">
+            <h3>Сэр Питер Тизл</h3>
+            <p class="directory-role">Teazle — «Репей, раздражительный ворчун»</p>
+            <p>Пожилой джентльмен, всю жизнь бывший убеждённым холостяком и на старости лет женившийся на юной провинциалке. Вспыльчив, ревнив, но искренне любит жену и благороден в сердце.</p>
+          </li>
+          <li class="directory-card" id="lady-teazle">
+            <h3>Леди Тизл</h3>
+            <p class="directory-role">Провинциалка в большом свете</p>
+            <p>Остроумная, живая, увлечённая блеском столицы. Тщеславие и ссоры с мужем приводят её за ширму в библиотеку Джозефа — откуда она выходит нравственно окрепшей и честной.</p>
+          </li>
+          <li class="directory-card" id="maria">
+            <h3>Мария</h3>
+            <p class="directory-role">Воспитанница сэра Питера</p>
+            <p>Богатая, сдержанная и проницательная девушка. Отвергает назойливость сэра Бенджамена и ханжество Джозефа, сохраняя тихую верность Чарльзу.</p>
+          </li>
+          <li class="directory-card" id="rowley">
+            <h3>Раули</h3>
+            <p class="directory-role">Rowley — от «row» (шум, тревога)</p>
+            <p>Старый управляющий покойного отца братьев Сэрфесов. Скромный хранитель здравого смысла и справедливости, помогающий сэру Оливеру вывести интриганов на чистую воду.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="directory-group" data-char-group="london">
+        <h2 class="directory-heading">Лондон 1770-х годов: места и приметы</h2>
+        <ul class="directory-grid">
+          <li class="directory-card">
+            <h3>Друри-Лейн</h3>
+            <p class="directory-role">Королевский театр</p>
+            <p>Главная драматическая сцена Лондона, совладельцем и руководителем которой Шеридан стал в 1776 году, сменив легендарного Дэвида Гаррика. Именно здесь 8 мая 1777 года прошла премьера «Школы злословия».</p>
+          </li>
+          <li class="directory-card">
+            <h3>Сент-Джеймс и Пикадилли</h3>
+            <p class="directory-role">Кварталы высшего света</p>
+            <p>Фешенебельный Вест-Энд с клубами, бальными залами и особняками аристократии, куда перебирается семья Тизл и где кипит жизнь светских салонов и карточных гостиных.</p>
+          </li>
+          <li class="directory-card">
+            <h3>Хроника сплетен и печать</h3>
+            <p class="directory-role">Газетные «параграфы»</p>
+            <p>Лондонские листки вроде <em>The Town and Country Magazine</em> процветали за счёт анонимных заметок под прозрачными инициалами — именно этим ремеслом промышляют Снейк и леди Снируэлл.</p>
+          </li>
+        </ul>
+      </section>
+    
+        </div>
+
+        
+
+        <nav class="chapter-nav" aria-label="Переход между сценами">
+          <a class="chapter-nav-card is-prev" href="epilog.html">
+        <span class="chapter-nav-dir">← Назад</span>
+        <span class="chapter-nav-title">Эпилог и послесловие</span>
+        <span class="chapter-nav-sub">Эпилог и Послесловие</span>
+      </a>
+          <a class="chapter-nav-card is-next" href="o-piese.html">
+        <span class="chapter-nav-dir">Далее →</span>
+        <span class="chapter-nav-title">О пьесе</span>
+        <span class="chapter-nav-sub">Об авторе и издании</span>
+      </a>
+        </nav>
+      </article>
+    </main>
+  
+  
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p><strong>«Школа злословия»</strong> (<em>The School for Scandal</em>) — Ричард Бринсли Шеридан, 1777. Полное читальное издание комедии в пяти действиях с прологом, эпилогом, заметками на полях и справочником действующих лиц.</p>
+        <p>Оригинальный английский текст находится в общественном достоянии; представленное издание включает живое русское литературное переложение сцен, исторический комментарий и аппарат примечаний. Выбранная тема оформления, размер шрифта и закладка сохраняются локально в вашем браузере.</p>
+        <nav class="footer-nav" aria-label="Навигация в подвале">
+          <a href="oglavlenie.html">Оглавление</a>
+          <a href="prolog.html">Начало чтения</a>
+          <a href="dejstvie-4-3.html">Сцена с ширмой</a>
+          <a href="personazhi.html">Герои и места</a>
+          <a href="o-piese.html">О пьесе</a>
+        </nav>
+      </div>
+    </footer>
+
+    <div class="fn-popover" id="fn-popover" role="dialog" aria-live="polite" aria-label="Примечание">
+      <div class="fn-popover-head">
+        <span class="fn-popover-title">Примечание</span>
+        <button type="button" class="fn-popover-close" aria-label="Закрыть примечание">&times;</button>
+      </div>
+      <div class="fn-popover-body"></div>
+    </div>
+
+    <div class="reader-toast" id="reader-toast" role="status" aria-live="polite"></div>
+  
+  <script src="assets/reader.js" defer></script>
+</body>
+</html>

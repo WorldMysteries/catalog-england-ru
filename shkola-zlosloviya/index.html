@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Школа злословия — Ричард Бринсли Шеридан</title>
+<meta name="description" content="Полное многостраничное издание комедии Ричарда Бринсли Шеридана «Школа злословия» (1777) в переводе Ч. Ветринского: 17 страниц чтения, примечания, словарь, поиск и три темы оформления.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%237e2230'/%3E%3Crect x='5' y='5' width='54' height='54' rx='7' fill='none' stroke='%23e8cfa0' stroke-width='1.5'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='34' font-weight='bold' fill='%23fcf9f0'%3E%D0%A8%3C/text%3E%3C/svg%3E">
+<script>(function(){try{var k='sheridan_scandal:';var t=localStorage.getItem(k+'theme');if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'night':'paper';}document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem(k+'fs');if(f!==null)document.documentElement.setAttribute('data-fs',f);}catch(e){document.documentElement.setAttribute('data-theme','paper');}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body class="page-home" data-page="index.html">
+<a class="skip-link" href="#content">Перейти к тексту</a>
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+<header class="top">
+  <div class="brand-wrap">
+    <button type="button" class="menu-btn" aria-label="Открыть оглавление" aria-controls="toc-drawer">
+      <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2.5 4.5h13M2.5 9h13M2.5 13.5h13"/></svg>
+      <span>Сцены</span>
+    </button>
+    <a class="brand" href="index.html">Школа злословия</a>
+  </div>
+  <nav class="links" aria-label="Разделы издания">
+      <a href="index.html" aria-current="page">Оглавление</a>
+      <a href="personazhi.html">Персонажи</a>
+      <a href="slovar.html">Словарь</a>
+      <a href="poisk.html">Поиск</a>
+      <a href="o-pese.html">О пьесе</a>
+  </nav>
+  <div class="tools">
+    <div class="seg" role="group" aria-label="Тема оформления">
+      <button type="button" data-set-theme="paper" aria-pressed="false">Бумага</button>
+      <button type="button" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+      <button type="button" data-set-theme="night" aria-pressed="false">Ночь</button>
+    </div>
+    <div class="seg" role="group" aria-label="Размер шрифта">
+      <button type="button" id="fs-down" aria-label="Уменьшить шрифт">А−</button>
+      <button type="button" id="fs-up" aria-label="Увеличить шрифт">А+</button>
+    </div>
+  </div>
+</header>
+<div class="drawer-backdrop" id="drawer-backdrop"></div>
+<aside class="drawer" id="toc-drawer" aria-label="Оглавление книги" aria-hidden="true">
+  <div class="drawer-head">
+    <p class="drawer-title">Оглавление</p>
+    <button type="button" class="drawer-close" aria-label="Закрыть оглавление">×</button>
+  </div>
+  <nav class="drawer-body">
+    <a href="index.html" data-nav="index.html"><span>Главная и закладки</span></a>
+    <div class="drawer-group">Вступление</div>
+    <a href="portret.html" data-nav="portret.html" data-page-slug="portret"><span>Портрет (посвящение)</span><span class="d-mark" aria-hidden="true">✓</span></a>
+    <a href="prolog.html" data-nav="prolog.html" data-page-slug="prolog"><span>Пролог</span><span class="d-mark" aria-hidden="true">✓</span></a>
+    <div class="drawer-group">Действие I</div>
+    <a href="act-1-1.html" data-nav="act-1-1.html" data-page-slug="act-1-1"><span>I.1. Уборная леди Снируэл</span><span class="d-mark" aria-hidden="true">✓</span></a>
+    <a href="act-1-2.html" data-nav="act-1-2.html" data-page-slug="act-1-2"><span>I.2. Сетования сэра Питера</span><span class="d-mark" aria-hidden="true">✓</span></a>
+    <div class="drawer-group">Действие II</div>
+    <a href="act-2-1.html" data-nav="act-2-1.html" data-page-slug="act-2-1"><span>II.1. Спор супругов Тизл</span><span class="d-mark" aria-hidden="true">✓</span></a>
+    <a href="act-2-2.html" data-nav="act-2-2.html" data-page-slug="act-2-2"><span>II.2. Заседание «Школы»</span><span class="d-mark" aria-hidden="true">✓</span></a>
+    <a href="act-2-3.html" data-nav="act-2-3.html" data-page-slug="act-2-3"><span>II.3. Возвращение сэра Оливера</span><span class="d-mark" aria-hidden="true">✓</span></a>
+    <div class="drawer-group">Действие III</div>
+    <a href="act-3-1.html" data-nav="act-3-1.html" data-page-slug="act-3-1"><span>III.1. План испытания</span><span class="d-mark" aria-hidden="true">✓</span></a>
+    <a href="act-3-2.html" data-nav="act-3-2.html" data-page-slug="act-3-2"><span>III.2. Лакей Трип</span><span class="d-mark" aria-hidden="true">✓</span></a>
+    <a href="act-3-3.html" data-nav="act-3-3.html" data-page-slug="act-3-3"><span>III.3. Пир у Чарльза</span><span class="d-mark" aria-hidden="true">✓</span></a>
+    <div class="drawer-group">Действие IV</div>
+    <a href="act-4-1.html" data-nav="act-4-1.html" data-page-slug="act-4-1"><span>IV.1. Аукцион портретов</span><span class="d-mark" aria-hidden="true">✓</span></a>
+    <a href="act-4-2.html" data-nav="act-4-2.html" data-page-slug="act-4-2"><span>IV.2. Прощённый повеса</span><span class="d-mark" aria-hidden="true">✓</span></a>
+    <a href="act-4-3.html" data-nav="act-4-3.html" data-page-slug="act-4-3"><span>IV.3. Сцена за ширмой</span><span class="d-mark" aria-hidden="true">✓</span></a>
+    <div class="drawer-group">Действие V</div>
+    <a href="act-5-1.html" data-nav="act-5-1.html" data-page-slug="act-5-1"><span>V.1. Визит «мистера Стэнли»</span><span class="d-mark" aria-hidden="true">✓</span></a>
+    <a href="act-5-2.html" data-nav="act-5-2.html" data-page-slug="act-5-2"><span>V.2. Слухи о дуэли</span><span class="d-mark" aria-hidden="true">✓</span></a>
+    <a href="act-5-3.html" data-nav="act-5-3.html" data-page-slug="act-5-3"><span>V.3. Разоблачение и финал</span><span class="d-mark" aria-hidden="true">✓</span></a>
+    <div class="drawer-group">Эпилог</div>
+    <a href="epilog.html" data-nav="epilog.html" data-page-slug="epilog"><span>Эпилог</span><span class="d-mark" aria-hidden="true">✓</span></a>
+    <div class="drawer-group">Справочник</div>
+    <a href="personazhi.html" data-nav="personazhi.html"><span>Действующие лица</span></a>
+    <a href="slovar.html" data-nav="slovar.html"><span>Словарь и примечания</span></a>
+    <a href="poisk.html" data-nav="poisk.html"><span>Поиск по тексту</span></a>
+    <a href="o-pese.html" data-nav="o-pese.html"><span>О пьесе и издании</span></a>
+  </nav>
+</aside>
+<main id="content" class="home">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="author">Ричард Бринсли Шеридан</p>
+      <h1>Школа злословия</h1>
+      <p class="orig">Комедия в пяти действиях · Лондон, 1777</p>
+      <p class="lead">Полный текст знаменитой комедии в переводе Ч.&nbsp;Ветринского (1894), разбитый на 17&nbsp;спокойных страниц — от посвящения «Портрет» и пролога Гаррика до аукциона портретов, сцены за ширмой и эпилога. С&nbsp;подсветкой реплик, всплывающими примечаниями, поиском, закладками и тремя темами оформления.</p>
+      <blockquote class="epi">
+        <p>«Остроумие теряет в моих глазах, если оно неразлучно со злостью.»</p>
+        <footer>Мария · действие I, сцена I · около 142 мин на всю пьесу</footer>
+      </blockquote>
+      <div class="cta">
+        <a class="btn main" id="cta-read" href="portret.html">Начать чтение</a>
+        <a class="btn" href="#toc">К оглавлению</a>
+        <a class="btn" href="personazhi.html">Действующие лица</a>
+        <a class="btn" href="o-pese.html">О пьесе</a>
+      </div>
+      <p id="resume" class="resume" hidden></p>
+    </div>
+    <div class="vignette-wrap">
+      <svg class="vignette" viewBox="0 0 380 350" role="img" aria-label="Книжная виньетка: театральный занавес, трёхстворчатая ширма, веер, чашка чая, письмо с сургучной печатью и гусиное перо">
+  <!-- Outer Georgian arch frame -->
+  <path class="v-bg v-stroke-line" stroke-width="1.2" d="M36 318 V168 A154 146 0 0 1 344 168 V318 Z"/>
+  <path class="v-stroke-gold" stroke-width="1" stroke-dasharray="3 3" opacity="0.65" d="M46 308 V168 A144 136 0 0 1 334 168 V308 Z"/>
+
+  <!-- Subtle sunlit drawing-room floor plane -->
+  <rect class="v-panel" x="47" y="256" width="286" height="52"/>
+  <line class="v-stroke-line" x1="47" y1="256" x2="333" y2="256" stroke-width="1"/>
+
+  <!-- Top Drury Lane theatre curtain swags -->
+  <path class="v-accent" d="M46 156 C52 84, 118 32, 190 32 C156 58, 134 94, 102 126 C80 148, 60 156, 46 156 Z"/>
+  <path class="v-accent" d="M334 156 C328 84, 262 32, 190 32 C224 58, 246 94, 278 126 C300 148, 320 156, 334 156 Z"/>
+  <path class="v-accent" opacity="0.88" d="M120 48 Q190 92 260 48 Q226 32 190 32 Q154 32 120 48 Z"/>
+  <path class="v-stroke-gold" stroke-width="1.2" d="M122 50 Q190 92 258 50"/>
+  <!-- Gold curtain tassels -->
+  <line class="v-stroke-gold" x1="100" y1="126" x2="100" y2="148" stroke-width="1.4"/>
+  <circle class="v-gold" cx="100" cy="150" r="2.6"/>
+  <path class="v-gold" d="M97 152 L103 152 L105 162 L95 162 Z"/>
+  <line class="v-stroke-gold" x1="280" y1="126" x2="280" y2="148" stroke-width="1.4"/>
+  <circle class="v-gold" cx="280" cy="150" r="2.6"/>
+  <path class="v-gold" d="M277 152 L283 152 L285 162 L275 162 Z"/>
+
+  <!-- Iconic three-panel folding screen (Act IV, Scene III) -->
+  <!-- Soft floor shadow under screen -->
+  <ellipse class="v-muted" cx="190" cy="264" rx="108" ry="8" opacity="0.14"/>
+
+  <!-- Left panel -->
+  <polygon class="v-panel v-stroke-ink" stroke-width="1.4" points="92,138 152,126 152,258 92,268"/>
+  <polygon class="v-stroke-gold" stroke-width="1" points="99,145 145,135 145,250 99,259"/>
+  <!-- Delicate branch motif on left panel -->
+  <path class="v-stroke-accent" stroke-width="1.2" opacity="0.65" d="M104 238 C118 214, 122 192, 138 164"/>
+  <path class="v-stroke-accent" stroke-width="1" opacity="0.6" d="M122 204 C112 196, 108 188, 106 180"/>
+  <circle class="v-accent" cx="138" cy="162" r="2.4" opacity="0.7"/>
+  <circle class="v-gold" cx="129" cy="176" r="2" opacity="0.8"/>
+  <circle class="v-accent" cx="106" cy="178" r="2" opacity="0.65"/>
+
+  <!-- Center panel -->
+  <polygon class="v-paper v-stroke-ink" stroke-width="1.5" points="152,126 228,126 228,258 152,258"/>
+  <polygon class="v-stroke-gold" stroke-width="1" points="159,134 221,134 221,250 159,250"/>
+  <!-- Subtle arched lattice & rising crescent/medallion on center panel -->
+  <circle class="v-gold" cx="190" cy="168" r="14" opacity="0.24"/>
+  <circle class="v-stroke-gold" cx="190" cy="168" r="14" stroke-width="1"/>
+  <path class="v-stroke-accent" stroke-width="1.2" opacity="0.7" d="M168 236 C178 216, 198 202, 212 178"/>
+  <path class="v-stroke-accent" stroke-width="1" opacity="0.6" d="M188 210 C198 214, 206 218, 214 214"/>
+  <circle class="v-accent" cx="212" cy="176" r="2.5" opacity="0.75"/>
+  <circle class="v-accent" cx="176" cy="222" r="2" opacity="0.65"/>
+  <circle class="v-gold" cx="204" cy="196" r="2" opacity="0.85"/>
+  <!-- Bottom panel dado -->
+  <line class="v-stroke-gold" x1="159" y1="226" x2="221" y2="226" stroke-width="0.9" opacity="0.7"/>
+  <line class="v-stroke-gold" x1="99" y1="236" x2="145" y2="227" stroke-width="0.9" opacity="0.7"/>
+
+  <!-- Right panel -->
+  <polygon class="v-panel v-stroke-ink" stroke-width="1.4" points="228,126 288,138 288,268 228,258"/>
+  <polygon class="v-stroke-gold" stroke-width="1" points="235,135 281,145 281,259 235,250"/>
+  <line class="v-stroke-gold" x1="235" y1="227" x2="281" y2="236" stroke-width="0.9" opacity="0.7"/>
+  <path class="v-stroke-accent" stroke-width="1.2" opacity="0.65" d="M274 234 C260 212, 256 190, 242 164"/>
+  <circle class="v-accent" cx="242" cy="162" r="2.3" opacity="0.7"/>
+  <circle class="v-gold" cx="255" cy="186" r="2" opacity="0.8"/>
+
+  <!-- Brass hinges -->
+  <rect class="v-gold" x="150" y="152" width="4" height="9" rx="1"/>
+  <rect class="v-gold" x="150" y="220" width="4" height="9" rx="1"/>
+  <rect class="v-gold" x="226" y="152" width="4" height="9" rx="1"/>
+  <rect class="v-gold" x="226" y="220" width="4" height="9" rx="1"/>
+
+  <!-- Foreground left: open pleated theatre fan -->
+  <g transform="translate(114, 286) rotate(-14)">
+    <path class="v-paper v-stroke-ink" stroke-width="1.2" d="M0 0 L-44 -20 A48 48 0 0 1 44 -20 Z"/>
+    <path class="v-accent" opacity="0.2" d="M-44 -20 A48 48 0 0 1 44 -20 L31 -14 A34 34 0 0 0 -31 -14 Z"/>
+    <line class="v-stroke-gold" x1="0" y1="0" x2="-32" y2="-33" stroke-width="0.9"/>
+    <line class="v-stroke-gold" x1="0" y1="0" x2="-16" y2="-44" stroke-width="0.9"/>
+    <line class="v-stroke-gold" x1="0" y1="0" x2="0" y2="-47" stroke-width="0.9"/>
+    <line class="v-stroke-gold" x1="0" y1="0" x2="16" y2="-44" stroke-width="0.9"/>
+    <line class="v-stroke-gold" x1="0" y1="0" x2="32" y2="-33" stroke-width="0.9"/>
+    <circle class="v-gold" cx="0" cy="0" r="3"/>
+  </g>
+
+  <!-- Foreground center-left: porcelain teacup -->
+  <g transform="translate(166, 282)">
+    <ellipse class="v-paper v-stroke-ink" stroke-width="1.1" cx="0" cy="7" rx="19" ry="4.5"/>
+    <path class="v-paper v-stroke-ink" stroke-width="1.2" d="M-12 -5 C-12 6, 12 6, 12 -5 Z"/>
+    <path class="v-stroke-ink" stroke-width="1.2" d="M11 -3 C17 -3, 17 3, 10 3"/>
+    <ellipse class="v-accent" cx="0" cy="-5" rx="11" ry="2.2" opacity="0.35"/>
+    <path class="v-stroke-gold" stroke-width="0.9" d="M-10 -2 Q0 1 10 -2"/>
+  </g>
+
+  <!-- Foreground right: gossip letter with wax seal & quill -->
+  <g transform="translate(248, 276) rotate(7)">
+    <rect class="v-paper v-stroke-ink" stroke-width="1.3" x="-34" y="-17" width="68" height="36" rx="2"/>
+    <polyline class="v-stroke-line" stroke-width="1" points="-34,-17 0,5 34,-17"/>
+    <line class="v-stroke-line" stroke-width="0.9" x1="-34" y1="19" x2="-10" y2="0"/>
+    <line class="v-stroke-line" stroke-width="0.9" x1="34" y1="19" x2="10" y2="0"/>
+    <!-- Claret wax seal -->
+    <circle class="v-accent" cx="0" cy="5" r="7.5"/>
+    <circle class="v-stroke-gold" cx="0" cy="5" r="4.6" stroke-width="0.9" opacity="0.85"/>
+  </g>
+
+  <!-- Goose-quill pen -->
+  <g transform="translate(292, 278) rotate(24)">
+    <path class="v-paper v-stroke-ink" stroke-width="1.2" d="M0 4 C-9 -18, -11 -46, 0 -72 C10 -46, 8 -18, 0 4 Z"/>
+    <path class="v-accent" opacity="0.16" d="M0 -18 C-7 -34, -7 -52, 0 -70 C6 -52, 6 -34, 0 -18 Z"/>
+    <line class="v-stroke-ink" x1="0" y1="18" x2="0" y2="-68" stroke-width="1.2"/>
+    <line class="v-stroke-gold" x1="0" y1="-28" x2="-6" y2="-35" stroke-width="0.8"/>
+    <line class="v-stroke-gold" x1="0" y1="-44" x2="6" y2="-51" stroke-width="0.8"/>
+  </g>
+
+  <!-- Bottom date caption -->
+  <line class="v-stroke-gold" x1="76" y1="331" x2="122" y2="331" stroke-width="0.9" opacity="0.7"/>
+  <text x="190" y="335" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="11.5" letter-spacing="2.8" font-weight="600" class="v-muted">DRURY LANE · MDCCLXXVII</text>
+  <line class="v-stroke-gold" x1="258" y1="331" x2="304" y2="331" stroke-width="0.9" opacity="0.7"/>
+</svg>
+    </div>
+  </section>
+
+  <section id="mine" class="mine" aria-label="Сохранённые закладки" hidden>
+    <h2>Мои закладки</h2>
+    <ul id="bm-list"></ul>
+  </section>
+
+  <section id="toc" class="toc" aria-label="Оглавление комедии">
+    <div class="toc-head">
+      <div class="toc-head-left">
+        <h2>Оглавление</h2>
+        <span class="toc-stat" id="toc-stat" data-total="17">17 страниц чтения</span>
+      </div>
+    </div>
+    <div class="chips" role="group" aria-label="Фильтр по действиям">
+      <button type="button" class="chip" data-filter="all" aria-pressed="true">Все (17)</button>
+      <button type="button" class="chip" data-filter="intro" aria-pressed="false">Вступление</button>
+      <button type="button" class="chip" data-filter="act1" aria-pressed="false">Действие I</button>
+      <button type="button" class="chip" data-filter="act2" aria-pressed="false">Действие II</button>
+      <button type="button" class="chip" data-filter="act3" aria-pressed="false">Действие III</button>
+      <button type="button" class="chip" data-filter="act4" aria-pressed="false">Действие IV</button>
+      <button type="button" class="chip" data-filter="act5" aria-pressed="false">Действие V</button>
+      <button type="button" class="chip" data-filter="outro" aria-pressed="false">Эпилог</button>
+    </div>
+    <section class="toc-group" data-group="intro">
+      <h3>Вступление — посвящение и пролог</h3>
+      <ol>
+        <li>
+          <a href="portret.html" data-page-slug="portret" data-track="1">
+            <span class="t">Портрет (посвящение)</span>
+            <span class="s">Стихи Ричарда Бринсли Шеридана, посланные миссис Фрэнсис Крю вместе с рукописью комедии — противовес хору столичных злословиц.</span>
+            <span class="meta-row"><span class="k">посвящение · ≈ 4 мин</span><span class="done-badge">✓ прочитано</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="prolog.html" data-page-slug="prolog" data-track="1">
+            <span class="t">Пролог</span>
+            <span class="s">Ироническое обращение к публике театра Друри-Лейн: нужно ли учить Лондон злословить, если свежая газета за утренним чаем справляется сама?</span>
+            <span class="meta-row"><span class="k">пролог · ≈ 2 мин</span><span class="done-badge">✓ прочитано</span></span>
+          </a>
+        </li>
+      </ol>
+    </section>
+    <section class="toc-group" data-group="act1">
+      <h3>Действие первое — две сцены</h3>
+      <ol>
+        <li>
+          <a href="act-1-1.html" data-page-slug="act-1-1" data-track="1">
+            <span class="t">I.1. Уборная леди Снируэл</span>
+            <span class="s">Тайный союз леди Снируэл, Снэйка и Джозефа Сэрфэса против Марии и Чарльза; визит миссис Кэндэр, Крэбтри и сэра Бенджамэна Бэкбайта.</span>
+            <span class="meta-row"><span class="k">действие I · ≈ 18 мин</span><span class="done-badge">✓ прочитано</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="act-1-2.html" data-page-slug="act-1-2" data-track="1">
+            <span class="t">I.2. Сетования сэра Питера</span>
+            <span class="s">Сэр Питер жалуется на полгода брака с юной женой из деревни, а старый Раули приносит весть о тайном возвращении сэра Оливера из Индии.</span>
+            <span class="meta-row"><span class="k">действие I · ≈ 5 мин</span><span class="done-badge">✓ прочитано</span></span>
+          </a>
+        </li>
+      </ol>
+    </section>
+    <section class="toc-group" data-group="act2">
+      <h3>Действие второе — три сцены</h3>
+      <ol>
+        <li>
+          <a href="act-2-1.html" data-page-slug="act-2-1" data-track="1">
+            <span class="t">II.1. Спор супругов Тизл</span>
+            <span class="s">Блестящая семейная перепалка о цветах в декабре, летних балах, столичных модах и праве светской дамы распоряжаться собою.</span>
+            <span class="meta-row"><span class="k">действие II · ≈ 5 мин</span><span class="done-badge">✓ прочитано</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="act-2-2.html" data-page-slug="act-2-2" data-track="1">
+            <span class="t">II.2. Заседание «Школы»</span>
+            <span class="s">В гостиной леди Снируэл разбирают по косточкам весь Лондон — эпиграмма Бэкбайта, язвительная игра ума и гневный уход сэра Питера.</span>
+            <span class="meta-row"><span class="k">действие II · ≈ 12 мин</span><span class="done-badge">✓ прочитано</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="act-2-3.html" data-page-slug="act-2-3" data-track="1">
+            <span class="t">II.3. Возвращение сэра Оливера</span>
+            <span class="s">Сэр Оливер смеётся над женитьбой старого приятеля и сомневается в безупречной репутации благонравного племянника Джозефа.</span>
+            <span class="meta-row"><span class="k">действие II · ≈ 4 мин</span><span class="done-badge">✓ прочитано</span></span>
+          </a>
+        </li>
+      </ol>
+    </section>
+    <section class="toc-group" data-group="act3">
+      <h3>Действие третье — три сцены</h3>
+      <ol>
+        <li>
+          <a href="act-3-1.html" data-page-slug="act-3-1" data-track="1">
+            <span class="t">III.1. План испытания</span>
+            <span class="s">Мозес учит сэра Оливера искусству ростовщичества для визита к Чарльзу; тем временем сэр Питер тщетно уговаривает Марию и снова ссорится с женой.</span>
+            <span class="meta-row"><span class="k">действие III · ≈ 13 мин</span><span class="done-badge">✓ прочитано</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="act-3-2.html" data-page-slug="act-3-2" data-track="1">
+            <span class="t">III.2. Лакей Трип</span>
+            <span class="s">Джентльмен-лакей Трип перенимает привычки хозяина и сам пытается занять денег под залог своего гардероба.</span>
+            <span class="meta-row"><span class="k">действие III · ≈ 3 мин</span><span class="done-badge">✓ прочитано</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="act-3-3.html" data-page-slug="act-3-3" data-track="1">
+            <span class="t">III.3. Пир у Чарльза</span>
+            <span class="s">Шумное веселье с тостом сэра Гарри Бэмпэра, знакомство Чарльза с «мистером Премиумом» и дерзкая идея продать фамильные портреты.</span>
+            <span class="meta-row"><span class="k">действие III · ≈ 11 мин</span><span class="done-badge">✓ прочитано</span></span>
+          </a>
+        </li>
+      </ol>
+    </section>
+    <section class="toc-group" data-group="act4">
+      <h3>Действие четвёртое — три сцены</h3>
+      <ol>
+        <li>
+          <a href="act-4-1.html" data-page-slug="act-4-1" data-track="1">
+            <span class="t">IV.1. Аукцион портретов</span>
+            <span class="s">Знаменитая продажа предков Сэрфэсов с молотка — тётушки, судьи и мэры уходят за гроши, но портрет дяди Оливера не продаётся ни за какие деньги.</span>
+            <span class="meta-row"><span class="k">действие IV · ≈ 9 мин</span><span class="done-badge">✓ прочитано</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="act-4-2.html" data-page-slug="act-4-2" data-track="1">
+            <span class="t">IV.2. Прощённый повеса</span>
+            <span class="s">Чарльз просит Раули отвезти вырученные деньги бедному Стэнли, чем окончательно покоряет сердце растроганного сэра Оливера.</span>
+            <span class="meta-row"><span class="k">действие IV · ≈ 2 мин</span><span class="done-badge">✓ прочитано</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="act-4-3.html" data-page-slug="act-4-3" data-track="1">
+            <span class="t">IV.3. Сцена за ширмой</span>
+            <span class="s">Кульминация комедии в библиотеке Джозефа: визит леди Тизл, внезапный приход сэра Питера и Чарльза — и ширма, скрывающая слишком много тайн.</span>
+            <span class="meta-row"><span class="k">действие IV · ≈ 21 мин</span><span class="done-badge">✓ прочитано</span></span>
+          </a>
+        </li>
+      </ol>
+    </section>
+    <section class="toc-group" data-group="act5">
+      <h3>Действие пятое — три сцены</h3>
+      <ol>
+        <li>
+          <a href="act-5-1.html" data-page-slug="act-5-1" data-track="1">
+            <span class="t">V.1. Визит «мистера Стэнли»</span>
+            <span class="s">Сэр Оливер приходит к Джозефу в образе обедневшего купца и убеждается, чего стоят красивые сентенции о милосердии.</span>
+            <span class="meta-row"><span class="k">действие V · ≈ 7 мин</span><span class="done-badge">✓ прочитано</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="act-5-2.html" data-page-slug="act-5-2" data-track="1">
+            <span class="t">V.2. Слухи о дуэли</span>
+            <span class="s">Как рождается городская сенсация: в доме сэра Питера спорят, ранен ли он шпагой или пистолетной пулей — пока «покойный» не появляется сам.</span>
+            <span class="meta-row"><span class="k">действие V · ≈ 12 мин</span><span class="done-badge">✓ прочитано</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="act-5-3.html" data-page-slug="act-5-3" data-track="1">
+            <span class="t">V.3. Разоблачение и финал</span>
+            <span class="s">Два брата, дядя Оливер, сэр Питер и Снэйк сходятся в библиотеке Джозефа; последняя интрига леди Снируэл рушится на глазах у всех.</span>
+            <span class="meta-row"><span class="k">действие V · ≈ 12 мин</span><span class="done-badge">✓ прочитано</span></span>
+          </a>
+        </li>
+      </ol>
+    </section>
+    <section class="toc-group" data-group="outro">
+      <h3>Завершение</h3>
+      <ol>
+        <li>
+          <a href="epilog.html" data-page-slug="epilog" data-track="1">
+            <span class="t">Эпилог</span>
+            <span class="s">Шутливое прощание исправившейся леди Тизл с лондонскими балами, пудреными париками, карточными вечерами и унылым деревенским трик-траком.</span>
+            <span class="meta-row"><span class="k">эпилог · ≈ 2 мин</span><span class="done-badge">✓ прочитано</span></span>
+          </a>
+        </li>
+      </ol>
+    </section>
+    <p class="note-about">Каждая сцена вынесена на отдельную страницу и воспроизводит полный текст комедии без сокращений. Нажмите на имя любого персонажа в тексте, чтобы подсветить все его реплики, или кликните по цифре сноски, чтобы прочесть примечание, не отрываясь от строки. Для поиска цитат и имён откройте <a href="poisk.html">поиск по тексту</a>, а для знакомства с говорящими фамилиями — <a href="personazhi.html">список действующих лиц</a> и <a href="slovar.html">словарь эпохи</a>.</p>
+  </section>
+</main>
+<footer class="foot">
+  <p>«Школа злословия» (<em>The School for Scandal</em>) — Ричард Бринсли Шеридан, 1777. Полное издание комедии в пяти действиях, разделённое на семнадцать удобных страниц чтения, со словарём имён, примечаниями и поиском по тексту.</p>
+  <p>Перевод Ч. Ветринского (В. Е. Чешихина, 1894; общественное достояние). Настройки темы, размер шрифта, прочитанные сцены и закладки сохраняются на вашем устройстве. Переход: <a href="index.html">оглавление</a>, <a href="portret.html">начало чтения</a>, <a href="personazhi.html">персонажи</a>, <a href="slovar.html">словарь</a>, <a href="poisk.html">поиск</a>, <a href="o-pese.html">о пьесе</a>.</p>
+</footer>
+<script type="module" src="./src/entry.js"></script>
+</body>
+</html>

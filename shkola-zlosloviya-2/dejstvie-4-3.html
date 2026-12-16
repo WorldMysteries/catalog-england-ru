@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IV.3 · Сцена с ширмой — Школа злословия — Ричард Бринсли Шеридан</title>
+  <meta name="description" content="Вершина комедии: леди Тизл прячется за ширмой от мужа, сэр Питер залезает в чулан от Чарльза — и один поворот ширмы разрушает всю постройку лицемерия.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;0,7..72,700;1,7..72,400&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('sheridan_theme');
+        if (t === 'sepia' || t === 'dark' || t === 'light') {
+          document.documentElement.setAttribute('data-theme', t);
+        }
+        var f = parseInt(localStorage.getItem('sheridan_font_size'), 10);
+        if (!isNaN(f) && f >= 15 && f <= 23) {
+          document.documentElement.style.setProperty('--reader-size', f + 'px');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/reader.css">
+</head>
+<body data-sheridan-page="dejstvie-4-3" data-page-slug="dejstvie-4-3" data-page-file="dejstvie-4-3.html" data-page-title="IV.3 · Сцена с ширмой" data-reading-page="true">
+  
+    <div class="reading-progress-track" aria-hidden="true">
+      <div class="reading-progress-fill" id="progress-fill"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="brand-group">
+          <a class="brand-link" href="oglavlenie.html">
+            <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+            </svg>
+            <span>Школа злословия</span>
+          </a>
+          <nav class="header-nav" aria-label="Разделы издания">
+            <a href="oglavlenie.html" >Оглавление</a>
+            <a href="personazhi.html" >Герои и места</a>
+            <a href="o-piese.html" >О пьесе</a>
+          </nav>
+        </div>
+
+        <div class="header-controls">
+          <span class="page-counter" aria-label="Положение в книге">12 / 17</span>
+          <button type="button" class="ctrl-btn" data-drawer-open="true" aria-label="Открыть содержание">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="14" y2="17" />
+            </svg>
+            <span class="ctrl-label">Содержание</span>
+          </button>
+          
+      <button type="button" class="ctrl-btn" id="bookmark-toggle" aria-pressed="false" title="Сохранить закладку">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+        </svg>
+        <span class="ctrl-label">Закладка</span>
+      </button>
+          <div class="font-group" role="group" aria-label="Размер шрифта">
+            <button type="button" class="font-btn" id="font-dec" title="Уменьшить шрифт" aria-label="Уменьшить шрифт">A−</button>
+            <button type="button" class="font-btn" id="font-inc" title="Увеличить шрифт" aria-label="Увеличить шрифт">A+</button>
+          </div>
+          <div class="theme-pills" role="group" aria-label="Тема чтения">
+            <button type="button" class="theme-dot" data-set-theme="light" title="Светлая бумага" aria-label="Светлая тема">А</button>
+            <button type="button" class="theme-dot" data-set-theme="sepia" title="Тёплая сепия" aria-label="Сепия">А</button>
+            <button type="button" class="theme-dot" data-set-theme="dark" title="Ночной режим" aria-label="Тёмная тема">А</button>
+          </div>
+        </div>
+      </div>
+    </header>
+  
+  
+    <div class="drawer-backdrop" id="drawer-backdrop"></div>
+    <aside class="toc-drawer" id="toc-drawer" aria-hidden="true" aria-label="Содержание издания">
+      <div class="drawer-head">
+        <h2 class="drawer-title">Содержание</h2>
+        <button type="button" class="drawer-close" data-drawer-close="true" aria-label="Закрыть содержание">&times;</button>
+      </div>
+      <div class="drawer-body">
+        <p class="drawer-group-label">Издание</p>
+        <ul class="drawer-links">
+          <li>
+            <a class="drawer-link " href="oglavlenie.html">
+              <span>Обложка и оглавление</span>
+              <span class="drawer-status">главная</span>
+            </a>
+          </li>
+        </ul>
+        
+      <p class="drawer-group-label">Посвящение и Пролог</p>
+      <ul class="drawer-links">
+          <li>
+            <a class="drawer-link " href="prolog.html" data-page-slug="prolog">
+              <span>Пролог</span>
+              <span class="drawer-status">4 мин</span>
+            </a>
+          </li></ul>
+    
+      <p class="drawer-group-label">Действие I · Салон клеветы и старый муж</p>
+      <ul class="drawer-links">
+          <li>
+            <a class="drawer-link " href="dejstvie-1-1.html" data-page-slug="dejstvie-1-1">
+              <span>I.1 · Уборная леди Снируэлл</span>
+              <span class="drawer-status">6 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link " href="dejstvie-1-2.html" data-page-slug="dejstvie-1-2">
+              <span>I.2 · Горести сэра Питера</span>
+              <span class="drawer-status">4 мин</span>
+            </a>
+          </li></ul>
+    
+      <p class="drawer-group-label">Действие II · Супруги Тизл и урок злословия</p>
+      <ul class="drawer-links">
+          <li>
+            <a class="drawer-link " href="dejstvie-2-1.html" data-page-slug="dejstvie-2-1">
+              <span>II.1 · Ссора супругов Тизл</span>
+              <span class="drawer-status">5 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link " href="dejstvie-2-2.html" data-page-slug="dejstvie-2-2">
+              <span>II.2 · Урок злословия</span>
+              <span class="drawer-status">6 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link " href="dejstvie-2-3.html" data-page-slug="dejstvie-2-3">
+              <span>II.3 · Возвращение сэра Оливера</span>
+              <span class="drawer-status">4 мин</span>
+            </a>
+          </li></ul>
+    
+      <p class="drawer-group-label">Действие III · Возвращение дяди и мир повес</p>
+      <ul class="drawer-links">
+          <li>
+            <a class="drawer-link " href="dejstvie-3-1.html" data-page-slug="dejstvie-3-1">
+              <span>III.1 · Замысел с масками</span>
+              <span class="drawer-status">6 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link " href="dejstvie-3-2.html" data-page-slug="dejstvie-3-2">
+              <span>III.2 · Слуга Трип и ростовщик</span>
+              <span class="drawer-status">4 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link " href="dejstvie-3-3.html" data-page-slug="dejstvie-3-3">
+              <span>III.3 · Застолье у Чарльза</span>
+              <span class="drawer-status">6 мин</span>
+            </a>
+          </li></ul>
+    
+      <p class="drawer-group-label">Действие IV · Аукцион предков и сцена у ширмы</p>
+      <ul class="drawer-links">
+          <li>
+            <a class="drawer-link " href="dejstvie-4-1.html" data-page-slug="dejstvie-4-1">
+              <span>IV.1 · Аукцион предков</span>
+              <span class="drawer-status">6 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link " href="dejstvie-4-2.html" data-page-slug="dejstvie-4-2">
+              <span>IV.2 · Дар бедному Стэнли</span>
+              <span class="drawer-status">4 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link is-current" href="dejstvie-4-3.html" data-page-slug="dejstvie-4-3">
+              <span>IV.3 · Сцена с ширмой</span>
+              <span class="drawer-status">9 мин</span>
+            </a>
+          </li></ul>
+    
+      <p class="drawer-group-label">Действие V · Маски сброшены</p>
+      <ul class="drawer-links">
+          <li>
+            <a class="drawer-link " href="dejstvie-5-1.html" data-page-slug="dejstvie-5-1">
+              <span>V.1 · Испытание Джозефа</span>
+              <span class="drawer-status">5 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link " href="dejstvie-5-2.html" data-page-slug="dejstvie-5-2">
+              <span>V.2 · Выдуманная дуэль</span>
+              <span class="drawer-status">6 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link " href="dejstvie-5-3.html" data-page-slug="dejstvie-5-3">
+              <span>V.3 · Развязка интриги</span>
+              <span class="drawer-status">6 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link " href="epilog.html" data-page-slug="epilog">
+              <span>Эпилог и послесловие</span>
+              <span class="drawer-status">4 мин</span>
+            </a>
+          </li></ul>
+    
+      <p class="drawer-group-label">Справочник издания</p>
+      <ul class="drawer-links">
+          <li>
+            <a class="drawer-link " href="personazhi.html" data-page-slug="personazhi">
+              <span>Герои и места</span>
+              <span class="drawer-status">6 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link " href="o-piese.html" data-page-slug="o-piese">
+              <span>О пьесе</span>
+              <span class="drawer-status">5 мин</span>
+            </a>
+          </li></ul>
+    
+      </div>
+    </aside>
+  
+  
+    <main class="page-main">
+      <article class="reader-article">
+        <header class="article-header">
+          <nav class="article-breadcrumb" aria-label="Путь чтения">
+            <a href="oglavlenie.html">Оглавление</a>
+            <span aria-hidden="true">/</span>
+            <span>Действие четвёртое · Сцена 3</span>
+          </nav>
+          <p class="article-eyebrow">Действие четвёртое · Сцена 3</p>
+          <h1 class="article-title">Библиотека Джозефа: знаменитая сцена с ширмой</h1>
+          <div class="scene-meta-box">
+          <div class="scene-meta-row"><span class="scene-meta-label">Место действия:</span> <span class="scene-meta-value">Библиотека в доме Джозефа Сэрфеса</span></div>
+          <div class="scene-meta-row">
+          <span class="scene-meta-label">В сцене действуют:</span>
+          <div class="character-chips">
+            <a class="char-chip" href="personazhi.html#joseph">Джозеф Сэрфес</a><a class="char-chip" href="personazhi.html#lady-teazle">Леди Тизл</a><a class="char-chip" href="personazhi.html#sir-peter">Сэр Питер Тизл</a><a class="char-chip" href="personazhi.html#charles">Чарльз Сэрфес</a>
+          </div>
+        </div>
+          <div class="scene-meta-row"><span class="scene-meta-label">Время чтения:</span> <span class="scene-meta-value">~9 мин</span></div>
+        </div>
+        </header>
+
+        <div class="article-body">
+          
+      <blockquote class="scene-epigraph">
+        <p>«— Леди Тизл, клянусь, это была лишь французская модистка!.. Не правда ли, сэр Питер?»</p>
+      </blockquote>
+
+      <p class="stage-block">Библиотека в роскошном, благопристойном доме Джозефа Сэрфеса. По стенам — шкафы в красном дереве с позолоченными томами по морали и философии; поперёк окна раздвинута высокая резная ширма<button type="button" class="fn-trigger" data-fn="1">1</button>, рядом — глубокий стенной шкаф. Джозеф отдаёт слуге последние распоряжения перед тайным визитом дамы.</p>
+
+      <div class="dialogue-block">
+        <p class="speech"><span class="speaker">Джозеф Сэрфес.</span> Слушай меня внимательно, Том: никого не впускать — кроме леди Тизл. А вот эту ширму придвинь ближе к окну: в доме напротив живёт прелюбопытная старуха, которая всё высматривает в подзорную трубу… Занятно, как приходится охранять добродетель даже от чужих взглядов!</p>
+      </div>
+
+      <p class="stage-block">Через минуту в библиотеку входит леди Тизл. Она взволнована недавней ссорой с мужем, задета его ревностью и ищет сочувствия — всё ещё воспринимая Джозефа как благородного, возвышенного друга.</p>
+
+      <div class="dialogue-block">
+        <p class="speech"><span class="speaker">Леди Тизл.</span> Ах, Джозеф! Если вы ещё раз назовёте сэра Питера снисходительным — я уйду сию же минуту! Его подозрительность невыносима: он то попрекает меня деревней, то воображает, будто я влюблена в вашего брата Чарльза!</p>
+        <p class="speech"><span class="speaker">Джозеф Сэрфес.</span> <span class="stage-dir">(приближаясь с вкрадчивой мягкостью)</span> Дорогая леди Тизл, увы — вы сами виноваты в том, что ревнивый старик ищет в вас изъян! Вы до сих пор храните невинное сердце, а свет требует осторожности… Поверьте человеку, знающему природу вещей: когда женщина безупречна, она держится без оглядки — и тем даёт пищу злословию! Иногда, как это ни странно, благоразумная связь с человеком чести становится лучшим щитом для репутации дамы: ведь двое хранят тайну вернее, чем одна беспечная искренность! И если бы вы позволили мне…</p>
+        <p class="speech"><span class="speaker">Леди Тизл.</span> <span class="stage-dir">(отступая с нарастающим удивлением)</span> Постойте, Джозеф! Что это вы говорите?! Вы советуете мне… обмануть мужа, чтобы спасти доброе имя?! Разве не ваша мораль твердила мне о святости долга?</p>
+        <p class="speech"><span class="speaker">Джозеф Сэрфес.</span> <span class="stage-dir">(горячо схватывая её руку)</span> О, не судите по сухим книгам! Между нами…</p>
+      </div>
+
+      <p class="stage-block">Внезапно в коридоре раздаётся громкий кашель и быстрые шаги: на лестнице сам сэр Питер Тизл! Леди Тизл в ужасе бледнеет.</p>
+
+      <div class="dialogue-block">
+        <p class="speech"><span class="speaker">Леди Тизл.</span> Небо! Это сэр Питер! Я пропала — если он застанет меня здесь, он никогда не поверит в мою невинность!</p>
+        <p class="speech"><span class="speaker">Джозеф Сэрфес.</span> <span class="stage-dir">(хладнокровно, в одно мгновение)</span> Скорее за ширму, мадам! Дышите тише — я отпущу его через пять минут!</p>
+      </div>
+
+      <p class="stage-block">Леди Тизл скрывается за высокой ширмой. Джозеф бросается в кресло, раскрывает толстый философский том и притворяется погружённым в чтение. Входит сэр Питер.</p>
+
+      <div class="dialogue-block">
+        <p class="speech"><span class="speaker">Сэр Питер.</span> Джозеф, мой дорогой мальчик, прости, что отрываю тебя от учёных трудов! Но мне необходимо выговориться перед единственным честным другом. Всё хуже и хуже, Джозеф! Я почти уверен, что моя жена… что леди Тизл питает склонность к твоему брату Чарльзу!</p>
+        <p class="speech"><span class="speaker">Джозеф Сэрфес.</span> <span class="stage-dir">(бросая тревожный взгляд на ширму и громко вздыхая)</span> Увы, сэр Питер… Право, у меня сжимается сердце! Но не мне оправдывать брата там, где страдает ваша честь!</p>
+        <p class="speech"><span class="speaker">Сэр Питер.</span> <span class="stage-dir">(тронутый до глубины души)</span> Ты благороднейшая душа, Джозеф! И знаешь, что всего мучительнее? Я ведь до безумия люблю её, сумасбродку! Несмотря на все наши раздоры, я сегодня же утром переписал бумаги у стряпчего: я назначаю ей восемьсот фунтов годового содержания ещё при моей жизни — и оставляю ей всё своё состояние после смерти!</p>
+      </div>
+
+      <p class="stage-block">За ширмой слышится едва уловимый шорох: потрясённая великодушием мужа, леди Тизл застывает без единого звука. Но тут снова стучат в дверь — слуга докладывает, что приехал Чарльз Сэрфес и непременно рвётся поговорить с братом!</p>
+
+      <div class="dialogue-block">
+        <p class="speech"><span class="speaker">Сэр Питер.</span> Чарльз?! Стоп! Отличная мысль! Спрячь меня куда-нибудь, Джозеф — пусть в тот чулан! Раз уж он явился, расспроси его при мне о леди Тизл! Пусть я собственными ушами услышу всю правду!</p>
+        <p class="speech"><span class="speaker">Джозеф Сэрфес.</span> <span class="stage-dir">(ужаснувшись, но не имея выбора)</span> Но в чулан нельзя… там… там тесно… Хорошо, сэр Питер, скорее туда! <span class="stage-dir">(В сторону, вытирая лоб платком.)</span> Жена за ширмой, муж в шкафу — и на пороге сорванец Чарльз! Держись, философия!</p>
+      </div>
+
+      <p class="stage-block">Сэр Питер запирается в боковом чулане. В библиотеку весёлым шагом входит Чарльз.</p>
+
+      <div class="dialogue-block">
+        <p class="speech"><span class="speaker">Чарльз.</span> Здравствуй, брат Джозеф! Слышал, сэр Питер только что к тебе заходил? Уж не жаловался ли он опять на меня и леди Тизл?</p>
+        <p class="speech"><span class="speaker">Джозеф Сэрфес.</span> <span class="stage-dir">(показывая знаками, чтобы Чарльз говорил тише)</span> Тсс! Что за вздор, Чарльз! Но признайся по-братски: неужели между тобой и леди Тизл ничего не было?</p>
+        <p class="speech"><span class="speaker">Чарльз.</span> Да помилуй, Джозеф! Какие к чёрту шашни у меня с леди Тизл?! Я уважаю старика и никогда не засматривался на его жену! Другое дело — ты сам… <span class="stage-dir">(смеётся)</span> Погоди, да ведь весь город твердит, что именно ты, наш мраморный моралист, вздыхаешь у её ножек — и она будто бы благосклонна к твоей премудрости!</p>
+        <p class="speech"><span class="speaker">Джозеф Сэрфес.</span> <span class="stage-dir">(в ужасе перебивая громким шёпотом)</span> Замолчи, сумасшедший! Сэр Питер в том чулане — он слышит каждое слово!</p>
+      </div>
+
+      <p class="stage-block">Смех Чарльза и растерянность Джозефа прерываются стуком дверцы: сэр Питер больше не может сидеть в шкафу и выскакивает наружу, сияя облегчением!</p>
+
+      <div class="dialogue-block">
+        <p class="speech"><span class="speaker">Сэр Питер.</span> Чарльз! Дай руку, мальчик! Я слышал всё — и прошу у тебя прощения! Никакой вины на тебе нет — это всё пустые выдумки сплетников! Какой камень с души упал, Джозеф!</p>
+      </div>
+
+      <p class="stage-block">Вдруг слуга шепчет Джозефу в дверях, что приехала леди Снируэлл и поднимается наверх. Джозеф опрометью бросается вниз перехватить гостью. Едва за ним закрывается дверь, сэр Питер лукаво подмигивает Чарльзу.</p>
+
+      <div class="dialogue-block">
+        <p class="speech"><span class="speaker">Сэр Питер.</span> Хи-хи! Чарльз, а хочешь посмеяться над твоим святым братцем?! У него ведь тоже не всё гладко за фасадом благочестия! Шепнул мне тут, что прячет за ширмой какую-то… <span class="stage-dir">(подхихикивая)</span> маленькую французскую модистку<button type="button" class="fn-trigger" data-fn="2">2</button>!</p>
+        <p class="speech"><span class="speaker">Чарльз.</span> Французскую модистку?! У Джозефа?! Клянусь жизнью, я должен увидеть этот шедевр его философии!</p>
+      </div>
+
+      <p class="stage-block">Джозеф возвращается как раз вовремя, чтобы услышать восклицание брата — но не успевает удержать его руки. Чарльз решительно подходит к ширме и одним движением опрокидывает её на пол. Наступает гробовая, ледяная тишина.</p>
+
+      <p class="stage-block">Перед застывшими мужчинами, опустив глаза и бледная как полотно, стоит леди Тизл.</p>
+
+      <div class="dialogue-block">
+        <p class="speech"><span class="speaker">Чарльз.</span> <span class="stage-dir">(после долгой паузы, тихо и поражённо)</span> Леди Тизл! Клянусь честью, это не французская модистка… Брат Джозеф, кажется, нам с тобой надобно объясниться? Или ты сам всё растолкуешь сэру Питеру?</p>
+        <p class="speech"><span class="speaker">Джозеф Сэрфес.</span> <span class="stage-dir">(запинаясь, лихорадочно ищет спасительную ложь)</span> Сэр Питер… Вы не так поняли… Леди Тизл зашла исключительно… просить меня уговорить вас… я готов поклясться…</p>
+        <p class="speech"><span class="speaker">Леди Тизл.</span> <span class="stage-dir">(внезапно выпрямляясь с гордым достоинством, перебивает его)</span> Довольно, мистер Сэрфес! Не утруждайте себя новой ложью: я не позволю прикрывать мою вину вашим лицемерием. Сэр Питер, я не стану оправдываться. Я пришла сюда из суетной досады на вас, ослеплённая пустыми речами этого человека о свете и приличиях. Но пока я стояла за ширмой и слышала, с какой нежностью вы говорили обо мне — о той, кто этого не заслуживала, — с моих глаз спала пелена! Вы сами вынесли мне лучший приговор. Прощайте. Если мне суждено лишиться вашей любви, я хотя бы возвращу себе собственную честность — и презираю того, кто едва не погубил нас обоих!</p>
+      </div>
+
+      <p class="stage-block">С высоко поднятой головой леди Тизл уходит. Сэр Питер молча опускает голову на грудь. Джозеф остаётся среди развалин своей репутации, а Чарльз, бросив на брата последний ироничный взгляд, тихо закрывает за собой дверь.</p>
+
+      <aside class="editorial-note">
+        <h3 class="editorial-note-title">Заметки на полях</h3>
+        <p>«Сцена с ширмой» по праву считается самым совершенным драматургическим эпизодом всей британской комедии XVIII столетия. Современники вспоминали, что в вечер премьеры 8 мая 1777 года, когда ширма рухнула и открыла окаменевшую леди Тизл, зрительный зал Друри-Лейн на несколько секунд замер в полной тишине, а затем разразился таким громом аплодисментов, что прохожие на улице Стрэнд испугались, не обрушилась ли крыша театра.</p>
+        <p>Особая глубина сцены — в отказе леди Тизл принять спасительную ложь Джозефа. Именно благородство сэра Питера (услышанное ею из-за ширмы) пробуждает в молодой женщине искреннее раскаяние и делает её нравственно выше прежнего «учителя добродетели».</p>
+      </aside>
+    
+        </div>
+
+        <section class="footnotes-section" aria-label="Примечания к сцене">
+          <h2 class="footnotes-title">Примечания к сцене</h2>
+          <ol class="footnotes-list">
+            <li id="fn-note-1"><strong>Ширма</strong> в библиотеке — в театральном словаре этот эпизод так и вошёл в историю под именем <em>The Screen Scene</em>, став эталоном комедийной конструкции наряду с финалами Мольера и Бомарше.</li><li id="fn-note-2"><strong>Французская модистка</strong> — невинная отговорка, наспех придуманная Джозефом для сэра Питера перед приходом Чарльза; Шеридан превращает её в беспощадный комический рефрен в устах Чарльза.</li>
+          </ol>
+        </section>
+
+        <nav class="chapter-nav" aria-label="Переход между сценами">
+          <a class="chapter-nav-card is-prev" href="dejstvie-4-2.html">
+        <span class="chapter-nav-dir">← Назад</span>
+        <span class="chapter-nav-title">IV.2 · Дар бедному Стэнли</span>
+        <span class="chapter-nav-sub">Действие четвёртое · Сцена 2</span>
+      </a>
+          <a class="chapter-nav-card is-next" href="dejstvie-5-1.html">
+        <span class="chapter-nav-dir">Далее →</span>
+        <span class="chapter-nav-title">V.1 · Испытание Джозефа</span>
+        <span class="chapter-nav-sub">Действие пятое · Сцена 1</span>
+      </a>
+        </nav>
+      </article>
+    </main>
+  
+  
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p><strong>«Школа злословия»</strong> (<em>The School for Scandal</em>) — Ричард Бринсли Шеридан, 1777. Полное читальное издание комедии в пяти действиях с прологом, эпилогом, заметками на полях и справочником действующих лиц.</p>
+        <p>Оригинальный английский текст находится в общественном достоянии; представленное издание включает живое русское литературное переложение сцен, исторический комментарий и аппарат примечаний. Выбранная тема оформления, размер шрифта и закладка сохраняются локально в вашем браузере.</p>
+        <nav class="footer-nav" aria-label="Навигация в подвале">
+          <a href="oglavlenie.html">Оглавление</a>
+          <a href="prolog.html">Начало чтения</a>
+          <a href="dejstvie-4-3.html">Сцена с ширмой</a>
+          <a href="personazhi.html">Герои и места</a>
+          <a href="o-piese.html">О пьесе</a>
+        </nav>
+      </div>
+    </footer>
+
+    <div class="fn-popover" id="fn-popover" role="dialog" aria-live="polite" aria-label="Примечание">
+      <div class="fn-popover-head">
+        <span class="fn-popover-title">Примечание</span>
+        <button type="button" class="fn-popover-close" aria-label="Закрыть примечание">&times;</button>
+      </div>
+      <div class="fn-popover-body"></div>
+    </div>
+
+    <div class="reader-toast" id="reader-toast" role="status" aria-live="polite"></div>
+  
+  <script src="assets/reader.js" defer></script>
+</body>
+</html>

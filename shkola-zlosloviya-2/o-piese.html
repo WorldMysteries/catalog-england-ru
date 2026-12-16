@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О пьесе — Школа злословия — Ричард Бринсли Шеридан</title>
+  <meta name="description" content="История Ричарда Бринсли Шеридана, рождение пьесы из двух замыслов, премьера в Друри-Лейн 8 мая 1777 года, первые актёры и отклики критики.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;0,7..72,700;1,7..72,400&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('sheridan_theme');
+        if (t === 'sepia' || t === 'dark' || t === 'light') {
+          document.documentElement.setAttribute('data-theme', t);
+        }
+        var f = parseInt(localStorage.getItem('sheridan_font_size'), 10);
+        if (!isNaN(f) && f >= 15 && f <= 23) {
+          document.documentElement.style.setProperty('--reader-size', f + 'px');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/reader.css">
+</head>
+<body data-sheridan-page="o-piese" data-page-slug="o-piese" data-page-file="o-piese.html" data-page-title="О пьесе" data-reading-page="false">
+  
+    <div class="reading-progress-track" aria-hidden="true">
+      <div class="reading-progress-fill" id="progress-fill"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="brand-group">
+          <a class="brand-link" href="oglavlenie.html">
+            <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+            </svg>
+            <span>Школа злословия</span>
+          </a>
+          <nav class="header-nav" aria-label="Разделы издания">
+            <a href="oglavlenie.html" >Оглавление</a>
+            <a href="personazhi.html" >Герои и места</a>
+            <a href="o-piese.html" aria-current="page">О пьесе</a>
+          </nav>
+        </div>
+
+        <div class="header-controls">
+          
+          <button type="button" class="ctrl-btn" data-drawer-open="true" aria-label="Открыть содержание">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="14" y2="17" />
+            </svg>
+            <span class="ctrl-label">Содержание</span>
+          </button>
+          
+          <div class="font-group" role="group" aria-label="Размер шрифта">
+            <button type="button" class="font-btn" id="font-dec" title="Уменьшить шрифт" aria-label="Уменьшить шрифт">A−</button>
+            <button type="button" class="font-btn" id="font-inc" title="Увеличить шрифт" aria-label="Увеличить шрифт">A+</button>
+          </div>
+          <div class="theme-pills" role="group" aria-label="Тема чтения">
+            <button type="button" class="theme-dot" data-set-theme="light" title="Светлая бумага" aria-label="Светлая тема">А</button>
+            <button type="button" class="theme-dot" data-set-theme="sepia" title="Тёплая сепия" aria-label="Сепия">А</button>
+            <button type="button" class="theme-dot" data-set-theme="dark" title="Ночной режим" aria-label="Тёмная тема">А</button>
+          </div>
+        </div>
+      </div>
+    </header>
+  
+  
+    <div class="drawer-backdrop" id="drawer-backdrop"></div>
+    <aside class="toc-drawer" id="toc-drawer" aria-hidden="true" aria-label="Содержание издания">
+      <div class="drawer-head">
+        <h2 class="drawer-title">Содержание</h2>
+        <button type="button" class="drawer-close" data-drawer-close="true" aria-label="Закрыть содержание">&times;</button>
+      </div>
+      <div class="drawer-body">
+        <p class="drawer-group-label">Издание</p>
+        <ul class="drawer-links">
+          <li>
+            <a class="drawer-link " href="oglavlenie.html">
+              <span>Обложка и оглавление</span>
+              <span class="drawer-status">главная</span>
+            </a>
+          </li>
+        </ul>
+        
+      <p class="drawer-group-label">Посвящение и Пролог</p>
+      <ul class="drawer-links">
+          <li>
+            <a class="drawer-link " href="prolog.html" data-page-slug="prolog">
+              <span>Пролог</span>
+              <span class="drawer-status">4 мин</span>
+            </a>
+          </li></ul>
+    
+      <p class="drawer-group-label">Действие I · Салон клеветы и старый муж</p>
+      <ul class="drawer-links">
+          <li>
+            <a class="drawer-link " href="dejstvie-1-1.html" data-page-slug="dejstvie-1-1">
+              <span>I.1 · Уборная леди Снируэлл</span>
+              <span class="drawer-status">6 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link " href="dejstvie-1-2.html" data-page-slug="dejstvie-1-2">
+              <span>I.2 · Горести сэра Питера</span>
+              <span class="drawer-status">4 мин</span>
+            </a>
+          </li></ul>
+    
+      <p class="drawer-group-label">Действие II · Супруги Тизл и урок злословия</p>
+      <ul class="drawer-links">
+          <li>
+            <a class="drawer-link " href="dejstvie-2-1.html" data-page-slug="dejstvie-2-1">
+              <span>II.1 · Ссора супругов Тизл</span>
+              <span class="drawer-status">5 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link " href="dejstvie-2-2.html" data-page-slug="dejstvie-2-2">
+              <span>II.2 · Урок злословия</span>
+              <span class="drawer-status">6 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link " href="dejstvie-2-3.html" data-page-slug="dejstvie-2-3">
+              <span>II.3 · Возвращение сэра Оливера</span>
+              <span class="drawer-status">4 мин</span>
+            </a>
+          </li></ul>
+    
+      <p class="drawer-group-label">Действие III · Возвращение дяди и мир повес</p>
+      <ul class="drawer-links">
+          <li>
+            <a class="drawer-link " href="dejstvie-3-1.html" data-page-slug="dejstvie-3-1">
+              <span>III.1 · Замысел с масками</span>
+              <span class="drawer-status">6 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link " href="dejstvie-3-2.html" data-page-slug="dejstvie-3-2">
+              <span>III.2 · Слуга Трип и ростовщик</span>
+              <span class="drawer-status">4 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link " href="dejstvie-3-3.html" data-page-slug="dejstvie-3-3">
+              <span>III.3 · Застолье у Чарльза</span>
+              <span class="drawer-status">6 мин</span>
+            </a>
+          </li></ul>
+    
+      <p class="drawer-group-label">Действие IV · Аукцион предков и сцена у ширмы</p>
+      <ul class="drawer-links">
+          <li>
+            <a class="drawer-link " href="dejstvie-4-1.html" data-page-slug="dejstvie-4-1">
+              <span>IV.1 · Аукцион предков</span>
+              <span class="drawer-status">6 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link " href="dejstvie-4-2.html" data-page-slug="dejstvie-4-2">
+              <span>IV.2 · Дар бедному Стэнли</span>
+              <span class="drawer-status">4 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link " href="dejstvie-4-3.html" data-page-slug="dejstvie-4-3">
+              <span>IV.3 · Сцена с ширмой</span>
+              <span class="drawer-status">9 мин</span>
+            </a>
+          </li></ul>
+    
+      <p class="drawer-group-label">Действие V · Маски сброшены</p>
+      <ul class="drawer-links">
+          <li>
+            <a class="drawer-link " href="dejstvie-5-1.html" data-page-slug="dejstvie-5-1">
+              <span>V.1 · Испытание Джозефа</span>
+              <span class="drawer-status">5 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link " href="dejstvie-5-2.html" data-page-slug="dejstvie-5-2">
+              <span>V.2 · Выдуманная дуэль</span>
+              <span class="drawer-status">6 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link " href="dejstvie-5-3.html" data-page-slug="dejstvie-5-3">
+              <span>V.3 · Развязка интриги</span>
+              <span class="drawer-status">6 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link " href="epilog.html" data-page-slug="epilog">
+              <span>Эпилог и послесловие</span>
+              <span class="drawer-status">4 мин</span>
+            </a>
+          </li></ul>
+    
+      <p class="drawer-group-label">Справочник издания</p>
+      <ul class="drawer-links">
+          <li>
+            <a class="drawer-link " href="personazhi.html" data-page-slug="personazhi">
+              <span>Герои и места</span>
+              <span class="drawer-status">6 мин</span>
+            </a>
+          </li>
+          <li>
+            <a class="drawer-link is-current" href="o-piese.html" data-page-slug="o-piese">
+              <span>О пьесе</span>
+              <span class="drawer-status">5 мин</span>
+            </a>
+          </li></ul>
+    
+      </div>
+    </aside>
+  
+  
+    <main class="page-main">
+      <article class="reader-article">
+        <header class="article-header">
+          <nav class="article-breadcrumb" aria-label="Путь чтения">
+            <a href="oglavlenie.html">Оглавление</a>
+            <span aria-hidden="true">/</span>
+            <span>Об авторе и издании</span>
+          </nav>
+          <p class="article-eyebrow">Об авторе и издании</p>
+          <h1 class="article-title">О комедии «Школа злословия»</h1>
+          
+        </header>
+
+        <div class="article-body">
+          
+      <h2 class="scene-subheading">Ричард Бринсли Шеридан</h2>
+      <p>Ричард Бринсли Шеридан (1751, Дублин — 1816, Лондон) прожил две блистательные жизни: как крупнейший английский комедиограф эпохи Просвещения и как выдающийся парламентский оратор, десятилетиями защищавший свободу печати и реформы в палате общин. Его отец Томас Шеридан был известным актёром и ритором, а мать Фрэнсис — талантливой романисткой и драматургом.</p>
+      <p>Уже в двадцать три года Шеридан прославился комедией «Соперники» (1775), подарившей английскому языку незабываемую миссис Малапроп. Год спустя он приобрёл долю Дэвида Гаррика в Королевском театре Друри-Лейн — и к весеннему сезону 1777 года создал «Школу злословия», ставшую вершиной его драматического дара.</p>
+
+      <h2 class="scene-subheading">Рождение пьесы: две комедии в одной</h2>
+      <p>Черновые тетради Шеридана показывают, что первоначально автор задумывал два самостоятельных сюжета: сатиру о лондонских сплетниках под названием «Клеветники» (с леди Снируэлл и её кружком) и бытовую комедию о ссорах пожилого сэра Питера Тизла с юной женой-провинциалкой. Объединив две линии через братьев Сэрфесов — ханжу Джозефа и повесу Чарльза, — драматург добился редкого равновесия между блестящей словесной сатирой и стремительной интригой действия.</p>
+      <p>Сценический ритм пьесы оттачивался буквально в репетициях: сам Шеридан дописывал последние листы пятого акта за считаные дни до премьеры и, по преданию, на финальной странице поставил торопливую благодарность небу за окончание долгой работы.</p>
+
+      <h2 class="scene-subheading">Премьера в Друри-Лейн и приём</h2>
+      <p>8 мая 1777 года комедия впервые вышла на сцену Друри-Лейн с выдающимся ансамблем: Томас Кинг блистал в роли сэра Питера, Фрэнсис Абингтон — в роли леди Тизл, Джон Палмер создал эталонный портрет вкрадчивого Джозефа Сэрфеса, а Уильям «Джентльмен» Смит сыграл Чарльза. Успех был мгновенным и сокрушительным: комедия обогнала по сборам все новинки десятилетия.</p>
+      <p>Джордж Гордон Байрон называл «Школу злословия» «лучшей комедией из когда-либо написанных на английском языке» (наряду с тем, как Шеридан, по его словам, создал лучшую оперу и произнёс лучшую парламентскую речь). Уильям Хэзлитт и позднейшие критики отмечали редкий сплав блеска комедии Реставрации с теплотой человеческого сочувствия, спасшей пьесу от холодного цинизма.</p>
+
+      <h2 class="scene-subheading">О нашем издании</h2>
+      <p>Это издание делит пятиактную комедию на семнадцать удобных для чтения сцен и сопровождается прологом, эпилогом, справочником действующих лиц и заметками на полях. Оригинальный английский текст 1777 года находится в общественном достоянии; представленный здесь русский текст сочетает драматические сцены в живом литературном переложении с историко-театральными пояснениями и комментариями.</p>
+      <p>Выбранная тема оформления, размер шрифта, прочитанные разделы и ваша закладка сохраняются автоматически в памяти браузера, чтобы к чтению можно было вернуться в любой момент с того же места.</p>
+    
+        </div>
+
+        
+
+        <nav class="chapter-nav" aria-label="Переход между сценами">
+          <a class="chapter-nav-card is-prev" href="personazhi.html">
+        <span class="chapter-nav-dir">← Назад</span>
+        <span class="chapter-nav-title">Герои и места</span>
+        <span class="chapter-nav-sub">Справочник к комедии</span>
+      </a>
+          <a class="chapter-nav-card is-next" href="oglavlenie.html">
+        <span class="chapter-nav-dir">К началу →</span>
+        <span class="chapter-nav-title">Оглавление</span>
+        <span class="chapter-nav-sub">Вернуться на главную страницу</span>
+      </a>
+        </nav>
+      </article>
+    </main>
+  
+  
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p><strong>«Школа злословия»</strong> (<em>The School for Scandal</em>) — Ричард Бринсли Шеридан, 1777. Полное читальное издание комедии в пяти действиях с прологом, эпилогом, заметками на полях и справочником действующих лиц.</p>
+        <p>Оригинальный английский текст находится в общественном достоянии; представленное издание включает живое русское литературное переложение сцен, исторический комментарий и аппарат примечаний. Выбранная тема оформления, размер шрифта и закладка сохраняются локально в вашем браузере.</p>
+        <nav class="footer-nav" aria-label="Навигация в подвале">
+          <a href="oglavlenie.html">Оглавление</a>
+          <a href="prolog.html">Начало чтения</a>
+          <a href="dejstvie-4-3.html">Сцена с ширмой</a>
+          <a href="personazhi.html">Герои и места</a>
+          <a href="o-piese.html">О пьесе</a>
+        </nav>
+      </div>
+    </footer>
+
+    <div class="fn-popover" id="fn-popover" role="dialog" aria-live="polite" aria-label="Примечание">
+      <div class="fn-popover-head">
+        <span class="fn-popover-title">Примечание</span>
+        <button type="button" class="fn-popover-close" aria-label="Закрыть примечание">&times;</button>
+      </div>
+      <div class="fn-popover-body"></div>
+    </div>
+
+    <div class="reader-toast" id="reader-toast" role="status" aria-live="polite"></div>
+  
+  <script src="assets/reader.js" defer></script>
+</body>
+</html>
