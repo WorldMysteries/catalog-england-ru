@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Персонажи | Грозовой перевал</title>
+  <meta name="description" content="Главные герои романа «Грозовой перевал»: Хитклифф, Кэтрин Эрншо, Эдгар Линтон, Изабелла, Нелли Дин, Хэртон и другие.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="progress-bar"></div>
+
+<header class="header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9.59 4.59A2 2 0 1 1 11 8H2"/><path d="M17.73 7.73A2.5 2.5 0 1 1 19.5 12H2"/><path d="M12.59 19.41A2 2 0 1 0 14 16H2"/></svg>
+      </span>
+      <span>Грозовой перевал<small>Эмили Бронте · 1847</small></span>
+    </a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="index.html">Главная</a>
+      <a href="author.html">Об авторе</a>
+      <a href="novel.html">О романе</a>
+      <a href="plot.html">Сюжет</a>
+      <a href="characters.html">Персонажи</a>
+      <a href="quotes.html">Цитаты</a>
+      <a href="gallery.html">Галерея</a>
+      <a href="facts.html">Факты</a>
+      <a href="quiz.html">Викторина</a>
+    </nav>
+    <button class="burger" aria-label="Открыть меню" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="page-hero-bg">
+      <img src="https://images.pexels.com/photos/35410047/pexels-photo-35410047.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Пустоши Пик-Дистрикта">
+    </div>
+    <div class="container page-hero-content">
+      <div class="breadcrumbs">
+        <a href="index.html">Главная</a>
+        <span class="sep">/</span>
+        <span>Персонажи</span>
+      </div>
+      <span class="eyebrow">Герои романа</span>
+      <h1>Персонажи</h1>
+      <p class="section-lead">Две семьи, два поколения и одна буря страстей. Используйте фильтры, чтобы показать героев по семьям.</p>
+
+      <div class="filters">
+        <button class="filter-btn active" type="button" data-filter="all">Все герои</button>
+        <button class="filter-btn" type="button" data-filter="earnshaw">Семья Эрншо</button>
+        <button class="filter-btn" type="button" data-filter="linton">Семья Линтон</button>
+        <button class="filter-btn" type="button" data-filter="others">Слуги и гости</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="char-grid">
+
+        <article class="char-card reveal" data-group="earnshaw">
+          <div class="char-mono">Х</div>
+          <h3>Хитклифф</h3>
+          <span class="char-role">Грозовой перевал</span>
+          <p>Цыганский мальчик-сирота, привезённый в дом Эрншо. Стал приёмным сыном, слугой, а затем — хозяином перевала. Его любовь к Кэтрин превратилась в месть, поглотившую всю его жизнь.</p>
+          <p class="char-quote">«Я — Хитклифф! Я — Кэтрин! Я — она сама!»</p>
+        </article>
+
+        <article class="char-card reveal reveal-delay-1" data-group="earnshaw">
+          <div class="char-mono">К</div>
+          <h3>Кэтрин Эрншо</h3>
+          <span class="char-role">Дочь Эрншо</span>
+          <p>Дочь мистера Эрншо, выросшая вместе с Хитклиффом. Дикая, страстная, неспособная на компромисс. Вышла замуж за Эдгара Линтона, но так и не смогла забыть Хитклиффа.</p>
+          <p class="char-quote">«Какими бы ни были наши души, его душа и моя — одно и то же»</p>
+        </article>
+
+        <article class="char-card reveal reveal-delay-2" data-group="earnshaw">
+          <div class="char-mono">Х</div>
+          <h3>Хиндли Эрншо</h3>
+          <span class="char-role">Сын Эрншо</span>
+          <p>Старший сын мистера Эрншо. Ненавидел Хитклиффа с детства и после смерти отца превратил его в слугу. Пьянство и злоба разрушили его жизнь.</p>
+          <p class="char-quote">«Он был моим мучителем — и я стал его»</p>
+        </article>
+
+        <article class="char-card reveal" data-group="earnshaw">
+          <div class="char-mono">Х</div>
+          <h3>Хэртон Эрншо</h3>
+          <span class="char-role">Сын Хиндли</span>
+          <p>Сын Хиндли, воспитанный Хитклиффом в невежестве. Грубый и необразованный, но с добрым сердцем. Любовь Кэтрин Линтон помогла ему стать человеком.</p>
+          <p class="char-quote">«Я люблю тебя — и буду любить, пока ты не прогонишь меня»</p>
+        </article>
+
+        <article class="char-card reveal reveal-delay-1" data-group="linton">
+          <div class="char-mono">Э</div>
+          <h3>Эдгар Линтон</h3>
+          <span class="char-role">Скворцы</span>
+          <p>Наследник Скворцов, воспитанный в уюте и книгах. Спокойный, мягкий, любящий. Его брак с Кэтрин стал одной из главных трагедий романа.</p>
+          <p class="char-quote">«Я любил её — и это было всё, что я мог»</p>
+        </article>
+
+        <article class="char-card reveal reveal-delay-2" data-group="linton">
+          <div class="char-mono">И</div>
+          <h3>Изабелла Линтон</h3>
+          <span class="char-role">Сестра Эдгара</span>
+          <p>Сестра Эдгара, влюбившаяся в Хитклиффа и сбежавшая с ним в Грозовой перевал. Её брак стал орудием мести Хитклиффа против Линтонов.</p>
+          <p class="char-quote">«Я думала, он — мой герой. Он оказался моим палачом»</p>
+        </article>
+
+        <article class="char-card reveal" data-group="linton">
+          <div class="char-mono">К</div>
+          <h3>Кэтрин Линтон</h3>
+          <span class="char-role">Дочь Кэтрин и Эдгара</span>
+          <p>Дочь Кэтрин и Эдгара, названная в честь матери. Умная, добрая, любящая книги. Её любовь к Хэртону примирила две семьи.</p>
+          <p class="char-quote">«Я не хочу быть похожей на маму. Я хочу быть собой»</p>
+        </article>
+
+        <article class="char-card reveal reveal-delay-1" data-group="linton">
+          <div class="char-mono">Л</div>
+          <h3>Линтон Хитклифф</h3>
+          <span class="char-role">Сын Хитклиффа и Изабеллы</span>
+          <p>Сын Хитклиффа и Изабеллы, воспитанный отцом в ненависти к Линтонам. Слабый, капризный, но не злой по натуре. Стал пешкой в плане Хитклиффа.</p>
+          <p class="char-quote">«Я не виноват, что родился в этой вражде»</p>
+        </article>
+
+        <article class="char-card reveal reveal-delay-2" data-group="others">
+          <div class="char-mono">Н</div>
+          <h3>Нелли Дин</h3>
+          <span class="char-role">Экономка и няня</span>
+          <p>Эллен Дин — экономка, няня и рассказчица истории. Служила обеим семьям, знала все их тайны и была не просто свидетелем, но и участником событий.</p>
+          <p class="char-quote">«Я видела всё — и я расскажу вам правду»</p>
+        </article>
+
+        <article class="char-card reveal" data-group="others">
+          <div class="char-mono">Д</div>
+          <h3>Джозеф</h3>
+          <span class="char-role">Слуга</span>
+          <p>Старый слуга в Грозовом перевале, фанатично религиозный и ворчливый. Говорит на йоркширском диалекте и осуждает всех вокруг.</p>
+          <p class="char-quote">«Все вы — грешники, и все вы будете наказаны!»</p>
+        </article>
+
+        <article class="char-card reveal reveal-delay-1" data-group="others">
+          <div class="char-mono">М</div>
+          <h3>Мистер Локвуд</h3>
+          <span class="char-role">Гость из Лондона</span>
+          <p>Лондонский джентльмен, снимающий Скворцы. Именно он записывает рассказ Нелли Дин — и именно через него мы узнаём всю историю.</p>
+          <p class="char-quote">«Я приехал за тишиной — а нашёл бурю»</p>
+        </article>
+
+        <article class="char-card reveal reveal-delay-2" data-group="others">
+          <div class="char-mono">Ф</div>
+          <h3>Фрэнсис Эрншо</h3>
+          <span class="char-role">Жена Хиндли</span>
+          <p>Жена Хиндли Эрншо, умершая при рождении Хэртона. Её короткая жизнь и смерть оставили глубокий след в семье Эрншо.</p>
+          <p class="char-quote">«Она была единственной, кого Хиндли любил»</p>
+        </article>
+
+      </div>
+
+      <div class="quote-feature reveal">
+        <blockquote>«Он больше, чем я сам. Кем бы ни были наши души, его душа и моя — одно и то же»</blockquote>
+        <figcaption>— Кэтрин Эрншо о Хитклиффе</figcaption>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-mark">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9.59 4.59A2 2 0 1 1 11 8H2"/><path d="M17.73 7.73A2.5 2.5 0 1 1 19.5 12H2"/><path d="M12.59 19.41A2 2 0 1 0 14 16H2"/></svg>
+          </span>
+          <span>Грозовой перевал<small>Эмили Бронте · 1847</small></span>
+        </a>
+        <p>Сайт о единственном романе Эмили Бронте — истории любви и мести на фоне пустошей Йоркшира.</p>
+      </div>
+      <div>
+        <h4>Разделы</h4>
+        <ul class="footer-links">
+          <li><a href="author.html">Об авторе</a></li>
+          <li><a href="novel.html">О романе</a></li>
+          <li><a href="plot.html">Сюжет по главам</a></li>
+          <li><a href="characters.html">Персонажи</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Ещё</h4>
+        <ul class="footer-links">
+          <li><a href="quotes.html">Цитаты</a></li>
+          <li><a href="gallery.html">Галерея</a></li>
+          <li><a href="facts.html">Факты и хроника</a></li>
+          <li><a href="quiz.html">Викторина</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2025</span> «Грозовой перевал». Все права на текст романа принадлежат Эмили Бронте.</span>
+      <span>Wuthering Heights · Emily Brontë</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" aria-label="Наверх">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
