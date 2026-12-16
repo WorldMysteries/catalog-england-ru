@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper" data-fs="2" data-font="serif" data-lh="normal" data-width="book" data-layout="book" data-hints="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>О комедии и издании — Соперники — Р. Б. Шеридан</title>
+<meta name="description" content="История создания и премьеры комедии Р. Б. Шеридана «Соперники» (1775), дуэли автора в Бате, хронология пяти часов и история русских переводов.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script>(function(){try{var d=document.documentElement,g=function(k){return localStorage.getItem('rivals:'+k)};var t=g('theme');if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'night':'paper'}d.setAttribute('data-theme',t);['fs','font','lh','width','layout','hints'].forEach(function(k){var v=g(k);if(v)d.setAttribute('data-'+k,v)});}catch(e){document.documentElement.setAttribute('data-theme','paper')}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400;1,7..72,500&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="page-companion">
+<a class="skip-link" href="#main">Перейти к тексту</a>
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="index.html">Соперники <small>1775</small></a>
+    <nav class="links" id="nav-links" aria-label="Разделы издания">
+      <a href="index.html">Оглавление</a>
+      <a href="act-1-1.html">Читать</a>
+      <a href="personazhi.html">Герои и места</a>
+      <a href="slovar.html">Словарь</a>
+      <a href="o-komedii.html" aria-current="page">О комедии</a>
+      <a href="poisk.html">Поиск</a>
+    </nav>
+    <div class="tools">
+      <div class="seg seg-theme-quick" role="group" aria-label="Тема оформления">
+        <button type="button" data-set-theme="paper" aria-pressed="true">Бумага</button>
+        <button type="button" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+        <button type="button" data-set-theme="night" aria-pressed="false">Ночь</button>
+      </div>
+      <div class="seg seg-fs-quick" role="group" aria-label="Размер шрифта">
+        <button type="button" data-fs-step="-1" aria-label="Уменьшить шрифт">А−</button>
+        <button type="button" data-fs-step="1" aria-label="Увеличить шрифт">А+</button>
+      </div>
+      <div class="settings-wrap">
+        <button type="button" class="icon-btn" id="settings-btn" aria-expanded="false" aria-controls="settings-pop" aria-label="Настройки чтения" title="Настройки чтения">
+          <span>Аа</span>
+        </button>
+        <div class="settings-pop" id="settings-pop" hidden role="dialog" aria-label="Настройки чтения">
+          <div class="settings-head">
+            <strong>Настройки чтения</strong>
+            <button type="button" class="settings-close" id="settings-close" aria-label="Закрыть настройки">×</button>
+          </div>
+          <div class="set-row">
+            <span class="set-label">Тема</span>
+            <div class="seg" role="group" aria-label="Выбор темы">
+              <button type="button" data-set-theme="paper" aria-pressed="true">Бумага</button>
+              <button type="button" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+              <button type="button" data-set-theme="night" aria-pressed="false">Ночь</button>
+            </div>
+          </div>
+          <div class="set-row">
+            <span class="set-label"><span>Размер текста</span><span id="fs-val">Обычный</span></span>
+            <div class="seg" role="group" aria-label="Размер текста">
+              <button type="button" data-fs-step="-1">А− меньше</button>
+              <button type="button" data-fs-step="1">А+ больше</button>
+            </div>
+          </div>
+          <div class="set-row">
+            <span class="set-label">Шрифт</span>
+            <div class="seg" role="group" aria-label="Гарнитура">
+              <button type="button" data-set-font="serif" aria-pressed="true">Антиква</button>
+              <button type="button" data-set-font="sans" aria-pressed="false">Гротеск</button>
+            </div>
+          </div>
+          <div class="set-row">
+            <span class="set-label">Интервал</span>
+            <div class="seg" role="group" aria-label="Межстрочный интервал">
+              <button type="button" data-set-lh="normal" aria-pressed="true">Обычный</button>
+              <button type="button" data-set-lh="airy" aria-pressed="false">Свободный</button>
+            </div>
+          </div>
+          <div class="set-row">
+            <span class="set-label">Ширина полосы</span>
+            <div class="seg" role="group" aria-label="Ширина полосы">
+              <button type="button" data-set-width="narrow" aria-pressed="false">Узкая</button>
+              <button type="button" data-set-width="book" aria-pressed="true">Книжная</button>
+              <button type="button" data-set-width="wide" aria-pressed="false">Широкая</button>
+            </div>
+          </div>
+          <label class="set-check">
+            <span>Сноски и подсказки в тексте</span>
+            <input type="checkbox" id="toggle-hints" checked>
+          </label>
+        </div>
+      </div>
+      <button type="button" class="icon-btn menu-toggle" id="menu-btn" aria-expanded="false" aria-controls="nav-links" aria-label="Открыть меню">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12"/></svg>
+        <span>Меню</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="drawer-backdrop" id="drawer-backdrop"></div>
+<aside class="drawer" id="drawer" aria-label="Содержание и закладки" aria-hidden="true">
+  <div class="drawer-head">
+    <strong>Соперники</strong>
+    <button type="button" class="settings-close" id="drawer-close" aria-label="Закрыть панель">×</button>
+  </div>
+  <div class="drawer-tabs" role="tablist">
+    <button type="button" role="tab" data-drawer-tab="toc" aria-selected="true">Содержание</button>
+    <button type="button" role="tab" data-drawer-tab="bm" aria-selected="false">Закладки<span id="drawer-bm-count"></span></button>
+  </div>
+  <div class="drawer-body">
+    <div data-drawer-panel="toc"><div class="drawer-group"><h3>Перед занавесом</h3><ul class="drawer-list"><li><a href="predislovie.html" data-slug="predislovie"><span>Предисловие автора</span><span class="d-mark" aria-hidden="true"></span></a></li><li><a href="prolog.html" data-slug="prolog"><span>Прологи</span><span class="d-mark" aria-hidden="true"></span></a></li></ul></div><div class="drawer-group"><h3>Действие I</h3><ul class="drawer-list"><li><a href="act-1-1.html" data-slug="act-1-1"><span>I.1 · Улица в Бате</span><span class="d-mark" aria-hidden="true"></span></a></li><li><a href="act-1-2.html" data-slug="act-1-2"><span>I.2 · Будуар миссис Малапроп</span><span class="d-mark" aria-hidden="true"></span></a></li></ul></div><div class="drawer-group"><h3>Действие II</h3><ul class="drawer-list"><li><a href="act-2-1.html" data-slug="act-2-1"><span>II.1 · У капитана Абсолюта</span><span class="d-mark" aria-hidden="true"></span></a></li><li><a href="act-2-2.html" data-slug="act-2-2"><span>II.2 · Северная эспланада</span><span class="d-mark" aria-hidden="true"></span></a></li></ul></div><div class="drawer-group"><h3>Действие III</h3><ul class="drawer-list"><li><a href="act-3-1.html" data-slug="act-3-1"><span>III.1 · Покаяние сына</span><span class="d-mark" aria-hidden="true"></span></a></li><li><a href="act-3-2.html" data-slug="act-3-2"><span>III.2 · Будуар Джулии</span><span class="d-mark" aria-hidden="true"></span></a></li><li><a href="act-3-3.html" data-slug="act-3-3"><span>III.3 · У миссис Малапроп</span><span class="d-mark" aria-hidden="true"></span></a></li><li><a href="act-3-4.html" data-slug="act-3-4"><span>III.4 · Помещение Акра</span><span class="d-mark" aria-hidden="true"></span></a></li></ul></div><div class="drawer-group"><h3>Действие IV</h3><ul class="drawer-list"><li><a href="act-4-1.html" data-slug="act-4-1"><span>IV.1 · Вызов на дуэль</span><span class="d-mark" aria-hidden="true"></span></a></li><li><a href="act-4-2.html" data-slug="act-4-2"><span>IV.2 · Разоблачение</span><span class="d-mark" aria-hidden="true"></span></a></li><li><a href="act-4-3.html" data-slug="act-4-3"><span>IV.3 · Второй вызов</span><span class="d-mark" aria-hidden="true"></span></a></li></ul></div><div class="drawer-group"><h3>Действие V</h3><ul class="drawer-list"><li><a href="act-5-1.html" data-slug="act-5-1"><span>V.1 · Испытание и тревога</span><span class="d-mark" aria-hidden="true"></span></a></li><li><a href="act-5-2.html" data-slug="act-5-2"><span>V.2 · Южная эспланада</span><span class="d-mark" aria-hidden="true"></span></a></li><li><a href="act-5-3.html" data-slug="act-5-3"><span>V.3 · Королевская поляна</span><span class="d-mark" aria-hidden="true"></span></a></li></ul></div><div class="drawer-group"><h3>После занавеса</h3><ul class="drawer-list"><li><a href="epilog.html" data-slug="epilog"><span>Эпилог</span><span class="d-mark" aria-hidden="true"></span></a></li></ul></div><div class="drawer-group"><h3>Справочный раздел</h3><ul class="drawer-list"><li><a href="index.html"><span>Титул и оглавление</span></a></li><li><a href="personazhi.html"><span>Герои и места Бата</span></a></li><li><a href="slovar.html"><span>Словарь и примечания</span></a></li><li><a href="o-komedii.html"><span>О комедии</span></a></li><li><a href="poisk.html"><span>Поиск по тексту</span></a></li></ul></div></div>
+    <div data-drawer-panel="bm" id="drawer-bm" hidden></div>
+  </div>
+</aside>
+<main class="reader" id="main">
+  <article class="ch">
+    <header class="ch-header">
+      <p class="where"><a href="index.html">Соперники</a> · <span>Послесловие издания</span></p>
+      <p class="ch-kicker">История текста и сцены</p>
+      <h1>О комедии «Соперники»</h1>
+      <p class="ch-sub">Как двадцатитрёхлетний драматург пережил в Бате собственный роман с двумя дуэлями, провалился на премьере и за одиннадцать дней написал классику английского театра</p>
+    </header>
+
+    <figure class="plate plate-reader">
+      <div class="plate-frame"><img src="images/covent-garden-1775.jpg" alt="Интерьер театра Ковент-Гарден XVIII века со свечными люстрами и маской комедии" loading="eager"></div>
+      <figcaption>Королевский театр Ковент-Гарден, где в январе 1775 года состоялась премьера «Соперников»</figcaption>
+    </figure>
+
+    <div class="prose">
+      <h2>Бат и две дуэли молодого Шеридана</h2>
+      <p>Ричард Бринсли Шеридан (1751–1816) знал курортный Бат не понаслышке. Осенью 1770 года его отец, актёр и преподаватель красноречия Томас Шеридан, перевёз семью в этот блистательный город, куда каждую зиму съезжалась вся светская Англия — пить воды, гулять по эспланадам, проигрывать в карты и устраивать браки. Здесь двадцатилетний Ричард влюбился в знаменитую юную певицу Элизабет Линли, которую современники звали «святой Цецилией».</p>
+      <p>История их союза вполне могла бы лечь на полку в будуаре Лидии Лэнгвиш. Спасая Элизабет от навязчивых преследований женатого капитана Томаса Мэтьюза, Шеридан весной 1772 года тайно увёз её во Францию, а вернувшись, дважды дрался с Мэтьюзом на дуэли — сперва в Лондоне, затем на холме Кингсдаун близ самого Бата, где получил тяжёлое ранение. В апреле 1773 года молодые наконец обвенчались. Поселившись в Лондоне и нуждаясь в средствах (Шеридан из гордости запретил жене выступать за деньги), он за несколько месяцев осени 1774 года написал свою первую пьесу — «Соперники», превратив недавние батские страсти, сплетни и дуэльный пафос в искромётную комедию.</p>
+
+      <h2 id="premiera">Провал 17 января и триумф 28 января</h2>
+      <p>Премьера в лондонском театре Ковент-Гарден 17 января 1775 года обернулась тяжёлой неудачей. Пьеса оказалась почти вдвое длиннее обычного — около четырёх часов, — часть острот показалась залу грубоватой, а актёр Джон Ли, игравший сэра Люциуса О’Триггера, провалил роль и вызвал возмущение зрителей, решивших, что автор высмеивает ирландцев (хотя сам Шеридан родился в Дублине). В зал летели яблоки, раздавался свист.</p>
+      <p>Вместо того чтобы махнуть на комедию рукой, управляющий театром Томас Харрис и молодой автор сняли её с афиши ровно на одиннадцать дней. Шеридан безжалостно сократил текст, отточил диалоги, смягчил и сделал по-настоящему благородным характер сэра Люциуса, а саму роль передал молодому ирландскому актёру Лоуренсу Клинчу. Второе представление, 28 января 1775 года, прошло с оглушительным успехом. Вскоре пьесу с восторгом приняли и в самом Бате, и с тех пор она не сходит с английской сцены вот уже четверть тысячелетия.</p>
+
+      <ul class="timeline" aria-label="Хронология">
+        <li><span class="tl-date">1770–1772</span>Семья Шериданов живёт в Бате; побег с Элизабет Линли во Францию и две дуэли с капитаном Мэтьюзом.</li>
+        <li><span class="tl-date">Осень 1774</span>Шеридан заканчивает «Соперников» и передаёт рукопись Томасу Харрису в театр Ковент-Гарден.</li>
+        <li><span class="tl-date">17 января 1775</span>Первое представление и неудача; пьеса снята со сцены для срочной переработки.</li>
+        <li><span class="tl-date">28 января 1775</span>Триумфальное возвращение обновлённой редакции; в феврале выходит первое печатное издание (у Джона Уилки) с предисловием автора.</li>
+        <li><span class="tl-date">1776–1777</span>Шеридан сменяет Дэвида Гаррика во главе театра Дрюри-Лейн и ставит свой главный шедевр — «Школу злословия».</li>
+        <li><span class="tl-date">1893</span>Первые русские переводы «Соперников» — Ч.&nbsp;Ветринского и З.&nbsp;А.&nbsp;Венгеровой.</li>
+        <li><span class="tl-date">1939 · 1956</span>Выход классического перевода Т.&nbsp;Л.&nbsp;Щепкиной-Куперник (издательство «Искусство»); в 1956 году он включён в том «Драматические произведения» с восстановленными оригинальными именами героев.</li>
+      </ul>
+
+      <h2 id="smeh">Смех против «слёзной комедии»</h2>
+      <p>В начале 1770-х годов на лондонской сцене господствовала так называемая сентиментальная, или «слёзная», комедия: герои произносили возвышенные проповеди, вздыхали и почти не смешили публику. Вслед за Оливером Голдсмитом («Ночь ошибок», 1773) Шеридан встал на защиту «смеющейся комедии» — именно об этом прямо говорит его <a href="prolog.html#prolog-2">второй пролог</a>, написанный к десятому представлению.</p>
+      <p>Но ирония Шеридана тоньше простой пародии. Он не просто высмеивает книжную романтику Лидии, мечтающей о похищении при луне и «восхитительной бедности», но и отдаёт дань вкусу своего времени в линии Фокленда и Джулии — причём доводит чувствительность Фокленда до комического и почти болезненного абсурда. А главное его открытие — речевой комизм: «клятвы по существу» Боба Акра, щегольское враньё Фэга, взрывная «кротость» сэра Энтони и, конечно, бессмертные оговорки миссис Малапроп, подарившие языку само слово <em>малапропизм</em>.</p>
+
+      <h2>Пять часов одного дня</h2>
+      <p>Шеридан аккуратно соблюдает классическое единство времени и места: все четырнадцать картин укладываются примерно в пять часов — от полудня до ранних сумерек, когда на Королевской поляне уже почти не видно цели.</p>
+      <div class="table-wrap">
+        <table class="hours-table">
+          <thead>
+            <tr><th>Действие</th><th>Время</th><th>Где происходит</th><th>Главный поворот</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><a href="act-1-1.html">Акт I</a></td><td>Около полудня</td><td>Улица; будуар Малапроп</td><td>Приезд сэра Энтони и сговор о браке Джека с Лидией</td></tr>
+            <tr><td><a href="act-2-1.html">Акт II</a></td><td>После полудня</td><td>У капитана; Северная эспланада</td><td>Ссора отца с сыном; письмо «Делии»; раскрытие имени невесты</td></tr>
+            <tr><td><a href="act-3-1.html">Акт III</a></td><td>День</td><td>Эспланада; будуары; у Акра</td><td>Притворное покаяние Джека; перехваченное письмо; вызов Акра</td></tr>
+            <tr><td><a href="act-4-1.html">Акт IV</a></td><td>Перед закатом</td><td>У Акра; у Малапроп; эспланада</td><td>Разоблачение «Беверлея»; второй вызов от сэра Люциуса</td></tr>
+            <tr><td><a href="act-5-1.html">Акт V</a></td><td>Сумерки</td><td>У Джулии; Южная эспланада; поляна</td><td>Испытание Фокленда; сорванные дуэли и общее примирение</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>О переводе и настоящем издании</h2>
+      <p>Пять действий комедии публикуются по классическому переводу Татьяны Львовны Щепкиной-Куперник (1874–1952), впервые выпущенному издательством «Искусство» в 1939 году и переизданному в 1956 году в сборнике «Драматические произведения». Любопытная деталь: в раннем издании 1939 года переводчица русифицировала говорящие фамилии (миссис Невпопад, Лидия Томность, сэр Люциус О’Курок, Фертик), а в редакции 1956 года были возвращены их английские формы — Малапроп, Лэнгвиш, О’Триггер, Фэг.</p>
+      <p>Поскольку перевод Т.&nbsp;Л.&nbsp;Щепкиной-Куперник перешёл в общественное достояние, он приведён здесь полностью и без сокращений; в тексте исправлены лишь единичные типографские опечатки оцифровки и упорядочена пунктуация (кавычки-«ёлочки», тире, многоточия). Предисловие автора, оба пролога и эпилог переведены заново непосредственно с английского издания 1775 года специально для этой книги; аннотации к картинам, словарь малапропизмов, примечания и справки о героях составлены редакцией.</p>
+      <p>Для удобного чтения предусмотрены три темы («Бумага», «Сепия», «Ночь»), пять размеров шрифта, выбор между антиквой и гротеском, настройка интервала и ширины полосы, а также два способа набора пьесы — классический <em>книжный</em> и <em>сценический</em> (с вынесенными влево именами героев). В каждой картине можно подсветить реплики выбранного персонажа, сохранить в закладки как саму страницу, так и отдельную цитату, а при желании — отключить всплывающие сноски в меню «Аа».</p>
+    </div>
+  </article>
+  <nav class="pager" aria-label="Навигация">
+    <a class="prev" href="index.html"><small>← Назад</small><span>К оглавлению</span></a>
+    <a class="next" href="act-1-1.html"><small>Читать →</small><span>Действие I, картина 1</span></a>
+  </nav>
+</main>
+<button type="button" class="to-top" id="to-top" aria-label="Наверх" title="Наверх">
+  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg>
+</button>
+<footer class="foot">
+  <div class="foot-inner">
+    <div>
+      <p><strong>«Соперники»</strong> (<em>The Rivals</em>) — Ричард Бринсли Шеридан, 1775. Комедия в пяти действиях в переводе Т.&nbsp;Л.&nbsp;Щепкиной-Куперник (1939; по изданию «Искусство», 1956, общественное достояние).</p>
+      <p>Предисловие автора, прологи и эпилог переведены с английского издания 1775 года для настоящего издания; примечания и словарь — редакционные. Тема, размер шрифта, закладки и место остановки сохраняются в вашем браузере и работают автономно.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Навигация в подвале">
+      <a href="index.html">Оглавление</a>
+      <a href="predislovie.html">Предисловие</a>
+      <a href="act-1-1.html">Начало пьесы</a>
+      <a href="personazhi.html">Герои и места</a>
+      <a href="slovar.html">Словарь</a>
+      <a href="o-komedii.html">О комедии</a>
+      <a href="poisk.html">Поиск</a>
+    </nav>
+  </div>
+</footer>
+<script src="assets/reader.js" defer></script>
+
+</body>
+</html>

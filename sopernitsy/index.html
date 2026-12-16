@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper" data-fs="2" data-font="serif" data-lh="normal" data-width="book" data-layout="book" data-hints="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Соперники — Ричард Бринсли Шеридан</title>
+<meta name="description" content="Ричард Бринсли Шеридан, «Соперники» (1775) — полное комментированное электронное издание комедии в пяти действиях с удобным чтением, словарём малапропизмов, закладками и поиском.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script>(function(){try{var d=document.documentElement,g=function(k){return localStorage.getItem('rivals:'+k)};var t=g('theme');if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'night':'paper'}d.setAttribute('data-theme',t);['fs','font','lh','width','layout','hints'].forEach(function(k){var v=g(k);if(v)d.setAttribute('data-'+k,v)});}catch(e){document.documentElement.setAttribute('data-theme','paper')}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400;1,7..72,500&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="page-home">
+<a class="skip-link" href="#main">Перейти к тексту</a>
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="index.html">Соперники <small>1775</small></a>
+    <nav class="links" id="nav-links" aria-label="Разделы издания">
+      <a href="index.html" aria-current="page">Оглавление</a>
+      <a href="act-1-1.html">Читать</a>
+      <a href="personazhi.html">Герои и места</a>
+      <a href="slovar.html">Словарь</a>
+      <a href="o-komedii.html">О комедии</a>
+      <a href="poisk.html">Поиск</a>
+    </nav>
+    <div class="tools">
+      <div class="seg seg-theme-quick" role="group" aria-label="Тема оформления">
+        <button type="button" data-set-theme="paper" aria-pressed="true">Бумага</button>
+        <button type="button" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+        <button type="button" data-set-theme="night" aria-pressed="false">Ночь</button>
+      </div>
+      <div class="seg seg-fs-quick" role="group" aria-label="Размер шрифта">
+        <button type="button" data-fs-step="-1" aria-label="Уменьшить шрифт">А−</button>
+        <button type="button" data-fs-step="1" aria-label="Увеличить шрифт">А+</button>
+      </div>
+      <div class="settings-wrap">
+        <button type="button" class="icon-btn" id="settings-btn" aria-expanded="false" aria-controls="settings-pop" aria-label="Настройки чтения" title="Настройки чтения">
+          <span>Аа</span>
+        </button>
+        <div class="settings-pop" id="settings-pop" hidden role="dialog" aria-label="Настройки чтения">
+          <div class="settings-head">
+            <strong>Настройки чтения</strong>
+            <button type="button" class="settings-close" id="settings-close" aria-label="Закрыть настройки">×</button>
+          </div>
+          <div class="set-row">
+            <span class="set-label">Тема</span>
+            <div class="seg" role="group" aria-label="Выбор темы">
+              <button type="button" data-set-theme="paper" aria-pressed="true">Бумага</button>
+              <button type="button" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+              <button type="button" data-set-theme="night" aria-pressed="false">Ночь</button>
+            </div>
+          </div>
+          <div class="set-row">
+            <span class="set-label"><span>Размер текста</span><span id="fs-val">Обычный</span></span>
+            <div class="seg" role="group" aria-label="Размер текста">
+              <button type="button" data-fs-step="-1">А− меньше</button>
+              <button type="button" data-fs-step="1">А+ больше</button>
+            </div>
+          </div>
+          <div class="set-row">
+            <span class="set-label">Шрифт</span>
+            <div class="seg" role="group" aria-label="Гарнитура">
+              <button type="button" data-set-font="serif" aria-pressed="true">Антиква</button>
+              <button type="button" data-set-font="sans" aria-pressed="false">Гротеск</button>
+            </div>
+          </div>
+          <div class="set-row">
+            <span class="set-label">Интервал</span>
+            <div class="seg" role="group" aria-label="Межстрочный интервал">
+              <button type="button" data-set-lh="normal" aria-pressed="true">Обычный</button>
+              <button type="button" data-set-lh="airy" aria-pressed="false">Свободный</button>
+            </div>
+          </div>
+          <div class="set-row">
+            <span class="set-label">Ширина полосы</span>
+            <div class="seg" role="group" aria-label="Ширина полосы">
+              <button type="button" data-set-width="narrow" aria-pressed="false">Узкая</button>
+              <button type="button" data-set-width="book" aria-pressed="true">Книжная</button>
+              <button type="button" data-set-width="wide" aria-pressed="false">Широкая</button>
+            </div>
+          </div>
+          <label class="set-check">
+            <span>Сноски и подсказки в тексте</span>
+            <input type="checkbox" id="toggle-hints" checked>
+          </label>
+        </div>
+      </div>
+      <button type="button" class="icon-btn menu-toggle" id="menu-btn" aria-expanded="false" aria-controls="nav-links" aria-label="Открыть меню">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12"/></svg>
+        <span>Меню</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="drawer-backdrop" id="drawer-backdrop"></div>
+<aside class="drawer" id="drawer" aria-label="Содержание и закладки" aria-hidden="true">
+  <div class="drawer-head">
+    <strong>Соперники</strong>
+    <button type="button" class="settings-close" id="drawer-close" aria-label="Закрыть панель">×</button>
+  </div>
+  <div class="drawer-tabs" role="tablist">
+    <button type="button" role="tab" data-drawer-tab="toc" aria-selected="true">Содержание</button>
+    <button type="button" role="tab" data-drawer-tab="bm" aria-selected="false">Закладки<span id="drawer-bm-count"></span></button>
+  </div>
+  <div class="drawer-body">
+    <div data-drawer-panel="toc"><div class="drawer-group"><h3>Перед занавесом</h3><ul class="drawer-list"><li><a href="predislovie.html" data-slug="predislovie"><span>Предисловие автора</span><span class="d-mark" aria-hidden="true"></span></a></li><li><a href="prolog.html" data-slug="prolog"><span>Прологи</span><span class="d-mark" aria-hidden="true"></span></a></li></ul></div><div class="drawer-group"><h3>Действие I</h3><ul class="drawer-list"><li><a href="act-1-1.html" data-slug="act-1-1"><span>I.1 · Улица в Бате</span><span class="d-mark" aria-hidden="true"></span></a></li><li><a href="act-1-2.html" data-slug="act-1-2"><span>I.2 · Будуар миссис Малапроп</span><span class="d-mark" aria-hidden="true"></span></a></li></ul></div><div class="drawer-group"><h3>Действие II</h3><ul class="drawer-list"><li><a href="act-2-1.html" data-slug="act-2-1"><span>II.1 · У капитана Абсолюта</span><span class="d-mark" aria-hidden="true"></span></a></li><li><a href="act-2-2.html" data-slug="act-2-2"><span>II.2 · Северная эспланада</span><span class="d-mark" aria-hidden="true"></span></a></li></ul></div><div class="drawer-group"><h3>Действие III</h3><ul class="drawer-list"><li><a href="act-3-1.html" data-slug="act-3-1"><span>III.1 · Покаяние сына</span><span class="d-mark" aria-hidden="true"></span></a></li><li><a href="act-3-2.html" data-slug="act-3-2"><span>III.2 · Будуар Джулии</span><span class="d-mark" aria-hidden="true"></span></a></li><li><a href="act-3-3.html" data-slug="act-3-3"><span>III.3 · У миссис Малапроп</span><span class="d-mark" aria-hidden="true"></span></a></li><li><a href="act-3-4.html" data-slug="act-3-4"><span>III.4 · Помещение Акра</span><span class="d-mark" aria-hidden="true"></span></a></li></ul></div><div class="drawer-group"><h3>Действие IV</h3><ul class="drawer-list"><li><a href="act-4-1.html" data-slug="act-4-1"><span>IV.1 · Вызов на дуэль</span><span class="d-mark" aria-hidden="true"></span></a></li><li><a href="act-4-2.html" data-slug="act-4-2"><span>IV.2 · Разоблачение</span><span class="d-mark" aria-hidden="true"></span></a></li><li><a href="act-4-3.html" data-slug="act-4-3"><span>IV.3 · Второй вызов</span><span class="d-mark" aria-hidden="true"></span></a></li></ul></div><div class="drawer-group"><h3>Действие V</h3><ul class="drawer-list"><li><a href="act-5-1.html" data-slug="act-5-1"><span>V.1 · Испытание и тревога</span><span class="d-mark" aria-hidden="true"></span></a></li><li><a href="act-5-2.html" data-slug="act-5-2"><span>V.2 · Южная эспланада</span><span class="d-mark" aria-hidden="true"></span></a></li><li><a href="act-5-3.html" data-slug="act-5-3"><span>V.3 · Королевская поляна</span><span class="d-mark" aria-hidden="true"></span></a></li></ul></div><div class="drawer-group"><h3>После занавеса</h3><ul class="drawer-list"><li><a href="epilog.html" data-slug="epilog"><span>Эпилог</span><span class="d-mark" aria-hidden="true"></span></a></li></ul></div><div class="drawer-group"><h3>Справочный раздел</h3><ul class="drawer-list"><li><a href="index.html"><span>Титул и оглавление</span></a></li><li><a href="personazhi.html"><span>Герои и места Бата</span></a></li><li><a href="slovar.html"><span>Словарь и примечания</span></a></li><li><a href="o-komedii.html"><span>О комедии</span></a></li><li><a href="poisk.html"><span>Поиск по тексту</span></a></li></ul></div></div>
+    <div data-drawer-panel="bm" id="drawer-bm" hidden></div>
+  </div>
+</aside>
+<main class="home" id="main">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="author">Ричард Бринсли Шеридан</p>
+      <h1>Соперники</h1>
+      <p class="subtitle">Комедия в пяти действиях · The Rivals · 1775</p>
+      <p class="lead">Полное комментированное издание знаменитой комедии нравов, впервые поставленной в лондонском театре Ковент-Гарден. Пять действий, четырнадцать картин, предисловие автора, оба пролога и эпилог — с подсказками к оговоркам миссис Малапроп, путеводителем по Бату, закладками, тремя темами оформления и поиском по репликам.</p>
+      <blockquote class="epi">
+        <p>«Любовь, Томас, как пишут в книгах, ещё со дней Юпитера прибегала к маскарадам и переодеваниям».</p>
+        <footer>Фэг · Действие I, картина 1 · перевод Т.&nbsp;Л.&nbsp;Щепкиной-Куперник</footer>
+      </blockquote>
+      <div class="cta">
+        <a class="btn main" href="act-1-1.html">Читать комедию</a>
+        <a class="btn" href="predislovie.html">С предисловия</a>
+        <a class="btn" href="#toc">Оглавление</a>
+        <a class="btn" href="personazhi.html">Герои и места</a>
+      </div>
+      <div id="resume" class="resume" hidden></div>
+    </div>
+    <figure class="plate">
+      <div class="plate-frame">
+        <img src="images/bath-frontispiece.jpg" alt="Прогулка по эспланаде георгианского Бата: дама с зонтиком и кавалер в треуголке на фоне полукруглого фасада и башни аббатства" loading="eager">
+      </div>
+      <figcaption>Бат, 1775 год. Прогулка по эспланаде с видом на аббатство</figcaption>
+    </figure>
+  </section>
+
+  <section class="edition-strip" aria-label="Сведения о пьесе и прогресс чтения">
+    <div class="edition-facts">
+      <span>Место: <strong>Бат, Англия</strong></span>
+      <span>Время действия: <strong>пять часов</strong></span>
+      <span>Объём: <strong>17 разделов · ~2 ч 19 мин</strong></span>
+      <span>Реплик: <strong>973</strong></span>
+    </div>
+    <div class="edition-prog">
+      <span id="prog-count">Прочитано 0 из 17</span>
+      <span class="prog-track" aria-hidden="true"><span class="prog-fill" id="prog-fill"></span></span>
+      <button type="button" class="link-btn" id="prog-reset" hidden>Сбросить</button>
+    </div>
+  </section>
+
+  <section class="mine" id="mine" hidden aria-labelledby="mine-h">
+    <div class="mine-head">
+      <h2 id="mine-h">Ваши закладки</h2>
+      <span class="mine-count" id="mine-count"></span>
+    </div>
+    <ul id="bm-list"></ul>
+  </section>
+
+  <section id="toc" class="toc" aria-labelledby="toc-h">
+    <div class="toc-head">
+      <h2 id="toc-h">Оглавление <small>17 разделов для чтения</small></h2>
+      <div class="chips" role="group" aria-label="Фильтр оглавления">
+        <button type="button" class="chip" data-filter="all" aria-pressed="true">Всё</button>
+        <button type="button" class="chip" data-filter="front" aria-pressed="false">Вступление</button>
+        <button type="button" class="chip" data-filter="act1" aria-pressed="false">Акт I</button>
+        <button type="button" class="chip" data-filter="act2" aria-pressed="false">Акт II</button>
+        <button type="button" class="chip" data-filter="act3" aria-pressed="false">Акт III</button>
+        <button type="button" class="chip" data-filter="act4" aria-pressed="false">Акт IV</button>
+        <button type="button" class="chip" data-filter="act5" aria-pressed="false">Акт V</button>
+        <button type="button" class="chip" data-filter="back" aria-pressed="false">Эпилог</button>
+      </div>
+    </div>
+    <section class="toc-group" data-group="front"><div class="toc-group-head"><h3>Перед занавесом</h3><span class="toc-group-meta">Предисловие и два авторских пролога · ~10&nbsp;мин</span></div><ol class="cols-2"><li><a href="predislovie.html" data-slug="predislovie"><span class="t">Предисловие автора</span><span class="s">Размышления двадцатитрёхлетнего Шеридана о первом представлении, снятии пьесы на доработку, критиках и образе сэра Люциуса О’Триггера.</span><span class="k"><span>~7 мин чтения</span><span class="k-status"></span></span></a></li><li><a href="prolog.html" data-slug="prolog"><span class="t">Прологи к комедии</span><span class="s">Два стихотворных пролога: судебная сценка адвоката и стряпчего к премьере и защита весёлой музы Талии к десятому представлению.</span><span class="k"><span>~3 мин чтения</span><span class="k-status"></span></span></a></li></ol></section><section class="toc-group" data-group="act1"><div class="toc-group-head"><h3>Действие первое</h3><span class="toc-group-meta">Час первый · завязка и библиотека Лидии · ~20&nbsp;мин</span></div><ol class="cols-2"><li><a href="act-1-1.html" data-slug="act-1-1"><span class="t">Картина 1. Улица в Бате</span><span class="s">Случайная встреча кучера Томаса и щеголеватого лакея Фэга открывает главную тайну: капитан Джек Абсолют живёт в Бате под именем бедного прапорщика Беверлея — а его вспыльчивый отец только что приехал в город.</span><span class="k"><span>~5 мин · 41 реплика</span><span class="k-status"></span></span></a></li><li><a href="act-1-2.html" data-slug="act-1-2"><span class="t">Картина 2. Будуар миссис Малапроп</span><span class="s">Лидия прячет романы из библиотеки и делится с кузиной Джулией мечтами о бегстве с Беверлеем. Миссис Малапроп и сэр Энтони рассуждают о вреде женского чтения и сговариваются поженить Лидию и капитана Абсолюта, а Люси подсчитывает доходы от чужих тайн.</span><span class="k"><span>~15 мин · 96 реплик</span><span class="k-status"></span></span></a></li></ol></section><section class="toc-group" data-group="act2"><div class="toc-group-head"><h3>Действие второе</h3><span class="toc-group-meta">Час второй · ссора с отцом и письмо «Делии» · ~27&nbsp;мин</span></div><ol class="cols-2"><li><a href="act-2-1.html" data-slug="act-2-1"><span class="t">Картина 1. Помещение капитана Абсолюта</span><span class="s">Фэг изобретает версию о «вербовке», Фокленд терзается ревностью из-за весёлости Джулии, а простодушный Боб Акр жалуется на загадочного соперника Беверлея. Затем является сэр Энтони и требует, чтобы сын женился, не называя имени невесты.</span><span class="k"><span>~22 мин · 178 реплик</span><span class="k-status"></span></span></a></li><li><a href="act-2-2.html" data-slug="act-2-2"><span class="t">Картина 2. Северная эспланада</span><span class="s">Люси передаёт пылкому ирландцу сэру Люциусу О’Триггеру любовное письмо «Делии», уверяя, что его написала юная Лидия, а не её тётушка. Следом Фэг узнаёт от Люси, что новый жених Лидии — сам капитан Абсолют.</span><span class="k"><span>~5 мин · 39 реплик</span><span class="k-status"></span></span></a></li></ol></section><section class="toc-group" data-group="act3"><div class="toc-group-head"><h3>Действие третье</h3><span class="toc-group-meta">Час третий · маскарад и первый вызов · ~27&nbsp;мин</span></div><ol class="cols-2"><li><a href="act-3-1.html" data-slug="act-3-1"><span class="t">Картина 1. Северная эспланада: покаяние сына</span><span class="s">Узнав, кого именно сватает ему отец, капитан Абсолют разыгрывает перед сэром Энтони образцовое смирение и холодное равнодушие — до тех пор, пока баронет сам не берётся расхваливать прелести Лидии Лэнгвиш.</span><span class="k"><span>~5 мин · 38 реплик</span><span class="k-status"></span></span></a></li><li><a href="act-3-2.html" data-slug="act-3-2"><span class="t">Картина 2. Будуар Джулии</span><span class="s">Мнительный Фокленд приходит к Джулии и, вместо радости свидания, допытывается, почему она танцевала и пела в его отсутствие. Доведённая до слёз Джулия уходит, оставляя его в запоздалом раскаянии.</span><span class="k"><span>~6 мин · 25 реплик</span><span class="k-status"></span></span></a></li><li><a href="act-3-3.html" data-slug="act-3-3"><span class="t">Картина 3. У миссис Малапроп</span><span class="s">Капитан Абсолют является к миссис Малапроп под собственным именем и вынужден вслух читать собственное перехваченное письмо о «старом драконе». Оставшись с Лидией, он выдаёт себя за Беверлея, притворяющегося капитаном Абсолютом.</span><span class="k"><span>~9 мин · 86 реплик</span><span class="k-status"></span></span></a></li><li><a href="act-3-4.html" data-slug="act-3-4"><span class="t">Картина 4. Помещение Акра в гостинице</span><span class="s">Боб Акр в папильотках и модном наряде разучивает танцы на глазах изумлённого слуги Дэвида. Сэр Люциус убеждает его, что долг чести требует вызвать Беверлея на дуэль, и диктует безупречно учтивый вызов.</span><span class="k"><span>~7 мин · 62 реплики</span><span class="k-status"></span></span></a></li></ol></section><section class="toc-group" data-group="act4"><div class="toc-group-head"><h3>Действие четвёртое</h3><span class="toc-group-meta">Час четвёртый · разоблачение и второй вызов · ~25&nbsp;мин</span></div><ol class="cols-3"><li><a href="act-4-1.html" data-slug="act-4-1"><span class="t">Картина 1. У Акра: вызов на дуэль</span><span class="s">Рассудительный Дэвид тщетно отговаривает хозяина от поединка. Появляется капитан Абсолют — и Акр с гордостью поручает ему передать вызов прапорщику Беверлею, не подозревая, что вручает его самому противнику.</span><span class="k"><span>~6 мин · 55 реплик</span><span class="k-status"></span></span></a></li><li><a href="act-4-2.html" data-slug="act-4-2"><span class="t">Картина 2. У миссис Малапроп: разоблачение</span><span class="s">Сэр Энтони приводит сына к Лидии, и двойная игра рушится на глазах у всех. Старшие готовы простить обман, но Лидия безутешна: вместо романтического побега и бедности ей грозит обыкновенная свадьба с благословения родни.</span><span class="k"><span>~12 мин · 90 реплик</span><span class="k-status"></span></span></a></li><li><a href="act-4-3.html" data-slug="act-4-3"><span class="t">Картина 3. Северная эспланада: второй вызов</span><span class="s">Сэр Люциус встречает расстроенного капитана Абсолюта и вызывает его на поединок — оба даже не уточняют, из-за кого именно дерутся. Тем временем Фокленд решает устроить Джулии жестокую проверку её преданности.</span><span class="k"><span>~7 мин · 35 реплик</span><span class="k-status"></span></span></a></li></ol></section><section class="toc-group" data-group="act5"><div class="toc-group-head"><h3>Действие пятое</h3><span class="toc-group-meta">Час пятый · погоня и Королевская поляна · ~28&nbsp;мин</span></div><ol class="cols-3"><li><a href="act-5-1.html" data-slug="act-5-1"><span class="t">Картина 1. Будуар Джулии: испытание и тревога</span><span class="s">Фокленд выдумывает, будто вынужден бежать после дуэли, и, убедившись в готовности Джулии разделить с ним изгнание, признаётся в обмане — чем едва не теряет её навсегда. Вбегают миссис Малапроп, Фэг и Дэвид с вестью о настоящем поединке.</span><span class="k"><span>~11 мин · 70 реплик</span><span class="k-status"></span></span></a></li><li><a href="act-5-2.html" data-slug="act-5-2"><span class="t">Картина 2. Южная эспланада</span><span class="s">Капитан Абсолют спешит на дуэль, пряча шпагу под плащом, но сталкивается с отцом и выкручивается, выдавая поединок за любовное свидание. Едва он уходит, Дэвид раскрывает сэру Энтони правду.</span><span class="k"><span>~4 мин · 42 реплики</span><span class="k-status"></span></span></a></li><li><a href="act-5-3.html" data-slug="act-5-3"><span class="t">Картина 3. Королевская поляна</span><span class="s">Храбрость Боба Акра «вытекает через ладони», пока сэр Люциус отмеряет шаги. Появление капитана, а затем сэра Энтони и дам распутывает все недоразумения: тайну Беверлея, письма «Делии» и обе ссоры влюблённых.</span><span class="k"><span>~13 мин · 116 реплик</span><span class="k-status"></span></span></a></li></ol></section><section class="toc-group" data-group="back"><div class="toc-group-head"><h3>После занавеса</h3><span class="toc-group-meta">Заключительное слово к публике · ~2&nbsp;мин</span></div><ol class="cols-1"><li><a href="epilog.html" data-slug="epilog"><span class="t">Эпилог</span><span class="s">Заключительное обращение к зрительницам, прочитанное миссис Балкли: о власти любви и женского ума над всеми сословиями.</span><span class="k"><span>~2 мин чтения</span><span class="k-status"></span></span></a></li></ol></section>
+  </section>
+
+  <section class="shelf" aria-labelledby="shelf-h">
+    <h2 id="shelf-h">Справочный раздел</h2>
+    <div class="shelf-grid">
+      <a class="shelf-card" href="personazhi.html">
+        <span class="sc-eyebrow">Путеводитель</span>
+        <strong>Герои и места Бата</strong>
+        <p>Двенадцать действующих лиц, говорящие фамилии, схема двойной интриги, первые исполнители 1775 года и карта сцен.</p>
+      </a>
+      <a class="shelf-card" href="slovar.html">
+        <span class="sc-eyebrow">Комментарий</span>
+        <strong>Словарь и примечания</strong>
+        <p>60 знаменитых оговорок миссис Малапроп, книги из библиотеки Лидии и реалии Англии XVIII века.</p>
+      </a>
+      <a class="shelf-card" href="o-komedii.html">
+        <span class="sc-eyebrow">Послесловие</span>
+        <strong>О комедии и издании</strong>
+        <p>Две дуэли самого Шеридана, провал 17 января и триумф 28 января 1775 года, хронология пяти часов и судьба переводов.</p>
+      </a>
+      <a class="shelf-card" href="poisk.html">
+        <span class="sc-eyebrow">Указатель</span>
+        <strong>Поиск по тексту</strong>
+        <p>Мгновенный поиск по всем репликам, стихам и ремаркам с отбором по персонажу и переходом к нужной строке.</p>
+      </a>
+    </div>
+    <p class="note-about">Текст всех пяти действий воспроизведён полностью по классическому переводу Т.&nbsp;Л.&nbsp;Щепкиной-Куперник (впервые издан в 1939 году, редакция издания «Искусство», 1956) с бережным исправлением явных опечаток и современной книжной типографикой. Слова, выделенные в печатном издании разрядкой в речи миссис Малапроп, отмечены тонким пунктиром — нажмите на любое из них, чтобы увидеть пояснение, не отрываясь от чтения.</p>
+  </section>
+</main>
+<button type="button" class="to-top" id="to-top" aria-label="Наверх" title="Наверх">
+  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg>
+</button>
+<footer class="foot">
+  <div class="foot-inner">
+    <div>
+      <p><strong>«Соперники»</strong> (<em>The Rivals</em>) — Ричард Бринсли Шеридан, 1775. Комедия в пяти действиях в переводе Т.&nbsp;Л.&nbsp;Щепкиной-Куперник (1939; по изданию «Искусство», 1956, общественное достояние).</p>
+      <p>Предисловие автора, прологи и эпилог переведены с английского издания 1775 года для настоящего издания; примечания и словарь — редакционные. Тема, размер шрифта, закладки и место остановки сохраняются в вашем браузере и работают автономно.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Навигация в подвале">
+      <a href="index.html">Оглавление</a>
+      <a href="predislovie.html">Предисловие</a>
+      <a href="act-1-1.html">Начало пьесы</a>
+      <a href="personazhi.html">Герои и места</a>
+      <a href="slovar.html">Словарь</a>
+      <a href="o-komedii.html">О комедии</a>
+      <a href="poisk.html">Поиск</a>
+    </nav>
+  </div>
+</footer>
+<script src="assets/reader.js" defer></script>
+
+</body>
+</html>

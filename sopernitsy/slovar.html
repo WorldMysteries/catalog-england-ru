@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper" data-fs="2" data-font="serif" data-lh="normal" data-width="book" data-layout="book" data-hints="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Словарь малапропизмов и примечания — Соперники — Р. Б. Шеридан</title>
+<meta name="description" content="Словарь всех оговорок миссис Малапроп, библиотека Лидии Лэнгвиш и историко-литературные примечания к комедии «Соперники».">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script>(function(){try{var d=document.documentElement,g=function(k){return localStorage.getItem('rivals:'+k)};var t=g('theme');if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'night':'paper'}d.setAttribute('data-theme',t);['fs','font','lh','width','layout','hints'].forEach(function(k){var v=g(k);if(v)d.setAttribute('data-'+k,v)});}catch(e){document.documentElement.setAttribute('data-theme','paper')}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400;1,7..72,500&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="page-companion">
+<a class="skip-link" href="#main">Перейти к тексту</a>
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="index.html">Соперники <small>1775</small></a>
+    <nav class="links" id="nav-links" aria-label="Разделы издания">
+      <a href="index.html">Оглавление</a>
+      <a href="act-1-1.html">Читать</a>
+      <a href="personazhi.html">Герои и места</a>
+      <a href="slovar.html" aria-current="page">Словарь</a>
+      <a href="o-komedii.html">О комедии</a>
+      <a href="poisk.html">Поиск</a>
+    </nav>
+    <div class="tools">
+      <div class="seg seg-theme-quick" role="group" aria-label="Тема оформления">
+        <button type="button" data-set-theme="paper" aria-pressed="true">Бумага</button>
+        <button type="button" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+        <button type="button" data-set-theme="night" aria-pressed="false">Ночь</button>
+      </div>
+      <div class="seg seg-fs-quick" role="group" aria-label="Размер шрифта">
+        <button type="button" data-fs-step="-1" aria-label="Уменьшить шрифт">А−</button>
+        <button type="button" data-fs-step="1" aria-label="Увеличить шрифт">А+</button>
+      </div>
+      <div class="settings-wrap">
+        <button type="button" class="icon-btn" id="settings-btn" aria-expanded="false" aria-controls="settings-pop" aria-label="Настройки чтения" title="Настройки чтения">
+          <span>Аа</span>
+        </button>
+        <div class="settings-pop" id="settings-pop" hidden role="dialog" aria-label="Настройки чтения">
+          <div class="settings-head">
+            <strong>Настройки чтения</strong>
+            <button type="button" class="settings-close" id="settings-close" aria-label="Закрыть настройки">×</button>
+          </div>
+          <div class="set-row">
+            <span class="set-label">Тема</span>
+            <div class="seg" role="group" aria-label="Выбор темы">
+              <button type="button" data-set-theme="paper" aria-pressed="true">Бумага</button>
+              <button type="button" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+              <button type="button" data-set-theme="night" aria-pressed="false">Ночь</button>
+            </div>
+          </div>
+          <div class="set-row">
+            <span class="set-label"><span>Размер текста</span><span id="fs-val">Обычный</span></span>
+            <div class="seg" role="group" aria-label="Размер текста">
+              <button type="button" data-fs-step="-1">А− меньше</button>
+              <button type="button" data-fs-step="1">А+ больше</button>
+            </div>
+          </div>
+          <div class="set-row">
+            <span class="set-label">Шрифт</span>
+            <div class="seg" role="group" aria-label="Гарнитура">
+              <button type="button" data-set-font="serif" aria-pressed="true">Антиква</button>
+              <button type="button" data-set-font="sans" aria-pressed="false">Гротеск</button>
+            </div>
+          </div>
+          <div class="set-row">
+            <span class="set-label">Интервал</span>
+            <div class="seg" role="group" aria-label="Межстрочный интервал">
+              <button type="button" data-set-lh="normal" aria-pressed="true">Обычный</button>
+              <button type="button" data-set-lh="airy" aria-pressed="false">Свободный</button>
+            </div>
+          </div>
+          <div class="set-row">
+            <span class="set-label">Ширина полосы</span>
+            <div class="seg" role="group" aria-label="Ширина полосы">
+              <button type="button" data-set-width="narrow" aria-pressed="false">Узкая</button>
+              <button type="button" data-set-width="book" aria-pressed="true">Книжная</button>
+              <button type="button" data-set-width="wide" aria-pressed="false">Широкая</button>
+            </div>
+          </div>
+          <label class="set-check">
+            <span>Сноски и подсказки в тексте</span>
+            <input type="checkbox" id="toggle-hints" checked>
+          </label>
+        </div>
+      </div>
+      <button type="button" class="icon-btn menu-toggle" id="menu-btn" aria-expanded="false" aria-controls="nav-links" aria-label="Открыть меню">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12"/></svg>
+        <span>Меню</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="drawer-backdrop" id="drawer-backdrop"></div>
+<aside class="drawer" id="drawer" aria-label="Содержание и закладки" aria-hidden="true">
+  <div class="drawer-head">
+    <strong>Соперники</strong>
+    <button type="button" class="settings-close" id="drawer-close" aria-label="Закрыть панель">×</button>
+  </div>
+  <div class="drawer-tabs" role="tablist">
+    <button type="button" role="tab" data-drawer-tab="toc" aria-selected="true">Содержание</button>
+    <button type="button" role="tab" data-drawer-tab="bm" aria-selected="false">Закладки<span id="drawer-bm-count"></span></button>
+  </div>
+  <div class="drawer-body">
+    <div data-drawer-panel="toc"><div class="drawer-group"><h3>Перед занавесом</h3><ul class="drawer-list"><li><a href="predislovie.html" data-slug="predislovie"><span>Предисловие автора</span><span class="d-mark" aria-hidden="true"></span></a></li><li><a href="prolog.html" data-slug="prolog"><span>Прологи</span><span class="d-mark" aria-hidden="true"></span></a></li></ul></div><div class="drawer-group"><h3>Действие I</h3><ul class="drawer-list"><li><a href="act-1-1.html" data-slug="act-1-1"><span>I.1 · Улица в Бате</span><span class="d-mark" aria-hidden="true"></span></a></li><li><a href="act-1-2.html" data-slug="act-1-2"><span>I.2 · Будуар миссис Малапроп</span><span class="d-mark" aria-hidden="true"></span></a></li></ul></div><div class="drawer-group"><h3>Действие II</h3><ul class="drawer-list"><li><a href="act-2-1.html" data-slug="act-2-1"><span>II.1 · У капитана Абсолюта</span><span class="d-mark" aria-hidden="true"></span></a></li><li><a href="act-2-2.html" data-slug="act-2-2"><span>II.2 · Северная эспланада</span><span class="d-mark" aria-hidden="true"></span></a></li></ul></div><div class="drawer-group"><h3>Действие III</h3><ul class="drawer-list"><li><a href="act-3-1.html" data-slug="act-3-1"><span>III.1 · Покаяние сына</span><span class="d-mark" aria-hidden="true"></span></a></li><li><a href="act-3-2.html" data-slug="act-3-2"><span>III.2 · Будуар Джулии</span><span class="d-mark" aria-hidden="true"></span></a></li><li><a href="act-3-3.html" data-slug="act-3-3"><span>III.3 · У миссис Малапроп</span><span class="d-mark" aria-hidden="true"></span></a></li><li><a href="act-3-4.html" data-slug="act-3-4"><span>III.4 · Помещение Акра</span><span class="d-mark" aria-hidden="true"></span></a></li></ul></div><div class="drawer-group"><h3>Действие IV</h3><ul class="drawer-list"><li><a href="act-4-1.html" data-slug="act-4-1"><span>IV.1 · Вызов на дуэль</span><span class="d-mark" aria-hidden="true"></span></a></li><li><a href="act-4-2.html" data-slug="act-4-2"><span>IV.2 · Разоблачение</span><span class="d-mark" aria-hidden="true"></span></a></li><li><a href="act-4-3.html" data-slug="act-4-3"><span>IV.3 · Второй вызов</span><span class="d-mark" aria-hidden="true"></span></a></li></ul></div><div class="drawer-group"><h3>Действие V</h3><ul class="drawer-list"><li><a href="act-5-1.html" data-slug="act-5-1"><span>V.1 · Испытание и тревога</span><span class="d-mark" aria-hidden="true"></span></a></li><li><a href="act-5-2.html" data-slug="act-5-2"><span>V.2 · Южная эспланада</span><span class="d-mark" aria-hidden="true"></span></a></li><li><a href="act-5-3.html" data-slug="act-5-3"><span>V.3 · Королевская поляна</span><span class="d-mark" aria-hidden="true"></span></a></li></ul></div><div class="drawer-group"><h3>После занавеса</h3><ul class="drawer-list"><li><a href="epilog.html" data-slug="epilog"><span>Эпилог</span><span class="d-mark" aria-hidden="true"></span></a></li></ul></div><div class="drawer-group"><h3>Справочный раздел</h3><ul class="drawer-list"><li><a href="index.html"><span>Титул и оглавление</span></a></li><li><a href="personazhi.html"><span>Герои и места Бата</span></a></li><li><a href="slovar.html"><span>Словарь и примечания</span></a></li><li><a href="o-komedii.html"><span>О комедии</span></a></li><li><a href="poisk.html"><span>Поиск по тексту</span></a></li></ul></div></div>
+    <div data-drawer-panel="bm" id="drawer-bm" hidden></div>
+  </div>
+</aside>
+<main class="wide-page" id="main">
+  <header class="page-head">
+    <p class="where"><a href="index.html">Соперники</a> · <span>Справочный раздел</span></p>
+    <h1>Словарь и примечания</h1>
+    <p class="lead">Все комические оговорки миссис Малапроп со ссылками на точные реплики, каталог романов из будуара Лидии Лэнгвиш и краткий комментарий к быту, театру и языку Англии 1775 года.</p>
+  </header>
+
+  <div class="filter-bar">
+    <input type="search" id="gloss-q" class="search-input" placeholder="Найти слово, книгу или реалию (например, аллегория, Стерн, гинея)…" aria-label="Фильтр по словарю">
+    <div class="chips" role="group" aria-label="Категории словаря">
+      <button type="button" class="chip" data-gloss-filter="all" aria-pressed="true">Всё (84)</button>
+      <button type="button" class="chip" data-gloss-filter="malaprop" aria-pressed="false">Малапропизмы (60)</button>
+      <button type="button" class="chip" data-gloss-filter="library" aria-pressed="false">Библиотека Лидии (8)</button>
+      <button type="button" class="chip" data-gloss-filter="realia" aria-pressed="false">Реалии и театр (16)</button>
+    </div>
+  </div>
+  <p class="search-status" id="gloss-count">Показано: 84 статьи</p>
+  <p class="search-status" id="gloss-empty" hidden>По этому запросу в словаре ничего не нашлось. Попробуйте <a href="poisk.html">поиск по всему тексту пьесы</a>.</p>
+
+  <section class="gloss-section" data-group="malaprop" id="malapropizmy">
+    <h2>Малапропизмы миссис Малапроп</h2>
+    <p class="sec-desc">От фамилии героини (фр. <em>mal à propos</em> — «некстати, невпопад») произошёл термин «малапропизм» — комическая подмена слова другим, схожим по звучанию, но чуждым по смыслу. В переводе Т.&nbsp;Л.&nbsp;Щепкиной-Куперник они переданы изобретательными русскими соответствиями.</p>
+    <div class="gloss-list"><article class="gloss-item" id="m-monumentalno">
+        <div class="gloss-term"><span class="said">«монументально»</span><span class="arrow">→</span><span class="meant">моментально</span></div>
+        <p>Вместо «моментально» (немедленно) миссис Малапроп произносит «монументально» — величественно, как памятник.</p>
+        <p class="gloss-quote">…девицы! Мы одного от вас требуем. Обещайте нам монументально забыть этого малого, подвергнуть его полной…</p>
+        <div class="gloss-ref"><a href="act-1-2.html#r-63">I.2 · Будуар миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-proskripcii">
+        <div class="gloss-term"><span class="said">«проскрипции»</span><span class="arrow">→</span><span class="meant">забвению / изгнанию</span></div>
+        <p>Проскрипции — списки лиц, объявленных вне закона в Древнем Риме. Здесь комически заменяет «осуждение» или «отлучение» (в оригинале — «illiterate him from your memory», вместо «obliterate», стереть).</p>
+        <p class="gloss-quote">…забыть этого малого, подвергнуть его полной проскрипции и даже не вспоминать о нем.</p>
+        <div class="gloss-ref"><a href="act-1-2.html#r-63">I.2 · Будуар миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-konkurentnye">
+        <div class="gloss-term"><span class="said">«конкурентные»</span><span class="arrow">→</span><span class="meant">конкретные</span></div>
+        <p>Имеются в виду «конкретные» (неопровержимые) доказательства, а не «конкурентные».</p>
+        <p class="gloss-quote">…невинностью, у меня имеются слишком конкурентные доказательства. Ну, говори: обещаешь ты слушаться?…</p>
+        <div class="gloss-ref"><a href="act-1-2.html#r-68">I.2 · Будуар миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-filantrop">
+        <div class="gloss-term"><span class="said">«филантроп»</span><span class="arrow">→</span><span class="meant">мизантроп</span></div>
+        <p>Прямо противоположное по смыслу слово: филантроп — человеколюбец, тогда как сэра Энтони она хочет упрекнуть в человеконенавистничестве (мизантропии).</p>
+        <p class="gloss-quote">Полно, полно, сэр Энтони, какой вы злой — вы абсолютный филантроп!</p>
+        <div class="gloss-ref"><a href="act-1-2.html#r-76">I.2 · Будуар миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-miazmy">
+        <div class="gloss-term"><span class="said">«миазмы»</span><span class="arrow">→</span><span class="meant">зараза, рассадник зла</span></div>
+        <p>Миазмы — устаревшее медицинское название ядовитых испарений; миссис Малапроп щеголяет учёным словом, клеймя публичные библиотеки.</p>
+        <p class="gloss-quote">Да! Библиотеки — это настоящие миазмы.</p>
+        <div class="gloss-ref"><a href="act-1-2.html#r-78">I.2 · Будуар миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-lakonicheski">
+        <div class="gloss-term"><span class="said">«лаконически»</span><span class="arrow">→</span><span class="meant">иронически / саркастически</span></div>
+        <p>Лаконически — кратко, немногословно; здесь спутано с «иронически» или «категорически» (в оригинале — «laconically» / «diabolical» оттенок похвалы и укора).</p>
+        <p class="gloss-quote">Стыдитесь, стыдитесь, сэр Энтони! Как вы лаконически выражаетесь!</p>
+        <div class="gloss-ref"><a href="act-1-2.html#r-80">I.2 · Будуар миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-fenomenom">
+        <div class="gloss-term"><span class="said">«феноменом»</span><span class="arrow">→</span><span class="meant">чудом учёности</span></div>
+        <p>Комически претенциозное словечко в устах дамы, осуждающей учёность (в оригинале Шеридана — «progeny of learning», «потомство учёности», вместо «prodigy», «чудо»).</p>
+        <p class="gloss-quote">…дочь, я вовсе не хотела бы, чтобы она была феноменом по ученой части: ученость не к лицу молодой…</p>
+        <div class="gloss-ref"><a href="act-1-2.html#r-82">I.2 · Будуар миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-simoniyami">
+        <div class="gloss-term"><span class="said">«симониями»</span><span class="arrow">→</span><span class="meant">симметриями / синусами</span></div>
+        <p>Симония — купля-продажа церковных должностей и сана; миссис Малапроп зачисляет её в разряд опасных математических наук (как и в оригинале — «simony»).</p>
+        <p class="gloss-quote">…с греческим, еврейским, алгеброй, со всякими симониями, фуксиями и рефлексиями, вообще всякими теоремами…</p>
+        <div class="gloss-ref"><a href="act-1-2.html#r-82">I.2 · Будуар миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-fuksiyami">
+        <div class="gloss-term"><span class="said">«фуксиями»</span><span class="arrow">→</span><span class="meant">флюксиями</span></div>
+        <p>Фуксия — декоративный цветок; имелись в виду «флюксии» — ньютоновский термин для производных в дифференциальном исчислении.</p>
+        <p class="gloss-quote">…еврейским, алгеброй, со всякими симониями, фуксиями и рефлексиями, вообще всякими теоремами… И уж,…</p>
+        <div class="gloss-ref"><a href="act-1-2.html#r-82">I.2 · Будуар миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-refleksiyami">
+        <div class="gloss-term"><span class="said">«рефлексиями»</span><span class="arrow">→</span><span class="meant">рефракциями / парадоксами</span></div>
+        <p>Ещё одно «учёное» слово, сваленное в одну кучу с алгеброй и греческим (в оригинале — «paradoxes, and such inflammatory branches of learning»).</p>
+        <p class="gloss-quote">…алгеброй, со всякими симониями, фуксиями и рефлексиями, вообще всякими теоремами… И уж, конечно, я не…</p>
+        <div class="gloss-ref"><a href="act-1-2.html#r-82">I.2 · Будуар миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-gastronomicheskih">
+        <div class="gloss-term"><span class="said">«гастрономических»</span><span class="arrow">→</span><span class="meant">астрономических</span></div>
+        <p>Вместо «астрономических» приборов (телескопов и глобусов) выходят «гастрономические» — кулинарные.</p>
+        <p class="gloss-quote">…дала бы ей в руки никаких этих математических, гастрономических, дьявольских приборов. Но, сэр Энтони, я бы ее лет…</p>
+        <div class="gloss-ref"><a href="act-1-2.html#r-82">I.2 · Будуар миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-proklamacii">
+        <div class="gloss-term"><span class="said">«прокламации»</span><span class="arrow">→</span><span class="meant">декламации</span></div>
+        <p>Прокламация — политическое воззвание, листовка; миссис Малапроп имеет в виду «декламацию» — искусство выразительного чтения.</p>
+        <p class="gloss-quote">…чтобы ее там обучали наивности, а также прокламации и другим экзотическим искусствам. Затем — она…</p>
+        <div class="gloss-ref"><a href="act-1-2.html#r-82">I.2 · Будуар миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-ekzoticheskim">
+        <div class="gloss-term"><span class="said">«экзотическим»</span><span class="arrow">→</span><span class="meant">эстетическим (изящным)</span></div>
+        <p>Спутаны «эстетические» (изящные) искусства и «экзотические» — диковинные, заморские.</p>
+        <p class="gloss-quote">…наивности, а также прокламации и другим экзотическим искусствам. Затем — она должна уметь немного…</p>
+        <div class="gloss-ref"><a href="act-1-2.html#r-82">I.2 · Будуар миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-geometrii">
+        <div class="gloss-term"><span class="said">«геометрии»</span><span class="arrow">→</span><span class="meant">географии</span></div>
+        <p>Имелась в виду география — наука о земном шаре (в оригинале так же: «geometry, that she might know something of the contagious countries»).</p>
+        <p class="gloss-quote">…Ну, конечно, как подрастет, поучила бы ее геометрии, чтобы она знала кое-что о нашем контингенте и…</p>
+        <div class="gloss-ref"><a href="act-1-2.html#r-82">I.2 · Будуар миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-kontingente">
+        <div class="gloss-term"><span class="said">«контингенте»</span><span class="arrow">→</span><span class="meant">континенте</span></div>
+        <p>Контингент — совокупность людей (например, воинский); имеется в виду «континент» — материк.</p>
+        <p class="gloss-quote">…ее геометрии, чтобы она знала кое-что о нашем контингенте и вообще о земном шаре. Но главное, сэр Энтони,…</p>
+        <div class="gloss-ref"><a href="act-1-2.html#r-82">I.2 · Будуар миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-geografiej">
+        <div class="gloss-term"><span class="said">«географией»</span><span class="arrow">→</span><span class="meant">орфографией</span></div>
+        <p>Чтобы правильно писать и не искажать слов, нужна орфография, а не география (в оригинале — «orthodoxy» вместо «orthography»).</p>
+        <p class="gloss-quote">…главное — она должна была бы вполне овладеть географией, чтобы правильно писать и не искажать так…</p>
+        <div class="gloss-ref"><a href="act-1-2.html#r-82">I.2 · Будуар миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-kontrapunkta">
+        <div class="gloss-term"><span class="said">«контрапункта»</span><span class="arrow">→</span><span class="meant">пункта</span></div>
+        <p>Контрапункт — термин теории музыки (многоголосие); здесь вместо простого «пункта» (в оригинале — «supercilious» вместо «superfluous»).</p>
+        <p class="gloss-quote">…женщине, и я полагаю, что ни одного лишнего контрапункта вы здесь не найдете.</p>
+        <div class="gloss-ref"><a href="act-1-2.html#r-82">I.2 · Будуар миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-dekoracii">
+        <div class="gloss-term"><span class="said">«декорации»</span><span class="arrow">→</span><span class="meant">декларации</span></div>
+        <p>Вместо «декларации» (официального объяснения в любви и предложения руки) — театральная «декорация».</p>
+        <p class="gloss-quote">…пошлю отказ мистеру Акру и подготовлю Лидию к декорации вашего сына. Надеюсь, когда вы будете говорить с…</p>
+        <div class="gloss-ref"><a href="act-1-2.html#r-88">I.2 · Будуар миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-rezyume">
+        <div class="gloss-term"><span class="said">«резюме»</span><span class="arrow">→</span><span class="meant">реноме</span></div>
+        <p>Реноме — репутация, доброе имя; спутано с «резюме» — кратким изложением.</p>
+        <p class="gloss-quote">…будете говорить с ним, вы всячески поддержите резюме моей племянницы.</p>
+        <div class="gloss-ref"><a href="act-1-2.html#r-88">I.2 · Будуар миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-protekcii">
+        <div class="gloss-term"><span class="said">«протекции»</span><span class="arrow">→</span><span class="meant">опеки, попечения</span></div>
+        <p>Миссис Малапроп жалуется на тяготы опекунства над племянницей, называя его «протекцией» (покровительством).</p>
+        <p class="gloss-quote">С каким удовольствием я освободилась бы от этой протекции. Она каким-то образом проведала о моей симпатии к…</p>
+        <div class="gloss-ref"><a href="act-1-2.html#r-90">I.2 · Будуар миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-lokalnoj">
+        <div class="gloss-term"><span class="said">«локальной»</span><span class="arrow">→</span><span class="meant">лояльной</span></div>
+        <p>Локальная — местная; тётушка требует от служанки быть «лояльной», то есть верной и преданной.</p>
+        <p class="gloss-quote">…простотой, но это не должно тебе мешать быть локальной по отношению ко мне. (Уходит.)</p>
+        <div class="gloss-ref"><a href="act-1-2.html#r-98">I.2 · Будуар миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-kataklizmy">
+        <div class="gloss-term"><span class="said">«катаклизмы»</span><span class="arrow">→</span><span class="meant">пароксизмы (порывы)</span></div>
+        <p>В любовном письме к сэру Люциусу «Делия» путает внезапные порывы (пароксизмы) чувств с катастрофическими «катаклизмами».</p>
+        <p class="gloss-quote">…в любви иногда бывают такие внезапные катаклизмы чувств, которые заменяют годы домашней близости;…</p>
+        <div class="gloss-ref"><a href="act-2-2.html#r-10">II.2 · Северная эспланада →</a></div>
+      </article><article class="gloss-item" id="m-protoplazma">
+        <div class="gloss-term"><span class="said">«протоплазма»</span><span class="arrow">→</span><span class="meant">метаморфоза (перемена)</span></div>
+        <p>Комическое искажение учёного слова вместо «метаморфозы» или «переворота» в душе (в оригинале — «a little aberration / intuition»).</p>
+        <p class="gloss-quote">…которые заменяют годы домашней близости; такая протоплазма произошла со мной, когда я увидела сэра Люция и он…</p>
+        <div class="gloss-ref"><a href="act-2-2.html#r-10">II.2 · Северная эспланада →</a></div>
+      </article><article class="gloss-item" id="m-magnat">
+        <div class="gloss-term"><span class="said">«магнат»</span><span class="arrow">→</span><span class="meant">магнит</span></div>
+        <p>«Притянул меня, как магнат» — вместо «как магнит» (магнат — крупный богач и вельможа).</p>
+        <p class="gloss-quote">…я увидела сэра Люция и он притянул меня, как магнат…» Очень мило пишет, клянусь честью… «Женская…</p>
+        <div class="gloss-ref"><a href="act-2-2.html#r-10">II.2 · Северная эспланада →</a></div>
+      </article><article class="gloss-item" id="m-dvublikatnost">
+        <div class="gloss-term"><span class="said">«двубликатность»</span><span class="arrow">→</span><span class="meant">деликатность</span></div>
+        <p>Имеется в виду «деликатность» — скромность и тонкость чувств; случайное созвучие с «дубликатом» и «двуличием» делает признание «Делии» вдвойне смешным.</p>
+        <p class="gloss-quote">…Очень мило пишет, клянусь честью… «Женская двубликатность мешает мне сказать больше; прибавлю одно: буду…</p>
+        <div class="gloss-ref"><a href="act-2-2.html#r-10">II.2 · Северная эспланада →</a></div>
+      </article><article class="gloss-item" id="m-epiloga">
+        <div class="gloss-term"><span class="said">«эпилога»</span><span class="arrow">→</span><span class="meant">апогея / излияния</span></div>
+        <p>Эпилог — заключительная часть произведения; невольно выдаёт, что «Делия» далеко не семнадцатилетняя девушка!</p>
+        <p class="gloss-quote">…если найду сэра Люциуса достойным последнего эпилога моих чувств. Делия». Замечательно владеет пером…</p>
+        <div class="gloss-ref"><a href="act-2-2.html#r-10">II.2 · Северная эспланада →</a></div>
+      </article><article class="gloss-item" id="m-reputaciej">
+        <div class="gloss-term"><span class="said">«репутацией»</span><span class="arrow">→</span><span class="meant">рекомендацией</span></div>
+        <p>То, что капитан — сын сэра Энтони, служит ему достаточной «рекомендацией», а не «репутацией».</p>
+        <p class="gloss-quote">…что вы сын сэра Энтони, служит мне достаточной репутацией, но, кроме того, ваше честное лицо вполне…</p>
+        <div class="gloss-ref"><a href="act-3-3.html#r-1">III.3 · У миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-skabreznost">
+        <div class="gloss-term"><span class="said">«скабрезность»</span><span class="arrow">→</span><span class="meant">скромность / серьёзность</span></div>
+        <p>Скабрезность — непристойность, сальность. Миссис Малапроп, разумеется, хотела похвалить собственную скромность и рассудительность (или «скрупулёзность»).</p>
+        <p class="gloss-quote">…как мало людей в наше время, способных оценить скабрезность в женщине. Никто не думает, что для светской дамы…</p>
+        <div class="gloss-ref"><a href="act-3-3.html#r-4">III.3 · У миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-ekzekuciyu">
+        <div class="gloss-term"><span class="said">«экзекуцию»</span><span class="arrow">→</span><span class="meant">инспекцию / расследование</span></div>
+        <p>Экзекуция — телесное наказание или казнь; имеется в виду расследование, разбор («экспликация» или «инспекция») всей истории.</p>
+        <p class="gloss-quote">…капитан. С тех пор как я произвела полную экзекуцию всей этой истории, я сделала все, что в моих…</p>
+        <div class="gloss-ref"><a href="act-3-3.html#r-8">III.3 · У миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-katastroficheski">
+        <div class="gloss-term"><span class="said">«катастрофически»</span><span class="arrow">→</span><span class="meant">категорически</span></div>
+        <p>Вместо «категорически» (решительно, безусловно) запретила — «катастрофически».</p>
+        <p class="gloss-quote">…я сделала все, что в моих силах: давно уже катастрофически запретила ей и думать об этом объекте, рассказала…</p>
+        <div class="gloss-ref"><a href="act-3-3.html#r-8">III.3 · У миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-obekte">
+        <div class="gloss-term"><span class="said">«объекте»</span><span class="arrow">→</span><span class="meant">субъекте</span></div>
+        <p>Пренебрежительно говоря о Беверлее, тётушка путает «субъекта» (подозрительную личность) с «объектом».</p>
+        <p class="gloss-quote">…катастрофически запретила ей и думать об этом объекте, рассказала ей о продукте сэра Энтони, но должна,…</p>
+        <div class="gloss-ref"><a href="act-3-3.html#r-8">III.3 · У миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-produkte">
+        <div class="gloss-term"><span class="said">«продукте»</span><span class="arrow">→</span><span class="meant">проекте</span></div>
+        <p>Имеется в виду брачный «проект» (предложение) сэра Энтони, а не «продукт».</p>
+        <p class="gloss-quote">…ей и думать об этом объекте, рассказала ей о продукте сэра Энтони, но должна, к сожалению,…</p>
+        <div class="gloss-ref"><a href="act-3-3.html#r-8">III.3 · У миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-konsultirovat">
+        <div class="gloss-term"><span class="said">«консультировать»</span><span class="arrow">→</span><span class="meant">констатировать</span></div>
+        <p>Вместо «констатировать» (установить, признать факт) — «консультировать».</p>
+        <p class="gloss-quote">…продукте сэра Энтони, но должна, к сожалению, консультировать, что она решительно отвергает все партитуры,…</p>
+        <div class="gloss-ref"><a href="act-3-3.html#r-8">III.3 · У миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-partitury">
+        <div class="gloss-term"><span class="said">«партитуры»</span><span class="arrow">→</span><span class="meant">партии</span></div>
+        <p>Партитура — нотная запись для оркестра; здесь имеются в виду выгодные брачные «партии» (женихи).</p>
+        <p class="gloss-quote">…что она решительно отвергает все партитуры, которые я ей предлагаю.</p>
+        <div class="gloss-ref"><a href="act-3-3.html#r-8">III.3 · У миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-orakulskimi">
+        <div class="gloss-term"><span class="said">«оракульскими»</span><span class="arrow">→</span><span class="meant">ораторскими</span></div>
+        <p>Миссис Малапроп гордится «ораторскими» способностями, но называет их «оракульскими» — пророческими (в оригинале — «oracular tongue»).</p>
+        <p class="gloss-quote">…и могу похвастать, то это именно своими оракульскими способностями, богатым запасом всяких остроумных…</p>
+        <div class="gloss-ref"><a href="act-3-3.html#r-26">III.3 · У миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-epitafij">
+        <div class="gloss-term"><span class="said">«эпитафий»</span><span class="arrow">→</span><span class="meant">эпитетов</span></div>
+        <p>Одна из самых знаменитых острот пьесы: эпитафия — надгробная надпись, а не «эпитет» (в оригинале — «a nice derangement of epitaphs», «изящное расстройство эпитафий» вместо «arrangement of epithets»).</p>
+        <p class="gloss-quote">…богатым запасом всяких остроумных эпитафий.</p>
+        <div class="gloss-ref"><a href="act-3-3.html#r-26">III.3 · У миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-kompot">
+        <div class="gloss-term"><span class="said">«компот»</span><span class="arrow">→</span><span class="meant">комплот (заговор)</span></div>
+        <p>Комплот (от фр. complot) — тайный заговор, интрига; в устах миссис Малапроп превращается в «компот».</p>
+        <p class="gloss-quote">…Ха-ха-ха! Увидим, кто способен на лучший компот.</p>
+        <div class="gloss-ref"><a href="act-3-3.html#r-30">III.3 · У миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-pretendent">
+        <div class="gloss-term"><span class="said">«претендент»</span><span class="arrow">→</span><span class="meant">прецедент</span></div>
+        <p>Имеется в виду «неслыханный прецедент» (небывалый случай), а не «претендент».</p>
+        <p class="gloss-quote">Очаровательно придумано! Я в восторге. Это неслыханный претендент.</p>
+        <div class="gloss-ref"><a href="act-3-3.html#r-32">III.3 · У миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-dekoraciyu">
+        <div class="gloss-term"><span class="said">«декорацию»</span><span class="arrow">→</span><span class="meant">декорум</span></div>
+        <p>Декорум — внешнее приличие, благопристойность; снова спутано с «декорацией».</p>
+        <p class="gloss-quote">Вот уж не знаю… Она не подготовлена к вашему посещению… В таких вещах ведь следует соблюдать декорацию.</p>
+        <div class="gloss-ref"><a href="act-3-3.html#r-34">III.3 · У миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-allegoriya">
+        <div class="gloss-term"><span class="said">«аллегория»</span><span class="arrow">→</span><span class="meant">аллигатор</span></div>
+        <p>Самый знаменитый малапропизм в английской литературе («as headstrong as an allegory on the banks of Nile»): «аллегория» вместо «аллигатора» — к тому же в Ниле водятся крокодилы, а не аллигаторы.</p>
+        <p class="gloss-quote">О, не надейтесь: она упряма, как аллегория на берегах Нила.</p>
+        <div class="gloss-ref"><a href="act-3-3.html#r-75">III.3 · У миссис Малапроп →</a></div>
+      </article><article class="gloss-item" id="m-limfatichnaya">
+        <div class="gloss-term"><span class="said">«лимфатичная»</span><span class="arrow">→</span><span class="meant">симпатичная</span></div>
+        <p>Вместо «симпатичная» физиономия — медицинское «лимфатичная» (вялая, бледная).</p>
+        <p class="gloss-quote">…говорит! Какая благородная внешность, какая лимфатичная физиономия. Я как только увидала его, так…</p>
+        <div class="gloss-ref"><a href="act-4-2.html#r-5">IV.2 · Разоблачение →</a></div>
+      </article><article class="gloss-item" id="m-gamlet">
+        <div class="gloss-term"><span class="said">«Зефир, Авраам, Март, Меркуций Гаральд»</span><span class="arrow">→</span><span class="meant">Зевес, Гиперион, Марс, Меркурий-герольд</span></div>
+        <p>Перевранный монолог Гамлета о портрете отца («Гамлет», акт III, сц. 4): вместо грозных античных богов и вестника-герольда у миссис Малапроп появляются лёгкий ветер, библейский патриарх, месяц март, герой «Ромео и Джульетты» и имя Гаральд.</p>
+        <p class="gloss-quote">Чело Зефира, кудри Авраама.</p>
+        <div class="gloss-ref"><a href="act-4-2.html#r-5">IV.2 · Разоблачение →</a></div>
+      </article><article class="gloss-item" id="m-rariteta">
+        <div class="gloss-term"><span class="said">«раритета»</span><span class="arrow">→</span><span class="meant">авторитета</span></div>
+        <p>Раритет — редкая, коллекционная вещь; тётушка жалуется, что не имеет у Лидии никакого «авторитета».</p>
+        <p class="gloss-quote">…глазах моей племянницы не представляю никакого раритета. (Лидии.) Да повернись же, Лидия, я краснею за…</p>
+        <div class="gloss-ref"><a href="act-4-2.html#r-18">IV.2 · Разоблачение →</a></div>
+      </article><article class="gloss-item" id="m-kompilyaciyu">
+        <div class="gloss-term"><span class="said">«компиляцию»</span><span class="arrow">→</span><span class="meant">апелляцию / прозвище</span></div>
+        <p>Компиляция — сочинение, составленное из чужих трудов; имеется в виду «квалификация» или «наименование» (в оригинале — «appellation», прозвище).</p>
+        <p class="gloss-quote">…Так это вас я должна благодарить за элегантную компиляцию «старая ведьма и дракон»? О ужас! Так это вы так…</p>
+        <div class="gloss-ref"><a href="act-4-2.html#r-50">IV.2 · Разоблачение →</a></div>
+      </article><article class="gloss-item" id="m-praktikovali">
+        <div class="gloss-term"><span class="said">«практиковали»</span><span class="arrow">→</span><span class="meant">критиковали</span></div>
+        <p>«Так строго практиковали мои части речи» — вместо «критиковали».</p>
+        <p class="gloss-quote">…и дракон»? О ужас! Так это вы так строго практиковали мои части речи?</p>
+        <div class="gloss-ref"><a href="act-4-2.html#r-50">IV.2 · Разоблачение →</a></div>
+      </article><article class="gloss-item" id="m-predvaryat">
+        <div class="gloss-term"><span class="said">«предварять»</span><span class="arrow">→</span><span class="meant">повторять / ворошить</span></div>
+        <p>Предварять — опережать, предшествовать; в оригинале — знаменитое «we will not anticipate the past» («не будем предвосхищать прошлое»).</p>
+        <p class="gloss-quote">…сэр Энтони, если вы этого желаете, я не буду предварять прошлого. Помните, молодые люди, отныне мы будем…</p>
+        <div class="gloss-ref"><a href="act-4-2.html#r-53">IV.2 · Разоблачение →</a></div>
+      </article><article class="gloss-item" id="m-retrospektivno">
+        <div class="gloss-term"><span class="said">«ретроспективно»</span><span class="arrow">→</span><span class="meant">перспективно (вперёд)</span></div>
+        <p>Ретроспективно — оглядываясь назад, в прошлое; «смотреть на будущее ретроспективно» — классический оксюморон миссис Малапроп («our retrospection will be all to the future»).</p>
+        <p class="gloss-quote">…люди, отныне мы будем смотреть на будущее ретроспективно.</p>
+        <div class="gloss-ref"><a href="act-4-2.html#r-53">IV.2 · Разоблачение →</a></div>
+      </article><article class="gloss-item" id="m-analizovana">
+        <div class="gloss-term"><span class="said">«анализована»</span><span class="arrow">→</span><span class="meant">парализована</span></div>
+        <p>От ужаса миссис Малапроп «парализована» (ошеломлена), но говорит «анализована».</p>
+        <p class="gloss-quote">О ужас! Я прямо анализована. Лидия, что это значит?</p>
+        <div class="gloss-ref"><a href="act-4-2.html#r-77">IV.2 · Разоблачение →</a></div>
+      </article><article class="gloss-item" id="m-cerber">
+        <div class="gloss-term"><span class="said">«Цербер»</span><span class="arrow">→</span><span class="meant">Янус</span></div>
+        <p>Двуликим в римской мифологии был бог Янус, а Цербер — трёхглавый пёс, охраняющий вход в подземное царство (в оригинале — «like Cerberus, three gentlemen at once»).</p>
+        <p class="gloss-quote">Да, сударь, нет ли тут опять каких-нибудь фокусов? Что вы, двуликий Цербер, что ли?</p>
+        <div class="gloss-ref"><a href="act-4-2.html#r-80">IV.2 · Разоблачение →</a></div>
+      </article><article class="gloss-item" id="m-simulyacii">
+        <div class="gloss-term"><span class="said">«симуляции»</span><span class="arrow">→</span><span class="meant">злодеяния / членовредительства</span></div>
+        <p>В панике миссис Малапроп ставит «симуляции» (притворство) в один ряд с самоубийствами и отцеубийствами (в оригинале — «suicides, parricides, and simulation»).</p>
+        <p class="gloss-quote">…самоубийства, отцеубийства и всякие симуляции. И нигде не найти сэра Энтони, чтобы помешать…</p>
+        <div class="gloss-ref"><a href="act-5-1.html#r-39">V.1 · Испытание и тревога →</a></div>
+      </article><article class="gloss-item" id="m-apostrofa">
+        <div class="gloss-term"><span class="said">«апострофе»</span><span class="arrow">→</span><span class="meant">катастрофе</span></div>
+        <p>Апострофа — риторическое обращение (а апостроф — надстрочный знак); имеется в виду «катастрофа».</p>
+        <p class="gloss-quote">…не найти сэра Энтони, чтобы помешать ужасной апострофе.</p>
+        <div class="gloss-ref"><a href="act-5-1.html#r-39">V.1 · Испытание и тревога →</a></div>
+      </article><article class="gloss-item" id="m-partikulyarno">
+        <div class="gloss-term"><span class="said">«партикулярно»</span><span class="arrow">→</span><span class="meant">подробно / популярно</span></div>
+        <p>Устаревшее слово «партикулярно» означает «частным образом, в частности»; здесь употреблено в значении «подробно, во всех деталях» (или «популярно»).</p>
+        <p class="gloss-quote">В чем дело? Дело в убийстве! Дело в резне! Дело в побоище! Но он вам расскажет все партикулярно.</p>
+        <div class="gloss-ref"><a href="act-5-1.html#r-47">V.1 · Испытание и тревога →</a></div>
+      </article><article class="gloss-item" id="m-kastracii">
+        <div class="gloss-term"><span class="said">«кастрации»</span><span class="arrow">→</span><span class="meant">прострации</span></div>
+        <p>Имеется в виду «прострация» — оцепенение, полный упадок сил от потрясения.</p>
+        <p class="gloss-quote">Как — что делать? Не стоять в полной кастрации, а бежать, лететь, помешать несчастью!.. Друг мой, вы можете нам указать дорогу?</p>
+        <div class="gloss-ref"><a href="act-5-1.html#r-67">V.1 · Испытание и тревога →</a></div>
+      </article><article class="gloss-item" id="m-prokonvoiruet">
+        <div class="gloss-term"><span class="said">«проконвоирует»</span><span class="arrow">→</span><span class="meant">проводит, сопроводит</span></div>
+        <p>Конвоируют арестантов под стражей; миссис Малапроп имеет в виду «сопроводит» или «эскортирует».</p>
+        <p class="gloss-quote">Идем, идем, девочки, он нас проконвоирует на место. (Фэгу.) Идемте! Вы наш посланец! Ведите…</p>
+        <div class="gloss-ref"><a href="act-5-1.html#r-69">V.1 · Испытание и тревога →</a></div>
+      </article><article class="gloss-item" id="m-predshestvovat">
+        <div class="gloss-term"><span class="said">«предшествовать»</span><span class="arrow">→</span><span class="meant">следовать</span></div>
+        <p>«Ведите нас, а мы будем предшествовать за вами!» — «предшествовать» значит идти впереди, а не следом (в оригинале — «we&#x27;ll precede»).</p>
+        <p class="gloss-quote">…Вы наш посланец! Ведите нас, а мы будем предшествовать за вами!</p>
+        <div class="gloss-ref"><a href="act-5-1.html#r-69">V.1 · Испытание и тревога →</a></div>
+      </article><article class="gloss-item" id="m-illyuzij">
+        <div class="gloss-term"><span class="said">«иллюзий»</span><span class="arrow">→</span><span class="meant">аллюзий (намёков)</span></div>
+        <p>Аллюзия — намёк на известный факт или прошлое; спутано с «иллюзией» — обманом восприятия.</p>
+        <p class="gloss-quote">Бросьте, бросьте: никаких иллюзий насчет прошлого. Лидия покорилась… Да говори же, дитя мое!</p>
+        <div class="gloss-ref"><a href="act-5-3.html#r-84">V.3 · Королевская поляна →</a></div>
+      </article><article class="gloss-item" id="m-dekoriruet">
+        <div class="gloss-term"><span class="said">«декорирует»</span><span class="arrow">→</span><span class="meant">декларирует (раскроет)</span></div>
+        <p>Вместо «раскроет, разоблачит» (или «декларирует») — «декорирует», то есть украсит.</p>
+        <p class="gloss-quote">Ах! Он декорирует мою тайну!.. Сэр Люциус, тут недоразумение… Может быть, я смогу дать вам некоторую иллюминацию.</p>
+        <div class="gloss-ref"><a href="act-5-3.html#r-93">V.3 · Королевская поляна →</a></div>
+      </article><article class="gloss-item" id="m-illyuminaciyu">
+        <div class="gloss-term"><span class="said">«иллюминацию»</span><span class="arrow">→</span><span class="meant">разъяснение (освещение)</span></div>
+        <p>Иллюминация — праздничное освещение; здесь вместо «освещения дела», «иллюстрации» или «элюцидации» (разъяснения).</p>
+        <p class="gloss-quote">Ах! Он декорирует мою тайну!.. Сэр Люциус, тут недоразумение… Может быть, я смогу дать вам некоторую иллюминацию.</p>
+        <div class="gloss-ref"><a href="act-5-3.html#r-93">V.3 · Королевская поляна →</a></div>
+      </article><article class="gloss-item" id="m-fortifikacii">
+        <div class="gloss-term"><span class="said">«фортификации»</span><span class="arrow">→</span><span class="meant">мистификации / фальсификации</span></div>
+        <p>Фортификация — военное укрепление; миссис Малапроп признаётся в невинной «мистификации» (подделке, вымышленной подписи «Делия»).</p>
+        <p class="gloss-quote">…но я признаюсь вам в своей невинной фортификации: простите мне невольный румянец стыда, я — ваша…</p>
+        <div class="gloss-ref"><a href="act-5-3.html#r-96">V.3 · Королевская поляна →</a></div>
+      </article><article class="gloss-item" id="m-iskatelstvam">
+        <div class="gloss-term"><span class="said">«искательствам»</span><span class="arrow">→</span><span class="meant">ухаживаниям, сватовству</span></div>
+        <p>Старинное высокопарное слово: «искать руки» — свататься; в сочетании с «искательством» (корыстным домогательством) звучит комически двусмысленно.</p>
+        <p class="gloss-quote">Ах, варвар! Это же мои письма! Когда вы сумеете оценить мою благосклонность, я, может быть, и пойду навстречу вашим искательствам.</p>
+        <div class="gloss-ref"><a href="act-5-3.html#r-98">V.3 · Королевская поляна →</a></div>
+      </article></div>
+  </section>
+
+  <section class="gloss-section" data-group="library" id="biblioteka">
+    <h2>Библиотека Лидии Лэнгвиш</h2>
+    <p class="sec-desc">Во второй картине первого действия Лидия и Люси называют около двадцати книг — и почти все они действительно стояли на полках батских библиотек в 1775 году, делясь на тайно читаемые романы и «приличные» тома для отвода глаз.</p>
+    <figure class="plate plate-reader" style="max-width:38rem;">
+      <div class="plate-frame"><img src="images/lydia-library.jpg" alt="Книги в мраморных переплётах, веер и письма на туалетном столике" loading="lazy"></div>
+      <figcaption>Томики из платной библиотеки в мраморных обложках — главная улика в глазах сэра Энтони</figcaption>
+    </figure>
+    <div class="gloss-list"><article class="gloss-item" id="b-smollett">
+        <h3>«Родерик Рэндом», «Перигрин Пикль», «Хэмфри Клинкер»</h3>
+        <p>Тобайас Смоллетт (1748, 1751, 1771). Знаменитые плутовские и сатирические романы; в «Хэмфри Клинкере» действие тоже отчасти происходит в Бате, а героиня Табита Брэмбл и её служанка Уинифред Дженкинс — литературные предшественницы миссис Малапроп. В «Перигрина Пикля» были вставлены и упомянутые Люси откровенные «Мемуары знатной дамы» (леди Вейн).</p>
+        <div class="gloss-ref"><a href="act-1-2.html">Картина I.2 →</a></div>
+      </article><article class="gloss-item" id="b-sterne">
+        <h3>«Сентиментальное путешествие»</h3>
+        <p>Лоренс Стерн (1768). Изящный, ироничный и местами двусмысленный роман о путешествии по Франции, давший имя сентиментализму. Люси приносит Лидии второй том.</p>
+        <div class="gloss-ref"><a href="act-1-2.html">Картина I.2 →</a></div>
+      </article><article class="gloss-item" id="b-mackenzie">
+        <h3>«Чувствительный человек»</h3>
+        <p>Генри Маккензи (The Man of Feeling, 1771). Главный бестселлер эпохи чувствительности: кроткий герой Харли непрестанно проливает слёзы над чужими несчастьями. Лидия велит спрятать его в карман.</p>
+        <div class="gloss-ref"><a href="act-1-2.html">Картина I.2 →</a></div>
+      </article><article class="gloss-item" id="b-novels">
+        <h3>Модные романы 1769–1773 годов</h3>
+        <p>«Награда за постоянство», «Роковая связь» (миссис Фогерти, 1773), «Ошибки сердца» (Трейссак де Вержи, 1769), «Чувствительное отчаяние» (Элизабет Гриффит, 1769), «Гордиев узел» (Ричард Гриффит, 1769), «Записки леди Вудфорд» (1771), «Слёзы чувствительности» (перевод новелл Бакюлара д’Арно, 1773), «Лорд Эймуорт» (1773) — подлинные книги из каталогов батских библиотек, а не выдумка автора.</p>
+        <div class="gloss-ref"><a href="act-1-2.html">Картина I.2 →</a></div>
+      </article><article class="gloss-item" id="b-adultery">
+        <h3>«Невинный адюльтер» и Овидий</h3>
+        <p>«Невинный адюльтер» — подзаголовок популярной трагедии Томаса Сазерна «Роковой брак» (1694) и название новеллы Поля Скаррона; Овидий — римский поэт, автор «Науки любви» и «Метаморфоз». Оба томика Лидия спешно прячет — первый прямо под благочестивый трактат, второй под подушку.</p>
+        <div class="gloss-ref"><a href="act-1-2.html">Картина I.2 →</a></div>
+      </article><article class="gloss-item" id="b-duty">
+        <h3>«Нравственный долг человека»</h3>
+        <p>The Whole Duty of Man (1658), приписывается богослову Ричарду Аллестри. Строгое англиканское наставление, стоявшее почти в каждом доме. В будуаре Лидии оно служит прессом для разглаживания кружев.</p>
+        <div class="gloss-ref"><a href="act-1-2.html">Картина I.2 →</a></div>
+      </article><article class="gloss-item" id="b-chapone">
+        <h3>«Поучения миссис Шапон» и «Проповеди Фордайса»</h3>
+        <p>«Письма о совершенствовании ума» Эстер Шапон (1773) и «Проповеди для молодых женщин» Джеймса Фордайса (1766) — образцовое назидательное чтение, одобряемое опекунами (позднее «Проповеди Фордайса» будет вслух читать мистер Коллинз в «Гордости и предубеждении» Джейн Остин). У Лидии парикмахер выдрал из них листы на папильотки.</p>
+        <div class="gloss-ref"><a href="act-1-2.html">Картина I.2 →</a></div>
+      </article><article class="gloss-item" id="b-chesterfield">
+        <h3>«Письма лорда Честерфилда»</h3>
+        <p>Филип Дормер Стэнхоуп, граф Честерфилд, «Письма к сыну» (опубликованы посмертно в 1774 году). Книга учила светскому успеху и тонкому лицемерию, чем возмутила моралистов; тем смешнее, что Лидия берёт её в руки, чтобы казаться благонравной.</p>
+        <div class="gloss-ref"><a href="act-1-2.html">Картина I.2 →</a></div>
+      </article></div>
+  </section>
+
+  <section class="gloss-section" data-group="realia" id="realii">
+    <h2>Реалии, быт и театр XVIII века</h2>
+    <p class="sec-desc">Города, деньги, законы о браке, ткани, цитаты и светские привычки георгианской Англии, упомянутые в комедии и прологах.</p>
+    <div class="gloss-list"><article class="gloss-item" id="r-bath">
+        <h3>Бат и курортный сезон</h3>
+        <p>Город в графстве Сомерсет на тёплых минеральных источниках, известный ещё римлянам. Благодаря распорядителю балов Ричарду «Бо» Нэшу и архитекторам Джону Вуду-старшему и младшему в XVIII веке Бат превратился в блистательный георгианский курорт с единым светским этикетом.</p>
+        <div class="gloss-ref"><a href="act-1-1.html">I.1 →</a></div>
+      </article><article class="gloss-item" id="r-bull">
+        <h3>Платные библиотеки и мраморные обложки</h3>
+        <p>Circulating libraries (библиотеки Булля и Фредерика в Бате) выдавали книги на дом по подписке и сделали роман массовым чтением. Их тома обычно переплетали в недорогие полукожаные обложки из пёстрой мраморной бумаги — консерваторы вроде сэра Энтони считали такие библиотеки «вечнозелёным древом дьявольского познания».</p>
+        <div class="gloss-ref"><a href="act-1-2.html">I.2 →</a></div>
+      </article><article class="gloss-item" id="r-money">
+        <h3>Фунты, гинеи, кроны и шиллинги</h3>
+        <p>В британской системе XVIII века 1 фунт стерлингов равнялся 20 шиллингам (240 пенсам). Золотая гинея стоила 21 шиллинг — ею принято было платить в благородном обществе (гонорары, подарки, карточные долги). Серебряная крона равнялась 5 шиллингам. Записи Люси показывают, что на чужих тайнах она собрала целое состояние для служанки.</p>
+        <div class="gloss-ref"><a href="act-1-1.html">I.1 →</a></div>
+      </article><article class="gloss-item" id="r-ensign">
+        <h3>Прапорщик и капитан</h3>
+        <p>В британской армии XVIII века офицерские чины вплоть до подполковника покупались. Прапорщик (ensign) — первый, самый скромный чин в пехоте; капитан командовал ротой и стоил значительно дороже. Поэтому «понижение» Джека Абсолюта до прапорщика так удивляет кучера Томаса.</p>
+        <div class="gloss-ref"><a href="act-1-1.html">I.1 →</a></div>
+      </article><article class="gloss-item" id="r-gyde">
+        <h3>Гэйд-порч</h3>
+        <p>Крытый вход Старого (Нижнего) зала собраний в Бате, принадлежавшего Джону Гэйду. Слуги, кучера и носильщики портшезов коротали там вечерние часы, обмениваясь городскими новостями и сплетнями о господах.</p>
+        <div class="gloss-ref"><a href="act-1-1.html">I.1 →</a></div>
+      </article><article class="gloss-item" id="r-sel">
+        <h3>Sel volatil (нюхательная соль)</h3>
+        <p>Французское название «летучей соли» (углекислого аммония) в изящном стеклянном флаконе. Непременный атрибут чувствительной дамы XVIII века; простодушная (или притворяющаяся такой) Люси принимает французские слова за название очередного романа.</p>
+        <div class="gloss-ref"><a href="act-1-2.html">I.2 →</a></div>
+      </article><article class="gloss-item" id="r-paduasoy">
+        <h3>Па-де-суа</h3>
+        <p>Тяжёлая, плотная шёлковая ткань высокого качества (англ. paduasoy), из которой шили парадные и траурные платья. Чёрное платье из па-де-суа — весьма щедрая награда для камеристки.</p>
+        <div class="gloss-ref"><a href="act-1-2.html">I.2 →</a></div>
+      </article><article class="gloss-item" id="r-oaths">
+        <h3>«Клятвы по существу» Боба Акра</h3>
+        <p>В XVIII веке в Англии действовали штрафы за божбу и сквернословие, а грубая брань считалась дурным тоном. Боб Акр изобретает «светскую» замену: клянётся предметами, созвучными поводу, — «клянусь кнутами и колёсами», «клянусь курками и собачками», «клянусь флейтами и тамбуринами».</p>
+        <div class="gloss-ref"><a href="act-2-1.html">II.1 →</a></div>
+      </article><article class="gloss-item" id="r-cox">
+        <h3>Коксовский музей</h3>
+        <p>Популярная лондонская выставка драгоценных механических автоматов и часов мастера Джеймса Кокса, открытая в 1772 году в Спринг-Гарденс (кстати, именно в мастерской Кокса были созданы знаменитые часы «Павлин», хранящиеся ныне в Эрмитаже).</p>
+        <div class="gloss-ref"><a href="act-2-1.html">II.1 →</a></div>
+      </article><article class="gloss-item" id="r-delia">
+        <h3>Имя «Делия»</h3>
+        <p>Традиционный поэтический псевдоним возлюбленной в английской и европейской лирике XVIII века, восходящий к элегиям древнеримского поэта Тибулла (I в. до н. э.). Под ним скрывается миссис Малапроп.</p>
+        <div class="gloss-ref"><a href="act-2-2.html">II.2 →</a></div>
+      </article><article class="gloss-item" id="r-shakespeare">
+        <h3>Шекспировские цитаты в пьесе</h3>
+        <p>Герои Шеридана то и дело обращаются к Шекспиру в комическом контексте: трусоватый Акр подбадривает себя строками из «Макбета» (III.4), а миссис Малапроп, восхищаясь капитаном Абсолютом, безжалостно перевирает монолог Гамлета о портрете отца (IV.2).</p>
+        <div class="gloss-ref"><a href="act-3-4.html">III.4 →</a></div>
+      </article><article class="gloss-item" id="r-scotland">
+        <h3>Шотландский брак (Гретна-Грин)</h3>
+        <p>Закон лорда Хардвика (1753) запретил в Англии и Уэльсе тайные венчания и требовал согласия родителей для лиц моложе 21 года. На Шотландию он не распространялся — потому романтические беглецы мчались в карете на север, к первому же шотландскому приходу или кузнице в Гретна-Грин.</p>
+        <div class="gloss-ref"><a href="act-5-1.html">V.1 →</a></div>
+      </article><article class="gloss-item" id="r-abbey">
+        <h3>Батское аббатство</h3>
+        <p>Величественный храм конца XV — начала XVII века в центре Бата, прозванный «фонарём Запада» за огромные окна. Его стены и пол были так густо усеяны памятными досками умерших на водах дворян, что сэр Люциус невозмутимо рекомендует Акру местное «уютное» погребение.</p>
+        <div class="gloss-ref"><a href="act-5-3.html">V.3 →</a></div>
+      </article><article class="gloss-item" id="r-newrooms">
+        <h3>Новый зал собраний</h3>
+        <p>Верхние залы собраний (Assembly Rooms), открытые в Бате в 1771 году по проекту Джона Вуда-младшего. Здесь давали балы, карточные вечера и концерты (в том числе с участием певицы Элизабет Линли, будущей жены Шеридана).</p>
+        <div class="gloss-ref"><a href="act-5-3.html">V.3 →</a></div>
+      </article><article class="gloss-item" id="r-fleet">
+        <h3>Флитская тюрьма</h3>
+        <p>Старинная лондонская тюрьма на берегу реки Флит, с XVII века служившая главным образом для содержания несостоятельных должников; просуществовала до 1842 года.</p>
+        <div class="gloss-ref"><a href="prolog.html">Пролог →</a></div>
+      </article><article class="gloss-item" id="r-drury">
+        <h3>Ковент-Гарден и Дрюри-Лейн</h3>
+        <p>Два «патентованных» королевских театра Лондона, обладавших в XVIII веке монополией на постановку серьёзной драмы и комедии. «Соперники» шли в Ковент-Гардене, а уже в 1776 году Шеридан возглавил соперничавший с ним Дрюри-Лейн, сменив великого актёра Дэвида Гаррика.</p>
+        <div class="gloss-ref"><a href="prolog.html">Пролог →</a></div>
+      </article></div>
+  </section>
+</main>
+<button type="button" class="to-top" id="to-top" aria-label="Наверх" title="Наверх">
+  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg>
+</button>
+<footer class="foot">
+  <div class="foot-inner">
+    <div>
+      <p><strong>«Соперники»</strong> (<em>The Rivals</em>) — Ричард Бринсли Шеридан, 1775. Комедия в пяти действиях в переводе Т.&nbsp;Л.&nbsp;Щепкиной-Куперник (1939; по изданию «Искусство», 1956, общественное достояние).</p>
+      <p>Предисловие автора, прологи и эпилог переведены с английского издания 1775 года для настоящего издания; примечания и словарь — редакционные. Тема, размер шрифта, закладки и место остановки сохраняются в вашем браузере и работают автономно.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Навигация в подвале">
+      <a href="index.html">Оглавление</a>
+      <a href="predislovie.html">Предисловие</a>
+      <a href="act-1-1.html">Начало пьесы</a>
+      <a href="personazhi.html">Герои и места</a>
+      <a href="slovar.html">Словарь</a>
+      <a href="o-komedii.html">О комедии</a>
+      <a href="poisk.html">Поиск</a>
+    </nav>
+  </div>
+</footer>
+<script src="assets/reader.js" defer></script>
+
+</body>
+</html>
