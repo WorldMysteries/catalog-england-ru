@@ -1,0 +1,15 @@
+:root{--bg:#e6e8e3;--ink:#23262b;--heath:#6b3f69;--moor:#4d5c4a;--ember:#b86b1f}
+.night{--bg:#1d1b24;--ink:#e4dfd3;--heath:#c7a0c4;--moor:#9cae95;--ember:#f0ad55}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Literata,Georgia,serif}
+header,main,footer{max-width:760px;margin:auto;padding:20px}
+header{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;border-bottom:3px double var(--moor)}
+nav{display:flex;flex-wrap:wrap;gap:14px;font-size:15px;flex:1 1 100%}.logo{font:700 26px "Old Standard TT",serif;margin-right:auto;order:-2}#theme{order:-1}
+a{color:var(--heath)}h1{font:700 clamp(32px,7vw,54px)/1.15 "Old Standard TT",serif;margin:.4em 0}
+button,.btn,input{font:inherit;padding:8px 16px;border:1px solid var(--heath);background:transparent;color:var(--ink);border-radius:2px;cursor:pointer}
+:focus-visible{outline:3px solid var(--ember)}input{width:100%;cursor:text}
+.lead{font-size:21px}.list{list-style:none;padding:0}.list li{padding:14px 0;border-bottom:1px solid var(--moor)}.list a{font-weight:600;display:block}
+.hero{padding:6vh 0}.hero h1{font-size:clamp(52px,14vw,110px);color:var(--heath)}blockquote{margin:24px 0;font:italic 24px/1.5 "Old Standard TT",serif}
+.pager{display:flex;justify-content:space-between;gap:16px;margin-top:40px}
+.road{display:flex;flex-wrap:wrap;border-top:2px solid var(--moor)}.road a{flex:1;min-width:110px;padding-top:14px;position:relative;font-size:15px}
+.road a:before{content:"";position:absolute;top:-7px;left:0;width:10px;height:10px;border-radius:50%;background:var(--moor)}
+.road a[aria-current]{font-weight:600}.road a[aria-current]:before{background:var(--ember);box-shadow:0 0 12px 5px var(--ember)}
