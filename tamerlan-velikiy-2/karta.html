@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f2e9">
+  <title>Карта походов и три шатра — Тамерлан Великий — Кристофер Марло</title>
+  <meta name="description" content="Интерактивная карта походов Тамерлана в трагедии Кристофера Марло, символика белого, алого и чёрного шатров и сопоставление с историческим Амиром Тимуром.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&display=swap">
+  <script>(function(){try{var p=JSON.parse(localStorage.getItem('tamburlaine.v1.prefs')||'{}');var r=document.documentElement;if(p.theme==='sepia'||p.theme==='night'||p.theme==='paper')r.setAttribute('data-theme',p.theme);if(p.font==='sans')r.setAttribute('data-font','sans');if(p.leading==='relaxed')r.setAttribute('data-leading','relaxed');if(p.measure==='narrow'||p.measure==='wide')r.setAttribute('data-measure',p.measure);var sz=[16,17.5,19,21,23];if(typeof p.sizeIdx==='number'&&sz[p.sizeIdx])r.style.setProperty('--read-size',sz[p.sizeIdx]+'px');}catch(e){}})();</script>
+  <link rel="stylesheet" href="css/edition.css">
+</head>
+<body data-page="karta" data-kind="page" data-title="Карта походов">
+  <a class="skip-link" href="#main">Перейти к тексту</a>
+  <div class="progress-ribbon" aria-hidden="true"><div class="progress-ribbon__bar" id="progress-bar"></div></div>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <div class="header-left">
+        <button type="button" class="icon-btn" id="drawer-btn" aria-expanded="false" aria-controls="toc-drawer" aria-label="Открыть оглавление" title="Оглавление">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h11"/></svg>
+          
+        </button>
+        <a class="brand" href="index.html"><svg class="brand__mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 5 7l4.5 4.5L12 5l2.5 6.5L19 7l2 10H3Z"/><path d="M3 20h18" stroke-linecap="round"/></svg><span>Тамерлан Великий</span></a>
+      </div>
+      <nav class="header-nav" aria-label="Основные разделы">
+        <a href="index.html">Оглавление</a>
+        <a href="personazhi.html">Герои и места</a>
+        <a href="karta.html" aria-current="page">Карта</a>
+        <a href="o-knige.html">О трагедии</a>
+      </nav>
+      <div class="header-tools">
+        <a class="icon-btn" href="poisk.html" data-open-search aria-label="Поиск по изданию" title="Поиск (клавиша /)"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a>
+        
+        <a class="icon-btn" href="zakladki.html" aria-label="Закладки и прогресс" title="Закладки и прогресс">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path data-bm-fill d="M6 4h12a1 1 0 0 1 1 1v15l-7-4-7 4V5a1 1 0 0 1 1-1Z"/></svg>
+          <span class="icon-btn__count" data-bm-count hidden>0</span>
+        </a>
+        <button type="button" class="icon-btn icon-btn--aa" id="settings-btn" aria-expanded="false" aria-controls="settings-popover" aria-label="Настройки чтения" title="Тема и шрифт">Аа</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="settings-popover" id="settings-popover" role="dialog" aria-label="Настройки чтения" hidden>
+    <div>
+      <div class="settings-group__label"><span>Тема оформления</span></div>
+      <div class="seg">
+        <button type="button" class="seg__btn" data-set-theme="paper" aria-pressed="true"><span class="theme-swatch theme-swatch--paper" aria-hidden="true"></span>Бумага</button>
+        <button type="button" class="seg__btn" data-set-theme="sepia" aria-pressed="false"><span class="theme-swatch theme-swatch--sepia" aria-hidden="true"></span>Сепия</button>
+        <button type="button" class="seg__btn" data-set-theme="night" aria-pressed="false"><span class="theme-swatch theme-swatch--night" aria-hidden="true"></span>Ночь</button>
+      </div>
+    </div>
+    <div>
+      <div class="settings-group__label"><span>Размер шрифта</span><span class="settings-group__value" id="pref-size-val">19 пкс</span></div>
+      <div class="seg">
+        <button type="button" class="seg__btn" id="pref-size-dec" aria-label="Уменьшить шрифт">А−</button>
+        <button type="button" class="seg__btn" id="pref-size-inc" aria-label="Увеличить шрифт">А+</button>
+      </div>
+    </div>
+    <div>
+      <div class="settings-group__label"><span>Гарнитура</span></div>
+      <div class="seg">
+        <button type="button" class="seg__btn" data-set-font="serif" aria-pressed="true" style="font-family:var(--font-serif)">Антиква</button>
+        <button type="button" class="seg__btn" data-set-font="sans" aria-pressed="false" style="font-family:var(--font-sans)">Гротеск</button>
+      </div>
+    </div>
+    <div>
+      <div class="settings-group__label"><span>Интервал и ширина</span></div>
+      <div class="seg" style="margin-bottom:6px">
+        <button type="button" class="seg__btn" data-set-leading="normal" aria-pressed="true">Обычный</button>
+        <button type="button" class="seg__btn" data-set-leading="relaxed" aria-pressed="false">Просторный</button>
+      </div>
+      <div class="seg">
+        <button type="button" class="seg__btn" data-set-measure="narrow" aria-pressed="false">Узко</button>
+        <button type="button" class="seg__btn" data-set-measure="normal" aria-pressed="true">Средне</button>
+        <button type="button" class="seg__btn" data-set-measure="wide" aria-pressed="false">Широко</button>
+      </div>
+    </div>
+    <label class="settings-toggle">
+      <span>Оригинал 1590 г. рядом</span>
+      <input type="checkbox" id="pref-parallel">
+    </label>
+    <button type="button" class="settings-reset" id="pref-reset">Сбросить настройки</button>
+  </div>
+  <div class="backdrop" id="ui-backdrop" hidden></div>
+  <aside class="toc-drawer" id="toc-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+    <div class="toc-drawer__head">
+      <h2 class="toc-drawer__title" id="drawer-title">Оглавление</h2>
+      <button type="button" class="icon-btn" id="drawer-close" aria-label="Закрыть оглавление"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="toc-drawer__progress">
+      <div data-read-count>Прочитано 0 из 13 (0%)</div>
+      <div class="mini-meter" aria-hidden="true"><div class="mini-meter__fill" data-read-meter></div></div>
+    </div>
+    <nav class="toc-drawer__body" aria-label="Полное оглавление издания">
+      <div class="drawer-group">
+        <div class="drawer-group__title">Часть первая · 1587</div>
+        <ul class="drawer-list">
+          <li><a class="drawer-link" href="prolog-1.html" data-chapter-link="prolog-1"><span class="drawer-link__num">Пр. I</span><span class="drawer-link__text">Предисловие 1590 года и Пролог I</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-1-akt-1.html" data-chapter-link="chast-1-akt-1"><span class="drawer-link__num">I.1</span><span class="drawer-link__text">Акт I. Персеполь и скифские шатры</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-1-akt-2.html" data-chapter-link="chast-1-akt-2"><span class="drawer-link__num">I.2</span><span class="drawer-link__text">Акт II. Корона Персии</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-1-akt-3.html" data-chapter-link="chast-1-akt-3"><span class="drawer-link__num">I.3</span><span class="drawer-link__text">Акт III. Поединок с Баязидом</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-1-akt-4.html" data-chapter-link="chast-1-akt-4"><span class="drawer-link__num">I.4</span><span class="drawer-link__text">Акт IV. Три шатра и железная клетка</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-1-akt-5.html" data-chapter-link="chast-1-akt-5"><span class="drawer-link__num">I.5</span><span class="drawer-link__text">Акт V. Падение Дамаска и венец Зенократы</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+        </ul>
+      </div>
+      <div class="drawer-group">
+        <div class="drawer-group__title">Часть вторая · 1587–1588</div>
+        <ul class="drawer-list">
+          <li><a class="drawer-link" href="prolog-2.html" data-chapter-link="prolog-2"><span class="drawer-link__num">Пр. II</span><span class="drawer-link__text">Пролог ко второй части</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-2-akt-1.html" data-chapter-link="chast-2-akt-1"><span class="drawer-link__num">II.1</span><span class="drawer-link__text">Акт I. Клятва на Дунае и побег Каллапина</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-2-akt-2.html" data-chapter-link="chast-2-akt-2"><span class="drawer-link__num">II.2</span><span class="drawer-link__text">Акт II. Нарушенная клятва и смерть Зенократы</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-2-akt-3.html" data-chapter-link="chast-2-akt-3"><span class="drawer-link__num">II.3</span><span class="drawer-link__text">Акт III. Пепел Лариссы и осада Бальсеры</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-2-akt-4.html" data-chapter-link="chast-2-akt-4"><span class="drawer-link__num">II.4</span><span class="drawer-link__text">Акт IV. Убийство сына и колесница царей</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-2-akt-5.html" data-chapter-link="chast-2-akt-5"><span class="drawer-link__num">II.5</span><span class="drawer-link__text">Акт V. Вавилон, карта мира и смерть</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+        </ul>
+      </div>
+      <div class="drawer-group">
+        <div class="drawer-group__title">Послесловие</div>
+        <ul class="drawer-list">
+          <li><a class="drawer-link" href="posleslovie.html" data-chapter-link="posleslovie"><span class="drawer-link__num">Эп.</span><span class="drawer-link__text">Послесловие. Судьба трагедии</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+        </ul>
+      </div>
+      <div class="drawer-group">
+        <div class="drawer-group__title">Справочник и чтение</div>
+        <ul class="drawer-list">
+          <li><a class="drawer-link" href="index.html"><span class="drawer-link__text">Титул и оглавление</span></a></li>
+          <li><a class="drawer-link" href="personazhi.html"><span class="drawer-link__text">Герои, цари и места</span></a></li>
+          <li><a class="drawer-link" href="karta.html" aria-current="page"><span class="drawer-link__text">Карта походов и три шатра</span></a></li>
+          <li><a class="drawer-link" href="o-knige.html"><span class="drawer-link__text">О трагедии и издании</span></a></li>
+          <li><a class="drawer-link" href="zakladki.html"><span class="drawer-link__text">Закладки и прогресс</span><span class="icon-btn__count" data-bm-count hidden>0</span></a></li>
+          <li><a class="drawer-link" href="poisk.html"><span class="drawer-link__text">Поиск по изданию</span></a></li>
+        </ul>
+      </div>
+    </nav>
+  </aside>
+  <div class="search-modal" id="search-modal" role="dialog" aria-modal="true" aria-label="Поиск по изданию" hidden>
+    <div class="search-modal__bar">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" class="search-modal__input" id="search-modal-input" placeholder="Поиск по актам, цитатам, героям и местам…" autocomplete="off">
+      <button type="button" class="icon-btn" id="search-modal-close" aria-label="Закрыть поиск"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="search-modal__results" id="search-modal-results"></div>
+    <div class="search-modal__foot">
+      <span><kbd class="kbd">Enter</kbd> — все результаты · <kbd class="kbd">Esc</kbd> — закрыть</span>
+      <a href="poisk.html">Открыть страницу поиска →</a>
+    </div>
+  </div>
+
+  <main id="main">
+    <div class="container" style="padding-bottom:64px">
+      <header class="page-head">
+        <div class="page-head__kicker">Атлас и символика</div>
+        <h1 class="page-head__title">Карта походов и три шатра</h1>
+        <p class="page-head__lead">Работая над пьесой, Марло буквально водил пальцем по листам атласа Абрахама Ортелия <em>Theatrum Orbis Terrarum</em> (1570). Выберите точку на карте, чтобы проследить путь героя от Скифии до Вавилона и сравнить поэтическую географию с историей.</p>
+      </header>
+
+      <div class="toolbar">
+        <div class="filter-tabs" role="group" aria-label="Показать маршрут">
+          <button type="button" class="filter-tab" data-atlas-filter="all" aria-pressed="true">Обе части</button>
+          <button type="button" class="filter-tab" data-atlas-filter="1" aria-pressed="false">Часть I (1587)</button>
+          <button type="button" class="filter-tab" data-atlas-filter="2" aria-pressed="false">Часть II (1587–1588)</button>
+        </div>
+        <span style="font-size:13px;color:var(--muted)">Нажмите на любую отметку или листайте точки по порядку</span>
+      </div>
+
+      <div class="atlas-wrap">
+        <div class="atlas-board">
+          <svg class="atlas-svg" viewBox="0 0 880 510" role="img" aria-label="Интерактивная карта-схема походов Тамерлана по мотивам атласа Ортелия 1570 года">
+    <rect x="0" y="0" width="880" height="510" class="atlas-land" stroke="none"/>
+    <line class="atlas-grid" x1="91.0" y1="0" x2="91.0" y2="510"/>
+    <line class="atlas-grid" x1="242.8" y1="0" x2="242.8" y2="510"/>
+    <line class="atlas-grid" x1="394.5" y1="0" x2="394.5" y2="510"/>
+    <line class="atlas-grid" x1="546.2" y1="0" x2="546.2" y2="510"/>
+    <line class="atlas-grid" x1="697.9" y1="0" x2="697.9" y2="510"/>
+    <line class="atlas-grid" x1="849.7" y1="0" x2="849.7" y2="510"/>
+    <line class="atlas-grid" x1="0" y1="437.1" x2="880" y2="437.1"/>
+    <line class="atlas-grid" x1="0" y1="346.1" x2="880" y2="346.1"/>
+    <line class="atlas-grid" x1="0" y1="255.0" x2="880" y2="255.0"/>
+    <line class="atlas-grid" x1="0" y1="163.9" x2="880" y2="163.9"/>
+    <line class="atlas-grid" x1="0" y1="72.9" x2="880" y2="72.9"/>
+    <polygon class="atlas-sea-inland" points="-3.4,64.2 4.9,68.8 14.4,77.9 25.0,91.5 38.7,103.4 55.4,113.4 68.3,124.3 77.4,136.2 83.8,148.4 87.6,161.2 92.9,171.7 99.8,179.9 105.1,187.2 108.9,193.5 110.4,199.4 109.6,204.9 111.5,211.3 116.1,218.6 121.0,224.0 126.3,227.7 131.2,229.0 135.8,228.1 137.3,223.6 135.8,215.4 136.9,209.0 140.7,204.5 144.9,203.1 149.4,204.9 151.3,202.6 150.6,196.3 146.8,189.4 140.0,182.1 135.0,173.9 132.0,164.8 132.0,158.5 135.0,154.8 139.2,155.7 144.5,161.2 149.4,161.2 154.0,155.7 161.2,151.6 171.1,148.9 178.7,149.8 184.0,154.4 188.5,155.7 192.3,153.9 197.2,151.2 203.3,147.5 211.7,145.9 222.3,146.4 229.1,147.8 232.1,150.0 228.3,152.5 217.7,155.3 206.0,158.5 193.1,162.1 186.2,166.7 185.5,172.1 187.8,177.1 193.1,181.7 193.8,186.7 190.0,192.2 191.2,198.1 197.2,204.5 201.0,210.4 202.6,215.8 207.1,219.9 214.7,222.7 223.8,226.3 234.4,230.9 243.1,230.4 250.0,224.9 258.3,223.6 268.2,226.3 276.5,229.5 283.3,233.1 293.2,231.8 306.1,225.4 317.5,221.8 327.3,220.8 333.0,222.2 334.6,225.9 334.2,231.8 331.9,240.0 331.1,248.2 331.9,256.4 330.8,264.1 327.7,271.4 324.7,279.6 321.7,288.7 318.2,298.7 314.4,309.6 309.9,317.4 304.6,321.9 296.2,323.8 284.9,322.8 274.6,321.3 265.5,319.0 256.0,319.4 246.2,322.6 231.4,323.3 211.7,321.5 193.4,319.7 176.8,317.8 163.9,314.7 154.8,310.1 142.2,304.2 126.3,296.9 111.9,296.9 99.0,304.2 92.2,313.7 91.4,325.6 85.3,333.8 74.0,338.3 60.7,336.5 45.5,328.3 32.6,319.2 22.0,309.2 10.6,301.4 -1.5,296.0 -7.6,274.6 -7.6,237.2 -1.1,219.9 11.8,222.7 19.7,217.2 22.8,203.5 26.6,198.1 31.1,200.8 36.8,197.2 43.6,187.2 45.9,178.5 43.6,171.2 46.7,165.3 55.0,160.7 61.4,159.8 66.0,162.6 66.4,160.7 62.6,154.4 53.9,148.0 40.2,141.6 33.0,136.2 32.2,131.6 24.7,126.6 10.2,121.1 0.4,113.4 -4.9,103.4 -7.6,89.2 -7.6,71.0"/>
+    <polygon class="atlas-land" points="150.2,246.3 159.3,247.3 169.2,248.4 179.8,249.8 184.7,251.6 184.0,253.9 178.3,255.0 167.7,255.0 158.2,253.9 149.8,251.6 145.7,249.3 145.7,247.0"/>
+    <polygon class="atlas-land" points="281.1,252.7 287.9,250.0 296.4,247.3 306.7,244.5 309.5,246.1 305.0,252.0 299.1,256.6 291.9,259.8 286.0,260.7 281.4,259.3 278.8,257.5 278.0,255.2"/>
+    <polygon class="atlas-land" points="209.4,236.8 215.4,229.5 213.9,237.7"/>
+    <polygon class="atlas-sea-inland" points="223.8,138.9 216.2,132.5 212.0,123.4 211.3,111.6 213.6,101.1 218.9,92.0 225.3,82.9 232.9,73.8 240.9,63.7 249.2,52.8 260.2,48.3 273.9,50.1 284.9,52.4 293.2,55.1 293.6,58.7 286.0,63.3 285.6,69.7 292.4,77.9 301.2,80.1 311.8,76.5 322.4,72.9 333.0,69.2 334.9,66.5 328.1,64.7 324.3,60.1 323.6,52.8 329.6,46.4 342.5,41.0 356.2,36.9 370.6,34.2 375.1,37.8 369.8,47.8 361.5,56.9 350.1,65.1 348.6,71.9 356.9,77.4 368.3,84.7 382.7,93.8 396.8,104.3 410.4,116.1 417.6,125.7 418.4,133.0 413.4,138.9 402.8,143.4 390.7,146.2 377.0,147.1 362.2,145.7 346.3,142.1 333.8,137.1 324.7,130.7 312.2,128.0 296.2,128.9 282.2,132.1 270.1,137.5 257.9,140.7 245.8,141.6 236.7,142.1 230.6,142.1"/>
+    <polygon class="atlas-sea-inland" points="515.9,54.2 528.0,49.6 543.6,44.6 562.5,39.2 577.7,40.1 589.1,47.4 593.6,55.6 591.3,64.7 583.8,71.9 570.9,77.4 561.4,81.1 555.3,82.9 555.3,87.9 561.4,96.1 569.7,105.6 580.3,116.6 586.4,126.6 587.9,135.7 594.0,138.9 604.6,136.2 610.7,138.9 612.2,147.1 607.7,151.6 597.0,152.5 591.7,157.6 591.7,166.7 594.8,176.7 600.8,187.6 604.2,199.4 605.0,212.2 602.0,219.9 595.1,222.7 584.9,224.0 571.2,224.0 557.6,220.8 543.9,214.5 535.2,206.3 531.4,196.3 530.7,186.2 532.9,176.2 538.2,167.6 546.6,160.3 547.0,154.4 539.4,149.8 532.2,142.5 525.3,132.5 518.5,122.9 511.7,113.8 507.1,102.9 504.9,90.2 502.6,80.1 500.3,72.9 501.8,66.0 507.1,59.7"/>
+    <polygon class="atlas-sea-inland" points="674.8,83.8 677.1,69.2 683.9,57.8 695.3,49.6 705.5,47.4 714.6,51.0 718.4,59.7 716.9,73.3 710.8,84.7 700.2,93.8 691.1,97.9 683.5,97.0 678.2,95.2 675.2,92.4"/>
+    <polygon class="atlas-sea-inland" points="281.4,347.2 283.0,347.7 286.4,353.8 291.7,365.7 297.6,375.2 304.0,382.5 309.3,381.1 313.5,371.1 316.3,363.4 317.9,357.9 318.8,360.6 319.2,371.6 324.1,383.9 333.6,397.5 344.4,415.3 356.6,437.1 366.8,457.2 375.1,475.4 382.3,492.7 388.4,509.1 382.0,517.3 363.0,517.3 350.5,510.0 344.4,495.4 337.2,479.9 328.9,463.6 320.1,445.3 311.0,425.3 304.2,408.5 299.7,394.8 293.6,381.1 286.0,367.5 281.8,357.2 281.1,350.4"/>
+    <polygon class="atlas-sea-inland" points="524.6,345.6 536.0,344.7 545.1,349.3 551.9,359.3 558.7,369.8 565.6,380.7 575.8,390.2 589.4,398.4 603.5,403.9 617.9,406.6 629.7,405.7 638.8,401.2 646.3,403.0 652.4,411.2 659.2,418.9 666.8,426.2 683.1,431.2 708.2,434.0 739.7,434.9 777.6,434.0 802.2,440.8 813.6,455.4 826.1,469.0 839.8,481.8 856.9,495.4 877.3,510.0 838.7,517.3 740.8,517.3 692.6,509.1 694.1,492.7 690.0,479.0 680.1,468.1 667.6,456.7 652.4,444.9 644.1,433.0 642.6,421.2 638.8,418.9 632.7,426.2 624.7,434.4 614.9,443.5 602.3,449.0 587.2,450.8 576.9,449.4 571.6,444.9 569.3,437.1 570.1,426.2 568.2,420.3 563.7,419.4 560.6,424.4 559.1,435.3 555.7,434.0 550.4,420.3 543.6,407.5 535.2,395.7 527.6,383.0 520.8,369.3 517.8,358.4 518.5,350.2"/>
+    <path class="atlas-river" d="M0.0,14.6 L2.9,14.7 L8.8,14.9 L17.6,15.3 L29.4,15.7 L40.0,16.8 L49.5,18.7 L57.8,21.2 L65.1,24.4 L70.5,28.6 L74.1,33.8 L75.9,40.1 L75.9,47.4 L77.3,54.0 L80.1,59.9 L84.4,65.1 L90.1,69.7 L96.3,73.5 L103.2,76.7 L110.6,79.2 L118.5,81.1 L126.3,83.2 L133.9,85.7 L141.3,88.6 L148.5,91.8 L156.7,93.6 L166.0,94.0 L176.4,93.1 L187.8,90.8 L197.5,88.0 L205.7,84.6 L212.2,80.6 L217.2,76.0 L221.6,72.6 L225.6,70.4 L229.1,69.2 L232.1,69.2 L234.4,69.2 L235.9,69.2 L236.7,69.2"/>
+    <path class="atlas-river" d="M285.2,510.0 L285.3,506.5 L285.5,499.4 L285.8,488.8 L286.2,474.7 L286.2,462.3 L285.8,451.6 L285.1,442.6 L283.9,435.3 L281.7,428.1 L278.5,421.1 L274.2,414.1 L268.9,407.3 L264.9,399.0 L262.3,389.2 L261.0,377.9 L261.0,365.2 L260.9,354.0 L260.7,344.5 L260.4,336.5 L260.0,330.1 L259.7,325.4 L259.5,322.2 L259.4,320.6"/>
+    <path class="atlas-river" d="M379.3,178.5 L378.4,181.0 L376.5,186.0 L373.6,193.5 L369.8,203.5 L367.9,212.3 L367.9,219.8 L369.8,226.1 L373.6,231.1 L378.8,236.6 L385.5,242.5 L393.5,248.9 L403.0,255.7 L412.8,262.9 L422.8,270.4 L433.2,278.2 L443.8,286.4 L453.6,294.4 L462.5,302.1 L470.5,309.6 L477.7,316.9 L485.0,323.5 L492.4,329.5 L499.9,334.7 L507.5,339.2 L513.2,342.7 L517.0,344.9 L518.9,346.1"/>
+    <path class="atlas-river" d="M397.5,200.4 L400.0,202.0 L404.9,205.1 L412.3,209.9 L422.2,216.3 L430.3,223.1 L436.8,230.4 L441.5,238.2 L444.6,246.3 L447.6,254.2 L450.6,261.7 L453.7,268.9 L456.7,275.7 L461.0,282.3 L466.5,288.7 L473.2,294.8 L481.2,300.8 L488.1,306.3 L494.0,311.6 L498.8,316.5 L502.6,321.0 L505.4,324.4 L507.3,326.7 L508.3,327.9"/>
+    <path class="atlas-river" d="M826.9,214.9 L823.8,213.8 L817.5,211.5 L808.1,208.1 L795.6,203.5 L783.4,197.9 L771.4,191.0 L759.8,183.1 L748.4,173.9 L737.9,164.8 L728.5,155.7 L719.9,146.6 L712.3,137.5 L705.8,129.1 L700.3,121.4 L695.8,114.3 L692.4,107.9 L689.9,103.1 L688.2,100.0 L687.3,98.4"/>
+    <path class="atlas-river" d="M872.4,149.4 L870.0,149.6 L865.3,150.0 L858.2,150.7 L848.7,151.6 L840.8,150.2 L834.6,146.3 L829.9,140.0 L826.9,131.4 L822.1,122.3 L815.4,112.7 L807.0,102.7 L796.7,92.2 L785.2,83.0 L772.3,75.0 L758.1,68.3 L742.5,62.8 L730.8,58.7 L723.1,56.0 L719.2,54.6"/>
+    <path class="atlas-river" d="M462.8,1.8 L464.4,3.3 L467.6,6.3 L472.4,10.7 L478.9,16.6 L485.4,22.7 L492.1,28.8 L498.8,35.1 L505.6,41.4 L510.7,46.2 L514.2,49.4 L515.9,51.0"/>
+    <line class="atlas-river" x1="227.6" y1="146.6" x2="228.3" y2="141.7"/>
+    <text class="atlas-region-label" x="98.6" y="40.1" text-anchor="middle">ВЕНГРИЯ</text>
+    <text class="atlas-region-label" x="204.8" y="415.3" text-anchor="middle">ЕГИПЕТ</text>
+    <text class="atlas-region-label" x="452.1" y="428.0" text-anchor="middle">АРАВИЯ</text>
+    <text class="atlas-region-label" x="664.6" y="287.8" text-anchor="middle">ПЕРСИЯ</text>
+    <text class="atlas-region-label" x="751.0" y="236.8" text-anchor="middle">ХОРАСАН</text>
+    <text class="atlas-region-label" x="452.1" y="142.1" text-anchor="middle">АРМЕНИЯ</text>
+    <text class="atlas-sea-label" x="127.4" y="273.2" text-anchor="middle">Средиземное море</text>
+    <text class="atlas-sea-label" x="311.0" y="107.5" text-anchor="middle">Эвксин (Чёрное)</text>
+    <text class="atlas-sea-label" x="559.9" y="142.1" text-anchor="middle">Каспий</text>
+    <text class="atlas-sea-label" x="344.4" y="448.1" text-anchor="middle" transform="rotate(58 344.4 448.1)">Красное море</text>
+    <text class="atlas-sea-label" x="585.7" y="422.6" text-anchor="middle" transform="rotate(24 585.7 422.6)">Перс. залив</text>
+    <text class="atlas-sea-label" x="766.2" y="477.2" text-anchor="middle">Аравийское море</text>
+    <path class="atlas-route atlas-route--p1" data-part="1" d="M644.8,80.1 L644.5,89.0 L644.0,106.8 L643.1,133.4 L642.0,168.9 L638.0,203.4 L631.2,236.9 L621.5,269.3 L609.0,300.8 L599.6,324.3 L593.3,340.0 L590.2,347.9 L590.2,347.9 L585.7,341.4 L576.8,328.4 L563.5,309.0 L545.6,283.0 L526.4,259.4 L505.7,238.3 L483.6,219.5 L460.1,203.1 L432.2,190.1 L400.0,180.5 L363.4,174.4 L322.4,171.7 L291.7,169.6 L271.2,168.3 L261.0,167.6 L261.0,167.6 L265.1,170.2 L273.5,175.4 L286.0,183.3 L302.7,193.8 L316.1,203.1 L326.1,211.3 L332.8,218.3 L336.3,224.3 L338.6,231.9 L340.0,241.2 L340.2,252.3 L339.5,265.0 L338.9,274.6 L338.5,281.0 L338.3,284.1"/>
+    <path class="atlas-route atlas-route--p2" data-part="2" d="M166.9,96.5 L170.6,99.5 L178.0,105.4 L189.1,114.3 L203.9,126.1 L223.1,136.7 L246.8,146.1 L275.0,154.1 L307.6,161.0 L332.1,166.1 L348.4,169.5 L356.6,171.2 L356.6,171.2 L355.7,176.0 L354.0,185.6 L351.4,199.9 L348.0,219.0 L345.5,233.4 L343.8,242.9 L342.9,247.7 L342.9,247.7 L350.3,250.9 L365.1,257.3 L387.3,266.8 L416.9,279.6 L442.3,291.5 L463.5,302.7 L480.6,313.1 L493.5,322.6 L503.2,329.8 L509.6,334.6 L512.8,337.0"/>
+    <g transform="translate(76, 428)" opacity="0.72" aria-hidden="true">
+      <circle r="28" fill="none" stroke="var(--map-coast)" stroke-width="0.9"/>
+      <circle r="22" fill="none" stroke="var(--map-coast)" stroke-width="0.5" stroke-dasharray="2 2"/>
+      <polygon points="0,-26 5,-5 0,0 -5,-5" fill="var(--accent)"/>
+      <polygon points="0,26 5,5 0,0 -5,5" fill="var(--map-coast)"/>
+      <polygon points="-26,0 -5,-5 0,0 -5,5" fill="var(--map-coast)"/>
+      <polygon points="26,0 5,-5 0,0 5,5" fill="var(--map-coast)"/>
+      <text x="0" y="-32" text-anchor="middle" font-family="var(--font-display)" font-size="11" font-weight="700" fill="var(--ink)">С</text>
+    </g>
+    <g class="atlas-pin" data-stop="scythia" data-part="1" tabindex="0" role="button" aria-label="Скифия" aria-pressed="false" transform="translate(644.8, 80.1)">
+      <circle class="pin-ring" r="11"/>
+      <circle class="pin-dot" r="5.5"/>
+      <text x="0" y="-13" text-anchor="middle">Скифия</text>
+    </g>
+    <g class="atlas-pin" data-stop="persepolis" data-part="1" tabindex="0" role="button" aria-label="Персеполь" aria-pressed="false" transform="translate(590.2, 347.9)">
+      <circle class="pin-ring" r="11"/>
+      <circle class="pin-dot" r="5.5"/>
+      <text x="10" y="4" text-anchor="start">Персеполь</text>
+    </g>
+    <g class="atlas-pin" data-stop="constantinople" data-part="1" tabindex="0" role="button" aria-label="Константинополь" aria-pressed="false" transform="translate(227.6, 145.7)">
+      <circle class="pin-ring" r="11"/>
+      <circle class="pin-dot" r="5.5"/>
+      <text x="-9" y="-10" text-anchor="end">Константинополь</text>
+    </g>
+    <g class="atlas-pin" data-stop="bithynia" data-part="1" tabindex="0" role="button" aria-label="Вифиния" aria-pressed="false" transform="translate(261.0, 167.6)">
+      <circle class="pin-ring" r="11"/>
+      <circle class="pin-dot" r="5.5"/>
+      <text x="0" y="18" text-anchor="middle">Вифиния</text>
+    </g>
+    <g class="atlas-pin" data-stop="memphis" data-part="1" tabindex="0" role="button" aria-label="Мемфис" aria-pressed="false" transform="translate(261.0, 349.7)">
+      <circle class="pin-ring" r="11"/>
+      <circle class="pin-dot" r="5.5"/>
+      <text x="-10" y="4" text-anchor="end">Мемфис</text>
+    </g>
+    <g class="atlas-pin" data-stop="damascus" data-part="1" tabindex="0" role="button" aria-label="Дамаск" aria-pressed="false" transform="translate(338.3, 284.1)">
+      <circle class="pin-ring" r="11"/>
+      <circle class="pin-dot" r="5.5"/>
+      <text x="10" y="5" text-anchor="start">Дамаск</text>
+    </g>
+    <g class="atlas-pin" data-stop="danube" data-part="2" tabindex="0" role="button" aria-label="Дунай" aria-pressed="false" transform="translate(166.9, 96.5)">
+      <circle class="pin-ring" r="11"/>
+      <circle class="pin-dot" r="5.5"/>
+      <text x="0" y="-12" text-anchor="middle">Дунай</text>
+    </g>
+    <g class="atlas-pin" data-stop="larissa" data-part="2" tabindex="0" role="button" aria-label="Ларисса" aria-pressed="false" transform="translate(342.9, 247.7)">
+      <circle class="pin-ring" r="11"/>
+      <circle class="pin-dot" r="5.5"/>
+      <text x="10" y="3" text-anchor="start">Ларисса</text>
+    </g>
+    <g class="atlas-pin" data-stop="natolia" data-part="2" tabindex="0" role="button" aria-label="Натолия" aria-pressed="false" transform="translate(356.6, 171.2)">
+      <circle class="pin-ring" r="11"/>
+      <circle class="pin-dot" r="5.5"/>
+      <text x="10" y="4" text-anchor="start">Натолия</text>
+    </g>
+    <g class="atlas-pin" data-stop="balsera" data-part="2" tabindex="0" role="button" aria-label="Бальсера" aria-pressed="false" transform="translate(512.8, 337.0)">
+      <circle class="pin-ring" r="11"/>
+      <circle class="pin-dot" r="5.5"/>
+      <text x="-10" y="14" text-anchor="end">Бальсера</text>
+    </g>
+    <g class="atlas-pin" data-stop="babylon" data-part="2" tabindex="0" role="button" aria-label="Вавилон" aria-pressed="false" transform="translate(461.2, 298.7)">
+      <circle class="pin-ring" r="11"/>
+      <circle class="pin-dot" r="5.5"/>
+      <text x="0" y="-13" text-anchor="middle">Вавилон</text>
+    </g>
+    <g class="atlas-pin" data-stop="samarcanda" data-part="both" tabindex="0" role="button" aria-label="Самарканд" aria-pressed="false" transform="translate(804.1, 170.3)">
+      <circle class="pin-ring" r="11"/>
+      <circle class="pin-dot" r="5.5"/>
+      <text x="-10" y="4" text-anchor="end">Самарканд</text>
+    </g>
+    <rect x="4" y="4" width="872" height="502" fill="none" stroke="var(--map-coast)" stroke-width="0.8" opacity="0.55" pointer-events="none"/>
+  </svg>
+          <div class="atlas-legend">
+            <span class="legend-item"><span class="legend-line" aria-hidden="true"></span>Маршрут Части I (Скифия → Дамаск)</span>
+            <span class="legend-item"><span class="legend-line legend-line--p2" aria-hidden="true"></span>Действие Части II (Дунай → Вавилон)</span>
+          </div>
+        </div>
+        <aside class="atlas-panel" aria-live="polite">
+          <div class="atlas-panel__kicker" id="ap-kicker">Часть I · Акт I, сцена 2</div>
+          <h2 class="atlas-panel__title" id="ap-title">Скифия (степной стан)</h2>
+          <p class="atlas-panel__sub" id="ap-sub">Scythia · северные и восточные пределы у Каспия</p>
+          <p class="atlas-panel__text" id="ap-text">Отсюда начинает путь пастух Тамерлан с отрядом из пятисот пеших и горсти всадников. Здесь он перехватывает караван Зенократы, сбрасывает пастуший плащ и одним красноречием переманивает персидского полководца Теридама с тысячью конников.</p>
+          <p class="atlas-panel__hist" id="ap-hist">История и источник: В истории Тимур происходил не из «скифских пастухов», а из знатного тюркизированного монгольского рода барлас близ Кеша (Шахрисабза) в Мавераннахре. Для европейцев XVI века «Скифия» служила общим именем степного Востока.</p>
+          <a class="btn btn--primary btn--sm" id="ap-link" href="chast-1-akt-1.html#s2">Читать Акт I →</a>
+          <div class="atlas-panel__nav">
+            <button type="button" class="btn btn--ghost btn--sm" id="atlas-prev">← Назад</button>
+            <span class="tabular" id="atlas-step" style="font-size:13px;color:var(--muted)">1 / 12</span>
+            <button type="button" class="btn btn--ghost btn--sm" id="atlas-next">Далее →</button>
+          </div>
+        </aside>
+      </div>
+
+      <section class="tents-box" id="tents" aria-labelledby="tents-h">
+        <div class="page-head__kicker">Цветовой закон осады · Часть I, акт IV</div>
+        <h2 style="margin:6px 0 0;font-family:var(--font-display);font-size:32px;font-weight:600" id="tents-h">Три шатра Тамерлана</h2>
+        <div class="tents-tabs" role="tablist" aria-label="Дни осады">
+          <button type="button" class="tent-tab" role="tab" data-tent="white" aria-selected="true">
+            <span class="tent-swatch tent-swatch--white" aria-hidden="true"></span>
+            <span><span class="tent-tab__day">День первый</span><span class="tent-tab__name">Белый шатёр</span></span>
+          </button>
+          <button type="button" class="tent-tab" role="tab" data-tent="red" aria-selected="false">
+            <span class="tent-swatch tent-swatch--red" aria-hidden="true"></span>
+            <span><span class="tent-tab__day">День второй</span><span class="tent-tab__name">Алый шатёр</span></span>
+          </button>
+          <button type="button" class="tent-tab" role="tab" data-tent="black" aria-selected="false">
+            <span class="tent-swatch tent-swatch--black" aria-hidden="true"></span>
+            <span><span class="tent-tab__day">День третий</span><span class="tent-tab__name">Чёрный шатёр</span></span>
+          </button>
+        </div>
+        <div class="tent-detail" role="tabpanel" aria-live="polite">
+          <div>
+            <h3 style="margin:0 0 4px;font-family:var(--font-display);font-size:24px" id="tent-title">Первый день — Белый шатёр</h3>
+            <p style="margin:0 0 12px;font-size:13px;font-weight:600;color:var(--accent)" id="tent-meaning">Милосердие и пощада при немедленной сдаче</p>
+            <p style="margin:0 0 10px;font-family:var(--font-serif);font-size:15.5px;line-height:1.68;color:var(--ink-soft)" id="tent-text">Когда Тамерлан впервые разбивает лагерь под стенами осаждённого города, его шатры, знамёна и плюмаж на серебряном шлеме — белоснежные. Это знак того, что завоеватель довольствуется добычей и покорностью и не прольёт крови горожан. Для Дамаска этот день прошёл впустую: наместник ждал помощи из Египта.</p>
+            <p style="margin:0;font-size:13.5px;line-height:1.6;color:var(--muted)" id="tent-scene">В Части I (IV.1–2) о белых шатрах рассказывает гонец султану; в V.1 Тамерлан упрекает дамасских дев, что город не прислал их, пока реяли его «молочно-белые флаги».</p>
+          </div>
+          <blockquote class="tent-detail__quote">
+            <p style="margin:0" id="tent-quote">«В день первый, лишь раскинет он шатры, / Белы их ткани, и на шлеме ясном / Перо, как снег с серебряной искрой, / Вещает кротость: сытый лишь добычей, / Он крови не желает…»</p>
+            <cite style="display:block;margin-top:8px;font-family:var(--font-sans);font-style:normal;font-size:12px;color:var(--muted)" id="tent-cite">Часть I, акт IV, сцена 1 (редакционный перевод)</cite>
+          </blockquote>
+        </div>
+      </section>
+
+      <section id="history" aria-labelledby="hist-h">
+        <div class="page-head__kicker">Вымысел и хроника</div>
+        <h2 style="margin:6px 0 8px;font-family:var(--font-display);font-size:32px;font-weight:600" id="hist-h">Тамерлан Марло и исторический Тимур</h2>
+        <p style="margin:0 0 16px;max-width:68ch;font-family:var(--font-serif);font-size:15.5px;color:var(--muted)">Марло писал не историческую биографию, а трагедию о пределах человеческой воли. Он знал о Тимуре через европейских авторов XVI века и смело менял детали, когда того требовала сцена.</p>
+        <div class="table-wrap">
+          <table class="ed-table">
+            <thead>
+              <tr>
+                <th style="width:18%">Черта / сюжет</th>
+                <th style="width:41%">В трагедии Марло (1587–1590)</th>
+                <th style="width:41%">В истории (Амир Тимур, 1336–1405)</th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <td><strong>Происхождение</strong></td>
+              <td>Бедный «скифский пастух», поднявшийся исключительно силой воли, меча и красноречия.</td>
+              <td>Амир Тимур (1336–1405) родился близ Кеша (Шахрисабза) в знатном, хотя и не ханском, тюркизированном монгольском роде барлас.</td>
+            </tr>
+            <tr>
+              <td><strong>Внешность</strong></td>
+              <td>Высокий, идеально прямой, статный, с янтарными кудрями, «без единого шрама» до сцены, где он сам режет руку.</td>
+              <td>В юности был тяжело ранен: хромал на правую ногу, а правая рука не сгибалась. Отсюда персидское прозвище Тимур-и-Ленг («Хромой») — европейское «Тамерлан».</td>
+            </tr>
+            <tr>
+              <td><strong>Баязид и клетка</strong></td>
+              <td>Пленён в Вифинии, заперт в железную клетку, служит подножием трона, разбивает голову о прутья под Дамаском.</td>
+              <td>Султан Баязид I пленён при Анкаре 20 июля 1402 года (уже после взятия Дамаска в 1401-м) и умер в плену в Акшехире в марте 1403-го. «Клетка», вероятно, — неточный перевод слова «кафас» (решётчатый паланкин).</td>
+            </tr>
+            <tr>
+              <td><strong>Вера и религия</strong></td>
+              <td>Свободно взывает к Юпитеру, «единому мстящему Богу» и звёздам; в Вавилоне приказывает сжечь Коран.</td>
+              <td>Мусульманин-суннит, покровитель богословов, суфиев и зодчих (построил мавзолей Ходжи Ахмеда Ясави и мечеть Биби-Ханым), хотя его походы жестоко разоряли и мусульманские города.</td>
+            </tr>
+            <tr>
+              <td><strong>Венгрия и Дунай</strong></td>
+              <td>Король Сигизмунд нарушает мир с Орканом и гибнет при жизни Тамерлана.</td>
+              <td>Перенесено из истории битвы при Варне (1444), где король Владислав III нарушил Сегедский мир с султаном Мурадом II — спустя 39 лет после смерти Тимура.</td>
+            </tr>
+            <tr>
+              <td><strong>Семья и смерть</strong></td>
+              <td>Единственная жена Зенократа, три сына (старшего убивает сам); умирает в Вавилоне от внезапной лихорадки.</td>
+              <td>Имел нескольких жён и четырёх сыновей (никого из них не казнил); умер в феврале 1405 года в Отраре в начале похода на минский Китай, погребён в Самарканде (Гур-Эмир).</td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <button type="button" class="to-top" id="to-top" aria-label="Наверх" title="В начало страницы"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div>
+        <p><strong>«Тамерлан Великий»</strong> (<em>Tamburlaine the Great</em>) — Кристофер Марло, 1587–1588; первое печатное издание — Лондон, 1590. Многостраничное комментированное издание-путеводитель по обеим частям трагедии.</p>
+        <p>Английский оригинал (по редакции Александра Дайса) находится в общественном достоянии. Страницы содержат подробное посценное изложение, новые редакционные переводы ключевых сцен и монологов с параллельным оригиналом 1590 года и комментарий; перевод 1961 года (Э.&nbsp;Л.&nbsp;Линецкая, Е.&nbsp;Г.&nbsp;Полонская) не воспроизводится. Тема, шрифт, прогресс и закладки сохраняются в вашем браузере и работают автономно.</p>
+      </div>
+      <ul class="footer-links" aria-label="Навигация в подвале">
+        <li><a href="index.html">Оглавление</a></li>
+        <li><a href="prolog-1.html">Начало чтения</a></li>
+        <li><a href="personazhi.html">Герои и места</a></li>
+        <li><a href="karta.html">Карта походов</a></li>
+        <li><a href="o-knige.html">О трагедии</a></li>
+        <li><a href="zakladki.html">Закладки</a></li>
+        <li><a href="poisk.html">Поиск</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  
+  <script src="js/edition.js" defer></script>
+  <script src="js/atlas.js" defer></script>
+</body>
+</html>

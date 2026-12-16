@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f2e9">
+  <title>Герои, цари и места — Тамерлан Великий — Кристофер Марло</title>
+  <meta name="description" content="Словарь персонажей, географических названий и ключевых понятий трагедии Кристофера Марло «Тамерлан Великий» со ссылками на сцены.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&display=swap">
+  <script>(function(){try{var p=JSON.parse(localStorage.getItem('tamburlaine.v1.prefs')||'{}');var r=document.documentElement;if(p.theme==='sepia'||p.theme==='night'||p.theme==='paper')r.setAttribute('data-theme',p.theme);if(p.font==='sans')r.setAttribute('data-font','sans');if(p.leading==='relaxed')r.setAttribute('data-leading','relaxed');if(p.measure==='narrow'||p.measure==='wide')r.setAttribute('data-measure',p.measure);var sz=[16,17.5,19,21,23];if(typeof p.sizeIdx==='number'&&sz[p.sizeIdx])r.style.setProperty('--read-size',sz[p.sizeIdx]+'px');}catch(e){}})();</script>
+  <link rel="stylesheet" href="css/edition.css">
+</head>
+<body data-page="personazhi" data-kind="page" data-title="Герои и места">
+  <a class="skip-link" href="#main">Перейти к тексту</a>
+  <div class="progress-ribbon" aria-hidden="true"><div class="progress-ribbon__bar" id="progress-bar"></div></div>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <div class="header-left">
+        <button type="button" class="icon-btn" id="drawer-btn" aria-expanded="false" aria-controls="toc-drawer" aria-label="Открыть оглавление" title="Оглавление">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h11"/></svg>
+          
+        </button>
+        <a class="brand" href="index.html"><svg class="brand__mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 5 7l4.5 4.5L12 5l2.5 6.5L19 7l2 10H3Z"/><path d="M3 20h18" stroke-linecap="round"/></svg><span>Тамерлан Великий</span></a>
+      </div>
+      <nav class="header-nav" aria-label="Основные разделы">
+        <a href="index.html">Оглавление</a>
+        <a href="personazhi.html" aria-current="page">Герои и места</a>
+        <a href="karta.html">Карта</a>
+        <a href="o-knige.html">О трагедии</a>
+      </nav>
+      <div class="header-tools">
+        <a class="icon-btn" href="poisk.html" data-open-search aria-label="Поиск по изданию" title="Поиск (клавиша /)"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a>
+        
+        <a class="icon-btn" href="zakladki.html" aria-label="Закладки и прогресс" title="Закладки и прогресс">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path data-bm-fill d="M6 4h12a1 1 0 0 1 1 1v15l-7-4-7 4V5a1 1 0 0 1 1-1Z"/></svg>
+          <span class="icon-btn__count" data-bm-count hidden>0</span>
+        </a>
+        <button type="button" class="icon-btn icon-btn--aa" id="settings-btn" aria-expanded="false" aria-controls="settings-popover" aria-label="Настройки чтения" title="Тема и шрифт">Аа</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="settings-popover" id="settings-popover" role="dialog" aria-label="Настройки чтения" hidden>
+    <div>
+      <div class="settings-group__label"><span>Тема оформления</span></div>
+      <div class="seg">
+        <button type="button" class="seg__btn" data-set-theme="paper" aria-pressed="true"><span class="theme-swatch theme-swatch--paper" aria-hidden="true"></span>Бумага</button>
+        <button type="button" class="seg__btn" data-set-theme="sepia" aria-pressed="false"><span class="theme-swatch theme-swatch--sepia" aria-hidden="true"></span>Сепия</button>
+        <button type="button" class="seg__btn" data-set-theme="night" aria-pressed="false"><span class="theme-swatch theme-swatch--night" aria-hidden="true"></span>Ночь</button>
+      </div>
+    </div>
+    <div>
+      <div class="settings-group__label"><span>Размер шрифта</span><span class="settings-group__value" id="pref-size-val">19 пкс</span></div>
+      <div class="seg">
+        <button type="button" class="seg__btn" id="pref-size-dec" aria-label="Уменьшить шрифт">А−</button>
+        <button type="button" class="seg__btn" id="pref-size-inc" aria-label="Увеличить шрифт">А+</button>
+      </div>
+    </div>
+    <div>
+      <div class="settings-group__label"><span>Гарнитура</span></div>
+      <div class="seg">
+        <button type="button" class="seg__btn" data-set-font="serif" aria-pressed="true" style="font-family:var(--font-serif)">Антиква</button>
+        <button type="button" class="seg__btn" data-set-font="sans" aria-pressed="false" style="font-family:var(--font-sans)">Гротеск</button>
+      </div>
+    </div>
+    <div>
+      <div class="settings-group__label"><span>Интервал и ширина</span></div>
+      <div class="seg" style="margin-bottom:6px">
+        <button type="button" class="seg__btn" data-set-leading="normal" aria-pressed="true">Обычный</button>
+        <button type="button" class="seg__btn" data-set-leading="relaxed" aria-pressed="false">Просторный</button>
+      </div>
+      <div class="seg">
+        <button type="button" class="seg__btn" data-set-measure="narrow" aria-pressed="false">Узко</button>
+        <button type="button" class="seg__btn" data-set-measure="normal" aria-pressed="true">Средне</button>
+        <button type="button" class="seg__btn" data-set-measure="wide" aria-pressed="false">Широко</button>
+      </div>
+    </div>
+    <label class="settings-toggle">
+      <span>Оригинал 1590 г. рядом</span>
+      <input type="checkbox" id="pref-parallel">
+    </label>
+    <button type="button" class="settings-reset" id="pref-reset">Сбросить настройки</button>
+  </div>
+  <div class="backdrop" id="ui-backdrop" hidden></div>
+  <aside class="toc-drawer" id="toc-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+    <div class="toc-drawer__head">
+      <h2 class="toc-drawer__title" id="drawer-title">Оглавление</h2>
+      <button type="button" class="icon-btn" id="drawer-close" aria-label="Закрыть оглавление"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="toc-drawer__progress">
+      <div data-read-count>Прочитано 0 из 13 (0%)</div>
+      <div class="mini-meter" aria-hidden="true"><div class="mini-meter__fill" data-read-meter></div></div>
+    </div>
+    <nav class="toc-drawer__body" aria-label="Полное оглавление издания">
+      <div class="drawer-group">
+        <div class="drawer-group__title">Часть первая · 1587</div>
+        <ul class="drawer-list">
+          <li><a class="drawer-link" href="prolog-1.html" data-chapter-link="prolog-1"><span class="drawer-link__num">Пр. I</span><span class="drawer-link__text">Предисловие 1590 года и Пролог I</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-1-akt-1.html" data-chapter-link="chast-1-akt-1"><span class="drawer-link__num">I.1</span><span class="drawer-link__text">Акт I. Персеполь и скифские шатры</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-1-akt-2.html" data-chapter-link="chast-1-akt-2"><span class="drawer-link__num">I.2</span><span class="drawer-link__text">Акт II. Корона Персии</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-1-akt-3.html" data-chapter-link="chast-1-akt-3"><span class="drawer-link__num">I.3</span><span class="drawer-link__text">Акт III. Поединок с Баязидом</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-1-akt-4.html" data-chapter-link="chast-1-akt-4"><span class="drawer-link__num">I.4</span><span class="drawer-link__text">Акт IV. Три шатра и железная клетка</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-1-akt-5.html" data-chapter-link="chast-1-akt-5"><span class="drawer-link__num">I.5</span><span class="drawer-link__text">Акт V. Падение Дамаска и венец Зенократы</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+        </ul>
+      </div>
+      <div class="drawer-group">
+        <div class="drawer-group__title">Часть вторая · 1587–1588</div>
+        <ul class="drawer-list">
+          <li><a class="drawer-link" href="prolog-2.html" data-chapter-link="prolog-2"><span class="drawer-link__num">Пр. II</span><span class="drawer-link__text">Пролог ко второй части</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-2-akt-1.html" data-chapter-link="chast-2-akt-1"><span class="drawer-link__num">II.1</span><span class="drawer-link__text">Акт I. Клятва на Дунае и побег Каллапина</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-2-akt-2.html" data-chapter-link="chast-2-akt-2"><span class="drawer-link__num">II.2</span><span class="drawer-link__text">Акт II. Нарушенная клятва и смерть Зенократы</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-2-akt-3.html" data-chapter-link="chast-2-akt-3"><span class="drawer-link__num">II.3</span><span class="drawer-link__text">Акт III. Пепел Лариссы и осада Бальсеры</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-2-akt-4.html" data-chapter-link="chast-2-akt-4"><span class="drawer-link__num">II.4</span><span class="drawer-link__text">Акт IV. Убийство сына и колесница царей</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-2-akt-5.html" data-chapter-link="chast-2-akt-5"><span class="drawer-link__num">II.5</span><span class="drawer-link__text">Акт V. Вавилон, карта мира и смерть</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+        </ul>
+      </div>
+      <div class="drawer-group">
+        <div class="drawer-group__title">Послесловие</div>
+        <ul class="drawer-list">
+          <li><a class="drawer-link" href="posleslovie.html" data-chapter-link="posleslovie"><span class="drawer-link__num">Эп.</span><span class="drawer-link__text">Послесловие. Судьба трагедии</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+        </ul>
+      </div>
+      <div class="drawer-group">
+        <div class="drawer-group__title">Справочник и чтение</div>
+        <ul class="drawer-list">
+          <li><a class="drawer-link" href="index.html"><span class="drawer-link__text">Титул и оглавление</span></a></li>
+          <li><a class="drawer-link" href="personazhi.html" aria-current="page"><span class="drawer-link__text">Герои, цари и места</span></a></li>
+          <li><a class="drawer-link" href="karta.html"><span class="drawer-link__text">Карта походов и три шатра</span></a></li>
+          <li><a class="drawer-link" href="o-knige.html"><span class="drawer-link__text">О трагедии и издании</span></a></li>
+          <li><a class="drawer-link" href="zakladki.html"><span class="drawer-link__text">Закладки и прогресс</span><span class="icon-btn__count" data-bm-count hidden>0</span></a></li>
+          <li><a class="drawer-link" href="poisk.html"><span class="drawer-link__text">Поиск по изданию</span></a></li>
+        </ul>
+      </div>
+    </nav>
+  </aside>
+  <div class="search-modal" id="search-modal" role="dialog" aria-modal="true" aria-label="Поиск по изданию" hidden>
+    <div class="search-modal__bar">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" class="search-modal__input" id="search-modal-input" placeholder="Поиск по актам, цитатам, героям и местам…" autocomplete="off">
+      <button type="button" class="icon-btn" id="search-modal-close" aria-label="Закрыть поиск"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="search-modal__results" id="search-modal-results"></div>
+    <div class="search-modal__foot">
+      <span><kbd class="kbd">Enter</kbd> — все результаты · <kbd class="kbd">Esc</kbd> — закрыть</span>
+      <a href="poisk.html">Открыть страницу поиска →</a>
+    </div>
+  </div>
+
+  <main id="main">
+    <div class="container" style="padding-bottom:64px">
+      <header class="page-head">
+        <div class="page-head__kicker">Справочник издания</div>
+        <h1 class="page-head__title">Герои, цари и места</h1>
+        <p class="page-head__lead">Указатель действующих лиц обеих частей «Тамерлана Великого», городов, по которым проходит его войско, и главных понятий трагедии. Имена даны в традиционной русской передаче с английским написанием из издания Александра Дайса.</p>
+      </header>
+
+      <div class="toolbar">
+        <label class="sr-only" for="dict-search">Фильтр по словарю</label>
+        <input type="search" id="dict-search" class="input-search" placeholder="Найти имя, город или понятие…" autocomplete="off">
+        <div class="filter-tabs" role="group" aria-label="Часть трагедии">
+          <button type="button" class="filter-tab" data-dict-part="all" aria-pressed="true">Обе части</button>
+          <button type="button" class="filter-tab" data-dict-part="1" aria-pressed="false">Часть I</button>
+          <button type="button" class="filter-tab" data-dict-part="2" aria-pressed="false">Часть II</button>
+        </div>
+      </div>
+
+      <div class="toolbar" style="margin-top:-14px">
+        <div class="filter-tabs" role="group" aria-label="Раздел словаря">
+          <button type="button" class="filter-tab" data-dict-cat="all" aria-pressed="true">Все</button>
+          <button type="button" class="filter-tab" data-dict-cat="camp" aria-pressed="false">Стан Тамерлана</button>
+          <button type="button" class="filter-tab" data-dict-cat="persia" aria-pressed="false">Персия и Египет</button>
+          <button type="button" class="filter-tab" data-dict-cat="ottoman" aria-pressed="false">Османы и Европа</button>
+          <button type="button" class="filter-tab" data-dict-cat="places" aria-pressed="false">Места</button>
+          <button type="button" class="filter-tab" data-dict-cat="terms" aria-pressed="false">Понятия</button>
+        </div>
+        <span id="dict-count" class="tabular" style="font-size:13px;color:var(--muted)"></span>
+      </div>
+
+      <section class="dict-section" data-cat="camp">
+        <h2 class="dict-section__title">Стан Тамерлана и его семья</h2>
+        <div class="dict-grid">
+          <article class="dict-card" id="tamburlaine" data-parts="1 2">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Тамерлан</h3>
+              <span class="dict-card__orig" lang="en">Tamburlaine</span>
+            </div>
+            <p class="dict-card__role">Скифский пастух, затем царь Персии и владыка Востока</p>
+            <p class="dict-card__text">Главный герой обеих частей. Создаёт себя сам — сбрасывает пастуший плащ, побеждает врагов как мечом, так и завораживающей речью, называет себя «бичом и гневом Божьим». В первой части восходит от предводителя пятисот воинов до повелителя Азии; во второй сталкивается с тем, что неподвластно клинку: смертью жены, непокорностью сына и собственной болезнью.</p>
+            <div class="dict-card__refs"><a href="chast-1-akt-1.html#s2">I.1</a><a href="chast-1-akt-2.html#s7">I.2</a><a href="chast-1-akt-5.html#s1-beauty">I.5</a><a href="chast-2-akt-2.html#s4">II.2</a><a href="chast-2-akt-5.html#s3">II.5</a></div>
+          </article>
+          <article class="dict-card" id="zenocrate" data-parts="1 2">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Зенократа (и Аниппа)</h3>
+              <span class="dict-card__orig" lang="en">Zenocrate, Anippe</span>
+            </div>
+            <p class="dict-card__role">Дочь султана Египта, супруга Тамерлана; её служанка</p>
+            <p class="dict-card__text">Захвачена в плен по пути из Мидии в Мемфис, но искренне влюбляется в Тамерлана. В первой части молит его о пощаде для отца и Дамаска, оплакивает Баязида и Забину и в финале венчается царицей Персии. Во второй части умирает в Лариссе; её набальзамированное тело в золотом гробу сопровождает Тамерлана до последнего часа. Аниппа — её верная служанка в первой части.</p>
+            <div class="dict-card__refs"><a href="chast-1-akt-1.html#s2">I.1</a><a href="chast-1-akt-3.html#s2">I.3</a><a href="chast-1-akt-5.html#s1-finale">I.5</a><a href="chast-2-akt-2.html#s4">II.2</a></div>
+          </article>
+          <article class="dict-card" id="theridamas" data-parts="1 2">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Теридам</h3>
+              <span class="dict-card__orig" lang="en">Theridamas</span>
+            </div>
+            <p class="dict-card__role">Персидский полководец, затем царь Алжира</p>
+            <p class="dict-card__text">Послан Микетом с тысячью всадников схватить Тамерлана, но «пленён словами и побеждён взором» и становится его ближайшим другом. В IV акте первой части получает корону Алжира. Во второй части именно он удерживает обезумевшего Тамерлана у тела Зенократы, просит пощадить Калифаса и становится невольным убийцей Олимпии, в которую влюбился.</p>
+            <div class="dict-card__refs"><a href="chast-1-akt-1.html#s2">I.1</a><a href="chast-1-akt-4.html#s4">I.4</a><a href="chast-2-akt-3.html#s3">II.3</a><a href="chast-2-akt-4.html#s2">II.4</a></div>
+          </article>
+          <article class="dict-card" id="techelles" data-parts="1 2">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Техелл и Узумхазан</h3>
+              <span class="dict-card__orig" lang="en">Techelles, Usumcasane</span>
+            </div>
+            <p class="dict-card__role">Сподвижники Тамерлана; цари Феса и Марокко</p>
+            <p class="dict-card__text">Два неразлучных соратника Тамерлана с самого начала его пути в Скифии. Вместе они исполняют его приказы (в том числе приносят кинжал Агиду), разделяют его жажду величия и на алом пиру под Дамаском получают короны: Техелл — Феса, Узумхазан — Марокко. Имя Узумхазана восходит к реальному правителю XV века Узун-Хасану (Ак-Коюнлу).</p>
+            <div class="dict-card__refs"><a href="chast-1-akt-1.html#s2">I.1</a><a href="chast-1-akt-2.html#s5">I.2</a><a href="chast-1-akt-4.html#s4">I.4</a><a href="chast-2-akt-1.html#s3">II.1</a></div>
+          </article>
+          <article class="dict-card" id="calyphas" data-parts="2">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Калифас</h3>
+              <span class="dict-card__orig" lang="en">Calyphas</span>
+            </div>
+            <p class="dict-card__role">Старший сын Тамерлана и Зенократы</p>
+            <p class="dict-card__text">Самый неожиданный персонаж второй части. Предпочитает покой, вино и карты кровавой славе, называет рассечённую руку отца «жалким видом» и остаётся в шатре во время битвы со слугой Пердикой. Для Тамерлана он — позорный трус, для многих современных читателей — единственный голос живого здравого смысла. Заколот собственным отцом на глазах у войска.</p>
+            <div class="dict-card__refs"><a href="chast-2-akt-1.html#s3">II.1</a><a href="chast-2-akt-3.html#s2">II.3</a><a href="chast-2-akt-4.html#s1">II.4</a></div>
+          </article>
+          <article class="dict-card" id="amyras" data-parts="2">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Амирас и Келебин</h3>
+              <span class="dict-card__orig" lang="en">Amyras, Celebinus</span>
+            </div>
+            <p class="dict-card__role">Младшие сыновья Тамерлана</p>
+            <p class="dict-card__text">Воинственные юноши, усердно перенимающие жестокую риторику отца (хотя Амирас всё же просит пощадить брата Калифаса). В финальной сцене умирающий Тамерлан возлагает корону на Амираса, вручает ему бич и вожжи колесницы, предупреждая о судьбе Фаэтона; именно Амирас произносит заключительную элегию всей дилогии.</p>
+            <div class="dict-card__refs"><a href="chast-2-akt-1.html#s3">II.1</a><a href="chast-2-akt-3.html#s2">II.3</a><a href="chast-2-akt-5.html#s3">II.5</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="dict-section" data-cat="persia">
+        <h2 class="dict-section__title">Персия, Египет и Дамаск</h2>
+        <div class="dict-grid">
+          <article class="dict-card" id="mycetes" data-parts="1">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Микет</h3>
+              <span class="dict-card__orig" lang="en">Mycetes</span>
+            </div>
+            <p class="dict-card__role">Царь Персии</p>
+            <p class="dict-card__text">Недалёкий, пугливый и косноязычный монарх, открывающий пьесу. Любит нескладные рифмы, не умеет выразить собственный гнев и во время битвы пытается закопать корону в землю, чтобы не потерять её. Тамерлан презрительно возвращает ему венец, после чего Микет исчезает из действия.</p>
+            <div class="dict-card__refs"><a href="chast-1-akt-1.html#s1">I.1</a><a href="chast-1-akt-2.html#s4">I.2</a></div>
+          </article>
+          <article class="dict-card" id="cosroe" data-parts="1">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Хосров</h3>
+              <span class="dict-card__orig" lang="en">Cosroe</span>
+            </div>
+            <p class="dict-card__role">Брат Микета, ненадолго — царь Персии</p>
+            <p class="dict-card__text">Умнее и решительнее брата, но столь же близорук: свергает Микета с помощью Тамерлана, надеясь удержать того в роли покорного наместника. Едва успев произнести мечту о троне в Персеполе, сам становится жертвой мятежа Тамерлана и умирает, выслушав монолог о четырёх стихиях.</p>
+            <div class="dict-card__refs"><a href="chast-1-akt-1.html#s1">I.1</a><a href="chast-1-akt-2.html#s5">I.2</a><a href="chast-1-akt-2.html#s7">I.2</a></div>
+          </article>
+          <article class="dict-card" id="meander" data-parts="1">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Меандр, Менафон, Ортигий, Кеней</h3>
+              <span class="dict-card__orig" lang="en">Meander, Menaphon, Ortygius, Ceneus</span>
+            </div>
+            <p class="dict-card__role">Персидские вельможи и советники</p>
+            <p class="dict-card__text">Меандр — рассудительный советник Микета, перешедший затем к Хосрову; именно он роняет роковую фразу «и въехать с торжеством в Персеполь». Менафон рисует знаменитый портрет Тамерлана в начале второго акта. Ортигий и Кеней возглавляют заговор в пользу Хосрова.</p>
+            <div class="dict-card__refs"><a href="chast-1-akt-1.html#s1">I.1</a><a href="chast-1-akt-2.html#s1">I.2</a><a href="chast-1-akt-2.html#s5">I.2</a></div>
+          </article>
+          <article class="dict-card" id="agydas" data-parts="1">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Агид и Магнет</h3>
+              <span class="dict-card__orig" lang="en">Agydas, Magnetes</span>
+            </div>
+            <p class="dict-card__role">Мидийские вельможи из свиты Зенократы</p>
+            <p class="dict-card__text">Сопровождали царевну в Египет. Агид в третьем акте уговаривает Зенократу не любить «свирепого варвара»; подслушавший его Тамерлан бросает на него гневный взгляд и присылает обнажённый кинжал, которым Агид со стоическим достоинством лишает себя жизни.</p>
+            <div class="dict-card__refs"><a href="chast-1-akt-1.html#s2">I.1</a><a href="chast-1-akt-3.html#s2">I.3</a></div>
+          </article>
+          <article class="dict-card" id="soldan" data-parts="1">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Султан Египта (и Каполин)</h3>
+              <span class="dict-card__orig" lang="en">Soldan of Egypt, Capolin</span>
+            </div>
+            <p class="dict-card__role">Владыка Египта и Сирии, отец Зенократы</p>
+            <p class="dict-card__text">Идёт войной спасать дочь и осаждённый Дамаск. Единственный побеждённый правитель в обеих частях, которого Тамерлан щадит и восстанавливает на престоле — ради любви к Зенократе. Убедившись, что дочь сохранила честь, благословляет её брак.</p>
+            <div class="dict-card__refs"><a href="chast-1-akt-4.html#s1">I.4</a><a href="chast-1-akt-5.html#s1-finale">I.5</a></div>
+          </article>
+          <article class="dict-card" id="arabia" data-parts="1">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Царь Аравии</h3>
+              <span class="dict-card__orig" lang="en">King of Arabia</span>
+            </div>
+            <p class="dict-card__role">Первый наречённый жених Зенократы</p>
+            <p class="dict-card__text">Рыцарственный и преданный союзник египетского султана. Смертельно раненный в битве под Дамаском, он умирает на руках у Зенократы, благодаря судьбу за то, что в последний раз увидел её глаза. Тамерлан велит с почётом похоронить его рядом с Баязидом и Забиной.</p>
+            <div class="dict-card__refs"><a href="chast-1-akt-4.html#s3">I.4</a><a href="chast-1-akt-5.html#s1-bajazeth">I.5</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="dict-section" data-cat="ottoman">
+        <h2 class="dict-section__title">Османский мир, союзники и Европа</h2>
+        <div class="dict-grid">
+          <article class="dict-card" id="bajazeth" data-parts="1">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Баязид</h3>
+              <span class="dict-card__orig" lang="en">Bajazeth</span>
+            </div>
+            <p class="dict-card__role">Император турок</p>
+            <p class="dict-card__text">Основан на историческом султане Баязиде I Молниеносном (ок. 1360–1403). Сперва выступает как надменный двойник Тамерлана, но после поражения в Вифинии заперт в железную клетку, служит подножием трона и голодает. Его трагическое самоубийство — удар головой о прутья клетки — вызывает одно из самых сильных сопереживаний в пьесе.</p>
+            <div class="dict-card__refs"><a href="chast-1-akt-3.html#s1">I.3</a><a href="chast-1-akt-4.html#s2">I.4</a><a href="chast-1-akt-5.html#s1-bajazeth">I.5</a></div>
+          </article>
+          <article class="dict-card" id="zabina" data-parts="1">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Забина (и Эбея)</h3>
+              <span class="dict-card__orig" lang="en">Zabina, Ebea</span>
+            </div>
+            <p class="dict-card__role">Императрица, жена Баязида; её служанка</p>
+            <p class="dict-card__text">Гордая, страстная и преданная супруга Баязида. Во время битвы вступает в колкую перепалку с Зенократой; в плену отдана в рабыни Аниппе. Найдя мужа мёртвым, теряет рассудок, произносит пронзительный сбивчивый монолог в прозе и гибнет о те же прутья клетки.</p>
+            <div class="dict-card__refs"><a href="chast-1-akt-3.html#s3">I.3</a><a href="chast-1-akt-4.html#s4">I.4</a><a href="chast-1-akt-5.html#s1-bajazeth">I.5</a></div>
+          </article>
+          <article class="dict-card" id="african-kings" data-parts="1">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Цари Феса, Марокко и Алжира</h3>
+              <span class="dict-card__orig" lang="en">Kings of Fez, Morocco, and Argier</span>
+            </div>
+            <p class="dict-card__role">Вассальные союзники Баязида</p>
+            <p class="dict-card__text">Сопровождают Баязида под Константинополем и в Вифинии. После их поражения три их короны переходят к Техеллу (Фес), Узумхазану (Марокко) и Теридаму (Алжир).</p>
+            <div class="dict-card__refs"><a href="chast-1-akt-3.html#s1">I.3</a><a href="chast-1-akt-4.html#s4">I.4</a></div>
+          </article>
+          <article class="dict-card" id="callapine" data-parts="2">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Каллапин и Альмеда</h3>
+              <span class="dict-card__orig" lang="en">Callapine, Almeda</span>
+            </div>
+            <p class="dict-card__role">Сын Баязида и его тюремщик</p>
+            <p class="dict-card__text">Каллапин (от османского титула «челеби») убеждает стража Альмеду помочь ему бежать из плена, обещая корону. Венчан императором турок, собирает огромную коалицию, но дважды обращён в бегство — во второй раз одним лишь появлением умирающего Тамерлана. Остаётся жив в финале, как тихая угроза наследникам.</p>
+            <div class="dict-card__refs"><a href="chast-2-akt-1.html#s2">II.1</a><a href="chast-2-akt-3.html#s1">II.3</a><a href="chast-2-akt-5.html#s2">II.5</a></div>
+          </article>
+          <article class="dict-card" id="orcanes" data-parts="2">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Оркан (и Газелл, Урибасса)</h3>
+              <span class="dict-card__orig" lang="en">Orcanes, Gazellus, Uribassa</span>
+            </div>
+            <p class="dict-card__role">Царь Натолии и его приближённые</p>
+            <p class="dict-card__text">Один из самых благородных героев второй части. Честно соблюдает мир с Сигизмундом, а когда тот изменяет, взывает ко Христу как к судье клятвопреступника и побеждает (его скептический наместник Газелл называет это «удачей войны»). Позже попадает в плен к Тамерлану и в Вавилоне запряжён в его колесницу.</p>
+            <div class="dict-card__refs"><a href="chast-2-akt-1.html#s1">II.1</a><a href="chast-2-akt-2.html#s2">II.2</a><a href="chast-2-akt-4.html#s3">II.4</a></div>
+          </article>
+          <article class="dict-card" id="allied-kings" data-parts="2">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Цари Трапезунда, Сории, Иерусалима и Амасии</h3>
+              <span class="dict-card__orig" lang="en">Kings of Trebizon, Soria, Jerusalem, Amasia</span>
+            </div>
+            <p class="dict-card__role">Восточные союзники Каллапина</p>
+            <p class="dict-card__text">Цари Трапезунда и Сории (Сирии) первыми впряжены в колесницу Тамерлана («холёные клячи Азии») и казнены под Вавилоном, когда выбиваются из сил. Царь Иерусалима вместе с Орканом сменяет их в упряжке. Царь Амасии приходит на помощь Каллапину в пятом акте.</p>
+            <div class="dict-card__refs"><a href="chast-2-akt-3.html#s1">II.3</a><a href="chast-2-akt-4.html#s3">II.4</a><a href="chast-2-akt-5.html#s1">II.5</a></div>
+          </article>
+          <article class="dict-card" id="sigismund" data-parts="2">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Сигизмунд (и Фридрих, Балдуин)</h3>
+              <span class="dict-card__orig" lang="en">Sigismund, Frederick, Baldwin</span>
+            </div>
+            <p class="dict-card__role">Король Венгрии; владетели Буды и Богемии</p>
+            <p class="dict-card__text">Христианские правители на Дунае. Фридрих и Балдуин убеждают Сигизмунда, что клятву «неверным» можно нарушить. Потерпев поражение от Оркана, умирающий Сигизмунд признаёт справедливость небесной кары. Сюжет отражает реальную битву при Варне (1444).</p>
+            <div class="dict-card__refs"><a href="chast-2-akt-1.html#s1">II.1</a><a href="chast-2-akt-2.html#s1">II.2</a></div>
+          </article>
+          <article class="dict-card" id="olympia" data-parts="2">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Олимпия</h3>
+              <span class="dict-card__orig" lang="en">Olympia</span>
+            </div>
+            <p class="dict-card__role">Жена начальника крепости Бальсера</p>
+            <p class="dict-card__text">Трагический образ верности и внутреннего достоинства. После гибели мужа убивает юного сына по его просьбе, чтобы избавить от плена, и сжигает оба тела. Отвергнув притязания Теридама, обманывает его рассказом о «мази неуязвимости» и принимает смерть от его клинка.</p>
+            <div class="dict-card__refs"><a href="chast-2-akt-3.html#s3">II.3</a><a href="chast-2-akt-4.html#s2">II.4</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="dict-section" data-cat="places">
+        <h2 class="dict-section__title">Места и география пьесы</h2>
+        <div class="dict-grid">
+          <article class="dict-card" id="scythia" data-parts="1">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Скифия</h3>
+              <span class="dict-card__orig" lang="en">Scythia</span>
+            </div>
+            <p class="dict-card__role">Степная родина героя у Марло</p>
+            <p class="dict-card__text">В античной и ренессансной традиции — обширные степи к северу и востоку от Чёрного и Каспийского морей, край вольных кочевников. Здесь Тамерлан начинает путь как пастух и разбойник, захватывает Зенократу и покоряет Теридама.</p>
+            <div class="dict-card__refs"><a href="chast-1-akt-1.html#s2">I.1</a><a href="karta.html">Карта</a></div>
+          </article>
+          <article class="dict-card" id="persepolis" data-parts="1">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Персеполь</h3>
+              <span class="dict-card__orig" lang="en">Persepolis</span>
+            </div>
+            <p class="dict-card__role">Столица Персии</p>
+            <p class="dict-card__text">Древняя резиденция Ахеменидов (разрушенная ещё в 330 г. до н. э.), которую Марло делает живой и сверкающей столицей Микета и Хосрова. Само звучание её имени в строке «And ride in triumph through Persepolis» становится символом завораживающей власти.</p>
+            <div class="dict-card__refs"><a href="chast-1-akt-1.html#s1">I.1</a><a href="chast-1-akt-2.html#s5">I.2</a></div>
+          </article>
+          <article class="dict-card" id="bithynia" data-parts="1">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Вифиния и Константинополь</h3>
+              <span class="dict-card__orig" lang="en">Bithynia, Constantinople</span>
+            </div>
+            <p class="dict-card__role">Малая Азия и столица греков</p>
+            <p class="dict-card__text">Баязид снимает осаду Константинополя и сталкивается с Тамерланом в Вифинии (северо-запад Малой Азии). В реальной истории решающая битва 1402 года произошла восточнее, под Анкарой.</p>
+            <div class="dict-card__refs"><a href="chast-1-akt-3.html#s3">I.3</a><a href="karta.html">Карта</a></div>
+          </article>
+          <article class="dict-card" id="damascus" data-parts="1">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Дамаск (и девы Дамаска)</h3>
+              <span class="dict-card__orig" lang="en">Damascus</span>
+            </div>
+            <p class="dict-card__role">Сирийский город под властью султана Египта</p>
+            <p class="dict-card__text">Место кульминации первой части. Три дня осады под белым, алым и чёрным шатрами завершаются казнью четырёх дев-посланниц, взятием города, гибелью Баязида, Забины и царя Аравии — и коронацией Зенократы.</p>
+            <div class="dict-card__refs"><a href="chast-1-akt-4.html#s1">I.4</a><a href="chast-1-akt-5.html">I.5</a></div>
+          </article>
+          <article class="dict-card" id="larissa" data-parts="2">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Ларисса</h3>
+              <span class="dict-card__orig" lang="en">Larissa</span>
+            </div>
+            <p class="dict-card__role">Город на рубеже Сирии и турецких земель</p>
+            <p class="dict-card__text">Не греческая, а сирийская Ларисса (античный Шайзар на Оронте), найденная Марло на карте Ортелия. Здесь умирает Зенократа, и Тамерлан сжигает город в знак траура, запрещая отстраивать его вновь.</p>
+            <div class="dict-card__refs"><a href="chast-2-akt-1.html#s3">II.1</a><a href="chast-2-akt-2.html#s4">II.2</a><a href="chast-2-akt-3.html#s2">II.3</a></div>
+          </article>
+          <article class="dict-card" id="balsera" data-parts="2">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Бальсера (Басра)</h3>
+              <span class="dict-card__orig" lang="en">Balsera</span>
+            </div>
+            <p class="dict-card__role">Осаждённая крепость в Месопотамии</p>
+            <p class="dict-card__text">Название Басры в атласе Ортелия (1570). Здесь разворачивается трагедия начальника крепости, его жены Олимпии и их маленького сына.</p>
+            <div class="dict-card__refs"><a href="chast-2-akt-3.html#s3">II.3</a></div>
+          </article>
+          <article class="dict-card" id="babylon" data-parts="2">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Вавилон</h3>
+              <span class="dict-card__orig" lang="en">Babylon</span>
+            </div>
+            <p class="dict-card__role">Последний покорённый город и место смерти героя</p>
+            <p class="dict-card__text">Древний город, в котором умер Александр Македонский. У Марло здесь гибнет наместник, подвешенный на стенах, пылают священные книги, а сам Тамерлан, поражённый внезапным недугом, развёртывает карту мира и умирает.</p>
+            <div class="dict-card__refs"><a href="chast-2-akt-5.html">II.5</a></div>
+          </article>
+          <article class="dict-card" id="samarcanda" data-parts="2">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Самарканд</h3>
+              <span class="dict-card__orig" lang="en">Samarcanda</span>
+            </div>
+            <p class="dict-card__role">Историческая столица Тимура</p>
+            <p class="dict-card__text">В пьесе Тамерлан называет его «родным городом» у вод Яксарта (Сырдарьи; в действительности Самарканд стоит у Зеравшана) и мечтает въехать туда в золотых доспехах, построив дворец выше Трои. Эта мечта остаётся несбывшейся.</p>
+            <div class="dict-card__refs"><a href="chast-2-akt-4.html#s3">II.4</a><a href="karta.html">Карта</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="dict-section" data-cat="terms">
+        <h2 class="dict-section__title">Понятия, символы и театр</h2>
+        <div class="dict-grid">
+          <article class="dict-card" id="scourge" data-parts="1 2">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Бич Божий</h3>
+              <span class="dict-card__orig" lang="en">The Scourge of God · Flagellum Dei</span>
+            </div>
+            <p class="dict-card__role">Богословская формула и титул героя</p>
+            <p class="dict-card__text">В средневековой и ренессансной мысли — грозный тиран или завоеватель (как Аттила), которого Бог попускает, чтобы покарать грехи других народов и царей, а затем обычно сам сокрушает это орудие. Тамерлан гордо присваивает титул и во второй части оправдывает им даже убийство сына.</p>
+            <div class="dict-card__refs"><a href="prolog-1.html">Пр. I</a><a href="chast-1-akt-3.html#s3">I.3</a><a href="chast-2-akt-5.html#s3">II.5</a></div>
+          </article>
+          <article class="dict-card" id="three-tents" data-parts="1 2">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Три шатра осады</h3>
+              <span class="dict-card__orig" lang="en">White, scarlet, and black tents</span>
+            </div>
+            <p class="dict-card__role">Цветовой обряд Тамерлана</p>
+            <p class="dict-card__text">Белый в первый день — пощада при сдаче; алый во второй — смерть всем способным носить оружие; чёрный в третий — полное истребление города без различия пола и возраста. Мотив заимствован из хроник Мехии и Перондина и задаёт драматургию финала первой части.</p>
+            <div class="dict-card__refs"><a href="chast-1-akt-4.html#s1">I.4</a><a href="karta.html#tents">Символика</a></div>
+          </article>
+          <article class="dict-card" id="blank-verse" data-parts="1 2">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Белый стих («могучая строка»)</h3>
+              <span class="dict-card__orig" lang="en">Blank verse · Marlowe’s mighty line</span>
+            </div>
+            <p class="dict-card__role">Стихотворный размер трагедии</p>
+            <p class="dict-card__text">Нерифмованный пятистопный ямб. До Марло он применялся в учёных и придворных трагедиях (например, «Горбодук», 1561), но звучал сухо и монотонно. Марло наполнил его дыханием, звучной географией, космическими гиперболами и сделал главным языком Шекспира и всей английской драмы.</p>
+            <div class="dict-card__refs"><a href="prolog-1.html#prologue">Пр. I</a><a href="o-knige.html#verse">О книге</a></div>
+          </article>
+          <article class="dict-card" id="alleyn" data-parts="1 2">
+            <div class="dict-card__head">
+              <h3 class="dict-card__name">Эдуард Аллейн и «Слуги лорда-адмирала»</h3>
+              <span class="dict-card__orig" lang="en">Edward Alleyn · Admiral’s Men</span>
+            </div>
+            <p class="dict-card__role">Первый исполнитель и труппа (1587)</p>
+            <p class="dict-card__text">Эдуард Аллейн (1566–1626) — выдающийся английский трагик, сыгравший Тамерлана, Фауста и Варавву. Труппа «Слуг лорда-адмирала» (под покровительством Чарльза Говарда, лорда-адмирала Англии) выступала, в частности, в театре «Роза» Филипа Хенслоу.</p>
+            <div class="dict-card__refs"><a href="posleslovie.html#first-stage">Послесловие</a></div>
+          </article>
+        </div>
+      </section>
+
+      <div class="empty-state" id="dict-empty" hidden>
+        <p>По заданному фильтру статей не найдено. Попробуйте очистить строку поиска или выбрать раздел «Все».</p>
+      </div>
+    </div>
+  </main>
+
+  <button type="button" class="to-top" id="to-top" aria-label="Наверх" title="В начало страницы"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div>
+        <p><strong>«Тамерлан Великий»</strong> (<em>Tamburlaine the Great</em>) — Кристофер Марло, 1587–1588; первое печатное издание — Лондон, 1590. Многостраничное комментированное издание-путеводитель по обеим частям трагедии.</p>
+        <p>Английский оригинал (по редакции Александра Дайса) находится в общественном достоянии. Страницы содержат подробное посценное изложение, новые редакционные переводы ключевых сцен и монологов с параллельным оригиналом 1590 года и комментарий; перевод 1961 года (Э.&nbsp;Л.&nbsp;Линецкая, Е.&nbsp;Г.&nbsp;Полонская) не воспроизводится. Тема, шрифт, прогресс и закладки сохраняются в вашем браузере и работают автономно.</p>
+      </div>
+      <ul class="footer-links" aria-label="Навигация в подвале">
+        <li><a href="index.html">Оглавление</a></li>
+        <li><a href="prolog-1.html">Начало чтения</a></li>
+        <li><a href="personazhi.html">Герои и места</a></li>
+        <li><a href="karta.html">Карта походов</a></li>
+        <li><a href="o-knige.html">О трагедии</a></li>
+        <li><a href="zakladki.html">Закладки</a></li>
+        <li><a href="poisk.html">Поиск</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  
+  <script src="js/edition.js" defer></script>
+  
+</body>
+</html>

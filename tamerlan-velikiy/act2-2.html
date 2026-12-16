@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="day">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){try{var t=localStorage.getItem('tm-theme');document.documentElement.dataset.theme=(t==='sepia'||t==='night')?t:'day';var f=parseFloat(localStorage.getItem('tm-fs'));if(f>=15&&f<=27)document.documentElement.style.setProperty('--fs',f+'px')}catch(e){}})();</script>
+<title>Акт II — Часть вторая — Тамерлан Великий — Кристофер Марло</title>
+<meta name="description" content="Кристофер Марло. Тамерлан Великий. Часть вторая, акт II (4 сц.). Перевод Э. Линецкой и Е. Полонской.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant+SC:wght@400;500;600;700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="act2-2" data-prev="act2-1.html" data-next="act2-3.html">
+<div class="progress" id="progress"><i></i></div>
+<header class="topbar">
+  <a class="brand" href="index.html" title="К содержанию">
+    <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v18M12 3l6.5 1.8v15.4L12 21M12 3 5.5 4.8v15.4L12 21"/><path d="M8 8.2h0M8 11h0" stroke-linecap="round"/></svg>
+    <span class="brand-t">Тамерлан <em>Великий</em></span>
+  </a>
+  <span class="crumb">Часть вторая · Акт II</span>
+  
+<div class="controls">
+  <button class="ctl" id="fs-down" title="Меньше шрифт" aria-label="Меньше шрифт"><span class="a-small">А</span></button>
+  <button class="ctl" id="fs-up" title="Крупнее шрифт" aria-label="Крупнее шрифт"><span class="a-big">А</span></button>
+  <span class="ctl-sep"></span>
+  <button class="ctl theme-btn" data-theme="day" title="День">
+    <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4.4"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5 5l1.7 1.7M17.3 17.3 19 19M19 5l-1.7 1.7M6.7 17.3 5 19"/></svg>
+  </button>
+  <button class="ctl theme-btn" data-theme="sepia" title="Сепия">
+    <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6.5 3.5h11v17h-11z"/><path d="M9.5 7.5h5M9.5 10.5h5M9.5 13.5h3"/></svg>
+  </button>
+  <button class="ctl theme-btn" data-theme="night" title="Ночь">
+    <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+  </button>
+  <span class="ctl-sep"></span>
+  <button class="ctl" id="toc-btn" title="Оглавление (клавиша O)" aria-label="Оглавление">
+    <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16M4 12h10M4 18h13"/><circle cx="19.5" cy="17.5" r="1" fill="currentColor" stroke="none"/></svg>
+  </button>
+</div>
+</header>
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="Оглавление">
+  <div class="drawer-head">
+    <span class="drawer-title">Тамерлан Великий</span>
+    <button class="drawer-close" id="drawer-close" aria-label="Закрыть">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <nav class="drawer-nav">
+    
+    <div class="drawer-group">Издание</div>
+    <a class="drawer-link" data-nav="index" href="index.html"><span>Содержание</span></a><a class="drawer-link" data-nav="lica" href="lica.html"><span>Действующие лица</span></a><a class="drawer-link" data-nav="notes" href="notes.html"><span>Комментарии</span></a><a class="drawer-link" data-nav="about" href="about.html"><span>О пьесе</span></a>
+    <div class="drawer-group">Часть первая</div>
+    <a class="drawer-link" data-nav="act1-1" href="act1-1.html"><span>Акт I</span><i>2 сц.</i></a><a class="drawer-link" data-nav="act1-2" href="act1-2.html"><span>Акт II</span><i>7 сц.</i></a><a class="drawer-link" data-nav="act1-3" href="act1-3.html"><span>Акт III</span><i>3 сц.</i></a><a class="drawer-link" data-nav="act1-4" href="act1-4.html"><span>Акт IV</span><i>4 сц.</i></a><a class="drawer-link" data-nav="act1-5" href="act1-5.html"><span>Акт V</span><i>1 сц.</i></a>
+    <div class="drawer-group">Часть вторая</div>
+    <a class="drawer-link" data-nav="act2-1" href="act2-1.html"><span>Акт I</span><i>3 сц.</i></a><a class="drawer-link" data-nav="act2-2" href="act2-2.html"><span>Акт II</span><i>4 сц.</i></a><a class="drawer-link" data-nav="act2-3" href="act2-3.html"><span>Акт III</span><i>5 сц.</i></a><a class="drawer-link" data-nav="act2-4" href="act2-4.html"><span>Акт IV</span><i>4 сц.</i></a><a class="drawer-link" data-nav="act2-5" href="act2-5.html"><span>Акт V</span><i>3 сц.</i></a>
+  </nav>
+  <div class="drawer-foot">Кристофер Марло · 1590<br>Перевод Э.&nbsp;Линецкой и Е.&nbsp;Полонской</div>
+</aside>
+<main class="page">
+<article class="reader">
+<header class="act-head">
+  <div class="act-kicker">Часть вторая · Перевод Е.&nbsp;Полонской</div>
+  <h1 class="act-title">Акт ВТОРОЙ</h1>
+  <div class="act-numeral">II</div>
+  <div class="act-meta">4 сцены · 322 строк · ≈ 8 мин чтения</div>
+  <div class="scene-jump"><a href="#sc1">Сцена 1</a><a href="#sc2">Сцена 2</a><a href="#sc3">Сцена 3</a><a href="#sc4">Сцена 4</a></div>
+</header>
+<section class="scene" id="sc1">
+<h2 class="scene-h"><span>Сцена 1</span></h2>
+<p class="st">Входят Сигизмунд, Фредерик, Болдуин с приближенными.</p>
+<h3 class="sp">Сигизмунд</h3>
+<div class="speech">
+<span class="v first">Правители Богемии и Буды,</span>
+<span class="v">Что так воспламенило вашу доблесть,</span>
+<span class="v">Вас побуждая взяться за мечи?</span>
+</div>
+<h3 class="sp">Фредерик</h3>
+<div class="speech">
+<span class="v">Ведь вашему величеству известно,</span>
+<span class="v">Какое избиенье христиан</span>
+<span class="v">Бессовестные турки учинили</span>
+<span class="v">Под Зулою на берегу Дуная!</span>
+<span class="v">В Болгарии, невдалеке от Варны,</span>
+<span class="v">Почти у самых римских рубежей,</span>
+<span class="v">Они на днях наш вырезали лагерь!</span>
+<span class="v">Сейчас удобный случай, государь,</span>
+<span class="v">Воспользовавшись нашим превосходством,</span>
+<span class="v">Неверным беспощадно отомстить.</span>
+<span class="v">Чтоб справиться с надменным Тамерланом,</span>
+<span class="v">Нагнавшим ужас на турецкий стан,</span>
+<span class="v">Оркан, сняв часть анатолийских войск,</span>
+<span class="v">Расквартированных вблизи от наших</span>
+<span class="v">У самого Орминьева холма,</span>
+<span class="v">Отправил это войско в Велгасар,</span>
+<span class="v">И в Кесарию, и в Антиохию,</span>
+<span class="v">Чтоб Сирии и Иерусалиму</span>
+<span class="v">В борьбе со скифом помощь оказать.</span>
+<span class="v">Коль мы на турок нападем сейчас,</span>
+<span class="v">Мы их легко сумеем победить</span>
+<span class="v">И навсегда язычников отучим</span>
+<span class="v">От злобных действий против христиан.</span>
+</div>
+<h3 class="sp">Сигизмунд</h3>
+<div class="speech">
+<span class="v">Но, Фредерик, подумай, ведь у нас</span>
+<span class="v">С царем Орканом заключен союз:</span>
+<span class="v">Он договором подтвержден и клятвой,</span>
+<span class="v">И мы Христа в свидетели призвали.</span>
+<span class="v">Не значит ли, что, нарушая слово,</span>
+<span class="v">Мы христианской вере изменяем?</span>
+</div>
+<h3 class="sp">Болдуин</h3>
+<div class="speech">
+<span class="v">Нисколько, государь. Ведь эти турки</span>
+<span class="v">Не веруют в Христа, не знают чести,</span>
+<span class="v">И к выполнению клятвы, данной им,</span>
+<span class="v">Нас вовсе не обязывает церковь.</span>
+<span class="v">Богопротивные их обещанья</span>
+<span class="v">Не можем мы гарантией считать</span>
+<span class="v">Того, что нам ничто не угрожает!</span>
+<span class="v">Нет, наши клятвы нам мешать не могут</span>
+<span class="v">Пустить оружье в ход и победить.</span>
+</div>
+<h3 class="sp">Сигизмунд</h3>
+<div class="speech">
+<span class="v">Хотя вы правы, что на клятвы турок</span>
+<span class="v">Спокойно положиться мы не можем,</span>
+<span class="v">Но те пороки, что чернят безмерно</span>
+<span class="v">Их веру, доблесть, рыцарскую честь,</span>
+<span class="v">Примером не должны служить для нас,</span>
+<span class="v">И, клятву дав, мы выполнить должны</span>
+<span class="v">Ее, как христиане, честно, свято.</span>
+</div>
+<h3 class="sp">Фредерик</h3>
+<div class="speech">
+<span class="v">Поверьте, государь, что неразумно</span>
+<span class="v">Держаться клятвы, данной нечестивцам.</span>
+<span class="v">Ведь если, как Саул и Валаам,</span>
+<span class="v">Что слову божию не покорились,</span>
+<span class="v">Осмелимся мы упустить возможность,</span>
+<span class="v">Которую дает нам сам господь,</span>
+<span class="v">Отмстить за убиенье христиан</span>
+<span class="v">И наказать язычников поганых,</span>
+<span class="v">Тогда и нас постигнет гнев господень,</span>
+<span class="v">И грозная десница покарает</span>
+<span class="v">Нас, грешных, нерадивых слуг Христа.</span>
+</div>
+<h3 class="sp">Сигизмунд</h3>
+<div class="speech">
+<span class="v">Пусть так! К оружию, о графы! Быстро</span>
+<span class="v">Отдайте нашим воинам приказ</span>
+<span class="v">На стан язычников напасть внезапно</span>
+<span class="v">И победить, как повелел господь!</span>
+</div>
+<p class="st">Уходят.</p>
+</section>
+<section class="scene" id="sc2">
+<h2 class="scene-h"><span>Сцена 2</span></h2>
+<p class="st">Входят Оркан, Газелл и Урибасса с приближенными.</p>
+<h3 class="sp">Оркан</h3>
+<div class="speech">
+<span class="v first">Газелл и вы, все прочие вельможи!</span>
+<span class="v">Мы от Орминьева холма пойдем</span>
+<span class="v">На Анатолию, где встретят нас</span>
+<span class="v">Цари соседних стран, что с нами вместе</span>
+<span class="v">Хотят идти навстречу Тамерлану,</span>
+<span class="v">Стянувшему свои войска в Лариссе,</span>
+<span class="v">Где гром его воинственных орудий</span>
+<span class="v">И небо потрясает и сердца.</span>
+</div>
+<h3 class="sp">Газелл</h3>
+<div class="speech">
+<span class="v">Мы явимся, и сам он задрожит</span>
+<span class="v">И тем сильней, чем прежде был спесивей.</span>
+<span class="v">Пусть сто царей ему покорно служат</span>
+<span class="v">И пусть у каждого из ста царей</span>
+<span class="v">Стотысячное войско за спиною;</span>
+<span class="v">Пусть миллионы смертоносных стрел,</span>
+<span class="v">Прорезав лоно поднебесных туч,</span>
+<span class="v">На наши головы, как град, падут,</span>
+<span class="v">Чтобы помочь неистовому скифу,</span>
+<span class="v">Все ж наша храбрость, и стальная воля,</span>
+<span class="v">И воинов бесчисленная рать</span>
+<span class="v">Нам устоять и победить помогут.</span>
+</div>
+<h3 class="sp">Урибасса</h3>
+<div class="speech">
+<span class="v">А как был христианский царь доволен,</span>
+<span class="v">Когда мы заключили с ним союз!</span>
+<span class="v">Он, видно, был глубоко устрашен</span>
+<span class="v">Неизмеримой силой наших полчищ.</span>
+</div>
+<p class="st">Вбегает вестник.</p>
+<h3 class="sp">Вестник</h3>
+<div class="speech">
+<span class="v">Вооружайся, грозный властелин!</span>
+<span class="v">Предательское войско христиан,</span>
+<span class="v">Надеясь, что немного сил у нас,</span>
+<span class="v">На лагерь наш идет неудержимо,</span>
+<span class="v">Задумав с нами в смертный бой вступить.</span>
+</div>
+<h3 class="sp">Оркан</h3>
+<div class="speech">
+<span class="v">Предатель! Негодяй христианин!</span>
+<span class="v">Ведь у меня в руках наш договор,</span>
+<span class="v">Скрепленный обоюдной нашей клятвой;</span>
+<span class="v">Я Магометом клялся, он - Христом!</span>
+</div>
+<h3 class="sp">Газелл</h3>
+<div class="speech">
+<span class="v">Пусть стрелы ада их сердца пронзят!</span>
+<span class="v">Они в предательстве победу ищут,</span>
+<span class="v">Не уважая своего Христа.</span>
+</div>
+<h3 class="sp">Оркан</h3>
+<div class="speech">
+<span class="v">Ужель нас христиане обманули?</span>
+<span class="v">Возможно ли предательство в сердцах</span>
+<span class="v">Тех, кто по образу господню создан?</span>
+<span class="v">Коль есть Христос, как учат христиане</span>
+<span class="v">Хоть их дела его и отрицают,</span>
+<span class="v">И если он Юпитером рожден</span>
+<span class="v">И простирает властную десницу,</span>
+<span class="v">Ревнуя слову своему и вере,</span>
+<span class="v">Как наш пророк великий Магомет,</span>
+<span class="v">Ему я жертвую пергамент этот</span>
+<span class="v">Свидетельство измены христиан.</span>
+<span class="v">(Разрывает договор.)</span>
+<span class="v">О Цинтии сверкающий покров,</span>
+<span class="v">Спади, и пусть сойдет с небесной тверди</span>
+<span class="v">Тот, кто над нами бодрствует всечасно,</span>
+<span class="v">Тот, кто в себе объемлет целый мир</span>
+<span class="v">И все священной силой оживляет!</span>
+<span class="v">Пусть в бесконечной правоте своей</span>
+<span class="v">Он отомстит за подлую измену!</span>
+<span class="v">Христос, кого считают всемогущим!</span>
+<span class="v">Коль хочешь доказать нам, что ты - бог,</span>
+<span class="v">Достойный уваженья чистых сердцем,</span>
+<span class="v">Изменникам растленным отомсти</span>
+<span class="v">И сделай так, чтоб малый наш отряд</span>
+<span class="v">Не отступил перед врагом сильнейшим,</span>
+<span class="v">А уничтожил бы, разбил бы в прах</span>
+<span class="v">Зловредные войска лжехристиан!</span>
+<span class="v">К мечам, соратники! Христа зовите!</span>
+<span class="v">Коль есть Христос, врагов вы победите!</span>
+</div>
+<p class="st">Уходят.</p>
+</section>
+<section class="scene" id="sc3">
+<h2 class="scene-h"><span>Сцена 3</span></h2>
+<p class="st">За сценой шум битвы. Входит раненый Сигизмунд.</p>
+<h3 class="sp">Сигизмунд</h3>
+<div class="speech">
+<span class="v first">Разгромлено все войско христиан!</span>
+<span class="v">Господь нас пораженьем наказал</span>
+<span class="v">За подлое предательство мое!</span>
+<span class="v">О справедливый судия-каратель!</span>
+<span class="v">Дай, чтобы мой позор, мои страданья</span>
+<span class="v">От мной заслуженных смертельных ран</span>
+<span class="v">Эпитимией мне предсмертной стали,</span>
+<span class="v">И разреши, чтоб, умерев в грехе,</span>
+<span class="v">Я милостью твоей встал к новой жизни.</span>
+<span class="v">(Умирает.)</span>
+</div>
+<p class="st">Входят Оркан, Газелл, Урибасса и другие.</p>
+<h3 class="sp">Оркан</h3>
+<div class="speech">
+<span class="v">Мы утопили христиан в крови!</span>
+<span class="v">Нам помогли Христос иль Магомет!</span>
+</div>
+<h3 class="sp">Газелл</h3>
+<div class="speech">
+<span class="v">Здесь тот мадьяр, что клятву преступил.</span>
+<span class="v">Он поплатился жизнью за злодейство.</span>
+</div>
+<h3 class="sp">Оркан</h3>
+<div class="speech">
+<span class="v">Пусть будет тело варвара добычей</span>
+<span class="v">Зверей и хищных птиц, пусть буйный ветер,</span>
+<span class="v">Бесчувственными листьями играя,</span>
+<span class="v">Свистит и воет о его грехе.</span>
+<span class="v">В потоках Тартара теперь кипит</span>
+<span class="v">Изменника кровавая душа,</span>
+<span class="v">И пищей служит ей лишь Древо ада</span>
+<span class="v">Зоак, чей плод губителен и горек,</span>
+<span class="v">Чей ствол из сердца пламени растет</span>
+<span class="v">И зацветает по веленью Флоры,</span>
+<span class="v">Но колдовские яблоки приносит!</span>
+<span class="v">Там дьяволы потащат эту душу</span>
+<span class="v">В цепях пылающих к пучине Орка</span>
+<span class="v">От пытки к новой пытке, без конца!</span>
+<span class="v">Газелл, о гибели его что скажешь?</span>
+<span class="v">Христа молили мы судить его;</span>
+<span class="v">Не очевидна ль власть Христа, как свет</span>
+<span class="v">Луны, когда она всего полнее?</span>
+</div>
+<h3 class="sp">Газелл</h3>
+<div class="speech">
+<span class="v">Все это лишь случайности войны:</span>
+<span class="v">Их власть порой нам кажется чудесной.</span>
+</div>
+<h3 class="sp">Оркан</h3>
+<div class="speech">
+<span class="v">А я считаю: надо чтить Христа,</span>
+<span class="v">Не оскорбляя этим Магомета,</span>
+<span class="v">Который тоже нам помог в бою.</span>
+<span class="v">Поскольку нечестивец предал веру,</span>
+<span class="v">Он ныне мертв для неба и земли,</span>
+<span class="v">И мы следить должны, чтоб труп его</span>
+<span class="v">Стервятникам был отдан на поживу.</span>
+<span class="v">Распорядись немедля, Урибасса.</span>
+</div>
+<h3 class="sp">Урибасса</h3>
+<div class="speech">
+<span class="v">Иду, мой господин.</span>
+<span class="v">(Уходит.)</span>
+</div>
+<h3 class="sp">Оркан</h3>
+<div class="speech">
+<span class="v">Газелл, нам надобно спешить навстречу</span>
+<span class="v">Владыкам Сирии, Иерусалима,</span>
+<span class="v">Амасии, а также Трапезунда.</span>
+<span class="v">Анатолийские наполнив кубки,</span>
+<span class="v">Мы греческим отпразднуем вином</span>
+<span class="v">Веселую победу над врагом.</span>
+</div>
+<p class="st">Уходят.</p>
+</section>
+<section class="scene" id="sc4">
+<h2 class="scene-h"><span>Сцена 4</span></h2>
+<p class="st">Откидывается полог: на парадном ложе лежит Зенократа; подле нее сидит Тамерлан; три врача около ее ложа смешивают лекарства; сыновья - Халиф, Амир и Целебин, а также Теридам, Техелл и Узумхазан.</p>
+<h3 class="sp">Тамерлан</h3>
+<div class="speech">
+<span class="v first">Одела темнота сверканье дня!</span>
+<span class="v">У золотого шара в небесах,</span>
+<span class="v">Танцующего по сребристым волнам,</span>
+<span class="v">Нет более огня, чтоб лить лучи,</span>
+<span class="v">И, ощущая собственный позор,</span>
+<span class="v">Он хмурой тучей повязал виски</span>
+<span class="v">И хочет погрузить всю землю в мрак:</span>
+<span class="v">Ведь та, что жизнь и свет ему давала,</span>
+<span class="v">Чьи очи из-под золотых ресниц</span>
+<span class="v">Все сущее живым теплом дарили</span>
+<span class="v">Ведь Зенократа, злобной волей неба,</span>
+<span class="v">Разящего соперников ревниво,</span>
+<span class="v">Лежит, вкушая свой последний вздох,</span>
+<span class="v">Ослеплена смертельной темнотою,</span>
+<span class="v">И ангелы, что держат караул</span>
+<span class="v">У врат небес, велят бессмертным душам</span>
+<span class="v">Божественную встретить Зенократу;</span>
+<span class="v">И Цинтия, и Аполлон, и звезды,</span>
+<span class="v">Сиявшие безрадостной земле,</span>
+<span class="v">Теперь спешат неугасимым блеском</span>
+<span class="v">Божественную встретить Зенократу;</span>
+<span class="v">Хрустальные ручьи, что красотой</span>
+<span class="v">Изысканным очам давали радость,</span>
+<span class="v">Сверкая серебром, бегут по раю</span>
+<span class="v">Божественную встретить Зенократу;</span>
+<span class="v">Все серафимы и все херувимы,</span>
+<span class="v">Поющие перед господним ликом,</span>
+<span class="v">Торопятся напевом арф и лир</span>
+<span class="v">Божественную встретить Зенократу;</span>
+<span class="v">И бог, что строй их музыке дарует,</span>
+<span class="v">Готов, с приветом простирая длань,</span>
+<span class="v">Божественную встретить Зенократу;</span>
+<span class="v">Так пусть и я, влеком чудесной силой,</span>
+<span class="v">Перенесусь в заоблачный чертог,</span>
+<span class="v">Чтоб жизнь моя не продолжалась дольше,</span>
+<span class="v">Чем дни моей любимой Зенократы!</span>
+<span class="v">Помогут ли ей снадобья, врачи?</span>
+</div>
+<h3 class="sp">Врачи</h3>
+<div class="speech">
+<span class="v">Великий царь, все будет хорошо,</span>
+<span class="v">Коль этот приступ не убьет царицу.</span>
+</div>
+<h3 class="sp">Тамерлан</h3>
+<div class="speech">
+<span class="v">Ну, как цветешь, цвет жизни, Зенократа?</span>
+</div>
+<h3 class="sp">Зенократа</h3>
+<div class="speech">
+<span class="v">Цвету, мой друг, как все царицы мира,</span>
+<span class="v">Когда их бренная, земная плоть,</span>
+<span class="v">Вкусив всю меру жизненного сока,</span>
+<span class="v">Что телу нашему дает здоровье,</span>
+<span class="v">Бессильно увядает день за днем.</span>
+</div>
+<h3 class="sp">Тамерлан</h3>
+<div class="speech">
+<span class="v">Пусть эти измененья не коснутся</span>
+<span class="v">Моей любви - той, что дает мне жизнь,</span>
+<span class="v">Той, что своей красою и здоровьем</span>
+<span class="v">Нужна и Фебу и недвижным звездам</span>
+<span class="v">И чей уход мрачит луну и солнце,</span>
+<span class="v">Как в дни прямого противостоянья,</span>
+<span class="v">Когда они над головой Дракона</span>
+<span class="v">Висят или к хвосту его уходят.</span>
+<span class="v">Живи, моя любовь, храня мне жизнь,</span>
+<span class="v">Иль, умирая, принеси мне смерть!</span>
+</div>
+<h3 class="sp">Зенократа</h3>
+<div class="speech">
+<span class="v">Нет, нет, живи, владыка мой, живи!</span>
+<span class="v">О, лучше огнедышащей стихией</span>
+<span class="v">Наполни небо и создай там царство,</span>
+<span class="v">Но не давай прикрыть себя землей!</span>
+<span class="v">Коль смерть моя приблизит твой конец,</span>
+<span class="v">Знай, чаянье грядущего блаженства,</span>
+<span class="v">Надежда в небе встретиться с тобою</span>
+<span class="v">Мне мукой стали б, грудь мою разбили б,</span>
+<span class="v">Нарушили б отчаяньем покой.</span>
+<span class="v">Любовь моя, позволь мне умереть!</span>
+<span class="v">Будь терпелив и дай мне умереть!</span>
+<span class="v">Ты будущую жизнь мою смущаешь:</span>
+<span class="v">Позволь, мой друг, тебя поцеловать,</span>
+<span class="v">И с этим поцелуем я умру.</span>
+<span class="v">Но если жизнь еще хоть миг продлится,</span>
+<span class="v">Позволь мне попрощаться с сыновьями</span>
+<span class="v">И с приближенными, что заслужили</span>
+<span class="v">Признательность последнюю мою.</span>
+<span class="v">Сыны, прощайте! Как бы я хотела,</span>
+<span class="v">Чтоб вам всегда примерами служили</span>
+<span class="v">Кончина матери и жизнь отца.</span>
+<span class="v">Немного музыки, и боль пройдет.</span>
+</div>
+<p class="st">Слуги идут за музыкантами.</p>
+<h3 class="sp">Тамерлан</h3>
+<div class="speech">
+<span class="v">О ярость! О мучительный недуг!</span>
+<span class="v">Как смеешь ты терзать мою любовь,</span>
+<span class="v">Как смеешь бичевать господень бич?</span>
+<span class="v">О, в тех местах, где правил Купидон,</span>
+<span class="v">Который лишь любовь рождает в людях,</span>
+<span class="v">Теперь царит чудовищная смерть,</span>
+<span class="v">Сразившая меня ударом в сердце.</span>
+<span class="v">О, Зенократа мир красой дивила!</span>
+<span class="v">Живи она перед осадой Трои,</span>
+<span class="v">Гомер не стал бы воспевать Елену,</span>
+<span class="v">Чья красота в войну ахеян ввергла</span>
+<span class="v">И целый флот собрала в Тенедос,</span>
+<span class="v">Нет, он лишь Зенократу воспевал бы.</span>
+<span class="v">О, если бы поэты, кем гордился</span>
+<span class="v">Когда-то Рим, хоть раз ее видали,</span>
+<span class="v">Не Лесбия и даже не Коринна,</span>
+<span class="v">А Зенократа стала бы предметом</span>
+<span class="v">Всех эпиграмм и всех элегий сладких!</span>
+</div>
+<p class="st">Играет музыка. Зенократа умирает.</p>
+<div class="speech">
+<span class="v">Как! Умерла? Возьми свой меч, Техелл,</span>
+<span class="v">И землю на две части разруби,</span>
+<span class="v">Тогда и мы сойдем в земные недра,</span>
+<span class="v">И, роковых сестер схватив за космы,</span>
+<span class="v">Я в ров, что трижды опоясал ад,</span>
+<span class="v">Их погружу за гибель Зенократы!</span>
+<span class="v">К оружию, Хазан и Теридам!</span>
+<span class="v">Пусть всадники под тучи мчат полет,</span>
+<span class="v">И пушки разбивают твердь небес,</span>
+<span class="v">Пусть Солнце в пламенном дворце трепещет</span>
+<span class="v">И содрогается небесный свод!</span>
+<span class="v">Мою любимую Юпитер выкрал,</span>
+<span class="v">Чтобы на трон богини возвести!</span>
+<span class="v">Но кто б из небожителей влюбленных</span>
+<span class="v">Тебя нектаром ни поил сейчас,</span>
+<span class="v">Взгляни, божественная Зенократа,</span>
+<span class="v">Взгляни, как я безумствую, тоскуя,</span>
+<span class="v">Как в храме Януса стальным клинком</span>
+<span class="v">Заржавленную дверь я разбиваю</span>
+<span class="v">И выпускаю Смерть, Войну, Резню,</span>
+<span class="v">Чтоб шли со мною под кровавым стягом.</span>
+<span class="v">О, если ты жалеешь Тамерлана,</span>
+<span class="v">Сойди с небес и вновь со мной живи!</span>
+</div>
+<h3 class="sp">Теридам</h3>
+<div class="speech">
+<span class="v">Мой добрый господин, она мертва,</span>
+<span class="v">И яростью ее не воскресить.</span>
+<span class="v">Будь власть у слов, мы разорвали б воздух,</span>
+<span class="v">Будь власть у слез, мы залили бы землю,</span>
+<span class="v">Будь власть у сердца, кровь бы потекла!</span>
+<span class="v">Напрасно все, о вождь, она мертва.</span>
+</div>
+<h3 class="sp">Тамерлан</h3>
+<div class="speech">
+<span class="v">Мертва? Твои слова пронзают душу.</span>
+<span class="v">Мой добрый Теридам, не говори!</span>
+<span class="v">Позволь мне верить, что она жива:</span>
+<span class="v">Ведь эта мысль мне сохраняет жизнь.</span>
+<span class="v">Где б ни была душа, но ты</span>
+<span class="v">(обращаясь к телу)</span>
+<span class="v">со мною!</span>
+<span class="v">Благоухая амброю и мирром,</span>
+<span class="v">Окутанная тканью золотой,</span>
+<span class="v">Ты ляжешь в землю лишь со мною рядом!</span>
+<span class="v">Тогда вдвоем, в богатом мавзолее,</span>
+<span class="v">Мы будем спать под надписью одной,</span>
+<span class="v">Начертанной на языках бессчетных</span>
+<span class="v">Всех царств, что я завоевал мечом!</span>
+<span class="v">А этот город я предам огню</span>
+<span class="v">За то, что в нем любимой я лишился:</span>
+<span class="v">Пусть трауром дома его чернеют!</span>
+<span class="v">Я статую ее поставлю здесь</span>
+<span class="v">И с погребальным шествием пойду,</span>
+<span class="v">Вздыхая и томясь по Зенократе.</span>
+</div>
+<p class="st">Полог опускается.</p>
+</section>
+</article>
+<nav class="pagenav">
+  <a class="pn pn-prev" href="act2-1.html">
+    <span class="pn-k">← Назад</span>
+    <span class="pn-t">Часть вторая · Акт I</span>
+  </a>
+  <a class="pn pn-mid" href="index.html" title="Содержание">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 12h8M8 15h5"/></svg>
+    <span class="pn-k">Содержание</span>
+  </a>
+  <a class="pn pn-next" href="act2-3.html">
+    <span class="pn-k">Дальше →</span>
+    <span class="pn-t">Часть вторая · Акт III</span>
+  </a>
+</nav>
+</main>
+<button class="totop" id="totop" title="Наверх" aria-label="Наверх">
+  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V6M6 12l6-6 6 6"/></svg>
+</button>
+<div class="toast" id="toast" hidden>
+  <span>Продолжить с места остановки?</span>
+  <button id="toast-go">Продолжить</button>
+  <button id="toast-no" aria-label="Нет">✕</button>
+</div>
+<script src="js/reader.js"></script>
+</body>
+</html>

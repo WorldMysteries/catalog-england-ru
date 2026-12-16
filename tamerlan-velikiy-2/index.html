@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f2e9">
+  <title>Тамерлан Великий — Кристофер Марло — комментированное издание</title>
+  <meta name="description" content="Многостраничное комментированное издание трагедии Кристофера Марло «Тамерлан Великий» (1587–1590): обе части, прологи, ключевые монологи с оригиналом, карта походов, словарь героев и удобный режим чтения.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&display=swap">
+  <script>(function(){try{var p=JSON.parse(localStorage.getItem('tamburlaine.v1.prefs')||'{}');var r=document.documentElement;if(p.theme==='sepia'||p.theme==='night'||p.theme==='paper')r.setAttribute('data-theme',p.theme);if(p.font==='sans')r.setAttribute('data-font','sans');if(p.leading==='relaxed')r.setAttribute('data-leading','relaxed');if(p.measure==='narrow'||p.measure==='wide')r.setAttribute('data-measure',p.measure);var sz=[16,17.5,19,21,23];if(typeof p.sizeIdx==='number'&&sz[p.sizeIdx])r.style.setProperty('--read-size',sz[p.sizeIdx]+'px');}catch(e){}})();</script>
+  <link rel="stylesheet" href="css/edition.css">
+</head>
+<body data-page="index" data-kind="home" data-title="Тамерлан Великий">
+  <a class="skip-link" href="#main">Перейти к тексту</a>
+  <div class="progress-ribbon" aria-hidden="true"><div class="progress-ribbon__bar" id="progress-bar"></div></div>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <div class="header-left">
+        <button type="button" class="icon-btn" id="drawer-btn" aria-expanded="false" aria-controls="toc-drawer" aria-label="Открыть оглавление" title="Оглавление">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h11"/></svg>
+          
+        </button>
+        <a class="brand" href="index.html"><svg class="brand__mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 5 7l4.5 4.5L12 5l2.5 6.5L19 7l2 10H3Z"/><path d="M3 20h18" stroke-linecap="round"/></svg><span>Тамерлан Великий</span></a>
+      </div>
+      <nav class="header-nav" aria-label="Основные разделы">
+        <a href="index.html" aria-current="page">Оглавление</a>
+        <a href="personazhi.html">Герои и места</a>
+        <a href="karta.html">Карта</a>
+        <a href="o-knige.html">О трагедии</a>
+      </nav>
+      <div class="header-tools">
+        <a class="icon-btn" href="poisk.html" data-open-search aria-label="Поиск по изданию" title="Поиск (клавиша /)"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a>
+        
+        <a class="icon-btn" href="zakladki.html" aria-label="Закладки и прогресс" title="Закладки и прогресс">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path data-bm-fill d="M6 4h12a1 1 0 0 1 1 1v15l-7-4-7 4V5a1 1 0 0 1 1-1Z"/></svg>
+          <span class="icon-btn__count" data-bm-count hidden>0</span>
+        </a>
+        <button type="button" class="icon-btn icon-btn--aa" id="settings-btn" aria-expanded="false" aria-controls="settings-popover" aria-label="Настройки чтения" title="Тема и шрифт">Аа</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="settings-popover" id="settings-popover" role="dialog" aria-label="Настройки чтения" hidden>
+    <div>
+      <div class="settings-group__label"><span>Тема оформления</span></div>
+      <div class="seg">
+        <button type="button" class="seg__btn" data-set-theme="paper" aria-pressed="true"><span class="theme-swatch theme-swatch--paper" aria-hidden="true"></span>Бумага</button>
+        <button type="button" class="seg__btn" data-set-theme="sepia" aria-pressed="false"><span class="theme-swatch theme-swatch--sepia" aria-hidden="true"></span>Сепия</button>
+        <button type="button" class="seg__btn" data-set-theme="night" aria-pressed="false"><span class="theme-swatch theme-swatch--night" aria-hidden="true"></span>Ночь</button>
+      </div>
+    </div>
+    <div>
+      <div class="settings-group__label"><span>Размер шрифта</span><span class="settings-group__value" id="pref-size-val">19 пкс</span></div>
+      <div class="seg">
+        <button type="button" class="seg__btn" id="pref-size-dec" aria-label="Уменьшить шрифт">А−</button>
+        <button type="button" class="seg__btn" id="pref-size-inc" aria-label="Увеличить шрифт">А+</button>
+      </div>
+    </div>
+    <div>
+      <div class="settings-group__label"><span>Гарнитура</span></div>
+      <div class="seg">
+        <button type="button" class="seg__btn" data-set-font="serif" aria-pressed="true" style="font-family:var(--font-serif)">Антиква</button>
+        <button type="button" class="seg__btn" data-set-font="sans" aria-pressed="false" style="font-family:var(--font-sans)">Гротеск</button>
+      </div>
+    </div>
+    <div>
+      <div class="settings-group__label"><span>Интервал и ширина</span></div>
+      <div class="seg" style="margin-bottom:6px">
+        <button type="button" class="seg__btn" data-set-leading="normal" aria-pressed="true">Обычный</button>
+        <button type="button" class="seg__btn" data-set-leading="relaxed" aria-pressed="false">Просторный</button>
+      </div>
+      <div class="seg">
+        <button type="button" class="seg__btn" data-set-measure="narrow" aria-pressed="false">Узко</button>
+        <button type="button" class="seg__btn" data-set-measure="normal" aria-pressed="true">Средне</button>
+        <button type="button" class="seg__btn" data-set-measure="wide" aria-pressed="false">Широко</button>
+      </div>
+    </div>
+    <label class="settings-toggle">
+      <span>Оригинал 1590 г. рядом</span>
+      <input type="checkbox" id="pref-parallel">
+    </label>
+    <button type="button" class="settings-reset" id="pref-reset">Сбросить настройки</button>
+  </div>
+  <div class="backdrop" id="ui-backdrop" hidden></div>
+  <aside class="toc-drawer" id="toc-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+    <div class="toc-drawer__head">
+      <h2 class="toc-drawer__title" id="drawer-title">Оглавление</h2>
+      <button type="button" class="icon-btn" id="drawer-close" aria-label="Закрыть оглавление"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="toc-drawer__progress">
+      <div data-read-count>Прочитано 0 из 13 (0%)</div>
+      <div class="mini-meter" aria-hidden="true"><div class="mini-meter__fill" data-read-meter></div></div>
+    </div>
+    <nav class="toc-drawer__body" aria-label="Полное оглавление издания">
+      <div class="drawer-group">
+        <div class="drawer-group__title">Часть первая · 1587</div>
+        <ul class="drawer-list">
+          <li><a class="drawer-link" href="prolog-1.html" data-chapter-link="prolog-1"><span class="drawer-link__num">Пр. I</span><span class="drawer-link__text">Предисловие 1590 года и Пролог I</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-1-akt-1.html" data-chapter-link="chast-1-akt-1"><span class="drawer-link__num">I.1</span><span class="drawer-link__text">Акт I. Персеполь и скифские шатры</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-1-akt-2.html" data-chapter-link="chast-1-akt-2"><span class="drawer-link__num">I.2</span><span class="drawer-link__text">Акт II. Корона Персии</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-1-akt-3.html" data-chapter-link="chast-1-akt-3"><span class="drawer-link__num">I.3</span><span class="drawer-link__text">Акт III. Поединок с Баязидом</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-1-akt-4.html" data-chapter-link="chast-1-akt-4"><span class="drawer-link__num">I.4</span><span class="drawer-link__text">Акт IV. Три шатра и железная клетка</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-1-akt-5.html" data-chapter-link="chast-1-akt-5"><span class="drawer-link__num">I.5</span><span class="drawer-link__text">Акт V. Падение Дамаска и венец Зенократы</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+        </ul>
+      </div>
+      <div class="drawer-group">
+        <div class="drawer-group__title">Часть вторая · 1587–1588</div>
+        <ul class="drawer-list">
+          <li><a class="drawer-link" href="prolog-2.html" data-chapter-link="prolog-2"><span class="drawer-link__num">Пр. II</span><span class="drawer-link__text">Пролог ко второй части</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-2-akt-1.html" data-chapter-link="chast-2-akt-1"><span class="drawer-link__num">II.1</span><span class="drawer-link__text">Акт I. Клятва на Дунае и побег Каллапина</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-2-akt-2.html" data-chapter-link="chast-2-akt-2"><span class="drawer-link__num">II.2</span><span class="drawer-link__text">Акт II. Нарушенная клятва и смерть Зенократы</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-2-akt-3.html" data-chapter-link="chast-2-akt-3"><span class="drawer-link__num">II.3</span><span class="drawer-link__text">Акт III. Пепел Лариссы и осада Бальсеры</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-2-akt-4.html" data-chapter-link="chast-2-akt-4"><span class="drawer-link__num">II.4</span><span class="drawer-link__text">Акт IV. Убийство сына и колесница царей</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-2-akt-5.html" data-chapter-link="chast-2-akt-5"><span class="drawer-link__num">II.5</span><span class="drawer-link__text">Акт V. Вавилон, карта мира и смерть</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+        </ul>
+      </div>
+      <div class="drawer-group">
+        <div class="drawer-group__title">Послесловие</div>
+        <ul class="drawer-list">
+          <li><a class="drawer-link" href="posleslovie.html" data-chapter-link="posleslovie"><span class="drawer-link__num">Эп.</span><span class="drawer-link__text">Послесловие. Судьба трагедии</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+        </ul>
+      </div>
+      <div class="drawer-group">
+        <div class="drawer-group__title">Справочник и чтение</div>
+        <ul class="drawer-list">
+          <li><a class="drawer-link" href="index.html" aria-current="page"><span class="drawer-link__text">Титул и оглавление</span></a></li>
+          <li><a class="drawer-link" href="personazhi.html"><span class="drawer-link__text">Герои, цари и места</span></a></li>
+          <li><a class="drawer-link" href="karta.html"><span class="drawer-link__text">Карта походов и три шатра</span></a></li>
+          <li><a class="drawer-link" href="o-knige.html"><span class="drawer-link__text">О трагедии и издании</span></a></li>
+          <li><a class="drawer-link" href="zakladki.html"><span class="drawer-link__text">Закладки и прогресс</span><span class="icon-btn__count" data-bm-count hidden>0</span></a></li>
+          <li><a class="drawer-link" href="poisk.html"><span class="drawer-link__text">Поиск по изданию</span></a></li>
+        </ul>
+      </div>
+    </nav>
+  </aside>
+  <div class="search-modal" id="search-modal" role="dialog" aria-modal="true" aria-label="Поиск по изданию" hidden>
+    <div class="search-modal__bar">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" class="search-modal__input" id="search-modal-input" placeholder="Поиск по актам, цитатам, героям и местам…" autocomplete="off">
+      <button type="button" class="icon-btn" id="search-modal-close" aria-label="Закрыть поиск"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="search-modal__results" id="search-modal-results"></div>
+    <div class="search-modal__foot">
+      <span><kbd class="kbd">Enter</kbd> — все результаты · <kbd class="kbd">Esc</kbd> — закрыть</span>
+      <a href="poisk.html">Открыть страницу поиска →</a>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <div class="hero__grid">
+          <div>
+            <p class="hero__author">Кристофер Марло · 1587–1590</p>
+            <h1 class="hero__title">Тамерлан Великий</h1>
+            <p class="hero__orig" lang="en">Tamburlaine the Great · трагедия в двух частях</p>
+            <p class="hero__lead">Многостраничное комментированное издание знаменитой елизаветинской дилогии — от скифских шатров и Персеполя до осады Дамаска, колесницы царей и последней карты мира в Вавилоне. Подробное посценное чтение, новые переводы ключевых монологов с оригиналом 1590 года, словарь героев, карта походов, закладки и три темы оформления.</p>
+            <blockquote class="hero__epigraph">
+              <p>«В шатёр войны мы гордый вас ведём: там скифский Тамерлан пред вами сам грозит земле высоким громом слов и царства бьёт победным остриём…»</p>
+              <cite>Пролог к первой части, 1590</cite>
+            </blockquote>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="prolog-1.html">Начать чтение</a>
+              <a class="btn btn--ghost" href="#toc">К оглавлению</a>
+              <a class="btn btn--ghost" href="karta.html">Карта походов</a>
+            </div>
+          </div>
+          <figure class="hero__plate">
+            <div class="plate-frame">
+              <img src="images/hero-tents.jpg" alt="Гравюра: три боевых шатра Тамерлана — белый, алый и чёрный — раскинуты в степи перед дальними стенами и колоннами Персеполя под низким солнцем" width="1280" height="960" loading="eager">
+            </div>
+            <figcaption class="plate-caption">Три шатра осады — белый, алый и чёрный — перед стенами восточной столицы. Иллюстрация издания.</figcaption>
+          </figure>
+        </div>
+
+        <div class="resume-strip" id="resume-strip" hidden>
+          <div>
+            <div class="resume-strip__kicker">Продолжить чтение</div>
+            <div class="resume-strip__title" id="resume-title"></div>
+            <div class="resume-strip__meta" id="resume-meta"></div>
+          </div>
+          <a class="btn btn--primary btn--sm" id="resume-link" href="prolog-1.html">Вернуться к главе →</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="edition-facts" aria-label="Сведения об издании">
+        <div class="fact">
+          <span class="fact__val">2 части · 10 актов</span>
+          <span class="fact__label">35 сцен, два пролога и послесловие</span>
+        </div>
+        <div class="fact">
+          <span class="fact__val">13 глав</span>
+          <span class="fact__label">в основной ленте чтения</span>
+        </div>
+        <div class="fact">
+          <span class="fact__val">20 фрагментов</span>
+          <span class="fact__label">с параллельным оригиналом 1590 г.</span>
+        </div>
+        <div class="fact">
+          <span class="fact__val">32 статьи</span>
+          <span class="fact__label">в словаре героев, мест и понятий</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="toc-section" id="toc">
+      <div class="container">
+        <div class="toc-head">
+          <div>
+            <h2 class="toc-head__title">Оглавление</h2>
+            <p class="toc-head__sub">Нумерация актов и сцен дана по классическому изданию Александра Дайса.</p>
+          </div>
+          <div class="filter-tabs" role="group" aria-label="Фильтр разделов оглавления">
+            <button type="button" class="filter-tab" data-toc-filter="all" aria-pressed="true">Всё издание</button>
+            <button type="button" class="filter-tab" data-toc-filter="p1" aria-pressed="false">Часть I</button>
+            <button type="button" class="filter-tab" data-toc-filter="p2" aria-pressed="false">Часть II</button>
+            <button type="button" class="filter-tab" data-toc-filter="fin" aria-pressed="false">Приложения</button>
+          </div>
+        </div>
+
+        <div class="toc-progress-bar">
+          <span class="tabular" data-read-count>Прочитано 0 из 13 (0%)</span>
+          <div class="mini-meter" aria-hidden="true"><div class="mini-meter__fill" data-read-meter></div></div>
+          <a href="zakladki.html">Закладки</a>
+        </div>
+
+        <section class="toc-group" data-group="p1">
+          <div class="toc-group__head">
+            <h3 class="toc-group__title">Часть первая — от пастушьего плаща до венца Дамаска</h3>
+            <span class="toc-group__meta">1587 · 6 страниц</span>
+          </div>
+          <ol class="toc-list">
+          <li class="toc-item">
+            <a class="toc-link" href="prolog-1.html" data-chapter-link="prolog-1">
+              <span class="toc-link__num">Пр. I</span>
+              <span>
+                <span class="toc-link__title">Предисловие печатника и Пролог</span>
+                <span class="toc-link__desc">Обращение издателя Ричарда Джонса об изъятых «шутовских выходках», знаменитый Пролог — вызов старой рифмованной сцене — и действующие лица первой части.</span>
+              </span>
+              <span class="toc-link__side">
+                <span>вступление · 1590 · 4 мин</span>
+                <span class="toc-link__status" data-chapter-status></span>
+                <span class="toc-link__status toc-link__status--bm" data-chapter-bm="prolog-1"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item">
+            <a class="toc-link" href="chast-1-akt-1.html" data-chapter-link="chast-1-akt-1">
+              <span class="toc-link__num">I.1</span>
+              <span>
+                <span class="toc-link__title">Персеполь и скифские шатры</span>
+                <span class="toc-link__desc">Слабый царь Микет шлёт тысячу всадников против «скифского вора», Хосров принимает мятежную корону, а Тамерлан пленяет Зенократу и без единого удара переманивает Теридама.</span>
+              </span>
+              <span class="toc-link__side">
+                <span>2 сцены · 5 мин</span>
+                <span class="toc-link__status" data-chapter-status></span>
+                <span class="toc-link__status toc-link__status--bm" data-chapter-bm="chast-1-akt-1"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item">
+            <a class="toc-link" href="chast-1-akt-2.html" data-chapter-link="chast-1-akt-2">
+              <span class="toc-link__num">I.2</span>
+              <span>
+                <span class="toc-link__title">Корона Персии</span>
+                <span class="toc-link__desc">Менафон рисует портрет Тамерлана; союзники разбивают Микета, прячущего корону в траве. Затем Тамерлан восстаёт против самого Хосрова и провозглашает себя царём Персии.</span>
+              </span>
+              <span class="toc-link__side">
+                <span>7 сцен · 6 мин</span>
+                <span class="toc-link__status" data-chapter-status></span>
+                <span class="toc-link__status toc-link__status--bm" data-chapter-bm="chast-1-akt-2"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item">
+            <a class="toc-link" href="chast-1-akt-3.html" data-chapter-link="chast-1-akt-3">
+              <span class="toc-link__num">I.3</span>
+              <span>
+                <span class="toc-link__title">Поединок с Баязидом</span>
+                <span class="toc-link__desc">Баязид снимает осаду Константинополя. Зенократа признаётся в любви к Тамерлану, а Агид получает обнажённый кинжал без единого слова. Словесная дуэль цариц и пленение турецкого императора.</span>
+              </span>
+              <span class="toc-link__side">
+                <span>3 сцены · 4 мин</span>
+                <span class="toc-link__status" data-chapter-status></span>
+                <span class="toc-link__status toc-link__status--bm" data-chapter-bm="chast-1-akt-3"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item">
+            <a class="toc-link" href="chast-1-akt-4.html" data-chapter-link="chast-1-akt-4">
+              <span class="toc-link__num">I.4</span>
+              <span>
+                <span class="toc-link__title">Три шатра и железная клетка</span>
+                <span class="toc-link__desc">Гонец рассказывает султану Египта об обычае трёх шатров под Дамаском. Тамерлан всходит на трон по спине Баязида, а на алом пиру кормит пленника с острия меча и раздаёт короны друзьям.</span>
+              </span>
+              <span class="toc-link__side">
+                <span>4 сцены · 4 мин</span>
+                <span class="toc-link__status" data-chapter-status></span>
+                <span class="toc-link__status toc-link__status--bm" data-chapter-bm="chast-1-akt-4"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item">
+            <a class="toc-link" href="chast-1-akt-5.html" data-chapter-link="chast-1-akt-5">
+              <span class="toc-link__num">I.5</span>
+              <span>
+                <span class="toc-link__title">Падение Дамаска и венец Зенократы</span>
+                <span class="toc-link__desc">Под чёрными знамёнами Тамерлан отвергает мольбу дев Дамаска и произносит монолог «Что есть красота?». Баязид и Забина гибнут у клетки; султан пощажён, а Зенократа венчана царицей.</span>
+              </span>
+              <span class="toc-link__side">
+                <span>1 сцена (финал) · 5 мин</span>
+                <span class="toc-link__status" data-chapter-status></span>
+                <span class="toc-link__status toc-link__status--bm" data-chapter-bm="chast-1-akt-5"></span>
+              </span>
+            </a>
+          </li>
+          </ol>
+        </section>
+
+        <section class="toc-group" data-group="p2">
+          <div class="toc-group__head">
+            <h3 class="toc-group__title">Часть вторая — «кровавые завоевания» и встреча со смертью</h3>
+            <span class="toc-group__meta">1587–1588 · 6 страниц</span>
+          </div>
+          <ol class="toc-list">
+          <li class="toc-item">
+            <a class="toc-link" href="prolog-2.html" data-chapter-link="prolog-2">
+              <span class="toc-link__num">Пр. II</span>
+              <span>
+                <span class="toc-link__title">Пролог ко второй части</span>
+                <span class="toc-link__desc">Шмуцтитул 1590 года, полный текст Пролога II о «кровавых завоеваниях», смерти Зенократы и крушении триумфов, а также список действующих лиц второй части.</span>
+              </span>
+              <span class="toc-link__side">
+                <span>вступление · 1590 · 3 мин</span>
+                <span class="toc-link__status" data-chapter-status></span>
+                <span class="toc-link__status toc-link__status--bm" data-chapter-bm="prolog-2"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item">
+            <a class="toc-link" href="chast-2-akt-1.html" data-chapter-link="chast-2-akt-1">
+              <span class="toc-link__num">II.1</span>
+              <span>
+                <span class="toc-link__title">Клятва на Дунае и побег Каллапина</span>
+                <span class="toc-link__desc">Оркан и король Венгрии Сигизмунд заключают мир на Дунае. Сын Баязида Каллапин подкупает стража Альмеду. Тамерлан испытывает трёх сыновей и собирает армии своих вассальных царей.</span>
+              </span>
+              <span class="toc-link__side">
+                <span>3 сцены · 3 мин</span>
+                <span class="toc-link__status" data-chapter-status></span>
+                <span class="toc-link__status toc-link__status--bm" data-chapter-bm="chast-2-akt-1"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item">
+            <a class="toc-link" href="chast-2-akt-2.html" data-chapter-link="chast-2-akt-2">
+              <span class="toc-link__num">II.2</span>
+              <span>
+                <span class="toc-link__title">Нарушенная клятва и смерть Зенократы</span>
+                <span class="toc-link__desc">Сигизмунд нарушает мир и гибнет после молитвы Оркана. В Лариссе угасает Зенократа; Тамерлан читает плач «Черна краса светлейшего из дней», грозит штурмовать небо и клянётся сжечь город.</span>
+              </span>
+              <span class="toc-link__side">
+                <span>4 сцены · 4 мин</span>
+                <span class="toc-link__status" data-chapter-status></span>
+                <span class="toc-link__status toc-link__status--bm" data-chapter-bm="chast-2-akt-2"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item">
+            <a class="toc-link" href="chast-2-akt-3.html" data-chapter-link="chast-2-akt-3">
+              <span class="toc-link__num">II.3</span>
+              <span>
+                <span class="toc-link__title">Пепел Лариссы и осада Бальсеры</span>
+                <span class="toc-link__desc">Каллапин венчан императором турок. На фоне горящей Лариссы Тамерлан рассекает себе руку, уча сыновей не бояться ран. Теридам и Техелл берут Бальсеру, где Олимпия спасает сына смертью.</span>
+              </span>
+              <span class="toc-link__side">
+                <span>5 сцен · 4 мин</span>
+                <span class="toc-link__status" data-chapter-status></span>
+                <span class="toc-link__status toc-link__status--bm" data-chapter-bm="chast-2-akt-3"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item">
+            <a class="toc-link" href="chast-2-akt-4.html" data-chapter-link="chast-2-akt-4">
+              <span class="toc-link__num">II.4</span>
+              <span>
+                <span class="toc-link__title">Убийство сына и колесница царей</span>
+                <span class="toc-link__desc">Калифас остаётся в шатре и гибнет от кинжала отца. Олимпия обманывает Теридама «мазью неуязвимости». Тамерлан выезжает в колеснице, запряжённой царями, и мечтает о Самарканде.</span>
+              </span>
+              <span class="toc-link__side">
+                <span>3 сцены · 4 мин</span>
+                <span class="toc-link__status" data-chapter-status></span>
+                <span class="toc-link__status toc-link__status--bm" data-chapter-bm="chast-2-akt-4"></span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-item">
+            <a class="toc-link" href="chast-2-akt-5.html" data-chapter-link="chast-2-akt-5">
+              <span class="toc-link__num">II.5</span>
+              <span>
+                <span class="toc-link__title">Вавилон, карта мира и смерть</span>
+                <span class="toc-link__desc">Падение Вавилона, сожжение книг и внезапный недуг. Умирающий Тамерлан одним своим видом обращает Каллапина в бегство, развёртывает карту мира, венчает Амираса и умирает подле гроба Зенократы.</span>
+              </span>
+              <span class="toc-link__side">
+                <span>3 сцены (финал) · 5 мин</span>
+                <span class="toc-link__status" data-chapter-status></span>
+                <span class="toc-link__status toc-link__status--bm" data-chapter-bm="chast-2-akt-5"></span>
+              </span>
+            </a>
+          </li>
+          </ol>
+        </section>
+
+        <section class="toc-group" data-group="fin">
+          <div class="toc-group__head">
+            <h3 class="toc-group__title">Послесловие и справочный аппарат</h3>
+            <span class="toc-group__meta">история, карта, словарь</span>
+          </div>
+          <ol class="toc-list">
+          <li class="toc-item">
+            <a class="toc-link" href="posleslovie.html" data-chapter-link="posleslovie">
+              <span class="toc-link__num">Эп.</span>
+              <span>
+                <span class="toc-link__title">Судьба трагедии: от «Розы» до XXI века</span>
+                <span class="toc-link__desc">Октаво 1590 года, Эдуард Аллейн в алом бархате, «могучая строка» и пародия Шекспира, возвращение на сцену в 1951–2018 годах, споры и русский перевод 1961 года.</span>
+              </span>
+              <span class="toc-link__side">
+                <span>послесловие · 6 мин</span>
+                <span class="toc-link__status" data-chapter-status></span>
+                <span class="toc-link__status toc-link__status--bm" data-chapter-bm="posleslovie"></span>
+              </span>
+            </a>
+          </li>
+          </ol>
+          <div class="companion-grid">
+            <a class="companion-card" href="personazhi.html">
+              <div>
+                <span class="companion-card__kicker">Словарь · 32 статьи</span>
+                <h4 class="companion-card__title">Герои, цари и места</h4>
+                <p class="companion-card__desc">Все действующие лица обеих частей, города, моря и ключевые понятия — с фильтром по лагерям и ссылками на сцены.</p>
+              </div>
+            </a>
+            <a class="companion-card" href="karta.html">
+              <div>
+                <span class="companion-card__kicker">Атлас и символика</span>
+                <h4 class="companion-card__title">Карта походов и три шатра</h4>
+                <p class="companion-card__desc">Интерактивный маршрут от Скифии и Дуная до Вавилона, обряд белого, алого и чёрного шатров и сравнение с реальным Тимуром.</p>
+              </div>
+            </a>
+            <a class="companion-card" href="o-knige.html">
+              <div>
+                <span class="companion-card__kicker">Контекст</span>
+                <h4 class="companion-card__title">О трагедии и издании</h4>
+                <p class="companion-card__desc">Биография Кристофера Марло, источники XVI века (Мехия, Перондин, Ортелий, Бонфиний), белый стих и хронология.</p>
+              </div>
+            </a>
+            <a class="companion-card" href="zakladki.html">
+              <div>
+                <span class="companion-card__kicker">Читательский дневник</span>
+                <h4 class="companion-card__title">Закладки и заметки</h4>
+                <p class="companion-card__desc">Сохранённые главы, сцены и цитаты с вашими заметками на полях, выгрузка в текстовый файл и учёт прочитанных страниц.</p>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <p class="toc-note">Каждая глава посвящена отдельному прологу или акту трагедии и снабжена подробным посценным изложением, новым редакционным переводом ключевых сцен и монологов (с кнопкой переключения на английский оригинал 1590 года), всплывающими примечаниями и списком действующих лиц. Для удобства долгого чтения нажмите <strong>Аа</strong> в правом верхнем углу: там можно выбрать тему («Бумага», «Сепия», «Ночь»), размер шрифта, гарнитуру и ширину полосы.</p>
+      </div>
+    </section>
+  </main>
+
+  <button type="button" class="to-top" id="to-top" aria-label="Наверх" title="В начало страницы"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div>
+        <p><strong>«Тамерлан Великий»</strong> (<em>Tamburlaine the Great</em>) — Кристофер Марло, 1587–1588; первое печатное издание — Лондон, 1590. Многостраничное комментированное издание-путеводитель по обеим частям трагедии.</p>
+        <p>Английский оригинал (по редакции Александра Дайса) находится в общественном достоянии. Страницы содержат подробное посценное изложение, новые редакционные переводы ключевых сцен и монологов с параллельным оригиналом 1590 года и комментарий; перевод 1961 года (Э.&nbsp;Л.&nbsp;Линецкая, Е.&nbsp;Г.&nbsp;Полонская) не воспроизводится. Тема, шрифт, прогресс и закладки сохраняются в вашем браузере и работают автономно.</p>
+      </div>
+      <ul class="footer-links" aria-label="Навигация в подвале">
+        <li><a href="index.html">Оглавление</a></li>
+        <li><a href="prolog-1.html">Начало чтения</a></li>
+        <li><a href="personazhi.html">Герои и места</a></li>
+        <li><a href="karta.html">Карта походов</a></li>
+        <li><a href="o-knige.html">О трагедии</a></li>
+        <li><a href="zakladki.html">Закладки</a></li>
+        <li><a href="poisk.html">Поиск</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  
+  <script src="js/edition.js" defer></script>
+  
+</body>
+</html>

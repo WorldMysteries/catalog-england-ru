@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f2e9">
+  <title>Поиск по изданию — Тамерлан Великий — Кристофер Марло</title>
+  <meta name="description" content="Мгновенный поиск по главам, сценам, цитатам, английскому оригиналу и словарю издания «Тамерлан Великий».">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&display=swap">
+  <script>(function(){try{var p=JSON.parse(localStorage.getItem('tamburlaine.v1.prefs')||'{}');var r=document.documentElement;if(p.theme==='sepia'||p.theme==='night'||p.theme==='paper')r.setAttribute('data-theme',p.theme);if(p.font==='sans')r.setAttribute('data-font','sans');if(p.leading==='relaxed')r.setAttribute('data-leading','relaxed');if(p.measure==='narrow'||p.measure==='wide')r.setAttribute('data-measure',p.measure);var sz=[16,17.5,19,21,23];if(typeof p.sizeIdx==='number'&&sz[p.sizeIdx])r.style.setProperty('--read-size',sz[p.sizeIdx]+'px');}catch(e){}})();</script>
+  <link rel="stylesheet" href="css/edition.css">
+</head>
+<body data-page="poisk" data-kind="page" data-title="Поиск">
+  <a class="skip-link" href="#main">Перейти к тексту</a>
+  <div class="progress-ribbon" aria-hidden="true"><div class="progress-ribbon__bar" id="progress-bar"></div></div>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <div class="header-left">
+        <button type="button" class="icon-btn" id="drawer-btn" aria-expanded="false" aria-controls="toc-drawer" aria-label="Открыть оглавление" title="Оглавление">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h11"/></svg>
+          
+        </button>
+        <a class="brand" href="index.html"><svg class="brand__mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 5 7l4.5 4.5L12 5l2.5 6.5L19 7l2 10H3Z"/><path d="M3 20h18" stroke-linecap="round"/></svg><span>Тамерлан Великий</span></a>
+      </div>
+      <nav class="header-nav" aria-label="Основные разделы">
+        <a href="index.html">Оглавление</a>
+        <a href="personazhi.html">Герои и места</a>
+        <a href="karta.html">Карта</a>
+        <a href="o-knige.html">О трагедии</a>
+      </nav>
+      <div class="header-tools">
+        <a class="icon-btn" href="poisk.html" data-open-search aria-label="Поиск по изданию" title="Поиск (клавиша /)"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a>
+        
+        <a class="icon-btn" href="zakladki.html" aria-label="Закладки и прогресс" title="Закладки и прогресс">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path data-bm-fill d="M6 4h12a1 1 0 0 1 1 1v15l-7-4-7 4V5a1 1 0 0 1 1-1Z"/></svg>
+          <span class="icon-btn__count" data-bm-count hidden>0</span>
+        </a>
+        <button type="button" class="icon-btn icon-btn--aa" id="settings-btn" aria-expanded="false" aria-controls="settings-popover" aria-label="Настройки чтения" title="Тема и шрифт">Аа</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="settings-popover" id="settings-popover" role="dialog" aria-label="Настройки чтения" hidden>
+    <div>
+      <div class="settings-group__label"><span>Тема оформления</span></div>
+      <div class="seg">
+        <button type="button" class="seg__btn" data-set-theme="paper" aria-pressed="true"><span class="theme-swatch theme-swatch--paper" aria-hidden="true"></span>Бумага</button>
+        <button type="button" class="seg__btn" data-set-theme="sepia" aria-pressed="false"><span class="theme-swatch theme-swatch--sepia" aria-hidden="true"></span>Сепия</button>
+        <button type="button" class="seg__btn" data-set-theme="night" aria-pressed="false"><span class="theme-swatch theme-swatch--night" aria-hidden="true"></span>Ночь</button>
+      </div>
+    </div>
+    <div>
+      <div class="settings-group__label"><span>Размер шрифта</span><span class="settings-group__value" id="pref-size-val">19 пкс</span></div>
+      <div class="seg">
+        <button type="button" class="seg__btn" id="pref-size-dec" aria-label="Уменьшить шрифт">А−</button>
+        <button type="button" class="seg__btn" id="pref-size-inc" aria-label="Увеличить шрифт">А+</button>
+      </div>
+    </div>
+    <div>
+      <div class="settings-group__label"><span>Гарнитура</span></div>
+      <div class="seg">
+        <button type="button" class="seg__btn" data-set-font="serif" aria-pressed="true" style="font-family:var(--font-serif)">Антиква</button>
+        <button type="button" class="seg__btn" data-set-font="sans" aria-pressed="false" style="font-family:var(--font-sans)">Гротеск</button>
+      </div>
+    </div>
+    <div>
+      <div class="settings-group__label"><span>Интервал и ширина</span></div>
+      <div class="seg" style="margin-bottom:6px">
+        <button type="button" class="seg__btn" data-set-leading="normal" aria-pressed="true">Обычный</button>
+        <button type="button" class="seg__btn" data-set-leading="relaxed" aria-pressed="false">Просторный</button>
+      </div>
+      <div class="seg">
+        <button type="button" class="seg__btn" data-set-measure="narrow" aria-pressed="false">Узко</button>
+        <button type="button" class="seg__btn" data-set-measure="normal" aria-pressed="true">Средне</button>
+        <button type="button" class="seg__btn" data-set-measure="wide" aria-pressed="false">Широко</button>
+      </div>
+    </div>
+    <label class="settings-toggle">
+      <span>Оригинал 1590 г. рядом</span>
+      <input type="checkbox" id="pref-parallel">
+    </label>
+    <button type="button" class="settings-reset" id="pref-reset">Сбросить настройки</button>
+  </div>
+  <div class="backdrop" id="ui-backdrop" hidden></div>
+  <aside class="toc-drawer" id="toc-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+    <div class="toc-drawer__head">
+      <h2 class="toc-drawer__title" id="drawer-title">Оглавление</h2>
+      <button type="button" class="icon-btn" id="drawer-close" aria-label="Закрыть оглавление"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="toc-drawer__progress">
+      <div data-read-count>Прочитано 0 из 13 (0%)</div>
+      <div class="mini-meter" aria-hidden="true"><div class="mini-meter__fill" data-read-meter></div></div>
+    </div>
+    <nav class="toc-drawer__body" aria-label="Полное оглавление издания">
+      <div class="drawer-group">
+        <div class="drawer-group__title">Часть первая · 1587</div>
+        <ul class="drawer-list">
+          <li><a class="drawer-link" href="prolog-1.html" data-chapter-link="prolog-1"><span class="drawer-link__num">Пр. I</span><span class="drawer-link__text">Предисловие 1590 года и Пролог I</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-1-akt-1.html" data-chapter-link="chast-1-akt-1"><span class="drawer-link__num">I.1</span><span class="drawer-link__text">Акт I. Персеполь и скифские шатры</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-1-akt-2.html" data-chapter-link="chast-1-akt-2"><span class="drawer-link__num">I.2</span><span class="drawer-link__text">Акт II. Корона Персии</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-1-akt-3.html" data-chapter-link="chast-1-akt-3"><span class="drawer-link__num">I.3</span><span class="drawer-link__text">Акт III. Поединок с Баязидом</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-1-akt-4.html" data-chapter-link="chast-1-akt-4"><span class="drawer-link__num">I.4</span><span class="drawer-link__text">Акт IV. Три шатра и железная клетка</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-1-akt-5.html" data-chapter-link="chast-1-akt-5"><span class="drawer-link__num">I.5</span><span class="drawer-link__text">Акт V. Падение Дамаска и венец Зенократы</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+        </ul>
+      </div>
+      <div class="drawer-group">
+        <div class="drawer-group__title">Часть вторая · 1587–1588</div>
+        <ul class="drawer-list">
+          <li><a class="drawer-link" href="prolog-2.html" data-chapter-link="prolog-2"><span class="drawer-link__num">Пр. II</span><span class="drawer-link__text">Пролог ко второй части</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-2-akt-1.html" data-chapter-link="chast-2-akt-1"><span class="drawer-link__num">II.1</span><span class="drawer-link__text">Акт I. Клятва на Дунае и побег Каллапина</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-2-akt-2.html" data-chapter-link="chast-2-akt-2"><span class="drawer-link__num">II.2</span><span class="drawer-link__text">Акт II. Нарушенная клятва и смерть Зенократы</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-2-akt-3.html" data-chapter-link="chast-2-akt-3"><span class="drawer-link__num">II.3</span><span class="drawer-link__text">Акт III. Пепел Лариссы и осада Бальсеры</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-2-akt-4.html" data-chapter-link="chast-2-akt-4"><span class="drawer-link__num">II.4</span><span class="drawer-link__text">Акт IV. Убийство сына и колесница царей</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+          <li><a class="drawer-link" href="chast-2-akt-5.html" data-chapter-link="chast-2-akt-5"><span class="drawer-link__num">II.5</span><span class="drawer-link__text">Акт V. Вавилон, карта мира и смерть</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+        </ul>
+      </div>
+      <div class="drawer-group">
+        <div class="drawer-group__title">Послесловие</div>
+        <ul class="drawer-list">
+          <li><a class="drawer-link" href="posleslovie.html" data-chapter-link="posleslovie"><span class="drawer-link__num">Эп.</span><span class="drawer-link__text">Послесловие. Судьба трагедии</span><span class="drawer-link__check" aria-hidden="true">✓</span></a></li>
+        </ul>
+      </div>
+      <div class="drawer-group">
+        <div class="drawer-group__title">Справочник и чтение</div>
+        <ul class="drawer-list">
+          <li><a class="drawer-link" href="index.html"><span class="drawer-link__text">Титул и оглавление</span></a></li>
+          <li><a class="drawer-link" href="personazhi.html"><span class="drawer-link__text">Герои, цари и места</span></a></li>
+          <li><a class="drawer-link" href="karta.html"><span class="drawer-link__text">Карта походов и три шатра</span></a></li>
+          <li><a class="drawer-link" href="o-knige.html"><span class="drawer-link__text">О трагедии и издании</span></a></li>
+          <li><a class="drawer-link" href="zakladki.html"><span class="drawer-link__text">Закладки и прогресс</span><span class="icon-btn__count" data-bm-count hidden>0</span></a></li>
+          <li><a class="drawer-link" href="poisk.html" aria-current="page"><span class="drawer-link__text">Поиск по изданию</span></a></li>
+        </ul>
+      </div>
+    </nav>
+  </aside>
+  <div class="search-modal" id="search-modal" role="dialog" aria-modal="true" aria-label="Поиск по изданию" hidden>
+    <div class="search-modal__bar">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" class="search-modal__input" id="search-modal-input" placeholder="Поиск по актам, цитатам, героям и местам…" autocomplete="off">
+      <button type="button" class="icon-btn" id="search-modal-close" aria-label="Закрыть поиск"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="search-modal__results" id="search-modal-results"></div>
+    <div class="search-modal__foot">
+      <span><kbd class="kbd">Enter</kbd> — все результаты · <kbd class="kbd">Esc</kbd> — закрыть</span>
+      <a href="poisk.html">Открыть страницу поиска →</a>
+    </div>
+  </div>
+
+  <main id="main">
+    <div class="container" style="padding-bottom:64px;max-width:860px">
+      <header class="page-head">
+        <div class="page-head__kicker">Указатель</div>
+        <h1 class="page-head__title">Поиск по изданию</h1>
+        <p class="page-head__lead">Ищите по всем актам, сценам, русским переводам фрагментов, английскому оригиналу 1590 года, словарю героев и послесловию.</p>
+      </header>
+
+      <div class="toolbar" style="margin-bottom:14px">
+        <label class="sr-only" for="page-search-input">Поисковый запрос</label>
+        <input type="search" id="page-search-input" class="input-search" style="max-width:100%;height:46px;font-size:16px" placeholder="Например: Персеполь, Зенократа, клетка, карта, beauty…" autocomplete="off">
+      </div>
+
+      <div class="toolbar">
+        <div class="filter-tabs" role="group" aria-label="Область поиска">
+          <button type="button" class="filter-tab" data-search-scope="all" aria-pressed="true">Везде</button>
+          <button type="button" class="filter-tab" data-search-scope="p1" aria-pressed="false">Часть I</button>
+          <button type="button" class="filter-tab" data-search-scope="p2" aria-pressed="false">Часть II</button>
+          <button type="button" class="filter-tab" data-search-scope="quote" aria-pressed="false">Цитаты и оригинал</button>
+          <button type="button" class="filter-tab" data-search-scope="dict" aria-pressed="false">Словарь</button>
+          <button type="button" class="filter-tab" data-search-scope="ref" aria-pressed="false">Статьи</button>
+        </div>
+        <span id="page-search-count" class="tabular" style="font-size:13px;color:var(--muted)"></span>
+      </div>
+
+      <div id="page-search-results" style="display:grid;gap:8px"></div>
+    </div>
+  </main>
+
+  <button type="button" class="to-top" id="to-top" aria-label="Наверх" title="В начало страницы"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div>
+        <p><strong>«Тамерлан Великий»</strong> (<em>Tamburlaine the Great</em>) — Кристофер Марло, 1587–1588; первое печатное издание — Лондон, 1590. Многостраничное комментированное издание-путеводитель по обеим частям трагедии.</p>
+        <p>Английский оригинал (по редакции Александра Дайса) находится в общественном достоянии. Страницы содержат подробное посценное изложение, новые редакционные переводы ключевых сцен и монологов с параллельным оригиналом 1590 года и комментарий; перевод 1961 года (Э.&nbsp;Л.&nbsp;Линецкая, Е.&nbsp;Г.&nbsp;Полонская) не воспроизводится. Тема, шрифт, прогресс и закладки сохраняются в вашем браузере и работают автономно.</p>
+      </div>
+      <ul class="footer-links" aria-label="Навигация в подвале">
+        <li><a href="index.html">Оглавление</a></li>
+        <li><a href="prolog-1.html">Начало чтения</a></li>
+        <li><a href="personazhi.html">Герои и места</a></li>
+        <li><a href="karta.html">Карта походов</a></li>
+        <li><a href="o-knige.html">О трагедии</a></li>
+        <li><a href="zakladki.html">Закладки</a></li>
+        <li><a href="poisk.html">Поиск</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/search-index.js" defer></script>
+  <script src="js/edition.js" defer></script>
+  
+</body>
+</html>

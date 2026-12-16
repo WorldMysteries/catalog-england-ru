@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="day">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){try{var t=localStorage.getItem('tm-theme');document.documentElement.dataset.theme=(t==='sepia'||t==='night')?t:'day';var f=parseFloat(localStorage.getItem('tm-fs'));if(f>=15&&f<=27)document.documentElement.style.setProperty('--fs',f+'px')}catch(e){}})();</script>
+<title>Акт I — Часть первая — Тамерлан Великий — Кристофер Марло</title>
+<meta name="description" content="Кристофер Марло. Тамерлан Великий. Часть первая, акт I (2 сц.). Перевод Э. Линецкой и Е. Полонской.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant+SC:wght@400;500;600;700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="act1-1" data-prev="lica.html" data-next="act1-2.html">
+<div class="progress" id="progress"><i></i></div>
+<header class="topbar">
+  <a class="brand" href="index.html" title="К содержанию">
+    <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v18M12 3l6.5 1.8v15.4L12 21M12 3 5.5 4.8v15.4L12 21"/><path d="M8 8.2h0M8 11h0" stroke-linecap="round"/></svg>
+    <span class="brand-t">Тамерлан <em>Великий</em></span>
+  </a>
+  <span class="crumb">Часть первая · Акт I</span>
+  
+<div class="controls">
+  <button class="ctl" id="fs-down" title="Меньше шрифт" aria-label="Меньше шрифт"><span class="a-small">А</span></button>
+  <button class="ctl" id="fs-up" title="Крупнее шрифт" aria-label="Крупнее шрифт"><span class="a-big">А</span></button>
+  <span class="ctl-sep"></span>
+  <button class="ctl theme-btn" data-theme="day" title="День">
+    <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4.4"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5 5l1.7 1.7M17.3 17.3 19 19M19 5l-1.7 1.7M6.7 17.3 5 19"/></svg>
+  </button>
+  <button class="ctl theme-btn" data-theme="sepia" title="Сепия">
+    <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6.5 3.5h11v17h-11z"/><path d="M9.5 7.5h5M9.5 10.5h5M9.5 13.5h3"/></svg>
+  </button>
+  <button class="ctl theme-btn" data-theme="night" title="Ночь">
+    <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+  </button>
+  <span class="ctl-sep"></span>
+  <button class="ctl" id="toc-btn" title="Оглавление (клавиша O)" aria-label="Оглавление">
+    <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16M4 12h10M4 18h13"/><circle cx="19.5" cy="17.5" r="1" fill="currentColor" stroke="none"/></svg>
+  </button>
+</div>
+</header>
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="Оглавление">
+  <div class="drawer-head">
+    <span class="drawer-title">Тамерлан Великий</span>
+    <button class="drawer-close" id="drawer-close" aria-label="Закрыть">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <nav class="drawer-nav">
+    
+    <div class="drawer-group">Издание</div>
+    <a class="drawer-link" data-nav="index" href="index.html"><span>Содержание</span></a><a class="drawer-link" data-nav="lica" href="lica.html"><span>Действующие лица</span></a><a class="drawer-link" data-nav="notes" href="notes.html"><span>Комментарии</span></a><a class="drawer-link" data-nav="about" href="about.html"><span>О пьесе</span></a>
+    <div class="drawer-group">Часть первая</div>
+    <a class="drawer-link" data-nav="act1-1" href="act1-1.html"><span>Акт I</span><i>2 сц.</i></a><a class="drawer-link" data-nav="act1-2" href="act1-2.html"><span>Акт II</span><i>7 сц.</i></a><a class="drawer-link" data-nav="act1-3" href="act1-3.html"><span>Акт III</span><i>3 сц.</i></a><a class="drawer-link" data-nav="act1-4" href="act1-4.html"><span>Акт IV</span><i>4 сц.</i></a><a class="drawer-link" data-nav="act1-5" href="act1-5.html"><span>Акт V</span><i>1 сц.</i></a>
+    <div class="drawer-group">Часть вторая</div>
+    <a class="drawer-link" data-nav="act2-1" href="act2-1.html"><span>Акт I</span><i>3 сц.</i></a><a class="drawer-link" data-nav="act2-2" href="act2-2.html"><span>Акт II</span><i>4 сц.</i></a><a class="drawer-link" data-nav="act2-3" href="act2-3.html"><span>Акт III</span><i>5 сц.</i></a><a class="drawer-link" data-nav="act2-4" href="act2-4.html"><span>Акт IV</span><i>4 сц.</i></a><a class="drawer-link" data-nav="act2-5" href="act2-5.html"><span>Акт V</span><i>3 сц.</i></a>
+  </nav>
+  <div class="drawer-foot">Кристофер Марло · 1590<br>Перевод Э.&nbsp;Линецкой и Е.&nbsp;Полонской</div>
+</aside>
+<main class="page">
+<article class="reader">
+<header class="act-head">
+  <div class="act-kicker">Часть первая · Перевод Э.&nbsp;Линецкой</div>
+  <h1 class="act-title">Акт ПЕРВЫЙ</h1>
+  <div class="act-numeral">I</div>
+  <div class="act-meta">2 сцены · 476 строк · ≈ 12 мин чтения</div>
+  <div class="scene-jump"><a href="#sc1">Сцена 1</a><a href="#sc2">Сцена 2</a></div>
+</header>
+<section class="scene prologue" id="prolog">
+<h2 class="scene-h"><span>Пролог</span></h2>
+<div class="verse prologue-verse"><span class="v">От песен плясовых и острословья,</span><span class="v">От выходок фигляров балаганных</span><span class="v">Мы уведем вас в скифские шатры;</span><span class="v">Там перед вами Тамерлан предстанет,</span><span class="v">Чьи речи шлют надменный вызов миру,</span><span class="v">Чей меч карает царства и царей.</span><span class="v">В трагическом зерцале отраженный,</span><span class="v">Он, может быть, взволнует вам сердца.</span></div>
+</section>
+<section class="scene" id="sc1">
+<h2 class="scene-h"><span>Сцена 1</span></h2>
+<p class="st">Входят Микет, Хосров, Меандр, Теридам, Ортигий, Кеней, Менафон и другие.</p>
+<h3 class="sp">Микет</h3>
+<div class="speech">
+<span class="v first">Мой брат Хосров, меня грызет забота,</span>
+<span class="v">Но я о ней поведать не сумею:</span>
+<span class="v">Тут громовые надобны слова.</span>
+<span class="v">Об этом деле расскажи вельможам:</span>
+<span class="v">Ведь ты красноречивее, чем я.</span>
+</div>
+<h3 class="sp">Хосров</h3>
+<div class="speech">
+<span class="v">О Персия, несчастная держава!</span>
+<span class="v">Тобой когда-то правили герои,</span>
+<span class="v">Что мудростью лукавой и отвагой</span>
+<span class="v">Смирили Африку и одолели</span>
+<span class="v">Окованную холодом Европу,</span>
+<span class="v">Где солнце робко светит сквозь туман.</span>
+<span class="v">Теперь твой трон достался человеку,</span>
+<span class="v">Родившемуся в черный день слиянья</span>
+<span class="v">Сатурна с Цинтией. Убогий мозг</span>
+<span class="v">Не озарен Юпитером и Марсом.</span>
+<span class="v">И вот тебе грозится турок саблей,</span>
+<span class="v">Татарин наступает на тебя!</span>
+</div>
+<h3 class="sp">Макет</h3>
+<div class="speech">
+<span class="v">Я понимаю, брат, куда ты клонишь:</span>
+<span class="v">Твои планеты только означают,</span>
+<span class="v">Что царь Персидский обделен умом.</span>
+<span class="v">Но ты спроси придворных и узнаешь,</span>
+<span class="v">Что вовсе я не глуп. За эту дерзость</span>
+<span class="v">Тебя предать я мог бы лютой казни.</span>
+<span class="v">Скажи, Меандр, ведь мог бы?</span>
+</div>
+<h3 class="sp">Меандр</h3>
+<div class="speech">
+<span class="v">Не за такую малость, государь.</span>
+</div>
+<h3 class="sp">Микет</h3>
+<div class="speech">
+<span class="v">Я не хочу казнить тебя, а мог бы.</span>
+<span class="v">Но ты живи. Микет велит: живи!</span>
+<span class="v">Меандр, ты мой испытанный советник:</span>
+<span class="v">Так расскажи им о заботе царской,</span>
+<span class="v">Об этом скифском воре Тамерлане,</span>
+<span class="v">Что нападает на людей торговых,</span>
+<span class="v">Как лис на птиц, летающих в полях.</span>
+<span class="v">Меня он замышляет ощипать:</span>
+<span class="v">Тут надо проявить расчет и мудрость.</span>
+</div>
+<h3 class="sp">Меандр</h3>
+<div class="speech">
+<span class="v">Ты часто жаловался, государь,</span>
+<span class="v">Что грабит дерзновенный Тамерлан</span>
+<span class="v">Персепольских купцов, чьи караваны</span>
+<span class="v">По суше направляются на запад.</span>
+<span class="v">В твоих владеньях каждодневно он</span>
+<span class="v">Свершает беззаконные набеги</span>
+<span class="v">И, веря предсказаниям пустым,</span>
+<span class="v">Мечтает Азию завоевать</span>
+<span class="v">И сделаться властителем Востока.</span>
+<span class="v">Пока в глубь Азии он не проник,</span>
+<span class="v">Пока не плещет кочевое знамя</span>
+<span class="v">Над нашими обильными полями,</span>
+<span class="v">Пусть соберет сейчас же Теридам</span>
+<span class="v">Отряд тысячеконный, чтоб внезапно</span>
+<span class="v">Напасть на Тамерлана, в плен забрать</span>
+<span class="v">И во дворец к тебе живым доставить.</span>
+</div>
+<h3 class="sp">Микет</h3>
+<div class="speech">
+<span class="v">Ты прав, и речь твоя тебя достойна.</span>
+<span class="v">Как Питию Дамон, ты верен мне.</span>
+<span class="v">Так, значит, если с этим все согласны,</span>
+<span class="v">Пускай немедля выступит отряд</span>
+<span class="v">И устрашит занесшегося вора.</span>
+<span class="v">Довольны вы моим решеньем царским?</span>
+<span class="v">Вам нравится ль оно?</span>
+</div>
+<h3 class="sp">Хосров</h3>
+<div class="speech">
+<span class="v">Раз ты решил, кто смеет прекословить?</span>
+</div>
+<h3 class="sp">Микет</h3>
+<div class="speech">
+<span class="v">Внимай же мне, отважный Теридам,</span>
+<span class="v">Прославленный начальник войск Микета,</span>
+<span class="v">Надежда Персии и меч ее,</span>
+<span class="v">Который ей всегда служил опорой</span>
+<span class="v">И спуску не давал ее врагам:</span>
+<span class="v">Отряд в сраженье поведешь ты сам,</span>
+<span class="v">Чтоб яростно стереть на поле брани</span>
+<span class="v">Воспоминание о Тамерлане.</span>
+<span class="v">Иди нахмурясь, радуясь вернись,</span>
+<span class="v">Как с греческой Еленою Парис.</span>
+<span class="v">Ступай, не мешкай: время быстротечно,</span>
+<span class="v">Коварна смерть, а жизнь недолговечна.</span>
+</div>
+<h3 class="sp">Теридам</h3>
+<div class="speech">
+<span class="v">О милостивый царь и повелитель!</span>
+<span class="v">В полночном небе бледная луна</span>
+<span class="v">Еще не обновит свой свет заемный,</span>
+<span class="v">Как Тамерлан со всей ордой татарской</span>
+<span class="v">Иль припадет к твоим стопам с мольбою,</span>
+<span class="v">Иль примет смерть от наших рук в бою.</span>
+</div>
+<h3 class="sp">Микет</h3>
+<div class="speech">
+<span class="v">Моим врагам ты страшен, Теридам.</span>
+<span class="v">Ты глянешь - и они бегут в смятенье.</span>
+<span class="v">Так возвести же мне скорей победу!</span>
+<span class="v">Пусть белые, как пена, скакуны</span>
+<span class="v">Вернутся черными от вражьей крови</span>
+<span class="v">И привезут нам драгоценный груз:</span>
+<span class="v">Мешки с отрубленными головами.</span>
+</div>
+<h3 class="sp">Теридам</h3>
+<div class="speech">
+<span class="v">Я выступлю сейчас же, государь.</span>
+</div>
+<h3 class="sp">Микет</h3>
+<div class="speech">
+<span class="v">Иди и в спутницы возьми победу.</span>
+</div>
+<p class="st">Теридам уходит.</p>
+<div class="speech">
+<span class="v">Что ж, Менафон, ты прячешься за спины,</span>
+<span class="v">Когда кругом все жаждут в бой лететь?</span>
+<span class="v">Иди за Теридамом, Менафон,</span>
+<span class="v">И храбростью со скифами померься.</span>
+</div>
+<h3 class="sp">Хосров</h3>
+<div class="speech">
+<span class="v">Пусть остается здесь. У Менафона</span>
+<span class="v">Есть дело поважней, чем ловля вора.</span>
+<span class="v">Его немедля следует назначить</span>
+<span class="v">Правителем всей Африки, чтоб он</span>
+<span class="v">Опять расположил к нам вавилонян,</span>
+<span class="v">Иначе против нас они восстанут:</span>
+<span class="v">Им нужен мудрый государь, не ты.</span>
+</div>
+<h3 class="sp">Микет</h3>
+<div class="speech">
+<span class="v">&quot;Им нужен мудрый государь, не ты&quot;!</span>
+<span class="v">Он это вслух сказал. Меандр, запомни!</span>
+</div>
+<h3 class="sp">Хосров</h3>
+<div class="speech">
+<span class="v">Еще добавь: вся Азия готова</span>
+<span class="v">Восстать на слабоумного царя.</span>
+</div>
+<h3 class="sp">Микет</h3>
+<div class="speech">
+<span class="v">Клянусь царей несокрушимым троном...</span>
+</div>
+<h3 class="sp">Хосров</h3>
+<div class="speech">
+<span class="v">Целуй его, иначе не поверим!</span>
+</div>
+<h3 class="sp">Микет</h3>
+<div class="speech">
+<span class="v">...обитым драгоценными шелками,</span>
+<span class="v">Я отомщу за дерзкие слова!</span>
+<span class="v">Где ныне верность долгу и покорность?</span>
+<span class="v">Вас Каспий поглотил? Иль океан?</span>
+<span class="v">Как мне назвать сейчас Хосрова? Братом?</span>
+<span class="v">Нет, ты мне враг! Чудовище! Да будет</span>
+<span class="v">Навеки заклеймен позором тот,</span>
+<span class="v">Кто над своим властителем глумится!</span>
+<span class="v">Пойдем, Меандр! Я оскорблен, Меандр!</span>
+</div>
+<p class="st">Уходят все, кроме Хосрова и Менафона.</p>
+<h3 class="sp">Менафон</h3>
+<div class="speech">
+<span class="v">Мой господин! Я в страхе и смятенье!</span>
+<span class="v">Такой обиды не забудет царь!</span>
+</div>
+<h3 class="sp">Хосров</h3>
+<div class="speech">
+<span class="v">Его угрозы мне смешны - и только!</span>
+<span class="v">Я знаю, что персидские вельможи</span>
+<span class="v">И полководцы всех индийских войск</span>
+<span class="v">Хотят Микета свергнуть, чтоб меня</span>
+<span class="v">Возвесть на трон азийского владыки.</span>
+<span class="v">Нет, я из-за того душою болен,</span>
+<span class="v">Что больше не дрожат соседи наши</span>
+<span class="v">При имени персидского царя</span>
+<span class="v">И нам повиноваться не желают.</span>
+<span class="v">Готов рыдать я, получая вести</span>
+<span class="v">О том, что воины из южных стран</span>
+<span class="v">В Восточной Индии кишат, как черви,</span>
+<span class="v">И золото на кораблях вывозят,</span>
+<span class="v">Владенья наши подчинив себе.</span>
+</div>
+<h3 class="sp">Менафон</h3>
+<div class="speech">
+<span class="v">Ты радоваться должен, господин:</span>
+<span class="v">Сама судьба тебе дарует случай</span>
+<span class="v">Завоевателем прослыть в веках,</span>
+<span class="v">Вернув хиреющей державе силу.</span>
+<span class="v">Граничат с нами Африка, Европа,</span>
+<span class="v">Вся Азия тебе подчинена;</span>
+<span class="v">Став во главе бесчисленного войска,</span>
+<span class="v">Как новый Кир, ты в Грецию ворвешься</span>
+<span class="v">И усмиришь гордыню христиан,</span>
+<span class="v">Сровняв с землей их укрепленный стан.</span>
+</div>
+<p class="st">За сценой труба.</p>
+<h3 class="sp">Хосров</h3>
+<div class="speech">
+<span class="v">Ты слышишь рев трубы? Что это значит?</span>
+</div>
+<h3 class="sp">Менафон</h3>
+<div class="speech">
+<span class="v">Сюда идут Ортигий и другие</span>
+<span class="v">Тебя короной царской увенчать.</span>
+</div>
+<p class="st">Входят Ортигий с короной в руках, Кеней и другие.</p>
+<h3 class="sp">Ортигий</h3>
+<div class="speech">
+<span class="v">Прославленный Хосров, тебя мы просим</span>
+<span class="v">От имени вельмож и горожан</span>
+<span class="v">Могучей Персии, отчизны нашей,</span>
+<span class="v">Принять корону, царской власти знак.</span>
+</div>
+<h3 class="sp">Кеней</h3>
+<div class="speech">
+<span class="v">Воинственные знатные мужи,</span>
+<span class="v">Чьи толпы наполняли наш Персеполь,</span>
+<span class="v">И полководцы африканских войск,</span>
+<span class="v">Что прежде возвращались из походов,</span>
+<span class="v">Блистая золотым шитьем одежд</span>
+<span class="v">И самоцветами в серьгах и кольцах,</span>
+<span class="v">Теперь, томясь бездействием и скукой,</span>
+<span class="v">В унылых укреплениях живут,</span>
+<span class="v">Не получая платы, громко ропщут,</span>
+<span class="v">Грозят восстаньем и царя поносят.</span>
+<span class="v">Чтобы мятеж в зародыше пресечь,</span>
+<span class="v">Тебя мы просим взять бразды правленья.</span>
+<span class="v">При этой вести персы возликуют,</span>
+<span class="v">Как македоняне возликовали,</span>
+<span class="v">Узнав, что побежден великий Дарий</span>
+<span class="v">И полчища его попали в плен.</span>
+</div>
+<h3 class="sp">Хосров</h3>
+<div class="speech">
+<span class="v">Я знаю, что под управленьем брата</span>
+<span class="v">Персидская держава захирела,</span>
+<span class="v">И посему готов принять венец.</span>
+<span class="v">Клянусь, наветы недругов презрев,</span>
+<span class="v">Его носить моей стране на благо.</span>
+</div>
+<h3 class="sp">Ортигий</h3>
+<div class="speech">
+<span class="v">Во исполнение желаний наших</span>
+<span class="v">Венчаем ныне мы тебя на царство.</span>
+<span class="v">Будь Азии и Персии царем,</span>
+<span class="v">Армении и Мидии владыкой,</span>
+<span class="v">Албанией и Африкою правь.</span>
+<span class="v">Месопотамия тебе подвластна,</span>
+<span class="v">И Парфия, и Индия, и все</span>
+<span class="v">Открытые недавно острова,</span>
+<span class="v">И яростный, неугомонный Каспий,</span>
+<span class="v">И необъятный голубой Эвксин.</span>
+</div>
+<h3 class="sp">Все</h3>
+<div class="speech">
+<span class="v">Да здравствует могучий царь Хосров!</span>
+</div>
+<h3 class="sp">Хосров</h3>
+<div class="speech">
+<span class="v">Пусть поразит меня стрелой Юпитер,</span>
+<span class="v">Коль вам за преданность я не воздам</span>
+<span class="v">И воинов, меня сейчас избравших,</span>
+<span class="v">Не поведу топтать поля врагов!</span>
+<span class="v">По воле тех, кто жаждет бранной славы,</span>
+<span class="v">Один останусь я на царском троне</span>
+<span class="v">И, с Теридамом действуя совместно</span>
+<span class="v">(Его отряд немедля мы догоним),</span>
+<span class="v">Приспешников Микета истреблю.</span>
+</div>
+<h3 class="sp">Ортигий</h3>
+<div class="speech">
+<span class="v">Мы, государь, не стали бы на царство</span>
+<span class="v">Тебя венчать у самого дворца</span>
+<span class="v">Низложенного брата твоего,</span>
+<span class="v">Когда б не думали, что нас поддержат</span>
+<span class="v">Все люди именитые в стране.</span>
+<span class="v">Но все же десять тысяч скакунов</span>
+<span class="v">Оседланы на случай, если недруг</span>
+<span class="v">Посмеет покуситься на тебя.</span>
+</div>
+<h3 class="sp">Хосров</h3>
+<div class="speech">
+<span class="v">Известно это мне. Друзья, спасибо.</span>
+</div>
+<h3 class="sp">Ортигий</h3>
+<div class="speech">
+<span class="v">Так пусть же трубы громко затрубят.</span>
+</div>
+<p class="st">Трубы.</p>
+<h3 class="sp">Все</h3>
+<div class="speech">
+<span class="v">Храни царя, о боже!</span>
+</div>
+<p class="st">Уходят.</p>
+</section>
+<section class="scene" id="sc2">
+<h2 class="scene-h"><span>Сцена 2</span></h2>
+<p class="st">Входят Тамерлан, ведущий за руку Зенократу, Техелл, Узумхазан, Агид, Магнет, придворные и воины, нагруженные добычей.</p>
+<h3 class="sp">Тамерлан</h3>
+<div class="speech">
+<span class="v first">Ну, ну, не плачь, царевна, успокойся:</span>
+<span class="v">Мы сохраним сокровища твои</span>
+<span class="v">И золото, и яхонты, и перлы.</span>
+<span class="v">Ты в большей безопасности у нас,</span>
+<span class="v">Чем в Сирии, под крылышком отца</span>
+<span class="v">Египетского грозного султана.</span>
+</div>
+<h3 class="sp">Зенократа</h3>
+<div class="speech">
+<span class="v">Пастух, коль ты дурное замышляешь,</span>
+<span class="v">Молю смиренно, сжалься надо мной:</span>
+<span class="v">Не позволяй сообщникам твоим</span>
+<span class="v">Себя злодейским делом запятнать,</span>
+<span class="v">Царевну беззащитную ограбив.</span>
+<span class="v">Правитель Мидии - родной мой дядя;</span>
+<span class="v">Я у него всю юность провела,</span>
+<span class="v">И вот теперь с индийской свитой еду</span>
+<span class="v">В Мемфис к отцу. Нам дал султан турецкий</span>
+<span class="v">Бумагу с подписью собственноручной,</span>
+<span class="v">Чтоб турки не чинили нам препон.</span>
+</div>
+<h3 class="sp">Магнет</h3>
+<div class="speech">
+<span class="v">Владыке скифов мы везем от хана</span>
+<span class="v">Не только драгоценные дары,</span>
+<span class="v">Но и приказ нам помогать в дороге,</span>
+<span class="v">Коль в помощи окажется нужда.</span>
+</div>
+<h3 class="sp">Тамерлан</h3>
+<div class="speech">
+<span class="v">Ну что ж, теперь вы сами убедились,</span>
+<span class="v">Что здесь приказываю только я.</span>
+<span class="v">Чтоб золото сберечь в моих владеньях,</span>
+<span class="v">Вам следовало б раньше заручиться</span>
+<span class="v">Согласием не хана, а моим.</span>
+<span class="v">Но так как я люблю привольно жить,</span>
+<span class="v">То легче стать властительным султаном,</span>
+<span class="v">Чем у меня добычу отобрать,</span>
+<span class="v">Затем что грабежи мне помогают</span>
+<span class="v">Младенческую укреплять державу,</span>
+<span class="v">Пока, царей и царства поглотив,</span>
+<span class="v">Она не станет властвовать над миром.</span>
+<span class="v">Есть нареченный у тебя, царевна?</span>
+</div>
+<h3 class="sp">Зенократа</h3>
+<div class="speech">
+<span class="v">Да, государь... Ведь ты здесь государь?</span>
+</div>
+<h3 class="sp">Тамерлан</h3>
+<div class="speech">
+<span class="v">Я государь деяньями своими,</span>
+<span class="v">Хотя и был отец мой пастухом.</span>
+<span class="v">Твое лицо прекрасно, Зенократа!</span>
+<span class="v">Должна ты ложе украшать того,</span>
+<span class="v">Кто завоюет Азию сегодня,</span>
+<span class="v">А завтра в трепет приведет весь мир,</span>
+<span class="v">Кто рубежи свои раздвинет так,</span>
+<span class="v">Что солнце не зайдет в его владеньях.</span>
+<span class="v">К чему мне пурпур этих одеяний?</span>
+<span class="v">Шлем, латы, щит и острая секира</span>
+<span class="v">Вот Тамерлана праздничный наряд.</span>
+<span class="v">Не плачь, царевна, о своих утратах:</span>
+<span class="v">Быть может, их ценою ты взойдешь</span>
+<span class="v">На гордый трон владычицы Востока.</span>
+<span class="v">Просты по виду эти пастухи,</span>
+<span class="v">Но день придет - и поведут они</span>
+<span class="v">В поход столь многочисленное войско,</span>
+<span class="v">Что горы задрожат под их шагами,</span>
+<span class="v">Как будто бурное дыханье ветра</span>
+<span class="v">На волю хочет вырваться из недр.</span>
+</div>
+<h3 class="sp">Техелл</h3>
+<div class="speech">
+<span class="v">Восставший ото сна могучий лев,</span>
+<span class="v">Что члены расправляет и к прыжку</span>
+<span class="v">Готовится на робкую добычу,</span>
+<span class="v">Таков одетый в панцирь Тамерлан.</span>
+<span class="v">Я знаю, что пред ним цари падут,</span>
+<span class="v">Что он рукой презрительной и гневной</span>
+<span class="v">Сорвет венцы с трепещущих владык.</span>
+</div>
+<h3 class="sp">Узумхазан</h3>
+<div class="speech">
+<span class="v">Техелл, он нас на троны возведет,</span>
+<span class="v">И мы ему до гроба не изменим.</span>
+</div>
+<h3 class="sp">Тамерлан</h3>
+<div class="speech">
+<span class="v">Спасибо вам, соратники и други!</span>
+<span class="v">Я вижу, что, надменные мидяне</span>
+<span class="v">Считают наши речи похвальбой;</span>
+<span class="v">Но коль они так мало ценят нас,</span>
+<span class="v">Чьи замыслы, как небо, необъятны,</span>
+<span class="v">А копья жаждут покорить весь мир,</span>
+<span class="v">Пусть следуют за нами, чтоб воочью</span>
+<span class="v">На нас увидеть царские венцы.</span>
+</div>
+<h3 class="sp">Зенократа</h3>
+<div class="speech">
+<span class="v">Нет, боги - покровители невинных</span>
+<span class="v">Ни в чем успеха не даруют тем,</span>
+<span class="v">Кто к беззащитным путникам жесток.</span>
+<span class="v">Верни моим друзьям и мне свободу</span>
+<span class="v">Тогда твои желания исполнит</span>
+<span class="v">Властительный египетский султан.</span>
+</div>
+<h3 class="sp">Агид</h3>
+<div class="speech">
+<span class="v">Все достоянье наше и царевны</span>
+<span class="v">Возьми себе, а нас освободи.</span>
+<span class="v">Отдай нам только мулов и верблюдов,</span>
+<span class="v">Чтоб мы могли до Сирии добраться,</span>
+<span class="v">Где ждет сейчас приезда Зенократы</span>
+<span class="v">Ее жених - отважный Алкидам.</span>
+</div>
+<h3 class="sp">Магнет</h3>
+<div class="speech">
+<span class="v">И где бы ни пришлось нам побывать,</span>
+<span class="v">Мы будем всюду славить Тамерлана.</span>
+</div>
+<h3 class="sp">Тамерлан</h3>
+<div class="speech">
+<span class="v">Иль не пристало жить со мной царевне?</span>
+<span class="v">А вам позорно состоять при мне?</span>
+<span class="v">По-вашему, я золото возьму</span>
+<span class="v">В обмен на вас? Но Индия и та</span>
+<span class="v">Не так богата, чтобы откупить</span>
+<span class="v">Хоть одного из слуг моих. Царевна,</span>
+<span class="v">Ты ярче серебра родопских недр,</span>
+<span class="v">Прекрасней, чем Юпитера любовь,</span>
+<span class="v">Белое, чем снега на горных кручах.</span>
+<span class="v">Я обладать тобой хочу сильней,</span>
+<span class="v">Чем завладеть персидскою короной,</span>
+<span class="v">Предсказанной мне сочетаньем звезд.</span>
+<span class="v">Я дам тебе две сотни слуг-татар,</span>
+<span class="v">Чьи скакуны поспорят и с Пегасом;</span>
+<span class="v">Мидийские шелка твоих одежд</span>
+<span class="v">Каменьями такими разукрашу,</span>
+<span class="v">Каких ты не видала никогда;</span>
+<span class="v">Ты сядешь в сани из слоновой кости</span>
+<span class="v">И, белыми оленями влекома,</span>
+<span class="v">Среди сверканья вечных ледников</span>
+<span class="v">Взберешься на вершины грозных гор,</span>
+<span class="v">Где жар твоей красы снега растопит.</span>
+<span class="v">Пятьсот рабов, что взяты были с бою</span>
+<span class="v">Вблизи пятидесятиглавой Волги,</span>
+<span class="v">Все отдадим прекрасной Зенократе.</span>
+<span class="v">&quot;Возьми меня&quot;, - скажу я Зенократе.</span>
+</div>
+<h3 class="sp">Техелл</h3>
+<div class="speech">
+<span class="v">Как! Тамерлан влюблен?</span>
+</div>
+<h3 class="sp">Тамерлан</h3>
+<div class="speech">
+<span class="v">Не подступиться к женщине без лести,</span>
+<span class="v">А Зенократу я люблю, Техелл.</span>
+</div>
+<p class="st">Входит воин.</p>
+<h3 class="sp">Воин</h3>
+<div class="speech">
+<span class="v">Мой господин, есть новости!</span>
+</div>
+<h3 class="sp">Тамерлан</h3>
+<div class="speech">
+<span class="v">Ну, что там?</span>
+</div>
+<h3 class="sp">Воин</h3>
+<div class="speech">
+<span class="v">Персидский царь, решив покончить с нами,</span>
+<span class="v">Отряд тысячеконный снарядил.</span>
+</div>
+<h3 class="sp">Тамерлан</h3>
+<div class="speech">
+<span class="v">Что скажете, вельможи и царевна?</span>
+<span class="v">Вы думаете, вас освободят,</span>
+<span class="v">А с Тамерланом, что посмел так нагло</span>
+<span class="v">Торжествовать, покончат навсегда?</span>
+<span class="v">На это вы надеетесь, глупцы?</span>
+</div>
+<h3 class="sp">Агид</h3>
+<div class="speech">
+<span class="v">Нет, мы надеемся, что ты захочешь</span>
+<span class="v">По доброй воле нас освободить.</span>
+</div>
+<h3 class="sp">Тамерлан</h3>
+<div class="speech">
+<span class="v">Надеетесь вы на отряд персидский,</span>
+<span class="v">А не на доброту мою. Но знайте:</span>
+<span class="v">Вас вырвать силой у меня должны!</span>
+<span class="v">Их тысяча - к тому же верховых,</span>
+<span class="v">У нас всего пятьсот, к тому же пеших.</span>
+<span class="v">Большое превосходство! А скажи,</span>
+<span class="v">Снаряжены богато эти персы?</span>
+</div>
+<h3 class="sp">Воин</h3>
+<div class="speech">
+<span class="v">Украшены насечкой золотой</span>
+<span class="v">Пернатые их шлемы, а мечи</span>
+<span class="v">Отделаны финифтью. Ярко блещет</span>
+<span class="v">Литое золото цепей нагрудных.</span>
+<span class="v">Богаче снаряженья не сыскать.</span>
+</div>
+<h3 class="sp">Тамерлан</h3>
+<div class="speech">
+<span class="v">Так как же - храбро вступим с ними в бой,</span>
+<span class="v">Иль вас я должен ободрить словами?</span>
+</div>
+<h3 class="sp">Техелл</h3>
+<div class="speech">
+<span class="v">Зачем слова? При виде вражьих войск</span>
+<span class="v">Одни лишь трусы ищут ободренья.</span>
+<span class="v">Всех слов красноречивее мечи!</span>
+</div>
+<h3 class="sp">Узумхазан</h3>
+<div class="speech">
+<span class="v">Врагов мы встретим на вершине горной</span>
+<span class="v">И так нежданно бросимся на них,</span>
+<span class="v">Что в пропасть полетят их скакуны.</span>
+</div>
+<h3 class="sp">Техелл</h3>
+<div class="speech">
+<span class="v">Довольно болтовни! Идем!</span>
+</div>
+<h3 class="sp">Тамерлан</h3>
+<div class="speech">
+<span class="v">Ни с места!</span>
+<span class="v">Сигнала к бою я не подавал.</span>
+</div>
+<p class="st">Входят воины.</p>
+<div class="speech">
+<span class="v">Все сундуки откройте, но приставьте</span>
+<span class="v">К ним часовых. Пусть золотые слитки</span>
+<span class="v">На солнце искрясь, персов ослепят.</span>
+<span class="v">Мы примем их приветливо и мирно,</span>
+<span class="v">Но если угрожать они начнут,</span>
+<span class="v">Мы, все пятьсот, живой стеною встанем</span>
+<span class="v">И золота врагу не отдадим.</span>
+<span class="v">На их начальника мечи поднимем</span>
+<span class="v">И в глотку алчную ему вонзим</span>
+<span class="v">Иль в плен захватим, и его же цепь</span>
+<span class="v">Рукам его послужит кандалами,</span>
+<span class="v">Покуда выкупа нам не пришлют.</span>
+</div>
+<h3 class="sp">Техелл</h3>
+<div class="speech">
+<span class="v">Они идут сюда. Пойти навстречу?</span>
+</div>
+<h3 class="sp">Тамерлан</h3>
+<div class="speech">
+<span class="v">Нет, оставайся здесь. Их первый натиск,</span>
+<span class="v">Презрев опасность, отражу я сам.</span>
+</div>
+<p class="st">Входят Теридам и другие.</p>
+<h3 class="sp">Теридам</h3>
+<div class="speech">
+<span class="v">Мне нужно видеть скифского вождя.</span>
+</div>
+<h3 class="sp">Тамерлан</h3>
+<div class="speech">
+<span class="v">Кого ты ищешь, перс? Я - Тамерлан.</span>
+</div>
+<h3 class="sp">Теридам</h3>
+<div class="speech">
+<span class="v">Ты - Тамерлан?</span>
+<span class="v">(В сторону.)</span>
+<span class="v">Простой пастух, а как одет богато!</span>
+<span class="v">Как величав! Осанкою надменной</span>
+<span class="v">Богов и небо он зовет на бой!</span>
+<span class="v">Его суровый взор к земле прикован,</span>
+<span class="v">Как будто замышляет он пронзить</span>
+<span class="v">Аверна мрачный свод, чтобы на волю</span>
+<span class="v">Из ада вырвался трехглавый пес!</span>
+</div>
+<h3 class="sp">Тамерлан</h3>
+<div class="speech">
+<span class="v">(в сторону)</span>
+<span class="v">Коль внешность говорит о человеке,</span>
+<span class="v">Исполнен благородства этот перс.</span>
+</div>
+<h3 class="sp">Теридам</h3>
+<div class="speech">
+<span class="v">(в сторону)</span>
+<span class="v">В нем страсти пылки и неукротимы.</span>
+</div>
+<h3 class="sp">Тамерлан</h3>
+<div class="speech">
+<span class="v">(в сторону)</span>
+<span class="v">Каким бесстрашьем дышит гордый лик!</span>
+<span class="v">(Теридаму.)</span>
+<span class="v">О перс, твой повелитель, неразумен,</span>
+<span class="v">И этому свидетельство - ты сам.</span>
+<span class="v">Чело твое, твой мужественный взор</span>
+<span class="v">Мне говорят, что не отряд ничтожный,</span>
+<span class="v">А войско ты достоин возглавлять!</span>
+<span class="v">Оставь царя, иди ко мне на службу,</span>
+<span class="v">И мы с тобою завоюем мир!</span>
+<span class="v">Подчинены мне жребии людские,</span>
+<span class="v">Я управляю колесом фортуны,</span>
+<span class="v">И раньше солнце упадет на землю,</span>
+<span class="v">Чем Тамерлана победят враги.</span>
+<span class="v">Могучий муж, попробуй прикоснуться</span>
+<span class="v">Мечом к моей заговоренной коже,</span>
+<span class="v">И сам Юпитер длань с небес прострет</span>
+<span class="v">И отвратит удар твой от меня.</span>
+<span class="v">Взгляни: вот эти слитки он мне бросил,</span>
+<span class="v">Как бы в уплату воинам моим,</span>
+<span class="v">А в знак того, что станет Тамерлан</span>
+<span class="v">Единым повелителем Востока,</span>
+<span class="v">Он дочь султана посылает мне,</span>
+<span class="v">Чтоб с ней персидский трон я разделил.</span>
+<span class="v">Клянусь тебе - коль под мое начало</span>
+<span class="v">Поставишь ты себя и свой отряд,</span>
+<span class="v">Я поделю с тобой добро египтян.</span>
+<span class="v">Мы будем грабить города и царства,</span>
+<span class="v">Пока не переломятся хребты</span>
+<span class="v">Твоих коней под тяжестью добычи.</span>
+<span class="v">Мы поведем по горным кряжам войско,</span>
+<span class="v">И русские купцы, что на ладьях</span>
+<span class="v">По бурным волнам Каспия стремятся,</span>
+<span class="v">Склонят покорно флаги перед нами.</span>
+<span class="v">При нас цари сенаторами станут,</span>
+<span class="v">Мы ж станем консулами всей земли.</span>
+<span class="v">Спускался к смертным иногда Юпитер,</span>
+<span class="v">И мы по вырубленным им ступеням</span>
+<span class="v">Взойдем к богам в небесный их чертог.</span>
+<span class="v">Будь другом мне в безвестности моей</span>
+<span class="v">(А я безвестен, ибо на земле</span>
+<span class="v">Меня еще не все народы знают);</span>
+<span class="v">Когда же слава обо мне проникнет</span>
+<span class="v">Во все края и страны, где Борей</span>
+<span class="v">На бронзовых своих крылах летает,</span>
+<span class="v">Иль кротко льет сиянье Волопас,</span>
+<span class="v">Тогда, мне равный, ты в венце багряном</span>
+<span class="v">Разделишь трон величья с Тамерланом.</span>
+</div>
+<h3 class="sp">Теридам</h3>
+<div class="speech">
+<span class="v">Гермес, бог-златоуст, и тот едва ли</span>
+<span class="v">Умеет говорить красноречивей.</span>
+</div>
+<h3 class="sp">Тамерлан</h3>
+<div class="speech">
+<span class="v">Но станет явью похвальба моя,</span>
+<span class="v">Как будто я - оракул Аполлона.</span>
+</div>
+<h3 class="sp">Техелл</h3>
+<div class="speech">
+<span class="v">Когда бы царь персидский предложил</span>
+<span class="v">Нам горы золота, и власть, и земли,</span>
+<span class="v">Мы б ничего не взяли, ибо знаем,</span>
+<span class="v">Что много больше даст нам Тамерлан.</span>
+</div>
+<h3 class="sp">Узумхазан</h3>
+<div class="speech">
+<span class="v">Он даст по царству каждому из нас,</span>
+<span class="v">К тому же в битвах мы стяжаем славу,</span>
+<span class="v">Разя царей победными мечами</span>
+<span class="v">И в изумленье приводя полки.</span>
+<span class="v">Дрожащими губами люди скажут:</span>
+<span class="v">&quot;Их подвигами потрясен весь мир!&quot;</span>
+</div>
+<h3 class="sp">Теридам</h3>
+<div class="speech">
+<span class="v">Моя душа во власти странных чар.</span>
+<span class="v">Как горделиво-смелы эти скифы!</span>
+<span class="v">О небо! Государю изменить!</span>
+</div>
+<h3 class="sp">Тамерлан</h3>
+<div class="speech">
+<span class="v">Нет, стать лишь верным другом Тамерлана.</span>
+</div>
+<h3 class="sp">Теридам</h3>
+<div class="speech">
+<span class="v">Ты победил меня речами, скиф,</span>
+<span class="v">Завоевал отвагой и величьем.</span>
+<span class="v">Сдаюсь тебе с конями и людьми.</span>
+<span class="v">Победа ждет тебя иль пораженье</span>
+<span class="v">С тобой не разлучится Теридам.</span>
+</div>
+<h3 class="sp">Тамерлан</h3>
+<div class="speech">
+<span class="v">Отважный воин, вот моя рука!</span>
+<span class="v">Верь ей, мой друг, как страшному обету,</span>
+<span class="v">Скрепленному свидетельством богов.</span>
+<span class="v">Мы будем спаяны с тобой сердцами,</span>
+<span class="v">Пока не обратятся в прах тела</span>
+<span class="v">И души к небесам не вознесутся.</span>
+<span class="v">Хазан, Техелл, приветствуйте его!</span>
+</div>
+<h3 class="sp">Техелл</h3>
+<div class="speech">
+<span class="v">Могучий перс, приветствуем тебя!</span>
+</div>
+<h3 class="sp">Узумхазан</h3>
+<div class="speech">
+<span class="v">Пускай судьба нас воедино свяжет.</span>
+</div>
+<h3 class="sp">Тамерлан</h3>
+<div class="speech">
+<span class="v">Мои друзья, я более ценю вас,</span>
+<span class="v">Чем царь персидский ценит свой венец.</span>
+<span class="v">О, я клянусь Пиладом и Орестом,</span>
+<span class="v">Чьи изваянья в Скифии мы чтим,</span>
+<span class="v">Вы будете со мною неразлучны,</span>
+<span class="v">Пока на троны вас не возведу.</span>
+<span class="v">Мой Теридам, их преданности вверься</span>
+<span class="v">И неизменных обретешь друзей.</span>
+</div>
+<h3 class="sp">Теридам</h3>
+<div class="speech">
+<span class="v">О трижды благородный Тамерлан!</span>
+<span class="v">Чтоб их или тебя спасти от смерти,</span>
+<span class="v">Я с радостью подставлю грудь под меч.</span>
+</div>
+<h3 class="sp">Тамерлан</h3>
+<div class="speech">
+<span class="v">Благодарю, достойный Теридам,</span>
+<span class="v">Решайте же, вельможи и царевна:</span>
+<span class="v">Иль вы по доброй воле согласитесь</span>
+<span class="v">При мне остаться и в почете жить,</span>
+<span class="v">Или себя на рабство обречете.</span>
+</div>
+<h3 class="sp">Агид</h3>
+<div class="speech">
+<span class="v">Покорны мы счастливцу - Тамерлану.</span>
+</div>
+<h3 class="sp">Тамерлан</h3>
+<div class="speech">
+<span class="v">Ну, а в тебе, царевна, я уверен.</span>
+</div>
+<h3 class="sp">Зенократа</h3>
+<div class="speech">
+<span class="v">Мне должно сделать вид, что я довольна...</span>
+<span class="v">О Зенократа, как несчастна ты!</span>
+</div>
+<p class="st">Уходят.</p>
+</section>
+</article>
+<nav class="pagenav">
+  <a class="pn pn-prev" href="lica.html">
+    <span class="pn-k">← Назад</span>
+    <span class="pn-t">Действующие лица</span>
+  </a>
+  <a class="pn pn-mid" href="index.html" title="Содержание">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 12h8M8 15h5"/></svg>
+    <span class="pn-k">Содержание</span>
+  </a>
+  <a class="pn pn-next" href="act1-2.html">
+    <span class="pn-k">Дальше →</span>
+    <span class="pn-t">Часть первая · Акт II</span>
+  </a>
+</nav>
+</main>
+<button class="totop" id="totop" title="Наверх" aria-label="Наверх">
+  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V6M6 12l6-6 6 6"/></svg>
+</button>
+<div class="toast" id="toast" hidden>
+  <span>Продолжить с места остановки?</span>
+  <button id="toast-go">Продолжить</button>
+  <button id="toast-no" aria-label="Нет">✕</button>
+</div>
+<script src="js/reader.js"></script>
+</body>
+</html>
