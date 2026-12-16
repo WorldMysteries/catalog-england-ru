@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="ru" data-theme="light" data-fs="2" data-font="serif" data-width="normal" data-lh="normal" data-align="justify">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Словарь и мотивы — Сердце тьмы — Джозеф Конрад</title>
+  <meta name="description" content="Словарь символов, лейтмотивов, морских терминов, исторических реалий и приёмов поэтики в повести Джозефа Конрада «Сердце тьмы».">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&display=swap">
+  <script>(function(){try{var r=document.documentElement,p="hod:",k=["theme","fs","font","width","lh","align"];for(var i=0;i<k.length;i++){var v=localStorage.getItem(p+k[i]);if(v)r.setAttribute("data-"+k[i],v)}}catch(e){}})();</script>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к тексту</a>
+  <header class="top" id="top">
+    <div class="top-inner">
+      <a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.1" opacity="0.5"/><path d="M12 2.5L14.1 9.9L21.5 12L14.1 14.1L12 21.5L9.9 14.1L2.5 12L9.9 9.9Z" fill="currentColor"/><circle cx="12" cy="12" r="1.4" fill="var(--bg)"/></svg><span>Сердце тьмы</span></a>
+      <nav class="links" aria-label="Основная навигация">
+        <a href="index.html#toc">Оглавление</a>
+        <a href="personazhi.html">Герои и места</a>
+        <a href="marshrut.html">Маршрут</a>
+        <a href="slovar.html" aria-current="page">Словарь</a>
+        <a href="o-knige.html">О повести</a>
+      </nav>
+      <div class="tools">
+        <div class="seg theme-seg-desktop" role="group" aria-label="Тема оформления">
+          <button type="button" data-set-theme="light" aria-pressed="true">Бумага</button>
+          <button type="button" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+          <button type="button" data-set-theme="night" aria-pressed="false">Ночь</button>
+        </div>
+        <div class="seg fs-seg-desktop" role="group" aria-label="Размер шрифта">
+          <button type="button" data-fs-step="-1" aria-label="Уменьшить шрифт" title="Уменьшить шрифт">А−</button>
+          <button type="button" data-fs-step="1" aria-label="Увеличить шрифт" title="Увеличить шрифт">А+</button>
+        </div>
+        <button type="button" class="icon-btn aa-btn" id="aa-btn" aria-expanded="false" aria-controls="aa-pop" aria-label="Настройки чтения" title="Настройки чтения">Аа</button>
+        <button type="button" class="icon-btn" data-open-search aria-label="Поиск по изданию" title="Поиск по изданию (/)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+        <button type="button" class="icon-btn menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mobile-nav" aria-label="Открыть меню"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+
+      <div class="popover" id="aa-pop" role="dialog" aria-label="Настройки чтения" hidden>
+        <div class="pop-head">
+          <strong>Настройки чтения</strong>
+          <button type="button" class="pop-reset" id="prefs-reset">Сбросить</button>
+        </div>
+        <div class="pop-row">
+          <span class="pop-label"><span>Тема</span></span>
+          <div class="seg" role="group" aria-label="Выбор темы">
+            <button type="button" data-set-theme="light" aria-pressed="true">Бумага</button>
+            <button type="button" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+            <button type="button" data-set-theme="night" aria-pressed="false">Ночь</button>
+          </div>
+        </div>
+        <div class="pop-row">
+          <span class="pop-label"><span>Размер шрифта</span><span id="fs-val">100%</span></span>
+          <div class="seg" role="group" aria-label="Изменить размер шрифта">
+            <button type="button" data-fs-step="-1">А− мельче</button>
+            <button type="button" data-fs-step="1">А+ крупнее</button>
+          </div>
+        </div>
+        <div class="pop-row">
+          <span class="pop-label"><span>Шрифт</span></span>
+          <div class="seg" role="group" aria-label="Гарнитура">
+            <button type="button" data-set-font="serif" aria-pressed="true">Книжный</button>
+            <button type="button" data-set-font="sans" aria-pressed="false">Без засечек</button>
+          </div>
+        </div>
+        <div class="pop-row">
+          <span class="pop-label"><span>Ширина полосы</span></span>
+          <div class="seg" role="group" aria-label="Ширина текста">
+            <button type="button" data-set-width="narrow" aria-pressed="false">Узкая</button>
+            <button type="button" data-set-width="normal" aria-pressed="true">Обычная</button>
+            <button type="button" data-set-width="wide" aria-pressed="false">Широкая</button>
+          </div>
+        </div>
+        <div class="pop-row">
+          <span class="pop-label"><span>Межстрочный интервал</span></span>
+          <div class="seg" role="group" aria-label="Интервал">
+            <button type="button" data-set-lh="tight" aria-pressed="false">Плотный</button>
+            <button type="button" data-set-lh="normal" aria-pressed="true">Обычный</button>
+            <button type="button" data-set-lh="loose" aria-pressed="false">Свободный</button>
+          </div>
+        </div>
+        <div class="pop-row">
+          <span class="pop-label"><span>Выравнивание</span></span>
+          <div class="seg" role="group" aria-label="Выравнивание текста">
+            <button type="button" data-set-align="justify" aria-pressed="true">По ширине</button>
+            <button type="button" data-set-align="left" aria-pressed="false">Слева</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Мобильная навигация" hidden>
+      <a href="index.html">Титульная страница</a>
+      <a href="index.html#toc">Оглавление</a>
+      <a href="personazhi.html">Герои и места</a>
+      <a href="marshrut.html">Маршрут</a>
+      <a href="slovar.html" aria-current="page">Словарь</a>
+      <a href="o-knige.html">О повести</a>
+    </nav>
+  </header>
+
+  <main class="ref-page" id="main">
+    <header class="ref-head">
+      <p class="where"><a href="index.html">Оглавление</a> <span class="sep">/</span> <span>Комментарий</span></p>
+      <h1>Словарь и мотивы</h1>
+      <p class="lead">Ключевые символы, сквозные понятия, морские термины и исторические реалии, помогающие читать «Сердце тьмы» внимательно — от иола и шпринтова до «замедленного расшифровывания» и мотива «полых людей».</p>
+    </header>
+
+    <div class="filter-bar">
+      <div class="chips" role="group" aria-label="Разделы словаря">
+        <button type="button" class="chip" data-ref-group="all" aria-pressed="true">Все</button>
+        <button type="button" class="chip" data-ref-group="motifs" aria-pressed="false">Символы и мотивы</button>
+        <button type="button" class="chip" data-ref-group="sea" aria-pressed="false">Морские термины</button>
+        <button type="button" class="chip" data-ref-group="history" aria-pressed="false">История и поэтика</button>
+      </div>
+      <input type="search" class="filter-input" id="ref-filter" placeholder="Найти термин или мотив…" aria-label="Фильтр по словарю">
+    </div>
+
+    <section class="ref-section" data-group="motifs">
+      <h2>Символы и ключевые мотивы</h2>
+      <ul class="entry-grid">
+        <li class="entry" id="tma-i-svet">
+          <div class="entry-top">
+            <h3>Тьма и свет</h3>
+            <span class="role">лейтмотив</span>
+          </div>
+          <p>Конрад постоянно меняет местами привычные полюса. Тьма сгущается уже над Лондоном и в брюссельской конторе, а «свет» цивилизации на картине Курца несёт слепая женщина с факелом, отбрасывающим зловещий отблеск. «Сердце тьмы» — одновременно глубина континента, тайна колониального насилия и тёмная бездна внутри самого человека.</p>
+          <div class="entry-links"><span>См. также:</span> <a href="temza.html">Эп. 1</a> · <a href="tsentralnaya-stantsiya.html">Эп. 4</a> · <a href="nevesta.html">Эп. 12</a></div>
+        </li>
+        <li class="entry" id="ivory">
+          <div class="entry-top">
+            <h3>Слоновая кость</h3>
+            <span class="role">символ</span>
+          </div>
+          <p>Главный товар Компании и её подлинное божество: слово «кость» звучит на станциях как молитва. В повести она незаметно пронизывает всё — от костяшек домино на «Нелли» и лысого черепа Курца («изваяние из старой слоновой кости») до клавиш рояля-«саркофага» в гостиной Невесты.</p>
+          <div class="entry-links"><span>См. также:</span> <a href="temza.html">Эп. 1</a> · <a href="tsentralnaya-stantsiya.html">Эп. 4</a> · <a href="arlekin.html">Эп. 9</a> · <a href="nevesta.html">Эп. 12</a></div>
+        </li>
+        <li class="entry" id="tuman">
+          <div class="entry-top">
+            <h3>Туман и белизна</h3>
+            <span class="role">символ</span>
+          </div>
+          <p>Белый цвет у Конрада лишён невинности: побелённая гробница, накрахмаленные воротнички бухгалтера, белая нитка на шее умирающего, слоновая кость и густой белый туман, который оказывается «более слепящим, чем ночь». Туман также символизирует саму манеру повествования — невозможность увидеть истину в чётких контурах.</p>
+          <div class="entry-links"><span>См. также:</span> <a href="vneshnyaya-stantsiya.html">Эп. 3</a> · <a href="tuman-i-strely.html">Эп. 7</a></div>
+        </li>
+        <li class="entry" id="reka-zmeya">
+          <div class="entry-top">
+            <h3>Река-змея и карта</h3>
+            <span class="role">символ</span>
+          </div>
+          <p>На карте в лондонской витрине река выглядит как огромная развернувшаяся змея, завораживающая птицу. Образ соединяет библейского змея-искусителя (знание, несущее гибель) и античные реки подземного мира (Стикс и Ахерон). При этом «белое пятно» превращается в «место тьмы» именно после того, как его наносят на карту европейцы.</p>
+          <div class="entry-links"><span>См. также:</span> <a href="gorod-grob.html">Эп. 2</a> · <a href="vverh-po-reke.html">Эп. 6</a></div>
+        </li>
+        <li class="entry" id="polye-lyudi">
+          <div class="entry-top">
+            <h3>«Полые люди»</h3>
+            <span class="role">лейтмотив</span>
+          </div>
+          <p>Мотив внутренней пустоты объединяет «кирпичника» («Мефистофеля из папье-маше»), управляющего («быть может, внутри у него ничего нет») и самого Курца («пуст в самой сердцевине»). Без внешних подпорок — закона, соседей, полицейского — эта пустота мгновенно заполняется эхом неограниченной власти и жестокости.</p>
+          <div class="entry-links"><span>См. также:</span> <a href="tsentralnaya-stantsiya.html">Эп. 4</a> · <a href="arlekin.html">Эп. 9</a> · <a href="posleslovie.html">Послесловие</a></div>
+        </li>
+        <li class="entry" id="restraint">
+          <div class="entry-top">
+            <h3>Сдержанность (restraint)</h3>
+            <span class="role">понятие</span>
+          </div>
+          <p>Главная нравственная категория повести — внутренняя мера, удерживающая человека, когда исчезает внешний контроль. Парадоксальным образом ею обладают голодающие африканские матросы на пароходе, тогда как у «гениального» Курца её нет вовсе.</p>
+          <div class="entry-links"><span>См. также:</span> <a href="vverh-po-reke.html">Эп. 6</a> · <a href="arlekin.html">Эп. 9</a> · <a href="vnutrennyaya-stantsiya.html">Эп. 10</a></div>
+        </li>
+        <li class="entry" id="golos">
+          <div class="entry-top">
+            <h3>Голос и красноречие</h3>
+            <span class="role">лейтмотив</span>
+          </div>
+          <p>Курц для Марлоу — прежде всего голос, способный завораживать, оправдывать и скрывать пустоту. Его семнадцатистраничный доклад показывает страшную власть красивых слов: «поток света» легко оборачивается призывом к истреблению. В темноте на «Нелли» и сам Марлоу становится для слушателей «одним лишь голосом».</p>
+          <div class="entry-links"><span>См. также:</span> <a href="tsentralnaya-stantsiya.html">Эп. 4</a> · <a href="golos-kurtsa.html">Эп. 8</a> · <a href="poslednie-slova.html">Эп. 11</a></div>
+        </li>
+        <li class="entry" id="zaklepki">
+          <div class="entry-top">
+            <h3>Заклёпки и труд</h3>
+            <span class="role">символ</span>
+          </div>
+          <p>Обыкновенные железные заклёпки, нужные для починки парохода, и честное внимание к фарватеру — единственный якорь реальности для Марлоу. В отличие от громких «идей», скромное ремесло не лжёт и спасает сознание от распада.</p>
+          <div class="entry-links"><span>См. также:</span> <a href="tsentralnaya-stantsiya.html">Эп. 4</a> · <a href="vverh-po-reke.html">Эп. 6</a></div>
+        </li>
+        <li class="entry" id="absurd">
+          <div class="entry-top">
+            <h3>Деловитость и абсурд</h3>
+            <span class="role">лейтмотив</span>
+          </div>
+          <p>В начале Марлоу надеется, что европейцев спасает «деловитость» (efficiency). Но в Африке он видит сплошной театр абсурда: канонерка стреляет в пустой берег, скалу взрывают без цели, кирпичник не делает кирпичей, пожар тушат ведром с дырой, а заклёпки месяцами лежат на складе.</p>
+          <div class="entry-links"><span>См. также:</span> <a href="temza.html">Эп. 1</a> · <a href="vneshnyaya-stantsiya.html">Эп. 3</a> · <a href="tsentralnaya-stantsiya.html">Эп. 4</a></div>
+        </li>
+        <li class="entry" id="nightmares">
+          <div class="entry-top">
+            <h3>«Выбор кошмаров»</h3>
+            <span class="role">формула</span>
+          </div>
+          <p>Выражение Марлоу (a choice of nightmares): в мире Компании не остаётся чистого, нравственно безупречного выбора. Приходится выбирать между холодным, мелким лицемерием управляющего и чудовищной, но в последний миг осознавшей себя трагедией Курца.</p>
+          <div class="entry-links"><span>См. также:</span> <a href="vnutrennyaya-stantsiya.html">Эп. 10</a> · <a href="poslednie-slova.html">Эп. 11</a></div>
+        </li>
+        <li class="entry" id="lozh">
+          <div class="entry-top">
+            <h3>Ложь и правда</h3>
+            <span class="role">лейтмотив</span>
+          </div>
+          <p>Марлоу говорит, что ненавидит ложь за «привкус смерти», однако дважды отступает от правды: позволяет «кирпичнику» верить в его связи, а затем отрывает приписку с доклада Курца и лжёт Невесте о его последнем слове, чтобы не стало «уж слишком темно».</p>
+          <div class="entry-links"><span>См. также:</span> <a href="tsentralnaya-stantsiya.html">Эп. 4</a> · <a href="nevesta.html">Эп. 12</a></div>
+        </li>
+        <li class="entry" id="horror">
+          <div class="entry-top">
+            <h3>«Ужас! Ужас!»</h3>
+            <span class="role">формула</span>
+          </div>
+          <p>Предсмертный шёпот Курца (The horror! The horror!). Многозначный итог, одновременно обращённый к собственным деяниям, к бездне человеческой природы, к колониальному предприятию и к небытию. Марлоу читает его как акт суда и «нравственную победу» — но не решается повторить вслух в Европе.</p>
+          <div class="entry-links"><span>См. также:</span> <a href="poslednie-slova.html">Эп. 11</a> · <a href="nevesta.html">Эп. 12</a></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="ref-section" data-group="sea">
+      <h2>Морские и речные термины</h2>
+      <ul class="entry-grid">
+        <li class="entry" id="iol">
+          <div class="entry-top">
+            <h3>Иол, бизань-мачта и шпринтов</h3>
+            <span class="role">парусное дело</span>
+          </div>
+          <p>Иол — небольшое двухмачтовое парусное судно с малой кормовой мачтой (бизанью), поставленной позади руля. Шпринтов — длинный наклонный шест, расправляющий по диагонали четырёхугольный парус (на таких ходили традиционные баржи Темзы).</p>
+          <div class="entry-links"><span>См. также:</span> <a href="temza.html">Эп. 1</a></div>
+        </li>
+        <li class="entry" id="sternwheel">
+          <div class="entry-top">
+            <h3>Кормоколёсный пароход и тали</h3>
+            <span class="role">судоходство</span>
+          </div>
+          <p>Речной пароход с малой осадкой и одним широким гребным колесом на корме (как реальный «Руа-де-Бельж» длиной около 15–20 м, ходивший на дровах): такая конструкция позволяла проходить мелкие плёсы и не ломать колёса о береговые коряги. Тали — система блоков и тросов для подъёма тяжестей и натяжения снастей.</p>
+          <div class="entry-links"><span>См. также:</span> <a href="tsentralnaya-stantsiya.html">Эп. 4</a> · <a href="vverh-po-reke.html">Эп. 6</a></div>
+        </li>
+        <li class="entry" id="towson">
+          <div class="entry-top">
+            <h3>Книга Таусона</h3>
+            <span class="role">деталь</span>
+          </div>
+          <p>«Исследование некоторых вопросов морского дела» (An Inquiry into some Points of Seamanship) — вымышленно-собирательный шестидесятилетний справочник о прочности цепей и снастей, найденный Марлоу в брошенной хижине. Его «шифр» на полях оказывается русскими заметками Арлекина.</p>
+          <div class="entry-links"><span>См. также:</span> <a href="vverh-po-reke.html">Эп. 6</a> · <a href="golos-kurtsa.html">Эп. 8</a></div>
+        </li>
+        <li class="entry" id="farvater">
+          <div class="entry-top">
+            <h3>Плёс, рейд и фарватер</h3>
+            <span class="role">навигация</span>
+          </div>
+          <p>Плёс (reach) — прямой, сравнительно широкий участок реки между двумя излучинами. Дальний рейд (offing) — открытая часть моря или устья, видимая с берега. Фарватер — безопасный, достаточно глубокий проход среди мелей, камней и подводных коряг (snags).</p>
+          <div class="entry-links"><span>См. также:</span> <a href="temza.html">Эп. 1</a> · <a href="tuman-i-strely.html">Эп. 7</a></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="ref-section" data-group="history">
+      <h2>Исторические реалии и поэтика</h2>
+      <ul class="entry-grid">
+        <li class="entry" id="kongo">
+          <div class="entry-top">
+            <h3>Свободное государство Конго</h3>
+            <span class="role">история · 1885–1908</span>
+          </div>
+          <p>Личное колониальное владение бельгийского короля Леопольда II в Центральной Африке (не принадлежавшее формально самой Бельгии до 1908 года). Прикрываясь филантропическими лозунгами, администрация выстроила жесточайшую систему принудительного сбора слоновой кости, а затем каучука.</p>
+          <div class="entry-links"><span>См. также:</span> <a href="gorod-grob.html">Эп. 2</a> · <a href="marshrut.html">Маршрут</a> · <a href="posleslovie.html">Послесловие</a></div>
+        </li>
+        <li class="entry" id="grob">
+          <div class="entry-top">
+            <h3>«Гроб повапленный»</h3>
+            <span class="role">библейский образ</span>
+          </div>
+          <p>Церковнославянское выражение из Евангелия от Матфея (23:27; «повапить» — побелить, раскрасить; англ. whited sepulchre). Обозначает лицемерие: снаружи гробница чиста и красива, внутри же полна костей и тления. Так Марлоу называет столицу, где сидит правление Компании.</p>
+          <div class="entry-links"><span>См. также:</span> <a href="gorod-grob.html">Эп. 2</a> · <a href="nevesta.html">Эп. 12</a></div>
+        </li>
+        <li class="entry" id="ramka">
+          <div class="entry-top">
+            <h3>Рамочное повествование</h3>
+            <span class="role">поэтика</span>
+          </div>
+          <p>«Рассказ в рассказе»: безымянный повествователь слушает Марлоу, а Марлоу в свою очередь передаёт чужие рассказы о Курце (бухгалтера, «кирпичника», управляющего, русского, Невесты). Эта многослойная оптика создаёт дистанцию между автором и героем и подчёркивает, что истина всегда доходит до нас сквозь чужой голос.</p>
+          <div class="entry-links"><span>См. также:</span> <a href="temza.html">Эп. 1</a> · <a href="nevesta.html">Эп. 12</a></div>
+        </li>
+        <li class="entry" id="decoding">
+          <div class="entry-top">
+            <h3>Замедленное расшифровывание</h3>
+            <span class="role">поэтика</span>
+          </div>
+          <p>Термин исследователя Иэна Уотта (delayed decoding) для фирменного приёма Конрада: рассказчик сначала показывает сырое, непонятное ощущение, и лишь спустя время — его объяснение. «Маленькие палочки» оказываются стрелами, «тёплые мокрые башмаки» — кровью, «шифр» — кириллицей, а «резные шары» на столбах — человеческими головами.</p>
+          <div class="entry-links"><span>См. также:</span> <a href="razgovor-u-borta.html">Эп. 5</a> · <a href="tuman-i-strely.html">Эп. 7</a> · <a href="arlekin.html">Эп. 9</a></div>
+        </li>
+      </ul>
+    </section>
+
+    <p class="empty-msg" id="ref-empty" hidden>Ничего не найдено. Попробуйте другой запрос или откройте раздел «Все».</p>
+  </main>
+
+  <footer class="site-foot">
+    <div class="site-foot-inner">
+      <p><strong>«Сердце тьмы»</strong> (<em>Heart of Darkness</em>) — Джозеф Конрад, 1899 / 1902. Многостраничное комментированное издание-путеводитель: три части в двенадцати эпизодах, послесловие, словарь героев и мест, карта маршрута и указатель мотивов.</p>
+      <p>Английский оригинал повести находится в общественном достоянии. Страницы издания содержат подробное литературное изложение по эпизодам и ключевые фрагменты в новом редакционном переводе с издания 1902 года (с возможностью открыть оригинальный текст), а не охраняемые переводы XX–XXI веков. Тема, шрифт, прогресс чтения, закладки и цитаты сохраняются прямо в вашем браузере.</p>
+      <nav class="foot-nav" aria-label="Навигация в подвале">
+        <a href="index.html">Оглавление</a>
+        <a href="temza.html">Начать чтение</a>
+        <a href="personazhi.html">Герои и места</a>
+        <a href="marshrut.html">Маршрут</a>
+        <a href="slovar.html">Словарь и мотивы</a>
+        <a href="o-knige.html">О повести</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="backdrop" id="backdrop" hidden></div>
+  <aside class="drawer" id="toc-drawer" role="dialog" aria-modal="true" aria-label="Содержание книги" hidden>
+    <div class="drawer-head">
+      <strong>Содержание</strong>
+      <button type="button" class="icon-btn" id="drawer-close" aria-label="Закрыть содержание">✕</button>
+    </div>
+    <div class="drawer-body">
+      <p class="drawer-part">Часть I · От Темзы до Центральной станции</p>
+      <ul class="drawer-list">
+        <li><a href="temza.html" data-slug="temza"><span>1. Яхта «Нелли» и устье Темзы</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+        <li><a href="gorod-grob.html" data-slug="gorod-grob"><span>2. Карта со змеёй и «гроб повапленный»</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+        <li><a href="vneshnyaya-stantsiya.html" data-slug="vneshnyaya-stantsiya"><span>3. Берег, канонерка и роща смерти</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+        <li><a href="tsentralnaya-stantsiya.html" data-slug="tsentralnaya-stantsiya"><span>4. Двести миль и затонувший пароход</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+      </ul>
+      <p class="drawer-part">Часть II · Вверх по реке</p>
+      <ul class="drawer-list">
+        <li><a href="razgovor-u-borta.html" data-slug="razgovor-u-borta"><span>5. Подслушанный разговор</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+        <li><a href="vverh-po-reke.html" data-slug="vverh-po-reke"><span>6. К началу времён: путь вверх</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+        <li><a href="tuman-i-strely.html" data-slug="tuman-i-strely"><span>7. Белый туман и нападение</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+        <li><a href="golos-kurtsa.html" data-slug="golos-kurtsa"><span>8. Голос Курца и отчёт Обществу</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+      </ul>
+      <p class="drawer-part">Часть III · Внутренняя станция и возвращение</p>
+      <ul class="drawer-list">
+        <li><a href="arlekin.html" data-slug="arlekin"><span>9. Русский странник и колья</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+        <li><a href="vnutrennyaya-stantsiya.html" data-slug="vnutrennyaya-stantsiya"><span>10. Встреча с Курцем и ночная погоня</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+        <li><a href="poslednie-slova.html" data-slug="poslednie-slova"><span>11. Вниз по реке: последние слова</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+        <li><a href="nevesta.html" data-slug="nevesta"><span>12. Возвращение и ложь во спасение</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+      </ul>
+      <p class="drawer-part">Послесловие</p>
+      <ul class="drawer-list">
+        <li><a href="posleslovie.html" data-slug="posleslovie"><span>Послесловие. Судьба повести</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+      </ul>
+      <p class="drawer-part">Справочные разделы</p>
+      <ul class="drawer-list">
+        <li><a href="personazhi.html"><span>Герои и места</span></a></li>
+        <li><a href="marshrut.html"><span>Маршрут и хронология</span></a></li>
+        <li><a href="slovar.html"><span>Словарь и мотивы</span></a></li>
+        <li><a href="o-knige.html"><span>О повести и издании</span></a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <div class="modal" id="search-modal" role="dialog" aria-modal="true" aria-label="Поиск по изданию" hidden>
+    <div class="search-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" id="search-input" placeholder="Поиск по эпизодам, цитатам, героям и словарю…" autocomplete="off" aria-label="Запрос для поиска">
+      <button type="button" class="icon-btn" id="search-close" aria-label="Закрыть поиск">✕</button>
+    </div>
+    <div class="search-results" id="search-results"></div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/search-index.js" defer></script>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

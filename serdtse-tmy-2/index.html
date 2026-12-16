@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="ru" data-theme="light" data-fs="2" data-font="serif" data-width="normal" data-lh="normal" data-align="justify">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сердце тьмы — Джозеф Конрад — комментированное издание</title>
+  <meta name="description" content="Многостраничное издание повести Джозефа Конрада «Сердце тьмы» (1899/1902): двенадцать эпизодов, послесловие, ключевые цитаты с оригиналом, примечания, герои, карта маршрута и удобный режим чтения.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&display=swap">
+  <script>(function(){try{var r=document.documentElement,p="hod:",k=["theme","fs","font","width","lh","align"];for(var i=0;i<k.length;i++){var v=localStorage.getItem(p+k[i]);if(v)r.setAttribute("data-"+k[i],v)}}catch(e){}})();</script>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="page-home">
+  <a class="skip-link" href="#main">Перейти к тексту</a>
+  <header class="top" id="top">
+    <div class="top-inner">
+      <a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.1" opacity="0.5"/><path d="M12 2.5L14.1 9.9L21.5 12L14.1 14.1L12 21.5L9.9 14.1L2.5 12L9.9 9.9Z" fill="currentColor"/><circle cx="12" cy="12" r="1.4" fill="var(--bg)"/></svg><span>Сердце тьмы</span></a>
+      <nav class="links" aria-label="Основная навигация">
+        <a href="index.html#toc" aria-current="page">Оглавление</a>
+        <a href="personazhi.html">Герои и места</a>
+        <a href="marshrut.html">Маршрут</a>
+        <a href="slovar.html">Словарь</a>
+        <a href="o-knige.html">О повести</a>
+      </nav>
+      <div class="tools">
+        <div class="seg theme-seg-desktop" role="group" aria-label="Тема оформления">
+          <button type="button" data-set-theme="light" aria-pressed="true">Бумага</button>
+          <button type="button" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+          <button type="button" data-set-theme="night" aria-pressed="false">Ночь</button>
+        </div>
+        <div class="seg fs-seg-desktop" role="group" aria-label="Размер шрифта">
+          <button type="button" data-fs-step="-1" aria-label="Уменьшить шрифт" title="Уменьшить шрифт">А−</button>
+          <button type="button" data-fs-step="1" aria-label="Увеличить шрифт" title="Увеличить шрифт">А+</button>
+        </div>
+        <button type="button" class="icon-btn aa-btn" id="aa-btn" aria-expanded="false" aria-controls="aa-pop" aria-label="Настройки чтения" title="Настройки чтения">Аа</button>
+        <button type="button" class="icon-btn" data-open-search aria-label="Поиск по изданию" title="Поиск по изданию (/)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+        <button type="button" class="icon-btn menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mobile-nav" aria-label="Открыть меню"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+
+      <div class="popover" id="aa-pop" role="dialog" aria-label="Настройки чтения" hidden>
+        <div class="pop-head">
+          <strong>Настройки чтения</strong>
+          <button type="button" class="pop-reset" id="prefs-reset">Сбросить</button>
+        </div>
+        <div class="pop-row">
+          <span class="pop-label"><span>Тема</span></span>
+          <div class="seg" role="group" aria-label="Выбор темы">
+            <button type="button" data-set-theme="light" aria-pressed="true">Бумага</button>
+            <button type="button" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+            <button type="button" data-set-theme="night" aria-pressed="false">Ночь</button>
+          </div>
+        </div>
+        <div class="pop-row">
+          <span class="pop-label"><span>Размер шрифта</span><span id="fs-val">100%</span></span>
+          <div class="seg" role="group" aria-label="Изменить размер шрифта">
+            <button type="button" data-fs-step="-1">А− мельче</button>
+            <button type="button" data-fs-step="1">А+ крупнее</button>
+          </div>
+        </div>
+        <div class="pop-row">
+          <span class="pop-label"><span>Шрифт</span></span>
+          <div class="seg" role="group" aria-label="Гарнитура">
+            <button type="button" data-set-font="serif" aria-pressed="true">Книжный</button>
+            <button type="button" data-set-font="sans" aria-pressed="false">Без засечек</button>
+          </div>
+        </div>
+        <div class="pop-row">
+          <span class="pop-label"><span>Ширина полосы</span></span>
+          <div class="seg" role="group" aria-label="Ширина текста">
+            <button type="button" data-set-width="narrow" aria-pressed="false">Узкая</button>
+            <button type="button" data-set-width="normal" aria-pressed="true">Обычная</button>
+            <button type="button" data-set-width="wide" aria-pressed="false">Широкая</button>
+          </div>
+        </div>
+        <div class="pop-row">
+          <span class="pop-label"><span>Межстрочный интервал</span></span>
+          <div class="seg" role="group" aria-label="Интервал">
+            <button type="button" data-set-lh="tight" aria-pressed="false">Плотный</button>
+            <button type="button" data-set-lh="normal" aria-pressed="true">Обычный</button>
+            <button type="button" data-set-lh="loose" aria-pressed="false">Свободный</button>
+          </div>
+        </div>
+        <div class="pop-row">
+          <span class="pop-label"><span>Выравнивание</span></span>
+          <div class="seg" role="group" aria-label="Выравнивание текста">
+            <button type="button" data-set-align="justify" aria-pressed="true">По ширине</button>
+            <button type="button" data-set-align="left" aria-pressed="false">Слева</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Мобильная навигация" hidden>
+      <a href="index.html">Титульная страница</a>
+      <a href="index.html#toc" aria-current="page">Оглавление</a>
+      <a href="personazhi.html">Герои и места</a>
+      <a href="marshrut.html">Маршрут</a>
+      <a href="slovar.html">Словарь</a>
+      <a href="o-knige.html">О повести</a>
+    </nav>
+  </header>
+
+  <main class="home" id="main">
+    <section class="hero">
+      <div>
+        <p class="author">Джозеф Конрад</p>
+        <h1>Сердце тьмы</h1>
+        <p class="orig-title">Heart of Darkness · 1899 (журнал) / 1902 (книга)</p>
+        <p class="lead">Многостраничное комментированное издание повести: три части, разделённые на двенадцать эпизодов — от сумерек на Темзе и «города-гробницы» до Внутренней станции Курца, — и послесловие о судьбе текста. Внутри — ключевые фрагменты с оригиналом 1902 года, примечания прямо при чтении, закладки, поиск и три темы оформления.</p>
+        <blockquote class="epi">
+          <p>«И это тоже, — сказал вдруг Марлоу, — было когда-то одним из тёмных мест земли».</p>
+          <footer>Часть I · на борту яхты «Нелли»</footer>
+        </blockquote>
+        <div class="cta">
+          <a class="btn main" href="temza.html">Читать с начала →</a>
+          <a class="btn" href="#toc">Оглавление</a>
+          <a class="btn subtle" href="personazhi.html">Герои и места</a>
+        </div>
+      </div>
+      <figure class="plate">
+        <div class="plate-frame">
+          <img src="images/cover-river.jpg" alt="Извилистая тропическая река в утреннем тумане среди высоких джунглей и крошечный речной пароход, идущий к тусклому низкому солнцу" width="1024" height="1536">
+        </div>
+        <figcaption>Фронтиспис · «…огромная змея, развернувшая свои кольца»</figcaption>
+      </figure>
+    </section>
+
+    <section class="book-strip" aria-label="Сведения об издании">
+      <div class="stat">
+        <span class="stat-val">3 части · 12 эпизодов</span>
+        <span class="stat-lbl">и послесловие о судьбе текста</span>
+      </div>
+      <div class="stat">
+        <span class="stat-val">~88 мин</span>
+        <span class="stat-lbl">спокойного чтения с примечаниями</span>
+      </div>
+      <div class="stat">
+        <span class="stat-val">4 справочника</span>
+        <span class="stat-lbl">герои, маршрут, словарь, о повести</span>
+      </div>
+      <div class="stat">
+        <span class="stat-val" id="stat-read">0 из 13</span>
+        <span class="stat-lbl">прочитано глав</span>
+        <div class="mini-meter" aria-hidden="true"><span id="stat-meter"></span></div>
+      </div>
+    </section>
+
+    <section class="resume" id="resume" aria-label="Продолжить чтение" hidden></section>
+
+    <section class="mine" id="mine" aria-label="Мои закладки и цитаты" hidden>
+      <div class="mine-head">
+        <h2>Мои закладки и цитаты</h2>
+        <a href="o-knige.html#data" style="font-family:var(--font-sans);font-size:.78rem">Экспорт и управление</a>
+      </div>
+      <div id="bm-wrap" hidden>
+        <p class="mine-sub">Закладки</p>
+        <ul id="bm-list"></ul>
+      </div>
+      <div id="q-wrap" hidden>
+        <p class="mine-sub">Сохранённые цитаты</p>
+        <ul id="q-list"></ul>
+      </div>
+    </section>
+
+    <section class="toc" id="toc">
+      <div class="toc-head">
+        <h2>Оглавление</h2>
+        <div class="chips" role="group" aria-label="Фильтр по частям">
+          <button type="button" class="chip" data-filter="all" aria-pressed="true">Все (13)</button>
+          <button type="button" class="chip" data-filter="p1" aria-pressed="false">Часть I</button>
+          <button type="button" class="chip" data-filter="p2" aria-pressed="false">Часть II</button>
+          <button type="button" class="chip" data-filter="p3" aria-pressed="false">Часть III</button>
+          <button type="button" class="chip" data-filter="fin" aria-pressed="false">Послесловие</button>
+        </div>
+      </div>
+
+      <section class="toc-group" data-group="p1">
+        <div class="toc-group-head">
+          <h3><span class="roman">I.</span>От Темзы до Центральной станции</h3>
+          <span class="toc-group-note">4 эпизода · февраль 1899</span>
+        </div>
+        <ol>
+          <li>
+            <a href="temza.html" data-slug="temza">
+              <span class="card-top">
+                <span class="card-num">Эпизод 01 · ~7 мин</span>
+                <span class="card-badges"></span>
+              </span>
+              <span class="t">Яхта «Нелли» и устье Темзы</span>
+              <span class="s">В сумерках на Темзе пятеро спутников ждут смены течения. Над Лондоном сгущается мрак, и Марлоу произносит: и это место когда-то было одним из тёмных углов земли.</span>
+              <span class="k">Устье Темзы, близ Грейвсенда</span>
+              <span class="card-bar" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a href="gorod-grob.html" data-slug="gorod-grob">
+              <span class="card-top">
+                <span class="card-num">Эпизод 02 · ~8 мин</span>
+                <span class="card-badges"></span>
+              </span>
+              <span class="t">Карта со змеёй и «гроб повапленный»</span>
+              <span class="s">Река на карте завораживает Марлоу, как змея птицу. Через тётушку он получает место убитого капитана и едет в безмолвный европейский город подписывать контракт.</span>
+              <span class="k">Лондон и столица на континенте (Брюссель)</span>
+              <span class="card-bar" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a href="vneshnyaya-stantsiya.html" data-slug="vneshnyaya-stantsiya">
+              <span class="card-top">
+                <span class="card-num">Эпизод 03 · ~7 мин</span>
+                <span class="card-badges"></span>
+              </span>
+              <span class="t">Берег, канонерка и роща смерти</span>
+              <span class="s">После месяца вдоль однообразного берега Марлоу сходит на Внешней станции. Рядом с рощей, где умирают истощённые рабочие, сидит щеголеватый бухгалтер — и впервые называет имя Курца.</span>
+              <span class="k">Атлантическое побережье и Внешняя станция</span>
+              <span class="card-bar" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a href="tsentralnaya-stantsiya.html" data-slug="tsentralnaya-stantsiya">
+              <span class="card-top">
+                <span class="card-num">Эпизод 04 · ~8 мин</span>
+                <span class="card-badges"></span>
+              </span>
+              <span class="t">Двести миль пешком и затонувший пароход</span>
+              <span class="s">Добравшись до Центральной станции, Марлоу узнаёт, что его пароход лежит на дне. Месяцы ожидания заклёпок проходят среди «паломников», интриг и растущего мифа о Курце.</span>
+              <span class="k">Тропа в обход порогов и Центральная станция</span>
+              <span class="card-bar" aria-hidden="true"></span>
+            </a>
+          </li>
+        </ol>
+      </section>
+      <section class="toc-group" data-group="p2">
+        <div class="toc-group-head">
+          <h3><span class="roman">II.</span>Вверх по реке</h3>
+          <span class="toc-group-note">4 эпизода · март 1899</span>
+        </div>
+        <ol>
+          <li>
+            <a href="razgovor-u-borta.html" data-slug="razgovor-u-borta">
+              <span class="card-top">
+                <span class="card-num">Эпизод 05 · ~5 мин</span>
+                <span class="card-badges"></span>
+              </span>
+              <span class="t">Подслушанный разговор и уход «Эльдорадо»</span>
+              <span class="s">Лёжа на палубе, Марлоу невольно слышит разговор управляющего с дядей. Из обрывков фраз впервые проступает живой облик Курца — и холодный расчёт тех, кто ждёт его гибели.</span>
+              <span class="k">Центральная станция, берег реки</span>
+              <span class="card-bar" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a href="vverh-po-reke.html" data-slug="vverh-po-reke">
+              <span class="card-top">
+                <span class="card-num">Эпизод 06 · ~6 мин</span>
+                <span class="card-badges"></span>
+              </span>
+              <span class="t">К началу времён: путь вверх по реке</span>
+              <span class="s">Пароход медленно ползёт вглубь безмолвия. В пятидесяти милях от станции Курца Марлоу находит поленницу дров, дощечку «Подходите осторожно» и потрёпанный том Таусона.</span>
+              <span class="k">Верхнее течение реки, брошенная хижина</span>
+              <span class="card-bar" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a href="tuman-i-strely.html" data-slug="tuman-i-strely">
+              <span class="card-top">
+                <span class="card-num">Эпизод 07 · ~7 мин</span>
+                <span class="card-badges"></span>
+              </span>
+              <span class="t">Белый туман и нападение в восьми милях</span>
+              <span class="s">На рассвете пароход тонет в тёплом белом тумане, более слепом, чем ночь. Когда мгла редеет, из чащи летят стрелы, у штурвала гибнет рулевой, а спасает судно не стрельба, а паровой гудок.</span>
+              <span class="k">В восьми — полутора милях ниже Внутренней станции</span>
+              <span class="card-bar" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a href="golos-kurtsa.html" data-slug="golos-kurtsa">
+              <span class="card-top">
+                <span class="card-num">Эпизод 08 · ~7 мин</span>
+                <span class="card-badges"></span>
+              </span>
+              <span class="t">Голос Курца и отчёт Обществу</span>
+              <span class="s">Решив, что Курц уже мёртв, Марлоу забегает вперёд и рассказывает о главном даре Курца — его голосе — и о знаменитом докладе с припиской внизу последней страницы. А за поворотом открывается станция.</span>
+              <span class="k">Палуба «Нелли» (отступление) и причал Внутренней станции</span>
+              <span class="card-bar" aria-hidden="true"></span>
+            </a>
+          </li>
+        </ol>
+      </section>
+      <section class="toc-group" data-group="p3">
+        <div class="toc-group-head">
+          <h3><span class="roman">III.</span>Внутренняя станция и возвращение</h3>
+          <span class="toc-group-note">4 эпизода · апрель 1899</span>
+        </div>
+        <ol>
+          <li>
+            <a href="arlekin.html" data-slug="arlekin">
+              <span class="card-top">
+                <span class="card-num">Эпизод 09 · ~7 мин</span>
+                <span class="card-badges"></span>
+              </span>
+              <span class="t">Русский странник и колья вокруг дома</span>
+              <span class="s">Марлоу слушает восторженный рассказ русского юноши, которого Курц однажды едва не застрелил за горсть кости, и наводит бинокль на столбы вокруг дома.</span>
+              <span class="k">Внутренняя станция, палуба парохода</span>
+              <span class="card-bar" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a href="vnutrennyaya-stantsiya.html" data-slug="vnutrennyaya-stantsiya">
+              <span class="card-top">
+                <span class="card-num">Эпизод 10 · ~7 мин</span>
+                <span class="card-badges"></span>
+              </span>
+              <span class="t">Встреча с Курцем и ночная погоня</span>
+              <span class="s">Управляющий осуждает Курца не за жестокость, а за «несостоятельный метод». Ночью Курц исчезает из каюты, и Марлоу один настигает его в тридцати ярдах от костров.</span>
+              <span class="k">Внутренняя станция, берег и ночная поляна</span>
+              <span class="card-bar" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a href="poslednie-slova.html" data-slug="poslednie-slova">
+              <span class="card-top">
+                <span class="card-num">Эпизод 11 · ~6 мин</span>
+                <span class="card-badges"></span>
+              </span>
+              <span class="t">Вниз по реке: последние слова</span>
+              <span class="s">Течение несёт пароход назад вдвое быстрее. Однажды вечером у гаснущей свечи Курц подводит итог своей жизни, а вскоре сам Марлоу оказывается на пороге смерти.</span>
+              <span class="k">Пароход на обратном пути вниз по реке</span>
+              <span class="card-bar" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a href="nevesta.html" data-slug="nevesta">
+              <span class="card-top">
+                <span class="card-num">Эпизод 12 · ~7 мин</span>
+                <span class="card-badges"></span>
+              </span>
+              <span class="t">Возвращение и ложь во спасение</span>
+              <span class="s">В Европе Марлоу раздаёт бумаги Курца, оторвав страшную приписку, и идёт к его Невесте. Человек, ненавидящий ложь, произносит главную ложь своей жизни — а на Темзе уже начался отлив.</span>
+              <span class="k">Столица на континенте и снова устье Темзы</span>
+              <span class="card-bar" aria-hidden="true"></span>
+            </a>
+          </li>
+        </ol>
+      </section>
+      <section class="toc-group" data-group="fin">
+        <div class="toc-group-head">
+          <h3>Послесловие</h3>
+          <span class="toc-group-note">история текста и наследие</span>
+        </div>
+        <ol class="single">
+          <li>
+            <a href="posleslovie.html" data-slug="posleslovie">
+              <span class="card-top">
+                <span class="card-num">Послесловие · ~6 мин</span>
+                <span class="card-badges"></span>
+              </span>
+              <span class="t">Судьба повести: от 1899 года до наших дней</span>
+              <span class="s">Как небольшая журнальная повесть за столетие стала и главным обвинением колониализму, и предметом самого острого постколониального спора, и источником великих фильмов и поэм.</span>
+              <span class="k">История текста, критика и наследие</span>
+              <span class="card-bar" aria-hidden="true"></span>
+            </a>
+          </li>
+        </ol>
+      </section>
+    </section>
+
+    <section class="companions" aria-label="Справочные разделы">
+      <h2>Спутник читателя</h2>
+      <div class="comp-grid">
+        <a class="comp-card" href="personazhi.html">
+          <span class="comp-k">Указатель</span>
+          <strong>Герои и места</strong>
+          <span>Все действующие лица, их реальные прототипы и шесть ключевых пространств повести.</span>
+        </a>
+        <a class="comp-card" href="marshrut.html">
+          <span class="comp-k">Карта и даты</span>
+          <strong>Маршрут и хронология</strong>
+          <span>Девять остановок от Темзы до Стэнли-Фолс и хроника поездки Конрада 1890 года.</span>
+        </a>
+        <a class="comp-card" href="slovar.html">
+          <span class="comp-k">Комментарий</span>
+          <strong>Словарь и мотивы</strong>
+          <span>Морские термины, исторические реалии, символы и приёмы поэтики Конрада.</span>
+        </a>
+        <a class="comp-card" href="o-knige.html">
+          <span class="comp-k">Контекст</span>
+          <strong>О повести и издании</strong>
+          <span>Биография автора, прототипы Курца, русские переводы и экспорт ваших заметок.</span>
+        </a>
+      </div>
+    </section>
+
+    <p class="note-about">В оригинале повесть Конрада состоит из трёх не озаглавленных частей (I, II, III); деление каждой части на четыре эпизода — редакционное, для удобства неспешного чтения. Каждая страница объединяет подробное литературное изложение эпизода, подлинные ключевые фрагменты в новом переводе с английского оригинала 1902 года, всплывающие примечания, заметки «На полях» и ссылки на героев и мотивы.</p>
+  </main>
+
+  <footer class="site-foot">
+    <div class="site-foot-inner">
+      <p><strong>«Сердце тьмы»</strong> (<em>Heart of Darkness</em>) — Джозеф Конрад, 1899 / 1902. Многостраничное комментированное издание-путеводитель: три части в двенадцати эпизодах, послесловие, словарь героев и мест, карта маршрута и указатель мотивов.</p>
+      <p>Английский оригинал повести находится в общественном достоянии. Страницы издания содержат подробное литературное изложение по эпизодам и ключевые фрагменты в новом редакционном переводе с издания 1902 года (с возможностью открыть оригинальный текст), а не охраняемые переводы XX–XXI веков. Тема, шрифт, прогресс чтения, закладки и цитаты сохраняются прямо в вашем браузере.</p>
+      <nav class="foot-nav" aria-label="Навигация в подвале">
+        <a href="index.html">Оглавление</a>
+        <a href="temza.html">Начать чтение</a>
+        <a href="personazhi.html">Герои и места</a>
+        <a href="marshrut.html">Маршрут</a>
+        <a href="slovar.html">Словарь и мотивы</a>
+        <a href="o-knige.html">О повести</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="backdrop" id="backdrop" hidden></div>
+  <aside class="drawer" id="toc-drawer" role="dialog" aria-modal="true" aria-label="Содержание книги" hidden>
+    <div class="drawer-head">
+      <strong>Содержание</strong>
+      <button type="button" class="icon-btn" id="drawer-close" aria-label="Закрыть содержание">✕</button>
+    </div>
+    <div class="drawer-body">
+      <p class="drawer-part">Часть I · От Темзы до Центральной станции</p>
+      <ul class="drawer-list">
+        <li><a href="temza.html" data-slug="temza"><span>1. Яхта «Нелли» и устье Темзы</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+        <li><a href="gorod-grob.html" data-slug="gorod-grob"><span>2. Карта со змеёй и «гроб повапленный»</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+        <li><a href="vneshnyaya-stantsiya.html" data-slug="vneshnyaya-stantsiya"><span>3. Берег, канонерка и роща смерти</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+        <li><a href="tsentralnaya-stantsiya.html" data-slug="tsentralnaya-stantsiya"><span>4. Двести миль и затонувший пароход</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+      </ul>
+      <p class="drawer-part">Часть II · Вверх по реке</p>
+      <ul class="drawer-list">
+        <li><a href="razgovor-u-borta.html" data-slug="razgovor-u-borta"><span>5. Подслушанный разговор</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+        <li><a href="vverh-po-reke.html" data-slug="vverh-po-reke"><span>6. К началу времён: путь вверх</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+        <li><a href="tuman-i-strely.html" data-slug="tuman-i-strely"><span>7. Белый туман и нападение</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+        <li><a href="golos-kurtsa.html" data-slug="golos-kurtsa"><span>8. Голос Курца и отчёт Обществу</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+      </ul>
+      <p class="drawer-part">Часть III · Внутренняя станция и возвращение</p>
+      <ul class="drawer-list">
+        <li><a href="arlekin.html" data-slug="arlekin"><span>9. Русский странник и колья</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+        <li><a href="vnutrennyaya-stantsiya.html" data-slug="vnutrennyaya-stantsiya"><span>10. Встреча с Курцем и ночная погоня</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+        <li><a href="poslednie-slova.html" data-slug="poslednie-slova"><span>11. Вниз по реке: последние слова</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+        <li><a href="nevesta.html" data-slug="nevesta"><span>12. Возвращение и ложь во спасение</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+      </ul>
+      <p class="drawer-part">Послесловие</p>
+      <ul class="drawer-list">
+        <li><a href="posleslovie.html" data-slug="posleslovie"><span>Послесловие. Судьба повести</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+      </ul>
+      <p class="drawer-part">Справочные разделы</p>
+      <ul class="drawer-list">
+        <li><a href="personazhi.html"><span>Герои и места</span></a></li>
+        <li><a href="marshrut.html"><span>Маршрут и хронология</span></a></li>
+        <li><a href="slovar.html"><span>Словарь и мотивы</span></a></li>
+        <li><a href="o-knige.html"><span>О повести и издании</span></a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <div class="modal" id="search-modal" role="dialog" aria-modal="true" aria-label="Поиск по изданию" hidden>
+    <div class="search-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" id="search-input" placeholder="Поиск по эпизодам, цитатам, героям и словарю…" autocomplete="off" aria-label="Запрос для поиска">
+      <button type="button" class="icon-btn" id="search-close" aria-label="Закрыть поиск">✕</button>
+    </div>
+    <div class="search-results" id="search-results"></div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/search-index.js" defer></script>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

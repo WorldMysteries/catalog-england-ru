@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="ru" data-theme="light" data-fs="2" data-font="serif" data-width="normal" data-lh="normal" data-align="justify">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Маршрут и хронология — Сердце тьмы — Джозеф Конрад</title>
+  <meta name="description" content="Интерактивная схема путешествия Марлоу от устья Темзы и Брюсселя до Внутренней станции Курца и хронология поездки Джозефа Конрада в Конго в 1890 году.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&display=swap">
+  <script>(function(){try{var r=document.documentElement,p="hod:",k=["theme","fs","font","width","lh","align"];for(var i=0;i<k.length;i++){var v=localStorage.getItem(p+k[i]);if(v)r.setAttribute("data-"+k[i],v)}}catch(e){}})();</script>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к тексту</a>
+  <header class="top" id="top">
+    <div class="top-inner">
+      <a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.1" opacity="0.5"/><path d="M12 2.5L14.1 9.9L21.5 12L14.1 14.1L12 21.5L9.9 14.1L2.5 12L9.9 9.9Z" fill="currentColor"/><circle cx="12" cy="12" r="1.4" fill="var(--bg)"/></svg><span>Сердце тьмы</span></a>
+      <nav class="links" aria-label="Основная навигация">
+        <a href="index.html#toc">Оглавление</a>
+        <a href="personazhi.html">Герои и места</a>
+        <a href="marshrut.html" aria-current="page">Маршрут</a>
+        <a href="slovar.html">Словарь</a>
+        <a href="o-knige.html">О повести</a>
+      </nav>
+      <div class="tools">
+        <div class="seg theme-seg-desktop" role="group" aria-label="Тема оформления">
+          <button type="button" data-set-theme="light" aria-pressed="true">Бумага</button>
+          <button type="button" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+          <button type="button" data-set-theme="night" aria-pressed="false">Ночь</button>
+        </div>
+        <div class="seg fs-seg-desktop" role="group" aria-label="Размер шрифта">
+          <button type="button" data-fs-step="-1" aria-label="Уменьшить шрифт" title="Уменьшить шрифт">А−</button>
+          <button type="button" data-fs-step="1" aria-label="Увеличить шрифт" title="Увеличить шрифт">А+</button>
+        </div>
+        <button type="button" class="icon-btn aa-btn" id="aa-btn" aria-expanded="false" aria-controls="aa-pop" aria-label="Настройки чтения" title="Настройки чтения">Аа</button>
+        <button type="button" class="icon-btn" data-open-search aria-label="Поиск по изданию" title="Поиск по изданию (/)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+        <button type="button" class="icon-btn menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mobile-nav" aria-label="Открыть меню"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+
+      <div class="popover" id="aa-pop" role="dialog" aria-label="Настройки чтения" hidden>
+        <div class="pop-head">
+          <strong>Настройки чтения</strong>
+          <button type="button" class="pop-reset" id="prefs-reset">Сбросить</button>
+        </div>
+        <div class="pop-row">
+          <span class="pop-label"><span>Тема</span></span>
+          <div class="seg" role="group" aria-label="Выбор темы">
+            <button type="button" data-set-theme="light" aria-pressed="true">Бумага</button>
+            <button type="button" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+            <button type="button" data-set-theme="night" aria-pressed="false">Ночь</button>
+          </div>
+        </div>
+        <div class="pop-row">
+          <span class="pop-label"><span>Размер шрифта</span><span id="fs-val">100%</span></span>
+          <div class="seg" role="group" aria-label="Изменить размер шрифта">
+            <button type="button" data-fs-step="-1">А− мельче</button>
+            <button type="button" data-fs-step="1">А+ крупнее</button>
+          </div>
+        </div>
+        <div class="pop-row">
+          <span class="pop-label"><span>Шрифт</span></span>
+          <div class="seg" role="group" aria-label="Гарнитура">
+            <button type="button" data-set-font="serif" aria-pressed="true">Книжный</button>
+            <button type="button" data-set-font="sans" aria-pressed="false">Без засечек</button>
+          </div>
+        </div>
+        <div class="pop-row">
+          <span class="pop-label"><span>Ширина полосы</span></span>
+          <div class="seg" role="group" aria-label="Ширина текста">
+            <button type="button" data-set-width="narrow" aria-pressed="false">Узкая</button>
+            <button type="button" data-set-width="normal" aria-pressed="true">Обычная</button>
+            <button type="button" data-set-width="wide" aria-pressed="false">Широкая</button>
+          </div>
+        </div>
+        <div class="pop-row">
+          <span class="pop-label"><span>Межстрочный интервал</span></span>
+          <div class="seg" role="group" aria-label="Интервал">
+            <button type="button" data-set-lh="tight" aria-pressed="false">Плотный</button>
+            <button type="button" data-set-lh="normal" aria-pressed="true">Обычный</button>
+            <button type="button" data-set-lh="loose" aria-pressed="false">Свободный</button>
+          </div>
+        </div>
+        <div class="pop-row">
+          <span class="pop-label"><span>Выравнивание</span></span>
+          <div class="seg" role="group" aria-label="Выравнивание текста">
+            <button type="button" data-set-align="justify" aria-pressed="true">По ширине</button>
+            <button type="button" data-set-align="left" aria-pressed="false">Слева</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Мобильная навигация" hidden>
+      <a href="index.html">Титульная страница</a>
+      <a href="index.html#toc">Оглавление</a>
+      <a href="personazhi.html">Герои и места</a>
+      <a href="marshrut.html" aria-current="page">Маршрут</a>
+      <a href="slovar.html">Словарь</a>
+      <a href="o-knige.html">О повести</a>
+    </nav>
+  </header>
+
+  <main class="ref-page" id="main">
+    <header class="ref-head">
+      <p class="where"><a href="index.html">Оглавление</a> <span class="sep">/</span> <span>Карта и даты</span></p>
+      <h1>Маршрут и хронология</h1>
+      <p class="lead">Конрад ни разу не называет в повести ни Брюссель, ни реку Конго, ни Матади, ни Киншасу. Схема ниже сопоставляет девять вех путешествия Марлоу с подлинными местами экспедиции самого Конрада летом и осенью 1890 года. Нажмите на любую точку, чтобы прочесть подробности.</p>
+    </header>
+
+    <section aria-label="Интерактивная схема маршрута">
+      <div class="map-wrap">
+        <svg class="map-svg" viewBox="0 0 900 420" role="img" aria-label="Схематическая карта пути Марлоу: врезка Европы (Темза и Брюссель) и большая дуга реки Конго от Атлантического океана до Внутренней станции">
+          <defs>
+            <clipPath id="inset-clip">
+              <rect x="18" y="18" width="212" height="148" rx="6"/>
+            </clipPath>
+          </defs>
+
+          <!-- Материк (Центральная Африка, схематично) -->
+          <path class="m-land" d="M 160,0 L 900,0 L 900,420 L 210,420 C 195,385 188,355 198,332 C 175,318 168,295 158,260 C 145,210 152,145 170,95 C 178,60 168,25 160,0 Z"/>
+          <!-- Пояс экваториального леса -->
+          <path class="m-forest" d="M 380,220 C 420,120 530,55 680,68 C 790,78 860,130 885,220 C 865,295 765,335 640,315 C 520,295 430,285 380,220 Z"/>
+
+          <!-- Картографическая сетка и линия экватора -->
+          <g opacity="0.65">
+            <line class="m-grid" x1="0" y1="185" x2="900" y2="185"/>
+            <line class="m-grid" x1="0" y1="310" x2="900" y2="310"/>
+            <line class="m-grid" x1="260" y1="0" x2="260" y2="420"/>
+            <line class="m-grid" x1="520" y1="0" x2="520" y2="420"/>
+            <line class="m-grid" x1="740" y1="0" x2="740" y2="420"/>
+          </g>
+
+          <!-- Географические подписи -->
+          <text class="m-label" x="268" y="177">Экватор 0°</text>
+          <text class="m-label" x="24" y="388">Атлантический</text>
+          <text class="m-label" x="24" y="403">океан</text>
+          <text class="m-label" x="595" y="206" text-anchor="middle">Бассейн великой реки</text>
+          <text class="m-label" x="595" y="221" text-anchor="middle">(Свободное гос-во Конго)</text>
+          <text class="m-label" x="880" y="403" text-anchor="end">Схема без масштаба</text>
+
+          <!-- Морской путь от Европы к устью -->
+          <path class="m-sea-route" d="M 122,168 C 98,212 104,248 132,280 C 154,306 184,322 245,325"/>
+
+          <!-- Великая река (дуга-змея Конго) -->
+          <path class="m-river" stroke-width="5.5" d="M 188,325 C 215,326 232,326 245,325 C 295,318 360,292 432,252 C 470,228 492,188 532,155 C 578,118 655,108 722,148 C 765,172 792,192 806,205 C 824,232 830,285 820,350"/>
+          <!-- Притоки (тонкие) -->
+          <path class="m-river" stroke-width="1.8" opacity="0.5" d="M 482,202 C 476,145 488,92 520,52"/>
+          <path class="m-river" stroke-width="1.8" opacity="0.5" d="M 455,238 C 520,255 585,302 635,368"/>
+          <path class="m-river" stroke-width="1.6" opacity="0.45" d="M 700,136 C 745,100 800,94 855,103"/>
+
+          <!-- Пеший переход в обход порогов -->
+          <path class="m-land-route" d="M 245,325 C 290,340 318,308 342,290 C 375,266 402,268 432,252"/>
+
+          <!-- Подписи точек на основной карте -->
+          <text class="m-place" x="112" y="284" text-anchor="end">Устье / Бома</text>
+          <text class="m-place" x="245" y="356" text-anchor="middle">Внешняя ст.</text>
+          <text class="m-place" x="346" y="325" text-anchor="middle">200 миль</text>
+          <text class="m-place" x="436" y="286" text-anchor="middle">Центральная ст.</text>
+          <text class="m-place" x="621" y="99" text-anchor="middle">Хижина (50 миль)</text>
+          <text class="m-place" x="742" y="144" text-anchor="start">Туман (8 миль)</text>
+          <text class="m-place" x="798" y="238" text-anchor="end">Внутренняя ст.</text>
+
+          <!-- Врезка: Европа -->
+          <g>
+            <g clip-path="url(#inset-clip)">
+              <rect class="m-inset-box" x="18" y="18" width="212" height="148" rx="6"/>
+              <path class="m-land" d="M 28,28 L 96,28 C 102,52 110,72 95,88 C 72,96 50,94 34,86 C 42,64 34,46 28,28 Z"/>
+              <path class="m-land" d="M 118,168 C 115,134 126,108 150,92 C 175,76 202,68 232,66 L 232,168 Z"/>
+              <path class="m-sea-route" d="M 82,78 C 112,84 134,96 158,108"/>
+            </g>
+            <rect x="18" y="18" width="212" height="148" rx="6" fill="none" stroke="var(--line-strong)" stroke-width="1.2"/>
+            <text class="m-label" x="28" y="154">Врезка · Европа</text>
+            <text class="m-place" x="34" y="56">Темза</text>
+            <text class="m-place" x="150" y="136">Брюссель</text>
+          </g>
+
+          <!-- Роза ветров -->
+          <g transform="translate(852,50)" opacity="0.65">
+            <circle r="18" fill="none" stroke="var(--line-strong)" stroke-width="1"/>
+            <path d="M0,-16 L3.5,-3.5 L16,0 L3.5,3.5 L0,16 L-3.5,3.5 L-16,0 L-3.5,-3.5 Z" fill="var(--brass)"/>
+            <text class="m-label" x="0" y="-22" text-anchor="middle">С</text>
+          </g>
+
+        <g class="m-stop" data-stop-idx="0" role="button" tabindex="0" aria-pressed="true" aria-label="Точка 1: Устье Темзы, яхта «Нелли»">
+          <circle class="halo" cx="82" cy="78" r="18"/>
+          <circle class="pin" cx="82" cy="78" r="11.5"/>
+          <text class="num" x="82" y="78">1</text>
+        </g>
+        <g class="m-stop" data-stop-idx="1" role="button" tabindex="0" aria-pressed="false" aria-label="Точка 2: «Город-гробница» — контора Компании">
+          <circle class="halo" cx="158" cy="108" r="18"/>
+          <circle class="pin" cx="158" cy="108" r="11.5"/>
+          <text class="num" x="158" y="108">2</text>
+        </g>
+        <g class="m-stop" data-stop-idx="2" role="button" tabindex="0" aria-pressed="false" aria-label="Точка 3: Атлантический берег и устье реки">
+          <circle class="halo" cx="132" cy="280" r="18"/>
+          <circle class="pin" cx="132" cy="280" r="11.5"/>
+          <text class="num" x="132" y="280">3</text>
+        </g>
+        <g class="m-stop" data-stop-idx="3" role="button" tabindex="0" aria-pressed="false" aria-label="Точка 4: Внешняя станция">
+          <circle class="halo" cx="245" cy="325" r="18"/>
+          <circle class="pin" cx="245" cy="325" r="11.5"/>
+          <text class="num" x="245" y="325">4</text>
+        </g>
+        <g class="m-stop" data-stop-idx="4" role="button" tabindex="0" aria-pressed="false" aria-label="Точка 5: Пеший переход в обход порогов">
+          <circle class="halo" cx="342" cy="290" r="18"/>
+          <circle class="pin" cx="342" cy="290" r="11.5"/>
+          <text class="num" x="342" y="290">5</text>
+        </g>
+        <g class="m-stop" data-stop-idx="5" role="button" tabindex="0" aria-pressed="false" aria-label="Точка 6: Центральная станция">
+          <circle class="halo" cx="432" cy="252" r="18"/>
+          <circle class="pin" cx="432" cy="252" r="11.5"/>
+          <text class="num" x="432" y="252">6</text>
+        </g>
+        <g class="m-stop" data-stop-idx="6" role="button" tabindex="0" aria-pressed="false" aria-label="Точка 7: Тростниковая хижина с дровами">
+          <circle class="halo" cx="621" cy="123" r="18"/>
+          <circle class="pin" cx="621" cy="123" r="11.5"/>
+          <text class="num" x="621" y="123">7</text>
+        </g>
+        <g class="m-stop" data-stop-idx="7" role="button" tabindex="0" aria-pressed="false" aria-label="Точка 8: Стоянка в тумане и узкая протока">
+          <circle class="halo" cx="722" cy="148" r="18"/>
+          <circle class="pin" cx="722" cy="148" r="11.5"/>
+          <text class="num" x="722" y="148">8</text>
+        </g>
+        <g class="m-stop" data-stop-idx="8" role="button" tabindex="0" aria-pressed="false" aria-label="Точка 9: Внутренняя станция Курца">
+          <circle class="halo" cx="806" cy="205" r="18"/>
+          <circle class="pin" cx="806" cy="205" r="11.5"/>
+          <text class="num" x="806" y="205">9</text>
+        </g>
+        </svg>
+
+        <div class="map-legend">
+          <span><i class="leg-line"></i> Речной путь (пароход)</span>
+          <span><i class="leg-line sea"></i> Морской переход</span>
+          <span><i class="leg-line foot"></i> Пеший караван в обход порогов</span>
+        </div>
+      </div>
+
+      <div class="stop-tabs" role="group" aria-label="Быстрый выбор точки маршрута">
+      <button type="button" class="chip" data-stop-idx="0" aria-pressed="true">1. Темза</button>
+      <button type="button" class="chip" data-stop-idx="1" aria-pressed="false">2. Брюссель</button>
+      <button type="button" class="chip" data-stop-idx="2" aria-pressed="false">3. Побережье</button>
+      <button type="button" class="chip" data-stop-idx="3" aria-pressed="false">4. Внешняя ст.</button>
+      <button type="button" class="chip" data-stop-idx="4" aria-pressed="false">5. Тропа</button>
+      <button type="button" class="chip" data-stop-idx="5" aria-pressed="false">6. Центральная ст.</button>
+      <button type="button" class="chip" data-stop-idx="6" aria-pressed="false">7. Хижина</button>
+      <button type="button" class="chip" data-stop-idx="7" aria-pressed="false">8. Остров в тумане</button>
+      <button type="button" class="chip" data-stop-idx="8" aria-pressed="false">9. Внутренняя ст.</button>
+      </div>
+
+      <div class="stop-detail" id="stop-detail" aria-live="polite">
+        <div>
+          <span class="stop-k">Точка 1 из 9 · Рамка · Часть I и III</span>
+          <h2>Устье Темзы, яхта «Нелли»</h2>
+          <p class="stop-proto"><strong>Реальный прототип:</strong> Грейвсенд и маяк Чапмен (Англия) · <strong>Ориентир:</strong> Точка рассказа</p>
+          <p class="stop-desc">Здесь в ожидании отлива Марлоу вспоминает своё африканское плавание. В начале вечера над Лондоном висит сумрак; к концу рассказа чёрная гряда туч закрывает и сам выход в море.</p>
+        </div>
+        <div class="stop-nav">
+          <a class="btn main sm" href="temza.html">Читать эпизод →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="ref-section" aria-label="Хронология">
+      <h2>Хронология: история Конго, поездка Конрада и книга</h2>
+      <ol class="timeline">
+      <li>
+        <span class="tl-year">1884–1885</span>
+        <h3>Берлинская конференция и рождение Свободного государства Конго</h3>
+        <p>Европейские державы делят сферы влияния в Африке и признают огромный бассейн реки Конго (более 2,3 млн км²) личным владением бельгийского короля Леопольда II — под предлогом борьбы с работорговлей, свободной торговли и «цивилизаторской миссии».</p>
+      </li>
+      <li>
+        <span class="tl-year">Ноябрь 1889 — май 1890</span>
+        <h3>Конрад получает назначение в Брюсселе</h3>
+        <p>При содействии родственницы Маргариты Порадовской тридцатидвухлетний капитан Конрад поступает на службу в Бельгийское акционерное общество по торговле в Верхнем Конго (SAB) на место погибшего датчанина Йоханнеса Фрейслебена. В мае 1890 года он отплывает из Бордо на пароходе «Виль-де-Масейо».</p>
+      </li>
+      <li>
+        <span class="tl-year">12 июня — 2 августа 1890</span>
+        <h3>Бома, Матади и пеший переход в Киншасу</h3>
+        <p>Конрад прибывает в Бому, затем в Матади, где ведёт «Конголезский дневник» и знакомится с Роджером Кейсментом. 28 июня выходит в изнурительный 230-мильный пеший поход в обход порогов и 2 августа достигает Киншасы, узнав, что предназначенный ему пароход «Флорида» разбит.</p>
+      </li>
+      <li>
+        <span class="tl-year">3 августа — 1 сентября 1890</span>
+        <h3>Рейс «Руа-де-Бельж» вверх по Конго</h3>
+        <p>Конрад поднимается до станции Стэнли-Фолс в качестве помощника капитана Людвига Коха на крошечном кормоколёсном пароходе «Руа-де-Бельж» (вместе с директором Камилем Делькоммюном). По дороге он ведёт «Книгу верхнего течения» с зарисовками фарватера и промерами глубин.</p>
+      </li>
+      <li>
+        <span class="tl-year">Сентябрь — декабрь 1890</span>
+        <h3>Смерть Клейна, болезнь и возвращение</h3>
+        <p>На обратном пути из-за болезни капитана Конрад на несколько дней берёт командование судном. 21 сентября на борту умирает тяжелобольной агент Жорж-Антуан Клейн. Сам Конрад, измученный лихорадкой и дизентерией и рассорившийся с руководством, разрывает трёхлетний контракт и в начале 1891 года возвращается в Европу.</p>
+      </li>
+      <li>
+        <span class="tl-year">Февраль — апрель 1899</span>
+        <h3>Первая публикация в «Blackwood’s Magazine»</h3>
+        <p>Спустя восемь лет после поездки повесть выходит тремя частями под названием «The Heart of Darkness» — первая часть открывает юбилейный, 1000-й номер журнала (Эдинбург).</p>
+      </li>
+      <li>
+        <span class="tl-year">13 ноября 1902</span>
+        <h3>Первое книжное издание</h3>
+        <p>Повесть — уже без артикля, как «Heart of Darkness» — выходит в сборнике «Youth: A Narrative, and Two Other Stories» издательства William Blackwood and Sons.</p>
+      </li>
+      <li>
+        <span class="tl-year">1904–1908</span>
+        <h3>Доклад Кейсмента и конец личной колонии</h3>
+        <p>Доклад Роджера Кейсмента (1904) и кампания Ассоциации по реформе Конго Э. Д. Мореля вызывают мировой скандал. В 1908 году Леопольд II вынужден передать Конго бельгийскому государству (оно станет Бельгийским Конго до независимости в 1960 году).</p>
+      </li>
+      <li>
+        <span class="tl-year">1926</span>
+        <h3>Первый русский перевод</h3>
+        <p>В Москве и Ленинграде (Госиздат) выходит сборник «Сердце тьмы» в переводе Евгения Ланна. Позднее, в 1959 году, публикуется знаменитая редакция Александры Кривцовой, ставшая самой переиздаваемой в России.</p>
+      </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="site-foot-inner">
+      <p><strong>«Сердце тьмы»</strong> (<em>Heart of Darkness</em>) — Джозеф Конрад, 1899 / 1902. Многостраничное комментированное издание-путеводитель: три части в двенадцати эпизодах, послесловие, словарь героев и мест, карта маршрута и указатель мотивов.</p>
+      <p>Английский оригинал повести находится в общественном достоянии. Страницы издания содержат подробное литературное изложение по эпизодам и ключевые фрагменты в новом редакционном переводе с издания 1902 года (с возможностью открыть оригинальный текст), а не охраняемые переводы XX–XXI веков. Тема, шрифт, прогресс чтения, закладки и цитаты сохраняются прямо в вашем браузере.</p>
+      <nav class="foot-nav" aria-label="Навигация в подвале">
+        <a href="index.html">Оглавление</a>
+        <a href="temza.html">Начать чтение</a>
+        <a href="personazhi.html">Герои и места</a>
+        <a href="marshrut.html">Маршрут</a>
+        <a href="slovar.html">Словарь и мотивы</a>
+        <a href="o-knige.html">О повести</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="backdrop" id="backdrop" hidden></div>
+  <aside class="drawer" id="toc-drawer" role="dialog" aria-modal="true" aria-label="Содержание книги" hidden>
+    <div class="drawer-head">
+      <strong>Содержание</strong>
+      <button type="button" class="icon-btn" id="drawer-close" aria-label="Закрыть содержание">✕</button>
+    </div>
+    <div class="drawer-body">
+      <p class="drawer-part">Часть I · От Темзы до Центральной станции</p>
+      <ul class="drawer-list">
+        <li><a href="temza.html" data-slug="temza"><span>1. Яхта «Нелли» и устье Темзы</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+        <li><a href="gorod-grob.html" data-slug="gorod-grob"><span>2. Карта со змеёй и «гроб повапленный»</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+        <li><a href="vneshnyaya-stantsiya.html" data-slug="vneshnyaya-stantsiya"><span>3. Берег, канонерка и роща смерти</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+        <li><a href="tsentralnaya-stantsiya.html" data-slug="tsentralnaya-stantsiya"><span>4. Двести миль и затонувший пароход</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+      </ul>
+      <p class="drawer-part">Часть II · Вверх по реке</p>
+      <ul class="drawer-list">
+        <li><a href="razgovor-u-borta.html" data-slug="razgovor-u-borta"><span>5. Подслушанный разговор</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+        <li><a href="vverh-po-reke.html" data-slug="vverh-po-reke"><span>6. К началу времён: путь вверх</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+        <li><a href="tuman-i-strely.html" data-slug="tuman-i-strely"><span>7. Белый туман и нападение</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+        <li><a href="golos-kurtsa.html" data-slug="golos-kurtsa"><span>8. Голос Курца и отчёт Обществу</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+      </ul>
+      <p class="drawer-part">Часть III · Внутренняя станция и возвращение</p>
+      <ul class="drawer-list">
+        <li><a href="arlekin.html" data-slug="arlekin"><span>9. Русский странник и колья</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+        <li><a href="vnutrennyaya-stantsiya.html" data-slug="vnutrennyaya-stantsiya"><span>10. Встреча с Курцем и ночная погоня</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+        <li><a href="poslednie-slova.html" data-slug="poslednie-slova"><span>11. Вниз по реке: последние слова</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+        <li><a href="nevesta.html" data-slug="nevesta"><span>12. Возвращение и ложь во спасение</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+      </ul>
+      <p class="drawer-part">Послесловие</p>
+      <ul class="drawer-list">
+        <li><a href="posleslovie.html" data-slug="posleslovie"><span>Послесловие. Судьба повести</span><span class="drawer-mark" aria-hidden="true"></span></a></li>
+      </ul>
+      <p class="drawer-part">Справочные разделы</p>
+      <ul class="drawer-list">
+        <li><a href="personazhi.html"><span>Герои и места</span></a></li>
+        <li><a href="marshrut.html"><span>Маршрут и хронология</span></a></li>
+        <li><a href="slovar.html"><span>Словарь и мотивы</span></a></li>
+        <li><a href="o-knige.html"><span>О повести и издании</span></a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <div class="modal" id="search-modal" role="dialog" aria-modal="true" aria-label="Поиск по изданию" hidden>
+    <div class="search-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" id="search-input" placeholder="Поиск по эпизодам, цитатам, героям и словарю…" autocomplete="off" aria-label="Запрос для поиска">
+      <button type="button" class="icon-btn" id="search-close" aria-label="Закрыть поиск">✕</button>
+    </div>
+    <div class="search-results" id="search-results"></div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script>window.HOD_ROUTE_STOPS = [{"n":1,"x":82,"y":78,"stage":"Рамка · Часть I и III","short":"Темза","title":"Устье Темзы, яхта «Нелли»","proto":"Грейвсенд и маяк Чапмен (Англия)","dist":"Точка рассказа","desc":"Здесь в ожидании отлива Марлоу вспоминает своё африканское плавание. В начале вечера над Лондоном висит сумрак; к концу рассказа чёрная гряда туч закрывает и сам выход в море.","url":"temza.html"},{"n":2,"x":158,"y":108,"stage":"Часть I и III","short":"Брюссель","title":"«Город-гробница» — контора Компании","proto":"Брюссель, ул. Бредерод (Бельгия)","dist":"Через Ла-Манш","desc":"Подписание контракта, две вязальщицы чёрной шерсти, карта с жёлтым пятном в центре, осмотр у врача с циркулем и прощание с тётушкой. Сюда же Марлоу возвращается в финале — в гостиную Невесты.","url":"gorod-grob.html"},{"n":3,"x":132,"y":280,"stage":"Часть I · Эпизод 3","short":"Побережье","title":"Атлантический берег и устье реки","proto":"Западная Африка и Бома (устье Конго)","dist":"Более 30 дней морем","desc":"Монотонное плавание на французском пароходе, высадка солдат и чиновников, французский военный корабль, палящий в пустой континент, и пересадка в устье на пароходик шведского капитана.","url":"vneshnyaya-stantsiya.html"},{"n":4,"x":245,"y":325,"stage":"Часть I · Эпизод 3","short":"Внешняя ст.","title":"Внешняя станция","proto":"Матади (13–28 июня 1890 г.)","dist":"~30 миль выше устья","desc":"Начало несудоходных порогов и стройки железной дороги. Ржавеющий котёл, цепь «преступников», «роща смерти» и безупречный главный бухгалтер, впервые называющий имя Курца. Десять дней ожидания.","url":"vneshnyaya-stantsiya.html"},{"n":5,"x":342,"y":290,"stage":"Часть I · Эпизод 4","short":"Тропа","title":"Пеший переход в обход порогов","proto":"Караванная тропа вдоль водопадов Ливингстона","dist":"200 миль (15 дней в повести)","desc":"Марлоу идёт с караваном из шестидесяти носильщиков и больным белым спутником мимо опустевших деревень, знойных холмов и оврагов. У самого Конрада этот тяжёлый переход занял 36 дней.","url":"tsentralnaya-stantsiya.html"},{"n":6,"x":432,"y":252,"stage":"Часть I–II · Эпизоды 4–5","short":"Центральная ст.","title":"Центральная станция","proto":"Киншаса, разлив Стэнли-Пул (Малебо)","dist":"Несколько месяцев ремонта","desc":"Пароход Марлоу затонул за два дня до его прихода. Встреча с управляющим, «кирпичником» и картиной Курца, ожидание заклёпок, приход экспедиции «Эльдорадо» и подслушанный разговор у борта.","url":"tsentralnaya-stantsiya.html"},{"n":7,"x":621,"y":123,"stage":"Часть II · Эпизод 6","short":"Хижина","title":"Тростниковая хижина с дровами","proto":"Верхнее течение Конго (район Бангалы / Басоко)","dist":"~50 миль ниже станции Курца","desc":"После почти двух месяцев пути среди мелей и островов команда находит поленницу дров, записку «Поторопитесь. Подходите осторожно» и старую книгу Таусона с пометками на «шифре» — кириллице.","url":"vverh-po-reke.html"},{"n":8,"x":722,"y":148,"stage":"Часть II · Эпизод 7","short":"Остров в тумане","title":"Стоянка в тумане и узкая протока","proto":"Подступы к водопадам Стэнли","dist":"8 и 1,5 мили до цели","desc":"Слепящий белый утренний туман, скорбный крик из чащи, а затем нападение в узком рукаве реки: град стрел, гибель рулевого от копья и спасительный рёв парового гудка.","url":"tuman-i-strely.html"},{"n":9,"x":806,"y":205,"stage":"Часть II–III · Эпизоды 8–11","short":"Внутренняя ст.","title":"Внутренняя станция Курца","proto":"Стэнли-Фолс (ныне Кисангани, 1 сент. 1890 г.)","dist":"~1000 миль от Центральной ст.","desc":"Крайняя точка судоходства. Встреча с русским Арлекином, колья вокруг дома, африканская женщина на берегу, ночная погоня за Курцем в траве — и обратный путь, на котором прозвучит «Ужас! Ужас!».","url":"vnutrennyaya-stantsiya.html"}];</script>
+  <script src="assets/search-index.js" defer></script>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
