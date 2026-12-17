@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Книга третьей поэмы Джона Мильтона «Потерянный рай» в переводе О. Н. Чюминой. Читать онлайн.">
+<title>Книга третья — Потерянный рай</title>
+<script>
+(function(){try{
+var t=localStorage.getItem('pl-theme');if(t)document.documentElement.setAttribute('data-theme',t);
+var s=parseFloat(localStorage.getItem('pl-scale'));if(s>0)document.documentElement.style.setProperty('--scale',s);
+}catch(e){}})();
+</script>
+<style>
+:root{
+  --scale:1;
+  --fs:calc(19px * var(--scale));
+  --serif:Georgia,'Times New Roman',serif;
+  --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+}
+html[data-theme="paper"]{
+  --bg:#faf7f1; --bg2:#f1ebdf; --ink:#2b2620; --muted:#8d8574;
+  --accent:#8b5d2e; --card:#fffdf8; --border:#e4dbc9; --shadow:rgba(90,70,40,.10);
+}
+html[data-theme="sepia"]{
+  --bg:#efe3c8; --bg2:#e4d5ae; --ink:#42371f; --muted:#8b7c5d;
+  --accent:#8f5f1e; --card:#f6ecd4; --border:#d5c294; --shadow:rgba(80,60,20,.14);
+}
+html[data-theme="night"]{
+  --bg:#141619; --bg2:#1a1d21; --ink:#d3d0c7; --muted:#8f9299;
+  --accent:#c9a15c; --card:#1e2126; --border:#2e3238; --shadow:rgba(0,0,0,.5);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:var(--serif); font-size:var(--fs); line-height:1.65;
+  transition:background .25s,color .25s;
+}
+a{color:var(--accent)}
+.wrap{max-width:46rem; margin:0 auto; padding:0 1.15rem}
+
+/* ---------- toolbar ---------- */
+#pbar{position:fixed;top:0;left:0;height:3px;width:0;
+  background:var(--accent);z-index:60;transition:width .12s linear}
+.topbar{position:sticky;top:0;z-index:50;background:var(--bg2);
+  border-bottom:1px solid var(--border)}
+.topbar .bar{max-width:60rem;margin:0 auto;padding:.5rem 1rem;
+  display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.brand{font-family:var(--sans);font-weight:600;font-size:.92rem;
+  letter-spacing:.02em;color:var(--ink);text-decoration:none;white-space:nowrap}
+.brand small{color:var(--muted);font-weight:400}
+.bar .grow{flex:1}
+.ctl{display:flex;align-items:center;gap:.4rem;flex-wrap:wrap}
+.btn{font-family:var(--sans);font-size:.85rem;border:1px solid var(--border);
+  background:var(--card);color:var(--ink);border-radius:8px;
+  padding:.3rem .6rem;cursor:pointer;line-height:1.3;min-height:2.1rem}
+.btn:hover{border-color:var(--accent)}
+.btn.tact{border-color:var(--accent);color:var(--accent);font-weight:600}
+.themeset{display:flex;gap:.3rem}
+.themeset .btn{padding:.3rem .55rem}
+
+/* ---------- header ---------- */
+.hero{padding:2.6rem 0 1.8rem;text-align:center}
+.hero .author{font-family:var(--sans);font-size:.85rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--muted);margin:0 0 .7rem}
+.hero h1{font-size:clamp(2rem,6.5vw,3.1rem);margin:0 0 .5rem;line-height:1.15;font-weight:700}
+.hero .sub{color:var(--muted);font-style:italic;margin:0;font-size:1.02em}
+.quote-card{max-width:34rem;margin:1.6rem auto 0;background:var(--card);
+  border:1px solid var(--border);border-radius:14px;padding:1.2rem 1.4rem;
+  box-shadow:0 4px 18px var(--shadow);font-style:italic}
+.quote-card .who{display:block;margin-top:.7rem;font-style:normal;
+  font-family:var(--sans);font-size:.78rem;color:var(--muted);letter-spacing:.06em}
+.cta{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;margin-top:1.6rem}
+.cta .btn{font-size:.95rem;padding:.6rem 1.2rem;border-radius:10px;text-decoration:none;display:inline-block}
+.cta .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg);font-weight:600}
+.cta .btn.primary:hover{filter:brightness(1.08)}
+
+/* ---------- toc ---------- */
+.sect{margin:2.4rem 0}
+.sect > h2{font-size:1.25rem;margin:0 0 1rem;font-weight:700}
+.toc{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.6rem}
+.toc a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:.9rem 1.1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 8px var(--shadow)}
+.toc a:hover{border-color:var(--accent)}
+.toc .t{display:flex;justify-content:space-between;align-items:baseline;gap:.6rem}
+.toc .ttl{font-weight:700}
+.toc .tag{font-family:var(--sans);font-size:.7rem;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.toc .ann{display:block;margin-top:.3rem;color:var(--muted);font-size:.88em;line-height:1.5}
+.toc .done{color:var(--accent);font-family:var(--sans);font-size:.75rem}
+
+/* ---------- bookmarks ---------- */
+#bklist{list-style:none;margin:.8rem 0 0;padding:0;display:flex;flex-direction:column;gap:.45rem}
+#bklist li{display:flex;align-items:center;gap:.7rem;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.55rem .9rem}
+#bklist a{flex:1;text-decoration:none;color:var(--ink)}
+#bklist .meta{color:var(--muted);font-size:.8em;font-family:var(--sans)}
+#bklist .del{border:none;background:none;color:var(--muted);cursor:pointer;
+  font-family:var(--sans);font-size:.78rem;text-decoration:underline;padding:.2rem}
+#bklist .del:hover{color:var(--accent)}
+.empty{color:var(--muted);font-size:.9em;font-style:italic}
+
+/* ---------- reading page ---------- */
+.rhead{padding:2.2rem 0 .6rem;text-align:center}
+.rhead .author{font-family:var(--sans);font-size:.78rem;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--muted);margin:0 0 .6rem}
+.rhead h1{font-size:clamp(1.7rem,5vw,2.5rem);margin:0 0 .4rem;line-height:1.2}
+.rhead .meta{color:var(--muted);font-size:.85em;font-family:var(--sans)}
+.argcard{margin:1.4rem 0 2.2rem;padding:1.1rem 1.3rem;background:var(--card);
+  border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px}
+.argcard .lbl{font-family:var(--sans);font-size:.7rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--accent);display:block;margin-bottom:.45rem}
+.argcard p{margin:0;color:var(--ink);opacity:.92;font-style:italic;font-size:.94em;line-height:1.6}
+.poem .stanza{margin:0 0 1.5rem}
+.poem .vl{display:block;padding-left:1.25em;text-indent:-1.25em;min-height:1.1em}
+.poem .vl.first::first-letter{font-size:2.9em;line-height:.85;float:left;
+  padding:.04em .08em 0 0;font-weight:700;color:var(--accent)}
+.rfoot{margin:2.6rem 0 1rem;color:var(--muted);font-size:.8em;
+  font-family:var(--sans);text-align:center}
+
+/* ---------- prev / next ---------- */
+.pn{display:flex;gap:.8rem;margin:1.6rem 0}
+.pn a{flex:1;text-decoration:none;color:var(--ink);background:var(--card);
+  border:1px solid var(--border);border-radius:12px;padding:.85rem 1rem;
+  box-shadow:0 2px 8px var(--shadow)}
+.pn a:hover{border-color:var(--accent)}
+.pn .dir{display:block;font-family:var(--sans);font-size:.72rem;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:.25rem}
+.pn .nxt{margin-left:auto;text-align:right}
+.pn .prev{max-width:48%}
+.pn a.single{max-width:48%;margin-left:auto;text-align:right}
+
+/* ---------- article page ---------- */
+.article h2{margin:2.2rem 0 .8rem;font-size:1.3rem}
+.article h3{margin:1.8rem 0 .6rem;font-size:1.08rem}
+.article p{margin:0 0 1rem;text-align:justify;hyphens:auto}
+.article ul{margin:0 0 1rem;padding-left:1.3rem}
+.article li{margin-bottom:.45rem}
+.article .lede{font-size:1.05em;color:var(--ink);opacity:.95}
+
+/* ---------- footer ---------- */
+.sitefoot{border-top:1px solid var(--border);background:var(--bg2);
+  margin-top:3rem;padding:1.4rem 0 1.7rem;font-family:var(--sans);font-size:.82rem;color:var(--muted)}
+.sitefoot .cols{max-width:60rem;margin:0 auto;padding:0 1rem;
+  display:flex;gap:1.4rem;flex-wrap:wrap;justify-content:space-between}
+.sitefoot nav{display:flex;gap:1rem;flex-wrap:wrap}
+.sitefoot a{color:var(--muted)}
+
+/* ---------- toast ---------- */
+#toast{position:fixed;left:50%;bottom:1.4rem;transform:translateX(-50%) translateY(20px);
+  background:var(--ink);color:var(--bg);font-family:var(--sans);font-size:.85rem;
+  padding:.6rem 1.1rem;border-radius:10px;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;max-width:88vw;text-align:center}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+@media (max-width:640px){
+  .hero{padding:1.8rem 0 1.2rem}
+  .topbar .bar{padding:.45rem .7rem;gap:.45rem}
+  .brand small{display:none}
+  .pn{flex-direction:row}
+  .pn a,.pn a.single{max-width:none}
+  .article p{text-align:left}
+}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="bar"><a class="brand" href="index.html">Потерянный рай <small>· Джон Мильтон</small></a><span class="grow"></span><a class="btn" href="index.html" style="text-decoration:none">Оглавление</a><a class="btn" href="o-knige.html" style="text-decoration:none">О книге</a><button class="btn" id="bmark" type="button">Закладка</button><span class="ctl"><button class="btn" id="fminus" type="button" aria-label="Уменьшить шрифт">А−</button><button class="btn" id="fplus" type="button" aria-label="Увеличить шрифт">А+</button><span class="themeset" role="group" aria-label="Тема оформления"><button class="btn" data-theme-btn="paper" type="button">Бумага</button><button class="btn" data-theme-btn="sepia" type="button">Сепия</button><button class="btn" data-theme-btn="night" type="button">Ночь</button></span></span></div></div><div id="pbar"></div>
+
+<main class="wrap">
+<header class="rhead">
+<p class="author">Джон Мильтон · Потерянный рай</p>
+<h1>Книга третья</h1>
+<p class="meta">Книга третьей из двенадцати · поэма в стихах</p>
+</header>
+<section class="argcard"><span class="lbl">Аргумент — краткое содержание</span><p>После обращения к «Священному Свету», автор указывает на Вседержителя, восседающего на своем троне и следящего за полетом Диавола к новому миру. Он обращает на него и внимание Своего Сына, сидящего одесную, и пророчествует победу Сатаны над человеком, которого он совратит от божеских предначертаний. Творец мира слагает с себя вину грехопадения человека, так как Он даровал ему волю и право на сопротивление Сатане. Впрочем, род человеческий должен быть помилован, но не потому, что он пришел к своей погибели не по собственной вине, а по соблазну Диавола. Сын Божий прославляет великую милость Отца, но Господь все-таки предупреждает, что в наказание человек и его род будет подвержен смерти за неповиновение Богу, и он будет спасен только, если кто-нибудь собственной смертью захочет искупить его грехи. Бог Сын предлагает себя в жертву за людей, на что и получает согласие Отца, который воплощает его и повелевает ангельским силам воспеть Его славу превыше всех земных и небесных имен. Тем временем Сатана опускается на отдаленнейшую окраину нашей планеты и достигает «ворот Тщеславия». Описание входящих и выходящих из этих ворот. Далее Сатана доходит до Небесных ворот, описание лестницы и входа на Небеса. Полет к солнцу. Встреча с архангелом Уриилом, повелителем этой планеты. Приняв на себя вид младшего ангела, Сатана выведывает у Уриила направление пути к новосозданному миру. Уриил исполняет просьбу Сатаны, указывает ему путь, и Диавол, совершив перелет, останавливается на обрыве горы Нифата.</p></section>
+<section class="poem" id="poem">
+<div class="stanza"><span class="vl first">ПРИВЕТ Тебе, Сын Неба первородный,</span><span class="vl">Священный Свет, — Творцу соприсносущен</span><span class="vl">И вечен Ты! Осмелюсь ли Тебя</span><span class="vl">Так называть? Ведь, Сам Всевышний — Свет</span><span class="vl">И в неприступном свете обитает.</span><span class="vl">Не лучше ли эфира чистым током</span><span class="vl">Назвать Тебя? Но где источник Твой?</span><span class="vl">Ты раньше был, чем Небеса и Солнце,</span><span class="vl">И, Божию глаголу повинуясь,</span><span class="vl">Как ризою облек Ты мирозданье,</span><span class="vl">Которое из бездны мрачных вод</span><span class="vl">И пустоты безбрежной родилось.</span></div>
+<div class="stanza"><span class="vl">Во мраке был я долго заключен</span><span class="vl">И, пропастей Стигийских избежав,</span><span class="vl">К Тебе полет смелее направляю.</span><span class="vl">Не лирою Орфея сладкогласной</span><span class="vl">Я воспевал Ночь древнюю и Хаос;</span><span class="vl">Божественною Музою наставлен,</span><span class="vl">Спускался в глубь и поднимался вверх.</span><span class="vl">Теперь же я спасен и ощущаю</span><span class="vl">Опять Твою живительную силу,</span><span class="vl">О, дивный Свет! Но не вернешься ты</span><span class="vl">Моим очам, и ни единый луч</span><span class="vl">Иль слабое сияние зари</span><span class="vl">Их вечный мрак собою не рассеет.</span><span class="vl">И все же я, к священным песнопеньям</span><span class="vl">Воспламенен любовью, неустанно</span><span class="vl">Переношусь в обитель светлых Муз.</span><span class="vl">К вам я стремлюсь в безмолвии ночном,</span><span class="vl">Прозрачные ручьи и тень дубравы,</span><span class="vl">И солнцем озаренные холмы, —</span><span class="vl">К тебе, Сион, потоками омытый!</span><span class="vl">И тех мужей я часто вспоминаю,</span><span class="vl">Которые мою делили участь,</span><span class="vl">(О, если б-я сравнялся с ними в славе!) —</span><span class="vl">Слепого Томириса, Меонида</span><span class="vl">И также вас, Тирезиас с Финеем.</span><span class="vl">Так иногда, скрываясь меж листвой,</span><span class="vl">Не зная сна, поет во мраке птица,</span><span class="vl">И звонко песнь разносится кругом.</span><span class="vl">Весна и лето, осень и зима</span><span class="vl">Приходят к нам, сменяясь ежегодно,</span><span class="vl">И лишь ко мне не возвратится день.</span><span class="vl">Не видеть мне: восхода и заката</span><span class="vl">И летних роз, и ландышей весенних</span><span class="vl">Как тучею — я тьмою окружен,</span><span class="vl">Отрезан я от близкого общенья</span><span class="vl">Со смертными. Божественная книга</span><span class="vl">Познания природы для меня</span><span class="vl">Закрылася, её страницы стерты.</span><span class="vl">Тем ярче Ты сияй внутри меня,</span><span class="vl">Небесный Свет! Проникни силы духа,</span><span class="vl">Дай зрение душе моей, рассей</span><span class="vl">До облачка туман духовных взоров,</span><span class="vl">Дабы о том я мог поведать людям,</span><span class="vl">Чего очам их смертным не видать.</span></div>
+<div class="stanza"><span class="vl">С небесного эфира Вседержитель,</span><span class="vl">Воссевший там превыше всех высот,</span><span class="vl">Всевидящим обозревает оком</span><span class="vl">Великие творения Свои</span><span class="vl">И вместе с тем — дела Своих созданий.</span><span class="vl">Бесчисленны, как звезды, и блаженством</span><span class="vl">Исполнены неизреченным, сонмы</span><span class="vl">Небесных Сил Владыку окружают.</span><span class="vl">Направо Сын сидит Единородный —</span><span class="vl">Господней славы образ лучезарный.</span><span class="vl">И, вот, Господь к земле склоняет взор</span><span class="vl">И видит там Он первую чету,</span></div>
+<div class="stanza"><span class="vl">Которая среди садов Эдема</span><span class="vl">Бессмертными плодами наслаждалась</span><span class="vl">Любви своей во-веки нераздельной</span><span class="vl">И радостей, которым нет конца.</span></div>
+<div class="stanza"><span class="vl">Далекий Ад и бездну обозрев,</span><span class="vl">Врага Небес увидел Он над нею,</span><span class="vl">Парящего вблизи небесных стен.</span><span class="vl">Сложив свои измученные крылья,</span><span class="vl">Готовился стопой нетерпеливой</span><span class="vl">Уже ступить на почву Сатана,</span><span class="vl">Которая землей казалась твердой,</span><span class="vl">Но воздухом она иль океаном</span><span class="vl">Окружена — не мог постигнуть Он.</span><span class="vl">Тогда Господь, чье Око видит все —</span><span class="vl">Грядущее, былое с настоящим —</span><span class="vl">Глаголет так Единственному Сыну:</span><span class="vl">— Ты видишь ли, Единородный Сын,</span><span class="vl">Противник наш какой пылает злобой?</span><span class="vl">Ни адская темница, ни оковы,</span><span class="vl">Ни бездна беспредельная — ничто</span><span class="vl">Остановить его не в состоянье.</span><span class="vl">И мщением он дышит беспощадным,</span><span class="vl">Которое обрушится опять</span><span class="vl">На собственную голову его.</span><span class="vl">Преграды все расторгший, в область света</span><span class="vl">Стремится он, где ищет человека,</span><span class="vl">Которого задумал погубить</span><span class="vl">Он силою иль совратить обманом.</span><span class="vl">И замысел удастся. Человек,</span><span class="vl">Опутанный опасно-льстивой ложью,</span><span class="vl">Преступит Мой единственный запрет.</span><span class="vl">Он сам падет и в нём — его потомство.</span><span class="vl">Себя винить неблагодарный должен.</span><span class="vl">Безгрешным он и справедливым создан</span><span class="vl">И в силах сам сопротивляться злу,</span><span class="vl">Но может пасть, когда того захочет.</span><span class="vl">Так созданы и сонмы Сил небесных:</span><span class="vl">Они вольны и пасть, и устоять.</span><span class="vl">Не будучи свободными вполне —</span><span class="vl">Чем доказать любовь свою и верность</span><span class="vl">Чём выразить могли бы Мне они?</span><span class="vl">Не надо Мне слепого послушанья,</span><span class="vl">Внушенного сознаньем рабским долга,</span><span class="vl">Когда равно у разума и воли</span><span class="vl">Нет выбора. Итак, винить не могут</span><span class="vl">Они Творца, природу и судьбу,</span><span class="vl">Ссылаяся на предопределенье.</span><span class="vl">Не Мой закон привел их к мятежу,</span><span class="vl">Но собственная воля. Добровольно,</span><span class="vl">Без всякого вмешательства судьбы,</span><span class="vl">Они падут. Я дал свободу им;</span><span class="vl">Свободными должны они пребыть,</span><span class="vl">Пока ярма неволи не наденут —</span><span class="vl">Иль самую природу их и даже</span><span class="vl">Дарующий свободу им закон,</span><span class="vl">Который Я установил во-веки —</span><span class="vl">Все это Мне пришлось бы изменить.</span><span class="vl">Одни из них, постыдно развратясь</span><span class="vl">И обманув самих себя — погибли.</span><span class="vl">Но человек загублен будет ими</span><span class="vl">И потому — помилован. Для них же</span><span class="vl">Спасенья нет. На Небе и Земле</span><span class="vl">Я милостью Моей и правосудьем</span><span class="vl">Превознесусь в неизреченной славе,</span><span class="vl">Но милостью великой — наипаче.</span></div>
+<div class="stanza"><span class="vl">Когда Господь изрек Свои слова —</span><span class="vl">Амврозии благоуханьем чудным</span><span class="vl">Наполнились мгновенно Небеса,</span><span class="vl">И радостью наполнилися новой</span><span class="vl">Безгрешные сердца блаженных Духов.</span><span class="vl">Но славой несравненной озарен</span><span class="vl">Был Божий Сын. В Нём образ отразился</span><span class="vl">Отца Его, и Лик Его сиял</span><span class="vl">Божественным и кротким состраданьем,</span><span class="vl">Любовью беспредельной, милосердьем</span><span class="vl">Не знающим границы. Эти чувства</span><span class="vl">Так Он излил в речах Своих к Отцу:</span><span class="vl">— Отец Мой! Ты в верховном приговоре</span><span class="vl">О милости вещаешь в заключенье.</span><span class="vl">Помиловать Ты хочешь человека,</span><span class="vl">За что Тебя и Небо, и Земля</span><span class="vl">Превознесут великою хвалою,</span><span class="vl">Благословив Твое Святое Имя.</span><span class="vl">Не может он, не должен он погибнуть —</span><span class="vl">Любимейший и младший из сынов</span><span class="vl">Всевышнего, обманом совращенный</span><span class="vl">И собственным безумьем обольщен.</span><span class="vl">О, Мой Отец, Судья непогрешимый,</span><span class="vl">Молю Тебя, оставь такую мысль!</span><span class="vl">Возможно ли, чтоб Враг достигнул цели</span><span class="vl">И, над Тобой победу одержав,</span><span class="vl">В ничто Твою же благость обратил?</span><span class="vl">Захочешь ли чтоб он исполнил мщенье,</span><span class="vl">Хотя его за это ждет возмездье,</span><span class="vl">И с гордостью вернулся в темный Ад,</span><span class="vl">Ведя туда с собою род людской?</span><span class="vl">Ужель Свое созданье уничтожишь</span><span class="vl">И Божие величие и благость</span><span class="vl">Подвергнешь Ты сомненьям нечестивым?</span></div>
+<div class="stanza"><span class="vl">И так Творец Всесильный отвечал:</span><span class="vl">— Мой Сын, в Тебе — души Моей отрада,</span><span class="vl">Премудрость вся и творческая сила.</span><span class="vl">Ты мысль Мою, Мои предначертанья</span><span class="vl">Постиг вполне. Не собственною силой —</span><span class="vl">Единственно Моим лишь милосердьем</span><span class="vl">Еще спастись возможно человеку,</span><span class="vl">Когда того он пожелает сам.</span><span class="vl">Упадшие восстановлю я силы,</span><span class="vl">Которые загубит тяжкий грех,</span><span class="vl">Орудием страстей преступных сделав.</span><span class="vl">Я поддержу его в борьбе с врагом;</span><span class="vl">Пусть видит он, что только Мне обязан,</span><span class="vl">Мне Одному — спасением своим.</span><span class="vl">Среди людей — избранников отмечу</span><span class="vl">Я милостью особою Моей,</span><span class="vl">И прочие Мой голос будут слышать,</span><span class="vl">Их от греха зовущий к покаянью.</span><span class="vl">Я просветлю их чувства и смягчу</span><span class="vl">Их каменное сердце для молитвы,</span><span class="vl">Покорности не вызванных насильем,</span><span class="vl">Но искренних. К мольбам их Я не буду</span><span class="vl">Ни глух, ни слеп, и в них вселю судью,</span><span class="vl">Посредника меж Мной и ими — Совесть.</span><span class="vl">И, совестью своею просветлен,</span><span class="vl">Кто к высшему стремиться будет свету —</span><span class="vl">Спасенья тот достигнет своего.</span><span class="vl">Но те во-век пощады не найдут,</span><span class="vl">Кто истощит Мое долготерпенье.</span><span class="vl">Кто сердцем черств — сильнее очерствеет</span><span class="vl">И у кого глаза ослеплены —</span></div>
+<div class="stanza"><span class="vl">Того сильней постигнет ослепленье:</span><span class="vl">Ужаснее и глубже он падет, —</span><span class="vl">И лишь таких Я милости лишаю</span><span class="vl">Моей на век. Но Я еще не кончил:</span><span class="vl">Обет его нарушен человеком;</span><span class="vl">Ослушавшись, он Небо оскорбил</span><span class="vl">И власть его верховную, и этим</span><span class="vl">Проступком все утратил, что имел.</span><span class="vl">Чем искупить он может преступленье</span><span class="vl">Подобное? Иль правосудья нет,</span><span class="vl">Иль должен сам, с потомками своими,</span><span class="vl">Погибнуть он, когда, его спасая,</span><span class="vl">Не явится другой и не захочет</span><span class="vl">Пожертвовать собою правосудью,</span><span class="vl">Которое вещает: смерть за смерть!</span><span class="vl">Ответствуйте, о, сонмы Сил Небесных,</span><span class="vl">Найдется ль где подобная любовь?</span><span class="vl">И кто из вас захочет смертным стать</span><span class="vl">И смертного искупит прегрешенье?</span><span class="vl">Безгрешен сам — кто грешника спасет?</span><span class="vl">Возможно ли, что существует в Небе</span><span class="vl">Столь чистая, высокая любовь?</span></div>
+<div class="stanza"><span class="vl">Он вопросил, но хор Небесных Духов</span><span class="vl">Безмолствовал, и тихо было в Небе.</span><span class="vl">Никто принять на голову свою</span><span class="vl">Последствия смертельного греха</span><span class="vl">Не пожелал, явясь за человека</span><span class="vl">Ходатаем. Итак, без искупленья</span><span class="vl">Весь род людской погибнуть был бы должен,</span><span class="vl">На смерть и мрак сурово осужденный,</span><span class="vl">Но Божий Сын, любви источник дивный,</span><span class="vl">Предстал тогда с ходатайством Своим:</span><span class="vl">— Отец, Твои веленья непреложны,</span><span class="vl">И человек помилован Тобой.</span><span class="vl">Спасти его возможно милосердью —</span><span class="vl">Быстрейшему из всех Твоих гонцов,</span><span class="vl">Которое непрошено, нежданно</span><span class="vl">Является ко всем Твоим созданьям.</span><span class="vl">Ужели же его и к человеку</span><span class="vl">Ты не пошлешь? Погибший во грехе —</span><span class="vl">Как может он о милости молить?</span><span class="vl">Отец! Молю, как жертву искупленья,</span><span class="vl">Прими Меня! Я жизнь даю за жизнь.</span><span class="vl">Пускай Твой гнев Я на Себя приму,</span><span class="vl">Считай меня таким же человеком;</span><span class="vl">Я для него Твое покину лоно,</span><span class="vl">Я откажусь от славы добровольно,</span><span class="vl">Которую с Тобою разделяю,</span><span class="vl">И за него Я с радостью умру.</span><span class="vl">Смерть на Меня свою обрушит ярость,</span><span class="vl">Но узником её не долго буду:</span><span class="vl">В Тебе, Отец, во-веки Я живу</span><span class="vl">И смерти Я лишь смертное отдам.</span><span class="vl">Когда же долг уплачен будет Мною —</span><span class="vl">В могильной тьме Меня Ты не оставишь,</span><span class="vl">О, Мой Отец! и не допустишь Ты,</span><span class="vl">Чтоб чистая душа Моя подверглась</span><span class="vl">Уничтоженью полному. Восстану</span><span class="vl">С победою и смерть Я покорю,</span><span class="vl">Отняв у неё желанную добычу</span><span class="vl">Унижена и ранена смертельно,</span><span class="vl">Она лишится жала своего,</span><span class="vl">Которое людей смертельно ранит.</span><span class="vl">Вслед за Собой с великим торжеством</span><span class="vl">Я повлеку плененный Мною Ад.</span><span class="vl">Владык его увидишь Ты в оковах</span><span class="vl">И зрелищу возрадуешься, Отче.</span><span class="vl">Тобою вновь от смерти воскрешен,</span><span class="vl">Моих врагов повергну Я во прах</span><span class="vl">И, сонмами спасенных окруженный,</span><span class="vl">Со славою вернусь на Небеса,</span><span class="vl">Где созерцать Пресветлый Лик Твой буду.</span><span class="vl">И, тучею не омрачен единой,</span><span class="vl">Он радостью и миром воссияет;</span><span class="vl">Вражда и гнев исчезнут на-всегда,</span><span class="vl">И близ Тебя блаженство воцарится.</span></div>
+<div class="stanza"><span class="vl">Сын Божий смолк, но кроткий взор Его</span><span class="vl">И самое молчание — молили.</span><span class="vl">Все к смертному бессмертною любовью</span><span class="vl">Дышало в Нём, — любовью, только чувству</span><span class="vl">Покорности сыновней уступавшей.</span><span class="vl">Он радостно и добровольно ждал</span><span class="vl">Согласия Отца на эту жертву.</span></div>
+<div class="stanza"><span class="vl">Поражены восторгом были Духи,</span><span class="vl">Хотя вполне значенья этой речи</span><span class="vl">Постичь они покуда не могли.</span><span class="vl">И отвечал Всевышний: — Милый Сын!</span><span class="vl">О, Ты, Моя единственная радость,</span><span class="vl">Единственный на Небе и Земле</span><span class="vl">Находишь Ты спасенье человеку.</span><span class="vl">Ты знаешь, как создания Мои</span><span class="vl">Мне дороги. Последним создан Мною</span><span class="vl">Был человек, в любви же не последний</span><span class="vl">Он для Меня. Его спасенья ради,</span><span class="vl">Лишь временно готовь Тебя отторгнуть</span><span class="vl">Я от руки и лона Моего.</span><span class="vl">Природа тех, кого спасаешь Ты,</span><span class="vl">С божественным сольется естеством,</span><span class="vl">И на земле Ты будешь Человеком.</span><span class="vl">Придет пора — и, Девою рожденный</span><span class="vl">Безгрешною, Ты плотью облечешься,</span><span class="vl">Главой людей, вторым Адамом став.</span><span class="vl">От первого должны погибнуть люди,</span><span class="vl">А от Тебя к спасенью возродиться.</span><span class="vl">Адама грех на все потомство пал.</span><span class="vl">Очистятся лишь те, кто от себя</span><span class="vl">Откажется и жизнь в Тебе обрящет.</span><span class="vl">Так Человек — согласно правосудью —</span><span class="vl">Держать совет за человека будет.</span><span class="vl">И, преданный суду и лютой смерти,</span><span class="vl">Восстанет Он из мертвых, воскресив</span><span class="vl">С Собою всех своих погибших братий.</span><span class="vl">Над адскою враждой восторжествует</span><span class="vl">В лице Твоем небесная любовь,</span><span class="vl">Искупится страданием тяжелым</span><span class="vl">Все, что легко сгубила эта злоба</span><span class="vl">И что губить она во-веки будет</span><span class="vl">Во всех, кто милость высшую отверг.</span><span class="vl">Но естество божественное, Сын мой,</span><span class="vl">И воплотясь — Ты все же не утратишь</span><span class="vl">Затем, что Ты, Творцу и Богу равный,</span><span class="vl">С Ним наряду со славою царящий,</span><span class="vl">Вкушающий блаженство Божества —</span><span class="vl">Покинешь все, от гибели конечной</span><span class="vl">Спасая мир. И, больше чем рожденьем,</span><span class="vl">Ты подвигом таким приобретешь</span><span class="vl">Воистину названье Сына Божья.</span><span class="vl">Обилие любви и доброты —</span><span class="vl">Превысило в Тебе обилье славы;</span></div>
+<div class="stanza"><span class="vl">Смирением великим вознесешь</span><span class="vl">На Небеса Ты образ человека.</span><span class="vl">Здесь во плоти Ты будешь восседать</span><span class="vl">И царствовать, как Бог и Человек,</span><span class="vl">Помазанник и Царь вселенной. Царствуй</span><span class="vl">Во-веки Ты! Тебе престолы все</span><span class="vl">И княжества, и власти подчиняю.</span><span class="vl">На Небесах, в Аду и на Земле —</span><span class="vl">Да склонятся колена пред Тобою.</span><span class="vl">Когда же, вновь покинув Небеса,</span><span class="vl">Ты в облаках появишься со славой —</span><span class="vl">Архангелы, по знаку Твоему,</span><span class="vl">Всех пробудят трубою громогласной,</span><span class="vl">Всех созовут, живущих и умерших,</span><span class="vl">На страшное судилище Твое.</span><span class="vl">И, праведных собраньем окруженный,</span><span class="vl">Над грешными и ангелами будешь</span><span class="vl">Судьею Ты. Виновных в бездну Ада</span><span class="vl">Ты заключишь, закрыв его на век.</span><span class="vl">Меж тем, огнем разрушен будет мир;</span><span class="vl">Из пепла же его Земля и Небо</span><span class="vl">Возникнут вновь — для праведных жилище</span><span class="vl">Там истины увидят торжество</span><span class="vl">И, долгому страданию на смену,</span><span class="vl">Настанет век блаженства золотой,</span><span class="vl">Деяньями великими обильный.</span><span class="vl">Тогда почить Ты можешь от трудов:</span><span class="vl">Господь и Бог всем будет и во всем.</span><span class="vl">Прославим же Того, о, силы Неба,</span><span class="vl">Кто смерти сам подвергнуться готов,</span><span class="vl">Чтоб тем достичь всеобщего блаженства.</span><span class="vl">Прославьте же и поклонитесь Сыну</span><span class="vl">И все Его почтите, как Меня!</span></div>
+<div class="stanza"><span class="vl">Замолк Господь, — и громкие, как песнь</span><span class="vl">Бесчисленного клира, раздались</span><span class="vl">Меж ангелов ликующие клики.</span><span class="vl">Исполнились восторгом Небеса,</span><span class="vl">И по всеми небесному пространству</span><span class="vl">Торжественно «Осанна!» пронеслось.</span><span class="vl">Склоняяся пред Сыном и Отцом,</span><span class="vl">Все ангелы повергли к их подножью</span><span class="vl">Венцы свои, цветами амаранта</span><span class="vl">И золотом обвитые. В Раю</span><span class="vl">В былые дни вблизи от Древа Жизни</span><span class="vl">Впервые цвел бессмертный амарант;</span><span class="vl">Когда же там паденье совершилось,</span><span class="vl">В отчизну вновь он был перенесен</span><span class="vl">Небесную, и у реки блаженства,</span><span class="vl">Среди полей цветущих Елисейских,</span><span class="vl">Он жизни ключ собою осеняет.</span></div>
+<div class="stanza"><span class="vl">Теперь венцы, на ангельских кудрях</span><span class="vl">Блиставшие, покровом устилают</span><span class="vl">Небесное подножие. Как море</span><span class="vl">Из дивных яшм, улыбкою оно</span><span class="vl">Под пурпуром небесных роз сияет.</span><span class="vl">Все ангелы, Всевышнего почтив,</span><span class="vl">Венцы свои обратно возлагают</span><span class="vl">На светлое чело. В благоговенье</span><span class="vl">Берут они настроенные дивно</span><span class="vl">Блистательные арфы золотые,</span><span class="vl">И звуки их священных песнопений</span><span class="vl">Пленяют слух восторгом неземным.</span><span class="vl">Все голоса в божественной хвале</span><span class="vl">Сливаются — гармония такая</span><span class="vl">На Небесах меж ангелов царит.</span></div>
+<div class="stanza"><span class="vl">Тебя, Отец Всесильный, Неизменный,</span><span class="vl">Бессмертный, Бесконечный, Вечный Царь,</span><span class="vl">Тебя, Господь, они воспели прежде!</span><span class="vl">Творец всего, Источник дивный света,</span><span class="vl">Невидимый, в сиянье лучезарном</span><span class="vl">Ты на Своем престоле восседаешь.</span><span class="vl">Когда лучей Твоих ослаблен блеск</span><span class="vl">И в облаках лишь край Твоей одежды</span><span class="vl">Виднеется — бывают Небеса</span><span class="vl">Ослеплены, и сонмы серафимов</span><span class="vl">Блистательных, закрыв крылами очи,</span><span class="vl">К Тебе, Творец, дерзают приближаться.</span></div>
+<div class="stanza"><span class="vl">Вслед за Отцом Тебя они воспели,</span><span class="vl">Зачатый Сын, подобие Отца,</span><span class="vl">В чьем образе сияет Всемогущий;</span><span class="vl">В Тебе — Его величие и слава</span><span class="vl">И Дух Его. Десницею Твоей</span><span class="vl">Он сотворил и Небеса Небес</span><span class="vl">И ангелов, — и ею же низвергнул</span><span class="vl">Мятежников. Громами потрясая,</span><span class="vl">В пылающей Ты мчался колеснице,</span><span class="vl">Преследуя расстроенную рать.</span><span class="vl">Когда же Ты со славой возвратился —</span><span class="vl">Приветствуем Ты ангелами был,</span><span class="vl">Как Божий Сын, Им властью облеченный</span><span class="vl">Врагов Его сурово покарав,</span><span class="vl">Ты пожалел о тех, кого сгубило</span><span class="vl">Коварство их — о грешном человеке.</span><span class="vl">Отец благий, Источник милосердья,</span><span class="vl">Когда Твой Сын Божественный увидел,</span><span class="vl">Что Ты готов смягчиться к человеку,</span><span class="vl">Желая гнев умилостивить Твой</span><span class="vl">И положить конец борьбе великой</span><span class="vl">Меж благостью Твоей и правосудьем —</span><span class="vl">Отрекся Он от райского блаженства</span><span class="vl">На Небесах, где рядом восседает</span><span class="vl">С Тобою Он, и смертного вину</span><span class="vl">Готовится Он смертью искупить.</span><span class="vl">Божественно высокая любовь,</span><span class="vl">Какой еще примера не бывало!</span><span class="vl">Хвала Тебе, Господь, Спаситель мира</span><span class="vl">И Божий Сын! Твое да будет Имя</span><span class="vl">Источником обильным песнопений,</span><span class="vl">И арфою моею восхвалю</span><span class="vl">Тебя с Отцом во-веки нераздельно!</span></div>
+<div class="stanza"><span class="vl">Так в радостях текли и в песнопеньях</span><span class="vl">На Небесах счастливые часы.</span><span class="vl">Тем временем на Землю Сатана</span><span class="vl">Спускается. Казавшаяся шаром,</span><span class="vl">Теперь опа пространством необъятным</span><span class="vl">Раскинулась, суровым и пустынным.</span><span class="vl">Вверху над ней нахмурилася Ночь,</span><span class="vl">Вокруг неё разбушевался Хаос;</span><span class="vl">Лишь издали, со стороны Небес,</span><span class="vl">Струился свет, и буря бушевала</span><span class="vl">Там с меньшею свирепостью и силой.</span><span class="vl">Среди полян свободно бродит Враг.</span><span class="vl">Так от вершин холодных Гималая —</span><span class="vl">Где свил гнездо — летит голодный коршун</span><span class="vl">К истокам рек Гангеса и Гидаспа,</span></div>
+<div class="stanza"><span class="vl">Где может он найти себе добычу</span><span class="vl">Среди ягнят пасущихся и коз, —</span><span class="vl">Но по пути к равнинам Сериканским</span><span class="vl">Слетает он, где парусной повозкой</span><span class="vl">Из камыша китаец ловко правит.</span><span class="vl">Так на земле, подобной океану,</span><span class="vl">В отчаянье блуждает Сатана,</span><span class="vl">Но тщетно он себе добычи ищет:</span><span class="vl">Ни одного живого существа</span><span class="vl">Здесь нет еще и не было доселе.</span><span class="vl">Впоследствии, когда исполнил грех</span><span class="vl">Тщеславием деяния людские —</span><span class="vl">Сюда, как шар воздушный, поднялись</span><span class="vl">Все праздные, суетные предметы,</span><span class="vl">А также те, кто основал на них</span><span class="vl">Надежды все на славу и бессмертье,</span><span class="vl">На счастье — в той жизни или в этой.</span><span class="vl">Искавшие лишь похвалы людской</span><span class="vl">И на земле нашедшие награду —</span><span class="vl">Тщеславия иль суеверья плод —</span><span class="vl">Достойное тут встретят воздаянье,</span><span class="vl">Ничтожное, как и деянье их.</span><span class="vl">Все жалкие Природы недоноски,</span><span class="vl">Чудовища, незрелые зачатки</span><span class="vl">Стеклись сюда и, в пустоте блуждая.</span><span class="vl">Здесь полного уничтоженья ждут.</span><span class="vl">Им не луна пристанищем бывает:</span><span class="vl">Сребристые поля планеты этой</span><span class="vl">Являются для праведных жилищем,</span><span class="vl">Которые средину занимают</span><span class="vl">Меж ангелом и смертным человеком.</span></div>
+<div class="stanza"><span class="vl">И первыми туда стеклися чада,</span><span class="vl">Рожденные от грешного союза</span><span class="vl">Сынов Небес и дочерей Земли,</span><span class="vl">И древности тщеславные герои</span><span class="vl">С зиждителями башни Вавилонской.</span><span class="vl">Но долго всех безумцев и святош,</span><span class="vl">Зародышей — перечислять пришлось бы.</span><span class="vl">И, вот, они проходят семь планет</span><span class="vl">И звезды все с их сферою хрустальной,</span><span class="vl">Что первая в движение пришла,</span><span class="vl">Созвездий хор собой уравновесив.</span><span class="vl">У врат Небес их ждет апостол Петр</span><span class="vl">С ключем в руке, — и лестница близка,</span><span class="vl">И на ступень они заносят ногу,</span><span class="vl">Но грозный вихрь, порывы встречных ветров</span><span class="vl">Стремительно отбрасывают их</span><span class="vl">И сносят вниз на десять тысяч стадий.</span><span class="vl">О, если бы возможно было видеть,</span><span class="vl">Как их тела и четки с клобуками,</span><span class="vl">И папские помилованья, буллы —</span><span class="vl">Крутилися и в вихре извивались,</span><span class="vl">В преддверье преисподней уносясь.</span><span class="vl">Которое зовут «Безумцев Раем»!</span><span class="vl">Впоследствии он стал известен многим,</span><span class="vl">Но в час, когда явился Сатана,</span><span class="vl">«Безумцев Рай» еще не заселился.</span></div>
+<div class="stanza"><span class="vl">В пути своем на мрачный этот шар</span><span class="vl">Спустился Враг и долго там блуждал,</span><span class="vl">Пока вдали сиянье не блеснуло.</span><span class="vl">С поспешностью направившись туда,</span><span class="vl">Увидел он громаднейшее зданье,</span><span class="vl">Которого ступени восходили</span><span class="vl">До самых стен Небесных Наверху</span><span class="vl">Виднелося еще сооруженье</span><span class="vl">Роскошное и полное величья.</span><span class="vl">Алмазами и золотом горел</span><span class="vl">Фронтон его, каменьями Востока</span><span class="vl">Чудесными портал украшен был.</span><span class="vl">Подобие его соорудить,</span><span class="vl">Изобразить его земною кистью —</span><span class="vl">Немыслимо. И такова была</span><span class="vl">Та лестница, которою входили</span><span class="vl">И нисходили Ангелы. Иаков,</span><span class="vl">Когда в Харран бежал он от Исава —</span><span class="vl">Ее во сне увидел и, проснувшись,</span><span class="vl">Воскликнул он: «Вот дивные врата</span><span class="vl">Небесные!» Здесь каждая ступень</span><span class="vl">Значение сокрытое имеет.</span><span class="vl">Но не всегда тут лестница бывает:</span><span class="vl">Порой она уходит в Небеса,</span><span class="vl">Под нею же из яшм и жемчугов</span><span class="vl">Виднеется блистающее море.</span><span class="vl">Впоследствии на ангельских крылах</span><span class="vl">Иль в огненных чудесных колесницах</span><span class="vl">Через него, покинув землю, стали</span><span class="vl">Переноситься праведные души.</span><span class="vl">Теперь она опущена была, —</span><span class="vl">Не для того ль, чтоб легкость восхожденья</span><span class="vl">Ввела в соблазн собою Сатану,</span><span class="vl">Иль для того, чтоб возбудить сильнее</span><span class="vl">Печаль его, при мысли об изгнанье?</span><span class="vl">От этих врат дорога открывалась,</span><span class="vl">Ведущая к стране блаженной Рая,</span><span class="vl">Широкая дорога, шире той,</span><span class="vl">Которая к Земле обетованной</span><span class="vl">И к высотам Сионских гор вела,</span><span class="vl">Для ангелов служа путем обычным,</span><span class="vl">Являвшихся к счастливым племенам —</span><span class="vl">Им возвещать Всевышнего веленья.</span><span class="vl">И от границ Египта до Панеи</span><span class="vl">С Вирсавией на эти племена</span><span class="vl">Всевышний Сам с любовью взирал.</span></div>
+<div class="stanza"><span class="vl">Отверстие широкое служило</span><span class="vl">Границею для мрака рокового,</span><span class="vl">Как берега — границей для морей.</span><span class="vl">И с лестницы, с её ступени нижней,</span><span class="vl">На Божий мир взирает Сатана</span><span class="vl">И поражен величием его.</span><span class="vl">Всю ночь во тьме глубокой пробродив</span><span class="vl">С опасностью для жизни, соглядатай,</span><span class="vl">Вершины гор достигнувший с зарей,</span><span class="vl">Так пред собой чудесный видит город</span><span class="vl">С блистающими шпилями и башней,</span><span class="vl">Лучом зари волшебно позлащенный.</span><span class="vl">При виде всех миров, ему представших</span><span class="vl">В красе своей, таким же изумленьем</span><span class="vl">И завистью Дух Зла охвачен был.</span><span class="vl">Поднявшийся над сводом мирозданья,</span><span class="vl">Вселенную он взором обнимал —</span><span class="vl">От яркого созвездия Весов</span><span class="vl">И до звезды блестящей Андромеды.</span><span class="vl">Все обозрев от края и до края,</span><span class="vl">Понесся он к ближайшей из планет,</span><span class="vl">И крыльями он воздух рассекает,</span><span class="vl">Летя путем извилистым свободно</span><span class="vl">Среди светил, что звездами казались</span><span class="vl">Лишь издали, но были островами</span><span class="vl">Счастливыми, подобием садов,</span></div>
+<div class="stanza"><span class="vl">Доверенных охране Гесперид.</span><span class="vl">О, дивные дубравы и долины,</span><span class="vl">Какие вас счастливцы населяют?</span><span class="vl">Но Сатана о том не узнает:</span><span class="vl">Его влечет лишь Солнце золотое,</span><span class="vl">Чей дивный блеск напоминает Небо.</span><span class="vl">И, вот, туда полет свой направляя,</span><span class="vl">Приблизился он к месту, где горит</span><span class="vl">Великое светило, чье сиянье</span><span class="vl">Созвездия простые озаряет,</span><span class="vl">Которые вращаются вдали</span><span class="vl">От царственного солнечного взора.</span><span class="vl">И хоровод созвездий отмечает</span><span class="vl">Движением своим теченье дней,</span><span class="vl">Вкруг дивного светила обращаясь,</span><span class="vl">Которое живительною силой</span><span class="vl">Лучей своих и в глубину морей,</span><span class="vl">И в глубь земли чудесно проникает.</span></div>
+<div class="stanza"><span class="vl">Остановясь на нём и затемнив</span><span class="vl">Его пятном, едва заметным взору,</span><span class="vl">Сиянию его дивится Враг,</span><span class="vl">Которое ни с камнем, ни с металлом</span><span class="vl">Сравнить нельзя. Когда б его сравнил</span><span class="vl">С металлом я — то сразу походило б</span><span class="vl">Па серебро и золото оно.</span><span class="vl">Когда ж его каменьям уподобить —</span><span class="vl">Светилося отливами оно</span><span class="vl">Карбункула, рубина, хризолита,</span><span class="vl">Топаза: всех двенадцати камней,</span><span class="vl">Украсивших наперстник Аарона.</span><span class="vl">Еще сравнить его возможно с камнем,</span><span class="vl">Что на земле отыскивают тщетно</span><span class="vl">Философы, хотя своим искусством</span><span class="vl">Им удалось крылатого Гермеса</span><span class="vl">Соединить с Протеем. Изумляться</span><span class="vl">Нельзя тому, что дышат Эликсиром</span><span class="vl">Чистейшим там и страны, и поля,</span><span class="vl">И золотом текут обильно реки —</span><span class="vl">Когда от нас на дальнем расстоянье</span><span class="vl">Горящее, великий химик — Солнце,</span><span class="vl">Влиянием лучей своих волшебных</span><span class="vl">Во тьме творит такие чудеса,</span><span class="vl">Создав красу подобную и краски!</span></div>
+<div class="stanza"><span class="vl">Здесь нового находит много Демон,</span><span class="vl">Но более ничем не поражен,</span><span class="vl">И взор его господствует над далью.</span><span class="vl">Здесь тени нет, и все — одно сиянье,</span><span class="vl">И воздух так прозрачен, как нигде.</span><span class="vl">Вдруг Сатана на горизонте видит</span><span class="vl">Блистательного Ангела, который</span><span class="vl">На Солнце же являлся Иоанну.</span><span class="vl">Лик Ангела прекрасный обращен</span><span class="vl">Был в сторону другую, но сияла</span><span class="vl">На голове тиара из лучей</span><span class="vl">И золотые кудри ниспадали</span><span class="vl">На светлые сияющие крылья.</span><span class="vl">Великою заботой поглощен</span><span class="vl">Казался он иль в думы погружен</span><span class="vl">Глубокие. И, Ангела увидя,</span><span class="vl">Возликовал Нечистый Дух, надеясь</span><span class="vl">Проводника в лице его найти</span><span class="vl">К счастливому жилищу человека.</span><span class="vl">Но прежде он, опасности страшась,</span><span class="vl">Наружный вид переменяет свой</span><span class="vl">И в тот же миг спешит преобразиться</span><span class="vl">Он в одного из младших херувимов</span><span class="vl">Черты его улыбкою небесной</span><span class="vl">Озарены, и прелестью невинной</span><span class="vl">Все дышит в нём: так велико притворство!</span><span class="vl">Кудрей его воздушная волна</span><span class="vl">Венчается повязкой золотою</span><span class="vl">И радужными красками блестит</span><span class="vl">Крыло его; серебряный же посох</span><span class="vl">С приподнятой одеждой обличают</span><span class="vl">В нём странника. Но прежде, чем успел он</span><span class="vl">Приблизиться, свой лучезарный лик</span><span class="vl">К нему блестящий Ангел обращает,</span><span class="vl">И Сатана, дивяся, Уриила</span><span class="vl">Архангела мгновенно узнает,</span><span class="vl">Стоящего с шестью другими близко</span><span class="vl">У Божия престола. Их зовут</span><span class="vl">Господними очами, и разносят</span><span class="vl">Они везде Всевышнего веленья —</span><span class="vl">Чрез Небеса, и земли, и моря.</span></div>
+<div class="stanza"><span class="vl">Приблизившись, так молвит Сатана:</span><span class="vl">— Ты, Уриил, не первый ли меж теми,</span><span class="vl">Что Господу со славой предстоят?</span><span class="vl">Вершителем Его высокой воли</span><span class="vl">Являешься ты в горних Небесах,</span><span class="vl">Где ждут тебя, посланника Господня.</span><span class="vl">Обязанность такую ж исполняя,</span><span class="vl">Здесь с высоты, подобно Божью Оку,</span><span class="vl">Весь шар земной обозреваешь ты?</span><span class="vl">Желание давно неодолимо</span><span class="vl">Влечет меня увидеть новый мир,</span><span class="vl">А главное — увидеть Человека,</span><span class="vl">Которого столь возлюбил Господь.</span><span class="vl">Поведай мне, о, светлый Серафим,</span><span class="vl">Который же из всех шаров блестящих</span><span class="vl">Назначен быть жилищем человеку</span><span class="vl">Иль может он приютом избирать</span><span class="vl">Любой из них? Желал бы я найти</span><span class="vl">Его затем, чтоб тайно или явно</span><span class="vl">Избранника с восторгом увидать,</span><span class="vl">Кого Творец мирами наделил</span><span class="vl">И на кого излил Свои щедроты.</span><span class="vl">Восславим же во всех Его твореньях</span><span class="vl">Всевышнего, Который, в бездну Ада</span><span class="vl">Мятежников низвергнув правосудно,</span><span class="vl">Вознаградил тяжелую утрату</span><span class="vl">И род людской чудесно сотворил,</span><span class="vl">Чья преданность пребудет неизменной.</span><span class="vl">Премудры все Создателя пути!</span></div>
+<div class="stanza"><span class="vl">Так говорил притворщик вероломный,</span><span class="vl">Не будучи открытым. Лицемерье</span><span class="vl">И ангелов способно обмануть;</span><span class="vl">Среди земных пороков лишь оно</span><span class="vl">Незримое повсюду ходит тайно,</span><span class="vl">Постичь его Единый может Бог.</span><span class="vl">Хотя порой не усыпленный Разум</span><span class="vl">И бодрствует, но Подозренье спит</span><span class="vl">И Простоте охрану доверяет,</span><span class="vl">А Доброта, не видя зла, не может</span><span class="vl">Подозревать присутствия его.</span><span class="vl">Вот почему — правитель светлый Солнца —</span><span class="vl">Был в этот раз обманут Уриил</span><span class="vl">И лживому ответил самозванцу</span><span class="vl">Правдивою чистосердечной речью:</span></div>
+</section>
+<div class="pn"><a class="prev" rel="prev" href="kniga-02.html"><span class="dir">← Предыдущая</span>Книга вторая</a><a class="nxt" rel="next" href="kniga-04.html"><span class="dir">Следующая →</span>Книга четвёртая</a></div>
+<p class="rfoot">Конец третьей книги · перевод О. Н. Чюминой (1899)</p>
+</main>
+<div id="toast" role="status"></div>
+<footer class="sitefoot"><div class="cols">
+<nav><a href="index.html">Оглавление</a><a href="o-knige.html">О книге</a></nav>
+<div>Джон Мильтон. «Потерянный рай» · перевод О.&nbsp;Н.&nbsp;Чюминой, Санкт-Петербург, 1899&nbsp;г.</div>
+</div></footer>
+<script>
+(function(){
+  var root=document.documentElement;
+  function store(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+  function load(k){try{return localStorage.getItem(k)}catch(e){return null}}
+
+  /* themes */
+  var THEMES=['paper','sepia','night'];
+  var tbtns=document.querySelectorAll('[data-theme-btn]');
+  function setTheme(t){
+    root.setAttribute('data-theme',t);store('pl-theme',t);
+    tbtns.forEach(function(b){b.classList.toggle('tact',b.getAttribute('data-theme-btn')===t)});
+  }
+  tbtns.forEach(function(b){b.addEventListener('click',function(){setTheme(b.getAttribute('data-theme-btn'))})});
+  var cur=root.getAttribute('data-theme')||'paper';
+  tbtns.forEach(function(b){b.classList.toggle('tact',b.getAttribute('data-theme-btn')===cur)});
+
+  /* font scale */
+  var scale=parseFloat(load('pl-scale'))||1;
+  function setScale(v){scale=Math.min(1.6,Math.max(.75,Math.round(v*25)/25));
+    root.style.setProperty('--scale',scale);store('pl-scale',scale)}
+  var minus=document.getElementById('fminus'),plus=document.getElementById('fplus');
+  if(minus)minus.addEventListener('click',function(){setScale(scale-.1)});
+  if(plus)plus.addEventListener('click',function(){setScale(scale+.1)});
+
+  /* toast */
+  var toast=document.getElementById('toast'),toastT;
+  function say(msg){if(!toast)return;toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastT);toastT=setTimeout(function(){toast.classList.remove('show')},2200)}
+
+  /* book page helpers */
+  var poem=document.getElementById('poem');
+  if(poem){
+    var pct=function(){var h=document.documentElement;
+      var max=h.scrollHeight-h.clientHeight;
+      return max>0?Math.round(h.scrollTop/max*100):0};
+    var pbar=document.getElementById('pbar');
+    var upd=function(){if(pbar)pbar.style.width=pct()+'%'};
+    document.addEventListener('scroll',upd,{passive:true});upd();
+
+    var file=location.pathname.split('/').pop()||'index.html';
+    var title=document.title.split('\u2014')[0].trim();
+
+    /* save last position */
+    var saveT;
+    document.addEventListener('scroll',function(){clearTimeout(saveT);
+      saveT=setTimeout(function(){store('pl-last',JSON.stringify({f:file,p:pct(),t:title}))},300)},{passive:true});
+
+    /* resume from index */
+    if(location.hash==='#resume'){
+      var last=null;try{last=JSON.parse(load('pl-last')||'null')}catch(e){}
+      if(last&&last.f===file&&last.p>1){
+        setTimeout(function(){window.scrollTo(0,(document.documentElement.scrollHeight-document.documentElement.clientHeight)*last.p/100);upd()},60);
+      }
+    }
+
+    /* bookmark */
+    var bbtn=document.getElementById('bmark');
+    if(bbtn){bbtn.addEventListener('click',function(){
+      var list=[];try{list=JSON.parse(load('pl-bookmarks')||'[]')}catch(e){}
+      if(list.some(function(x){return x.f===file})){say('Закладка на этой книге уже есть');
+        return}
+      list.unshift({f:file,t:title,p:pct(),d:Date.now()});
+      if(list.length>12)list=list.slice(0,12);
+      store('pl-bookmarks',JSON.stringify(list));
+      say('Закладка сохранена: '+title+' — '+pct()+'%');
+    })}
+
+    /* keyboard navigation */
+    var prev=document.querySelector('a[rel="prev"]'),next=document.querySelector('a[rel="next"]');
+    document.addEventListener('keydown',function(e){
+      if(e.target&&/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;
+      if(e.key==='ArrowLeft'&&prev&&!e.altKey&&!e.ctrlKey)location.href=prev.href;
+      if(e.key==='ArrowRight'&&next&&!e.altKey&&!e.ctrlKey)location.href=next.href;
+    });
+  }
+
+  /* index page: continue reading + bookmarks list */
+  var cont=document.getElementById('contbtn');
+  if(cont){var last=null;try{last=JSON.parse(load('pl-last')||'null')}catch(e){}
+    if(last&&last.f&&last.f!=='index.html'&&last.t!==document.title.split('\u2014')[0].trim()){
+      cont.style.display='inline-block';
+      cont.href=last.f+'#resume';
+      cont.textContent='Продолжить: '+last.t;
+    }}
+  var bk=document.getElementById('bklist');
+  if(bk){var list=[];try{list=JSON.parse(load('pl-bookmarks')||'[]')}catch(e){}
+    if(!list.length){bk.innerHTML='<li class="empty" style="border:none;background:none;box-shadow:none">Закладок пока нет. Откройте любую книгу и нажмите «Закладка» в верхней панели.</li>';}
+    else{
+      bk.innerHTML='';
+      list.forEach(function(x,i){
+        var li=document.createElement('li');
+        var a=document.createElement('a');a.href=x.f+'#resume';
+        a.innerHTML='<span>'+x.t+'</span>&ensp;<span class="meta">'+x.p+'% прочитано</span>';
+        var del=document.createElement('button');del.className='del';del.textContent='удалить';
+        del.addEventListener('click',function(){
+          list.splice(list.indexOf(x),1);store('pl-bookmarks',JSON.stringify(list));location.reload()});
+        li.appendChild(a);li.appendChild(del);bk.appendChild(li);
+      });
+    }}
+})();
+</script>
+</body>
+</html>

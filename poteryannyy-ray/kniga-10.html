@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Книга десятой поэмы Джона Мильтона «Потерянный рай» в переводе О. Н. Чюминой. Читать онлайн.">
+<title>Книга десятая — Потерянный рай</title>
+<script>
+(function(){try{
+var t=localStorage.getItem('pl-theme');if(t)document.documentElement.setAttribute('data-theme',t);
+var s=parseFloat(localStorage.getItem('pl-scale'));if(s>0)document.documentElement.style.setProperty('--scale',s);
+}catch(e){}})();
+</script>
+<style>
+:root{
+  --scale:1;
+  --fs:calc(19px * var(--scale));
+  --serif:Georgia,'Times New Roman',serif;
+  --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+}
+html[data-theme="paper"]{
+  --bg:#faf7f1; --bg2:#f1ebdf; --ink:#2b2620; --muted:#8d8574;
+  --accent:#8b5d2e; --card:#fffdf8; --border:#e4dbc9; --shadow:rgba(90,70,40,.10);
+}
+html[data-theme="sepia"]{
+  --bg:#efe3c8; --bg2:#e4d5ae; --ink:#42371f; --muted:#8b7c5d;
+  --accent:#8f5f1e; --card:#f6ecd4; --border:#d5c294; --shadow:rgba(80,60,20,.14);
+}
+html[data-theme="night"]{
+  --bg:#141619; --bg2:#1a1d21; --ink:#d3d0c7; --muted:#8f9299;
+  --accent:#c9a15c; --card:#1e2126; --border:#2e3238; --shadow:rgba(0,0,0,.5);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:var(--serif); font-size:var(--fs); line-height:1.65;
+  transition:background .25s,color .25s;
+}
+a{color:var(--accent)}
+.wrap{max-width:46rem; margin:0 auto; padding:0 1.15rem}
+
+/* ---------- toolbar ---------- */
+#pbar{position:fixed;top:0;left:0;height:3px;width:0;
+  background:var(--accent);z-index:60;transition:width .12s linear}
+.topbar{position:sticky;top:0;z-index:50;background:var(--bg2);
+  border-bottom:1px solid var(--border)}
+.topbar .bar{max-width:60rem;margin:0 auto;padding:.5rem 1rem;
+  display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.brand{font-family:var(--sans);font-weight:600;font-size:.92rem;
+  letter-spacing:.02em;color:var(--ink);text-decoration:none;white-space:nowrap}
+.brand small{color:var(--muted);font-weight:400}
+.bar .grow{flex:1}
+.ctl{display:flex;align-items:center;gap:.4rem;flex-wrap:wrap}
+.btn{font-family:var(--sans);font-size:.85rem;border:1px solid var(--border);
+  background:var(--card);color:var(--ink);border-radius:8px;
+  padding:.3rem .6rem;cursor:pointer;line-height:1.3;min-height:2.1rem}
+.btn:hover{border-color:var(--accent)}
+.btn.tact{border-color:var(--accent);color:var(--accent);font-weight:600}
+.themeset{display:flex;gap:.3rem}
+.themeset .btn{padding:.3rem .55rem}
+
+/* ---------- header ---------- */
+.hero{padding:2.6rem 0 1.8rem;text-align:center}
+.hero .author{font-family:var(--sans);font-size:.85rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--muted);margin:0 0 .7rem}
+.hero h1{font-size:clamp(2rem,6.5vw,3.1rem);margin:0 0 .5rem;line-height:1.15;font-weight:700}
+.hero .sub{color:var(--muted);font-style:italic;margin:0;font-size:1.02em}
+.quote-card{max-width:34rem;margin:1.6rem auto 0;background:var(--card);
+  border:1px solid var(--border);border-radius:14px;padding:1.2rem 1.4rem;
+  box-shadow:0 4px 18px var(--shadow);font-style:italic}
+.quote-card .who{display:block;margin-top:.7rem;font-style:normal;
+  font-family:var(--sans);font-size:.78rem;color:var(--muted);letter-spacing:.06em}
+.cta{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;margin-top:1.6rem}
+.cta .btn{font-size:.95rem;padding:.6rem 1.2rem;border-radius:10px;text-decoration:none;display:inline-block}
+.cta .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg);font-weight:600}
+.cta .btn.primary:hover{filter:brightness(1.08)}
+
+/* ---------- toc ---------- */
+.sect{margin:2.4rem 0}
+.sect > h2{font-size:1.25rem;margin:0 0 1rem;font-weight:700}
+.toc{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.6rem}
+.toc a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:.9rem 1.1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 8px var(--shadow)}
+.toc a:hover{border-color:var(--accent)}
+.toc .t{display:flex;justify-content:space-between;align-items:baseline;gap:.6rem}
+.toc .ttl{font-weight:700}
+.toc .tag{font-family:var(--sans);font-size:.7rem;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.toc .ann{display:block;margin-top:.3rem;color:var(--muted);font-size:.88em;line-height:1.5}
+.toc .done{color:var(--accent);font-family:var(--sans);font-size:.75rem}
+
+/* ---------- bookmarks ---------- */
+#bklist{list-style:none;margin:.8rem 0 0;padding:0;display:flex;flex-direction:column;gap:.45rem}
+#bklist li{display:flex;align-items:center;gap:.7rem;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.55rem .9rem}
+#bklist a{flex:1;text-decoration:none;color:var(--ink)}
+#bklist .meta{color:var(--muted);font-size:.8em;font-family:var(--sans)}
+#bklist .del{border:none;background:none;color:var(--muted);cursor:pointer;
+  font-family:var(--sans);font-size:.78rem;text-decoration:underline;padding:.2rem}
+#bklist .del:hover{color:var(--accent)}
+.empty{color:var(--muted);font-size:.9em;font-style:italic}
+
+/* ---------- reading page ---------- */
+.rhead{padding:2.2rem 0 .6rem;text-align:center}
+.rhead .author{font-family:var(--sans);font-size:.78rem;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--muted);margin:0 0 .6rem}
+.rhead h1{font-size:clamp(1.7rem,5vw,2.5rem);margin:0 0 .4rem;line-height:1.2}
+.rhead .meta{color:var(--muted);font-size:.85em;font-family:var(--sans)}
+.argcard{margin:1.4rem 0 2.2rem;padding:1.1rem 1.3rem;background:var(--card);
+  border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px}
+.argcard .lbl{font-family:var(--sans);font-size:.7rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--accent);display:block;margin-bottom:.45rem}
+.argcard p{margin:0;color:var(--ink);opacity:.92;font-style:italic;font-size:.94em;line-height:1.6}
+.poem .stanza{margin:0 0 1.5rem}
+.poem .vl{display:block;padding-left:1.25em;text-indent:-1.25em;min-height:1.1em}
+.poem .vl.first::first-letter{font-size:2.9em;line-height:.85;float:left;
+  padding:.04em .08em 0 0;font-weight:700;color:var(--accent)}
+.rfoot{margin:2.6rem 0 1rem;color:var(--muted);font-size:.8em;
+  font-family:var(--sans);text-align:center}
+
+/* ---------- prev / next ---------- */
+.pn{display:flex;gap:.8rem;margin:1.6rem 0}
+.pn a{flex:1;text-decoration:none;color:var(--ink);background:var(--card);
+  border:1px solid var(--border);border-radius:12px;padding:.85rem 1rem;
+  box-shadow:0 2px 8px var(--shadow)}
+.pn a:hover{border-color:var(--accent)}
+.pn .dir{display:block;font-family:var(--sans);font-size:.72rem;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:.25rem}
+.pn .nxt{margin-left:auto;text-align:right}
+.pn .prev{max-width:48%}
+.pn a.single{max-width:48%;margin-left:auto;text-align:right}
+
+/* ---------- article page ---------- */
+.article h2{margin:2.2rem 0 .8rem;font-size:1.3rem}
+.article h3{margin:1.8rem 0 .6rem;font-size:1.08rem}
+.article p{margin:0 0 1rem;text-align:justify;hyphens:auto}
+.article ul{margin:0 0 1rem;padding-left:1.3rem}
+.article li{margin-bottom:.45rem}
+.article .lede{font-size:1.05em;color:var(--ink);opacity:.95}
+
+/* ---------- footer ---------- */
+.sitefoot{border-top:1px solid var(--border);background:var(--bg2);
+  margin-top:3rem;padding:1.4rem 0 1.7rem;font-family:var(--sans);font-size:.82rem;color:var(--muted)}
+.sitefoot .cols{max-width:60rem;margin:0 auto;padding:0 1rem;
+  display:flex;gap:1.4rem;flex-wrap:wrap;justify-content:space-between}
+.sitefoot nav{display:flex;gap:1rem;flex-wrap:wrap}
+.sitefoot a{color:var(--muted)}
+
+/* ---------- toast ---------- */
+#toast{position:fixed;left:50%;bottom:1.4rem;transform:translateX(-50%) translateY(20px);
+  background:var(--ink);color:var(--bg);font-family:var(--sans);font-size:.85rem;
+  padding:.6rem 1.1rem;border-radius:10px;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;max-width:88vw;text-align:center}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+@media (max-width:640px){
+  .hero{padding:1.8rem 0 1.2rem}
+  .topbar .bar{padding:.45rem .7rem;gap:.45rem}
+  .brand small{display:none}
+  .pn{flex-direction:row}
+  .pn a,.pn a.single{max-width:none}
+  .article p{text-align:left}
+}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="bar"><a class="brand" href="index.html">Потерянный рай <small>· Джон Мильтон</small></a><span class="grow"></span><a class="btn" href="index.html" style="text-decoration:none">Оглавление</a><a class="btn" href="o-knige.html" style="text-decoration:none">О книге</a><button class="btn" id="bmark" type="button">Закладка</button><span class="ctl"><button class="btn" id="fminus" type="button" aria-label="Уменьшить шрифт">А−</button><button class="btn" id="fplus" type="button" aria-label="Увеличить шрифт">А+</button><span class="themeset" role="group" aria-label="Тема оформления"><button class="btn" data-theme-btn="paper" type="button">Бумага</button><button class="btn" data-theme-btn="sepia" type="button">Сепия</button><button class="btn" data-theme-btn="night" type="button">Ночь</button></span></span></div></div><div id="pbar"></div>
+
+<main class="wrap">
+<header class="rhead">
+<p class="author">Джон Мильтон · Потерянный рай</p>
+<h1>Книга десятая</h1>
+<p class="meta">Книга десятой из двенадцати · поэма в стихах</p>
+</header>
+<section class="argcard"><span class="lbl">Аргумент — краткое содержание</span><p>В Раю все узнают о грехопадении Адама и Евы. Ангелы, которые стерегли Эдем, удаляются, чтобы как-нибудь оправдать себя в недостаточной внимательности к своим обязанностям. Но Господь, зная, что вторжение Сатаны в Рай не могло быть удержано ими, оправдывает их и посылает Своего Сына судить первочеловеков, нарушивших Божескую заповедь. Бог-Сын произносит над грешниками свой приговор, но из чувств милости прикрывает их наготу и возвращается к престолу своего Отца. Караулившие врата Ада Грех и Смерть, почувствовав успех Сатаны, вовлекшего человека в преступление, решают оставить свое место и идти к своему отцу Сатане, в район местопребывания человека. На пути своем, устроив широкую мощенную дорогу над Хаосом, чтобы не прерывать связи Ада с человеком, они встречают Сатану и обмениваются взаимными приветствиями, после чего Сатана является в Пандемониум, где с хвастовством повествует о своей победе над человеком. Хвастовство его всеми встречается свистом, так как по приговору Великого Судии в Раю и он, и его легионы отныне обращаются в змей. Призрак древа «познания добра и зла» обманывает легионы Сатаны, они вкушают его, но, вместо вкусного плода, проглатывают прах и тлен. Хотя дело Смерти и Греха идет пока успешно, но Господь обещает в будущем победу над ними Своего Сына, а также и обновление мира, но до тех пор приказывает ангелам произвести изменения как на небе, так и среди других земных стихий. Адам, сознав горечь своего грехопадения, отвергает утешение Евы, по она все-таки старается успокоить ого и предлагает во избежание проклятий на их потомство принять насильственные меры. Адам и это не одобряет и напоминает Еве об обещании Господа, что кто-нибудь из его племени отомстит змею, и, вместе с тем, советует Еве примириться с разгневанным Божеством путем молитвы и раскаяния.</p></section>
+<section class="poem" id="poem">
+<div class="stanza"><span class="vl first">ПРЕСТУПНОЕ и мстительное дело,</span><span class="vl">Свершенное в Эдеме Сатаной,</span><span class="vl">Меж тем, уже известно было в Небе.</span><span class="vl">И может ли укрыться что-нибудь</span><span class="vl">От Божьего всевидящего ока</span><span class="vl">И от Его всеведущего сердца?</span></div>
+<div class="stanza"><span class="vl">Все ангелы, хранившие его,</span><span class="vl">Безмолвные спешат покинуть Рай</span><span class="vl">И вознестись на Небо, изумляясь,</span><span class="vl">Как мог в Эдем пробраться незамечен</span><span class="vl">Коварный Враг? Когда с земли достигла</span><span class="vl">Об этом весть, на всех небесных ликах</span><span class="vl">Печаль и скорбь мгновенно отразились,</span><span class="vl">И ангельская стража перед троном</span><span class="vl">Всевышнего явилася с отчетом,</span><span class="vl">Но ей Господь, среди раскатов грома,</span><span class="vl">Из облака вещает оправданье:</span><span class="vl">— Вы, ангелы, собравшиеся здесь,</span><span class="vl">И также вы — хранители Эдема,</span><span class="vl">Событием печальным не смущайтесь,</span><span class="vl">Которого ничем предотвратить</span><span class="vl">Вы не могли. Все свершилось так,</span><span class="vl">Как Я предрек, когда еще впервые</span><span class="vl">Бежал из бездны Ада искуситель.</span><span class="vl">Я возвестил, что, обольщенный им</span><span class="vl">И клевете на Господа поверив,</span><span class="vl">На-веки все утратит человек.</span><span class="vl">Насиловать его свободной воли</span><span class="vl">Я не желал; он добровольно пал,</span><span class="vl">И произнесть Я должен приговор,</span><span class="vl">Который он угрозой счел пустою.</span><span class="vl">Не допущу попрать Я правосудье,</span><span class="vl">Как он попрал любовь Мою и благость.</span><span class="vl">Тебя, Мой Сын, пошлю его судить;</span><span class="vl">На Небесах, в Аду и на Земле</span><span class="vl">Тебя везде поставил Я Судьею;</span><span class="vl">Пусть ведают, что с высшим правосудьем</span><span class="vl">Я сочетать желаю милосердье,</span><span class="vl">Послав Тебя Ходатай человека</span><span class="vl">И друг его, грядущий Искупитель</span><span class="vl">Его грехов и Богочеловек,</span><span class="vl">Сверши свой суд над павшим человеком!</span></div>
+<div class="stanza"><span class="vl">Так Бог-Отец изрек свое веленье</span><span class="vl">И осенил возлюбленного Сына</span><span class="vl">Сиянием и славой Божества.</span><span class="vl">Вполне Отца собою отразив,</span><span class="vl">Ответил Сын с покорностью небесной:</span><span class="vl">— Тебе, Отец, повелевать должно,</span><span class="vl">А Мне — во всем Тебе повиноваться.</span><span class="vl">Я грешников сойду судить на землю,</span><span class="vl">Но знаешь Ты, какой бы приговор</span><span class="vl">Их ни постиг, все худшее приемлю</span><span class="vl">Я на Себя, когда настанет время.</span><span class="vl">Свидетелем Суда никто не будет;</span><span class="vl">Двух грешников к ответу призову Я,</span><span class="vl">А третьего изобличать не надо:</span><span class="vl">Он сам бежал и тем изобличен.</span></div>
+<div class="stanza"><span class="vl">И, молвив так, с престола Отчей славы</span><span class="vl">Восстал Господь. Властители, князья</span><span class="vl">Сопутствуют Ему до врат небесных,</span><span class="vl">Откуда Он нисходит прямо в Рай.</span></div>
+<div class="stanza"><span class="vl">Склонялося уже на запад солнце,</span></div>
+<div class="stanza"><span class="vl">И веяло вечернею прохладой,</span><span class="vl">Когда Судья и вместе их Заступник</span><span class="vl">Сошел судить виновных. В шуме ветра,</span><span class="vl">На склоне дня, до слуха их донесся</span><span class="vl">Глас Господа, ходившего в саду,</span><span class="vl">И в ужасе от Божиих очей</span><span class="vl">Жена и муж спешат укрыться в чаще.</span><span class="vl">Приблизившись, Господь зовет Адама:</span><span class="vl">— Где ты, Адам, ты, радостно спешивший</span><span class="vl">Навстречу Мне? Тебя не вижу Я.</span><span class="vl">Иль пред тобой со славой умаленной</span><span class="vl">Являюсь Я, иль сам ты изменился</span><span class="vl">И Моего присутствия бежишь?</span><span class="vl">Что сталося с тобою? Выходи!</span></div>
+<div class="stanza"><span class="vl">Выходит он и вслед ему — жена,</span><span class="vl">Спешившая на преступленье первой.</span><span class="vl">В смущении они предстали оба,</span><span class="vl">И не было во взоре их любви</span><span class="vl">К Всевышнему и нежности друг к другу;</span><span class="vl">В нём явственно светилися тревога,</span><span class="vl">Отчаянье, лукавство, гнев и стыд.</span><span class="vl">И Господу Адам ответил кратко:</span><span class="vl">— Я был в саду, но, слыша приближенье</span><span class="vl">Твое, Господь, невольно устрашился</span><span class="vl">И, будучи нагим, укрылся я.</span></div>
+<div class="stanza"><span class="vl">И без укора кроткий Судия</span><span class="vl">Сказал ему: — Ты слышал голос Мой</span><span class="vl">И ранее, но не страшился ты,</span><span class="vl">А радостно спешил ко Мне навстречу;</span><span class="vl">Зачем же ты его страшишься ныне</span><span class="vl">И как узнал о наготе своей?</span><span class="vl">Иль с дерева познания преступно</span><span class="vl">Отведал ты запретного плода?</span></div>
+<div class="stanza"><span class="vl">И, горестью глубокой удрученный,</span><span class="vl">Так говорит в борьбе с собой Адам:</span><span class="vl">— О, Небеса! На одного себя</span><span class="vl">Припять вину иль обвинить подругу,</span><span class="vl">Которая осталась мне верна?</span><span class="vl">Но одному за грех перенести</span><span class="vl">Возмездие мне было б слишком тяжко.</span><span class="vl">Притом укрыть не властны от Тебя</span><span class="vl">Мы истину. Жена моя, подруга,</span><span class="vl">Дарованная мне Тобой Самим,</span><span class="vl">Которую божественно-прекрасной</span><span class="vl">И кроткою считал я, мне дала</span><span class="vl">Испробовать запретного плода,</span><span class="vl">И я вкусил.</span><span class="vl">‎На это возразил</span><span class="vl">Ему Судья: — Но разве для тебя</span><span class="vl">Она — Господь, что более, чем гласу</span><span class="vl">Господнему, ты был послушен ей?</span><span class="vl">Из вас двоих — не ты ли был главою?</span><span class="vl">Зачем же ты отрекся добровольно</span><span class="vl">От прав своих и стал её рабом? —</span><span class="vl">И, обратившись к Еве, Он сказал:</span><span class="vl">— Что, женщина, свершила ты?</span><span class="vl">‎Она,</span><span class="vl">Подавлена печалью и стыдом,</span><span class="vl">Ответила в смущении и кратко:</span><span class="vl">— Змей соблазнил меня, и я вкусила.</span></div>
+<div class="stanza"><span class="vl">Тогда, к суду не медля приступив,</span><span class="vl">Господь и Бог в таинственных словах</span><span class="vl">Свой приговор над змеем произнес,</span><span class="vl">Орудьем зла, растленным по природе,</span><span class="vl">И над Врагом, принявшим образ змея:</span><span class="vl">— Будь проклят ты меж тварями земными!</span><span class="vl">Ты осужден во прахе пресмыкаться,</span><span class="vl">И меж тобой отныне и женою</span><span class="vl">На-веки Мной положена вражда, —</span><span class="vl">Меж семенем жены и меж твоим.</span><span class="vl">Оно сотрет главу твою, а ты</span><span class="vl">Его в пяту ужалишь дерзновенно.</span></div>
+<div class="stanza"><span class="vl">Так Он изрек пророческое слово,</span><span class="vl">Которое исполнилось, когда</span><span class="vl">Узрел Христос — Марии Девы Сын.</span><span class="vl">Падение на землю Сатаны,</span><span class="vl">Властителя и Князя сил воздушных.</span><span class="vl">Тогда, восстав из гроба Своего,</span><span class="vl">Он с торжеством явил Свою победу:</span><span class="vl">В блистательном восшествии на Небо</span><span class="vl">Плененный Ад повлек Он за Собой</span><span class="vl">По воздуху — стихии Сатаны,</span><span class="vl">Где враг Небес так долго был владыкой.</span></div>
+<div class="stanza"><span class="vl">И Еве Он вещает приговор:</span><span class="vl">— Когда ты плод во чреве понесешь,</span><span class="vl">Умножу Я печаль твою и скорби,</span><span class="vl">В страданиях рождать детей ты будешь,</span><span class="vl">И станет муж властителем твоим. —</span><span class="vl">Адаму же сказал Господь: — За то,</span><span class="vl">Что ты жены послушался твоей</span><span class="vl">И от плода запретного отведал и —</span><span class="vl">Из-за тебя Я землю проклинаю.</span><span class="vl">Терн и волчец она произрастит,</span><span class="vl">И, пот лица обильно проливая,</span><span class="vl">Ты от неё в скорбях питаться будешь,</span><span class="vl">Пока ты сам в ту землю не вернешься,</span><span class="vl">Откуда взят, и прах не станет прахом.</span></div>
+<div class="stanza"><span class="vl">Таков был суд Его над человеком.</span><span class="vl">Но, видя их нагими пред Собой,</span><span class="vl">Подверженными воздуха влиянью,</span><span class="vl">Он послужить не погнушался им,</span><span class="vl">Как послужил Своим ученикам,</span><span class="vl">И кожами звериными прикрыл их.</span><span class="vl">Над наготой души умилосердясь,</span><span class="vl">Которая постыднее телесной,</span><span class="vl">Он и ее покровом правосудья</span><span class="vl">Укрыл от взора Господа-Отца</span><span class="vl">И вновь к Нему со славою вознесся,</span><span class="vl">Оповестив о том, что совершилось,</span><span class="vl">Хотя Отцу известно было все.</span></div>
+<div class="stanza"><span class="vl">Но ранее, чем совершилось это,</span><span class="vl">За адскими отверстыми вратами,</span><span class="vl">Откуда пламя вихрем извергалось,</span><span class="vl">По-прежнему сидели Грех и Смерть.</span><span class="vl">И первая так молвила: — О, чадо!</span><span class="vl">Зачем же здесь мы праздно восседаем,</span><span class="vl">Покуда он — великий наш родитель,</span><span class="vl">В иных мирах готовит нам приют?</span><span class="vl">Когда б его постигла неудача,</span><span class="vl">Он был бы вновь сюда врагами ввержен.</span><span class="vl">Я чувствую: за гранью этой бездны</span><span class="vl">Мне власть дана великая, и крылья</span><span class="vl">Мои растут! Последуй же за мной,</span><span class="vl">Как тень моя; нет власти во вселенной,</span></div>
+<div class="stanza"><span class="vl">Могущей Грех со Смертью разлучить.</span><span class="vl">Но прежде мы чрез адскую пучину</span><span class="vl">Соорудим широкую дорогу,</span><span class="vl">Ведущую отсюда в новый мир,</span><span class="vl">Где Сатана отныне торжествует;</span><span class="vl">Она ему и воинству его</span><span class="vl">Служить путем неоцененным будет.</span></div>
+<div class="stanza"><span class="vl">И матери ответил призрак тощий:</span><span class="vl">— Иди, куда влечет тебя судьба;</span><span class="vl">Я следую повсюду за тобою</span><span class="vl">И не собьюсь с желанного пути.</span><span class="vl">Кровавый дух заранее я чую,</span><span class="vl">И над моей бесчисленной добычей</span><span class="vl">Повеяло дыханьем смертоносным,</span><span class="vl">Которое исходит от всего</span><span class="vl">Живущего. Союзником своим</span><span class="vl">Считать меня всегда ты можешь смело.</span></div>
+<div class="stanza"><span class="vl">Так говоря, подобно хищным птицам,</span><span class="vl">Слетавшимся на острый запах крови,</span><span class="vl">Вдыхает призрак дуновенье смерти,</span><span class="vl">Которое доносится с земли.</span><span class="vl">От адских врат различными путями</span><span class="vl">Во мраке бездн, где Хаос безначально</span><span class="vl">Один царит, чудовища летят,</span><span class="vl">Подобные полярным вихрям двум,</span><span class="vl">Которые несутся с двух сторон,</span><span class="vl">Кронийскую пучину возмутив</span><span class="vl">И мнимый путь к Катане заграждая,</span><span class="vl">При помощи гонимых ими льдин.</span></div>
+<div class="stanza"><span class="vl">Так палицей мертвящею своею,</span><span class="vl">Которая все леденит и сушит,</span><span class="vl">Равняет Смерть и сглаживает почву,</span><span class="vl">Сковав ее и сделав неподвижной,</span><span class="vl">Как сделался теперь недвижным Делос.</span><span class="vl">И равную вратам зловещим Ада</span><span class="vl">По ширине и глубины его</span><span class="vl">Достигшую плотину роковую</span><span class="vl">Они смолой асфальтовой скрепляют,</span><span class="vl">Дабы над ней воздвигнуть в виде арки</span><span class="vl">Чудовищной длины удобный мост,</span><span class="vl">Который Ад с Землей соединил,</span><span class="vl">Явившейся теперь добычей Смерти.</span></div>
+<div class="stanza"><span class="vl">Окончили они сооруженье,</span><span class="vl">И по следам зловещим Сатаны</span><span class="vl">Чудесный мост был переброшен ими:</span><span class="vl">Висячих скал несокрушимых цепь,</span><span class="vl">Которая того достигла места,</span><span class="vl">Где в первый раз спустился он на землю.</span><span class="vl">И прочно там свое сооруженье</span><span class="vl">При помощи гвоздей из адаманта</span><span class="vl">Строители на-веки укрепили.</span></div>
+<div class="stanza"><span class="vl">Оттуда им открылись эмпиреи</span><span class="vl">И новый мир; вдали виднелся Ад,</span><span class="vl">И три пути лежали перед ними.</span><span class="vl">Они к земле готовились лететь,</span><span class="vl">Когда вдали узрели Сатану.</span><span class="vl">Принявший образ ангела, парил</span><span class="vl">Он в высоте, но чадами своими</span><span class="vl">Был узнан. Еву дерзко обманувший,</span><span class="vl">Немедленно переменил он вид</span><span class="vl">И наблюдал, как Ева соблазнила,</span><span class="vl">Сама о Томе не ведая, Адама,</span><span class="vl">И как они терзалися стыдом.</span><span class="vl">Но он бежал, увидев Сына Божья,</span><span class="vl">Возмездие надеясь отдалить,</span><span class="vl">И только в ночь к супругам возвратился</span><span class="vl">Из их речей узнав о приговоре,</span><span class="vl">Отложенном до будущих времен,</span><span class="vl">Он поспешил с желанной вестью в Ад.</span><span class="vl">Вблизи моста чудесного увидел</span><span class="vl">Он с радостью любимых чад своих,</span><span class="vl">И дщерь его, прекрасный Грех, сказала</span><span class="vl">Ему тогда: — Возлюбленный родитель,</span><span class="vl">Творение свое, свои трофеи</span><span class="vl">Ты видишь здесь! Мне сердце подсказало,</span><span class="vl">Которое с твоим согласно бьется,</span><span class="vl">О торжестве, которое читаю</span><span class="vl">В твоих очах, и тут же повлекло</span><span class="vl">Меня вослед тебе неодолимо.</span><span class="vl">Со мною — Смерть, твое другое чадо;</span><span class="vl">Ты вырвал нас из темной бездны Ада</span><span class="vl">И силу дал воздвигнуть этот мост.</span><span class="vl">Отныне мир тебе принадлежит,</span><span class="vl">Ты отомстил за пораженье в Небе</span><span class="vl">И будешь сам властителем земли.</span><span class="vl">Пусть царствует на Небе Победитель,</span><span class="vl">Который Сам отвергнул этот мир,</span><span class="vl">Ты власть Его разделишь над вселенной,</span><span class="vl">Да будет Он в Своем квадратном царстве</span><span class="vl">Владыкою за гранью эмпирей,</span><span class="vl">А ты владей землею шаровидной,</span><span class="vl">Опасней стал ты ныне для Него.</span><span class="vl">Пусть Он дерзнет померяться с тобою!</span></div>
+<div class="stanza"><span class="vl">И радостно Князь тьмы ответил ей:</span><span class="vl">— Возлюбленная дщерь моя, и ты,</span><span class="vl">Мой сын и внук; свое происхожденье</span><span class="vl">От Сатаны со славой доказать</span><span class="vl">Успели вы (противника Небес</span><span class="vl">Я с гордостью название ношу!).</span><span class="vl">Услугу мне и царству моему</span><span class="vl">Великую вы ныне оказали,</span><span class="vl">Его с землей на-век соединив;</span><span class="vl">Теперь они одной страною будут,</span><span class="vl">Пока же я к союзникам спущусь,</span><span class="vl">Дабы скорей поведать о победе.</span><span class="vl">Спешите в Рай и, поселившись там,</span><span class="vl">Над воздухом и над землей царите,</span><span class="vl">Но более всего — над человеком,</span><span class="vl">Который там владычествовал прежде!</span><span class="vl">Вы сделайте его рабом своим,</span><span class="vl">Невольником, а после — уничтожьте.</span><span class="vl">Вас, как прямых наместников моих,</span><span class="vl">На землю шлю и властью безграничной</span><span class="vl">Верховною я облекаю вас.</span><span class="vl">От вас теперь мое зависит царство,</span><span class="vl">Которое предоставляет Смерти</span><span class="vl">В добычу Грех. Победу одержите —</span><span class="vl">И нечего страшиться будет Аду.</span><span class="vl">Идите же, явите вашу власть!</span></div>
+<div class="stanza"><span class="vl">С подобными словами отпустил</span><span class="vl">Их Сатана. Среди небесных тел</span><span class="vl">Летят они, везде распространяя</span><span class="vl">Тлетворный яд, заражены которым</span><span class="vl">Созвездия бледнеют, и, затменьем</span><span class="vl">Охвачены, мгновенно меркнут звезды.</span></div>
+<div class="stanza"><span class="vl">Меж тем, он сам широкою дорогой</span><span class="vl">Спускается к вратам отверстым Ада,</span><span class="vl">Которые никто не охраняет.</span><span class="vl">Покинуто и пусто все кругом;</span><span class="vl">Из демонов иные улетели,</span><span class="vl">Поднявшись в область высшую, иные</span><span class="vl">Отправились в столицу Сатаны —</span><span class="vl">Надменный Пандемониум. В совете</span><span class="vl">Сановники с тревогой рассуждали</span><span class="vl">О том, что Князя может задержать?</span><span class="vl">А воинов крылатых легионы,</span><span class="vl">Блюдя приказ владыки своего,</span><span class="vl">Дворец его усердно охраняли</span><span class="vl">И ждали с каждым часом возвращенья</span><span class="vl">Искателя неведомых миров.</span><span class="vl">И, ангела простого вид приняв,</span><span class="vl">Проходит он среди толпы густой,</span><span class="vl">Невидимый в чертоги проникает</span><span class="vl">Блестящие и на престол восходит,</span><span class="vl">Украшенный с великолепьем царским.</span><span class="vl">Незримый им, он озирает всех,</span><span class="vl">И, наконец, как будто выходя</span><span class="vl">Из облака, является в сиянье</span><span class="vl">Его глава прекрасная и образ,</span><span class="vl">Подобные звезде, которой имя</span><span class="vl">Носил он прежде: так чудесен был</span><span class="vl">Обманчивый его величья блеск.</span><span class="vl">Все воинство стигийское, при виде</span><span class="vl">Великого вождя, спешит к нему;</span><span class="vl">От радости все громко восклицают,</span><span class="vl">Но он одним движением руки</span><span class="vl">Молчание мгновенно водворяет</span><span class="vl">И им спешит поведать о победе</span><span class="vl">И обо всем, что им совершено,</span><span class="vl">Закончив так: — Бессмертные, восстаньте,</span><span class="vl">Летим туда, к обители блаженства!</span></div>
+<div class="stanza"><span class="vl">Окончив речь, он ждет рукоплесканий</span><span class="vl">Восторженных и криков одобренья,</span><span class="vl">Но в ужасе зловещий свист он слышит</span><span class="vl">Со всех сторон и, пораженный им,</span><span class="vl">Придти в себя не успевает он:</span><span class="vl">Он чувствует, что лик его внезапно</span><span class="vl">Вдруг съежился и странно заострился,</span><span class="vl">Меж тем как руки к ребрам прирастают,</span><span class="vl">Сливаются, переплетаясь, ноги,</span><span class="vl">И, превратясь в чудовищного змея</span><span class="vl">Он падает на землю! Тщетно он</span><span class="vl">Пытается бороться с высшей Силой;</span><span class="vl">Он побежден, возмездье совершилось,</span><span class="vl">И осужден надменный враг Небес</span><span class="vl">В том образе змеином пресмыкаться,</span><span class="vl">Который он избрал себе личиной.</span><span class="vl">Заговорить он хочет, но язык</span><span class="vl">Раздвоенный шипенье испускает,</span><span class="vl">Которому зловещий вторит свист</span><span class="vl">Бесчисленных змеиных языков.</span><span class="vl">Такому же подверглись превращенью</span><span class="vl">Участники восстанья Сатаны;</span><span class="vl">Шипением и свистом весь чертог</span><span class="vl">Наполнился, кишат повсюду змеи,</span><span class="vl">Чудовища разнообразных форм:</span><span class="vl">Рогатые керасты, амфисбены,</span><span class="vl">Эллопы, гидры страшные, дипсады</span><span class="vl">И аспиды, и злые скорпионы, —</span><span class="vl">А в образе крылатого дракона,</span><span class="vl">По-прежнему над всеми возвышаясь,</span><span class="vl">Является надменный Сатана,</span><span class="vl">Размерами превосходя Пифона,</span><span class="vl">Рожденного среди болот Пифийских.</span><span class="vl">Все следуют за Сатаною в поле</span><span class="vl">Открытое, где шествия владыки</span><span class="vl">Победного его дружины ждут.</span><span class="vl">И вдруг они перед собою видят</span><span class="vl">Скопление чудовищ безобразных.</span><span class="vl">Охвачены сочувствием зловещим</span><span class="vl">И ужасом, оружие свое</span><span class="vl">Они из рук беспомощно роняют</span><span class="vl">И падают на землю, в свой черед</span><span class="vl">Змеиный вид мгновенно принимая,</span><span class="vl">Которого, подобно злой заразе,</span><span class="vl">Никто из них не может избежать;</span><span class="vl">Постигла всех одна и та же кара.</span></div>
+<div class="stanza"><span class="vl">Дабы еще усилить наказанье,</span><span class="vl">Велел Господь неподалеку роще</span><span class="vl">Произрасти, где на ветвях древесных</span><span class="vl">Росли плоды, похожие на тот,</span><span class="vl">Которого, обманутая змеем,</span><span class="vl">Отведала доверчивая Ева.</span><span class="vl">Томимые мучительною жаждой</span><span class="vl">И голодом, на дерево они</span><span class="vl">Кидаются, вкусить стремяся жадно</span><span class="vl">От тех плодов, заманчивых на вид,</span><span class="vl">Но горечью своею нестерпимой</span><span class="vl">Подобных только пеплу и золе.</span></div>
+<div class="stanza"><span class="vl">И с той поры такому превращенью</span><span class="vl">Постыдному на время подвергались</span><span class="vl">Мятежники — в возмездие за то,</span><span class="vl">Что соблазнен был ими человек.</span></div>
+<div class="stanza"><span class="vl">Тем временем зловещая чета</span><span class="vl">Проникла в Рай; влияние Греха</span><span class="vl">Сказалось там и ранее, теперь же</span><span class="vl">На землю он являлся для того,</span><span class="vl">Чтоб на-всегда избрать ее жилищем.</span><span class="vl">Шла позади, подобно тени, Смерть,</span><span class="vl">Которая впоследствии воссела</span><span class="vl">На бледного коня. И молвил Грех:</span><span class="vl">— Исчадие другое Сатаны,</span><span class="vl">Облечено непобедимой силой,</span><span class="vl">Что думаешь о царстве нашем ты?</span></div>
+<div class="stanza"><span class="vl">Чудовище, рожденное Грехом,</span><span class="vl">Ответило: — Я голодом томлюся</span><span class="vl">И разницы не вижу для себя</span><span class="vl">Меж Адом я, Землей и Небесами,</span><span class="vl">Лишь только бы найти добычу мне,</span><span class="vl">Хотя её достаточно кругом,</span><span class="vl">Но моему прожорливому чреву,</span><span class="vl">Которое не знает насыщенья,</span><span class="vl">Того, что здесь я вижу, недовольно.</span></div>
+<div class="stanza"><span class="vl">И молвила чудовищная мать:</span><span class="vl">— Пока травой, плодами насыщайся,</span><span class="vl">Животными и птицами, и рыбой:</span><span class="vl">Все, что косой нещадно косит Время</span><span class="vl">В добычу я тебе предоставляю.</span><span class="vl">А я, меж тем, вселюся в человека.</span></div>
+<div class="stanza"><span class="vl">Я заражу его природу всю</span><span class="vl">И для тебя его я приготовлю —</span><span class="vl">Последнюю, сладчайшую добычу.</span></div>
+<div class="stanza"><span class="vl">Расставшися, различными путями</span><span class="vl">Они идут к одной и той же цели:</span><span class="vl">Живое все губить и разрушать.</span><span class="vl">И, на Своем престоле восседая,</span><span class="vl">Господь и Бог глаголет предстоящим:</span><span class="vl">— Смотрите все, как двое адских псов</span><span class="vl">Спешат внести опустошенье в мир,</span><span class="vl">Который Я прекрасным сотворил;</span><span class="vl">Доныне он таким бы оставался,</span><span class="vl">Когда б сюда безумье человека</span><span class="vl">Им доступа собою не открыло;</span><span class="vl">И потому, что вторгнуться дозволил</span><span class="vl">Сюда врагам, дерзают обвинять</span><span class="vl">Они Меня в безумном ослепленье</span><span class="vl">И мнят, что мир Я в жертву предоставил</span><span class="vl">Их ярости. Не ведают они,</span><span class="vl">Что призваны сюда лишь для того,</span><span class="vl">Чтоб адскими своими языками</span><span class="vl">Они, как псы негодные, слизали</span><span class="vl">Греховную нечистоту и мерзость,</span><span class="vl">Которыми земля осквернена.</span><span class="vl">Затем, своим же ядом отравясь</span><span class="vl">И яствами ужасными пресытясь,</span><span class="vl">С зияющей могилой Смерть и Грех,</span><span class="vl">Поражены десницею Господней,</span><span class="vl">Низринутся на-веки в бездну Ада,</span><span class="vl">И пасть его, пожравши их, сомкнется.</span><span class="vl">Тогда Земля и с нею Небеса</span><span class="vl">Очистятся от всякого пятна;</span><span class="vl">До тех же пор не снимется проклятье,</span><span class="vl">Которое над ними тяготеет.</span></div>
+<div class="stanza"><span class="vl">Замолк Господь; подобно шуму волн,</span><span class="vl">Послышалося в Небе: — «Аллилуя!»</span><span class="vl">Бесчисленные клиры воспевали</span><span class="vl">Хвалы Ему: — «Твои решенья святы</span><span class="vl">«И праведны пути Твои, Господь!</span><span class="vl">«Кто омрачит Твою святую славу?»</span><span class="vl">Затем они прославили Мессию,</span><span class="vl">Несущего с Собой спасенье миру.</span></div>
+<div class="stanza"><span class="vl">Меж тем, Господь по имени сзывает</span><span class="vl">Архангелов Своих и серафимов</span><span class="vl">И важные дает им повеленья.</span><span class="vl">Во-первых, Он повелевает им</span><span class="vl">Распределить теченье солнца так,</span><span class="vl">Чтоб на земле царил попеременно</span><span class="vl">То жгучий зной, то холод нестерпимый.</span><span class="vl">Движение пяти планет главнейших</span><span class="vl">Определяет также Он, назначив</span><span class="vl">По временам в зловещих сочетаньях,</span><span class="vl">Квадратных, шестиричных и тройных,</span><span class="vl">Встречаться им, а звездам неподвижным</span><span class="vl">Влияние над бурями дает.</span><span class="vl">Помещены четыре буйных ветра</span><span class="vl">По сторонам вселенной четырем;</span><span class="vl">Им ведомо, когда они должны</span><span class="vl">Над сушею и морем бушевать,</span><span class="vl">И знает гром, когда его раскаты</span><span class="vl">Из глубины воздушного чертога</span><span class="vl">Должны греметь во мраке над землей.</span></div>
+<div class="stanza"><span class="vl">В то самое мгновенье, когда</span><span class="vl">Вкушен был плод запретный, изменило</span><span class="vl">Урочный путь сияющее солнце,</span><span class="vl">И потому, с грехопаденьем вместе,</span><span class="vl">Попеременно холод воцарились</span><span class="vl">И жгучий зной неведомые раньше.</span><span class="vl">Явления такие в Небесах</span><span class="vl">Произвели на суше и морях</span><span class="vl">Переворот и воздух заразили</span><span class="vl">Туманами и влажными парами.</span><span class="vl">От граней Норумбегии далекой,</span><span class="vl">От севера, расторгшие оковы,</span><span class="vl">Вооружась метелями, снегами</span><span class="vl">И льдинами, помчалися Бореи,</span><span class="vl">Могучие Аргесты, Тресциасы,</span><span class="vl">Шумя в лесах, волнуя океан.</span><span class="vl">От юга же несется им навстречу</span><span class="vl">Свирепый Нот, а с запада, с востока —</span><span class="vl">Зефир и Эвр, Либекия, Сирокко.</span><span class="vl">Так начались неистовства Природы.</span><span class="vl">Затем Раздор, исчадие Греха,</span><span class="vl">Впервые ввел среди животных смерть;</span><span class="vl">Земная тварь восстала вся войною</span><span class="vl">И, пастбища зеленые оставив,</span><span class="vl">Стремилася друг друга пожирать.</span><span class="vl">И, человека больше не страшась,</span><span class="vl">Животные бежали от него</span><span class="vl">Иль взорами за ним следили мрачно.</span></div>
+<div class="stanza"><span class="vl">Но к бедствиям и внешним переменам</span><span class="vl">Адам почти остался безучастен</span><span class="vl">И, бурею душевною страстей</span><span class="vl">Терзаемый, он ищет облегченья</span><span class="vl">В стенаниях: — О, глубина печали,</span><span class="vl">Сменившая блаженства полноту!</span><span class="vl">Ужели же конец приходит миру,</span><span class="vl">И я — венец творения всего,</span><span class="vl">Отверженный, проклятью осужденный,</span><span class="vl">Скрываюся от лицезренья Бога,</span><span class="vl">Которое считал блаженством высшим?</span><span class="vl">Но если б все окончилося этим!</span><span class="vl">Я заслужил страдания и мог бы</span><span class="vl">Перенести все то, что заслужил,</span><span class="vl">Но я, живя и жизнь другим давая,</span><span class="vl">Содействую проклятья размноженью.</span><span class="vl">Слова Творца: «Плодитесь, размножайтесь»,</span><span class="vl">Которым я внимал с таким восторгом</span><span class="vl">Теперь они, как смертный приговор.</span><span class="vl">Звучат в душе. Кто из моих потомков,</span><span class="vl">Страдающих от моего греха,</span><span class="vl">Не скажет мне: «Проклятие тебе,</span><span class="vl">Которому обязаны мы жизнью!»</span><span class="vl">Я Господом отвержен, но, помимо</span><span class="vl">Заклятия, лежащего на мне,</span><span class="vl">Не суждено ль в грядущие века</span><span class="vl">Мне сделаться проклятий средоточьем?</span><span class="vl">О, райское недолгое блаженство,</span><span class="vl">Ты куплено ценою вечных мук!</span><span class="vl">Но разве я просил Тебя, Творец,</span><span class="vl">Меня из глины сделать человеком?</span><span class="vl">И лучше бы мне в землю обратиться,</span><span class="vl">Откуда я рожденье получил!</span><span class="vl">Я не искал блаженства, но условья,</span><span class="vl">Которые поставлены Тобой</span><span class="vl">Для сохраненья этого блаженства,</span><span class="vl">Я выполнить бессилен и верну</span></div>
+<div class="stanza"><span class="vl">Охотно все, дарованное мне.</span><span class="vl">Ужели я наказан не довольно</span><span class="vl">Утратою невозвратимой счастья</span><span class="vl">И вечных мук достоин, сверх того?</span><span class="vl">Но сетовать мне поздно. Отказаться</span><span class="vl">Я должен был от роковых условий.</span><span class="vl">Что говоришь, безумный человек?</span><span class="vl">Воспользоваться благом, ты желал</span><span class="vl">И, вот, теперь условья осуждаешь!</span><span class="vl">Ты говоришь, что жизни не искал,</span><span class="vl">Но, если бы ослушавшийся сын</span><span class="vl">Сказал тебе: «Я жизни не ищу,</span><span class="vl">Тобой на свет рожден я против воли», —</span><span class="vl">Ужели бы такое оправданье</span><span class="vl">Ты допустил? Да совершится суд</span><span class="vl">Всевышнего, ему я покоряюсь:</span><span class="vl">Я — прах земной и к праху возвращусь…</span><span class="vl">Приди скорей, желанное мгновенье!</span><span class="vl">Что ж медлит Он исполнить приговор?</span><span class="vl">Одна лишь мысль преследует меня:</span><span class="vl">Ужели же, когда состав телесный</span><span class="vl">Разрушится, бессмертная душа</span><span class="vl">С ним не умрет, и в смерти буду жить</span><span class="vl">Вторично я? Ужасна эта мысль!</span><span class="vl">Ведь, согрешил не телом я, а духом,</span><span class="vl">И, значит, дух, свершивший этот грех,</span><span class="vl">Подвергнуться уничтоженью должен.</span><span class="vl">Я весь умру. О, если б так случилось!</span><span class="vl">Дальнейшее для разума людского</span><span class="vl">И нашего мышленья — недоступно.</span><span class="vl">Я ведаю, что бесконечен Бог,</span><span class="vl">Но гнев Его ужели без конца,</span><span class="vl">И может ли карать Он бесконечно</span><span class="vl">Того, кто сам лишь временно живет?</span><span class="vl">Но, может быть, губительная смерть</span><span class="vl">Нас не одним ударом поразит,</span><span class="vl">Но вечному мученью подвергнет,</span><span class="vl">Которое в душе я ощущаю?</span><span class="vl">О, горе мне! Отныне неразлучна</span><span class="vl">Со мною смерть и не со мной Одним:</span><span class="vl">Прекрасное наследство завещаю</span><span class="vl">Я вам, сыны несчастные мои!</span><span class="vl">За одного ужели пострадают</span><span class="vl">Безвинно все? Но будет ли невинным</span><span class="vl">То, что должно родиться от меня —</span><span class="vl">Растленного и волею, и духом?</span><span class="vl">Лишь я один, я — первый и последний,</span><span class="vl">Всему виной, и если б гнев Господень</span><span class="vl">Обрушился на одного меня!</span><span class="vl">Безумное желание! Могу ли,</span><span class="vl">Хотя с женой виновной разделив,</span><span class="vl">Я вынести мучительное бремя,</span><span class="vl">Которое вселенной тяжелей?</span><span class="vl">В сомнениях, в желаниях своих</span><span class="vl">Не вижу я спасенья и надежды.</span><span class="vl">Лишь с Сатаной равняюсь я виною,</span><span class="vl">И общее возмездье нас постигло.</span><span class="vl">В какую бездну ужаса и горя</span><span class="vl">Отныне ты меня ввергаешь, Совесть!</span><span class="vl">Не ведаю исхода для себя</span><span class="vl">И падаю все глубже я и глубже!</span></div>
+<div class="stanza"><span class="vl">Так в тишине полночной он стенал,</span><span class="vl">Не в той ночной прохладной тишине,</span><span class="vl">Которая царила так недавно,</span><span class="vl">Но в сумраке, где совести виновной</span><span class="vl">Зловещие виденья представлялись.</span><span class="vl">И, на земле холодной распростертый,</span><span class="vl">Он проклинал рождение свое</span><span class="vl">И смерть винил, не шедшую к нему.</span></div>
+<div class="stanza"><span class="vl">Печальная вдали сидела Ева;</span><span class="vl">Увидевши отчаянье Адама,</span><span class="vl">Она встает и нежными словами</span><span class="vl">Пытается, приблизившись к нему,</span><span class="vl">Взволнованные страсти успокоить,</span><span class="vl">Но он ее отталкивает гневно:</span><span class="vl">— Прочь с глаз моих, коварная змея!</span><span class="vl">Сдружившейся с лукавой этой тварью</span><span class="vl">И столь же ненавистной, как она,</span><span class="vl">Тебе всего пристойней это имя.</span><span class="vl">Недостает лишь образа тебе</span><span class="vl">Змеиного, чтоб твоего обмана</span><span class="vl">И хитрости, остерегались все.</span><span class="vl">И красота небесная твоя</span><span class="vl">Опутать их сетями не могла бы.</span><span class="vl">Без твоего тщеславья и гордыни</span><span class="vl">Доныне бы я счастьем наслаждался.</span><span class="vl">Как был я прав, тебе не доверяя!</span><span class="vl">Но ты совет с презрением отвергла.</span><span class="vl">Другого ты — будь это Сатана, —</span><span class="vl">Стремилася пленять своей красою</span><span class="vl">И над Врагом одерживать победы.</span><span class="vl">Но только что ты встретилась со змеем,</span><span class="vl">Как тут же им обманута была,</span><span class="vl">А я — тобой. Тебя считал я прежде</span><span class="vl">Разумною и твердой пред соблазном</span><span class="vl">И потому свободу предоставил:</span><span class="vl">Наружный блеск я счел за добродетель.</span><span class="vl">Зачем Господь, Который населил</span><span class="vl">Лишь духами одними эмпиреи,</span><span class="vl">Здесь на земле задумал завершить</span><span class="vl">Творение созданием жены?</span><span class="vl">В красе своей она — порок природы.</span><span class="vl">Зачем весь мир не заселен мужами,</span><span class="vl">И способа другого к размноженью</span><span class="vl">В премудрости своей не видел Бог?</span><span class="vl">Бесчисленных несчастий избежал бы</span><span class="vl">Весь род людской. Общенье с этим полом</span><span class="vl">И женское коварство причиняют</span><span class="vl">Не мало смут. Желанную подругу</span><span class="vl">Едва ль найдет достойнейший; другого,</span><span class="vl">В испорченности сердца, предпочтет</span><span class="vl">Она ему иль станут их союзу</span><span class="vl">Препятствовать родные. Наконец,</span><span class="vl">Избранницу он встретит слишком поздно,</span><span class="vl">Когда с другой на-веки будет связан,</span><span class="vl">Позорящей его иль ненавистной.</span></div>
+<div class="stanza"><span class="vl">Он замолчал, от Евы отвернувшись,</span><span class="vl">Но, горькими слезами обливаясь,</span><span class="vl">С упавшими на плечи ей кудрями,</span><span class="vl">К его ногам склонилася она,</span><span class="vl">Моля его смиренно о прощенье:</span><span class="vl">— Не отвергай жены своей, Адам!</span><span class="vl">Свидетель — Бог: к тебе питаю в сердце</span><span class="vl">Глубокую любовь и уваженье,</span><span class="vl">Без умысла тебя я обманула,</span><span class="vl">Сама в обман введенная жестоко.</span><span class="vl">У ног твоих молю я, не лишай</span><span class="vl">Меня того, чем я живу: любви</span><span class="vl">И ласк твоих, советов и поддержки,</span></div>
+<div class="stanza"><span class="vl">Которые в минуту тяжкой скорби</span><span class="vl">Единственной опорой служат мне.</span><span class="vl">Что станется со мною без тебя?</span><span class="vl">Пока живем — а, может быть остался</span><span class="vl">Лишь краткий миг существованья нам —</span><span class="vl">Да будет мир меж нами, как в прошедшем,</span><span class="vl">В страданиях и ненависти к змею,</span><span class="vl">Обманщику, соединимся мы,</span><span class="vl">Как в радости с тобой соединялись.</span><span class="vl">Не обращай вражды своей на ту,</span><span class="vl">Которая тебя несчастней вдвое!</span><span class="vl">Ты оскорбил виной своею Бога,</span><span class="vl">А я — тебя и Господа. Но я</span><span class="vl">Вернусь туда, где совершился грех,</span><span class="vl">И Небеса я буду умолять,</span><span class="vl">Чтоб кара их одну меня постигла,</span><span class="vl">Виновницу несчастья твоего.</span></div>
+<div class="stanza"><span class="vl">Рыдания прервали речь её.</span><span class="vl">Раскаяньем её обезоружен</span><span class="vl">И кротостью, Адам подругу поднял,</span><span class="vl">Которая была еще недавно</span><span class="vl">Отрадою его, и молвил кротко:</span><span class="vl">— Себе одной, как прежде, безрассудно</span><span class="vl">Ты требуешь возмездия. Увы!</span><span class="vl">Перенеси страданья те сначала,</span><span class="vl">Что выпали тебе самой на долю!</span><span class="vl">Когда б могли моления помочь —</span><span class="vl">Я ранее воззвал бы к Небесам</span><span class="vl">И умолял о каре для себя</span><span class="vl">И к немощи твоей — о состраданье.</span><span class="vl">Встань! осуждать друг друга мы не будем:</span><span class="vl">И без того осуждены мы оба.</span><span class="vl">Взаимною любовью и поддержкой</span><span class="vl">Попробуем гнет скорби облегчить.</span><span class="vl">Кончины день придет еще не скоро;</span><span class="vl">Замедлит он, как вечер, приносящий</span><span class="vl">Страданиям с собою облегченье,</span><span class="vl">И нашу скорбь разделит все потомство,</span><span class="vl">Злосчастное потомство!</span><span class="vl">Злосчастное потомство!Отвечала,</span><span class="vl">Утешена его словами, Ева:</span><span class="vl">— По опыту мне ведомо, Адам,</span><span class="vl">Что я могу в сужденьях ошибаться,</span><span class="vl">Но ты меня прощаешь, ты вернул</span><span class="vl">Доверье мне, и я вернуть надеюсь</span><span class="vl">Любовь твою, для сердца моего</span><span class="vl">Единую отраду. Суждена ли</span><span class="vl">Мне жизнь иль смерть — я от тебя не скрою,</span><span class="vl">Какую мысль внушила мне тревога.</span><span class="vl">Возможность есть не только облегчить</span><span class="vl">Страданий гнет, но положить конец</span><span class="vl">На-веки им, и это — в нашей воле.</span><span class="vl">Не в праве ль мы предотвратить рожденье</span><span class="vl">Злосчастных чад, заране обреченных</span><span class="vl">Быть жертвами неумолимой смерти?</span><span class="vl">Бездетен ты, — бездетным оставайся,</span><span class="vl">И, лютой смерти алчность обманув,</span><span class="vl">Лишь мы вдвоем её добычей станем.</span><span class="vl">Но, если ты находишь слишком тяжким</span><span class="vl">От радостей любовных воздержанье,</span><span class="vl">Тогда себя и нерожденных чад</span><span class="vl">Освободим решительным ударом.</span><span class="vl">Не трепетать пред смертью предлагаю,</span><span class="vl">Но к ней самим кратчайший путь избрать</span><span class="vl">И уничтожить силу разрушенья,</span><span class="vl">К такому же прибегнув разрушенью.</span></div>
+<div class="stanza"><span class="vl">В отчаянье своем замолкла Ева,</span><span class="vl">Она так много думала о смерти,</span><span class="vl">Что бледностью смертельною покрылись</span><span class="vl">Черты её. Но, в сердце уповая</span><span class="vl">На лучшее, Адам остался тверд</span><span class="vl">И отвечал: — Твое презренье к жизни</span><span class="vl">И к радостям её рождает мысль,</span><span class="vl">Что высших ты исполнена стремлений,</span><span class="vl">Но твой совет искать в самоубийстве</span><span class="vl">Спасения ее опровергает.</span><span class="vl">В нём слышится любовь большая к жизни</span><span class="vl">И к радостям, которыми безмерно</span><span class="vl">Ты дорожишь. И, если избежать</span><span class="vl">Возмездия ты думаешь со смертью,</span><span class="vl">То, знай, Творца не властны обмануть</span><span class="vl">Мы; гнев Его своим ожесточеньем</span><span class="vl">Лишь возбудим сильнее, и Всевышний</span><span class="vl">В нас поселит живую смерть на-век.</span><span class="vl">Поищем же разумного решенья,</span><span class="vl">Которое таится в приговоре:</span><span class="vl">«И семенем Жены глава сотрется</span><span class="vl">Змеиная». Под змеем разумеет</span><span class="vl">Господь и Бог, конечно, Сатану,</span><span class="vl">Который нам являлся в виде змея.</span><span class="vl">Главу его на-веки сокрушить —</span><span class="vl">Достойное отмщенье! Его,</span><span class="vl">Бездетными оставшись, мы лишимся,</span><span class="vl">И злобный враг избегнет наказанья,</span><span class="vl">Которое постигнет нас вдвойне.</span><span class="vl">Итак, спешим отринуть о насилье</span><span class="vl">На-веки мысль, а также о бесплодье.</span><span class="vl">Она у нас надежду отнимает,</span><span class="vl">Гордыню лишь и злобу порождая</span><span class="vl">На Господа-Творца и на ярмо,</span><span class="vl">Возложенное им на плечи наши.</span><span class="vl">Исполненный великим милосердьем,</span><span class="vl">Он нас судил без гнева, без укора.</span><span class="vl">Немедленной кончины ждали мы</span><span class="vl">И что же? Ты обречена Всевышним</span><span class="vl">Рождать детей в болезнях и скорбях,</span><span class="vl">Но радостью они вознаградятся,</span><span class="vl">Когда сама плод чрева твоего</span><span class="vl">Увидишь ты. Меня Его проклятье,</span><span class="vl">На землю пав, едва собой коснулось.</span><span class="vl">Трудом своим питаться должен я.</span><span class="vl">Но это ли — несчастье? Опасней</span><span class="vl">И тягостней была бы праздность мне.</span><span class="vl">От холода и зноя Он одеждой</span><span class="vl">Нас защитил и пожалел о нас.</span><span class="vl">И, если мы с мольбой Ему предстанем,</span><span class="vl">Он внемлет нам, и сердце в Нём смягчится.</span><span class="vl">С суровостью природы Он бороться</span><span class="vl">Научит нас. Вот, небо омрачилось,</span><span class="vl">И поднялся сырой и резкий ветер,</span><span class="vl">Пронесшийся среди ветвей кудрявых.</span><span class="vl">Мы видели, как столкновенье туч</span><span class="vl">Сверкающую молнию рождало,</span><span class="vl">Которая, огнем на землю пав,</span><span class="vl">Кору сосны иль пихты зажигала,</span><span class="vl">Вокруг себя тепло распространяя.</span><span class="vl">Попробуем и мы, посредством тренья</span><span class="vl">Горючих тел, добыть себе огонь.</span></div>
+</section>
+<div class="pn"><a class="prev" rel="prev" href="kniga-09.html"><span class="dir">← Предыдущая</span>Книга девятая</a><a class="nxt" rel="next" href="kniga-11.html"><span class="dir">Следующая →</span>Книга одиннадцатая</a></div>
+<p class="rfoot">Конец десятой книги · перевод О. Н. Чюминой (1899)</p>
+</main>
+<div id="toast" role="status"></div>
+<footer class="sitefoot"><div class="cols">
+<nav><a href="index.html">Оглавление</a><a href="o-knige.html">О книге</a></nav>
+<div>Джон Мильтон. «Потерянный рай» · перевод О.&nbsp;Н.&nbsp;Чюминой, Санкт-Петербург, 1899&nbsp;г.</div>
+</div></footer>
+<script>
+(function(){
+  var root=document.documentElement;
+  function store(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+  function load(k){try{return localStorage.getItem(k)}catch(e){return null}}
+
+  /* themes */
+  var THEMES=['paper','sepia','night'];
+  var tbtns=document.querySelectorAll('[data-theme-btn]');
+  function setTheme(t){
+    root.setAttribute('data-theme',t);store('pl-theme',t);
+    tbtns.forEach(function(b){b.classList.toggle('tact',b.getAttribute('data-theme-btn')===t)});
+  }
+  tbtns.forEach(function(b){b.addEventListener('click',function(){setTheme(b.getAttribute('data-theme-btn'))})});
+  var cur=root.getAttribute('data-theme')||'paper';
+  tbtns.forEach(function(b){b.classList.toggle('tact',b.getAttribute('data-theme-btn')===cur)});
+
+  /* font scale */
+  var scale=parseFloat(load('pl-scale'))||1;
+  function setScale(v){scale=Math.min(1.6,Math.max(.75,Math.round(v*25)/25));
+    root.style.setProperty('--scale',scale);store('pl-scale',scale)}
+  var minus=document.getElementById('fminus'),plus=document.getElementById('fplus');
+  if(minus)minus.addEventListener('click',function(){setScale(scale-.1)});
+  if(plus)plus.addEventListener('click',function(){setScale(scale+.1)});
+
+  /* toast */
+  var toast=document.getElementById('toast'),toastT;
+  function say(msg){if(!toast)return;toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastT);toastT=setTimeout(function(){toast.classList.remove('show')},2200)}
+
+  /* book page helpers */
+  var poem=document.getElementById('poem');
+  if(poem){
+    var pct=function(){var h=document.documentElement;
+      var max=h.scrollHeight-h.clientHeight;
+      return max>0?Math.round(h.scrollTop/max*100):0};
+    var pbar=document.getElementById('pbar');
+    var upd=function(){if(pbar)pbar.style.width=pct()+'%'};
+    document.addEventListener('scroll',upd,{passive:true});upd();
+
+    var file=location.pathname.split('/').pop()||'index.html';
+    var title=document.title.split('\u2014')[0].trim();
+
+    /* save last position */
+    var saveT;
+    document.addEventListener('scroll',function(){clearTimeout(saveT);
+      saveT=setTimeout(function(){store('pl-last',JSON.stringify({f:file,p:pct(),t:title}))},300)},{passive:true});
+
+    /* resume from index */
+    if(location.hash==='#resume'){
+      var last=null;try{last=JSON.parse(load('pl-last')||'null')}catch(e){}
+      if(last&&last.f===file&&last.p>1){
+        setTimeout(function(){window.scrollTo(0,(document.documentElement.scrollHeight-document.documentElement.clientHeight)*last.p/100);upd()},60);
+      }
+    }
+
+    /* bookmark */
+    var bbtn=document.getElementById('bmark');
+    if(bbtn){bbtn.addEventListener('click',function(){
+      var list=[];try{list=JSON.parse(load('pl-bookmarks')||'[]')}catch(e){}
+      if(list.some(function(x){return x.f===file})){say('Закладка на этой книге уже есть');
+        return}
+      list.unshift({f:file,t:title,p:pct(),d:Date.now()});
+      if(list.length>12)list=list.slice(0,12);
+      store('pl-bookmarks',JSON.stringify(list));
+      say('Закладка сохранена: '+title+' — '+pct()+'%');
+    })}
+
+    /* keyboard navigation */
+    var prev=document.querySelector('a[rel="prev"]'),next=document.querySelector('a[rel="next"]');
+    document.addEventListener('keydown',function(e){
+      if(e.target&&/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;
+      if(e.key==='ArrowLeft'&&prev&&!e.altKey&&!e.ctrlKey)location.href=prev.href;
+      if(e.key==='ArrowRight'&&next&&!e.altKey&&!e.ctrlKey)location.href=next.href;
+    });
+  }
+
+  /* index page: continue reading + bookmarks list */
+  var cont=document.getElementById('contbtn');
+  if(cont){var last=null;try{last=JSON.parse(load('pl-last')||'null')}catch(e){}
+    if(last&&last.f&&last.f!=='index.html'&&last.t!==document.title.split('\u2014')[0].trim()){
+      cont.style.display='inline-block';
+      cont.href=last.f+'#resume';
+      cont.textContent='Продолжить: '+last.t;
+    }}
+  var bk=document.getElementById('bklist');
+  if(bk){var list=[];try{list=JSON.parse(load('pl-bookmarks')||'[]')}catch(e){}
+    if(!list.length){bk.innerHTML='<li class="empty" style="border:none;background:none;box-shadow:none">Закладок пока нет. Откройте любую книгу и нажмите «Закладка» в верхней панели.</li>';}
+    else{
+      bk.innerHTML='';
+      list.forEach(function(x,i){
+        var li=document.createElement('li');
+        var a=document.createElement('a');a.href=x.f+'#resume';
+        a.innerHTML='<span>'+x.t+'</span>&ensp;<span class="meta">'+x.p+'% прочитано</span>';
+        var del=document.createElement('button');del.className='del';del.textContent='удалить';
+        del.addEventListener('click',function(){
+          list.splice(list.indexOf(x),1);store('pl-bookmarks',JSON.stringify(list));location.reload()});
+        li.appendChild(a);li.appendChild(del);bk.appendChild(li);
+      });
+    }}
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Джон Мильтон и «Потерянный рай»: история создания, издания, сюжет и судьба перевода О. Н. Чюминой.">
+<title>О поэме и переводе — Потерянный рай</title>
+<script>
+(function(){try{
+var t=localStorage.getItem('pl-theme');if(t)document.documentElement.setAttribute('data-theme',t);
+var s=parseFloat(localStorage.getItem('pl-scale'));if(s>0)document.documentElement.style.setProperty('--scale',s);
+}catch(e){}})();
+</script>
+<style>
+:root{
+  --scale:1;
+  --fs:calc(19px * var(--scale));
+  --serif:Georgia,'Times New Roman',serif;
+  --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+}
+html[data-theme="paper"]{
+  --bg:#faf7f1; --bg2:#f1ebdf; --ink:#2b2620; --muted:#8d8574;
+  --accent:#8b5d2e; --card:#fffdf8; --border:#e4dbc9; --shadow:rgba(90,70,40,.10);
+}
+html[data-theme="sepia"]{
+  --bg:#efe3c8; --bg2:#e4d5ae; --ink:#42371f; --muted:#8b7c5d;
+  --accent:#8f5f1e; --card:#f6ecd4; --border:#d5c294; --shadow:rgba(80,60,20,.14);
+}
+html[data-theme="night"]{
+  --bg:#141619; --bg2:#1a1d21; --ink:#d3d0c7; --muted:#8f9299;
+  --accent:#c9a15c; --card:#1e2126; --border:#2e3238; --shadow:rgba(0,0,0,.5);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:var(--serif); font-size:var(--fs); line-height:1.65;
+  transition:background .25s,color .25s;
+}
+a{color:var(--accent)}
+.wrap{max-width:46rem; margin:0 auto; padding:0 1.15rem}
+
+/* ---------- toolbar ---------- */
+#pbar{position:fixed;top:0;left:0;height:3px;width:0;
+  background:var(--accent);z-index:60;transition:width .12s linear}
+.topbar{position:sticky;top:0;z-index:50;background:var(--bg2);
+  border-bottom:1px solid var(--border)}
+.topbar .bar{max-width:60rem;margin:0 auto;padding:.5rem 1rem;
+  display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.brand{font-family:var(--sans);font-weight:600;font-size:.92rem;
+  letter-spacing:.02em;color:var(--ink);text-decoration:none;white-space:nowrap}
+.brand small{color:var(--muted);font-weight:400}
+.bar .grow{flex:1}
+.ctl{display:flex;align-items:center;gap:.4rem;flex-wrap:wrap}
+.btn{font-family:var(--sans);font-size:.85rem;border:1px solid var(--border);
+  background:var(--card);color:var(--ink);border-radius:8px;
+  padding:.3rem .6rem;cursor:pointer;line-height:1.3;min-height:2.1rem}
+.btn:hover{border-color:var(--accent)}
+.btn.tact{border-color:var(--accent);color:var(--accent);font-weight:600}
+.themeset{display:flex;gap:.3rem}
+.themeset .btn{padding:.3rem .55rem}
+
+/* ---------- header ---------- */
+.hero{padding:2.6rem 0 1.8rem;text-align:center}
+.hero .author{font-family:var(--sans);font-size:.85rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--muted);margin:0 0 .7rem}
+.hero h1{font-size:clamp(2rem,6.5vw,3.1rem);margin:0 0 .5rem;line-height:1.15;font-weight:700}
+.hero .sub{color:var(--muted);font-style:italic;margin:0;font-size:1.02em}
+.quote-card{max-width:34rem;margin:1.6rem auto 0;background:var(--card);
+  border:1px solid var(--border);border-radius:14px;padding:1.2rem 1.4rem;
+  box-shadow:0 4px 18px var(--shadow);font-style:italic}
+.quote-card .who{display:block;margin-top:.7rem;font-style:normal;
+  font-family:var(--sans);font-size:.78rem;color:var(--muted);letter-spacing:.06em}
+.cta{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;margin-top:1.6rem}
+.cta .btn{font-size:.95rem;padding:.6rem 1.2rem;border-radius:10px;text-decoration:none;display:inline-block}
+.cta .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg);font-weight:600}
+.cta .btn.primary:hover{filter:brightness(1.08)}
+
+/* ---------- toc ---------- */
+.sect{margin:2.4rem 0}
+.sect > h2{font-size:1.25rem;margin:0 0 1rem;font-weight:700}
+.toc{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.6rem}
+.toc a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:.9rem 1.1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 8px var(--shadow)}
+.toc a:hover{border-color:var(--accent)}
+.toc .t{display:flex;justify-content:space-between;align-items:baseline;gap:.6rem}
+.toc .ttl{font-weight:700}
+.toc .tag{font-family:var(--sans);font-size:.7rem;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.toc .ann{display:block;margin-top:.3rem;color:var(--muted);font-size:.88em;line-height:1.5}
+.toc .done{color:var(--accent);font-family:var(--sans);font-size:.75rem}
+
+/* ---------- bookmarks ---------- */
+#bklist{list-style:none;margin:.8rem 0 0;padding:0;display:flex;flex-direction:column;gap:.45rem}
+#bklist li{display:flex;align-items:center;gap:.7rem;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.55rem .9rem}
+#bklist a{flex:1;text-decoration:none;color:var(--ink)}
+#bklist .meta{color:var(--muted);font-size:.8em;font-family:var(--sans)}
+#bklist .del{border:none;background:none;color:var(--muted);cursor:pointer;
+  font-family:var(--sans);font-size:.78rem;text-decoration:underline;padding:.2rem}
+#bklist .del:hover{color:var(--accent)}
+.empty{color:var(--muted);font-size:.9em;font-style:italic}
+
+/* ---------- reading page ---------- */
+.rhead{padding:2.2rem 0 .6rem;text-align:center}
+.rhead .author{font-family:var(--sans);font-size:.78rem;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--muted);margin:0 0 .6rem}
+.rhead h1{font-size:clamp(1.7rem,5vw,2.5rem);margin:0 0 .4rem;line-height:1.2}
+.rhead .meta{color:var(--muted);font-size:.85em;font-family:var(--sans)}
+.argcard{margin:1.4rem 0 2.2rem;padding:1.1rem 1.3rem;background:var(--card);
+  border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px}
+.argcard .lbl{font-family:var(--sans);font-size:.7rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--accent);display:block;margin-bottom:.45rem}
+.argcard p{margin:0;color:var(--ink);opacity:.92;font-style:italic;font-size:.94em;line-height:1.6}
+.poem .stanza{margin:0 0 1.5rem}
+.poem .vl{display:block;padding-left:1.25em;text-indent:-1.25em;min-height:1.1em}
+.poem .vl.first::first-letter{font-size:2.9em;line-height:.85;float:left;
+  padding:.04em .08em 0 0;font-weight:700;color:var(--accent)}
+.rfoot{margin:2.6rem 0 1rem;color:var(--muted);font-size:.8em;
+  font-family:var(--sans);text-align:center}
+
+/* ---------- prev / next ---------- */
+.pn{display:flex;gap:.8rem;margin:1.6rem 0}
+.pn a{flex:1;text-decoration:none;color:var(--ink);background:var(--card);
+  border:1px solid var(--border);border-radius:12px;padding:.85rem 1rem;
+  box-shadow:0 2px 8px var(--shadow)}
+.pn a:hover{border-color:var(--accent)}
+.pn .dir{display:block;font-family:var(--sans);font-size:.72rem;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:.25rem}
+.pn .nxt{margin-left:auto;text-align:right}
+.pn .prev{max-width:48%}
+.pn a.single{max-width:48%;margin-left:auto;text-align:right}
+
+/* ---------- article page ---------- */
+.article h2{margin:2.2rem 0 .8rem;font-size:1.3rem}
+.article h3{margin:1.8rem 0 .6rem;font-size:1.08rem}
+.article p{margin:0 0 1rem;text-align:justify;hyphens:auto}
+.article ul{margin:0 0 1rem;padding-left:1.3rem}
+.article li{margin-bottom:.45rem}
+.article .lede{font-size:1.05em;color:var(--ink);opacity:.95}
+
+/* ---------- footer ---------- */
+.sitefoot{border-top:1px solid var(--border);background:var(--bg2);
+  margin-top:3rem;padding:1.4rem 0 1.7rem;font-family:var(--sans);font-size:.82rem;color:var(--muted)}
+.sitefoot .cols{max-width:60rem;margin:0 auto;padding:0 1rem;
+  display:flex;gap:1.4rem;flex-wrap:wrap;justify-content:space-between}
+.sitefoot nav{display:flex;gap:1rem;flex-wrap:wrap}
+.sitefoot a{color:var(--muted)}
+
+/* ---------- toast ---------- */
+#toast{position:fixed;left:50%;bottom:1.4rem;transform:translateX(-50%) translateY(20px);
+  background:var(--ink);color:var(--bg);font-family:var(--sans);font-size:.85rem;
+  padding:.6rem 1.1rem;border-radius:10px;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;max-width:88vw;text-align:center}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+@media (max-width:640px){
+  .hero{padding:1.8rem 0 1.2rem}
+  .topbar .bar{padding:.45rem .7rem;gap:.45rem}
+  .brand small{display:none}
+  .pn{flex-direction:row}
+  .pn a,.pn a.single{max-width:none}
+  .article p{text-align:left}
+}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="bar"><a class="brand" href="index.html">Потерянный рай <small>· Джон Мильтон</small></a><span class="grow"></span><a class="btn" href="index.html" style="text-decoration:none">Оглавление</a><span class="ctl"><button class="btn" id="fminus" type="button" aria-label="Уменьшить шрифт">А−</button><button class="btn" id="fplus" type="button" aria-label="Увеличить шрифт">А+</button><span class="themeset" role="group" aria-label="Тема оформления"><button class="btn" data-theme-btn="paper" type="button">Бумага</button><button class="btn" data-theme-btn="sepia" type="button">Сепия</button><button class="btn" data-theme-btn="night" type="button">Ночь</button></span></span></div></div><div id="pbar"></div>
+
+<main class="wrap article">
+<header class="rhead">
+<p class="author">О поэме и переводе</p>
+<h1>Потерянный рай: книга и её судьба</h1>
+</header>
+
+<h2>Джон Мильтон</h2>
+<p class="lede">Джон Мильтон (1608—1674) — английский поэт, публицист и государственный деятель Кромвелевой республики, автор «Потерянного рая», «Возвращённого рая» и «Сэма-борца». Его жизнь пришлась на эпоху Английской революции: Мильтон служил латинским секретарём у Оливера Кромвеля, защищал свободу печати в трактате «Ареопагитика» и оправдание казни короля. После Реставрации Стюартов он оказался в опале, ослеп и жил, нуждаясь, — но именно тогда, в 1660-е годы, сочинил величайшую свою книгу.</p>
+<p>«Потерянный рай» Мильтон диктовал почти полностью наизусть: зрение он окончательно потерял к 1652 году, и поэма рождалась ночью, по стихам, запоминавшимся до утра и записывавшимся утром под диктовку дочерьми и помощниками. Работа заняла около семи лет. К моменту выхода книги поэт был слепым, разорённым и, по собственным словам, «отвергнутым всем миром» — а поэма сделала его бессмертным.</p>
+
+<h2>Издания поэмы</h2>
+<p>Впервые «Потерянный рай» вышел в Лондоне в 1667 году в десяти книгах. В издании 1674 года, при жизни поэта, текст был переразбит на двенадцать книг — так он печатается и поныне; тогда же появились и первые исправления. Написанная «белым стихом» (нерифмованным пятистопным ямбом), поэма отвергла рифму намеренно: во введении к изданию 1674 года Мильтон называет рифму «изобретением варварского века» и отстаивает свободу эпического стиха. Восемнадцатый век объявил Мильтона классиком наравне с Гомером и Вергилием, а девятнадцатый — спорил с его Сатаной, но читал его всё тем же восхищённым взором: «Потерянный рай» стал одной из самых читаемых поэм мировой литературы.</p>
+
+<h2>Сюжет</h2>
+<p>Поэма начинается не с сотворения мира, а с его «после»: восставшие Ангелы уже низвергнуты с Небес и лежат в огненном озере Преисподней. Сатана пробуждает свои полчища, в Пандемониуме собирается адский совет, и оттуда Сатана в одиночку отправляется через Хаос к новосотворённой Земле — изведать Человека. Параллельно разворачиваются две линии: небесная (Рафаил рассказывает Адаму о войне в Небесах, Михаил — о будущем человечества вплоть до пришествия Спасителя) и земная — тихая жизнь первой четы в Эдеме, искушение Сатаной и падение. Поэма завершается не отчаянием, а надеждой: покидая Эдем, Адам и Ева утерли слезы — «весь мир лежал открытый перед ними, и их вело Господне Провиденье».</p>
+<p>Каждая книга открывается «аргументом» — кратким пересказом её событий. Этот приём Мильтон унаследовал от античных эпосов; он же помогает современному читателю ориентироваться в двенадцати книгах. Начать чтение можно с <a href="kniga-01.html">первой книги</a> — или с любой другой: каждая страница снабжена содержанием поэмы.</p>
+
+<h2>Перевод О. Н. Чюминой</h2>
+<p>Русский читатель узнал «Потерянный рай» уже в XVIII веке: перевод А. Зиновьева вышел в 1785 году, позднее появились переводы А. Штейнберга и С. Ошерова. Настоящее издание воспроизводит перевод поэтессы <strong>Ольги Николаевны Чюминой</strong> (1864—1909) — родившейся в Новгороде в семье военного поэтессы, драматурга и переводчицы. Её перевод «Потерянного рая», опубликованный в 1899 году в Санкт-Петербурге, выполнен тем же белым стихом; в 1901 году за переводы поэм Мильтона она получила половинную Пушкинскую премию Академии наук, а её переводы из Данте, Мильтона и Теннисона были отмечены почётными отзывами. В том же издании 1899 года вышел и выполненный ею перевод другой мильтоновской поэмы — «Возвращённого рая».</p>
+<p>Оригинальный английский текст поэмы издан в Лондоне в 1667 году и, как всё, что создано более трёх веков назад, находится в общественном достоянии. Перевод О. Н. Чюминой, изданный более века назад, также свободен от исключительных прав. Настоящее издание подготовлено для свободного сетевого чтения: текст разбит на двенадцать книг, каждая снабжена «аргументом» издания 1899 года.</p>
+
+<h2>Как читать</h2>
+<ul>
+<li>Начните с <a href="kniga-01.html">книги первой</a> и идите по порядку — или выберите любую книгу в <a href="index.html">содержании</a>.</li>
+<li>Стрелки ← и → на клавиатуре листают книги вперёд и назад.</li>
+<li>Кнопками «Бумага», «Сепия» и «Ночь» выбирается фон чтения; «А−» и «А+» меняют размер шрифта. Настройки сохраняются.</li>
+<li>Кнопка «Закладка» в любой книге запоминает место чтения — закладки видны на странице содержания.</li>
+</ul>
+</main>
+<div id="toast" role="status"></div>
+<footer class="sitefoot"><div class="cols">
+<nav><a href="index.html">Оглавление</a><a href="o-knige.html">О книге</a></nav>
+<div>Джон Мильтон. «Потерянный рай» · перевод О.&nbsp;Н.&nbsp;Чюминой, Санкт-Петербург, 1899&nbsp;г.</div>
+</div></footer>
+<script>
+(function(){
+  var root=document.documentElement;
+  function store(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+  function load(k){try{return localStorage.getItem(k)}catch(e){return null}}
+
+  /* themes */
+  var THEMES=['paper','sepia','night'];
+  var tbtns=document.querySelectorAll('[data-theme-btn]');
+  function setTheme(t){
+    root.setAttribute('data-theme',t);store('pl-theme',t);
+    tbtns.forEach(function(b){b.classList.toggle('tact',b.getAttribute('data-theme-btn')===t)});
+  }
+  tbtns.forEach(function(b){b.addEventListener('click',function(){setTheme(b.getAttribute('data-theme-btn'))})});
+  var cur=root.getAttribute('data-theme')||'paper';
+  tbtns.forEach(function(b){b.classList.toggle('tact',b.getAttribute('data-theme-btn')===cur)});
+
+  /* font scale */
+  var scale=parseFloat(load('pl-scale'))||1;
+  function setScale(v){scale=Math.min(1.6,Math.max(.75,Math.round(v*25)/25));
+    root.style.setProperty('--scale',scale);store('pl-scale',scale)}
+  var minus=document.getElementById('fminus'),plus=document.getElementById('fplus');
+  if(minus)minus.addEventListener('click',function(){setScale(scale-.1)});
+  if(plus)plus.addEventListener('click',function(){setScale(scale+.1)});
+
+  /* toast */
+  var toast=document.getElementById('toast'),toastT;
+  function say(msg){if(!toast)return;toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastT);toastT=setTimeout(function(){toast.classList.remove('show')},2200)}
+
+  /* book page helpers */
+  var poem=document.getElementById('poem');
+  if(poem){
+    var pct=function(){var h=document.documentElement;
+      var max=h.scrollHeight-h.clientHeight;
+      return max>0?Math.round(h.scrollTop/max*100):0};
+    var pbar=document.getElementById('pbar');
+    var upd=function(){if(pbar)pbar.style.width=pct()+'%'};
+    document.addEventListener('scroll',upd,{passive:true});upd();
+
+    var file=location.pathname.split('/').pop()||'index.html';
+    var title=document.title.split('\u2014')[0].trim();
+
+    /* save last position */
+    var saveT;
+    document.addEventListener('scroll',function(){clearTimeout(saveT);
+      saveT=setTimeout(function(){store('pl-last',JSON.stringify({f:file,p:pct(),t:title}))},300)},{passive:true});
+
+    /* resume from index */
+    if(location.hash==='#resume'){
+      var last=null;try{last=JSON.parse(load('pl-last')||'null')}catch(e){}
+      if(last&&last.f===file&&last.p>1){
+        setTimeout(function(){window.scrollTo(0,(document.documentElement.scrollHeight-document.documentElement.clientHeight)*last.p/100);upd()},60);
+      }
+    }
+
+    /* bookmark */
+    var bbtn=document.getElementById('bmark');
+    if(bbtn){bbtn.addEventListener('click',function(){
+      var list=[];try{list=JSON.parse(load('pl-bookmarks')||'[]')}catch(e){}
+      if(list.some(function(x){return x.f===file})){say('Закладка на этой книге уже есть');
+        return}
+      list.unshift({f:file,t:title,p:pct(),d:Date.now()});
+      if(list.length>12)list=list.slice(0,12);
+      store('pl-bookmarks',JSON.stringify(list));
+      say('Закладка сохранена: '+title+' — '+pct()+'%');
+    })}
+
+    /* keyboard navigation */
+    var prev=document.querySelector('a[rel="prev"]'),next=document.querySelector('a[rel="next"]');
+    document.addEventListener('keydown',function(e){
+      if(e.target&&/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;
+      if(e.key==='ArrowLeft'&&prev&&!e.altKey&&!e.ctrlKey)location.href=prev.href;
+      if(e.key==='ArrowRight'&&next&&!e.altKey&&!e.ctrlKey)location.href=next.href;
+    });
+  }
+
+  /* index page: continue reading + bookmarks list */
+  var cont=document.getElementById('contbtn');
+  if(cont){var last=null;try{last=JSON.parse(load('pl-last')||'null')}catch(e){}
+    if(last&&last.f&&last.f!=='index.html'&&last.t!==document.title.split('\u2014')[0].trim()){
+      cont.style.display='inline-block';
+      cont.href=last.f+'#resume';
+      cont.textContent='Продолжить: '+last.t;
+    }}
+  var bk=document.getElementById('bklist');
+  if(bk){var list=[];try{list=JSON.parse(load('pl-bookmarks')||'[]')}catch(e){}
+    if(!list.length){bk.innerHTML='<li class="empty" style="border:none;background:none;box-shadow:none">Закладок пока нет. Откройте любую книгу и нажмите «Закладка» в верхней панели.</li>';}
+    else{
+      bk.innerHTML='';
+      list.forEach(function(x,i){
+        var li=document.createElement('li');
+        var a=document.createElement('a');a.href=x.f+'#resume';
+        a.innerHTML='<span>'+x.t+'</span>&ensp;<span class="meta">'+x.p+'% прочитано</span>';
+        var del=document.createElement('button');del.className='del';del.textContent='удалить';
+        del.addEventListener('click',function(){
+          list.splice(list.indexOf(x),1);store('pl-bookmarks',JSON.stringify(list));location.reload()});
+        li.appendChild(a);li.appendChild(del);bk.appendChild(li);
+      });
+    }}
+})();
+</script>
+</body>
+</html>

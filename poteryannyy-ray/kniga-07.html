@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Книга седьмой поэмы Джона Мильтона «Потерянный рай» в переводе О. Н. Чюминой. Читать онлайн.">
+<title>Книга седьмая — Потерянный рай</title>
+<script>
+(function(){try{
+var t=localStorage.getItem('pl-theme');if(t)document.documentElement.setAttribute('data-theme',t);
+var s=parseFloat(localStorage.getItem('pl-scale'));if(s>0)document.documentElement.style.setProperty('--scale',s);
+}catch(e){}})();
+</script>
+<style>
+:root{
+  --scale:1;
+  --fs:calc(19px * var(--scale));
+  --serif:Georgia,'Times New Roman',serif;
+  --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+}
+html[data-theme="paper"]{
+  --bg:#faf7f1; --bg2:#f1ebdf; --ink:#2b2620; --muted:#8d8574;
+  --accent:#8b5d2e; --card:#fffdf8; --border:#e4dbc9; --shadow:rgba(90,70,40,.10);
+}
+html[data-theme="sepia"]{
+  --bg:#efe3c8; --bg2:#e4d5ae; --ink:#42371f; --muted:#8b7c5d;
+  --accent:#8f5f1e; --card:#f6ecd4; --border:#d5c294; --shadow:rgba(80,60,20,.14);
+}
+html[data-theme="night"]{
+  --bg:#141619; --bg2:#1a1d21; --ink:#d3d0c7; --muted:#8f9299;
+  --accent:#c9a15c; --card:#1e2126; --border:#2e3238; --shadow:rgba(0,0,0,.5);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:var(--serif); font-size:var(--fs); line-height:1.65;
+  transition:background .25s,color .25s;
+}
+a{color:var(--accent)}
+.wrap{max-width:46rem; margin:0 auto; padding:0 1.15rem}
+
+/* ---------- toolbar ---------- */
+#pbar{position:fixed;top:0;left:0;height:3px;width:0;
+  background:var(--accent);z-index:60;transition:width .12s linear}
+.topbar{position:sticky;top:0;z-index:50;background:var(--bg2);
+  border-bottom:1px solid var(--border)}
+.topbar .bar{max-width:60rem;margin:0 auto;padding:.5rem 1rem;
+  display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.brand{font-family:var(--sans);font-weight:600;font-size:.92rem;
+  letter-spacing:.02em;color:var(--ink);text-decoration:none;white-space:nowrap}
+.brand small{color:var(--muted);font-weight:400}
+.bar .grow{flex:1}
+.ctl{display:flex;align-items:center;gap:.4rem;flex-wrap:wrap}
+.btn{font-family:var(--sans);font-size:.85rem;border:1px solid var(--border);
+  background:var(--card);color:var(--ink);border-radius:8px;
+  padding:.3rem .6rem;cursor:pointer;line-height:1.3;min-height:2.1rem}
+.btn:hover{border-color:var(--accent)}
+.btn.tact{border-color:var(--accent);color:var(--accent);font-weight:600}
+.themeset{display:flex;gap:.3rem}
+.themeset .btn{padding:.3rem .55rem}
+
+/* ---------- header ---------- */
+.hero{padding:2.6rem 0 1.8rem;text-align:center}
+.hero .author{font-family:var(--sans);font-size:.85rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--muted);margin:0 0 .7rem}
+.hero h1{font-size:clamp(2rem,6.5vw,3.1rem);margin:0 0 .5rem;line-height:1.15;font-weight:700}
+.hero .sub{color:var(--muted);font-style:italic;margin:0;font-size:1.02em}
+.quote-card{max-width:34rem;margin:1.6rem auto 0;background:var(--card);
+  border:1px solid var(--border);border-radius:14px;padding:1.2rem 1.4rem;
+  box-shadow:0 4px 18px var(--shadow);font-style:italic}
+.quote-card .who{display:block;margin-top:.7rem;font-style:normal;
+  font-family:var(--sans);font-size:.78rem;color:var(--muted);letter-spacing:.06em}
+.cta{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;margin-top:1.6rem}
+.cta .btn{font-size:.95rem;padding:.6rem 1.2rem;border-radius:10px;text-decoration:none;display:inline-block}
+.cta .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg);font-weight:600}
+.cta .btn.primary:hover{filter:brightness(1.08)}
+
+/* ---------- toc ---------- */
+.sect{margin:2.4rem 0}
+.sect > h2{font-size:1.25rem;margin:0 0 1rem;font-weight:700}
+.toc{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.6rem}
+.toc a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:.9rem 1.1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 8px var(--shadow)}
+.toc a:hover{border-color:var(--accent)}
+.toc .t{display:flex;justify-content:space-between;align-items:baseline;gap:.6rem}
+.toc .ttl{font-weight:700}
+.toc .tag{font-family:var(--sans);font-size:.7rem;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.toc .ann{display:block;margin-top:.3rem;color:var(--muted);font-size:.88em;line-height:1.5}
+.toc .done{color:var(--accent);font-family:var(--sans);font-size:.75rem}
+
+/* ---------- bookmarks ---------- */
+#bklist{list-style:none;margin:.8rem 0 0;padding:0;display:flex;flex-direction:column;gap:.45rem}
+#bklist li{display:flex;align-items:center;gap:.7rem;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.55rem .9rem}
+#bklist a{flex:1;text-decoration:none;color:var(--ink)}
+#bklist .meta{color:var(--muted);font-size:.8em;font-family:var(--sans)}
+#bklist .del{border:none;background:none;color:var(--muted);cursor:pointer;
+  font-family:var(--sans);font-size:.78rem;text-decoration:underline;padding:.2rem}
+#bklist .del:hover{color:var(--accent)}
+.empty{color:var(--muted);font-size:.9em;font-style:italic}
+
+/* ---------- reading page ---------- */
+.rhead{padding:2.2rem 0 .6rem;text-align:center}
+.rhead .author{font-family:var(--sans);font-size:.78rem;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--muted);margin:0 0 .6rem}
+.rhead h1{font-size:clamp(1.7rem,5vw,2.5rem);margin:0 0 .4rem;line-height:1.2}
+.rhead .meta{color:var(--muted);font-size:.85em;font-family:var(--sans)}
+.argcard{margin:1.4rem 0 2.2rem;padding:1.1rem 1.3rem;background:var(--card);
+  border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px}
+.argcard .lbl{font-family:var(--sans);font-size:.7rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--accent);display:block;margin-bottom:.45rem}
+.argcard p{margin:0;color:var(--ink);opacity:.92;font-style:italic;font-size:.94em;line-height:1.6}
+.poem .stanza{margin:0 0 1.5rem}
+.poem .vl{display:block;padding-left:1.25em;text-indent:-1.25em;min-height:1.1em}
+.poem .vl.first::first-letter{font-size:2.9em;line-height:.85;float:left;
+  padding:.04em .08em 0 0;font-weight:700;color:var(--accent)}
+.rfoot{margin:2.6rem 0 1rem;color:var(--muted);font-size:.8em;
+  font-family:var(--sans);text-align:center}
+
+/* ---------- prev / next ---------- */
+.pn{display:flex;gap:.8rem;margin:1.6rem 0}
+.pn a{flex:1;text-decoration:none;color:var(--ink);background:var(--card);
+  border:1px solid var(--border);border-radius:12px;padding:.85rem 1rem;
+  box-shadow:0 2px 8px var(--shadow)}
+.pn a:hover{border-color:var(--accent)}
+.pn .dir{display:block;font-family:var(--sans);font-size:.72rem;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:.25rem}
+.pn .nxt{margin-left:auto;text-align:right}
+.pn .prev{max-width:48%}
+.pn a.single{max-width:48%;margin-left:auto;text-align:right}
+
+/* ---------- article page ---------- */
+.article h2{margin:2.2rem 0 .8rem;font-size:1.3rem}
+.article h3{margin:1.8rem 0 .6rem;font-size:1.08rem}
+.article p{margin:0 0 1rem;text-align:justify;hyphens:auto}
+.article ul{margin:0 0 1rem;padding-left:1.3rem}
+.article li{margin-bottom:.45rem}
+.article .lede{font-size:1.05em;color:var(--ink);opacity:.95}
+
+/* ---------- footer ---------- */
+.sitefoot{border-top:1px solid var(--border);background:var(--bg2);
+  margin-top:3rem;padding:1.4rem 0 1.7rem;font-family:var(--sans);font-size:.82rem;color:var(--muted)}
+.sitefoot .cols{max-width:60rem;margin:0 auto;padding:0 1rem;
+  display:flex;gap:1.4rem;flex-wrap:wrap;justify-content:space-between}
+.sitefoot nav{display:flex;gap:1rem;flex-wrap:wrap}
+.sitefoot a{color:var(--muted)}
+
+/* ---------- toast ---------- */
+#toast{position:fixed;left:50%;bottom:1.4rem;transform:translateX(-50%) translateY(20px);
+  background:var(--ink);color:var(--bg);font-family:var(--sans);font-size:.85rem;
+  padding:.6rem 1.1rem;border-radius:10px;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;max-width:88vw;text-align:center}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+@media (max-width:640px){
+  .hero{padding:1.8rem 0 1.2rem}
+  .topbar .bar{padding:.45rem .7rem;gap:.45rem}
+  .brand small{display:none}
+  .pn{flex-direction:row}
+  .pn a,.pn a.single{max-width:none}
+  .article p{text-align:left}
+}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="bar"><a class="brand" href="index.html">Потерянный рай <small>· Джон Мильтон</small></a><span class="grow"></span><a class="btn" href="index.html" style="text-decoration:none">Оглавление</a><a class="btn" href="o-knige.html" style="text-decoration:none">О книге</a><button class="btn" id="bmark" type="button">Закладка</button><span class="ctl"><button class="btn" id="fminus" type="button" aria-label="Уменьшить шрифт">А−</button><button class="btn" id="fplus" type="button" aria-label="Увеличить шрифт">А+</button><span class="themeset" role="group" aria-label="Тема оформления"><button class="btn" data-theme-btn="paper" type="button">Бумага</button><button class="btn" data-theme-btn="sepia" type="button">Сепия</button><button class="btn" data-theme-btn="night" type="button">Ночь</button></span></span></div></div><div id="pbar"></div>
+
+<main class="wrap">
+<header class="rhead">
+<p class="author">Джон Мильтон · Потерянный рай</p>
+<h1>Книга седьмая</h1>
+<p class="meta">Книга седьмой из двенадцати · поэма в стихах</p>
+</header>
+<section class="argcard"><span class="lbl">Аргумент — краткое содержание</span><p>Исполняя просьбу Адама, Рафаил рассказывает ему историю сотворения мира. Покорив Диавола и его несметные силы и прогнав их в бездну, Господь пожелал создать новый мир и новые существа, которые бы населяли его. Для этого Он призывает Сына Своего и поручает Ему создать этот мир в шесть дней. Исполнив поручение Отца, Бог Сын со славой возвращается обратно, прославляемый ангелами за Свои деяния.</p></section>
+<section class="poem" id="poem">
+<div class="stanza"><span class="vl first">СОЙДИ с небес, Урания, о, Муза!</span><span class="vl">Уранией могу ли звать тебя?</span><span class="vl">Божественному голосу внимая,</span><span class="vl">Вознесся я с тобой на высоту,</span><span class="vl">Которая Пегасу недоступна.</span><span class="vl">Но я лишь дух, не имя призываю:</span><span class="vl">Мне ведомо — не Музою Олимпа</span><span class="vl">Ты родилась, твое происхожденье —</span><span class="vl">Небесное. И, прежде чем возникли</span><span class="vl">Кругом леса и реки потекли —</span><span class="vl">Ты с вечною Премудростью, с сестрою</span><span class="vl">Великою твоей, вела беседу</span><span class="vl">И вместе с ней ты пела пред Творцом.</span><span class="vl">Я в горние вознесся небеса</span><span class="vl">Тебе вослед, как путник дерзновенный;</span><span class="vl">Теперь меня к родной моей стихии</span><span class="vl">Ты низведи, дабы не пал с Пегаса</span><span class="vl">Я на поля Ликийские, подобно</span><span class="vl">Беллерофону древнему. С высот</span><span class="vl">Спущуся я, но голос мой земной</span><span class="vl">Еще не смолк и силы не утратил,</span><span class="vl">Хотя живу я в злые времена</span><span class="vl">И злобными терзаем языками.</span><span class="vl">Я одинок и мраком окружен,</span><span class="vl">Но не могу назваться одиноким,</span><span class="vl">Пока меня ты в грезах посещаешь.</span><span class="vl">Руководи же песнею моей,</span><span class="vl">Урания, от варваров спаси,</span><span class="vl">Безжалостно в Родоне растерзавших</span><span class="vl">Фракипского великого певца,</span><span class="vl">Которому внимала вся Природа.</span><span class="vl">Спасти его была не в силах Муза:</span><span class="vl">Мечтанием пустым она была,</span><span class="vl">Но ты спасешь того, кто призывает</span><span class="vl">Тебя, о, дщерь великая Небес.</span></div>
+<div class="stanza"><span class="vl">Поведай же, богиня, что случилось,</span><span class="vl">Когда святой архангел Рафаил</span><span class="vl">Предостерег людей от нарушенья</span><span class="vl">Господнего завета. Вместе с Евой</span><span class="vl">Внимал ему задумчиво Адам.</span><span class="vl">И поражен повествованьем дивным</span><span class="vl">Он был в душе, но вскоре, подавив</span><span class="vl">Сомненья, он желанье ощутил</span><span class="vl">Безгрешное пока еще — узнать</span><span class="vl">Всю истину о сотворенье мира</span><span class="vl">И обо всем, что было до него.</span><span class="vl">Так путники, едва успев напиться,</span><span class="vl">При виде струй журчащего потока,</span><span class="vl">Томятся вновь удвоенною жаждой.</span><span class="vl">И продолжал допрашивать Адам:</span><span class="vl">— Великие неведомые тайны</span><span class="vl">Ты нам открыл, посланник светлый Неба,</span><span class="vl">Ты милостью Господнею ниспослан</span><span class="vl">К нам вовремя, дабы предостеречь</span><span class="vl">От гибели, которую предвидеть</span><span class="vl">Мы не могли умом своим. Творцу</span><span class="vl">Обязаны признательностью вечной,</span><span class="vl">Торжественно мы обещаем ныне</span><span class="vl">Хранить и чтить Завет Его святой,</span><span class="vl">Но, если ты поведать удостоил</span><span class="vl">Нам многое, что смертных пониманье</span><span class="vl">И разум их собою превосходит,</span><span class="vl">Благоволи поведать, небожитель,</span><span class="vl">И о другом: как Небо создалось,</span><span class="vl">Которое мы видим в вышине</span><span class="vl">С созвездьями, и что такое воздух?</span><span class="vl">К созданию столь поздно приступить</span><span class="vl">Что побудить Всевышнего могло?</span><span class="vl">Во сколько дней свершилось мирозданье?</span><span class="vl">Открой нам все, когда возможно это,</span><span class="vl">И Господу в творениях Его</span><span class="vl">Мы воздадим сугубые хваленья.</span><span class="vl">Светило дня не скоро путь окончит,</span><span class="vl">Хотя оно склоняется к закату,</span><span class="vl">Но, голосу внимая твоему,</span><span class="vl">Замедлит ход, дабы повествованью</span><span class="vl">Внимать о том, как зародился свет.</span></div>
+<div class="stanza"><span class="vl">Высокий гость Адаму отвечает:</span><span class="vl">— Согласен я твою исполнить просьбу,</span><span class="vl">Но и язык небесных серафимов</span><span class="vl">Величие не властен передать</span><span class="vl">Господнего творения. Однако,</span></div>
+<div class="stanza"><span class="vl">Доступное земному пониманью</span><span class="vl">Откроется тебе, но не мечтай</span><span class="vl">Проникнуть ты в Божественные тайны.</span><span class="vl">И в знании необходима мера,</span><span class="vl">Которую мы в пище соблюдаем,</span><span class="vl">Иначе ум вместить его не сможет,</span><span class="vl">И перейдет в безумье наша мудрость.</span><span class="vl">Итак, узнай! С тех пор, как Люцифер,</span><span class="vl">Так звался тот, кто некогда сиял</span><span class="vl">Меж ангелов небесных столь же ярко,</span><span class="vl">Как утренняя дивная звезда</span><span class="vl">Меж сонма звезд, с тех пор, как он низвержен</span><span class="vl">В пучину был, и к Господу Отцу</span><span class="vl">С победою Мессия возвратился,</span><span class="vl">Так с высоты престола своего</span><span class="vl">Всевышний рек: — «Завистник ошибался,</span><span class="vl">«Считая всех подобными себе;</span><span class="vl">«Он думал всех к восстанью возбудить,</span><span class="vl">«Но, вижу Я, осталось много верных</span><span class="vl">«И, для того, чтоб он не возгордился</span><span class="vl">«Содеянным, Я новый мир создам</span><span class="vl">«И, целый род людской произведя</span><span class="vl">«От одного, ему отдам в жилище</span><span class="vl">«Я этот мир. Там будет обитать,</span><span class="vl">«Покуда он, достигнув совершенства,</span><span class="vl">«Себе пути на небо не откроет;</span><span class="vl">«Тогда для всех одно настанет царство.</span><span class="vl">«Вы, ангелы, распространитесь всюду,</span><span class="vl">«А Ты, Мой Сын Единородный — Слово</span><span class="vl">«Всевышнего, творенье соверши!</span><span class="vl">«С Тобою дух пребудет Мой и сила,</span><span class="vl">«Гряди, Мой Сын; Ты бездне повелишь</span><span class="vl">«Землею стать и Небом. Пустоты</span><span class="vl">«В пространстве нет. Я наполняю все,</span><span class="vl">«И властен Я творить иль не творить.</span><span class="vl">«Судьба миров — в Моей Верховной воле!»</span></div>
+<div class="stanza"><span class="vl">Так повелел Всевышний, и быстрее</span><span class="vl">Движения и времени Сын Божий</span><span class="vl">Повиновался. Радостью великой</span><span class="vl">И торжеством исполнилося Небо,</span><span class="vl">И голоса небесные воспели:</span><span class="vl">«Хвала — Творцу, благополучье — людям,</span><span class="vl">И вечный мир жилищу их земному!»</span></div>
+<div class="stanza"><span class="vl">Меж тем, Бог Сын к творенью приступил.</span><span class="vl">Могуществом верховным препоясан,</span><span class="vl">Явился Он величием венчан,</span><span class="vl">Сияющий любовью беспредельной</span><span class="vl">И мудростью Божественной Отца.</span><span class="vl">Блестящую Господню колесницу</span><span class="vl">Архангельские сонмы окружают —</span><span class="vl">Крылатые владыки и князья.</span><span class="vl">Раскрылися на петлях золотых</span><span class="vl">Небесные врата, и Славы Царь</span><span class="vl">Вступает в них: могущественным Словом</span><span class="vl">И Духом всемогущим новый мир</span><span class="vl">Готовится создать Он. Все стояли,</span><span class="vl">С окраины небесной созерцая</span><span class="vl">Пустынную бушующую бездну.</span><span class="vl">И раздался Божественный Глагол:</span><span class="vl">— «Смиритеся бушующие волны,</span><span class="vl">«Утихните раздоры темных бездн!»</span></div>
+<div class="stanza"><span class="vl">И к Хаосу понесся Божий Сын,</span><span class="vl">И глас его услышал дикий Хаос.</span><span class="vl">Остановив колеса колесницы,</span><span class="vl">Берет Мессия циркуль золотой,</span><span class="vl">Дабы на век границы мирозданья</span><span class="vl">Установить. И так вещает Он:</span><span class="vl">— «До сей черты твоя граница, мир!»</span><span class="vl">Так создалися Небо и Земля,</span><span class="vl">Но, образа лишенные покуда,</span><span class="vl">Окутаны глубоким были мраком.</span><span class="vl">И Божий Дух животворящий крылья</span><span class="vl">Над гладью вод спокойных распростер;</span><span class="vl">Он влил в нее живительную силу</span><span class="vl">И теплоту, затем устроил мир.</span><span class="vl">Образовал небесные тела</span><span class="vl">Он из частей друг другу однородных,</span><span class="vl">И каждому определил Он место</span><span class="vl">И, воздухом наполнив промежуток,</span><span class="vl">Установил повсюду равновесье.</span></div>
+<div class="stanza"><span class="vl">— «Да будет Свет!» — вещал Господь. И свет</span><span class="vl">Вдруг воссиял сквозь облако с востока.</span><span class="vl">Узрел Господь, насколько он прекрасен,</span><span class="vl">И Свет от тьмы Создатель отделил</span><span class="vl">И Днем его назвал, а сумрак — Ночью.</span><span class="vl">Так вечер был и утро в первый день,</span><span class="vl">Прославленный всеобщим ликованьем.</span></div>
+<div class="stanza"><span class="vl">— «Да будет твердь и да разделит воды</span><span class="vl">«Она собой!» — вещал Господь, и твердью</span><span class="vl">Чистейшею, прозрачною стихией</span><span class="vl">Облек Он всю громадную окружность</span><span class="vl">Земного шара. Ею отделил</span><span class="vl">Он верхние от нижних вод. На лоне</span><span class="vl">Хрустальных вод, оградою служащих</span><span class="vl">От Хаоса, вселенная воздвиглась,</span><span class="vl">И небеса назвал Создатель Твердью.</span><span class="vl">И ангелы, как в первый день созданья,</span><span class="vl">Прославили на арфах день второй.</span></div>
+<div class="stanza"><span class="vl">И так земля возникла к бытию,</span><span class="vl">Но в лоне вод она покоилась пока,</span><span class="vl">И океан безбрежный плодотворно</span><span class="vl">Ее теплом и влагою питал.</span><span class="vl">Готовилась к зачатью мать-земля.</span><span class="vl">Тогда Господь дал повеленье водам</span><span class="vl">Собраться всем в указанное место,</span><span class="vl">И суше Он возникнуть повелел.</span><span class="vl">Немедленно из вод явились горы;</span><span class="vl">Вершины их касались облаков,</span><span class="vl">Насколько вверх вздымалися они,</span><span class="vl">Настолько же ложбины оседали,</span><span class="vl">И радостно туда стремились воды</span><span class="vl">Со всех сторон. И так же, как дружины,</span><span class="vl">Которые при громком звуке труб</span><span class="vl">Стекаются поспешно под знамена —</span><span class="vl">Так масса вод, кативших вал за валом,</span><span class="vl">То бешено с обрывов низвергаясь,</span><span class="vl">То широко разлившись по долинам,</span><span class="vl">Меж гор и скал прокладывает путь.</span><span class="vl">Тогда Господь назвал Землею — сушу.</span><span class="vl">Вместилище же вод глубоких — Морем.</span><span class="vl">Он повелел Земле произростить</span><span class="vl">Роскошные деревья и растенья,</span><span class="vl">Дающие плоды и семена.</span><span class="vl">Едва успел изречь Он повеленье,</span><span class="vl">Как, бывшая доселе обнаженной,</span><span class="vl">Оделася травою вся Земля.</span></div>
+<div class="stanza"><span class="vl">Листы свои растенья развернули</span><span class="vl">И зацвели блистая в ярких красках.</span><span class="vl">Переплелись зелеными кудрями</span><span class="vl">Кустарники, и в поле, словно рать</span><span class="vl">Могучая, колосья поднялись,</span><span class="vl">И гроздями оделся виноградник.</span><span class="vl">Высокими лесами увенчались</span><span class="vl">Вершины гор, и рощи осенили</span><span class="vl">Своей листвой потоков берега.</span><span class="vl">Тогда Земля подобна стала Небу,</span><span class="vl">И кончился творенья третий день.</span></div>
+<div class="stanza"><span class="vl">Господь вещал: — «Среди небесной тверди</span><span class="vl">«Да явятся светила, ход времен,</span><span class="vl">«Годов и дней они да обозначат,</span><span class="vl">«От ночи день собою отделив!»</span><span class="vl">И первым же призвал Он к бытию</span><span class="vl">Громадный шар, еще не светлый, солнце;</span><span class="vl">Затем луну и звезды сотворил;</span><span class="vl">Из скинии воздушной облаков —</span><span class="vl">Хранилища божественного света,</span><span class="vl">Изъял Господь его большую часть,</span><span class="vl">В шар солнечный переместив его,</span><span class="vl">И стал тот шар великим храмом света.</span><span class="vl">Светило дня впервые показалось</span><span class="vl">И, шествуя на запад, озарило</span><span class="vl">Весь горизонт сиянием лучей,</span><span class="vl">А перед ним — предтечами его</span><span class="vl">В таинственном кружились хороводе</span><span class="vl">Блестящие плеяды и заря.</span><span class="vl">На западе явилася луна,</span><span class="vl">И в круглый лик её глядится солнце,</span><span class="vl">Как в зеркало, ему даруя свет.</span><span class="vl">До наступленья ночи пребывает</span><span class="vl">Она вдали, тогда же, в свой черед,</span><span class="vl">Владычицей небес она блистает</span><span class="vl">Среди других бесчисленных светил</span><span class="vl">Так кончился четвертый день творенья.</span></div>
+<div class="stanza"><span class="vl">Сказал Господь: — «Да населятся воды</span><span class="vl">«Животными и рыбами, а твердь</span><span class="vl">«Небесная — пернатыми!» И, тварей</span><span class="vl">Живых создав, благословил Господь</span><span class="vl">И молвил им: — «Плодитесь, размножайтесь</span><span class="vl">«Среди морей, а птицы — на земле!»</span><span class="vl">Немедленно проливы и моря,</span><span class="vl">И реки все наполнилися рыбой;</span><span class="vl">Меж светлых волн блистая чешуей,</span><span class="vl">Скользит она, на солнце ярко искрясь</span><span class="vl">Резвятся там тюлени и дельфины;</span><span class="vl">Левиафан, среди морских чудовищ</span><span class="vl">Громаднейший, покоится на дне</span><span class="vl">И движущейся кажется скалою.</span><span class="vl">Тем временем в пещерах и болотах</span><span class="vl">Из яиц вылупляются птенцы</span><span class="vl">И, оперясь, развертывают крылья,</span><span class="vl">Взвиваяся высоко к небесам.</span><span class="vl">Но более разумные из птиц</span><span class="vl">Сбираются в бесчисленные стаи,</span><span class="vl">И сообща прокладывают путь</span><span class="vl">Они везде через моря и степи.</span><span class="vl">Среди ветвей весь день щебечут пташки,</span><span class="vl">А соловья торжественная песнь</span><span class="vl">С закатом дня не умолкает даже.</span><span class="vl">Легко скользя по лону светлых вод</span><span class="vl">И изогнув величественно шею</span><span class="vl">Меж белых крыл, на мантию похожих</span><span class="vl">Сребристую, плывет прекрасный лебедь</span><span class="vl">Иль на крылах возносится могучих</span><span class="vl">Он к небесам в воздушную обитель.</span><span class="vl">Так рыбами все воды населились,</span><span class="vl">А птицами — воздушная стихия,</span><span class="vl">И это был творенья пятый день.</span></div>
+<div class="stanza"><span class="vl">Последний день творения — шестой,</span><span class="vl">При звуках арф, торжественно настал.</span><span class="vl">Сказал Господь: — «Земля да населится</span><span class="vl">«Различными породами зверей</span><span class="vl">«И гадами, — земною всякой тварью!»</span><span class="vl">И, по Его властительному слову,</span><span class="vl">Немедленно из плодородных недр</span><span class="vl">Разверзшейся во всех концах земли</span><span class="vl">Явилася попарно тварь земная.</span><span class="vl">Среди полей зеленых и лугов</span><span class="vl">Паслись стада, а хищники лесные</span><span class="vl">Нашли приют во тьме пещер и дебрей.</span><span class="vl">Могучий лев выходит из земли,</span><span class="vl">Вокруг себя разрыв когтями почву;</span><span class="vl">Освободясь при помощи прыжка</span><span class="vl">Могучего, он гривой потрясает.</span><span class="vl">Вослед ему, взрывая также землю,</span><span class="vl">Выходят барс и с леопардом тигр.</span><span class="vl">Ветвистые рога свои олень</span><span class="vl">Из-за ветвей зеленых выставляет,</span><span class="vl">И бегемот ворочается в тине,</span><span class="vl">А крокодил чешуйчатый не знает,</span><span class="vl">Что предпочесть: речную глубь иль берег?</span><span class="vl">С животными является на свет</span><span class="vl">Все, что ползет: улитки, червяки,</span><span class="vl">И множество крылатых насекомых,</span><span class="vl">Блистающих уборами своими</span><span class="vl">Из золота, лазури, изумруда.</span><span class="vl">В траве ползут диковинные змеи,</span><span class="vl">Чудовищной длины и толщины</span><span class="vl">И крыльями одарены иные.</span><span class="vl">Заботою о будущем проникнут,</span><span class="vl">Рождается всех прежде муравей;</span><span class="vl">При малом росте сердцем одарен</span><span class="vl">Великим он, и может муравейник</span><span class="vl">Служить для всех равенства образцом.</span><span class="vl">Ему вослед является пчела,</span><span class="vl">Искусная строительница сот,</span><span class="vl">Кормящая ленивого супруга.</span><span class="vl">Мне не зачем других перечислять,</span><span class="vl">Не сам ли ты, их свойствам сообразно,</span><span class="vl">Различные давал им имена?</span><span class="vl">Тебе змея громадная известна,</span><span class="vl">Она вреда тебе не причиняет</span><span class="vl">И голосу послушна твоему.</span></div>
+<div class="stanza"><span class="vl">Теперь земля в убранстве красовалась;</span><span class="vl">И небеса во всей блистали славе,</span><span class="vl">А день шестой еще не завершился,</span><span class="vl">И существа, которое венцом</span><span class="vl">Являлось бы творения Господня,</span><span class="vl">Здесь на земле еще не доставало, —</span><span class="vl">Разумного и высшего созданья,</span><span class="vl">Прекрасного, с прямым и гордым станом</span><span class="vl">И головой к земле не преклоненной,</span><span class="vl">Способного другими управлять</span><span class="vl">И Господу служить благоговейно,</span><span class="vl">Вознесшему его превыше всех.</span></div>
+</section>
+<div class="pn"><a class="prev" rel="prev" href="kniga-06.html"><span class="dir">← Предыдущая</span>Книга шестая</a><a class="nxt" rel="next" href="kniga-08.html"><span class="dir">Следующая →</span>Книга восьмая</a></div>
+<p class="rfoot">Конец седьмой книги · перевод О. Н. Чюминой (1899)</p>
+</main>
+<div id="toast" role="status"></div>
+<footer class="sitefoot"><div class="cols">
+<nav><a href="index.html">Оглавление</a><a href="o-knige.html">О книге</a></nav>
+<div>Джон Мильтон. «Потерянный рай» · перевод О.&nbsp;Н.&nbsp;Чюминой, Санкт-Петербург, 1899&nbsp;г.</div>
+</div></footer>
+<script>
+(function(){
+  var root=document.documentElement;
+  function store(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+  function load(k){try{return localStorage.getItem(k)}catch(e){return null}}
+
+  /* themes */
+  var THEMES=['paper','sepia','night'];
+  var tbtns=document.querySelectorAll('[data-theme-btn]');
+  function setTheme(t){
+    root.setAttribute('data-theme',t);store('pl-theme',t);
+    tbtns.forEach(function(b){b.classList.toggle('tact',b.getAttribute('data-theme-btn')===t)});
+  }
+  tbtns.forEach(function(b){b.addEventListener('click',function(){setTheme(b.getAttribute('data-theme-btn'))})});
+  var cur=root.getAttribute('data-theme')||'paper';
+  tbtns.forEach(function(b){b.classList.toggle('tact',b.getAttribute('data-theme-btn')===cur)});
+
+  /* font scale */
+  var scale=parseFloat(load('pl-scale'))||1;
+  function setScale(v){scale=Math.min(1.6,Math.max(.75,Math.round(v*25)/25));
+    root.style.setProperty('--scale',scale);store('pl-scale',scale)}
+  var minus=document.getElementById('fminus'),plus=document.getElementById('fplus');
+  if(minus)minus.addEventListener('click',function(){setScale(scale-.1)});
+  if(plus)plus.addEventListener('click',function(){setScale(scale+.1)});
+
+  /* toast */
+  var toast=document.getElementById('toast'),toastT;
+  function say(msg){if(!toast)return;toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastT);toastT=setTimeout(function(){toast.classList.remove('show')},2200)}
+
+  /* book page helpers */
+  var poem=document.getElementById('poem');
+  if(poem){
+    var pct=function(){var h=document.documentElement;
+      var max=h.scrollHeight-h.clientHeight;
+      return max>0?Math.round(h.scrollTop/max*100):0};
+    var pbar=document.getElementById('pbar');
+    var upd=function(){if(pbar)pbar.style.width=pct()+'%'};
+    document.addEventListener('scroll',upd,{passive:true});upd();
+
+    var file=location.pathname.split('/').pop()||'index.html';
+    var title=document.title.split('\u2014')[0].trim();
+
+    /* save last position */
+    var saveT;
+    document.addEventListener('scroll',function(){clearTimeout(saveT);
+      saveT=setTimeout(function(){store('pl-last',JSON.stringify({f:file,p:pct(),t:title}))},300)},{passive:true});
+
+    /* resume from index */
+    if(location.hash==='#resume'){
+      var last=null;try{last=JSON.parse(load('pl-last')||'null')}catch(e){}
+      if(last&&last.f===file&&last.p>1){
+        setTimeout(function(){window.scrollTo(0,(document.documentElement.scrollHeight-document.documentElement.clientHeight)*last.p/100);upd()},60);
+      }
+    }
+
+    /* bookmark */
+    var bbtn=document.getElementById('bmark');
+    if(bbtn){bbtn.addEventListener('click',function(){
+      var list=[];try{list=JSON.parse(load('pl-bookmarks')||'[]')}catch(e){}
+      if(list.some(function(x){return x.f===file})){say('Закладка на этой книге уже есть');
+        return}
+      list.unshift({f:file,t:title,p:pct(),d:Date.now()});
+      if(list.length>12)list=list.slice(0,12);
+      store('pl-bookmarks',JSON.stringify(list));
+      say('Закладка сохранена: '+title+' — '+pct()+'%');
+    })}
+
+    /* keyboard navigation */
+    var prev=document.querySelector('a[rel="prev"]'),next=document.querySelector('a[rel="next"]');
+    document.addEventListener('keydown',function(e){
+      if(e.target&&/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;
+      if(e.key==='ArrowLeft'&&prev&&!e.altKey&&!e.ctrlKey)location.href=prev.href;
+      if(e.key==='ArrowRight'&&next&&!e.altKey&&!e.ctrlKey)location.href=next.href;
+    });
+  }
+
+  /* index page: continue reading + bookmarks list */
+  var cont=document.getElementById('contbtn');
+  if(cont){var last=null;try{last=JSON.parse(load('pl-last')||'null')}catch(e){}
+    if(last&&last.f&&last.f!=='index.html'&&last.t!==document.title.split('\u2014')[0].trim()){
+      cont.style.display='inline-block';
+      cont.href=last.f+'#resume';
+      cont.textContent='Продолжить: '+last.t;
+    }}
+  var bk=document.getElementById('bklist');
+  if(bk){var list=[];try{list=JSON.parse(load('pl-bookmarks')||'[]')}catch(e){}
+    if(!list.length){bk.innerHTML='<li class="empty" style="border:none;background:none;box-shadow:none">Закладок пока нет. Откройте любую книгу и нажмите «Закладка» в верхней панели.</li>';}
+    else{
+      bk.innerHTML='';
+      list.forEach(function(x,i){
+        var li=document.createElement('li');
+        var a=document.createElement('a');a.href=x.f+'#resume';
+        a.innerHTML='<span>'+x.t+'</span>&ensp;<span class="meta">'+x.p+'% прочитано</span>';
+        var del=document.createElement('button');del.className='del';del.textContent='удалить';
+        del.addEventListener('click',function(){
+          list.splice(list.indexOf(x),1);store('pl-bookmarks',JSON.stringify(list));location.reload()});
+        li.appendChild(a);li.appendChild(del);bk.appendChild(li);
+      });
+    }}
+})();
+</script>
+</body>
+</html>

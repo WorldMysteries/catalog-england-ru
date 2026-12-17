@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Книга шестой поэмы Джона Мильтона «Потерянный рай» в переводе О. Н. Чюминой. Читать онлайн.">
+<title>Книга шестая — Потерянный рай</title>
+<script>
+(function(){try{
+var t=localStorage.getItem('pl-theme');if(t)document.documentElement.setAttribute('data-theme',t);
+var s=parseFloat(localStorage.getItem('pl-scale'));if(s>0)document.documentElement.style.setProperty('--scale',s);
+}catch(e){}})();
+</script>
+<style>
+:root{
+  --scale:1;
+  --fs:calc(19px * var(--scale));
+  --serif:Georgia,'Times New Roman',serif;
+  --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+}
+html[data-theme="paper"]{
+  --bg:#faf7f1; --bg2:#f1ebdf; --ink:#2b2620; --muted:#8d8574;
+  --accent:#8b5d2e; --card:#fffdf8; --border:#e4dbc9; --shadow:rgba(90,70,40,.10);
+}
+html[data-theme="sepia"]{
+  --bg:#efe3c8; --bg2:#e4d5ae; --ink:#42371f; --muted:#8b7c5d;
+  --accent:#8f5f1e; --card:#f6ecd4; --border:#d5c294; --shadow:rgba(80,60,20,.14);
+}
+html[data-theme="night"]{
+  --bg:#141619; --bg2:#1a1d21; --ink:#d3d0c7; --muted:#8f9299;
+  --accent:#c9a15c; --card:#1e2126; --border:#2e3238; --shadow:rgba(0,0,0,.5);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:var(--serif); font-size:var(--fs); line-height:1.65;
+  transition:background .25s,color .25s;
+}
+a{color:var(--accent)}
+.wrap{max-width:46rem; margin:0 auto; padding:0 1.15rem}
+
+/* ---------- toolbar ---------- */
+#pbar{position:fixed;top:0;left:0;height:3px;width:0;
+  background:var(--accent);z-index:60;transition:width .12s linear}
+.topbar{position:sticky;top:0;z-index:50;background:var(--bg2);
+  border-bottom:1px solid var(--border)}
+.topbar .bar{max-width:60rem;margin:0 auto;padding:.5rem 1rem;
+  display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.brand{font-family:var(--sans);font-weight:600;font-size:.92rem;
+  letter-spacing:.02em;color:var(--ink);text-decoration:none;white-space:nowrap}
+.brand small{color:var(--muted);font-weight:400}
+.bar .grow{flex:1}
+.ctl{display:flex;align-items:center;gap:.4rem;flex-wrap:wrap}
+.btn{font-family:var(--sans);font-size:.85rem;border:1px solid var(--border);
+  background:var(--card);color:var(--ink);border-radius:8px;
+  padding:.3rem .6rem;cursor:pointer;line-height:1.3;min-height:2.1rem}
+.btn:hover{border-color:var(--accent)}
+.btn.tact{border-color:var(--accent);color:var(--accent);font-weight:600}
+.themeset{display:flex;gap:.3rem}
+.themeset .btn{padding:.3rem .55rem}
+
+/* ---------- header ---------- */
+.hero{padding:2.6rem 0 1.8rem;text-align:center}
+.hero .author{font-family:var(--sans);font-size:.85rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--muted);margin:0 0 .7rem}
+.hero h1{font-size:clamp(2rem,6.5vw,3.1rem);margin:0 0 .5rem;line-height:1.15;font-weight:700}
+.hero .sub{color:var(--muted);font-style:italic;margin:0;font-size:1.02em}
+.quote-card{max-width:34rem;margin:1.6rem auto 0;background:var(--card);
+  border:1px solid var(--border);border-radius:14px;padding:1.2rem 1.4rem;
+  box-shadow:0 4px 18px var(--shadow);font-style:italic}
+.quote-card .who{display:block;margin-top:.7rem;font-style:normal;
+  font-family:var(--sans);font-size:.78rem;color:var(--muted);letter-spacing:.06em}
+.cta{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;margin-top:1.6rem}
+.cta .btn{font-size:.95rem;padding:.6rem 1.2rem;border-radius:10px;text-decoration:none;display:inline-block}
+.cta .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg);font-weight:600}
+.cta .btn.primary:hover{filter:brightness(1.08)}
+
+/* ---------- toc ---------- */
+.sect{margin:2.4rem 0}
+.sect > h2{font-size:1.25rem;margin:0 0 1rem;font-weight:700}
+.toc{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.6rem}
+.toc a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:.9rem 1.1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 8px var(--shadow)}
+.toc a:hover{border-color:var(--accent)}
+.toc .t{display:flex;justify-content:space-between;align-items:baseline;gap:.6rem}
+.toc .ttl{font-weight:700}
+.toc .tag{font-family:var(--sans);font-size:.7rem;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.toc .ann{display:block;margin-top:.3rem;color:var(--muted);font-size:.88em;line-height:1.5}
+.toc .done{color:var(--accent);font-family:var(--sans);font-size:.75rem}
+
+/* ---------- bookmarks ---------- */
+#bklist{list-style:none;margin:.8rem 0 0;padding:0;display:flex;flex-direction:column;gap:.45rem}
+#bklist li{display:flex;align-items:center;gap:.7rem;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.55rem .9rem}
+#bklist a{flex:1;text-decoration:none;color:var(--ink)}
+#bklist .meta{color:var(--muted);font-size:.8em;font-family:var(--sans)}
+#bklist .del{border:none;background:none;color:var(--muted);cursor:pointer;
+  font-family:var(--sans);font-size:.78rem;text-decoration:underline;padding:.2rem}
+#bklist .del:hover{color:var(--accent)}
+.empty{color:var(--muted);font-size:.9em;font-style:italic}
+
+/* ---------- reading page ---------- */
+.rhead{padding:2.2rem 0 .6rem;text-align:center}
+.rhead .author{font-family:var(--sans);font-size:.78rem;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--muted);margin:0 0 .6rem}
+.rhead h1{font-size:clamp(1.7rem,5vw,2.5rem);margin:0 0 .4rem;line-height:1.2}
+.rhead .meta{color:var(--muted);font-size:.85em;font-family:var(--sans)}
+.argcard{margin:1.4rem 0 2.2rem;padding:1.1rem 1.3rem;background:var(--card);
+  border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px}
+.argcard .lbl{font-family:var(--sans);font-size:.7rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--accent);display:block;margin-bottom:.45rem}
+.argcard p{margin:0;color:var(--ink);opacity:.92;font-style:italic;font-size:.94em;line-height:1.6}
+.poem .stanza{margin:0 0 1.5rem}
+.poem .vl{display:block;padding-left:1.25em;text-indent:-1.25em;min-height:1.1em}
+.poem .vl.first::first-letter{font-size:2.9em;line-height:.85;float:left;
+  padding:.04em .08em 0 0;font-weight:700;color:var(--accent)}
+.rfoot{margin:2.6rem 0 1rem;color:var(--muted);font-size:.8em;
+  font-family:var(--sans);text-align:center}
+
+/* ---------- prev / next ---------- */
+.pn{display:flex;gap:.8rem;margin:1.6rem 0}
+.pn a{flex:1;text-decoration:none;color:var(--ink);background:var(--card);
+  border:1px solid var(--border);border-radius:12px;padding:.85rem 1rem;
+  box-shadow:0 2px 8px var(--shadow)}
+.pn a:hover{border-color:var(--accent)}
+.pn .dir{display:block;font-family:var(--sans);font-size:.72rem;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:.25rem}
+.pn .nxt{margin-left:auto;text-align:right}
+.pn .prev{max-width:48%}
+.pn a.single{max-width:48%;margin-left:auto;text-align:right}
+
+/* ---------- article page ---------- */
+.article h2{margin:2.2rem 0 .8rem;font-size:1.3rem}
+.article h3{margin:1.8rem 0 .6rem;font-size:1.08rem}
+.article p{margin:0 0 1rem;text-align:justify;hyphens:auto}
+.article ul{margin:0 0 1rem;padding-left:1.3rem}
+.article li{margin-bottom:.45rem}
+.article .lede{font-size:1.05em;color:var(--ink);opacity:.95}
+
+/* ---------- footer ---------- */
+.sitefoot{border-top:1px solid var(--border);background:var(--bg2);
+  margin-top:3rem;padding:1.4rem 0 1.7rem;font-family:var(--sans);font-size:.82rem;color:var(--muted)}
+.sitefoot .cols{max-width:60rem;margin:0 auto;padding:0 1rem;
+  display:flex;gap:1.4rem;flex-wrap:wrap;justify-content:space-between}
+.sitefoot nav{display:flex;gap:1rem;flex-wrap:wrap}
+.sitefoot a{color:var(--muted)}
+
+/* ---------- toast ---------- */
+#toast{position:fixed;left:50%;bottom:1.4rem;transform:translateX(-50%) translateY(20px);
+  background:var(--ink);color:var(--bg);font-family:var(--sans);font-size:.85rem;
+  padding:.6rem 1.1rem;border-radius:10px;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;max-width:88vw;text-align:center}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+@media (max-width:640px){
+  .hero{padding:1.8rem 0 1.2rem}
+  .topbar .bar{padding:.45rem .7rem;gap:.45rem}
+  .brand small{display:none}
+  .pn{flex-direction:row}
+  .pn a,.pn a.single{max-width:none}
+  .article p{text-align:left}
+}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="bar"><a class="brand" href="index.html">Потерянный рай <small>· Джон Мильтон</small></a><span class="grow"></span><a class="btn" href="index.html" style="text-decoration:none">Оглавление</a><a class="btn" href="o-knige.html" style="text-decoration:none">О книге</a><button class="btn" id="bmark" type="button">Закладка</button><span class="ctl"><button class="btn" id="fminus" type="button" aria-label="Уменьшить шрифт">А−</button><button class="btn" id="fplus" type="button" aria-label="Увеличить шрифт">А+</button><span class="themeset" role="group" aria-label="Тема оформления"><button class="btn" data-theme-btn="paper" type="button">Бумага</button><button class="btn" data-theme-btn="sepia" type="button">Сепия</button><button class="btn" data-theme-btn="night" type="button">Ночь</button></span></span></div></div><div id="pbar"></div>
+
+<main class="wrap">
+<header class="rhead">
+<p class="author">Джон Мильтон · Потерянный рай</p>
+<h1>Книга шестая</h1>
+<p class="meta">Книга шестой из двенадцати · поэма в стихах</p>
+</header>
+<section class="argcard"><span class="lbl">Аргумент — краткое содержание</span><p>Продолжение рассказа ангела Рафаила о том, как Господ послал Михаила и Гавриила на битву с Демоном и его приверженцами. Первая битва. С наступлением ночи Диавол и его полчища отступают. Во время ночного совещания Диавол придумывает чудовищные машины. С наступлением дня начинается вторая битва. Михаил и его силы приходят в смущение от его адских машин. Оправившись, Михаил и его ангелы поднимают гору и ею сокрушают Диавола с его полчищами. Но возмущение не прекращается, и на третий день Господь Бог посылает на битву с Диаволом Сына Своего, предоставляя Ему славу предстоящей победы. Сын Божий приказывает силам небесным оставаться в бездействии, а Сам, на колеснице, подобно грому, устремился на врагов, поражает их и преследует до небесной стены, которая разверзается, и возмутившиеся ангелы с Сатаной падают в бездну, предназначенную для их наказания. Сын Божий со славой возвращается к Отцу.</p></section>
+<section class="poem" id="poem">
+<div class="stanza"><span class="vl first">ВСЮ ночь летел среди равнин небесных</span><span class="vl">Своим путем неустрашимый ангел,</span><span class="vl">Пока врата сияющие света</span><span class="vl">Проснувшееся утро не открыло</span><span class="vl">Прозрачными и алыми перстами.</span><span class="vl">Пещера есть внутри Горы Господней,</span><span class="vl">Откуда, чередуясь меж собой,</span><span class="vl">Исходят свет и сумрак: день и ночь.</span><span class="vl">И день теперь являлся в полном блеске;</span><span class="vl">Пронзенная лучами золотыми,</span><span class="vl">Которые струилися с востока,</span><span class="vl">Бежала ночь.</span><span class="vl">Бежала ночь. И вдруг заметил ангел,</span><span class="vl">Что воинством в порядке боевом,</span><span class="vl">Сверкающим оружием, конями</span><span class="vl">Из пламени, рядами колесниц,</span><span class="vl">Блистала вся небесная равнина.</span><span class="vl">Он увидал приготовленья к битве:</span><span class="vl">Так, значит, здесь была известна весть,</span><span class="vl">С которой он к Всевышнему спешил.</span></div>
+<div class="stanza"><span class="vl">Обрадован, в союзные ряды</span><span class="vl">Вмешался он и громкими хвалами</span><span class="vl">Осыпан был за то, что устоял</span><span class="vl">Единственным из сонма изменивших.</span><span class="vl">К святой Горе Господней приведен,</span><span class="vl">Из облака он слышит кроткий глас:</span><span class="vl">— «Служитель Бога вечного! Похвален</span><span class="vl">«Поступок твой. Со славою в бою</span><span class="vl">«Ты устоял — один среди мятежных.</span><span class="vl">«Слова твои могущественней были</span><span class="vl">«Оружья их. Свидетельствуя правду,</span><span class="vl">«Ты перенес всеобщие укоры,</span><span class="vl">«Которые насилья тяжелей.</span><span class="vl">«Но ты желал быть правым перед Богом,</span><span class="vl">«Хотя б весь мир признал твою вину.</span><span class="vl">«Тебе еще победа предстоит,</span><span class="vl">«Не менее тяжелая, чем эта.</span><span class="vl">«Мятежников, Мессию не признавших</span><span class="vl">«Царем своим, а разум — руководством,</span><span class="vl">«Я силою сумею покорить.</span><span class="vl">«Ты, Михаил, небесных воинств князь,</span><span class="vl">«Ты, Гавриил, второй за ним по власти,</span><span class="vl">«Ведите в бой сынов непобедимых</span><span class="vl">«Всевышнего. Их численность равна</span><span class="vl">«Числу бойцов мятежных. Поражайте</span><span class="vl">«Безжалостно огнем их и мечом</span><span class="vl">«И от Лица Господня изгоните,</span><span class="vl">«Низринув их с высот блаженства в Тартар,</span><span class="vl">«Где огненный уже раскрылся Хаос,</span><span class="vl">«Готовый их не медля поглотить».</span></div>
+<div class="stanza"><span class="vl">Так Божий глас из облака вещал.</span><span class="vl">И тучами гора заволоклась;</span><span class="vl">По временам клубился дым над нею,</span><span class="vl">И — признак то проснувшегося гнева —</span><span class="vl">Сверкающее пламя прорывалось.</span><span class="vl">Тут раздался трубы небесной звук,</span><span class="vl">И, грозному сигналу повинуясь,</span><span class="vl">Все воинство построилось в фалангу</span><span class="vl">И двинулось отважно на защиту</span><span class="vl">Господних прав и прав Его Мессии.</span><span class="vl">Через леса, долины и холмы</span><span class="vl">Они спешат нерасторжимым строем,</span><span class="vl">И их стопам опорой служит воздух.</span><span class="vl">Сюда, в Эдем, в подобном же порядке</span><span class="vl">Слеталися бесчисленные птицы,</span><span class="vl">Чтоб ты, Адам, названья им давал.</span><span class="vl">И, наконец, на севере предстала,</span><span class="vl">От края и до края расстилаясь,</span><span class="vl">Громадная дружина Сатаны;</span><span class="vl">Сверкавшая лучами грозных копий,</span><span class="vl">Неслась она, как огненная буря,</span><span class="vl">Горой Творца мечтая овладеть</span></div>
+<div class="stanza"><span class="vl">И на престол Всевышнего возвесть</span><span class="vl">Завистника великой славы Божьей.</span></div>
+<div class="stanza"><span class="vl">Среди полков своих на колеснице</span><span class="vl">Блистающей, как солнце золотое,</span><span class="vl">В величии отступник восседал —</span><span class="vl">Господнему сиянью подражая</span><span class="vl">И окруженный сонмом серафимов</span><span class="vl">Пылающих, с мечами золотыми.</span><span class="vl">Когда сошлись на близком расстоянье</span><span class="vl">Два воинства, с престола он восстал</span><span class="vl">И обошел ряды своих бойцов</span><span class="vl">Широкими, надменными шагами.</span><span class="vl">И, зрелищем подобным возмущаясь,</span><span class="vl">Так возгласил бесстрашный Авдиил:</span><span class="vl">— «О, Небеса! Зачем подобье Божье</span><span class="vl">«Осталось там, где верности уж нет,</span><span class="vl">«И, вместе с добродетелью своею,</span><span class="vl">«Могущества отступник не утратил?</span><span class="vl">«Он кажется себе непобедимым,</span><span class="vl">«Но я готов помериться с врагом.</span><span class="vl">«В такой борьбе меж разумом и силой,</span><span class="vl">«При помощи Господней, одержу</span><span class="vl">«Победу я, отстаивая разум».</span></div>
+<div class="stanza"><span class="vl">Помыслив так, выходит он из строя.</span><span class="vl">На полпути Врага встречает он,</span><span class="vl">И тот, себя предупрежденным видя,</span><span class="vl">В сильнейшее приходит озлобленье,</span><span class="vl">Но Авдиил ему бросает вызов:</span><span class="vl">— «Тебя, гордец, достойно мы встречаем.</span><span class="vl">«Ты помышлял, что Господа престол</span><span class="vl">«Останется отныне беззащитным,</span><span class="vl">«И все бойцы рассеются из страха</span><span class="vl">«Перед твоим оружием и словом?</span><span class="vl">«Не ведал ты, как тщетно Исправлена опечатка: подыма шьподымаешь</span><span class="vl">«Оружье на Того, Кто из пылинки</span><span class="vl">«Ничтожнейшей воздвигнуть может сонмы,</span><span class="vl">«Чтоб поразить безумие твое.</span><span class="vl">«Не все пошли, как видишь, за тобою,</span><span class="vl">«Не я один за истину стоял:</span><span class="vl">«Сочти своих сторонников и наших!»</span></div>
+<div class="stanza"><span class="vl">Презрительно его окинув взором,</span><span class="vl">Могучий Враг надменно отвечает:</span><span class="vl">— «В час, гибельный лишь для тебя, мятежник,</span><span class="vl">«Но для меня желанный, ты вернулся</span><span class="vl">«С тем, чтоб свою награду получить.</span><span class="vl">«И первый же всю мощь моей десницы</span><span class="vl">«Узнаешь ты, как первый ты дерзнул</span><span class="vl">«В собрании богов противоречить</span><span class="vl">«Божественным постановленьям их.</span><span class="vl">«Покуда в них живет сознанье силы —</span><span class="vl">«Владычества верховного не могут</span><span class="vl">«Они признать во-веки над собой.</span><span class="vl">«Но ты, спеша опередить собратий,</span><span class="vl">«Надеялся хотя одно перо</span><span class="vl">«Сорвать с меня и похваляться нагло,</span><span class="vl">«Что я в бою сражен тобою был.</span><span class="vl">«И полагал, что небо и свобода</span><span class="vl">«Для ангелов бывают нераздельны,</span><span class="vl">«Но вижу я: неволю предпочли</span><span class="vl">«Ленивые рабы и псалмопевцы.</span><span class="vl">«С свободою в борьбу вступает рабство,</span><span class="vl">«И, кто сильней — покажет этот день!»</span></div>
+<div class="stanza"><span class="vl">Но Авдиил на это возражает</span><span class="vl">С внушительною краткостью: — «Отступник!</span><span class="vl">«Ты все еще в глубоком заблужденье</span><span class="vl">«Находишься и в нём на век пребудешь.</span><span class="vl">«Напрасно ты клеймишь названьем рабства</span><span class="vl">«Служение Тому, Кому служить</span><span class="vl">«И Сам Господь велит нам, и Природа.</span><span class="vl">«Безумцу же надменному, на Бога</span><span class="vl">«Восставшему, служить и покоряться —</span><span class="vl">«Вот истинное рабство! Ты в неволе</span><span class="vl">«У самого себя, и ты дерзаешь</span><span class="vl">«Священное служенье поносить.</span><span class="vl">«Так царствуй же во мраке преисподней,</span><span class="vl">«А мы служить на Небе будем Богу.</span><span class="vl">«Но знай: в Аду тебя оковы ждут.</span><span class="vl">«Покуда же ты от моей десницы</span><span class="vl">«Прими привет на дерзкую главу!»</span></div>
+<div class="stanza"><span class="vl">С мечом своим занес он смело руку</span><span class="vl">Над гордою главою Сатаны:</span><span class="vl">Быстрее мысли пал удар громовый,</span><span class="vl">И на десять шагов отпрянул Враг,</span><span class="vl">И на десятом на колена пал,</span><span class="vl">Но с помощью громадного копья</span><span class="vl">С усилием успел он удержаться.</span><span class="vl">Так на земле, отторгнутая бурей,</span><span class="vl">Висит порой над бездною скала.</span><span class="vl">Смятение и злоба охватили</span><span class="vl">Мятежников при виде пораженья</span><span class="vl">Сильнейшего меж ними, — между тем</span><span class="vl">Как ангелы в восторге испускают</span><span class="vl">Победный клик. По знаку Михаила</span><span class="vl">Раздался звук архангельской трубы,</span><span class="vl">И воины воскликнули: «Осанна!»</span><span class="vl">Но воинство враждебное сплотилось</span><span class="vl">И ринулось в отчаянную сечу.</span></div>
+<div class="stanza"><span class="vl">Ужасный бой мгновенно закипел,</span><span class="vl">И поднялся неведомый доселе</span><span class="vl">На Небесах зловещий шум и гул.</span><span class="vl">Оружие звенело о броню</span><span class="vl">И медные гремели колесницы.</span><span class="vl">Воистину был страшен грохот битвы;</span><span class="vl">Пронзительно вокруг свистали стрелы,</span><span class="vl">И тучи их образовали свод</span><span class="vl">Из пламени над грозными войсками,</span><span class="vl">Которые смешались в дикой схватке.</span><span class="vl">От грохота все Небо содрогнулось,</span><span class="vl">И, будь Земля в то время создана —</span><span class="vl">Она в своих основах потряслась бы.</span></div>
+<div class="stanza"><span class="vl">По численности каждый легион</span><span class="vl">С дружиною равнялся; каждый воин</span><span class="vl">По силе был подобен легиону,</span><span class="vl">И опытом боец равнялся каждый</span><span class="vl">С испытанным, искуснейшим вождем.</span></div>
+<div class="stanza"><span class="vl">И подвиги бессмертные свершались;</span><span class="vl">Им не было предела и числа.</span><span class="vl">Порой войска на твердой почве бились,</span><span class="vl">Порой они взвивались на крылах</span><span class="vl">И в воздухе сражаться продолжали,</span><span class="vl">Казавшемся стихией огневой.</span><span class="vl">Победы чаша долго колебалась,</span><span class="vl">Пока сам Враг, — он силой исполинской</span><span class="vl">И храбростью в тот день себя прославил, —</span></div>
+<div class="stanza"><span class="vl">В рядах бойцов не встретил Михаила,</span><span class="vl">Косившего одним тяжелым взмахом</span><span class="vl">Блистающей секиры по отряду.</span><span class="vl">И Сатана щитом несокрушимым</span><span class="vl">Старается удары отразить.</span><span class="vl">Но, увидав отступника, Архангел</span><span class="vl">Перестает мятежных поражать</span><span class="vl">И, радуясь, что бой к исходу близок,</span><span class="vl">С пылающим лицом и сдвинув брови,</span><span class="vl">Так молвит он сурово Сатане:</span><span class="vl">— «Виновник зла, неведомого Небу</span><span class="vl">«До твоего восстания, а ныне</span><span class="vl">«Представшего нам в виде ненавистной</span><span class="vl">«Для нас войны, которая падет</span><span class="vl">«Всей тяжестью своею на тебя</span><span class="vl">«И на твоих сторонников! Зачем</span><span class="vl">«Ты возмутил спокойствие Небес?</span><span class="vl">«Как заразил преступною враждою</span><span class="vl">«Ты миллионы духов непорочных</span><span class="vl">«И ныне лжи исполненных? Не думай</span><span class="vl">«Нарушить мир в обители блаженства,</span><span class="vl">«Где места нет насилию и злу.</span><span class="vl">«Исчезни же, и зло — твое исчадье —</span><span class="vl">«Да отойдет с тобою вместе в Ад</span><span class="vl">«Моим мечом карающим решится</span><span class="vl">«Твоя судьба иль, может быть, иное</span><span class="vl">«Ниспосланное Господом возмездье</span><span class="vl">«Тебя на век мученьям обречет».</span></div>
+<div class="stanza"><span class="vl">Так молвил князь небесных легионов,</span><span class="vl">И Сатана ему ответил дерзко:</span><span class="vl">— «Не мнишь ли ты угрозами пустыми</span><span class="vl">«Смутить меня, кого не устрашил</span><span class="vl">«Деяньями? Из воинов моих</span><span class="vl">«Слабейшего ты в бегство обратил ли?</span><span class="vl">«А все, тобой поверженные — снова</span><span class="vl">«Вступают в бой. Угрозами не думай</span><span class="vl">«Изгнать меня. В борьбе междоусобной,</span><span class="vl">«Которую ты называешь злом</span><span class="vl">«И славою которую зову я —</span><span class="vl">«Победу мы одержим. Это Небо</span><span class="vl">«Мы превратим в измышленный тобою</span><span class="vl">«Зловещий Ад и, поселившись здесь,</span><span class="vl">«Не царствовать, но жить свободно будем.</span><span class="vl">«Итак, сбери все силы, призывая</span><span class="vl">«К себе Того, Кого считаешь ты</span><span class="vl">«Владыкой всемогущим. Пред тобою</span><span class="vl">«Я отступать не думаю: повсюду</span><span class="vl">«Тебя ищу вблизи я и вдали».</span></div>
+<div class="stanza"><span class="vl">Противники умолкли. Оба стали</span><span class="vl">Готовиться к неслыханному бою.</span><span class="vl">На языке небесных сил кто может</span><span class="vl">Изобразить и с чем сравнить его,</span><span class="vl">Чтоб человек своим воображеньем</span><span class="vl">Возвыситься до пониманья мог</span><span class="vl">Величья их и сил богоподобных?</span><span class="vl">Воистину — оружием, осанкой</span><span class="vl">И поступью — то были божества,</span><span class="vl">Достойные решить судьбу вселенной.</span><span class="vl">Секиры их, взвиваясь вольно,</span><span class="vl">Из пламени описывают круг,</span><span class="vl">И их щиты как два пылают солнца.</span><span class="vl">От ужаса трепещет Ожиданье;</span><span class="vl">Раздвинулися ангельские сонмы,</span><span class="vl">Широкое пространство им открыв.</span><span class="vl">И, вот, они подъемлют вместе руку, —</span><span class="vl">Один удар нанесть желает каждый;</span><span class="vl">И равными казались силы их,</span><span class="vl">Но Михаил, мечом вооруженный</span><span class="vl">Небесного закала, отразив</span><span class="vl">Удар меча подъятого, рассек</span><span class="vl">Его одним ударом пополам,</span><span class="vl">И в тот же миг другим могучим взмахом</span><span class="vl">Он правый бок противника пронзил</span><span class="vl">Впервые боль изведал Сатана,</span><span class="vl">В страданиях он судорожно бился —</span><span class="vl">Настолько боль была невыносима.</span><span class="vl">Но существо эфирное нельзя</span><span class="vl">Поранить так, как вашу плоть земную:</span><span class="vl">Закрылася зияющая рана,</span><span class="vl">И из неё лишь влага истекла</span><span class="vl">Нектарная, похожая на кровь,</span><span class="vl">Которая потоком обагрила</span><span class="vl">Блестящие доспехи Сатаны.</span></div>
+<div class="stanza"><span class="vl">Тогда его собратий легион</span><span class="vl">К отступнику на помощь устремился;</span><span class="vl">Одни спешат укрыть его собою,</span><span class="vl">Другие же уносят к колеснице</span><span class="vl">И на нее владыку возлагают.</span><span class="vl">Скрежещет он зубами от стыда,</span><span class="vl">От ярости и боли. Он не может</span><span class="vl">Теперь сказать, что равного себе</span><span class="vl">Не ведает, — в гордыне беспредельной</span><span class="vl">Как страждет он, безумно возмечтавший</span><span class="vl">Стать наравне с Создателем миров!</span></div>
+<div class="stanza"><span class="vl">Меж тем, и там, где рати Гавриила</span><span class="vl">Сражалися, деянья совершались</span><span class="vl">Великие. С знаменами своими</span><span class="vl">Он врезался в ряды дружин Молоха,</span><span class="vl">Свирепого властителя, который</span><span class="vl">Грозил его цепями приковать</span><span class="vl">Тяжелыми к победной колеснице.</span><span class="vl">На Господа он изрекал хулу,</span><span class="vl">Но вдруг, мечом блестящим рассечен</span><span class="vl">До пояса, бежал, рыча от боли.</span><span class="vl">А Рафаил и светлый Уриил,</span><span class="vl">Меж тем, разят в бою Андрамелеха</span><span class="vl">Сурового с кичливым Асмодеем.</span><span class="vl">И Авдиил не устает громить</span><span class="vl">Мятежников: ударами двумя</span><span class="vl">Поверг он Ариила с Ариохом</span><span class="vl">И ярость Рамаила усмирил.</span></div>
+<div class="stanza"><span class="vl">И тысячи других имен я мог бы</span><span class="vl">Назвать тебе и обессмертить их,</span><span class="vl">Но Божии избранники не ищут</span><span class="vl">Земных похвал, довольствуяся славой</span><span class="vl">На Небесах. Стремяся к славе громкой,</span><span class="vl">И их враги немало совершили</span><span class="vl">Геройских дел, но из небесных свитков</span><span class="vl">Изглажены преступных имена</span><span class="vl">И преданы забвению на-веки.</span></div>
+<div class="stanza"><span class="vl">Своих вождей увидев пораженье,</span><span class="vl">В смятение приходят их полки.</span><span class="vl">Оружие разбитое и латы</span><span class="vl">Усеяли мгновенно поле брани.</span><span class="vl">Впервые боль и ужас испытав,</span><span class="vl">Бегут дружин рассеянных остатки.</span></div>
+<div class="stanza"><span class="vl">А воинство небесное, меж тем,</span><span class="vl">В сражении от ран не пострадало</span><span class="vl">И четырехстороннею фалангой</span><span class="vl">Могучею, в бою несокрушимой,</span><span class="vl">Незыблемо вперед идет оно.</span></div>
+<div class="stanza"><span class="vl">Настала ночь, затих сраженья гром,</span><span class="vl">И благотворный отдых водворился:</span><span class="vl">Укрылись победитель с побежденным,</span><span class="vl">Окутанные мраком. Михаил</span><span class="vl">С дружинами на поле грозной битвы</span><span class="vl">Раскинул стан, кругом расставив стражу</span><span class="vl">Из пламенных, отважных херувимов.</span><span class="vl">А Враг Небес, во мраке исчезая,</span><span class="vl">Все далее и далее спешил.</span><span class="vl">И, наконец, не ведая покоя,</span><span class="vl">Вождей своих сзывает на совет,</span><span class="vl">И так в ночи им молвит Сатана:</span><span class="vl">— «Испытанные в брани, дорогие</span><span class="vl">«Сподвижники! Свою непобедимость</span><span class="vl">«С оружием в руках вы доказали.</span><span class="vl">«Нет, не одной свободы вы достойны,</span><span class="vl">«Но почестей, владычества и славы.</span><span class="vl">«Вы целый день в сомнительном бою</span><span class="vl">«Держалися. Небесный Властелин,</span><span class="vl">«В надежде покорить нас, ополчил</span><span class="vl">«Сильнейшие дружины, но ошибся</span><span class="vl">«В расчете Он, слывущий Вездесущим.</span><span class="vl">«Слабейшие из нас познали боль,</span><span class="vl">«Но, вместе с тем, они ее презрели.</span><span class="vl">«Нельзя нанесть эфирным существам</span><span class="vl">«Смертельных ран: они неуязвимы.</span><span class="vl">«И против зла легко придумать средство.</span><span class="vl">«Вооружась оружием закала</span><span class="vl">«Надежного, в сражении ближайшем,</span><span class="vl">«Быть может, мы равенство восстановим,</span><span class="vl">«Которое должно существовать.</span><span class="vl">«А если же причина их успеха</span><span class="vl">«И торжества неведома для нас —</span><span class="vl">«Исследовать внимательно и здраво</span><span class="vl">«Ее в своем совете поспешим».</span></div>
+<div class="stanza"><span class="vl">Окончив речь, садится он. Измучен,</span><span class="vl">С оружием, в сраженье раздробленном,</span><span class="vl">Встает Низрох, как первый из князей.</span><span class="vl">— «Ведущий нас к завоеванью прав</span><span class="vl">«Божественных, освободитель наш</span><span class="vl">«От нового Владыки! Тяжело</span><span class="vl">«Бороться нам с врагом неуязвимым,</span><span class="vl">«И гибелью грозит подобный бой.</span><span class="vl">«К чему же нам и мужество, и сила,</span><span class="vl">«Когда они побеждены страданьем —</span><span class="vl">«Ужаснейшим из зол? И, кто доставит</span><span class="vl">«Возможность нам оружьем биться равным,</span><span class="vl">«Не менее достоин будет славы,</span><span class="vl">«Чем тот, кто путь к свободе указал».</span></div>
+<div class="stanza"><span class="vl">И Сатана спокойно возражает:</span><span class="vl">— «Ты прав, и я придумал это средство.</span><span class="vl">«Лишь у того, кто оком созерцает</span><span class="vl">«Поверхностным небесную страну,</span><span class="vl">«Которая украшена цветами,</span><span class="vl">«Алмазами и золотом блестящим,</span><span class="vl">«Лишь у того не явится вопрос:</span><span class="vl">«Как в глубине подземной зародились</span><span class="vl">«И как они образовались там?</span><span class="vl">«Кипящая и огненная пена</span><span class="vl">«Собою жизнь дает зачаткам грубым</span><span class="vl">«И семенам; когда ж небесный луч</span><span class="vl">«Коснется их — они на свет выходят.</span><span class="vl">«Из-под земли вот это вещество,</span><span class="vl">«Которое насыщено огнем,</span><span class="vl">«Похитим мы и, крепко заключив</span><span class="vl">«Его в стволы, зажжем с конца другого.</span><span class="vl">«При первом же огня прикосновенье,</span><span class="vl">«С громовым треском вырвется оно,</span><span class="vl">«Все на пути нещадно разрушая.</span><span class="vl">«И в ужасе подумают враги,</span><span class="vl">«Что удалось обезоружить нам</span><span class="vl">«Их грозного Царя и Громовержца,</span><span class="vl">«Который им Один досель владеет.</span><span class="vl">«Работы все мы кончим до утра;</span><span class="vl">«Мужайтесь же, откиньте всякий страх!»</span></div>
+<div class="stanza"><span class="vl">Он замолчал. Уверенная речь</span><span class="vl">Слабеющую бодрость оживила,</span><span class="vl">Чудесному открытью все дивились.</span><span class="vl">И, если зло со временем успеет</span><span class="vl">Проникнуть в мир, один из сыновей</span><span class="vl">Твоих, Адам, изобретет, быть может,</span><span class="vl">Подобное оружье — на проклятье</span><span class="vl">Для всех людей, которые начнут</span><span class="vl">Безжалостно уничтожать друг друга.</span></div>
+<div class="stanza"><span class="vl">Немедленно к работе приступают</span><span class="vl">Бесчисленные руки. Из земли</span><span class="vl">Спешат они извлечь остатки серы</span><span class="vl">С селитрою, пережигают их</span><span class="vl">И, обратив в подобье черных зерен,</span><span class="vl">Их грудами повсюду насыпают.</span><span class="vl">Одни, добыв из недр земли металлы</span><span class="vl">С каменьями, куют из них орудья</span><span class="vl">И делают губительные ядра,</span><span class="vl">Другие же готовят фитили.</span><span class="vl">И так во тьме и величайшей тайне</span><span class="vl">Окончили они зловещий труд.</span></div>
+<div class="stanza"><span class="vl">Едва заря блеснула на Востоке,</span><span class="vl">Как ангелы восстали на призыв</span><span class="vl">Звенящих труб. Иные с высоты</span><span class="vl">Окрестности обозревают зорко,</span><span class="vl">Дабы узнать, готовится ли к битве</span><span class="vl">Мятежный враг иль в страхе отступил?</span><span class="vl">И, вот, они завидели его:</span><span class="vl">Шли медленно, сомкнув свои ряды</span><span class="vl">И распустив блестящие знамена,</span><span class="vl">Полки его. И самый быстрокрылый</span><span class="vl">Из херувимов, светлый Зофиил</span><span class="vl">Летит назад и громко восклицает:</span><span class="vl">— «К оружию! К оружию, бойцы!</span><span class="vl">«Мы думали напрасно, что бежал</span><span class="vl">«Пред нами Враг. Он избавляет ныне</span><span class="vl">«Нас от труда преследовать его</span><span class="vl">«И близится, подобно черной туче.</span><span class="vl">«Во всех чертах уверенность видна</span><span class="vl">«И мрачная решимость. Утвердим</span><span class="vl">«Надежнее броню из адаманта</span><span class="vl">«С блистающим шеломом. Не дождем,</span><span class="vl">«Но ураганом огненные стрелы</span><span class="vl">«Посыплются на нас со всех сторон!»</span></div>
+<div class="stanza"><span class="vl">Так воинство остерегал разведчик.</span></div>
+<div class="stanza"><span class="vl">Построившись в порядке боевом,</span><span class="vl">Идут врагу навстречу легионы.</span><span class="vl">Вдруг Сатана, явяся во главе</span><span class="vl">Дружин своих, повелевает им:</span><span class="vl">— «Раздайтеся направо и налево,</span><span class="vl">«Передние ряды, пусть видят все,</span><span class="vl">«Как искренно мы ищем примиренья.</span><span class="vl">«Встречаем мы врагов с открытой грудью,</span><span class="vl">«Готовые принять в объятья их,</span><span class="vl">«Когда они не обратят к нам тыла.</span><span class="vl">«В свидетели о том зову я Небо.</span><span class="vl">«Вперед, вожди дружин моих! Вступите</span><span class="vl">«Немедленно с врагом в переговоры!»</span></div>
+<div class="stanza"><span class="vl">Окончил он загадочную речь,</span><span class="vl">В которой он над нами издевался.</span><span class="vl">Раздвинулись мятежников ряды,</span><span class="vl">И зрелище диковинное сразу</span><span class="vl">Предстало нам. Подобия столбов</span><span class="vl">Чудовищных из меди и железа,</span><span class="vl">Положенных на прочные колеса,</span><span class="vl">Явилися нежданно перед нами.</span><span class="vl">Они тремя рядами возвышались,</span><span class="vl">И на конце у каждого зияло</span><span class="vl">Отверстие; у этого отверстья</span><span class="vl">Стоял с зажженной тростью серафим.</span><span class="vl">Вот, все они тростями прикоснулись</span><span class="vl">К отверстию диковинных столбов —</span><span class="vl">И в тот же миг, как заревом пожара,</span><span class="vl">Зарделися над нами небеса,</span><span class="vl">И все кругом заволоклося дымом.</span><span class="vl">Чудовищные пасти, потрясая</span><span class="vl">Рычанием воспламененный воздух,</span><span class="vl">Из недр огонь палящий изрыгали</span><span class="vl">И тучу стрел, и град железных ядер.</span><span class="vl">Направлены в ряды победоносных</span><span class="vl">Небесных сил, с такою силой грозной</span><span class="vl">Громили их удары тех орудий,</span><span class="vl">Что ангелы в смятение пришли,</span><span class="vl">И тысячи бойцов неустрашимых,</span><span class="vl">Затруднены тяжелою бронею,</span><span class="vl">Падение впервые испытали.</span><span class="vl">Смешавшися, пыталися напрасно</span><span class="vl">Они ряды стесненные раздвинуть;</span><span class="vl">Меж тем, враги готовилися к залпу</span><span class="vl">Вторичному. И молвил Сатана</span><span class="vl">С насмешкою сторонникам своим:</span><span class="vl">— «Что сталося с победоносной ратью?</span><span class="vl">«Что ж не идут воители вперед?</span><span class="vl">«Давно ль они с угрозой наступали,</span><span class="vl">«Но им едва раскрыли мы объятья,</span><span class="vl">«Как в тот же миг свершилась перемена</span><span class="vl">«В них странная. Не предложенье ль мира</span><span class="vl">«Повергло их в подобное смущенье,</span><span class="vl">«Не радостью ли вызвано оно?»</span></div>
+<div class="stanza"><span class="vl">И Вельзевул с насмешкою ответил:</span><span class="vl">— «Условия предложенного мира,</span><span class="vl">«О, славный вождь, так полновесны были</span><span class="vl">«И так они обильны содержаньем,</span><span class="vl">«А способ выраженья так силен,</span><span class="vl">«Что устоять враги не в силах были</span><span class="vl">«Пред доводом, который с ног сбивает!»</span></div>
+<div class="stanza"><span class="vl">Так их вожди, заранее в победе</span><span class="vl">Уверены, над нами издевались,</span><span class="vl">И с Господом казалося легко</span><span class="vl">Сравняться им. Но воинство Его</span><span class="vl">В смущении не долго пребывало.</span><span class="vl">Вдруг ангелы, оружье побросав,</span><span class="vl">Летят к горам, расшатывают их</span><span class="vl">И, приподняв рукою за вершины</span><span class="vl">Косматые, бросают ими сверху</span><span class="vl">В мятежников, под тяжестью громадной</span><span class="vl">Зловещие орудья погребая.</span><span class="vl">Громады скал, затмив собою воздух,</span><span class="vl">Летят на них и давят легионы.</span><span class="vl">Помятая, разбитая броня</span><span class="vl">Поверженным страданья причиняет,</span><span class="vl">Стенания и вопли исторгая.</span><span class="vl">И долго им стряхнуть не удается</span><span class="vl">Давящую их тяжесть. Наконец,</span><span class="vl">Освободясь с усилием, они</span><span class="vl">К такому же оружью прибегают,</span><span class="vl">Подобно нам, и горные громады,</span><span class="vl">Оторваны, мелькают в вышине,</span><span class="vl">Сшибаяся и сталкиваясь грозно.</span><span class="vl">В сравнении с подобною борьбой</span><span class="vl">Казалась бы война забавой мирной;</span><span class="vl">И с каждою минутой возрастало</span><span class="vl">Смятение, грозя разрушить Небо,</span><span class="vl">Пока Господь, сидящий на престоле</span><span class="vl">В святилище своем, не положил</span><span class="vl">Конца борьбе. Он так вещает Сыну:</span><span class="vl">— «Блистающий в сиянье вечной славы,</span><span class="vl">«Возлюбленный Единородный Сын!</span><span class="vl">«Невидимый — Я видимым являюсь</span><span class="vl">«В Лице Твоем. Десницею Своею</span><span class="vl">«Исполни же веление Мое.</span><span class="vl">«Два дня прошло с тех пор, как Михаил</span><span class="vl">«Повел войска свои на непокорных.</span><span class="vl">«Воистину ужасен этот бой,</span><span class="vl">«Соперников на время предоставил</span><span class="vl">«Я собственным могучим силам их.</span><span class="vl">«Я равными создал их, но различье</span><span class="vl">«Меж ними грех отныне положил.</span><span class="vl">«Теперь оно не столь еще громадно,</span><span class="vl">«Затем, что я на время отлагал</span><span class="vl">«Свой приговор, но долгая борьба</span><span class="vl">«Опасностью природе угрожает.</span><span class="vl">«Два дня прошло: последний, третий день —</span><span class="vl">«Принадлежит Тебе; лишь Ты один</span><span class="vl">«Со славою окончишь эту битву.</span><span class="vl">«Я допустил безумное восстанье,</span><span class="vl">«Дабы Себя достойнейшим меж всеми</span><span class="vl">«Наследником явил Ты и Царем.</span><span class="vl">«Гряди же Ты — сильнейший и великий,</span><span class="vl">«Вооруженный силою Отца!</span><span class="vl">«Со славою воссядь на колесницу</span><span class="vl">«И с быстротой направь ее такою,</span><span class="vl">«Чтоб дрогнули в основах Небеса!</span><span class="vl">«Вооружись оружием Моим</span><span class="vl">«И порази сынов мятежных мрака!</span><span class="vl">«Низвергнуты с Небес, они узнают</span><span class="vl">«В подземной тьме, что значит отвергать</span><span class="vl">«Помазанника Божия, Мессию».</span></div>
+<div class="stanza"><span class="vl">Он рек, — и свет на Сына воссиял,</span><span class="vl">И светом Сын исполнился Господним,</span><span class="vl">И, отразив Отца неизреченно,</span><span class="vl">Ответил Он: — «Владыка Царств Небесных,</span><span class="vl">«Первейший, Высочайший, Несравненный!</span></div>
+<div class="stanza"><span class="vl">«Желаешь Ты во всем прославить Сына.</span><span class="vl">«Все счастье Мое Я полагаю</span><span class="vl">«В том, чтоб Твои веления творить.</span><span class="vl">«Я радостно приму Твои дары:</span><span class="vl">«Могущество и скипетр, но сложу Я</span><span class="vl">«Их с радостью великою с Себя,</span><span class="vl">«Когда, по окончании веков,</span><span class="vl">«Ты будешь всем, о, Боже, и во всем,</span><span class="vl">«А Я в Тебе пребуду неизменно.</span><span class="vl">«Я — Образ Твой, и гневом Я облечься</span><span class="vl">«Могу Твоим, как милостью Твоей.</span><span class="vl">«Вооружен Тобою, изгоню Я</span><span class="vl">«Мятежников и ввергну их в жилище</span><span class="vl">«Унылое, где червь их не умрет.</span><span class="vl">«Тогда Тебя прославят все святые</span><span class="vl">«И первый — Я».</span><span class="vl">‎Промолвив, поднялся</span><span class="vl">С престола Он. День третий наступил</span><span class="vl">И, словно вихрь, помчалась колесница</span><span class="vl">Всевышнего. Исполненные Духом,</span><span class="vl">Вращалися колеса, и при них</span><span class="vl">Виднелися четыре херувима,</span><span class="vl">Блистающих красой, четвероликих.</span><span class="vl">И на крылах, усеянных очами,</span><span class="vl">Неслись они; колеса из берилла</span><span class="vl">Усеяны очами также были,</span><span class="vl">Которые вокруг метали искры.</span><span class="vl">Над головой летящих херувимов</span><span class="vl">Хрустальный свод вознесся, а на нём —</span><span class="vl">Сапфирный трон, чистейшим янтарем</span><span class="vl">Украшенный и радуга цветами.</span></div>
+<div class="stanza"><span class="vl">Оружием небесным ополчен,</span><span class="vl">Как будто бы Уримом светозарным,</span><span class="vl">Восходит Сын на Божью колесницу.</span><span class="vl">Победа с Ним садится одесную,</span><span class="vl">Висит колчан на раменах Его,</span><span class="vl">Огонь и дым клубятся грозной тучей;</span><span class="vl">И, окруженный тысячами тысяч,</span><span class="vl">Несется Он на крыльях херувимов.</span><span class="vl">Возликовали ангелы, узрев</span><span class="vl">Грядущего со славою Мессию;</span><span class="vl">Под стяг Его сбирает Михаил</span><span class="vl">Все воинство, одну составив рать.</span></div>
+<div class="stanza"><span class="vl">Божественною силою очищен</span><span class="vl">Мессии путь. Горам повелевает</span><span class="vl">Вернуться Он на прежние места.</span><span class="vl">Все приняло обычный вид, долины,</span><span class="vl">Украшены цветами, улыбнулись.</span></div>
+<div class="stanza"><span class="vl">Несчастные враги все это видят,</span><span class="vl">Но в гордости упорствуют они</span><span class="vl">И к новому готовятся сраженью.</span><span class="vl">Возможно ли при помощи чудес</span><span class="vl">И знамений надменных убедить?</span><span class="vl">И, славою великой Сына Божья</span><span class="vl">Приведены еще сильнее в ярость,</span><span class="vl">Идут они в последний страшный бой.</span></div>
+<div class="stanza"><span class="vl">Тогда полкам Мессия возвещает:</span><span class="vl">— «Вы, ангелы, в своих уборах ратных</span><span class="vl">«Останьтеся спокойно на местах,</span><span class="vl">«Для вас настал отдохновенья день.</span><span class="vl">«Вы Истине служили, и угодно</span><span class="vl">«Служение подобное Творцу,</span><span class="vl">«Но покарать мятежных, заслуживших</span><span class="vl">«Проклятие — должна Моя десница,</span><span class="vl">«Возмездие Творцу принадлежит,</span><span class="vl">«Не вам, а Мне завидуют они</span><span class="vl">«И Мне Отцом над ними предоставлен</span><span class="vl">«Верховный суд. Померяться со Мной</span><span class="vl">«Мятежники стремятся, — их желанье</span><span class="vl">«Исполнится; изведают они:</span><span class="vl">«Сильней ли Я — Один на них грядущий,</span><span class="vl">«Иль сонмы их — идущих на меня?</span><span class="vl">«Лишь силою, помимо всех достоинств,</span><span class="vl">«Привыкли все безумцы измерять;</span><span class="vl">«Пускай же спор одна решает сила,</span><span class="vl">«Иной борьбы Я их не удостою».</span></div>
+<div class="stanza"><span class="vl">Так молвил Он, и вмиг преобразился</span><span class="vl">Священный Лик грозой ужасной гнева,</span><span class="vl">И ринулся Мессия на врагов.</span><span class="vl">Немедленно четыре херувима</span><span class="vl">Помчалися. От крыльев распростертых</span><span class="vl">На целый мир распространилась тьма.</span><span class="vl">И с грохотом, подобным шуму волн,</span><span class="vl">Катилася во мраке колесница.</span><span class="vl">Так врезался Мессия в середину</span><span class="vl">Мятежников, и правою десницей</span><span class="vl">Громовых стрел держал Он десять тысяч,</span><span class="vl">Которые, как язвы роковые,</span><span class="vl">Во внутрь души глубоко проникают.</span><span class="vl">В смятении бросает дерзкий Враг</span><span class="vl">Оружие, и гордые главы</span><span class="vl">Поверженных князей и херувимов</span><span class="vl">Мессия попирает. От колес,</span><span class="vl">Усеянных очами, из очей</span><span class="vl">Четвероликих грозных серафимов,</span><span class="vl">Летят на них грозою тучи стрел,</span><span class="vl">И падают они в изнеможенье</span><span class="vl">Под бременем страданья и стыда.</span></div>
+<div class="stanza"><span class="vl">А, между тем, Мессия не явил</span><span class="vl">Могучих сил Своих и вполовину, —</span><span class="vl">Не истребить мятежников желал Он,</span><span class="vl">Но лишь изгнать из Неба на-всегда.</span><span class="vl">Гонимы Им, поражены громами,</span><span class="vl">Теснилися они, как стадо козлищ,</span><span class="vl">Пока Небес ограды не достигли.</span><span class="vl">Тогда она разверзлась широко,</span><span class="vl">И взорам их открылся мрак пучины.</span><span class="vl">Тут в ужасе отпрянули безумцы,</span><span class="vl">Но, ужасом охвачены сильнейшим</span><span class="vl">И пламенем Божественного гнева,</span><span class="vl">В кромешный мрак бросаются стремглав.</span></div>
+<div class="stanza"><span class="vl">Услышал Ад невероятный грохот,</span><span class="vl">Увидел Ад падение Небес,</span><span class="vl">Низвергшихся с Небес, и в диком страхе</span><span class="vl">Бежал бы сам, не будь неумолимой</span><span class="vl">Судьбою он прикован к основанью.</span></div>
+<div class="stanza"><span class="vl">И девять дней в пучину низвергались</span><span class="vl">Виновные, и вдесятеро больше</span><span class="vl">Свирепствовал неукротимый Хаос.</span><span class="vl">Чудовищной зияющею пастью</span><span class="vl">Добычу Ад кромешный поглотил</span><span class="vl">И, поглотив — закрылся. В Небесах</span><span class="vl">Закрылась вновь хрустальная ограда.</span><span class="vl">Изгнав врагов, Мессия-победитель</span></div>
+</section>
+<div class="pn"><a class="prev" rel="prev" href="kniga-05.html"><span class="dir">← Предыдущая</span>Книга пятая</a><a class="nxt" rel="next" href="kniga-07.html"><span class="dir">Следующая →</span>Книга седьмая</a></div>
+<p class="rfoot">Конец шестой книги · перевод О. Н. Чюминой (1899)</p>
+</main>
+<div id="toast" role="status"></div>
+<footer class="sitefoot"><div class="cols">
+<nav><a href="index.html">Оглавление</a><a href="o-knige.html">О книге</a></nav>
+<div>Джон Мильтон. «Потерянный рай» · перевод О.&nbsp;Н.&nbsp;Чюминой, Санкт-Петербург, 1899&nbsp;г.</div>
+</div></footer>
+<script>
+(function(){
+  var root=document.documentElement;
+  function store(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+  function load(k){try{return localStorage.getItem(k)}catch(e){return null}}
+
+  /* themes */
+  var THEMES=['paper','sepia','night'];
+  var tbtns=document.querySelectorAll('[data-theme-btn]');
+  function setTheme(t){
+    root.setAttribute('data-theme',t);store('pl-theme',t);
+    tbtns.forEach(function(b){b.classList.toggle('tact',b.getAttribute('data-theme-btn')===t)});
+  }
+  tbtns.forEach(function(b){b.addEventListener('click',function(){setTheme(b.getAttribute('data-theme-btn'))})});
+  var cur=root.getAttribute('data-theme')||'paper';
+  tbtns.forEach(function(b){b.classList.toggle('tact',b.getAttribute('data-theme-btn')===cur)});
+
+  /* font scale */
+  var scale=parseFloat(load('pl-scale'))||1;
+  function setScale(v){scale=Math.min(1.6,Math.max(.75,Math.round(v*25)/25));
+    root.style.setProperty('--scale',scale);store('pl-scale',scale)}
+  var minus=document.getElementById('fminus'),plus=document.getElementById('fplus');
+  if(minus)minus.addEventListener('click',function(){setScale(scale-.1)});
+  if(plus)plus.addEventListener('click',function(){setScale(scale+.1)});
+
+  /* toast */
+  var toast=document.getElementById('toast'),toastT;
+  function say(msg){if(!toast)return;toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastT);toastT=setTimeout(function(){toast.classList.remove('show')},2200)}
+
+  /* book page helpers */
+  var poem=document.getElementById('poem');
+  if(poem){
+    var pct=function(){var h=document.documentElement;
+      var max=h.scrollHeight-h.clientHeight;
+      return max>0?Math.round(h.scrollTop/max*100):0};
+    var pbar=document.getElementById('pbar');
+    var upd=function(){if(pbar)pbar.style.width=pct()+'%'};
+    document.addEventListener('scroll',upd,{passive:true});upd();
+
+    var file=location.pathname.split('/').pop()||'index.html';
+    var title=document.title.split('\u2014')[0].trim();
+
+    /* save last position */
+    var saveT;
+    document.addEventListener('scroll',function(){clearTimeout(saveT);
+      saveT=setTimeout(function(){store('pl-last',JSON.stringify({f:file,p:pct(),t:title}))},300)},{passive:true});
+
+    /* resume from index */
+    if(location.hash==='#resume'){
+      var last=null;try{last=JSON.parse(load('pl-last')||'null')}catch(e){}
+      if(last&&last.f===file&&last.p>1){
+        setTimeout(function(){window.scrollTo(0,(document.documentElement.scrollHeight-document.documentElement.clientHeight)*last.p/100);upd()},60);
+      }
+    }
+
+    /* bookmark */
+    var bbtn=document.getElementById('bmark');
+    if(bbtn){bbtn.addEventListener('click',function(){
+      var list=[];try{list=JSON.parse(load('pl-bookmarks')||'[]')}catch(e){}
+      if(list.some(function(x){return x.f===file})){say('Закладка на этой книге уже есть');
+        return}
+      list.unshift({f:file,t:title,p:pct(),d:Date.now()});
+      if(list.length>12)list=list.slice(0,12);
+      store('pl-bookmarks',JSON.stringify(list));
+      say('Закладка сохранена: '+title+' — '+pct()+'%');
+    })}
+
+    /* keyboard navigation */
+    var prev=document.querySelector('a[rel="prev"]'),next=document.querySelector('a[rel="next"]');
+    document.addEventListener('keydown',function(e){
+      if(e.target&&/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;
+      if(e.key==='ArrowLeft'&&prev&&!e.altKey&&!e.ctrlKey)location.href=prev.href;
+      if(e.key==='ArrowRight'&&next&&!e.altKey&&!e.ctrlKey)location.href=next.href;
+    });
+  }
+
+  /* index page: continue reading + bookmarks list */
+  var cont=document.getElementById('contbtn');
+  if(cont){var last=null;try{last=JSON.parse(load('pl-last')||'null')}catch(e){}
+    if(last&&last.f&&last.f!=='index.html'&&last.t!==document.title.split('\u2014')[0].trim()){
+      cont.style.display='inline-block';
+      cont.href=last.f+'#resume';
+      cont.textContent='Продолжить: '+last.t;
+    }}
+  var bk=document.getElementById('bklist');
+  if(bk){var list=[];try{list=JSON.parse(load('pl-bookmarks')||'[]')}catch(e){}
+    if(!list.length){bk.innerHTML='<li class="empty" style="border:none;background:none;box-shadow:none">Закладок пока нет. Откройте любую книгу и нажмите «Закладка» в верхней панели.</li>';}
+    else{
+      bk.innerHTML='';
+      list.forEach(function(x,i){
+        var li=document.createElement('li');
+        var a=document.createElement('a');a.href=x.f+'#resume';
+        a.innerHTML='<span>'+x.t+'</span>&ensp;<span class="meta">'+x.p+'% прочитано</span>';
+        var del=document.createElement('button');del.className='del';del.textContent='удалить';
+        del.addEventListener('click',function(){
+          list.splice(list.indexOf(x),1);store('pl-bookmarks',JSON.stringify(list));location.reload()});
+        li.appendChild(a);li.appendChild(del);bk.appendChild(li);
+      });
+    }}
+})();
+</script>
+</body>
+</html>
