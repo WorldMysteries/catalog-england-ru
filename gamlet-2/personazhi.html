@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Действующие лица и места — Гамлет</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/book.css">
+  <script src="js/reader.js"></script>
+</head>
+<body>
+  <div class="reading-progress"><div class="reading-progress__bar"></div></div>
+
+  <header class="topbar">
+    <div class="topbar__left">
+      <a class="topbar__brand" href="index.html">← <span>Гамлет</span></a>
+      <span class="topbar__sep">/</span>
+      <span class="topbar__current">Действующие лица</span>
+    </div>
+    <div class="topbar__controls">
+      <div class="theme-dots" aria-label="Тема оформления">
+        <button type="button" class="theme-dot" data-set-theme="light" title="Бумага"></button>
+        <button type="button" class="theme-dot" data-set-theme="sepia" title="Свиток"></button>
+        <button type="button" class="theme-dot" data-set-theme="dark" title="Эльсинор"></button>
+      </div>
+      <div class="font-controls" aria-label="Размер шрифта">
+        <button type="button" id="font-dec-btn" title="Уменьшить шрифт">А−</button>
+        <button type="button" id="font-inc-btn" title="Увеличить шрифт">А+</button>
+      </div>
+      <button type="button" class="icon-btn" id="bookmark-page-btn" title="Добавить страницу в закладки">
+        <span class="bm-star">☆</span> <span class="btn-label-desktop">Закладка</span>
+      </button>
+      <button type="button" class="icon-btn" id="open-bookmarks-btn" title="Мои закладки">
+        <span class="btn-label-desktop">Список</span>
+        <span class="bookmark-count" id="bookmark-count-badge" style="display:none">0</span>
+      </button>
+      <button type="button" class="icon-btn" id="open-drawer-btn" title="Открыть оглавление">
+        ☰ <span class="btn-label-desktop">Оглавление</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="reader-shell">
+    <header class="chapter-header">
+      <p class="chapter-eyebrow">Справочный указатель</p>
+      <h1 class="chapter-title">Действующие лица и места Эльсинора</h1>
+      <p class="chapter-subtitle">Королевский дом, семья канцлера, верные друзья, шпионы и северные рубежи державы</p>
+      <div class="ornament" aria-hidden="true">✦</div>
+    </header>
+
+    <div class="prose">
+      <h2>Королевский дом Дании</h2>
+      <ul class="ref-grid">
+        <li class="ref-card" id="hamlet">
+          <span class="ref-card__role">Принц датский</span>
+          <h3>Гамлет</h3>
+          <p>Сын покойного короля и племянник нынешнего. Студент Виттенбергского университета, тридцатилетний мыслитель и поэт, внезапно поставленный перед невыносимым долгом кровной мести. Вынужден носить маску шутовского безумия, чтобы защититься от слежки двора и проверить правдивость Призрака.</p>
+          <a class="ref-card__link" href="act3-scene1.html">Ключевая сцена: «Быть или не быть» →</a>
+        </li>
+        <li class="ref-card" id="claudius">
+          <span class="ref-card__role">Король Дании</span>
+          <h3>Клавдий</h3>
+          <p>Брат убитого короля и новый супруг Гертруды. Умелый, красноречивый правитель и опасный политик, скрывающий за торжественной речью смертельный грех братоубийства. Единственный злодей трагедии, которого хотя бы на миг по-настоящему жжёт собственная совесть.</p>
+          <a class="ref-card__link" href="act3-scene3.html">Ключевая сцена: молельня →</a>
+        </li>
+        <li class="ref-card" id="gertrude">
+          <span class="ref-card__role">Королева Дании</span>
+          <h3>Гертруда</h3>
+          <p>Мать Гамлета, слишком поспешно вышедшая замуж за брата покойного мужа. Не участница убийства, а скорее слабая, привязанная к привычному теплу женщина, чьи глаза раскрывает лишь жестокая беседа с сыном. Погибает, выпив кубок за здоровье Гамлета.</p>
+          <a class="ref-card__link" href="act3-scene4.html">Ключевая сцена: покои королевы →</a>
+        </li>
+        <li class="ref-card" id="ghost">
+          <span class="ref-card__role">Тень покойного монарха</span>
+          <h3>Призрак отца Гамлета</h3>
+          <p>Дух отравленного в саду короля, являющийся на стенах Эльсинора в боевых латах. Требует от сына отмстить Клавдию, но строго запрещает причинять зло матери, оставляя её «шипам собственной совести».</p>
+          <a class="ref-card__link" href="act1-scene4.html">Ключевая сцена: клятва на мече →</a>
+        </li>
+      </ul>
+
+      <h2>Дом канцлера и приближённые</h2>
+      <ul class="ref-grid">
+        <li class="ref-card" id="polonius">
+          <span class="ref-card__role">Верховный канцлер</span>
+          <h3>Полоний</h3>
+          <p>Отец Лаэрта и Офелии. Многословный, самовлюблённый царедворец, считающий себя знатоком человеческой души. Мастер соглядатайства и обходных вопросов — погибает за ковром в спальне королевы, став жертвой собственной привычки подслушивать.</p>
+          <a class="ref-card__link" href="act1-scene3.html">Наставления сыну →</a>
+        </li>
+        <li class="ref-card" id="ophelia">
+          <span class="ref-card__role">Дочь Полония</span>
+          <h3>Офелия</h3>
+          <p>Нежная возлюбленная Гамлета, раздавленная между страхом перед отцом и жестоким отчуждением принца. После убийства отца теряет рассудок, раздаёт придворным горькие травы и тонет в тихом ручье под плакучей ивой.</p>
+          <a class="ref-card__link" href="act4-scene5.html">Рассказ о смерти Офелии →</a>
+        </li>
+        <li class="ref-card" id="laertes">
+          <span class="ref-card__role">Сын Полония</span>
+          <h3>Лаэрт</h3>
+          <p>Пылкий, прямолинейный юноша, возвращающийся из Франции ради мести за отца и сестру. Служит прямым зеркалом Гамлета: если принц медлит из-за совести, то Лаэрт готов «перерезать врагу горло даже в храме» и соглашается на отравленную рапиру.</p>
+          <a class="ref-card__link" href="act5-scene2.html">Поединок и раскаяние →</a>
+        </li>
+        <li class="ref-card" id="horatio">
+          <span class="ref-card__role">Друг принца</span>
+          <h3>Горацио</h3>
+          <p>Виттенбергский учёный и единственный человек во всём Эльсиноре, не продавший своей совести. Скептик, стоик и верный свидетель. Умирающий Гамлет оставляет его в живых с единственным поручением: поведать миру правдивую историю.</p>
+          <a class="ref-card__link" href="act1-scene1.html">Встреча на стенах →</a>
+        </li>
+        <li class="ref-card" id="rosencrantz">
+          <span class="ref-card__role">Бывшие товарищи</span>
+          <h3>Розенкранц и Гильденстерн</h3>
+          <p>Два неразлучных школьных друга Гамлета, ставших услужливыми посланниками Клавдия. Безучастно везут принца навстречу английскому палачу, не подозревая, что везут собственный смертный приговор.</p>
+          <a class="ref-card__link" href="act2-scene2.html">Встреча в замке →</a>
+        </li>
+        <li class="ref-card" id="fortinbras">
+          <span class="ref-card__role">Принц норвежский</span>
+          <h3>Фортинбрас</h3>
+          <p>Сын побеждённого норвежского короля. Неугомонный воин и политический наследник Дании, прибывающий в Эльсинор в самый момент финала, чтобы воздать Гамлету царские почести.</p>
+          <a class="ref-card__link" href="act4-scene1.html">Марш через Данию →</a>
+        </li>
+        <li class="ref-card" id="guards">
+          <span class="ref-card__role">Офицеры караула</span>
+          <h3>Бернардо, Марцелл и Франциско</h3>
+          <p>Первые свидетели явления Призрака на ночных стенах Эльсинора. Именно Марцеллу принадлежат знаменитые слова: «Что-то прогнило в Датском государстве».</p>
+          <a class="ref-card__link" href="act1-scene1.html">Ночной караул →</a>
+        </li>
+      </ul>
+
+      <h2>Места действия</h2>
+      <ul class="ref-grid">
+        <li class="ref-card">
+          <span class="ref-card__role">Датская крепость</span>
+          <h3>Эльсинор (Кронборг)</h3>
+          <p>Суровый приморский замок на берегу пролива Эресунн (в реальности — ренессансный замок Кронборг близ Хельсингёра). В трагедии это замкнутый лабиринт гобеленов, холодных бастионов и подслушивающих стен — то, что Гамлет называет «тюрьмой».</p>
+        </li>
+        <li class="ref-card">
+          <span class="ref-card__role">Университетский город</span>
+          <h3>Виттенберг</h3>
+          <p>Немецкий город, где учились Гамлет и Горацио. Во времена Шекспира ассоциировался со свободной мыслью, Реформацией, философией и спорами о свободе воли — всем, что так чуждо мрачному двору Клавдия.</p>
+        </li>
+      </ul>
+    </div>
+
+    <nav class="page-nav" aria-label="Навигация по главам">
+      <a class="page-nav__card" href="epilogo.html" rel="prev">
+        <span class="page-nav__dir">← Послесловие</span>
+        <span class="page-nav__title">Три текста и вечные вопросы</span>
+      </a>
+      <a class="page-nav__card page-nav__card--next" href="monologi.html" rel="next">
+        <span class="page-nav__dir">Указатель →</span>
+        <span class="page-nav__title">Знаменитые монологи и реплики</span>
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>«Гамлет, принц датский» — Уильям Шекспир. Свободное издание для спокойного чтения: темы оформления, размер шрифта и закладки сохраняются в вашем браузере.</p>
+    <div class="site-footer__links">
+      <a href="index.html">Оглавление</a>
+      <a href="personazhi.html">Действующие лица</a>
+      <a href="monologi.html">Монологи и реплики</a>
+      <a href="o-knige.html">О трагедии и издании</a>
+    </div>
+  </footer>
+</body>
+</html>

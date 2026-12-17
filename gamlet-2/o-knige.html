@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О трагедии и издании — Гамлет</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/book.css">
+  <script src="js/reader.js"></script>
+</head>
+<body>
+  <div class="reading-progress"><div class="reading-progress__bar"></div></div>
+
+  <header class="topbar">
+    <div class="topbar__left">
+      <a class="topbar__brand" href="index.html">← <span>Гамлет</span></a>
+      <span class="topbar__sep">/</span>
+      <span class="topbar__current">О книге</span>
+    </div>
+    <div class="topbar__controls">
+      <div class="theme-dots" aria-label="Тема оформления">
+        <button type="button" class="theme-dot" data-set-theme="light" title="Бумага"></button>
+        <button type="button" class="theme-dot" data-set-theme="sepia" title="Свиток"></button>
+        <button type="button" class="theme-dot" data-set-theme="dark" title="Эльсинор"></button>
+      </div>
+      <div class="font-controls" aria-label="Размер шрифта">
+        <button type="button" id="font-dec-btn" title="Уменьшить шрифт">А−</button>
+        <button type="button" id="font-inc-btn" title="Увеличить шрифт">А+</button>
+      </div>
+      <button type="button" class="icon-btn" id="bookmark-page-btn" title="Добавить страницу в закладки">
+        <span class="bm-star">☆</span> <span class="btn-label-desktop">Закладка</span>
+      </button>
+      <button type="button" class="icon-btn" id="open-bookmarks-btn" title="Мои закладки">
+        <span class="btn-label-desktop">Список</span>
+        <span class="bookmark-count" id="bookmark-count-badge" style="display:none">0</span>
+      </button>
+      <button type="button" class="icon-btn" id="open-drawer-btn" title="Открыть оглавление">
+        ☰ <span class="btn-label-desktop">Оглавление</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="reader-shell">
+    <header class="chapter-header">
+      <p class="chapter-eyebrow">Справка об издании</p>
+      <h1 class="chapter-title">О трагедии и устройстве книги</h1>
+      <p class="chapter-subtitle">Уильям Шекспир · «Трагическая история о Гамлете, принце датском» (ок. 1600–1601)</p>
+      <div class="ornament" aria-hidden="true">✦</div>
+    </header>
+
+    <div class="prose">
+      <p class="dropcap">Это свободное многостраничное издание задумано так, чтобы читать одну из величайших трагедий мира было легко и спокойно — без всплывающих окон, рекламных полос и лишней суеты. Четырнадцать глав последовательно ведут читателя от полуночных бастионов Эльсинора к тишине последнего зала, а послесловие и указатели помогают не потеряться среди действующих лиц и ключевых монологов.</p>
+
+      <h2>Как устроен текст</h2>
+      <p>Оригинальная пьеса Шекспира (издания 1603, 1604–1605 и 1623 годов) давно находится в общественном достоянии. Страницы этой книги сочетают подробное литературное повествование по каждой сцене, ключевые стихотворные и прозаические фрагменты с опорой на классическую русскую традицию перевода А. Кронеберга (1844, общественное достояние) и краткие заметки на полях — о скрытых смыслах, образах и композиции трагедии.</p>
+
+      <h2>Удобства для чтения</h2>
+      <p>В верхней полосе каждой страницы собраны настройки, которые мгновенно подстраивают книгу под ваше зрение и освещение:</p>
+      <p><strong>Три темы оформления:</strong> «Бумага» (мягкий дневной оттенок без слепящей белизны), «Свиток» (тёплый пергамент для долгого вечернего чтения) и «Эльсинор» (приглушённая ночная тема с тёплым светом букв).</p>
+      <p><strong>Настройка типографики:</strong> кнопки <strong>А− / А+</strong> меняют кегль текста, а вкладка «Вид» в выдвижной панели позволяет выбрать гарнитуру с засечками или без засечек и настроить межстрочный интервал.</p>
+      <p><strong>Закладки и память чтения:</strong> на любой странице можно поставить закладку кнопкой «☆», а при наведении на отдельный абзац появляется тихий маркер для сохранения конкретного отрывка. На главной странице автоматически появляется ссылка для возврата к последней открытой сцене.</p>
+      <p><strong>Быстрые клавиши:</strong> <kbd>←</kbd> и <kbd>→</kbd> листают главы, <kbd>B</kbd> (или <kbd>И</kbd>) ставит закладку на текущую страницу, <kbd>T</kbd> (или <kbd>Е</kbd>) переключает темы, а <kbd>Esc</kbd> закрывает выдвижную панель.</p>
+
+      <div class="marginal-note">
+        <span class="marginal-note__title">Конфиденциальность и автономность</span>
+        Все ваши настройки — выбранная тема, размер шрифта, прочитанные сцены и закладки — сохраняются исключительно в памяти вашего браузера и никуда не передаются.
+      </div>
+    </div>
+
+    <nav class="page-nav" aria-label="Навигация по главам">
+      <a class="page-nav__card" href="monologi.html" rel="prev">
+        <span class="page-nav__dir">← Указатель</span>
+        <span class="page-nav__title">Знаменитые монологи и реплики</span>
+      </a>
+      <a class="page-nav__card page-nav__card--next" href="act1-scene1.html" rel="next">
+        <span class="page-nav__dir">Начать с первой сцены →</span>
+        <span class="page-nav__title">Акт I, сцена 1. Терраса перед замком</span>
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>«Гамлет, принц датский» — Уильям Шекспир. Свободное издание для спокойного чтения.</p>
+    <div class="site-footer__links">
+      <a href="index.html">Оглавление</a>
+      <a href="personazhi.html">Действующие лица</a>
+      <a href="monologi.html">Монологи и реплики</a>
+      <a href="o-knige.html">О трагедии и издании</a>
+    </div>
+  </footer>
+</body>
+</html>
