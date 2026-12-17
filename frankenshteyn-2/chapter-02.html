@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Глава II. Детство и Элизабет — Франкенштейн — Мэри Шелли</title>
+  <meta name="description" content="Дружба с мечтательным Генри Клервалем, увлечение запретными книгами Агриппы и Парацельса и роковой удар молнии во время альпийской грозы." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var raw = localStorage.getItem("frankenstein_prefs_v1");
+        if (!raw) return;
+        var p = JSON.parse(raw);
+        var r = document.documentElement;
+        if (p.theme) r.setAttribute("data-theme", p.theme);
+        if (p.font) r.setAttribute("data-font", p.font);
+        if (p.leading) r.setAttribute("data-leading", p.leading);
+        if (p.size) r.style.setProperty("--reader-size", Math.min(23, Math.max(16, Number(p.size) || 19)) + "px");
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles/book.css" />
+</head>
+<body>
+  <div class="read-progress" aria-hidden="true"><div class="read-progress__fill" id="read-progress-fill"></div></div>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-brand" href="index.html">
+        <span class="site-brand__mark">Франкенштейн</span>
+        <span class="site-brand__author">Мэри Шелли</span>
+      </a>
+
+      <div class="header-actions">
+        <nav class="header-nav" aria-label="Разделы издания">
+          <a class="nav-link" href="index.html">Оглавление</a>
+          <a class="nav-link" href="characters.html">Герои и места</a>
+          <a class="nav-link" href="about.html">О романе</a>
+        </nav>
+
+        <button type="button" class="icon-btn" data-open-drawer aria-label="Открыть содержание">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="14" y2="18"/></svg>
+          <span class="icon-btn__label">Содержание</span>
+        </button>
+
+        <button type="button" class="icon-btn" data-toggle-bookmark data-header-bookmark aria-pressed="false" aria-label="Добавить в закладки">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          <span class="icon-btn__label" data-bm-label>В закладки</span>
+        </button>
+
+        <button type="button" class="icon-btn" data-popover-target="bookmarks-popover" aria-expanded="false" aria-label="Мои закладки">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 4h11a2 2 0 0 1 2 2v14l-7.5-4.5L3 20V6a2 2 0 0 1 2-2z"/></svg>
+          <span class="icon-btn__label">Закладки</span>
+        </button>
+
+        <button type="button" class="icon-btn" data-popover-target="settings-popover" aria-expanded="false" aria-label="Настройки чтения">
+          <span style="font-family: var(--display-font); font-weight: 700; font-size: 0.95rem;">Тт</span>
+          <span class="icon-btn__label">Вид</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="reader-popover" id="settings-popover" role="dialog" aria-label="Настройки чтения">
+    <p class="popover-title">Настройки чтения</p>
+    <div class="setting-row">
+      <span class="setting-label">Тема страницы</span>
+      <div class="segmented">
+        <button type="button" class="seg-btn" data-set-theme="paper"><span class="theme-chip"><span class="theme-dot theme-dot--paper"></span>Бумага</span></button>
+        <button type="button" class="seg-btn" data-set-theme="sepia"><span class="theme-chip"><span class="theme-dot theme-dot--sepia"></span>Сепия</span></button>
+        <button type="button" class="seg-btn" data-set-theme="night"><span class="theme-chip"><span class="theme-dot theme-dot--night"></span>Ночь</span></button>
+      </div>
+    </div>
+    <div class="setting-row">
+      <span class="setting-label">Размер шрифта</span>
+      <div class="font-size-bar">
+        <button type="button" class="seg-btn" data-size-delta="-1" aria-label="Уменьшить шрифт">A−</button>
+        <span class="font-size-val" id="font-size-val">19 px</span>
+        <button type="button" class="seg-btn" data-size-delta="1" aria-label="Увеличить шрифт">A+</button>
+      </div>
+    </div>
+    <div class="setting-row">
+      <span class="setting-label">Шрифт текста</span>
+      <div class="segmented">
+        <button type="button" class="seg-btn" data-set-font="serif">Антиква</button>
+        <button type="button" class="seg-btn" data-set-font="sans">Гротеск</button>
+      </div>
+    </div>
+    <div class="setting-row">
+      <span class="setting-label">Междустрочный интервал</span>
+      <div class="segmented">
+        <button type="button" class="seg-btn" data-set-leading="compact">Компактный</button>
+        <button type="button" class="seg-btn" data-set-leading="relaxed">Свободный</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="reader-popover" id="bookmarks-popover" role="dialog" aria-label="Сохранённые закладки">
+    <p class="popover-title">Сохранённые закладки</p>
+    <ul class="bookmark-list" id="bookmark-list"></ul>
+  </div>
+
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="toc-drawer" id="toc-drawer" aria-hidden="true" aria-label="Содержание книги">
+    <div class="toc-drawer__head">
+      <h2 class="toc-drawer__title">Содержание</h2>
+      <button type="button" class="icon-btn" data-close-drawer aria-label="Закрыть содержание">✕</button>
+    </div>
+    <div class="toc-drawer__body" id="toc-drawer-body"></div>
+  </aside>
+  <main class="page-main" data-page="chapter-02">
+    <article class="chapter-shell">
+      <div class="chapter-crumbs">
+        <div class="chapter-crumbs__path">
+          <a href="index.html">Оглавление</a>
+          <span aria-hidden="true">/</span>
+          <span>Том I · Становление и роковой эксперимент</span>
+        </div>
+        <div class="chapter-meta-pills">
+          <span class="toc-badge">5 мин чтения</span>
+          <span class="toc-badge">6 из 29</span>
+        </div>
+      </div>
+
+      <header class="chapter-head">
+        <p class="chapter-kicker">Том I · Становление и роковой эксперимент</p>
+        <h1 class="chapter-title">Глава II. Генри Клерваль, алхимики и молния над дубом</h1>
+        <p class="chapter-dateline">Том I · Юность в Женеве и Бельриве</p>
+        <blockquote class="chapter-epigraph">«Пока Элизабет созерцала облик вещей, меня неудержимо манили их сокровенные причины».</blockquote>
+      </header>
+
+      <div class="reading-prose">
+        <p class="has-dropcap">По мере того как я подрастал, в доме появились ещё двое младших братьев — Эрнест и малютка Уильям. Мы жили в уединении и гармонии на берегу Женевского озера, в летнем имении Бельрив. Но рядом со мной был ещё один верный товарищ — Генри Клерваль, сын женевского купца, мальчик необыкновенного воображения и добрейшего сердца. Пока Генри зачитывался рыцарскими романами и разыгрывал подвиги короля Артура, меня всё больше поглощала тайна устройства вселенной.</p>
+        <p>В тринадцать лет, во время дождливой поездки на горячие источники в Тонон, мне попался том сочинений Корнелия Агриппы. С замиранием сердца я открыл для себя мир средневековых магов, мечтавших о философском камне и эликсире бессмертия. Отец, бросив случайный взгляд на книгу, лишь небрежно отмахнулся: «Ах, это пустая чепуха, Виктор, не трать на неё время». Если бы он тогда разъяснил мне, почему устарела старинная алхимия и на каких началах зиждется современная наука, возможно, вся моя судьба сложилась бы иначе! Но его краткое пренебрежение лишь раззадорило моё любопытство, и вскоре я проглотил труды Парацельса и Альберта Великого.</p>
+        <p>Долгое время я тщетно пытался вызывать духов и постичь тайну жизни через древние заклинания, пока один летний вечер в Бельриве не перевернул мой ум. Разразилась страшная гроза над горами Юра; я стоял у окна, любуясь ослепительными вспышками, и вдруг огненный поток рухнул прямо на старый могучий дуб в двадцати шагах от дома. Когда рассеялось ослепительное сияние, от векового великана осталась лишь обугленная щепа.</p>
+        <p>Вскоре нас посетил знакомый учёный-физик, который наглядно объяснил природу электричества и гальванизма, показав опыт с воздушным змеем и разрядом. Прежние мои кумиры — Агриппа и Парацельс — рухнули в одночасье, словно низвергнутые боги. На миг разум мой отвратился от тщетных поисков — словно добрый ангел пытался удержать мою руку, — но рок уже наметил путь, и в сердце осталась тоска по утраченному величию знаний.</p>
+      </div>
+
+      <div class="chapter-ornament" aria-hidden="true">✦ ✦ ✦</div>
+
+      <section class="chapter-extras" aria-label="Материалы к главе">
+        <div class="extra-box">
+          <h2 class="extra-box__title">Ключевая сцена</h2>
+          <p>«Наутро от векового дуба, стоявшего в саду, не осталось ничего, кроме пучка опалённых лучин; а во мне самом вспыхнул новый, ещё более опасный огонь — жажда укротить саму молнию жизни».</p>
+        </div>
+
+        <div class="extra-box">
+          <h2 class="extra-box__title">Действующие лица и места</h2>
+          <div class="cast-chips">
+            <a class="cast-chip" href="characters.html#victor">Виктор Франкенштейн</a>
+            <a class="cast-chip" href="characters.html#clerval">Генри Клерваль</a>
+            <a class="cast-chip" href="characters.html#elizabeth">Элизабет Лавенца</a>
+            <a class="cast-chip" href="characters.html#galvanism">Гальванизм и электричество</a>
+          </div>
+        </div>
+
+        <div class="extra-box">
+          <h2 class="extra-box__title">Заметка на полях</h2>
+          <p>Сцена сокрушённого молнией дуба отсылает к реальным дискуссиям 1810-х годов: экспериментам Луиджи Гальвани и Джованни Альдини с оживлением мышц электрическим током и опытам Бенджамина Франклина, называемого в эпоху Шелли «новым Прометеем».</p>
+        </div>
+      </section>
+
+      <div class="chapter-actions-bar">
+        <div class="chapter-actions-bar__group">
+          <button type="button" class="icon-btn" data-toggle-bookmark aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+            <span data-bm-label>В закладки</span>
+          </button>
+          <button type="button" class="icon-btn" data-toggle-read aria-pressed="false">
+            <span data-read-label>Отметить прочитанной</span>
+          </button>
+        </div>
+        <button type="button" class="icon-btn" data-open-drawer>Открыть содержание</button>
+      </div>
+
+      <nav class="chapter-pager" aria-label="Переход между главами">
+        <a class="pager-card pager-card--prev" data-nav="prev" href="chapter-01.html">
+          <span class="pager-card__dir">← Предыдущая</span>
+          <span class="pager-card__label">Глава I. Род Франкенштейнов</span>
+        </a>
+        <a class="pager-card pager-card--center" href="index.html">Оглавление</a>
+        <a class="pager-card pager-card--next" data-nav="next" href="chapter-03.html">
+          <span class="pager-card__dir">Следующая →</span>
+          <span class="pager-card__label">Глава III. Прощание и Ингольштадт</span>
+        </a>
+      </nav>
+
+      <p class="kbd-hint">Клавиши: <kbd>←</kbd> <kbd>→</kbd> перелистывание, <kbd>B</kbd> закладка, <kbd>Esc</kbd> закрыть панель</p>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div>«Франкенштейн, или Современный Прометей» — Мэри Шелли (1818 / 1831). Издание в четырёх письмах, двадцати четырёх главах и послесловии.</div>
+      <div class="site-footer__links">
+        <a href="index.html">Оглавление</a>
+        <a href="letter-1.html">Начать чтение</a>
+        <a href="characters.html">Герои и места</a>
+        <a href="about.html">О романе</a>
+        <a href="epilogue.html">Послесловие</a>
+      </div>
+      <div>Настройки темы, шрифт, закладки и лента прогресса сохраняются локально в вашем браузере и работают автономно.</div>
+    </div>
+  </footer>
+  <script src="js/reader.js" defer></script>
+</body>
+</html>

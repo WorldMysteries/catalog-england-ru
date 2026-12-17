@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Герои и места — Франкенштейн — Мэри Шелли</title>
+  <meta name="description" content="Указатель действующих лиц, географии и ключевых научных и мифологических понятий романа Мэри Шелли «Франкенштейн, или Современный Прометей»." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var raw = localStorage.getItem("frankenstein_prefs_v1");
+        if (!raw) return;
+        var p = JSON.parse(raw);
+        var r = document.documentElement;
+        if (p.theme) r.setAttribute("data-theme", p.theme);
+        if (p.font) r.setAttribute("data-font", p.font);
+        if (p.leading) r.setAttribute("data-leading", p.leading);
+        if (p.size) r.style.setProperty("--reader-size", Math.min(23, Math.max(16, Number(p.size) || 19)) + "px");
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles/book.css" />
+</head>
+<body>
+  <div class="read-progress" aria-hidden="true"><div class="read-progress__fill" id="read-progress-fill"></div></div>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-brand" href="index.html">
+        <span class="site-brand__mark">Франкенштейн</span>
+        <span class="site-brand__author">Мэри Шелли</span>
+      </a>
+
+      <div class="header-actions">
+        <nav class="header-nav" aria-label="Разделы издания">
+          <a class="nav-link" href="index.html">Оглавление</a>
+          <a class="nav-link" href="characters.html" aria-current="page">Герои и места</a>
+          <a class="nav-link" href="about.html">О романе</a>
+        </nav>
+
+        <button type="button" class="icon-btn" data-open-drawer aria-label="Открыть содержание">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="14" y2="18"/></svg>
+          <span class="icon-btn__label">Содержание</span>
+        </button>
+
+        <button type="button" class="icon-btn" data-toggle-bookmark data-header-bookmark hidden aria-pressed="false" aria-label="Добавить в закладки">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          <span class="icon-btn__label" data-bm-label>В закладки</span>
+        </button>
+
+        <button type="button" class="icon-btn" data-popover-target="bookmarks-popover" aria-expanded="false" aria-label="Мои закладки">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 4h11a2 2 0 0 1 2 2v14l-7.5-4.5L3 20V6a2 2 0 0 1 2-2z"/></svg>
+          <span class="icon-btn__label">Закладки</span>
+        </button>
+
+        <button type="button" class="icon-btn" data-popover-target="settings-popover" aria-expanded="false" aria-label="Настройки чтения">
+          <span style="font-family: var(--display-font); font-weight: 700; font-size: 0.95rem;">Тт</span>
+          <span class="icon-btn__label">Вид</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="reader-popover" id="settings-popover" role="dialog" aria-label="Настройки чтения">
+    <p class="popover-title">Настройки чтения</p>
+    <div class="setting-row">
+      <span class="setting-label">Тема страницы</span>
+      <div class="segmented">
+        <button type="button" class="seg-btn" data-set-theme="paper"><span class="theme-chip"><span class="theme-dot theme-dot--paper"></span>Бумага</span></button>
+        <button type="button" class="seg-btn" data-set-theme="sepia"><span class="theme-chip"><span class="theme-dot theme-dot--sepia"></span>Сепия</span></button>
+        <button type="button" class="seg-btn" data-set-theme="night"><span class="theme-chip"><span class="theme-dot theme-dot--night"></span>Ночь</span></button>
+      </div>
+    </div>
+    <div class="setting-row">
+      <span class="setting-label">Размер шрифта</span>
+      <div class="font-size-bar">
+        <button type="button" class="seg-btn" data-size-delta="-1" aria-label="Уменьшить шрифт">A−</button>
+        <span class="font-size-val" id="font-size-val">19 px</span>
+        <button type="button" class="seg-btn" data-size-delta="1" aria-label="Увеличить шрифт">A+</button>
+      </div>
+    </div>
+    <div class="setting-row">
+      <span class="setting-label">Шрифт текста</span>
+      <div class="segmented">
+        <button type="button" class="seg-btn" data-set-font="serif">Антиква</button>
+        <button type="button" class="seg-btn" data-set-font="sans">Гротеск</button>
+      </div>
+    </div>
+    <div class="setting-row">
+      <span class="setting-label">Междустрочный интервал</span>
+      <div class="segmented">
+        <button type="button" class="seg-btn" data-set-leading="compact">Компактный</button>
+        <button type="button" class="seg-btn" data-set-leading="relaxed">Свободный</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="reader-popover" id="bookmarks-popover" role="dialog" aria-label="Сохранённые закладки">
+    <p class="popover-title">Сохранённые закладки</p>
+    <ul class="bookmark-list" id="bookmark-list"></ul>
+  </div>
+
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="toc-drawer" id="toc-drawer" aria-hidden="true" aria-label="Содержание книги">
+    <div class="toc-drawer__head">
+      <h2 class="toc-drawer__title">Содержание</h2>
+      <button type="button" class="icon-btn" data-close-drawer aria-label="Закрыть содержание">✕</button>
+    </div>
+    <div class="toc-drawer__body" id="toc-drawer-body"></div>
+  </aside>
+  <main class="page-main" data-page="characters">
+    <div class="ref-header">
+      <div class="chapter-crumbs">
+        <div class="chapter-crumbs__path">
+          <a href="index.html">Оглавление</a>
+          <span aria-hidden="true">/</span>
+          <span>Герои и места</span>
+        </div>
+      </div>
+      <h1>Герои, места и понятия романа</h1>
+      <p>Указатель действующих лиц, географии и ключевых научных и мифологических понятий романа Мэри Шелли «Франкенштейн, или Современный Прометей».</p>
+    </div>
+
+    <section class="ref-section">
+      <h2>Главные герои и рассказчики</h2>
+      <ul class="ref-grid">
+        <li class="ref-card" id="victor">
+          <span class="ref-card__role">Творец · Рассказчик</span>
+          <h3>Виктор Франкенштейн</h3>
+          <p>Молодой женевский естествоиспытатель, одарённый, но одержимый гордыней первооткрывателя. Потрясённый смертью матери, он пытается победить тление и вдыхает жизнь в тело, собранное на чердаке в Ингольштадте — но пугается собственного творения, бежит от него и обрекает всю свою семью на гибель.</p>
+        </li>
+        <li class="ref-card" id="creature">
+          <span class="ref-card__role">Безымянное творение · Второй рассказчик</span>
+          <h3>Создание</h3>
+          <p>Восьмифутовый исполин с жёлтой кожей и водянистыми глазами, ошибочно называемый в массовой культуре «Франкенштейном». Наделён тонким умом, тягой к музыке и состраданию; самостоятельно выучивает язык и читает Мильтона, Гёте и Плутарха. Преступником его делает не природа, а тотальное отвержение творца и людей.</p>
+        </li>
+        <li class="ref-card" id="walton">
+          <span class="ref-card__role">Капитан полярного судна · Автор писем</span>
+          <h3>Роберт Уолтон</h3>
+          <p>Двадцативосьмилетний английский мореплаватель, мечтающий открыть северный морской путь к полюсу. Подбирает измождённого Виктора со льдины и записывает его исповедь. В финале проявляет мудрость, на которую не хватило Франкенштейна: уступает команде и поворачивает корабль к живым людям.</p>
+        </li>
+        <li class="ref-card" id="elizabeth">
+          <span class="ref-card__role">Невеста и приёмная сестра Виктора</span>
+          <h3>Элизабет Лавенца</h3>
+          <p>Золотоволосая сирота (в редакции 1831 года — дочь миланского патриота, удочерённая семьёй Франкенштейнов). Воплощение домашней кротости, верности и любви к природе. Погибает от рук Создания в первую брачную ночь в Эвиане.</p>
+        </li>
+        <li class="ref-card" id="clerval">
+          <span class="ref-card__role">Ближайший друг Виктора</span>
+          <h3>Генри Клерваль</h3>
+          <p>Сын женевского купца, гуманитарий, влюблённый в рыцарскую поэзию и восточные языки. Противопоставлен Виктору как образ гармоничного, обращённого к людям таланта. Выхаживает Виктора после болезни в Ингольштадте и сопровождает его в Англию, где становится жертвой мести Создания.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="ref-section">
+      <h2>Семья, наставники и встреченные судьбы</h2>
+      <ul class="ref-grid">
+        <li class="ref-card" id="alphonse">
+          <span class="ref-card__role">Отец Виктора · Женевский магистрат</span>
+          <h3>Альфонс Франкенштейн</h3>
+          <p>Почтенный гражданин Женевы, заботливый и рассудительный отец, когда-то спасший от нищеты свою будущую жену Каролину Бофор. Не в силах вынести гибели Элизабет и всех своих утрат, умирает от горя в конце романа.</p>
+        </li>
+        <li class="ref-card" id="justine">
+          <span class="ref-card__role">Воспитанница и служанка в доме</span>
+          <h3>Жюстина Мориц</h3>
+          <p>Преданная девушка, принятая в семью Франкенштейнов как родная дочь. Становится невинной жертвой судебной ошибки после убийства Уильяма: в её платье Создание подбросило золотой медальон, а исповедник угрозой ада вынудил её оговорить себя.</p>
+        </li>
+        <li class="ref-card" id="william">
+          <span class="ref-card__role">Младший брат Виктора</span>
+          <h3>Уильям Франкенштейн</h3>
+          <p>Прелестный шестилетний мальчик, первая невинная жертва мести Создания. Его детская попытка пригрозить встреченному гиганту именем «Франкенштейн» невольно выдает в нём кровь творца.</p>
+        </li>
+        <li class="ref-card" id="waldman">
+          <span class="ref-card__role">Профессор химии в Ингольштадте</span>
+          <h3>Профессор Вальдман</h3>
+          <p>Благородный и просвещённый учёный, в отличие от резкого Кремпе признающий величие мечтаний старых алхимиков и вдохновляющий Виктора на изучение современной химии и тайн жизни.</p>
+        </li>
+        <li class="ref-card" id="krempe">
+          <span class="ref-card__role">Профессор естественной философии</span>
+          <h3>Профессор Кремпе</h3>
+          <p>Грубоватый, приземлённый ингольштадтский наставник, высмеявший детское увлечение Виктора Агриппой и Парацельсом, что лишь оттолкнуло юношу к тщеславным опытам.</p>
+        </li>
+        <li class="ref-card" id="delacey">
+          <span class="ref-card__role">Слепой отец, Феликс и Агата</span>
+          <h3>Семья Де Ласи</h3>
+          <p>Разорённые французские изгнанники, живущие в скромной немецкой хижине. За их тихим бытом, музыкой и заботой друг о друге месяцами наблюдает из сарая Создание, черпая от них понятие о доброте, пока встреча лицом к лицу не оборачивается изгнанием.</p>
+        </li>
+        <li class="ref-card" id="safie">
+          <span class="ref-card__role">Невеста Феликса Де Ласи</span>
+          <h3>Сафи</h3>
+          <p>Смелая девушка, дочь турка и христианки-арабки, бежавшая от деспотизма отца ради свободной жизни в Европе. Уроки французского языка, которые Феликс даёт ей по книге Вольнея, позволяют Созданию овладеть речью и чтением.</p>
+        </li>
+        <li class="ref-card" id="saville">
+          <span class="ref-card__role">Сестра Роберта Уолтона</span>
+          <h3>Маргарет Сэвилл</h3>
+          <p>Безмолвный адресат всех писем, обрамляющих роман. Живёт в Англии, воплощая голос домашнего покоя и осторожности, от которого бегут оба искателя — и Уолтон, и Виктор. Её инициалы (M. S.) совпадают с инициалами самой Мэри Шелли (Mary Shelley).</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="ref-section">
+      <h2>География и понятия романа</h2>
+      <ul class="ref-grid">
+        <li class="ref-card" id="geneva">
+          <span class="ref-card__role">Швейцарская республика</span>
+          <h3>Женева и Бельрив</h3>
+          <p>Родной город Франкенштейнов, символ просвещённого республиканского порядка, семейного тепла и величественной природы Альп, куда Виктор возвращается с тяжестью тайны на душе.</p>
+        </li>
+        <li class="ref-card" id="ingolstadt">
+          <span class="ref-card__role">Университетский город в Баварии</span>
+          <h3>Ингольштадт</h3>
+          <p>Место учёбы Виктора и чердачной мастерской, где в унылую ноябрьскую ночь была вложена искра жизни в его Создание. В эпоху Мэри Шелли Ингольштадт также ассоциировался с тайными философскими обществами Просвещения.</p>
+        </li>
+        <li class="ref-card" id="chamonix">
+          <span class="ref-card__role">Альпийский ледник у подножия Монблана</span>
+          <h3>Шамони и Мер-де-Глас</h3>
+          <p>Величественная ледяная пустыня, где творец и творение впервые вступают в долгий разговор на равных. Ледяные скалы здесь служат безмолвными свидетелями их нравственного поединка.</p>
+        </li>
+        <li class="ref-card" id="orkneys">
+          <span class="ref-card__role">Северный архипелаг Шотландии</span>
+          <h3>Оркнейские острова</h3>
+          <p>Пустынный, продуваемый ветрами край, где Виктор в уединённой рыбацкой хижине начинает и затем в ужасе разрывает на части второе, женское создание.</p>
+        </li>
+        <li class="ref-card" id="arctic">
+          <span class="ref-card__role">Предел обитаемого мира</span>
+          <h3>Петербург, Архангельск и Арктика</h3>
+          <p>Маршрут полярной экспедиции Уолтона и финальной погони Виктора. Бескрайние дрейфующие льды становятся метафорой полного отрыва человека от земли и человеческого тепла.</p>
+        </li>
+        <li class="ref-card" id="prometheus">
+          <span class="ref-card__role">Ключ к подзаголовку романа</span>
+          <h3>Миф о Прометее</h3>
+          <p>Подзаголовок «Современный Прометей» соединяет античный миф о титане, вылепившем людей из глины и похитившем для них небесный огонь (версия Овидия), с образом бунтаря, принявшего вечную муку за дерзновенный дар человечеству.</p>
+        </li>
+        <li class="ref-card" id="galvanism">
+          <span class="ref-card__role">Научный фон начала XIX века</span>
+          <h3>Гальванизм и электричество</h3>
+          <p>Открытия Луиджи Гальвани и опыты Джованни Альдини (1803), вызывавшие сокращение мышц у мёртвых тел электрическим током, породили в эпоху романтизма живую дискуссию: является ли электричество самой субстанцией жизни.</p>
+        </li>
+      </ul>
+    </section>
+
+    <div class="ref-section">
+      <nav class="chapter-pager" aria-label="Навигация">
+        <a class="pager-card" href="index.html">
+          <span class="pager-card__dir">← В начало</span>
+          <span class="pager-card__label">Оглавление книги</span>
+        </a>
+        <a class="pager-card pager-card--center" href="letter-1.html">Начать чтение</a>
+        <a class="pager-card pager-card--next" href="about.html">
+          <span class="pager-card__dir">Далее →</span>
+          <span class="pager-card__label">О романе и изданиях</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div>«Франкенштейн, или Современный Прометей» — Мэри Шелли (1818 / 1831). Издание в четырёх письмах, двадцати четырёх главах и послесловии.</div>
+      <div class="site-footer__links">
+        <a href="index.html">Оглавление</a>
+        <a href="letter-1.html">Начать чтение</a>
+        <a href="characters.html">Герои и места</a>
+        <a href="about.html">О романе</a>
+        <a href="epilogue.html">Послесловие</a>
+      </div>
+      <div>Настройки темы, шрифт, закладки и лента прогресса сохраняются локально в вашем браузере и работают автономно.</div>
+    </div>
+  </footer>
+  <script src="js/reader.js" defer></script>
+</body>
+</html>

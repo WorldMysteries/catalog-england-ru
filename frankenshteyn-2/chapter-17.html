@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Глава XVII. Требование спутницы — Франкенштейн — Мэри Шелли</title>
+  <meta name="description" content="Потрясённый рассказом, Виктор поначалу отказывается создавать второе существо, но поддаётся красноречивым уговорам и даёт обещание при условии вечного удаления Создания из Европы." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var raw = localStorage.getItem("frankenstein_prefs_v1");
+        if (!raw) return;
+        var p = JSON.parse(raw);
+        var r = document.documentElement;
+        if (p.theme) r.setAttribute("data-theme", p.theme);
+        if (p.font) r.setAttribute("data-font", p.font);
+        if (p.leading) r.setAttribute("data-leading", p.leading);
+        if (p.size) r.style.setProperty("--reader-size", Math.min(23, Math.max(16, Number(p.size) || 19)) + "px");
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles/book.css" />
+</head>
+<body>
+  <div class="read-progress" aria-hidden="true"><div class="read-progress__fill" id="read-progress-fill"></div></div>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-brand" href="index.html">
+        <span class="site-brand__mark">Франкенштейн</span>
+        <span class="site-brand__author">Мэри Шелли</span>
+      </a>
+
+      <div class="header-actions">
+        <nav class="header-nav" aria-label="Разделы издания">
+          <a class="nav-link" href="index.html">Оглавление</a>
+          <a class="nav-link" href="characters.html">Герои и места</a>
+          <a class="nav-link" href="about.html">О романе</a>
+        </nav>
+
+        <button type="button" class="icon-btn" data-open-drawer aria-label="Открыть содержание">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="14" y2="18"/></svg>
+          <span class="icon-btn__label">Содержание</span>
+        </button>
+
+        <button type="button" class="icon-btn" data-toggle-bookmark data-header-bookmark aria-pressed="false" aria-label="Добавить в закладки">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          <span class="icon-btn__label" data-bm-label>В закладки</span>
+        </button>
+
+        <button type="button" class="icon-btn" data-popover-target="bookmarks-popover" aria-expanded="false" aria-label="Мои закладки">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 4h11a2 2 0 0 1 2 2v14l-7.5-4.5L3 20V6a2 2 0 0 1 2-2z"/></svg>
+          <span class="icon-btn__label">Закладки</span>
+        </button>
+
+        <button type="button" class="icon-btn" data-popover-target="settings-popover" aria-expanded="false" aria-label="Настройки чтения">
+          <span style="font-family: var(--display-font); font-weight: 700; font-size: 0.95rem;">Тт</span>
+          <span class="icon-btn__label">Вид</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="reader-popover" id="settings-popover" role="dialog" aria-label="Настройки чтения">
+    <p class="popover-title">Настройки чтения</p>
+    <div class="setting-row">
+      <span class="setting-label">Тема страницы</span>
+      <div class="segmented">
+        <button type="button" class="seg-btn" data-set-theme="paper"><span class="theme-chip"><span class="theme-dot theme-dot--paper"></span>Бумага</span></button>
+        <button type="button" class="seg-btn" data-set-theme="sepia"><span class="theme-chip"><span class="theme-dot theme-dot--sepia"></span>Сепия</span></button>
+        <button type="button" class="seg-btn" data-set-theme="night"><span class="theme-chip"><span class="theme-dot theme-dot--night"></span>Ночь</span></button>
+      </div>
+    </div>
+    <div class="setting-row">
+      <span class="setting-label">Размер шрифта</span>
+      <div class="font-size-bar">
+        <button type="button" class="seg-btn" data-size-delta="-1" aria-label="Уменьшить шрифт">A−</button>
+        <span class="font-size-val" id="font-size-val">19 px</span>
+        <button type="button" class="seg-btn" data-size-delta="1" aria-label="Увеличить шрифт">A+</button>
+      </div>
+    </div>
+    <div class="setting-row">
+      <span class="setting-label">Шрифт текста</span>
+      <div class="segmented">
+        <button type="button" class="seg-btn" data-set-font="serif">Антиква</button>
+        <button type="button" class="seg-btn" data-set-font="sans">Гротеск</button>
+      </div>
+    </div>
+    <div class="setting-row">
+      <span class="setting-label">Междустрочный интервал</span>
+      <div class="segmented">
+        <button type="button" class="seg-btn" data-set-leading="compact">Компактный</button>
+        <button type="button" class="seg-btn" data-set-leading="relaxed">Свободный</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="reader-popover" id="bookmarks-popover" role="dialog" aria-label="Сохранённые закладки">
+    <p class="popover-title">Сохранённые закладки</p>
+    <ul class="bookmark-list" id="bookmark-list"></ul>
+  </div>
+
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="toc-drawer" id="toc-drawer" aria-hidden="true" aria-label="Содержание книги">
+    <div class="toc-drawer__head">
+      <h2 class="toc-drawer__title">Содержание</h2>
+      <button type="button" class="icon-btn" data-close-drawer aria-label="Закрыть содержание">✕</button>
+    </div>
+    <div class="toc-drawer__body" id="toc-drawer-body"></div>
+  </aside>
+  <main class="page-main" data-page="chapter-17">
+    <article class="chapter-shell">
+      <div class="chapter-crumbs">
+        <div class="chapter-crumbs__path">
+          <a href="index.html">Оглавление</a>
+          <span aria-hidden="true">/</span>
+          <span>Том III · Преследование и северный финал</span>
+        </div>
+        <div class="chapter-meta-pills">
+          <span class="toc-badge">4 мин чтения</span>
+          <span class="toc-badge">21 из 29</span>
+        </div>
+      </div>
+
+      <header class="chapter-head">
+        <p class="chapter-kicker">Том III · Преследование и северный финал</p>
+        <h1 class="chapter-title">Глава XVII. Колебания творца и вынужденное согласие</h1>
+        <p class="chapter-dateline">Том III · Хижина на краю ледника</p>
+        <blockquote class="chapter-epigraph">«Я зол потому, что я несчастен. Разве я не имею права на крупицу сочувствия?»</blockquote>
+      </header>
+
+      <div class="reading-prose">
+        <p class="has-dropcap">Рассказ умолк, и в маленькой горной хижине повисла гнетущая тишина. Я сидел неподвижно, раздавленный противоречивыми чувствами: во мне кипели отвращение к убийце брата и невольное сострадание к этому искалеченному уму, обделённому даже тенью ласки. На его просьбу создать женщину, столь же уродливую и отверженную, я поначалу ответил яростным отказом: неужели я осмелюсь удвоить зло и выпустить на землю двоих демонов?</p>
+        <p>Но Создание вновь заговорило с пугающей рассудительностью. Оно не требовало любви людей — оно просило лишь равного себе товарища в изгнании. «Позволь мне, — воскликнуло оно, — обрести существо, которое не отшатнётся от меня с омерзением! Мы переселимся в непроходимые пустыни Южной Америки, будем питаться плодами и кореньями, не тронем ни одного живого создания. Мои пороки — плод навязанного мне одиночества; раздели его со мной — и я стану кроток».</p>
+        <p>Впервые содрогнувшись от мысли, что именно я несу ответственность за все его муки, я заколебался. Если в его силах обрести мир, имею ли я право отказать? К тому же отказ означал немедленную месть: он поклялся не оставлять ни одного дорогого мне человека в живых, если я отвергну его условие.</p>
+        <p>Наконец я дал согласие, взяв с него торжественную клятву навсегда покинуть пределы Европы, едва получит спутницу. В глазах чудовища вспыхнуло неистовое ликование; оно пообещало незримо следить за моей работой и вновь с нечеловеческой лёгкостью скрылось среди снежных вершин. Я спустился в долину подавленный и обессилевший — впереди меня ждало новое, ещё более жуткое преступление против собственной совести.</p>
+      </div>
+
+      <div class="chapter-ornament" aria-hidden="true">✦ ✦ ✦</div>
+
+      <section class="chapter-extras" aria-label="Материалы к главе">
+        <div class="extra-box">
+          <h2 class="extra-box__title">Ключевая сцена</h2>
+          <p>«„Клянусь солнцем и небом, дай мне спутницу — и я навсегда исчезну из глаз человечества! Откажешь — и я стану тенью твоего проклятия до последней капли твоей крови“».</p>
+        </div>
+
+        <div class="extra-box">
+          <h2 class="extra-box__title">Действующие лица и места</h2>
+          <div class="cast-chips">
+            <a class="cast-chip" href="characters.html#victor">Виктор Франкенштейн</a>
+            <a class="cast-chip" href="characters.html#creature">Создание</a>
+            <a class="cast-chip" href="characters.html#chamonix">Шамони и Мер-де-Глас</a>
+          </div>
+        </div>
+
+        <div class="extra-box">
+          <h2 class="extra-box__title">Заметка на полях</h2>
+          <p>Спор Виктора и Создания о сотворении «Евы» — одна из самых напряжённых этических дискуссий в книге. Виктор соглашается из смеси вины и страха, ещё не предчувствуя, к какой катастрофе приведёт его попытка откупиться новым экспериментом.</p>
+        </div>
+      </section>
+
+      <div class="chapter-actions-bar">
+        <div class="chapter-actions-bar__group">
+          <button type="button" class="icon-btn" data-toggle-bookmark aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+            <span data-bm-label>В закладки</span>
+          </button>
+          <button type="button" class="icon-btn" data-toggle-read aria-pressed="false">
+            <span data-read-label>Отметить прочитанной</span>
+          </button>
+        </div>
+        <button type="button" class="icon-btn" data-open-drawer>Открыть содержание</button>
+      </div>
+
+      <nav class="chapter-pager" aria-label="Переход между главами">
+        <a class="pager-card pager-card--prev" data-nav="prev" href="chapter-16.html">
+          <span class="pager-card__dir">← Предыдущая</span>
+          <span class="pager-card__label">Глава XVI. Пожар и клятва мести</span>
+        </a>
+        <a class="pager-card pager-card--center" href="index.html">Оглавление</a>
+        <a class="pager-card pager-card--next" data-nav="next" href="chapter-18.html">
+          <span class="pager-card__dir">Следующая →</span>
+          <span class="pager-card__label">Глава XVIII. Дорога в Англию</span>
+        </a>
+      </nav>
+
+      <p class="kbd-hint">Клавиши: <kbd>←</kbd> <kbd>→</kbd> перелистывание, <kbd>B</kbd> закладка, <kbd>Esc</kbd> закрыть панель</p>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div>«Франкенштейн, или Современный Прометей» — Мэри Шелли (1818 / 1831). Издание в четырёх письмах, двадцати четырёх главах и послесловии.</div>
+      <div class="site-footer__links">
+        <a href="index.html">Оглавление</a>
+        <a href="letter-1.html">Начать чтение</a>
+        <a href="characters.html">Герои и места</a>
+        <a href="about.html">О романе</a>
+        <a href="epilogue.html">Послесловие</a>
+      </div>
+      <div>Настройки темы, шрифт, закладки и лента прогресса сохраняются локально в вашем браузере и работают автономно.</div>
+    </div>
+  </footer>
+  <script src="js/reader.js" defer></script>
+</body>
+</html>

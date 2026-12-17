@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Глава XXIV. Погоня на север — Франкенштейн — Мэри Шелли</title>
+  <meta name="description" content="Погоня приводит Виктора через русские степи к Северному Ледовитому океану; на борту корабля Уолтона он умирает, а Создание приходит проститься с творцом и уходит в полярную тьму." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var raw = localStorage.getItem("frankenstein_prefs_v1");
+        if (!raw) return;
+        var p = JSON.parse(raw);
+        var r = document.documentElement;
+        if (p.theme) r.setAttribute("data-theme", p.theme);
+        if (p.font) r.setAttribute("data-font", p.font);
+        if (p.leading) r.setAttribute("data-leading", p.leading);
+        if (p.size) r.style.setProperty("--reader-size", Math.min(23, Math.max(16, Number(p.size) || 19)) + "px");
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles/book.css" />
+</head>
+<body>
+  <div class="read-progress" aria-hidden="true"><div class="read-progress__fill" id="read-progress-fill"></div></div>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-brand" href="index.html">
+        <span class="site-brand__mark">Франкенштейн</span>
+        <span class="site-brand__author">Мэри Шелли</span>
+      </a>
+
+      <div class="header-actions">
+        <nav class="header-nav" aria-label="Разделы издания">
+          <a class="nav-link" href="index.html">Оглавление</a>
+          <a class="nav-link" href="characters.html">Герои и места</a>
+          <a class="nav-link" href="about.html">О романе</a>
+        </nav>
+
+        <button type="button" class="icon-btn" data-open-drawer aria-label="Открыть содержание">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="14" y2="18"/></svg>
+          <span class="icon-btn__label">Содержание</span>
+        </button>
+
+        <button type="button" class="icon-btn" data-toggle-bookmark data-header-bookmark aria-pressed="false" aria-label="Добавить в закладки">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          <span class="icon-btn__label" data-bm-label>В закладки</span>
+        </button>
+
+        <button type="button" class="icon-btn" data-popover-target="bookmarks-popover" aria-expanded="false" aria-label="Мои закладки">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 4h11a2 2 0 0 1 2 2v14l-7.5-4.5L3 20V6a2 2 0 0 1 2-2z"/></svg>
+          <span class="icon-btn__label">Закладки</span>
+        </button>
+
+        <button type="button" class="icon-btn" data-popover-target="settings-popover" aria-expanded="false" aria-label="Настройки чтения">
+          <span style="font-family: var(--display-font); font-weight: 700; font-size: 0.95rem;">Тт</span>
+          <span class="icon-btn__label">Вид</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="reader-popover" id="settings-popover" role="dialog" aria-label="Настройки чтения">
+    <p class="popover-title">Настройки чтения</p>
+    <div class="setting-row">
+      <span class="setting-label">Тема страницы</span>
+      <div class="segmented">
+        <button type="button" class="seg-btn" data-set-theme="paper"><span class="theme-chip"><span class="theme-dot theme-dot--paper"></span>Бумага</span></button>
+        <button type="button" class="seg-btn" data-set-theme="sepia"><span class="theme-chip"><span class="theme-dot theme-dot--sepia"></span>Сепия</span></button>
+        <button type="button" class="seg-btn" data-set-theme="night"><span class="theme-chip"><span class="theme-dot theme-dot--night"></span>Ночь</span></button>
+      </div>
+    </div>
+    <div class="setting-row">
+      <span class="setting-label">Размер шрифта</span>
+      <div class="font-size-bar">
+        <button type="button" class="seg-btn" data-size-delta="-1" aria-label="Уменьшить шрифт">A−</button>
+        <span class="font-size-val" id="font-size-val">19 px</span>
+        <button type="button" class="seg-btn" data-size-delta="1" aria-label="Увеличить шрифт">A+</button>
+      </div>
+    </div>
+    <div class="setting-row">
+      <span class="setting-label">Шрифт текста</span>
+      <div class="segmented">
+        <button type="button" class="seg-btn" data-set-font="serif">Антиква</button>
+        <button type="button" class="seg-btn" data-set-font="sans">Гротеск</button>
+      </div>
+    </div>
+    <div class="setting-row">
+      <span class="setting-label">Междустрочный интервал</span>
+      <div class="segmented">
+        <button type="button" class="seg-btn" data-set-leading="compact">Компактный</button>
+        <button type="button" class="seg-btn" data-set-leading="relaxed">Свободный</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="reader-popover" id="bookmarks-popover" role="dialog" aria-label="Сохранённые закладки">
+    <p class="popover-title">Сохранённые закладки</p>
+    <ul class="bookmark-list" id="bookmark-list"></ul>
+  </div>
+
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="toc-drawer" id="toc-drawer" aria-hidden="true" aria-label="Содержание книги">
+    <div class="toc-drawer__head">
+      <h2 class="toc-drawer__title">Содержание</h2>
+      <button type="button" class="icon-btn" data-close-drawer aria-label="Закрыть содержание">✕</button>
+    </div>
+    <div class="toc-drawer__body" id="toc-drawer-body"></div>
+  </aside>
+  <main class="page-main" data-page="chapter-24">
+    <article class="chapter-shell">
+      <div class="chapter-crumbs">
+        <div class="chapter-crumbs__path">
+          <a href="index.html">Оглавление</a>
+          <span aria-hidden="true">/</span>
+          <span>Том III · Преследование и северный финал</span>
+        </div>
+        <div class="chapter-meta-pills">
+          <span class="toc-badge">7 мин чтения</span>
+          <span class="toc-badge">28 из 29</span>
+        </div>
+      </div>
+
+      <header class="chapter-head">
+        <p class="chapter-kicker">Том III · Преследование и северный финал</p>
+        <h1 class="chapter-title">Глава XXIV. Погоня через Россию и последний голос среди льдов</h1>
+        <p class="chapter-dateline">Том III · Дневник Уолтона, 26 августа — 12 сентября</p>
+        <blockquote class="chapter-epigraph">«Будьте спокойны в вашем честолюбии, Уолтон: уходите от этих проклятых льдов живым!»</blockquote>
+      </header>
+
+      <div class="reading-prose">
+        <p class="has-dropcap">В последний раз навестив могилы отца, Уильяма и Элизабет на женевском кладбище, я поклялся над прахом близких преследовать демона до края земли. Он и не скрывался: напротив, словно издеваясь надо мной, он оставлял мне на камнях и деревьях надписи с призывом идти следом и даже подбрасывал пищу, чтобы я не умер прежде времени. Через берега Средиземноморья и Чёрного моря, через дикие равнины России и татарские степи я гнался за ним месяцы напролёт, пока не увидел бесконечную ледяную пустыню севера.</p>
+        <p>На берегу Северного океана я купил собачью упряжку и выехал прямо на замёрзшее море. В последний день, когда я уже почти нагнал нартами своего врага, льдина подо мной со страшным треском раскололась, отрезав путь широкой полыньёй — и в этот миг мне встретился ваш корабль, Уолтон. Теперь моя повесть окончена; силы мои иссякли, но я заклинаю вас: если я умру раньше, чем убью его, не оставляйте этого чудовища в живых!</p>
+        <p>На этом месте, дорогая Маргарет, я, Роберт Уолтон, вновь беру перо. Все эти недели я записывал рассказ умирающего Франкенштейна слово в слово и сам видел письма Сафи и Феликса, подтверждавшие подлинность его исповеди. Между тем положение нашего судна стало отчаянным: льды сомкнулись, и делегация матросов потребовала повернуть домой, едва откроется проход. Потрясённый Франкенштейн поднялся с постели и бросил команде пламенную речь о чести и славе — но я, глядя в его угасающие глаза, всё же уступил просьбам людей, не пожелав губить живые души ради тщеславия.</p>
+        <p>12 сентября Виктор Франкенштейн тихо скончался, прошептав мне последнее предупреждение: избегать гордыни, хотя бы даже ради науки, и искать счастья в покое. В ту же ночь из каюты, где лежал покойный, донёсся глухой, отчаянный стон. Войдя туда со свечой, я замер: над гробом склонилось то самое чудовище, страшное и величественное в своём горе. Увидев меня, оно не тронулось с места и заговорило, обращаясь к безмолвному телу: «И ты погиб, мой творец, и мне больше некого даже просить о прощении!»</p>
+        <p>С болью и глубоким раскаянием Создание призналось мне, что каждое преступление жгло его душу хуже адского пламени, но оно было бессильно вырваться из круга ненависти. Теперь, когда творец мёртв, окончена и его мука: «Я отправлюсь к самому Северному полюсу, сложу погребальный костёр и обращу своё жалкое тело в пепел, чтобы никто никогда не познал тайны моего появления!» Выпрыгнув через иллюминатор каюты, исполин легко ступил на дрейфующую льдину — и вскоре волны унесли его во мрак и северную даль.</p>
+      </div>
+
+      <div class="chapter-ornament" aria-hidden="true">✦ ✦ ✦</div>
+
+      <section class="chapter-extras" aria-label="Материалы к главе">
+        <div class="extra-box">
+          <h2 class="extra-box__title">Ключевая сцена</h2>
+          <p>«„Не бойся, я не причиню зла никому из вас. Настал последний час моей жизни: я ухожу на самый север, чтобы взойти на погребальный костёр — и пусть ветер унесёт мой пепел над ледяным морем!“ — И волны унесли его во тьму и даль».</p>
+        </div>
+
+        <div class="extra-box">
+          <h2 class="extra-box__title">Действующие лица и места</h2>
+          <div class="cast-chips">
+            <a class="cast-chip" href="characters.html#walton">Роберт Уолтон</a>
+            <a class="cast-chip" href="characters.html#victor">Виктор Франкенштейн</a>
+            <a class="cast-chip" href="characters.html#creature">Создание</a>
+            <a class="cast-chip" href="characters.html#arctic">Северный Ледовитый океан</a>
+          </div>
+        </div>
+
+        <div class="extra-box">
+          <h2 class="extra-box__title">Заметка на полях</h2>
+          <p>Завершающая глава зеркально возвращает нас в эпистолярную рамку Уолтона: если Виктор в последнем слове всё ещё колебался между раскаянием и призывом к славе, то сам Уолтон всё же поворачивает корабль к живым людям, извлекая урок, которого не сумел усвоить Франкенштейн.</p>
+        </div>
+      </section>
+
+      <div class="chapter-actions-bar">
+        <div class="chapter-actions-bar__group">
+          <button type="button" class="icon-btn" data-toggle-bookmark aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+            <span data-bm-label>В закладки</span>
+          </button>
+          <button type="button" class="icon-btn" data-toggle-read aria-pressed="false">
+            <span data-read-label>Отметить прочитанной</span>
+          </button>
+        </div>
+        <button type="button" class="icon-btn" data-open-drawer>Открыть содержание</button>
+      </div>
+
+      <nav class="chapter-pager" aria-label="Переход между главами">
+        <a class="pager-card pager-card--prev" data-nav="prev" href="chapter-23.html">
+          <span class="pager-card__dir">← Предыдущая</span>
+          <span class="pager-card__label">Глава XXIII. Брачная ночь</span>
+        </a>
+        <a class="pager-card pager-card--center" href="index.html">Оглавление</a>
+        <a class="pager-card pager-card--next" data-nav="next" href="epilogue.html">
+          <span class="pager-card__dir">Следующая →</span>
+          <span class="pager-card__label">Послесловие. Вилла Диодати и миф</span>
+        </a>
+      </nav>
+
+      <p class="kbd-hint">Клавиши: <kbd>←</kbd> <kbd>→</kbd> перелистывание, <kbd>B</kbd> закладка, <kbd>Esc</kbd> закрыть панель</p>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div>«Франкенштейн, или Современный Прометей» — Мэри Шелли (1818 / 1831). Издание в четырёх письмах, двадцати четырёх главах и послесловии.</div>
+      <div class="site-footer__links">
+        <a href="index.html">Оглавление</a>
+        <a href="letter-1.html">Начать чтение</a>
+        <a href="characters.html">Герои и места</a>
+        <a href="about.html">О романе</a>
+        <a href="epilogue.html">Послесловие</a>
+      </div>
+      <div>Настройки темы, шрифт, закладки и лента прогресса сохраняются локально в вашем браузере и работают автономно.</div>
+    </div>
+  </footer>
+  <script src="js/reader.js" defer></script>
+</body>
+</html>
