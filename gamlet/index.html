@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Гамлет — Уильям Шекспир — многостраничное издание</title>
+    <meta
+      name="description"
+      content="Трагедия Уильяма Шекспира «Гамлет, принц датский»: пять актов, двадцать сцен, ключевые монологи, словарь героев и мест Эльсинора, три темы для комфортного чтения."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("hamlet_theme_v1") || "paper";
+          document.documentElement.setAttribute("data-theme", t);
+          var f = localStorage.getItem("hamlet_font_v1");
+          if (f) document.documentElement.style.setProperty("--reader-size", f + "px");
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="reader.js" defer></script>
+  </head>
+  <body data-page-type="index" data-scene-title="Оглавление">
+    <div class="progress-ribbon" aria-hidden="true">
+      <div class="progress-ribbon__bar"></div>
+    </div>
+
+    <header class="topbar">
+      <div class="topbar__inner">
+        <div class="topbar__brand">
+          <a class="brand-link" href="index.html">
+            <svg class="brand-crest" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <path d="M4 17h16l-1.5-8.5-4 3.5L12 5.5 9.5 12l-4-3.5L4 17z" />
+              <path d="M5 20h14" />
+            </svg>
+            <span>Гамлет</span>
+          </a>
+          <span class="topbar__crumb">Оглавление</span>
+        </div>
+
+        <div class="topbar__controls">
+          <nav class="nav-links" aria-label="Разделы издания">
+            <a href="index.html" aria-current="page">Оглавление</a>
+            <a href="personazhi.html">Герои и места</a>
+            <a href="o-knige.html">О трагедии</a>
+          </nav>
+
+          <div class="ctrl-group" role="group" aria-label="Размер шрифта">
+            <button type="button" class="ctrl-btn" data-font-dec title="Уменьшить шрифт">А−</button>
+            <span class="ctrl-btn" data-font-label aria-live="polite" style="cursor:default;">100%</span>
+            <button type="button" class="ctrl-btn" data-font-inc title="Увеличить шрифт">А+</button>
+          </div>
+
+          <div class="ctrl-group" role="group" aria-label="Тема чтения">
+            <button type="button" class="ctrl-btn" data-set-theme="paper" title="Светлая бумага">
+              <span class="theme-dot theme-dot--paper"></span> Бумага
+            </button>
+            <button type="button" class="ctrl-btn" data-set-theme="sepia" title="Тёплый пергамент">
+              <span class="theme-dot theme-dot--sepia"></span> Сепия
+            </button>
+            <button type="button" class="ctrl-btn" data-set-theme="night" title="Ночной режим">
+              <span class="theme-dot theme-dot--night"></span> Ночь
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <section class="hero">
+        <div>
+          <p class="hero__author">Уильям Шекспир · 1600–1601</p>
+          <h1 class="hero__title">Трагедия о Гамлете, принце датском</h1>
+          <p class="hero__subtitle">
+            Полное многостраничное читательское издание: двадцать сцен в пяти актах — от ночного дозора
+            на стенах Эльсинора до тишины после поединка — и послесловие о судьбе трагедии. Сценическое
+            изложение сочетается с ключевыми монологами, комментариями и словарём героев.
+          </p>
+          <blockquote class="hero__epigraph">
+            «Есть многое на свете, друг Горацио, что и не снилось нашим мудрецам…»
+            <cite>Акт I, сцена 5 · На крепостном валу Эльсинора</cite>
+          </blockquote>
+          <div class="hero__actions">
+            <a class="btn-primary" href="act1-1.html">Начать чтение — Акт I, сцена 1 →</a>
+            <a class="btn-secondary" href="personazhi.html">Действующие лица и места</a>
+          </div>
+        </div>
+
+        <figure class="hero__art">
+          <svg
+            viewBox="0 0 420 300"
+            role="img"
+            aria-label="Эльсинор под луной: зубчатая стена, морские волны, корона и рапира"
+          >
+            <rect x="0" y="0" width="420" height="300" rx="8" fill="var(--bg-elev)" />
+            <!-- Луна и звёзды -->
+            <circle cx="322" cy="64" r="24" fill="var(--accent)" opacity="0.22" />
+            <path
+              d="M327 42a22 22 0 1 0 18 35 18 18 0 1 1-18-35z"
+              fill="var(--accent)"
+              opacity="0.85"
+            />
+            <circle cx="76" cy="54" r="2" fill="var(--text-muted)" />
+            <circle cx="136" cy="40" r="1.5" fill="var(--text-muted)" />
+            <circle cx="212" cy="62" r="2" fill="var(--text-muted)" />
+            <circle cx="268" cy="38" r="1.5" fill="var(--text-muted)" />
+
+            <!-- Море Зунда -->
+            <path
+              d="M0 218 Q70 208 140 218 T280 218 T420 218 V300 H0 Z"
+              fill="var(--border)"
+              opacity="0.45"
+            />
+            <path
+              d="M24 242 Q90 234 156 242 T290 242 T400 242"
+              fill="none"
+              stroke="var(--text-muted)"
+              stroke-width="1.2"
+              opacity="0.5"
+            />
+
+            <!-- Замок Эльсинор -->
+            <path
+              d="M38 220 V132 H62 V116 H78 V132 H96 V116 H112 V132 H138 V96 H156 V80 H172 V96 H190 V80 H206 V96 H226 V136 H252 V120 H268 V136 H292 V220 Z"
+              fill="var(--bg-card)"
+              stroke="var(--text)"
+              stroke-width="1.6"
+              stroke-linejoin="round"
+            />
+            <!-- Окна замка -->
+            <path d="M168 128 a10 14 0 0 1 20 0 v24 h-20 z" fill="var(--accent)" opacity="0.75" />
+            <path d="M78 160 a7 10 0 0 1 14 0 v18 h-14 z" fill="var(--text-muted)" opacity="0.45" />
+            <path d="M244 162 a7 10 0 0 1 14 0 v18 h-14 z" fill="var(--text-muted)" opacity="0.45" />
+
+            <!-- Тень Призрака на стене -->
+            <g opacity="0.82">
+              <circle cx="105" cy="103" r="6" fill="var(--accent)" />
+              <path d="M97 132 L100 110 H110 L114 132 Z" fill="var(--accent)" />
+            </g>
+
+            <!-- Корона и рапира на переднем плане -->
+            <g transform="translate(272, 232)">
+              <path
+                d="M12 34 L20 12 L34 24 L46 8 L58 24 L72 12 L80 34 Z"
+                fill="var(--bg-card)"
+                stroke="var(--accent)"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+              />
+              <line x1="12" y1="39" x2="80" y2="39" stroke="var(--accent)" stroke-width="2" />
+            </g>
+            <g transform="translate(56, 255)">
+              <line x1="0" y1="14" x2="142" y2="-4" stroke="var(--text)" stroke-width="2" />
+              <line x1="22" y1="2" x2="26" y2="22" stroke="var(--accent)" stroke-width="2.4" />
+              <circle cx="0" cy="14" r="3.5" fill="var(--accent)" />
+            </g>
+          </svg>
+          <figcaption class="hero__caption">
+            Эльсинор: ночной дозор на стенах замка Кронборг
+          </figcaption>
+        </figure>
+      </section>
+
+      <div id="resume-host"></div>
+      <div id="bookmarks-host"></div>
+
+      <section class="toc-section" id="toc" aria-label="Оглавление по актам и сценам">
+        <!-- АКТ I -->
+        <div class="act-group">
+          <div class="act-group__header">
+            <h2 class="act-group__title">Акт I · Призрак и клятва</h2>
+            <span class="act-group__sub">5 сцен</span>
+          </div>
+          <ol class="toc-list">
+            <li>
+              <a class="toc-card" href="act1-1.html" data-toc-file="act1-1.html">
+                <span class="toc-card__title">Сцена 1. Крепостная стена Эльсинора: явление Призрака</span>
+                <span class="toc-card__meta">
+                  <span class="toc-badge" data-read-badge>~ 6 мин</span>
+                </span>
+                <p class="toc-card__desc">
+                  Полночь и смена караула: Бернардо, Марцелл и скептик Горацио видят безмолвную тень
+                  покойного короля в боевых доспехах. Первые крики петуха — и решение рассказать всё принцу.
+                </p>
+              </a>
+            </li>
+            <li>
+              <a class="toc-card" href="act1-2.html" data-toc-file="act1-2.html">
+                <span class="toc-card__title">Сцена 2. Тронный зал: свадьба и чёрный траур</span>
+                <span class="toc-card__meta">
+                  <span class="toc-badge" data-read-badge>~ 7 мин</span>
+                </span>
+                <p class="toc-card__desc">
+                  Тронная речь Клавдия о браке с вдовой брата и угрозе от молодого Фортинбраса.
+                  Гамлет в трауре, первый монолог отчаяния («О, если б этот плотный ком плоти…») и весть от Горацио.
+                </p>
+              </a>
+            </li>
+            <li>
+              <a class="toc-card" href="act1-3.html" data-toc-file="act1-3.html">
+                <span class="toc-card__title">Сцена 3. Дом Полония: прощание и наставления</span>
+                <span class="toc-card__meta">
+                  <span class="toc-badge" data-read-badge>~ 5 мин</span>
+                </span>
+                <p class="toc-card__desc">
+                  Лаэрт перед отплытием во Францию предостерегает Офелию от любви принца; Полоний
+                  провожает сына знаменитыми советами и приказывает дочери отвергнуть Гамлета.
+                </p>
+              </a>
+            </li>
+            <li>
+              <a class="toc-card" href="act1-4.html" data-toc-file="act1-4.html">
+                <span class="toc-card__title">Сцена 4. Ночной вал: «Подгнило что-то в Датском королевстве»</span>
+                <span class="toc-card__meta">
+                  <span class="toc-badge" data-read-badge>~ 4 мин</span>
+                </span>
+                <p class="toc-card__desc">
+                  Шум королевской попойки доносится на морозную стену. Появляется Призрак и манит
+                  Гамлета на уединённую скалу; принц вырывается из рук друзей и идёт за тенью отца.
+                </p>
+              </a>
+            </li>
+            <li>
+              <a class="toc-card" href="act1-5.html" data-toc-file="act1-5.html">
+                <span class="toc-card__title">Сцена 5. Откровение Призрака: клятва на мече</span>
+                <span class="toc-card__meta">
+                  <span class="toc-badge" data-read-badge>~ 7 мин</span>
+                </span>
+                <p class="toc-card__desc">
+                  Тайна садового убийства ядом в ухо. Призыв к отмщению, призрачный голос из-под земли
+                  («Клянитесь!») и решение Гамлета надеть маску «притворного безумия».
+                </p>
+              </a>
+            </li>
+          </ol>
+        </div>
+
+        <!-- АКТ II -->
+        <div class="act-group">
+          <div class="act-group__header">
+            <h2 class="act-group__title">Акт II · Слежка и актёры</h2>
+            <span class="act-group__sub">2 сцены</span>
+          </div>
+          <ol class="toc-list">
+            <li>
+              <a class="toc-card" href="act2-1.html" data-toc-file="act2-1.html">
+                <span class="toc-card__title">Сцена 1. Соглядатай Рейнальдо и визит к Офелии</span>
+                <span class="toc-card__meta">
+                  <span class="toc-badge" data-read-badge>~ 5 мин</span>
+                </span>
+                <p class="toc-card__desc">
+                  Полоний учит слугу выведывать грешки Лаэрта в Париже через ложные слухи. Испуганная
+                  Офелия рассказывает о странном молчаливом приходе растерзанного Гамлета.
+                </p>
+              </a>
+            </li>
+            <li>
+              <a class="toc-card" href="act2-2.html" data-toc-file="act2-2.html">
+                <span class="toc-card__title">Сцена 2. Розенкранц, Гильденстерн и бродячие актёры</span>
+                <span class="toc-card__meta">
+                  <span class="toc-badge" data-read-badge>~ 9 мин</span>
+                </span>
+                <p class="toc-card__desc">
+                  «Слова, слова, слова», приезд университетских товарищей-шпионов, речь Первого актёра
+                  о Гекубе — и замысел Гамлета испытать совесть короля сценическим представлением.
+                </p>
+              </a>
+            </li>
+          </ol>
+        </div>
+
+        <!-- АКТ III -->
+        <div class="act-group">
+          <div class="act-group__header">
+            <h2 class="act-group__title">Акт III · Мышеловка и расплата</h2>
+            <span class="act-group__sub">4 сцены</span>
+          </div>
+          <ol class="toc-list">
+            <li>
+              <a class="toc-card" href="act3-1.html" data-toc-file="act3-1.html">
+                <span class="toc-card__title">Сцена 1. «Быть или не быть» и «Иди в монастырь»</span>
+                <span class="toc-card__meta">
+                  <span class="toc-badge" data-read-badge>~ 7 мин</span>
+                </span>
+                <p class="toc-card__desc">
+                  Король и Полоний прячутся за занавесом; Офелия с молитвенником ждёт принца.
+                  Главный монолог о жизни и смерти и яростный, полный боли разрыв с Офелией.
+                </p>
+              </a>
+            </li>
+            <li>
+              <a class="toc-card" href="act3-2.html" data-toc-file="act3-2.html">
+                <span class="toc-card__title">Сцена 2. «Мышеловка»: представление при дворе</span>
+                <span class="toc-card__meta">
+                  <span class="toc-badge" data-read-badge>~ 8 мин</span>
+                </span>
+                <p class="toc-card__desc">
+                  Наставления актёрам о мере в искусстве, пантомима и «Убийство Гонзаго».
+                  Клавдий вскакивает и требует огня — вина доказана; сцена с флейтой для Гильденстерна.
+                </p>
+              </a>
+            </li>
+            <li>
+              <a class="toc-card" href="act3-3.html" data-toc-file="act3-3.html">
+                <span class="toc-card__title">Сцена 3. Молитва Клавдия: несостоявшаяся месть</span>
+                <span class="toc-card__meta">
+                  <span class="toc-badge" data-read-badge>~ 5 мин</span>
+                </span>
+                <p class="toc-card__desc">
+                  Раскаявшийся, но не готовый отдать корону Клавдий падает на колени. Гамлет стоит
+                  за его спиной с обнажённым клинком — и убирает меч, не желая послать убийцу в рай.
+                </p>
+              </a>
+            </li>
+            <li>
+              <a class="toc-card" href="act3-4.html" data-toc-file="act3-4.html">
+                <span class="toc-card__title">Сцена 4. Покои королевы: убийство за ковром</span>
+                <span class="toc-card__meta">
+                  <span class="toc-badge" data-read-badge>~ 7 мин</span>
+                </span>
+                <p class="toc-card__desc">
+                  Удар шпагой сквозь аррас — и гибель Полония вместо короля. Жёсткая исповедь матери,
+                  второе явление Призрака и горькое прощание перед отправкой в Англию.
+                </p>
+              </a>
+            </li>
+          </ol>
+        </div>
+
+        <!-- АКТ IV -->
+        <div class="act-group">
+          <div class="act-group__header">
+            <h2 class="act-group__title">Акт IV · Изгнание, безумие и заговор</h2>
+            <span class="act-group__sub">7 сцен</span>
+          </div>
+          <ol class="toc-list">
+            <li>
+              <a class="toc-card" href="act4-1.html" data-toc-file="act4-1.html">
+                <span class="toc-card__title">Сцена 1. Ночное бегство: приказ о ссылке</span>
+                <span class="toc-card__meta">
+                  <span class="toc-badge" data-read-badge>~ 3 мин</span>
+                </span>
+                <p class="toc-card__desc">
+                  Гертруда доносит Клавдию о смерти Полония. Король решает немедленно выслать
+                  племянника за море, чтобы скрыть преступление от подданных.
+                </p>
+              </a>
+            </li>
+            <li>
+              <a class="toc-card" href="act4-2.html" data-toc-file="act4-2.html">
+                <span class="toc-card__title">Сцена 2. «Губка короля»: погоня по замку</span>
+                <span class="toc-card__meta">
+                  <span class="toc-badge" data-read-badge>~ 3 мин</span>
+                </span>
+                <p class="toc-card__desc">
+                  Спрятав тело Полония, Гамлет водит за нос Розенкранца и Гильденстерна,
+                  сравнивая придворных доносчиков с губкой, которую король выжмет досуха.
+                </p>
+              </a>
+            </li>
+            <li>
+              <a class="toc-card" href="act4-3.html" data-toc-file="act4-3.html">
+                <span class="toc-card__title">Сцена 3. «Съезд политических червей»: отплытие</span>
+                <span class="toc-card__meta">
+                  <span class="toc-badge" data-read-badge>~ 4 мин</span>
+                </span>
+                <p class="toc-card__desc">
+                  Мрачная игра слов о теле Полония и круговороте материи. За спиной принца Клавдий
+                  отправляет в Англию запечатанный приказ о его немедленной казни.
+                </p>
+              </a>
+            </li>
+            <li>
+              <a class="toc-card" href="act4-4.html" data-toc-file="act4-4.html">
+                <span class="toc-card__title">Сцена 4. Равнина в Дании: войско Фортинбраса</span>
+                <span class="toc-card__meta">
+                  <span class="toc-badge" data-read-badge>~ 4 мин</span>
+                </span>
+                <p class="toc-card__desc">
+                  По пути к кораблю Гамлет встречает армию норвежского принца, идущую воевать за
+                  клочок бесплодной польской земли, и упрекает себя за собственное промедление.
+                </p>
+              </a>
+            </li>
+            <li>
+              <a class="toc-card" href="act4-5.html" data-toc-file="act4-5.html">
+                <span class="toc-card__title">Сцена 5. Безумие Офелии и мятеж Лаэрта</span>
+                <span class="toc-card__meta">
+                  <span class="toc-badge" data-read-badge>~ 7 мин</span>
+                </span>
+                <p class="toc-card__desc">
+                  Горе сводит Офелию с ума: она поёт обрывки старинных песен и раздаёт цветы-символы.
+                  Ворвавшийся с толпой Лаэрт требует расплаты за убитого отца.
+                </p>
+              </a>
+            </li>
+            <li>
+              <a class="toc-card" href="act4-6.html" data-toc-file="act4-6.html">
+                <span class="toc-card__title">Сцена 6. Письмо от пиратов: возвращение принца</span>
+                <span class="toc-card__meta">
+                  <span class="toc-badge" data-read-badge>~ 3 мин</span>
+                </span>
+                <p class="toc-card__desc">
+                  Матросы приносят Горацио весть от Гамлета: во время абордажа пиратского судна
+                  принц оказался в плену у благородных разбойников и уже ступил на датский берег.
+                </p>
+              </a>
+            </li>
+            <li>
+              <a class="toc-card" href="act4-7.html" data-toc-file="act4-7.html">
+                <span class="toc-card__title">Сцена 7. Заговор отравленной рапиры и гибель Офелии</span>
+                <span class="toc-card__meta">
+                  <span class="toc-badge" data-read-badge>~ 6 мин</span>
+                </span>
+                <p class="toc-card__desc">
+                  Клавдий и Лаэрт сплетают тройную западню: незатупленный клинок, яд на острие и
+                  отравленный кубок. Входит королева с рассказом об иве у ручья и смерти Офелии.
+                </p>
+              </a>
+            </li>
+          </ol>
+        </div>
+
+        <!-- АКТ V -->
+        <div class="act-group">
+          <div class="act-group__header">
+            <h2 class="act-group__title">Акт V · Кладбище и тишина</h2>
+            <span class="act-group__sub">2 сцены</span>
+          </div>
+          <ol class="toc-list">
+            <li>
+              <a class="toc-card" href="act5-1.html" data-toc-file="act5-1.html">
+                <span class="toc-card__title">Сцена 1. Кладбище: «Увы, бедный Йорик!»</span>
+                <span class="toc-card__meta">
+                  <span class="toc-badge" data-read-badge>~ 7 мин</span>
+                </span>
+                <p class="toc-card__desc">
+                  Остроумные могильщики, череп королевского шута, похоронная процессия Офелии и
+                  схватка Гамлета с Лаэртом прямо в свежевырытой могиле.
+                </p>
+              </a>
+            </li>
+            <li>
+              <a class="toc-card" href="act5-2.html" data-toc-file="act5-2.html">
+                <span class="toc-card__title">Сцена 2. Зал состязаний: «Дальше — тишина»</span>
+                <span class="toc-card__meta">
+                  <span class="toc-badge" data-read-badge>~ 8 мин</span>
+                </span>
+                <p class="toc-card__desc">
+                  Рассказ о подмене королевского письма, жеманный Озрик, поединок на рапирах,
+                  случайный обмен клинками, гибель королевы, короля, Лаэрта и последний вздох принца.
+                </p>
+              </a>
+            </li>
+          </ol>
+        </div>
+
+        <!-- ПОСЛЕСЛОВИЕ -->
+        <div class="act-group">
+          <div class="act-group__header">
+            <h2 class="act-group__title">Послесловие</h2>
+            <span class="act-group__sub">текст, сцена и наследие</span>
+          </div>
+          <ol class="toc-list">
+            <li>
+              <a class="toc-card" href="epilogo.html" data-toc-file="epilogo.html">
+                <span class="toc-card__title">Послесловие. Судьба трагедии: версии, сцена, вечность</span>
+                <span class="toc-card__meta">
+                  <span class="toc-badge" data-read-badge>~ 6 мин</span>
+                </span>
+                <p class="toc-card__desc">
+                  Загадка трёх ранних изданий, от елизаветинского «Глобуса» до русских постановок
+                  Крэга и Станиславского, Козинцева и Любимова — почему Гамлет остаётся зеркалом эпох.
+                </p>
+              </a>
+            </li>
+          </ol>
+        </div>
+
+        <aside class="editorial-note">
+          <strong>Об этом издании:</strong> каждая сцена вынесена на отдельную страницу и объединяет
+          подробное драматургическое изложение действия, ключевые монологи и диалоги, список участников
+          и текстологические заметки. Для навигации между страницами можно также пользоваться
+          клавишами <strong>←</strong> и <strong>→</strong> на клавиатуре.
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div>
+          <strong>«Трагедия о Гамлете, принце датском»</strong> — Уильям Шекспир (ок. 1600–1601).
+        </div>
+        <div>
+          Темы оформления, размер шрифта, прочитанные сцены и закладки сохраняются в вашем браузере
+          и работают автономно.
+        </div>
+        <div class="site-footer__links">
+          <a href="index.html">Оглавление</a>
+          <a href="act1-1.html">Начать чтение</a>
+          <a href="personazhi.html">Герои и места</a>
+          <a href="o-knige.html">О трагедии</a>
+          <a href="epilogo.html">Послесловие</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>О трагедии — Гамлет — Уильям Шекспир</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("hamlet_theme_v1") || "paper";
+          document.documentElement.setAttribute("data-theme", t);
+          var f = localStorage.getItem("hamlet_font_v1");
+          if (f) document.documentElement.style.setProperty("--reader-size", f + "px");
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="reader.js" defer></script>
+  </head>
+  <body data-page-type="about" data-scene-title="О трагедии и издании">
+    <div class="progress-ribbon" aria-hidden="true"><div class="progress-ribbon__bar"></div></div>
+
+    <header class="topbar">
+      <div class="topbar__inner">
+        <div class="topbar__brand">
+          <a class="brand-link" href="index.html">
+            <svg class="brand-crest" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <path d="M4 17h16l-1.5-8.5-4 3.5L12 5.5 9.5 12l-4-3.5L4 17z" />
+              <path d="M5 20h14" />
+            </svg>
+            <span>Гамлет</span>
+          </a>
+          <span class="topbar__crumb">О трагедии</span>
+        </div>
+
+        <div class="topbar__controls">
+          <nav class="nav-links" aria-label="Разделы издания">
+            <a href="index.html">Оглавление</a>
+            <a href="personazhi.html">Герои и места</a>
+            <a href="o-knige.html" aria-current="page">О трагедии</a>
+          </nav>
+          <button type="button" class="ctrl-btn bookmark-btn" data-open-drawer>☰ Сцены</button>
+          <div class="ctrl-group" role="group" aria-label="Размер шрифта">
+            <button type="button" class="ctrl-btn" data-font-dec>А−</button>
+            <button type="button" class="ctrl-btn" data-font-inc>А+</button>
+          </div>
+          <div class="ctrl-group" role="group" aria-label="Тема чтения">
+            <button type="button" class="ctrl-btn" data-set-theme="paper" title="Бумага"><span class="theme-dot theme-dot--paper"></span></button>
+            <button type="button" class="ctrl-btn" data-set-theme="sepia" title="Сепия"><span class="theme-dot theme-dot--sepia"></span></button>
+            <button type="button" class="ctrl-btn" data-set-theme="night" title="Ночь"><span class="theme-dot theme-dot--night"></span></button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <article class="reader-column">
+        <header class="scene-header">
+          <div class="scene-header__kicker">
+            <span>Сведения об издании</span>
+          </div>
+          <h1 class="scene-header__title">О трагедии «Гамлет»: истоки, замысел и устройство книги</h1>
+          <p class="scene-header__place">
+            Уильям Шекспир · «The Tragical Historie of Hamlet, Prince of Denmarke» (ок. 1600–1601).
+          </p>
+        </header>
+
+        <div class="scene-prose">
+          <p class="has-dropcap">
+            «Гамлет» — самая объёмная пьеса Уильяма Шекспира и одна из вершин европейской
+            драматургии рубежа XVI–XVII веков. Написанная вскоре после открытия лондонского
+            театра «Глобус», трагедия мгновенно покорила современников, а заглавную роль
+            первым исполнил ведущий актёр шекспировской труппы Ричард Бёрбедж.
+          </p>
+
+          <h2>От средневековой саги к драме сознания</h2>
+          <p>
+            Сюжет о датском принце Амлете восходит к латинской хронике Саксона Грамматика
+            <em>«Деяния датчан»</em> (конец XII века), пересказанной в XVI столетии на
+            французском языке Франсуа де Бельфоре. В исходной легенде юный герой притворяется
+            слабоумным, чтобы усыпить бдительность дяди Фенгона, перехитрить его и сжечь
+            вражеский пиршественный зал. В 1580-е годы на лондонской сцене уже шла ныне
+            утраченная пьеса (исследователи условно называют её «Пра-Гамлетом», приписывая
+            Томасу Киду), где впервые появился призрак, кричащий: «Гамлет, отомсти!».
+          </p>
+          <p>
+            Гений Шекспира состоял в том, что он оставил узнаваемую канву триллера — с
+            призраками, отравлением, засадой и фехтованием, — но заменил прямолинейного мстителя
+            на тридцатилетнего интеллектуала эпохи Позднего Возрождения, для которого вопрос
+            «как сохранить чистоту совести, исполняя кровавый долг» оказывается важнее самого удара.
+          </p>
+
+          <h2>Как устроено это читательское издание</h2>
+          <p>
+            Трагедия разделена на двадцать сцен в пяти актах — каждая сцена вынесена на
+            отдельную страницу, чтобы чтение было неторопливым и сосредоточенным. На каждой
+            странице вы найдёте:
+          </p>
+          <ul>
+            <li>подробное литературное изложение действия сцены без пропуска важных поворотов;</li>
+            <li>выделенные ключевые монологи и диалоги в стихотворном и сценическом ритме;</li>
+            <li>ссылки на профили всех действующих лиц сцены;</li>
+            <li>сворачиваемый комментарий о психологии героев, символах и текстологии;</li>
+            <li>ленту прогресса, закладки, выбор шрифта и три темы чтения (Бумага, Сепия, Ночь).</li>
+          </ul>
+
+          <p>
+            Английский подлинник XVII века находится в общественном достоянии; страницы данного
+            издания представляют собой авторскую редакционную версию с ключевыми сценическими
+            монологами и пояснениями, подготовленную для удобного непрерывного чтения.
+          </p>
+        </div>
+
+        <nav class="scene-nav" aria-label="Быстрый переход">
+          <a class="scene-nav__card" href="index.html" data-prev-page>
+            <span class="scene-nav__dir">← Оглавление</span>
+            <span class="scene-nav__title">К списку актов и сцен</span>
+          </a>
+          <a class="scene-nav__card scene-nav__card--next" href="act1-1.html" data-next-page>
+            <span class="scene-nav__dir">Начать чтение →</span>
+            <span class="scene-nav__title">Акт I, сцена 1. Крепостная стена</span>
+          </a>
+        </nav>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div><strong>«Гамлет»</strong> — Уильям Шекспир. Сведения об издании.</div>
+        <div class="site-footer__links">
+          <a href="index.html">Оглавление</a>
+          <a href="act1-1.html">Начать чтение</a>
+          <a href="personazhi.html">Герои и места</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
