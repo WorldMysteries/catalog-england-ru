@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>О романе — Франкенштейн — Мэри Шелли</title>
+  <meta name="description" content="История создания «Франкенштейна» на вилле Диодати, сравнение редакций 1818 и 1831 годов и сведения об издании.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23244857'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Georgia,serif' font-size='38' fill='%23f7f4ee'%3E%D0%A4%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <script>(function(){try{var p=JSON.parse(localStorage.getItem('fr_prefs_v1')||'{}');var r=document.documentElement;if(p.theme)r.dataset.theme=p.theme;if(p.font)r.dataset.font=p.font;if(p.focus)r.dataset.focus='on';if(p.size)r.style.setProperty('--reader-size',p.size+'px');if(p.leading)r.style.setProperty('--reader-leading',String(p.leading));if(p.measure)r.style.setProperty('--reader-measure',String(p.measure));}catch(e){}})();</script>
+  <link rel="stylesheet" href="css/book.css">
+  <script src="js/book.js" defer></script>
+</head>
+<body data-page="o-knige.html" data-kind="about" data-header-label="О романе">
+  
+  <a class="skip-link" href="#main-content">Перейти к тексту</a>
+  <div class="progress-ribbon" aria-hidden="true"><div class="progress-ribbon__bar" id="progress-bar"></div></div>
+
+  <header class="site-header" id="site-header">
+    <div class="site-header__inner">
+      <div class="header-left">
+        <button type="button" class="icon-btn" id="drawer-btn" aria-expanded="false" aria-controls="toc-drawer" aria-label="Открыть оглавление" title="Оглавление (M)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="15" y2="17"/></svg>
+          <span class="icon-btn__label">Оглавление</span>
+        </button>
+        <a class="brand-link" href="index.html">Франкенштейн</a>
+      </div>
+
+      <div class="header-center" id="header-center" aria-live="polite"></div>
+
+      <div class="header-right">
+        <nav class="header-nav" aria-label="Разделы издания">
+          <a href="personazhi.html">Герои</a>
+          <a href="khronologiya.html">Хронология</a>
+          <a href="o-knige.html" aria-current="page">О романе</a>
+          <a href="zakladki.html">Закладки <span class="bookmark-count-badge" data-bookmark-count hidden>0</span></a>
+        </nav>
+
+        <button type="button" class="icon-btn" id="header-bookmark-btn" hidden aria-pressed="false" aria-label="Добавить страницу в закладки" title="Закладка (B)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4V4z"/></svg>
+        </button>
+
+        <div class="settings-anchor">
+          <button type="button" class="icon-btn" id="settings-btn" aria-expanded="false" aria-controls="settings-panel" aria-label="Настройки чтения" title="Настройки чтения (T)">
+            <span class="icon-btn__aa" aria-hidden="true">Aa</span>
+          </button>
+
+          <div class="settings-panel" id="settings-panel" role="dialog" aria-label="Настройки чтения" hidden>
+            <div class="settings-panel__head">
+              <span class="settings-panel__title">Вид страницы</span>
+            </div>
+
+            <div class="settings-group">
+              <div class="settings-label"><span>Тема оформления</span></div>
+              <div class="theme-grid">
+                <button type="button" class="theme-swatch theme-swatch--paper" data-pref-theme="paper" aria-pressed="true">
+                  <span class="theme-swatch__sample">Аа</span>
+                  <span>Бумага</span>
+                </button>
+                <button type="button" class="theme-swatch theme-swatch--sepia" data-pref-theme="sepia" aria-pressed="false">
+                  <span class="theme-swatch__sample">Аа</span>
+                  <span>Сепия</span>
+                </button>
+                <button type="button" class="theme-swatch theme-swatch--night" data-pref-theme="night" aria-pressed="false">
+                  <span class="theme-swatch__sample">Аа</span>
+                  <span>Ночь</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="settings-group">
+              <div class="settings-label"><span>Размер шрифта</span></div>
+              <div class="size-stepper">
+                <button type="button" data-size-step="-1" aria-label="Уменьшить шрифт">−</button>
+                <span data-size-value>19 пт</span>
+                <button type="button" data-size-step="1" aria-label="Увеличить шрифт">+</button>
+              </div>
+            </div>
+
+            <div class="settings-group">
+              <div class="settings-label"><span>Гарнитура</span></div>
+              <div class="seg-group">
+                <button type="button" class="seg-btn" data-pref-font="serif" aria-pressed="true">Антиква</button>
+                <button type="button" class="seg-btn" data-pref-font="classic" aria-pressed="false">Классика</button>
+                <button type="button" class="seg-btn" data-pref-font="sans" aria-pressed="false">Гротеск</button>
+              </div>
+            </div>
+
+            <div class="settings-group">
+              <div class="settings-label"><span>Интерлиньяж</span></div>
+              <div class="seg-group">
+                <button type="button" class="seg-btn" data-pref-leading="1.58" aria-pressed="false">Плотный</button>
+                <button type="button" class="seg-btn" data-pref-leading="1.74" aria-pressed="true">Книжный</button>
+                <button type="button" class="seg-btn" data-pref-leading="1.92" aria-pressed="false">Воздушный</button>
+              </div>
+            </div>
+
+            <div class="settings-group">
+              <div class="settings-label"><span>Ширина строки</span></div>
+              <div class="seg-group">
+                <button type="button" class="seg-btn" data-pref-measure="35em" aria-pressed="false">Узкая</button>
+                <button type="button" class="seg-btn" data-pref-measure="40em" aria-pressed="true">Средняя</button>
+                <button type="button" class="seg-btn" data-pref-measure="47em" aria-pressed="false">Широкая</button>
+              </div>
+            </div>
+
+            <div class="settings-group">
+              <button type="button" class="settings-toggle" data-pref-focus aria-pressed="false">
+                <span>Режим фокуса</span>
+                <span class="settings-toggle__pill">выкл</span>
+              </button>
+            </div>
+
+            <button type="button" class="settings-reset" id="settings-reset-btn">Сбросить настройки</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="toc-drawer" id="toc-drawer" aria-label="Оглавление книги" hidden>
+    <div class="toc-drawer__head">
+      <div>
+        <h2 class="toc-drawer__title">Франкенштейн</h2>
+        <div class="toc-drawer__sub" id="toc-drawer-sub">30 страниц чтения</div>
+      </div>
+      <button type="button" class="icon-btn" id="drawer-close" aria-label="Закрыть оглавление"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg></button>
+    </div>
+    <div class="toc-drawer__search-wrap">
+      <input type="search" class="toc-drawer__search" id="toc-drawer-search" placeholder="Быстрый переход к главе…" aria-label="Поиск главы в оглавлении">
+    </div>
+    <div class="toc-drawer__body" id="toc-drawer-body"></div>
+    <nav class="toc-drawer__foot" aria-label="Справочные страницы">
+      <a href="index.html">Титульная</a>
+      <a href="personazhi.html">Герои и места</a>
+      <a href="khronologiya.html">Хронология</a>
+      <a href="zakladki.html">Закладки <span class="bookmark-count-badge" data-bookmark-count hidden>0</span></a>
+      <a href="o-knige.html">О романе</a>
+    </nav>
+  </aside>
+
+  <button type="button" class="focus-exit" id="focus-exit-btn">Выйти из фокуса</button>
+  <div class="toast" id="book-toast" role="status" aria-live="polite"></div>
+
+  <main id="main-content" tabindex="-1">
+    <div class="ref-page">
+      <nav class="breadcrumb" aria-label="Навигационная цепочка">
+        <a href="index.html">Оглавление</a>
+        <span aria-hidden="true">/</span>
+        <span>О романе</span>
+      </nav>
+
+      <header class="ref-page__head">
+        <p class="ref-page__kicker">История и контекст</p>
+        <h1 class="ref-page__title">О романе «Франкенштейн»</h1>
+        <p class="ref-page__lead">Как восемнадцатилетняя Мэри Годвин летом 1816 года сочинила одну из самых влиятельных книг Нового времени — и чем отличаются две её прижизненные редакции.</p>
+      </header>
+
+      <section class="essay-block">
+        <h2>Автор</h2>
+        <p>Мэри Уолстонкрафт Шелли (урождённая Годвин; 1797, Лондон — 1851, Лондон) выросла в кругу самых смелых мыслителей английского Просвещения и романтизма. Её отец, Уильям Годвин, был знаменитым политическим философом и романистом; её мать, Мэри Уолстонкрафт, — основоположницей борьбы за права женщин (она умерла через одиннадцать дней после рождения дочери). С детства Мэри читала в библиотеке отца и слушала у камина речи Кольриджа, Лэма и Хазлитта.</p>
+        <p>В 1814 году она уехала в Европу с поэтом Перси Биши Шелли. Когда в июне 1816 года родился замысел «Франкенштейна», ей было всего восемнадцать лет; к выходу книги в январе 1818 года — двадцать. Позже она написала ещё несколько романов (включая знаменитую антиутопию «Последний человек», 1826), повести, путевые очерки и издала полное собрание стихотворений погибшего мужа.</p>
+      </section>
+
+      <section class="essay-block">
+        <h2>Вилла Диодати и «год без лета»</h2>
+        <p>В апреле 1815 года в Индонезии произошло грандиозное извержение вулкана Тамбора. Облака пепла заслонили солнце над всем Северным полушарием, и лето 1816 года вошло в историю как «год без лета» — с нескончаемыми дождями, холодными бурями и летними грозами. Именно эта непогода заперла на берегу Женевского озера компанию из пяти человек: Мэри, Перси Шелли, Клэр Клермонт, лорда Байрона и его врача Джона Полидори.</p>
+        <p>Чтение вслух немецких страшных историй и споры о природе жизни, опытах Эразма Дарвина и гальванизме привели к знаменитому пари Байрона. Результатом того дождливого лета стали сразу два великих мифа современной культуры: «Франкенштейн» Мэри Шелли и «Вампир» Полидори (вышедший в 1819 году и вдохновивший позже «Дракулу» Брэма Стокера).</p>
+      </section>
+
+      <section class="essay-block">
+        <h2>Две редакции: 1818 и 1831</h2>
+        <p>При жизни Мэри Шелли роман прошёл через заметную авторскую переработку. Первое издание 1818 года вышло анонимно в трёх томах; в 1823 году впервые появилось имя автора; а в 1831 году писательница выпустила пересмотренный однотомник с 24 главами и новым предисловием. Именно эта структура наиболее известна читателям по всему миру.</p>
+
+        <div class="compare-table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>Особенность</th>
+                <th>Издание 1818 года</th>
+                <th>Издание 1831 года</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Авторство и объём</strong></td>
+                <td>Анонимно, три тома, 23 главы. Посвящено Уильяму Годвину.</td>
+                <td>С именем Мэри Шелли, один том, 24 главы (первая разделена на две).</td>
+              </tr>
+              <tr>
+                <td><strong>Вступление</strong></td>
+                <td>Краткое предисловие, написанное Перси Шелли от лица автора.</td>
+                <td>Добавлено большое авторское введение о вилле Диодати и ночном видении.</td>
+              </tr>
+              <tr>
+                <td><strong>Кем приходится Элизабет</strong></td>
+                <td>Родная кузина Виктора (дочь сестры Альфонса).</td>
+                <td>Приёмная сирота — дочь миланского дворянина, взятая у озера Комо.</td>
+              </tr>
+              <tr>
+                <td><strong>Эпизод с молнией</strong></td>
+                <td>Об электричестве Виктору рассказывает сам отец (опыт с воздушным змеем).</td>
+                <td>Закон электричества объясняет гостивший в доме учёный-естествоиспытатель.</td>
+              </tr>
+              <tr>
+                <td><strong>Свобода воли и рок</strong></td>
+                <td>Выбор Виктора выглядит более свободным и осознанным; острее просвещенческая критика.</td>
+                <td>Усилены интонации неумолимой судьбы и трагического предопределения.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="essay-block">
+        <h2>Научный и философский фон</h2>
+        <p>В начале XIX века граница между химией, медициной и натурфилософией ещё не застыла. Опыты Луиджи Гальвани и его племянника Джованни Альдини, пропускавшего электрический ток через тела казнённых преступников в Лондоне (1803), потрясли публику и заставили всерьёз спорить, не является ли «жизненная искра» родственной электричеству. Мэри Шелли знала и лекции великого химика Гемфри Дэви, чьи патетические речи о власти науки над природой отчётливо слышатся в монологе профессора Вальдмана.</p>
+        <p>Вместе с тем роман далёк от простого страха перед прогрессом. Его главная тревога — этическая: в духе Руссо, Локка и Годвина писательница показывает, что зло не рождается само по себе. Оно возникает там, где знание оторвано от сострадания, где создатель стыдится собственного творения, а общество судит человека по внешности и происхождению.</p>
+      </section>
+
+      <section class="essay-block">
+        <h2>Об этом издании</h2>
+        <p>Перед вами многостраничное читательское издание, состоящее из тридцати страниц чтения (предисловие, четыре письма Уолтона, двадцать четыре главы и послесловие) и справочных разделов. На каждой странице представлен связный, подробный литературный пересказ главы, сверенный с английским оригиналом 1831 года (с примечаниями о варианте 1818 года), а также свежепереведённая ключевая сцена из текста Мэри Шелли — без воспроизведения охраняемых переводов.</p>
+        <p>Для удобства чтения предусмотрены три цветовые темы (бумага, сепия, ночь), настройка размера шрифта, гарнитуры, интерлиньяжа и ширины строки, режим фокуса, закладки, автоматический учёт прочитанных страниц и управление с клавиатуры. Все настройки хранятся исключительно в вашем браузере.</p>
+      </section>
+
+      <div class="hero__actions" style="margin-top: 28px;">
+        <a class="btn btn--primary" href="predislovie.html">Перейти к чтению</a>
+        <a class="btn btn--ghost" href="index.html">Вернуться к оглавлению</a>
+      </div>
+    </div>
+  </main>
+
+  
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p><strong>«Франкенштейн, или Современный Прометей»</strong> — Мэри Шелли (1818, переработанное издание 1831). Многостраничное читательское издание: предисловие, четыре письма Роберта Уолтона, двадцать четыре главы в трёх частях и послесловие.</p>
+      <p>Английский оригинал находится в общественном достоянии. Страницы издания содержат подробное литературное изложение каждой главы, сверенное с редакцией 1831 года (с примечаниями об отличиях текста 1818 года), и авторские переводы ключевых сцен. Настройки чтения, прогресс и закладки сохраняются локально в вашем браузере.</p>
+      <nav class="footer-nav" aria-label="Навигация в подвале">
+        <a href="index.html">оглавление</a>
+        <a href="predislovie.html">начало чтения</a>
+        <a href="personazhi.html">герои и места</a>
+        <a href="khronologiya.html">хронология и голоса</a>
+        <a href="zakladki.html">закладки</a>
+        <a href="o-knige.html">о романе</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

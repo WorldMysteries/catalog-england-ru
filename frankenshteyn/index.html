@@ -1,0 +1,806 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Франкенштейн, или Современный Прометей — Мэри Шелли</title>
+  <meta name="description" content="Многостраничное читательское издание романа Мэри Шелли «Франкенштейн, или Современный Прометей»: предисловие, письма Уолтона, 24 главы, послесловие и словарь героев и мест.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23244857'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Georgia,serif' font-size='38' fill='%23f7f4ee'%3E%D0%A4%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <script>(function(){try{var p=JSON.parse(localStorage.getItem('fr_prefs_v1')||'{}');var r=document.documentElement;if(p.theme)r.dataset.theme=p.theme;if(p.font)r.dataset.font=p.font;if(p.focus)r.dataset.focus='on';if(p.size)r.style.setProperty('--reader-size',p.size+'px');if(p.leading)r.style.setProperty('--reader-leading',String(p.leading));if(p.measure)r.style.setProperty('--reader-measure',String(p.measure));}catch(e){}})();</script>
+  <script type="module" src="/src/main.tsx"></script>
+  <script>if(location.protocol==='file:'){var l=document.createElement('link');l.rel='stylesheet';l.href='css/book.css';document.head.appendChild(l);var s=document.createElement('script');s.src='js/book.js';s.defer=true;document.head.appendChild(s);}</script>
+</head>
+<body data-page="index.html" data-kind="home" data-header-label="">
+  
+  <a class="skip-link" href="#main-content">Перейти к тексту</a>
+  <div class="progress-ribbon" aria-hidden="true"><div class="progress-ribbon__bar" id="progress-bar"></div></div>
+
+  <header class="site-header" id="site-header">
+    <div class="site-header__inner">
+      <div class="header-left">
+        <button type="button" class="icon-btn" id="drawer-btn" aria-expanded="false" aria-controls="toc-drawer" aria-label="Открыть оглавление" title="Оглавление (M)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="15" y2="17"/></svg>
+          <span class="icon-btn__label">Оглавление</span>
+        </button>
+        <a class="brand-link" href="index.html">Франкенштейн</a>
+      </div>
+
+      <div class="header-center" id="header-center" aria-live="polite"></div>
+
+      <div class="header-right">
+        <nav class="header-nav" aria-label="Разделы издания">
+          <a href="personazhi.html">Герои</a>
+          <a href="khronologiya.html">Хронология</a>
+          <a href="o-knige.html">О романе</a>
+          <a href="zakladki.html">Закладки <span class="bookmark-count-badge" data-bookmark-count hidden>0</span></a>
+        </nav>
+
+        <button type="button" class="icon-btn" id="header-bookmark-btn" hidden aria-pressed="false" aria-label="Добавить страницу в закладки" title="Закладка (B)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4V4z"/></svg>
+        </button>
+
+        <div class="settings-anchor">
+          <button type="button" class="icon-btn" id="settings-btn" aria-expanded="false" aria-controls="settings-panel" aria-label="Настройки чтения" title="Настройки чтения (T)">
+            <span class="icon-btn__aa" aria-hidden="true">Aa</span>
+          </button>
+
+          <div class="settings-panel" id="settings-panel" role="dialog" aria-label="Настройки чтения" hidden>
+            <div class="settings-panel__head">
+              <span class="settings-panel__title">Вид страницы</span>
+            </div>
+
+            <div class="settings-group">
+              <div class="settings-label"><span>Тема оформления</span></div>
+              <div class="theme-grid">
+                <button type="button" class="theme-swatch theme-swatch--paper" data-pref-theme="paper" aria-pressed="true">
+                  <span class="theme-swatch__sample">Аа</span>
+                  <span>Бумага</span>
+                </button>
+                <button type="button" class="theme-swatch theme-swatch--sepia" data-pref-theme="sepia" aria-pressed="false">
+                  <span class="theme-swatch__sample">Аа</span>
+                  <span>Сепия</span>
+                </button>
+                <button type="button" class="theme-swatch theme-swatch--night" data-pref-theme="night" aria-pressed="false">
+                  <span class="theme-swatch__sample">Аа</span>
+                  <span>Ночь</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="settings-group">
+              <div class="settings-label"><span>Размер шрифта</span></div>
+              <div class="size-stepper">
+                <button type="button" data-size-step="-1" aria-label="Уменьшить шрифт">−</button>
+                <span data-size-value>19 пт</span>
+                <button type="button" data-size-step="1" aria-label="Увеличить шрифт">+</button>
+              </div>
+            </div>
+
+            <div class="settings-group">
+              <div class="settings-label"><span>Гарнитура</span></div>
+              <div class="seg-group">
+                <button type="button" class="seg-btn" data-pref-font="serif" aria-pressed="true">Антиква</button>
+                <button type="button" class="seg-btn" data-pref-font="classic" aria-pressed="false">Классика</button>
+                <button type="button" class="seg-btn" data-pref-font="sans" aria-pressed="false">Гротеск</button>
+              </div>
+            </div>
+
+            <div class="settings-group">
+              <div class="settings-label"><span>Интерлиньяж</span></div>
+              <div class="seg-group">
+                <button type="button" class="seg-btn" data-pref-leading="1.58" aria-pressed="false">Плотный</button>
+                <button type="button" class="seg-btn" data-pref-leading="1.74" aria-pressed="true">Книжный</button>
+                <button type="button" class="seg-btn" data-pref-leading="1.92" aria-pressed="false">Воздушный</button>
+              </div>
+            </div>
+
+            <div class="settings-group">
+              <div class="settings-label"><span>Ширина строки</span></div>
+              <div class="seg-group">
+                <button type="button" class="seg-btn" data-pref-measure="35em" aria-pressed="false">Узкая</button>
+                <button type="button" class="seg-btn" data-pref-measure="40em" aria-pressed="true">Средняя</button>
+                <button type="button" class="seg-btn" data-pref-measure="47em" aria-pressed="false">Широкая</button>
+              </div>
+            </div>
+
+            <div class="settings-group">
+              <button type="button" class="settings-toggle" data-pref-focus aria-pressed="false">
+                <span>Режим фокуса</span>
+                <span class="settings-toggle__pill">выкл</span>
+              </button>
+            </div>
+
+            <button type="button" class="settings-reset" id="settings-reset-btn">Сбросить настройки</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="toc-drawer" id="toc-drawer" aria-label="Оглавление книги" hidden>
+    <div class="toc-drawer__head">
+      <div>
+        <h2 class="toc-drawer__title">Франкенштейн</h2>
+        <div class="toc-drawer__sub" id="toc-drawer-sub">30 страниц чтения</div>
+      </div>
+      <button type="button" class="icon-btn" id="drawer-close" aria-label="Закрыть оглавление"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg></button>
+    </div>
+    <div class="toc-drawer__search-wrap">
+      <input type="search" class="toc-drawer__search" id="toc-drawer-search" placeholder="Быстрый переход к главе…" aria-label="Поиск главы в оглавлении">
+    </div>
+    <div class="toc-drawer__body" id="toc-drawer-body"></div>
+    <nav class="toc-drawer__foot" aria-label="Справочные страницы">
+      <a href="index.html">Титульная</a>
+      <a href="personazhi.html">Герои и места</a>
+      <a href="khronologiya.html">Хронология</a>
+      <a href="zakladki.html">Закладки <span class="bookmark-count-badge" data-bookmark-count hidden>0</span></a>
+      <a href="o-knige.html">О романе</a>
+    </nav>
+  </aside>
+
+  <button type="button" class="focus-exit" id="focus-exit-btn">Выйти из фокуса</button>
+  <div class="toast" id="book-toast" role="status" aria-live="polite"></div>
+
+  <main id="main-content" tabindex="-1">
+    <div class="page-wrap">
+      <section class="hero">
+        <div class="hero-grid">
+          <div class="hero__copy">
+            <p class="hero__eyebrow">Мэри Шелли · 1818 / 1831</p>
+            <h1 class="hero__title">Франкенштейн</h1>
+            <p class="hero__subtitle">или Современный Прометей</p>
+            <p class="hero__lead">Многостраничное читательское издание знаменитого романа: предисловие о вилле Диодати, четыре письма Роберта Уолтона, двадцать четыре главы — от женевского детства и ноябрьской ночи в Ингольштадте до ледника Мер-де-Глас и арктических льдов — и послесловие о судьбе текста. Тридцать страниц чтения, словарь героев и мест, хронология голосов, закладки и три темы оформления.</p>
+            <blockquote class="hero__epigraph">
+              <p>«Просил ли я тебя, Создатель, из глины вылепить меня и сделать человеком? Просил ли я тебя из тьмы меня призвать?»</p>
+              <cite>— Джон Мильтон, «Потерянный рай», кн. X</cite>
+            </blockquote>
+            <div class="hero__actions">
+              <a class="btn btn--primary" id="hero-primary-cta" href="predislovie.html">Начать чтение</a>
+              <a class="btn btn--subtle" id="hero-start-fresh" href="predislovie.html" hidden>С начала</a>
+              <a class="btn btn--ghost" href="#toc">К оглавлению</a>
+              <a class="btn btn--ghost" href="personazhi.html">Герои и места</a>
+            </div>
+          </div>
+
+          <figure class="frontispiece">
+            <div class="frontispiece__frame">
+              <img class="engraving" src="images/cover-frontispiece.jpg" alt="Гравюра: заснеженная вершина Монблана, извилистый ледник и тонкий серп луны в грозовых облаках" width="1080" height="714">
+            </div>
+            <figcaption>Монблан и альпийские ледники · фронтиспис издания</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="book-progress-strip" aria-label="Прогресс чтения и легенда голосов">
+        <div class="progress-meter">
+          <div class="progress-meter__track" aria-hidden="true">
+            <div class="progress-meter__fill" id="home-progress-fill"></div>
+          </div>
+          <span class="progress-meter__text" id="home-progress-text">Прочитано <strong>0 из 30</strong> страниц</span>
+        </div>
+        <div class="voice-legend" aria-label="Обозначение рассказчиков">
+          <span class="voice-legend__item"><span class="voice-dot voice-dot--walton"></span>Роберт Уолтон</span>
+          <span class="voice-legend__item"><span class="voice-dot voice-dot--victor"></span>Виктор Франкенштейн</span>
+          <span class="voice-legend__item"><span class="voice-dot voice-dot--creature"></span>Существо</span>
+        </div>
+      </section>
+
+      <section class="toc-section" id="toc" aria-labelledby="toc-heading">
+        <div class="toc-toolbar">
+          <h2 class="toc-toolbar__heading" id="toc-heading">Оглавление</h2>
+          <div class="filter-controls">
+            <input type="search" class="search-input" id="toc-search" placeholder="Найти главу, героя или место…" aria-label="Поиск по оглавлению">
+          </div>
+        </div>
+
+        <div class="pill-bar" role="group" aria-label="Фильтр по частям">
+          <button type="button" class="pill-btn" data-toc-filter="all" aria-pressed="true">Все (30)</button>
+          <button type="button" class="pill-btn" data-toc-filter="intro" aria-pressed="false">Предисловие и письма</button>
+          <button type="button" class="pill-btn" data-toc-filter="part1" aria-pressed="false">Часть I</button>
+          <button type="button" class="pill-btn" data-toc-filter="part2" aria-pressed="false">Часть II</button>
+          <button type="button" class="pill-btn" data-toc-filter="part3" aria-pressed="false">Часть III</button>
+          <button type="button" class="pill-btn" data-toc-filter="unread" aria-pressed="false">Непрочитанные</button>
+        </div>
+
+      <section class="toc-group" data-group="intro">
+        <div class="toc-group__head">
+          <h3 class="toc-group__title">Предисловие и письма</h3>
+          <span class="toc-group__meta">5 страниц · Роберт Уолтон и вступление автора</span>
+        </div>
+        <ol class="toc-list">
+          <li class="toc-row" data-slug="predislovie.html">
+            <a class="toc-link" href="predislovie.html">
+              <span class="toc-link__num">01</span>
+              <span class="toc-link__main">
+                <span class="toc-link__title">Предисловие. Вилла Диодати и замысел романа</span>
+                <span class="toc-link__desc">Дождливое лето 1816 года на берегу Женевского озера, состязание в страшных историях с Байроном и ночное видение «бледного адепта запретных искусств».</span>
+              </span>
+              <span class="toc-link__side">
+                <span class="toc-tag"><span class="voice-dot voice-dot--author"></span>Мэри Шелли</span>
+                <span class="toc-status">
+                  <span>~5 мин</span>
+                  <span class="toc-status__bm" aria-label="В закладках">● закладка</span>
+                  <span class="toc-status__read" aria-label="Прочитано">✓ прочитано</span>
+                </span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row" data-slug="pismo-1.html">
+            <a class="toc-link" href="pismo-1.html">
+              <span class="toc-link__num">02</span>
+              <span class="toc-link__main">
+                <span class="toc-link__title">Письмо I. Санкт-Петербург: мечта о Севере</span>
+                <span class="toc-link__desc">Молодой исследователь Роберт Уолтон пишет сестре о своей одержимости полярным путём и стране вечного сияния за ледяными полями.</span>
+              </span>
+              <span class="toc-link__side">
+                <span class="toc-tag"><span class="voice-dot voice-dot--walton"></span>Уолтон</span>
+                <span class="toc-status">
+                  <span>~4 мин</span>
+                  <span class="toc-status__bm" aria-label="В закладках">● закладка</span>
+                  <span class="toc-status__read" aria-label="Прочитано">✓ прочитано</span>
+                </span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row" data-slug="pismo-2.html">
+            <a class="toc-link" href="pismo-2.html">
+              <span class="toc-link__num">03</span>
+              <span class="toc-link__main">
+                <span class="toc-link__title">Письмо II. Архангельск: тоска по другу</span>
+                <span class="toc-link__desc">Зимний плен в Архангельске, снаряжение судна, рассказ о великодушном лейтенанте — и главное признание Уолтона: ему остро не хватает равного собеседника.</span>
+              </span>
+              <span class="toc-link__side">
+                <span class="toc-tag"><span class="voice-dot voice-dot--walton"></span>Уолтон</span>
+                <span class="toc-status">
+                  <span>~4 мин</span>
+                  <span class="toc-status__bm" aria-label="В закладках">● закладка</span>
+                  <span class="toc-status__read" aria-label="Прочитано">✓ прочитано</span>
+                </span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row" data-slug="pismo-3.html">
+            <a class="toc-link" href="pismo-3.html">
+              <span class="toc-link__num">04</span>
+              <span class="toc-link__main">
+                <span class="toc-link__title">Письмо III. В открытом море: навстречу льдам</span>
+                <span class="toc-link__desc">Короткая записка, переданная со встречным купеческим судном: экспедиция далеко на севере, море ещё чисто, но первые плавучие льды уже на горизонте.</span>
+              </span>
+              <span class="toc-link__side">
+                <span class="toc-tag"><span class="voice-dot voice-dot--walton"></span>Уолтон</span>
+                <span class="toc-status">
+                  <span>~3 мин</span>
+                  <span class="toc-status__bm" aria-label="В закладках">● закладка</span>
+                  <span class="toc-status__read" aria-label="Прочитано">✓ прочитано</span>
+                </span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row" data-slug="pismo-4.html">
+            <a class="toc-link" href="pismo-4.html">
+              <span class="toc-link__num">05</span>
+              <span class="toc-link__main">
+                <span class="toc-link__title">Письмо IV. Незнакомец на льдине</span>
+                <span class="toc-link__desc">Корабль зажат льдами; в тумане мимо проносится гигант на собачьей упряжке, а наутро моряки подбирают полумёртвого европейца, преследующего того, кто бежал от него.</span>
+              </span>
+              <span class="toc-link__side">
+                <span class="toc-tag"><span class="voice-dot voice-dot--walton"></span>Уолтон</span>
+                <span class="toc-status">
+                  <span>~5 мин</span>
+                  <span class="toc-status__bm" aria-label="В закладках">● закладка</span>
+                  <span class="toc-status__read" aria-label="Прочитано">✓ прочитано</span>
+                </span>
+              </span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <section class="toc-group" data-group="part1">
+        <div class="toc-group__head">
+          <h3 class="toc-group__title">Часть I. Замысел и падение</h3>
+          <span class="toc-group__meta">Главы I–VIII · Женева и Ингольштадт</span>
+        </div>
+        <ol class="toc-list">
+          <li class="toc-row" data-slug="glava-01.html">
+            <a class="toc-link" href="glava-01.html">
+              <span class="toc-link__num">06</span>
+              <span class="toc-link__main">
+                <span class="toc-link__title">Глава I. Женевский род и Элизабет</span>
+                <span class="toc-link__desc">История отца и матери Виктора, его безмятежное детство в путешествиях по Италии и удочерение сироты Элизабет Лавенцы на берегах озера Комо.</span>
+              </span>
+              <span class="toc-link__side">
+                <span class="toc-tag"><span class="voice-dot voice-dot--victor"></span>Виктор</span>
+                <span class="toc-status">
+                  <span>~4 мин</span>
+                  <span class="toc-status__bm" aria-label="В закладках">● закладка</span>
+                  <span class="toc-status__read" aria-label="Прочитано">✓ прочитано</span>
+                </span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row" data-slug="glava-02.html">
+            <a class="toc-link" href="glava-02.html">
+              <span class="toc-link__num">07</span>
+              <span class="toc-link__main">
+                <span class="toc-link__title">Глава II. Запретные книги и молния</span>
+                <span class="toc-link__desc">Дружба с Генри Клервалем, случайная находка трактата Корнелия Агриппы и поражённый молнией дуб у Бельрива, открывший Виктору тайну электричества.</span>
+              </span>
+              <span class="toc-link__side">
+                <span class="toc-tag"><span class="voice-dot voice-dot--victor"></span>Виктор</span>
+                <span class="toc-status">
+                  <span>~5 мин</span>
+                  <span class="toc-status__bm" aria-label="В закладках">● закладка</span>
+                  <span class="toc-status__read" aria-label="Прочитано">✓ прочитано</span>
+                </span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row" data-slug="glava-03.html">
+            <a class="toc-link" href="glava-03.html">
+              <span class="toc-link__num">08</span>
+              <span class="toc-link__main">
+                <span class="toc-link__title">Глава III. Смерть матери и Ингольштадт</span>
+                <span class="toc-link__desc">Каролина умирает от скарлатины, спасая Элизабет; потрясённый Виктор уезжает в Ингольштадт, где лекция профессора Вальдмана вновь разжигает его опасную мечту.</span>
+              </span>
+              <span class="toc-link__side">
+                <span class="toc-tag"><span class="voice-dot voice-dot--victor"></span>Виктор</span>
+                <span class="toc-status">
+                  <span>~5 мин</span>
+                  <span class="toc-status__bm" aria-label="В закладках">● закладка</span>
+                  <span class="toc-status__read" aria-label="Прочитано">✓ прочитано</span>
+                </span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row" data-slug="glava-04.html">
+            <a class="toc-link" href="glava-04.html">
+              <span class="toc-link__num">09</span>
+              <span class="toc-link__main">
+                <span class="toc-link__title">Глава IV. Тайна зарождения жизни</span>
+                <span class="toc-link__desc">Два года лихорадочных опытов, изучение анатомии и тления, внезапное озарение — и решение в полной тайне собрать существо исполинского роста.</span>
+              </span>
+              <span class="toc-link__side">
+                <span class="toc-tag"><span class="voice-dot voice-dot--victor"></span>Виктор</span>
+                <span class="toc-status">
+                  <span>~5 мин</span>
+                  <span class="toc-status__bm" aria-label="В закладках">● закладка</span>
+                  <span class="toc-status__read" aria-label="Прочитано">✓ прочитано</span>
+                </span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row" data-slug="glava-05.html">
+            <a class="toc-link" href="glava-05.html">
+              <span class="toc-link__num">10</span>
+              <span class="toc-link__main">
+                <span class="toc-link__title">Глава V. Ноябрьская ночь: искра жизни</span>
+                <span class="toc-link__desc">В первый час дождливой ноябрьской ночи создание открывает глаза; охваченный омерзением Виктор бежит, видит вещий кошмар и наутро встречает Генри Клерваля.</span>
+              </span>
+              <span class="toc-link__side">
+                <span class="toc-tag"><span class="voice-dot voice-dot--victor"></span>Виктор</span>
+                <span class="toc-status">
+                  <span>~5 мин</span>
+                  <span class="toc-status__bm" aria-label="В закладках">● закладка</span>
+                  <span class="toc-status__read" aria-label="Прочитано">✓ прочитано</span>
+                </span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row" data-slug="glava-06.html">
+            <a class="toc-link" href="glava-06.html">
+              <span class="toc-link__num">11</span>
+              <span class="toc-link__main">
+                <span class="toc-link__title">Глава VI. Выздоровление и письмо из Женевы</span>
+                <span class="toc-link__desc">Генри самоотверженно выхаживает Виктора; приходит тёплое письмо Элизабет о семье и юной Жюстине Мориц; друзья обращаются к восточным языкам и встречают весну.</span>
+              </span>
+              <span class="toc-link__side">
+                <span class="toc-tag"><span class="voice-dot voice-dot--victor"></span>Виктор</span>
+                <span class="toc-status">
+                  <span>~4 мин</span>
+                  <span class="toc-status__bm" aria-label="В закладках">● закладка</span>
+                  <span class="toc-status__read" aria-label="Прочитано">✓ прочитано</span>
+                </span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row" data-slug="glava-07.html">
+            <a class="toc-link" href="glava-07.html">
+              <span class="toc-link__num">12</span>
+              <span class="toc-link__main">
+                <span class="toc-link__title">Глава VII. Убийство в Пленпале</span>
+                <span class="toc-link__desc">Весть о гибели маленького Уильяма зовёт Виктора домой; под ночной грозой у стен Женевы вспышка молнии открывает ему фигуру убийцы — но в доме уже обвиняют Жюстину.</span>
+              </span>
+              <span class="toc-link__side">
+                <span class="toc-tag"><span class="voice-dot voice-dot--victor"></span>Виктор</span>
+                <span class="toc-status">
+                  <span>~5 мин</span>
+                  <span class="toc-status__bm" aria-label="В закладках">● закладка</span>
+                  <span class="toc-status__read" aria-label="Прочитано">✓ прочитано</span>
+                </span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row" data-slug="glava-08.html">
+            <a class="toc-link" href="glava-08.html">
+              <span class="toc-link__num">13</span>
+              <span class="toc-link__main">
+                <span class="toc-link__title">Глава VIII. Суд и казнь Жюстины</span>
+                <span class="toc-link__desc">Несправедливое судилище в Женеве, пылкая речь Элизабет в защиту подруги, вынужденное ложное признание и молчаливое отчаяние Виктора перед эшафотом.</span>
+              </span>
+              <span class="toc-link__side">
+                <span class="toc-tag"><span class="voice-dot voice-dot--victor"></span>Виктор</span>
+                <span class="toc-status">
+                  <span>~5 мин</span>
+                  <span class="toc-status__bm" aria-label="В закладках">● закладка</span>
+                  <span class="toc-status__read" aria-label="Прочитано">✓ прочитано</span>
+                </span>
+              </span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <section class="toc-group" data-group="part2">
+        <div class="toc-group__head">
+          <h3 class="toc-group__title">Часть II. Голос отвергнутого</h3>
+          <span class="toc-group__meta">Главы IX–XVI · Шамони и хижина Де Лейси</span>
+        </div>
+        <ol class="toc-list">
+          <li class="toc-row" data-slug="glava-09.html">
+            <a class="toc-link" href="glava-09.html">
+              <span class="toc-link__num">14</span>
+              <span class="toc-link__main">
+                <span class="toc-link__title">Глава IX. Долина Шамони и Монблан</span>
+                <span class="toc-link__desc">Виктор впадает в мрачное уединение, помышляет о самоубийстве и, ища утешения в суровом величии Альп, в одиночестве отправляется к подножию Монблана.</span>
+              </span>
+              <span class="toc-link__side">
+                <span class="toc-tag"><span class="voice-dot voice-dot--victor"></span>Виктор</span>
+                <span class="toc-status">
+                  <span>~4 мин</span>
+                  <span class="toc-status__bm" aria-label="В закладках">● закладка</span>
+                  <span class="toc-status__read" aria-label="Прочитано">✓ прочитано</span>
+                </span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row" data-slug="glava-10.html">
+            <a class="toc-link" href="glava-10.html">
+              <span class="toc-link__num">15</span>
+              <span class="toc-link__main">
+                <span class="toc-link__title">Глава X. Встреча на леднике Мер-де-Глас</span>
+                <span class="toc-link__desc">Подъём на вершину Монтанвер, внезапное появление Существа среди ледяных расщелин и первый разговор творца и творения — поразительный по силе и красноречию.</span>
+              </span>
+              <span class="toc-link__side">
+                <span class="toc-tag"><span class="voice-dot voice-dot--victor"></span>Виктор</span>
+                <span class="toc-status">
+                  <span>~6 мин</span>
+                  <span class="toc-status__bm" aria-label="В закладках">● закладка</span>
+                  <span class="toc-status__read" aria-label="Прочитано">✓ прочитано</span>
+                </span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row" data-slug="glava-11.html">
+            <a class="toc-link" href="glava-11.html">
+              <span class="toc-link__num">16</span>
+              <span class="toc-link__main">
+                <span class="toc-link__title">Глава XI. Пробуждение и первые раны</span>
+                <span class="toc-link__desc">Рассказ Существа о первых днях жизни: хаос ощущений в лесу близ Ингольштадта, чудо огня, ужас встреченных людей и убежище в тесной пристройке у хижины.</span>
+              </span>
+              <span class="toc-link__side">
+                <span class="toc-tag"><span class="voice-dot voice-dot--creature"></span>Существо</span>
+                <span class="toc-status">
+                  <span>~5 мин</span>
+                  <span class="toc-status__bm" aria-label="В закладках">● закладка</span>
+                  <span class="toc-status__read" aria-label="Прочитано">✓ прочитано</span>
+                </span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row" data-slug="glava-12.html">
+            <a class="toc-link" href="glava-12.html">
+              <span class="toc-link__num">17</span>
+              <span class="toc-link__main">
+                <span class="toc-link__title">Глава XII. Добрый дух хижины</span>
+                <span class="toc-link__desc">Наблюдая за бедной, но любящей семьёй Де Лейси, Существо тайно носит им дрова, усваивает первые слова и с ужасом видит собственное отражение в воде.</span>
+              </span>
+              <span class="toc-link__side">
+                <span class="toc-tag"><span class="voice-dot voice-dot--creature"></span>Существо</span>
+                <span class="toc-status">
+                  <span>~5 мин</span>
+                  <span class="toc-status__bm" aria-label="В закладках">● закладка</span>
+                  <span class="toc-status__read" aria-label="Прочитано">✓ прочитано</span>
+                </span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row" data-slug="glava-13.html">
+            <a class="toc-link" href="glava-13.html">
+              <span class="toc-link__num">18</span>
+              <span class="toc-link__main">
+                <span class="toc-link__title">Глава XIII. Сафи и уроки истории</span>
+                <span class="toc-link__desc">В хижину приезжает прекрасная чужеземка Сафи; вместе с ней Существо учит французский язык по «Руинам» Вольнея и с горечью спрашивает: «Что же я такое?»</span>
+              </span>
+              <span class="toc-link__side">
+                <span class="toc-tag"><span class="voice-dot voice-dot--creature"></span>Существо</span>
+                <span class="toc-status">
+                  <span>~4 мин</span>
+                  <span class="toc-status__bm" aria-label="В закладках">● закладка</span>
+                  <span class="toc-status__read" aria-label="Прочитано">✓ прочитано</span>
+                </span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row" data-slug="glava-14.html">
+            <a class="toc-link" href="glava-14.html">
+              <span class="toc-link__num">19</span>
+              <span class="toc-link__main">
+                <span class="toc-link__title">Глава XIV. История семьи Де Лейси</span>
+                <span class="toc-link__desc">Подлинная драма бедных изгнанников: благородный поступок Феликса в Париже, коварство отца-купца и смелое бегство Сафи к возлюбленному сквозь пол-Европы.</span>
+              </span>
+              <span class="toc-link__side">
+                <span class="toc-tag"><span class="voice-dot voice-dot--creature"></span>Существо</span>
+                <span class="toc-status">
+                  <span>~4 мин</span>
+                  <span class="toc-status__bm" aria-label="В закладках">● закладка</span>
+                  <span class="toc-status__read" aria-label="Прочитано">✓ прочитано</span>
+                </span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row" data-slug="glava-15.html">
+            <a class="toc-link" href="glava-15.html">
+              <span class="toc-link__num">20</span>
+              <span class="toc-link__main">
+                <span class="toc-link__title">Глава XV. Три книги и роковая встреча</span>
+                <span class="toc-link__desc">Находка «Потерянного рая», Гёте и Плутарха, чтение отвратительного дневника Виктора — и отчаянная попытка завоевать дружбу слепого Де Лейси, оборванная ужасом и побоями.</span>
+              </span>
+              <span class="toc-link__side">
+                <span class="toc-tag"><span class="voice-dot voice-dot--creature"></span>Существо</span>
+                <span class="toc-status">
+                  <span>~6 мин</span>
+                  <span class="toc-status__bm" aria-label="В закладках">● закладка</span>
+                  <span class="toc-status__read" aria-label="Прочитано">✓ прочитано</span>
+                </span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row" data-slug="glava-16.html">
+            <a class="toc-link" href="glava-16.html">
+              <span class="toc-link__num">21</span>
+              <span class="toc-link__main">
+                <span class="toc-link__title">Глава XVI. Пожар, клятва мести и Пленпале</span>
+                <span class="toc-link__desc">Де Лейси навсегда покидают хижину; Существо сжигает её, получает пулю за спасение тонущей девочки, добирается до Женевы, убивает Уильяма и подбрасывает медальон Жюстине.</span>
+              </span>
+              <span class="toc-link__side">
+                <span class="toc-tag"><span class="voice-dot voice-dot--creature"></span>Существо</span>
+                <span class="toc-status">
+                  <span>~6 мин</span>
+                  <span class="toc-status__bm" aria-label="В закладках">● закладка</span>
+                  <span class="toc-status__read" aria-label="Прочитано">✓ прочитано</span>
+                </span>
+              </span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <section class="toc-group" data-group="part3">
+        <div class="toc-group__head">
+          <h3 class="toc-group__title">Часть III. Договор и лёд</h3>
+          <span class="toc-group__meta">Главы XVII–XXIV · от Рейна до Арктики</span>
+        </div>
+        <ol class="toc-list">
+          <li class="toc-row" data-slug="glava-17.html">
+            <a class="toc-link" href="glava-17.html">
+              <span class="toc-link__num">22</span>
+              <span class="toc-link__main">
+                <span class="toc-link__title">Глава XVII. Сделка на леднике</span>
+                <span class="toc-link__desc">Существо убеждает Виктора создать ему спутницу и обещает навсегда уйти в дикие пустыни Южной Америки; после мучительных колебаний Виктор уступает.</span>
+              </span>
+              <span class="toc-link__side">
+                <span class="toc-tag"><span class="voice-dot voice-dot--victor"></span>Виктор</span>
+                <span class="toc-status">
+                  <span>~4 мин</span>
+                  <span class="toc-status__bm" aria-label="В закладках">● закладка</span>
+                  <span class="toc-status__read" aria-label="Прочитано">✓ прочитано</span>
+                </span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row" data-slug="glava-18.html">
+            <a class="toc-link" href="glava-18.html">
+              <span class="toc-link__num">23</span>
+              <span class="toc-link__main">
+                <span class="toc-link__title">Глава XVIII. Отсрочка и путь по Рейну</span>
+                <span class="toc-link__desc">Виктор возвращается в Женеву, откладывает страшный труд и просит у отца разрешения на поездку в Англию; с ним едет жизнерадостный Генри Клерваль.</span>
+              </span>
+              <span class="toc-link__side">
+                <span class="toc-tag"><span class="voice-dot voice-dot--victor"></span>Виктор</span>
+                <span class="toc-status">
+                  <span>~4 мин</span>
+                  <span class="toc-status__bm" aria-label="В закладках">● закладка</span>
+                  <span class="toc-status__read" aria-label="Прочитано">✓ прочитано</span>
+                </span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row" data-slug="glava-19.html">
+            <a class="toc-link" href="glava-19.html">
+              <span class="toc-link__num">24</span>
+              <span class="toc-link__main">
+                <span class="toc-link__title">Глава XIX. Уединение на Оркнейских островах</span>
+                <span class="toc-link__desc">После путешествия через Лондон, Оксфорд и Эдинбург Виктор расстаётся с Клервалем в Перте и укрывается на пустынном, продуваемом ветрами Оркнейском острове, чтобы начать второе творение.</span>
+              </span>
+              <span class="toc-link__side">
+                <span class="toc-tag"><span class="voice-dot voice-dot--victor"></span>Виктор</span>
+                <span class="toc-status">
+                  <span>~4 мин</span>
+                  <span class="toc-status__bm" aria-label="В закладках">● закладка</span>
+                  <span class="toc-status__read" aria-label="Прочитано">✓ прочитано</span>
+                </span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row" data-slug="glava-20.html">
+            <a class="toc-link" href="glava-20.html">
+              <span class="toc-link__num">25</span>
+              <span class="toc-link__main">
+                <span class="toc-link__title">Глава XX. Разрушенная невеста и угроза</span>
+                <span class="toc-link__desc">Ужаснувшись мысли о «племени дьяволов», Виктор на глазах у Существа разрывает неоконченную подругу на куски; в ответ звучит роковое: «Я буду с тобой в твою брачную ночь!»</span>
+              </span>
+              <span class="toc-link__side">
+                <span class="toc-tag"><span class="voice-dot voice-dot--victor"></span>Виктор</span>
+                <span class="toc-status">
+                  <span>~6 мин</span>
+                  <span class="toc-status__bm" aria-label="В закладках">● закладка</span>
+                  <span class="toc-status__read" aria-label="Прочитано">✓ прочитано</span>
+                </span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row" data-slug="glava-21.html">
+            <a class="toc-link" href="glava-21.html">
+              <span class="toc-link__num">26</span>
+              <span class="toc-link__main">
+                <span class="toc-link__title">Глава XXI. Берег Ирландии и гибель Клерваля</span>
+                <span class="toc-link__desc">Неправое обвинение перед судьёй Кирвином, страшное опознание погибшего Генри Клерваля, два месяца тюремной горячки и неохотное оправдание.</span>
+              </span>
+              <span class="toc-link__side">
+                <span class="toc-tag"><span class="voice-dot voice-dot--victor"></span>Виктор</span>
+                <span class="toc-status">
+                  <span>~5 мин</span>
+                  <span class="toc-status__bm" aria-label="В закладках">● закладка</span>
+                  <span class="toc-status__read" aria-label="Прочитано">✓ прочитано</span>
+                </span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row" data-slug="glava-22.html">
+            <a class="toc-link" href="glava-22.html">
+              <span class="toc-link__num">27</span>
+              <span class="toc-link__main">
+                <span class="toc-link__title">Глава XXII. Возвращение и свадьба</span>
+                <span class="toc-link__desc">Нежное письмо Элизабет с честным вопросом о любви, тревожное обещание открыть тайну на следующий день после венчания, свадьба в Женеве и отплытие в Эвиан.</span>
+              </span>
+              <span class="toc-link__side">
+                <span class="toc-tag"><span class="voice-dot voice-dot--victor"></span>Виктор</span>
+                <span class="toc-status">
+                  <span>~4 мин</span>
+                  <span class="toc-status__bm" aria-label="В закладках">● закладка</span>
+                  <span class="toc-status__read" aria-label="Прочитано">✓ прочитано</span>
+                </span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row" data-slug="glava-23.html">
+            <a class="toc-link" href="glava-23.html">
+              <span class="toc-link__num">28</span>
+              <span class="toc-link__main">
+                <span class="toc-link__title">Глава XXIII. Брачная ночь в Эвиане</span>
+                <span class="toc-link__desc">Грозовая ночь в гостинице, роковая ошибка Виктора, гибель Элизабет, смерть потрясённого отца и клятва беспощадной мести.</span>
+              </span>
+              <span class="toc-link__side">
+                <span class="toc-tag"><span class="voice-dot voice-dot--victor"></span>Виктор</span>
+                <span class="toc-status">
+                  <span>~5 мин</span>
+                  <span class="toc-status__bm" aria-label="В закладках">● закладка</span>
+                  <span class="toc-status__read" aria-label="Прочитано">✓ прочитано</span>
+                </span>
+              </span>
+            </a>
+          </li>
+          <li class="toc-row" data-slug="glava-24.html">
+            <a class="toc-link" href="glava-24.html">
+              <span class="toc-link__num">29</span>
+              <span class="toc-link__main">
+                <span class="toc-link__title">Глава XXIV. Погоня на край света и тьма</span>
+                <span class="toc-link__desc">Великая погоня через Европу, степи России и Арктику; возвращение к письмам Уолтона, смерть Виктора на борту корабля и прощальный плач Существа над его гробом.</span>
+              </span>
+              <span class="toc-link__side">
+                <span class="toc-tag"><span class="voice-dot voice-dot--walton-victor"></span>Виктор и Уолтон</span>
+                <span class="toc-status">
+                  <span>~7 мин</span>
+                  <span class="toc-status__bm" aria-label="В закладках">● закладка</span>
+                  <span class="toc-status__read" aria-label="Прочитано">✓ прочитано</span>
+                </span>
+              </span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <section class="toc-group" data-group="outro">
+        <div class="toc-group__head">
+          <h3 class="toc-group__title">Послесловие</h3>
+          <span class="toc-group__meta">1 страница · судьба текста и мифа</span>
+        </div>
+        <ol class="toc-list">
+          <li class="toc-row" data-slug="posleslovie.html">
+            <a class="toc-link" href="posleslovie.html">
+              <span class="toc-link__num">30</span>
+              <span class="toc-link__main">
+                <span class="toc-link__title">Послесловие. Два столетия мифа</span>
+                <span class="toc-link__desc">Как анонимная книга девятнадцатилетней писательницы изменила культуру: две редакции текста, судьба слова «Франкенштейн» и живой смысл романа сегодня.</span>
+              </span>
+              <span class="toc-link__side">
+                <span class="toc-tag"><span class="voice-dot voice-dot--editor"></span>редакция</span>
+                <span class="toc-status">
+                  <span>~5 мин</span>
+                  <span class="toc-status__bm" aria-label="В закладках">● закладка</span>
+                  <span class="toc-status__read" aria-label="Прочитано">✓ прочитано</span>
+                </span>
+              </span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+        <div class="toc-empty" id="toc-empty" hidden>По выбранному фильтру глав не найдено. Попробуйте изменить запрос.</div>
+
+        <div class="ref-strip" aria-label="Справочные разделы">
+          <a class="ref-card" href="personazhi.html">
+            <span class="ref-card__title">Герои и места</span>
+            <span class="ref-card__desc">33 статьи: три рассказчика, семья, география и ключевые книги романа.</span>
+          </a>
+          <a class="ref-card" href="khronologiya.html">
+            <span class="ref-card__title">Хронология и голоса</span>
+            <span class="ref-card__desc">Схема «шкатулочного» повествования и последовательность всех событий.</span>
+          </a>
+          <a class="ref-card" href="o-knige.html">
+            <span class="ref-card__title">О романе</span>
+            <span class="ref-card__desc">Лето 1816 года, сравнение редакций 1818 и 1831 годов, об издании.</span>
+          </a>
+          <a class="ref-card" href="zakladki.html">
+            <span class="ref-card__title">Закладки и прогресс</span>
+            <span class="ref-card__desc">Сохранённые страницы, список прочитанного и оставшееся время чтения.</span>
+          </a>
+        </div>
+
+        <p class="toc-footnote">Структура из двадцати четырёх глав следует канонической редакции 1831 года; группировка на три части помогает ориентироваться в смене рассказчиков и перекликается с трёхтомным замыслом первого издания 1818 года. Каждая страница объединяет подробное литературное изложение, свежепереведённую ключевую сцену из оригинала, пояснения и ссылки на словарь героев и мест.</p>
+      </section>
+    </div>
+  </main>
+
+  
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p><strong>«Франкенштейн, или Современный Прометей»</strong> — Мэри Шелли (1818, переработанное издание 1831). Многостраничное читательское издание: предисловие, четыре письма Роберта Уолтона, двадцать четыре главы в трёх частях и послесловие.</p>
+      <p>Английский оригинал находится в общественном достоянии. Страницы издания содержат подробное литературное изложение каждой главы, сверенное с редакцией 1831 года (с примечаниями об отличиях текста 1818 года), и авторские переводы ключевых сцен. Настройки чтения, прогресс и закладки сохраняются локально в вашем браузере.</p>
+      <nav class="footer-nav" aria-label="Навигация в подвале">
+        <a href="index.html">оглавление</a>
+        <a href="predislovie.html">начало чтения</a>
+        <a href="personazhi.html">герои и места</a>
+        <a href="khronologiya.html">хронология и голоса</a>
+        <a href="zakladki.html">закладки</a>
+        <a href="o-knige.html">о романе</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
