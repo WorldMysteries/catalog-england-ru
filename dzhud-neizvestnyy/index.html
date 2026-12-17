@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper" data-fs="2">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Джуд Незаметный — Томас Харди — книга для чтения</title>
+<meta name="description" content="Удобное многостраничное издание романа Томаса Харди «Джуд Незаметный» (1895): все шесть частей, предисловие, послесловие, герои, карта Уэссекса, цитаты и настройки чтения.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%23f5f1e8%22%2F%3E%3Cpath%20d%3D%22M16%204l4%208v15h-8V12l4-8z%22%20fill%3D%22%236d2e35%22%2F%3E%3Cpath%20d%3D%22M10%2015l2%204v8H8v-8l2-4zm12%200l2%204v8h-4v-8l2-4z%22%20fill%3D%22%23a67a36%22%20opacity%3D%220.85%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400;1,7..72,500&display=swap">
+<script>(function(){try{var k='jude-obscure:',r=document.documentElement;var t=localStorage.getItem(k+'theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'night':'paper';}r.setAttribute('data-theme',t);var fs=localStorage.getItem(k+'fs');if(fs!==null)r.setAttribute('data-fs',fs);var lh=localStorage.getItem(k+'lh');if(lh)r.setAttribute('data-lh',lh);var w=localStorage.getItem(k+'w');if(w)r.setAttribute('data-w',w);var al=localStorage.getItem(k+'align');if(al)r.setAttribute('data-align',al);var fn=localStorage.getItem(k+'font');if(fn)r.setAttribute('data-font',fn);}catch(e){document.documentElement.setAttribute('data-theme','paper');}})();</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="page-home">
+<a class="skip" href="#content">Перейти к тексту</a>
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+<header class="top">
+  <div class="top-inner">
+    <div class="brand-wrap">
+      
+      <a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.5L15 8.5V21H9V8.5L12 2.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 12.5H15M6 12L9 14V21H5V13.5L6 12ZM18 12L15 14V21H19V13.5L18 12Z" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round" opacity="0.72"/></svg><span>Джуд Незаметный</span></a>
+    </div>
+    <button type="button" class="icon-btn menu-btn" id="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Меню разделов">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <span>Разделы</span>
+    </button>
+    <nav class="links" id="site-nav" aria-label="Основные разделы">
+      <a href="index.html" aria-current="page">Оглавление</a>
+      <a href="merigrin-1.html">Читать с начала</a>
+      <a href="personazhi.html">Герои</a>
+      <a href="geografiya.html">Уэссекс</a>
+      <a href="citati.html">Цитаты</a>
+      <a href="o-knige.html">О книге</a>
+    </nav>
+    <div class="tools">
+      <div class="seg" role="group" aria-label="Тема оформления">
+        <button type="button" data-set-theme="paper" aria-pressed="false">Бумага</button>
+        <button type="button" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+        <button type="button" data-set-theme="night" aria-pressed="false">Ночь</button>
+      </div>
+      <div class="seg" role="group" aria-label="Размер шрифта">
+        <button type="button" id="fs-down" aria-label="Уменьшить шрифт" title="Меньше">А−</button>
+        <button type="button" id="fs-up" aria-label="Увеличить шрифт" title="Больше">А+</button>
+      </div>
+      <button type="button" class="icon-btn" id="typo-toggle" aria-expanded="false" aria-controls="typo-pop" aria-label="Настройки текста" title="Вид текста">
+        <span>Вид</span>
+      </button>
+      <div class="typo-pop" id="typo-pop" hidden role="dialog" aria-label="Настройки оформления текста">
+        <div class="typo-row">
+          <span class="typo-label">Межстрочный интервал</span>
+          <div class="seg" role="group" aria-label="Межстрочный интервал">
+            <button type="button" data-set-lh="tight" aria-pressed="false">Плотный</button>
+            <button type="button" data-set-lh="normal" aria-pressed="true">Книжный</button>
+            <button type="button" data-set-lh="loose" aria-pressed="false">Свободный</button>
+          </div>
+        </div>
+        <div class="typo-row">
+          <span class="typo-label">Ширина колонки</span>
+          <div class="seg" role="group" aria-label="Ширина колонки">
+            <button type="button" data-set-w="narrow" aria-pressed="false">Узкая</button>
+            <button type="button" data-set-w="normal" aria-pressed="true">Средняя</button>
+            <button type="button" data-set-w="wide" aria-pressed="false">Широкая</button>
+          </div>
+        </div>
+        <div class="typo-row">
+          <span class="typo-label">Выравнивание</span>
+          <div class="seg" role="group" aria-label="Выравнивание текста">
+            <button type="button" data-set-align="justify" aria-pressed="true">По ширине</button>
+            <button type="button" data-set-align="left" aria-pressed="false">По левому</button>
+          </div>
+        </div>
+        <div class="typo-row">
+          <span class="typo-label">Гарнитура</span>
+          <div class="seg" role="group" aria-label="Выбор шрифта">
+            <button type="button" data-set-font="serif" aria-pressed="true">С засечками</button>
+            <button type="button" data-set-font="sans" aria-pressed="false">Без засечек</button>
+          </div>
+        </div>
+        <button type="button" class="typo-reset" id="typo-reset">Сбросить настройки текста</button>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="content" class="home">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="hero-author">Томас Харди</p>
+      <h1>Джуд Незаметный</h1>
+      <p class="hero-sub">Jude the Obscure · 1895 · Роман в шести частях</p>
+      <p class="lead">Последний и самый смелый роман Томаса Харди — история бедного каменотёса-самоучки Джуда Фоули и его мятежной кузины Сью Брайдхед. От деревенского колодца в Меригрине и далёких золотых шпилей Кристминстера до трагического возвращения в День памяти. Двадцать пять страниц спокойного чтения, словарь героев, карта Уэссекса, эпиграфы, закладки и три темы оформления.</p>
+      <blockquote class="epi">
+        <p>«Буква убивает».</p>
+        <footer>эпиграф к роману · 2-е послание к Коринфянам, 3:6</footer>
+      </blockquote>
+      <div class="cta">
+        <a class="btn main" href="merigrin-1.html">Читать с начала</a>
+        <a class="btn" href="predislovie.html">Предисловие автора</a>
+        <a class="btn subtle" href="#toc">К оглавлению</a>
+      </div>
+      <p id="resume" class="resume" hidden></p>
+    </div>
+    <figure class="hero-art">
+      <svg class="hero-svg" viewBox="0 0 460 360" role="img" aria-label="Вид на далёкие шпили и купола Кристминстера в вечернем свете со стороны холмов Меригрина, стаи грачей и верстовой камень на дороге">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="var(--sky-top)"/>
+      <stop offset="68%" stop-color="var(--sky-mid)"/>
+      <stop offset="100%" stop-color="var(--mist)"/>
+    </linearGradient>
+    <radialGradient id="haloGrad" cx="56%" cy="54%" r="34%">
+      <stop offset="0%" stop-color="var(--sky-glow)" stop-opacity="0.92"/>
+      <stop offset="52%" stop-color="var(--sky-glow)" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="var(--sky-glow)" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mistGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="var(--mist)" stop-opacity="0"/>
+      <stop offset="100%" stop-color="var(--mist)" stop-opacity="0.88"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="460" height="360" fill="url(#skyGrad)"/>
+  <circle cx="258" cy="192" r="142" fill="url(#haloGrad)"/>
+  <circle cx="258" cy="196" r="34" fill="var(--sky-glow)" opacity="0.55"/>
+
+  <!-- Тонкая книжная рамка -->
+  <rect x="12" y="12" width="436" height="336" rx="4" fill="none" stroke="var(--line-strong)" stroke-width="1" opacity="0.7"/>
+
+  <!-- Грачи в вечернем небе -->
+  <g fill="var(--bird)" opacity="0.72">
+    <path d="M92 86 q8 -7 16 0 q-8 -2 -16 0 z"/>
+    <path d="M124 72 q10 -8 20 0 q-10 -2.5 -20 0 z"/>
+    <path d="M156 96 q7 -6 14 0 q-7 -1.8 -14 0 z"/>
+    <path d="M322 80 q9 -7 18 0 q-9 -2 -18 0 z"/>
+    <path d="M356 98 q6 -5 12 0 q-6 -1.5 -12 0 z"/>
+  </g>
+
+  <!-- Дальние шпили Кристминстера -->
+  <g fill="var(--spire-far)" opacity="0.82">
+    <path d="M162 216 V186 L168 158 L174 186 V216 Z"/>
+    <path d="M180 216 V192 H198 V216 Z"/>
+    <path d="M204 216 V178 L210 132 L216 178 V216 Z"/>
+    <path d="M222 216 V188 H240 V216 Z"/>
+    <path d="M242 216 V182 C242 162 276 162 276 182 V216 Z"/>
+    <rect x="256" y="148" width="6" height="19"/>
+    <polygon points="259,138 254,149 264,149"/>
+    <path d="M284 216 V172 L291 124 L298 172 V216 Z"/>
+    <path d="M306 216 V184 H322 V216 Z"/>
+    <path d="M326 216 V176 H342 V216 Z"/>
+    <polygon points="326,176 329,165 332,176"/>
+    <polygon points="336,176 339,165 342,176"/>
+    <path d="M348 216 V188 L354 162 L360 188 V216 Z"/>
+  </g>
+
+  <!-- Ближние силуэты башен -->
+  <g fill="var(--spire-near)" opacity="0.72">
+    <path d="M192 220 V198 H228 V220 Z"/>
+    <path d="M236 220 V192 L244 168 L252 192 V220 Z"/>
+    <path d="M266 220 V194 H304 V220 Z"/>
+    <path d="M312 220 V188 L317 166 L322 188 V220 Z"/>
+  </g>
+
+  <!-- Полоса тумана над долиной -->
+  <rect x="12" y="190" width="436" height="44" fill="url(#mistGrad)"/>
+
+  <!-- Дальние холмы -->
+  <path d="M12 232 C100 208 190 218 280 226 C350 232 405 214 448 222 V348 H12 Z" fill="var(--hill-far)"/>
+
+  <!-- Средняя гряда (Беркшир-Даунс) -->
+  <path d="M12 262 C88 238 176 250 264 268 C338 282 396 256 448 248 V348 H12 Z" fill="var(--hill-mid)"/>
+
+  <!-- Ближний гребень у Браун-Хауса -->
+  <path d="M12 292 C98 274 176 286 256 308 C336 330 398 308 448 296 V348 H12 Z" fill="var(--hill-near)"/>
+
+  <!-- Верстовой камень «THITHER» на дороге к Кристминстеру -->
+  <g transform="translate(86 256)">
+    <path d="M4 58 V20 C4 6 44 6 44 20 V58 Z" fill="var(--stone)"/>
+    <path d="M8 56 V21 C8 11 40 11 40 21 V56 Z" fill="none" stroke="var(--mist)" stroke-width="0.9" opacity="0.32"/>
+    <path d="M17 24 L29 24 M25 20 L30 24 L25 28" stroke="var(--sky-glow)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" opacity="0.88"/>
+    <text x="24" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="6.4" letter-spacing="0.9" fill="var(--mist)" opacity="0.86">THITHER</text>
+    <text x="24" y="48" text-anchor="middle" font-family="Georgia, serif" font-size="5.6" letter-spacing="1" fill="var(--mist)" opacity="0.65">J. F.</text>
+  </g>
+
+  <!-- Тонкая тропа уходящая вправо -->
+  <path d="M12 348 C96 322 178 312 232 308 C196 318 148 332 108 348 Z" fill="var(--mist)" opacity="0.22"/>
+</svg>
+      <figcaption>Кристминстер на горизонте со стороны холмов Беркшира</figcaption>
+    </figure>
+  </section>
+
+  <section class="shelf-bar" aria-label="Сведения об издании и прогресс">
+    <div class="shelf-facts">
+      <span><strong>6</strong> частей</span>
+      <span><strong>53</strong> главы оригинала</span>
+      <span><strong>25</strong> страниц чтения</span>
+      <span><strong>4</strong> справочных раздела</span>
+    </div>
+    <div class="book-meter">
+      <div class="meter-track" aria-hidden="true"><div class="meter-fill" id="book-meter-fill"></div></div>
+      <span id="book-meter-text">Прочитано 0 из 23</span>
+    </div>
+  </section>
+
+  <section class="mine" id="mine" hidden aria-label="Сохранённые закладки">
+    <h2>Ваши закладки</h2>
+    <ul id="bm-list"></ul>
+  </section>
+
+  <section id="toc" class="toc" aria-labelledby="toc-heading">
+    <div class="toc-head">
+      <h2 id="toc-heading">Оглавление</h2>
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        <label class="sr-only" for="toc-search">Поиск по оглавлению</label>
+        <input type="search" id="toc-search" placeholder="Найти главу, героя или город…" autocomplete="off">
+      </div>
+    </div>
+    <div class="chips" role="group" aria-label="Фильтр по частям">
+      <button type="button" class="chip" data-filter="all" aria-pressed="true">Все (25)</button>
+        <button type="button" class="chip" data-filter="intro" aria-pressed="false">Вступление</button>
+        <button type="button" class="chip" data-filter="p1" aria-pressed="false">I. Меригрин</button>
+        <button type="button" class="chip" data-filter="p2" aria-pressed="false">II. Кристминстер</button>
+        <button type="button" class="chip" data-filter="p3" aria-pressed="false">III. Мелчестер</button>
+        <button type="button" class="chip" data-filter="p4" aria-pressed="false">IV. Шастон</button>
+        <button type="button" class="chip" data-filter="p5" aria-pressed="false">V. Олдбрикэм</button>
+        <button type="button" class="chip" data-filter="p6" aria-pressed="false">VI. Снова в Кристминстере</button>
+        <button type="button" class="chip" data-filter="fin" aria-pressed="false">Послесловие</button>
+        <button type="button" class="chip" data-filter="unread" aria-pressed="false">Непрочитанные</button>
+    </div>
+
+    <section class="toc-group" data-group="intro">
+      <div class="toc-group-head">
+        <h3>Предисловие автора</h3>
+        <span class="part-meta">1895 · 1912</span>
+      </div>
+      
+      <ol>
+        <li>
+          <a href="predislovie.html" data-slug="predislovie" data-ch="0">
+            <span class="card-top"><span>Предисловие автора</span><span class="read-badge">✓ прочитано</span></span>
+            <span class="t">Предисловие Томаса Харди</span>
+            <span class="s">Как рождался роман: журнальная цензура в «Харперс Мэгэзин», поиски заглавия, разговор о «смертельной войне между плотью и духом» и ироничный постскриптум семнадцать лет спустя.</span>
+            <span class="card-foot"><span>Предисловие 1895 г. и постскриптум 1912 г.</span><span>~3 мин</span></span>
+          </a>
+        </li>
+      </ol>
+    </section>
+
+    <section class="toc-group" data-group="p1">
+      <div class="toc-group-head">
+        <h3>Часть первая. В Меригрине</h3>
+        <span class="part-meta">главы I–XI · 4 страницы</span>
+      </div>
+      <p class="part-epi">«Многие лишились рассудка из-за женщин и стали рабами ради них…» — 3-я книга Ездры</p>
+      <ol>
+        <li>
+          <a href="merigrin-1.html" data-slug="merigrin-1" data-ch="1">
+            <span class="card-top"><span>Часть I · гл. I–III</span><span class="read-badge">✓ прочитано</span></span>
+            <span class="t">Колодец, грачи и сияние на горизонте</span>
+            <span class="s">Одиннадцатилетний сирота Джуд Фоули прощается со школьным учителем, получает побои за жалость к голодным грачам и впервые видит в закатном мареве золотые шпили Кристминстера.</span>
+            <span class="card-foot"><span>Главы I–III</span><span>~4 мин</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="merigrin-2.html" data-slug="merigrin-2" data-ch="1">
+            <span class="card-top"><span>Часть I · гл. IV–V</span><span class="read-badge">✓ прочитано</span></span>
+            <span class="t">Латынь, долото и столб «ТУДА»</span>
+            <span class="s">Обманутый бродячим лекарем Вилбертом, Джуд получает учебники от Филлотсона, осваивает латынь и греческий за вожжами булочной повозки, учится на каменотёса в Альфредстоне и вырезает на верстовом столбе надпись: «THITHER · J. F.».</span>
+            <span class="card-foot"><span>Главы IV–V</span><span>~3 мин</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="merigrin-3.html" data-slug="merigrin-3" data-ch="1">
+            <span class="card-top"><span>Часть I · гл. VI–VIII</span><span class="read-badge">✓ прочитано</span></span>
+            <span class="t">Арабелла Донн и поспешная свадьба</span>
+            <span class="s">Сбитый с возвышенных мечтаний грубой шуткой Арабеллы Донн, Джуд увлекается цветущей дочерью свиновода. Следуя циничным советам подруг, Арабелла уверяет юношу в своей беременности — и честный Джуд немедленно ведёт её под венец.</span>
+            <span class="card-foot"><span>Главы VI–VIII</span><span>~3 мин</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="merigrin-4.html" data-slug="merigrin-4" data-ch="1">
+            <span class="card-top"><span>Часть I · гл. IX–XI</span><span class="read-badge">✓ прочитано</span></span>
+            <span class="t">Кровь на снегу, пруд и освобождение</span>
+            <span class="s">Первая же ночь разрушает иллюзии Джуда. После жестокой сцены забоя свиньи и ссоры из-за книг супруги решают расстаться. Арабелла уезжает с семьёй в Австралию, а Джуд наконец отправляется в Кристминстер.</span>
+            <span class="card-foot"><span>Главы IX–XI</span><span>~4 мин</span></span>
+          </a>
+        </li>
+      </ol>
+    </section>
+
+    <section class="toc-group" data-group="p2">
+      <div class="toc-group-head">
+        <h3>Часть вторая. В Кристминстере</h3>
+        <span class="part-meta">главы I–VII · 4 страницы</span>
+      </div>
+      <p class="part-epi">«Кроме собственной души, нет у него звезды». — Алджернон Суинбёрн</p>
+      <ol>
+        <li>
+          <a href="kristminster-1.html" data-slug="kristminster-1" data-ch="1">
+            <span class="card-top"><span>Часть II · гл. I–II</span><span class="read-badge">✓ прочитано</span></span>
+            <span class="t">Город призраков и крошащийся камень</span>
+            <span class="s">В туманных сумерках Джуд входит в Кристминстер и в упоении беседует с тенями поэтов, богословов и философов. Но утром выясняется, что древние стены осыпаются, а живым обитателям колледжей до бедного каменотёса нет никакого дела.</span>
+            <span class="card-foot"><span>Главы I–II</span><span>~3 мин</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="kristminster-2.html" data-slug="kristminster-2" data-ch="1">
+            <span class="card-top"><span>Часть II · гл. III</span><span class="read-badge">✓ прочитано</span></span>
+            <span class="t">Сью Брайдхед в лавке церковной утвари</span>
+            <span class="s">Джуд впервые видит свою двоюродную сестру Сью за окном церковной лавки — и с этого мгновения теряет покой. Хрупкая, живая, умная и свободолюбивая, она оказывается полной противоположностью Арабеллы.</span>
+            <span class="card-foot"><span>Глава III</span><span>~3 мин</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="kristminster-3.html" data-slug="kristminster-3" data-ch="1">
+            <span class="card-top"><span>Часть II · гл. IV–V</span><span class="read-badge">✓ прочитано</span></span>
+            <span class="t">Венера, Аполлон и встреча в Ламсдоне</span>
+            <span class="s">Сью покупает на улице гипсовые статуэтки Венеры и Аполлона; набожная мисс Фонтовер разбивает их каблуком. Желая помочь кузине устроиться в жизни — и одновременно отдалить её от себя, — Джуд сам знакомит Сью со своим старым учителем Филлотсоном.</span>
+            <span class="card-foot"><span>Главы IV–V</span><span>~3 мин</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="kristminster-4.html" data-slug="kristminster-4" data-ch="1">
+            <span class="card-top"><span>Часть II · гл. VI–VII</span><span class="read-badge">✓ прочитано</span></span>
+            <span class="t">Письмо ректора и надпись мелом на стене</span>
+            <span class="s">Джуд пишет пяти главам кристминстерских колледжей с просьбой подсказать путь к поступлению. Четверо молчат; пятый, ректор Библиола Т. Тетюфеней, вежливо советует каменотёсу «оставаться в своём ремесле». В бессильном горе Джуд пишет на стене колледжа строку из книги Иова.</span>
+            <span class="card-foot"><span>Главы VI–VII</span><span>~3 мин</span></span>
+          </a>
+        </li>
+      </ol>
+    </section>
+
+    <section class="toc-group" data-group="p3">
+      <div class="toc-group-head">
+        <h3>Часть третья. В Мелчестере</h3>
+        <span class="part-meta">главы I–X · 4 страницы</span>
+      </div>
+      <p class="part-epi">«Ибо не было иной девушки, о жених, подобной ей!» — Сапфо</p>
+      <ol>
+        <li>
+          <a href="melchester-1.html" data-slug="melchester-1" data-ch="1">
+            <span class="card-top"><span>Часть III · гл. I–II</span><span class="read-badge">✓ прочитано</span></span>
+            <span class="t">Под шпилем Мелчестера</span>
+            <span class="s">Джуд приезжает в Мелчестер чинить древний собор и готовиться к церковному служению. На прогулке Сью признаётся, что согласилась выйти замуж за Филлотсона — и с обезоруживающей прямотой рассказывает о своём прежнем друге-студенте.</span>
+            <span class="card-foot"><span>Главы I–II</span><span>~3 мин</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="melchester-2.html" data-slug="melchester-2" data-ch="1">
+            <span class="card-top"><span>Часть III · гл. III–IV</span><span class="read-badge">✓ прочитано</span></span>
+            <span class="t">Замок Уордур и побег через реку</span>
+            <span class="s">Счастливая поездка Джуда и Сью к руинам замка Уордур заканчивается опозданием на последний поезд. Они проводят совершенно невинную ночь в домике пастуха, но руководство семинарии обвиняет Сью в безнравственности. В отчаянии она бежит через окно, переходит вброд холодную реку и приходит к Джуду.</span>
+            <span class="card-foot"><span>Главы III–IV</span><span>~3 мин</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="melchester-3.html" data-slug="melchester-3" data-ch="1">
+            <span class="card-top"><span>Часть III · гл. V–VII</span><span class="read-badge">✓ прочитано</span></span>
+            <span class="t">Свадьба в церкви Святого Фомы</span>
+            <span class="s">Спасая репутацию после скандала в семинарии, Сью решает немедленно обвенчаться с Филлотсоном. Джуд наконец признаётся, что уже женат. Раненая в самое сердце, Сью настаивает, чтобы именно Джуд вёл её к алтарю — и он исполняет эту пытку.</span>
+            <span class="card-foot"><span>Главы V–VII</span><span>~3 мин</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="melchester-4.html" data-slug="melchester-4" data-ch="1">
+            <span class="card-top"><span>Часть III · гл. VIII–X</span><span class="read-badge">✓ прочитано</span></span>
+            <span class="t">Встреча в пабе и поцелуй на дороге</span>
+            <span class="s">В кристминстерском пабе Джуд неожиданно сталкивается с Арабеллой, вернувшейся из Австралии и успевшей там выйти замуж за трактирщика Картлетта. Он проводит с ней ночь в Олдбрикэме — и с ужасом стыдится этого на похоронах тётушки Друзиллы, где впервые целует Сью.</span>
+            <span class="card-foot"><span>Главы VIII–X</span><span>~3 мин</span></span>
+          </a>
+        </li>
+      </ol>
+    </section>
+
+    <section class="toc-group" data-group="p4">
+      <div class="toc-group-head">
+        <h3>Часть четвёртая. В Шастоне</h3>
+        <span class="part-meta">главы I–VI · 3 страницы</span>
+      </div>
+      <p class="part-epi">«Кто ставит брак или иное установление выше блага человека… тот ничем не лучше фарисея». — Джон Мильтон</p>
+      <ol>
+        <li>
+          <a href="shaston-1.html" data-slug="shaston-1" data-ch="1">
+            <span class="card-top"><span>Часть IV · гл. I–II</span><span class="read-badge">✓ прочитано</span></span>
+            <span class="t">Город на ветреном холме и кролик в капкане</span>
+            <span class="s">Джуд навещает Сью в древнем ветреном Шастоне. Посреди ночи они оба, не сговариваясь, выходят в сад, услышав жалобный крик кролика, попавшего в железный капкан. Джуд добивает зверька из милосердия — и их руки встречаются в темноте.</span>
+            <span class="card-foot"><span>Главы I–II</span><span>~3 мин</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="shaston-2.html" data-slug="shaston-2" data-ch="1">
+            <span class="card-top"><span>Часть IV · гл. III–IV</span><span class="read-badge">✓ прочитано</span></span>
+            <span class="t">Прыжок из окна и совесть Филлотсона</span>
+            <span class="s">Случайно войдя в комнату, где спит Сью, Филлотсон потрясён: спросонья жена в панике бросается из окна второго этажа на землю. Убедившись, насколько мучителен для неё этот брак, скромный учитель совершает поступок редкого великодушия — он решает дать ей свободу.</span>
+            <span class="card-foot"><span>Главы III–IV</span><span>~3 мин</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="shaston-3.html" data-slug="shaston-3" data-ch="1">
+            <span class="card-top"><span>Часть IV · гл. V–VI</span><span class="read-badge">✓ прочитано</span></span>
+            <span class="t">Отъезд с Джудом и суд попечителей</span>
+            <span class="s">Сью получает от Филлотсона письмо с разрешением уйти и немедленно уезжает к Джуду в Олдбрикэм. Однако и здесь она сперва просит снять отдельные комнаты, боясь потерять чистоту чувства. Тем временем попечители школы в Шастоне с позором изгоняют Филлотсона за «попустительство безнравственности».</span>
+            <span class="card-foot"><span>Главы V–VI</span><span>~3 мин</span></span>
+          </a>
+        </li>
+      </ol>
+    </section>
+
+    <section class="toc-group" data-group="p5">
+      <div class="toc-group-head">
+        <h3>Часть пятая. В Олдбрикэме и в других местах</h3>
+        <span class="part-meta">главы I–VIII · 4 страницы</span>
+      </div>
+      <p class="part-epi">«Воздушная часть твоя и всё огненное, что смешано в тебе, хотя по природе стремится вверх, всё же в повиновении строю вселенной удерживается здесь…» — Марк Аврелий</p>
+      <ol>
+        <li>
+          <a href="oldbrikem-1.html" data-slug="oldbrikem-1" data-ch="1">
+            <span class="card-top"><span>Часть V · гл. I–II</span><span class="read-badge">✓ прочитано</span></span>
+            <span class="t">Два развода и страх перед «лицензией»</span>
+            <span class="s">В промышленном Олдбрикэме Джуд и Сью живут под одной крышей как друзья и соратники. Вскоре оба получают официальные разводы. Казалось бы, дорога к браку открыта — но Сью вновь и вновь откладывает регистрацию, боясь, что «железный контракт» убьёт их живую любовь.</span>
+            <span class="card-foot"><span>Главы I–II</span><span>~3 мин</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="oldbrikem-2.html" data-slug="oldbrikem-2" data-ch="1">
+            <span class="card-top"><span>Часть V · гл. III</span><span class="read-badge">✓ прочитано</span></span>
+            <span class="t">Стук в ночную дверь: приход Арабеллы</span>
+            <span class="s">Однажды поздно вечером в дверь дома в Олдбрикэме стучится Арабелла, приехавшая просить Джуда о помощи. Услышав в голосе Джуда тревогу и поняв, что он собирается выйти на встречу с бывшей женой, Сью впервые уступает жгучей ревности — и просит его остаться с ней, став наконец его фактической женой.</span>
+            <span class="card-foot"><span>Глава III</span><span>~3 мин</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="oldbrikem-3.html" data-slug="oldbrikem-3" data-ch="1">
+            <span class="card-top"><span>Часть V · гл. IV–V</span><span class="read-badge">✓ прочитано</span></span>
+            <span class="t">Маленький «Старичок-Время» и ярмарка</span>
+            <span class="s">Арабелла присылает письмо: у Джуда есть сын, родившийся в Австралии и до сих пор живший у её родителей; теперь она отдаёт мальчика отцу. В дом приезжает тихий, мрачный, преждевременно состарившийся ребёнок по прозвищу «Маленький Отец-Время». Вскоре вся семья проводит светлый день на сельскохозяйственной выставке в Сток-Бэрхилз.</span>
+            <span class="card-foot"><span>Главы IV–V</span><span>~3 мин</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="oldbrikem-4.html" data-slug="oldbrikem-4" data-ch="1">
+            <span class="card-top"><span>Часть V · гл. VI–VIII</span><span class="read-badge">✓ прочитано</span></span>
+            <span class="t">Десять заповедей, распродажа и скитания</span>
+            <span class="s">Сью и Джуд ещё раз пытаются обвенчаться — но в ужасе убегают от угрюмого бюро регистрации и сырой церкви. Молва о том, что они не венчаны, лишает Джуда работы. После унизительной истории с росписью Десяти заповедей они продают вещи и на два с половиной года уходят в бедные скитания, пока на ярмарке в Кеннетбридже Джуд вновь не слышит зов Кристминстера.</span>
+            <span class="card-foot"><span>Главы VI–VIII</span><span>~4 мин</span></span>
+          </a>
+        </li>
+      </ol>
+    </section>
+
+    <section class="toc-group" data-group="p6">
+      <div class="toc-group-head">
+        <h3>Часть шестая. Снова в Кристминстере</h3>
+        <span class="part-meta">главы I–XI · 4 страницы</span>
+      </div>
+      <p class="part-epi">«И весьма смирила тело своё, и всякое место радости своей покрыла растрёпанными волосами». — Книга Есфири</p>
+      <ol>
+        <li>
+          <a href="vozvrashchenie-1.html" data-slug="vozvrashchenie-1" data-ch="1">
+            <span class="card-top"><span>Часть VI · гл. I–II</span><span class="read-badge">✓ прочитано</span></span>
+            <span class="t">День памяти и утро в мансарде</span>
+            <span class="s">В шумный День памяти основателей семья приезжает в Кристминстер. Джуд в горячке произносит горькую речь перед толпой, а Сью с детьми напрасно ищет комнату — хозяйки отказывают им, видя троих малышей и беременную женщину без обручального кольца. Утром случается страшная катастрофа: Маленький Отец-Время убивает младших детей и кончает с собой, оставив записку: «Сделано, потому что нас слишком много».</span>
+            <span class="card-foot"><span>Главы I–II</span><span>~3 мин</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="vozvrashchenie-2.html" data-slug="vozvrashchenie-2" data-ch="1">
+            <span class="card-top"><span>Часть VI · гл. III–V</span><span class="read-badge">✓ прочитано</span></span>
+            <span class="t">Слом Сью и путь к церкви Святого Силы</span>
+            <span class="s">От потрясения Сью теряет и ещё не родившегося четвёртого ребёнка. Её живой, вольнолюбивый разум надламывается: прежде смеявшаяся над догмами, она внезапно решает, что страшная кара послана Богом за их «греховную» любовь. Она отрекается от Джуда и решает вернуться к законному перед Богом мужу — Филлотсону.</span>
+            <span class="card-foot"><span>Главы III–V</span><span>~3 мин</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="vozvrashchenie-3.html" data-slug="vozvrashchenie-3" data-ch="1">
+            <span class="card-top"><span>Часть VI · гл. VI–VIII</span><span class="read-badge">✓ прочитано</span></span>
+            <span class="t">Две повторные свадьбы</span>
+            <span class="s">Сью возвращается в Меригрин и повторно венчается с постаревшим Филлотсоном, который, истощённый нищетой и одиночеством, уже не находит сил отказаться от этого «искупления». Опустошённый Джуд начинает пить — и Арабелла, при содействии отца, ловко спаивает его и снова ведёт под венец.</span>
+            <span class="card-foot"><span>Главы VI–VIII</span><span>~3 мин</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="vozvrashchenie-4.html" data-slug="vozvrashchenie-4" data-ch="1">
+            <span class="card-top"><span>Часть VI · гл. IX–XI</span><span class="read-badge">✓ прочитано</span></span>
+            <span class="t">«Да погибнет день, в который я родился»</span>
+            <span class="s">Смертельно больной Джуд в промозглую непогоду едет в Меригрин, чтобы в последний раз увидеть Сью. Увидев её исстрадавшееся лицо, он возвращается в Кристминстер и больше не встаёт с постели. В шумный летний День памяти, пока Арабелла веселится на лодочных гонках с Вилбертом, одинокий Джуд умирает, шепча строки из книги Иова.</span>
+            <span class="card-foot"><span>Главы IX–XI</span><span>~4 мин</span></span>
+          </a>
+        </li>
+      </ol>
+    </section>
+
+    <section class="toc-group" data-group="fin">
+      <div class="toc-group-head">
+        <h3>Послесловие</h3>
+        <span class="part-meta">судьба романа</span>
+      </div>
+      
+      <ol>
+        <li>
+          <a href="epilog.html" data-slug="epilog" data-ch="0">
+            <span class="card-top"><span>Послесловие издания</span><span class="read-badge">✓ прочитано</span></span>
+            <span class="t">Судьба романа: скандал, костёр и поэзия</span>
+            <span class="s">Ожесточённая травля после выхода книги, прозвище «Джуд Непристойный», сожжение экземпляра епископом Уэйкфилдским, защита Герберта Уэллса и решение Харди навсегда оставить прозу ради стихов.</span>
+            <span class="card-foot"><span>1895 — наши дни</span><span>~3 мин</span></span>
+          </a>
+        </li>
+      </ol>
+    </section>
+
+    <p class="toc-empty" id="toc-empty" hidden>По вашему запросу главы не найдены. Попробуйте очистить поиск или выбрать вкладку «Все».</p>
+
+    <section class="toc-extras" aria-label="Справочные разделы">
+      <div class="toc-group-head">
+        <h3>Материалы к роману</h3>
+        <span class="part-meta">4 отдельных раздела</span>
+      </div>
+      <div class="extras-grid">
+        <a class="extra-card" href="personazhi.html">
+          <strong>Герои и прототипы</strong>
+          <span>Тринадцать подробных портретов действующих лиц с фильтром и ссылками на ключевые сцены.</span>
+        </a>
+        <a class="extra-card" href="geografiya.html">
+          <strong>Карта Уэссекса</strong>
+          <span>Интерактивная схема маршрута Джуда от Меригрина до Шастона и реальные города Англии.</span>
+        </a>
+        <a class="extra-card" href="citati.html">
+          <strong>Эпиграфы и строки</strong>
+          <span>Знаменитые цитаты и все шесть эпиграфов с параллельным английским подлинником 1895 года.</span>
+        </a>
+        <a class="extra-card" href="o-knige.html">
+          <strong>О романе и об издании</strong>
+          <span>Биография Томаса Харди, хронология создания книги, главные темы и примечание о тексте.</span>
+        </a>
+      </div>
+    </section>
+
+    <p class="note-about">Разбиение на двадцать три сюжетных эпизода (с точным указанием оригинальных глав I–XI каждой части) выполнено редакцией для удобного чтения с экрана. Каждая страница сохраняет ключевые сцены, авторские эпиграфы, свежие переводы избранных строк оригинала, примечания и отсылки к героям и местам действия.</p>
+  </section>
+</main>
+<button type="button" class="to-top" id="to-top" aria-label="Вернуться к началу страницы" title="Наверх">
+  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
+</button>
+<footer class="foot">
+  <p><strong>«Джуд Незаметный»</strong> (Jude the Obscure) — Томас Харди, 1895. Многостраничное издание-путеводитель для спокойного чтения: предисловие автора, все шесть частей (пятьдесят три главы в двадцати трёх эпизодах) и послесловие.</p>
+  <p>Английский оригинал романа находится в общественном достоянии. Страницы этого издания содержат подробное редакционное литературное изложение, комментарии и оригинальные переводы авторских эпиграфов и ключевых строк, без воспроизведения охраняемых переводов. Выбранная тема, настройки шрифта, прогресс чтения и закладки сохраняются локально в вашем браузере.</p>
+  <p class="foot-nav">
+    <a href="index.html">Оглавление</a>
+    <a href="predislovie.html">Предисловие</a>
+    <a href="merigrin-1.html">Начать чтение</a>
+    <a href="personazhi.html">Герои</a>
+    <a href="geografiya.html">Карта Уэссекса</a>
+    <a href="citati.html">Цитаты</a>
+    <a href="o-knige.html">О книге</a>
+  </p>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

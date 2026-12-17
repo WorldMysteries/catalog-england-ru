@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper" data-fs="2">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Карта Уэссекса — Джуд Незаметный — Томас Харди</title>
+<meta name="description" content="Интерактивная схема маршрута Джуда Фоули по вымышленному Уэссексу Томаса Харди и соответствия реальным городам Англии.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%23f5f1e8%22%2F%3E%3Cpath%20d%3D%22M16%204l4%208v15h-8V12l4-8z%22%20fill%3D%22%236d2e35%22%2F%3E%3Cpath%20d%3D%22M10%2015l2%204v8H8v-8l2-4zm12%200l2%204v8h-4v-8l2-4z%22%20fill%3D%22%23a67a36%22%20opacity%3D%220.85%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400;1,7..72,500&display=swap">
+<script>(function(){try{var k='jude-obscure:',r=document.documentElement;var t=localStorage.getItem(k+'theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'night':'paper';}r.setAttribute('data-theme',t);var fs=localStorage.getItem(k+'fs');if(fs!==null)r.setAttribute('data-fs',fs);var lh=localStorage.getItem(k+'lh');if(lh)r.setAttribute('data-lh',lh);var w=localStorage.getItem(k+'w');if(w)r.setAttribute('data-w',w);var al=localStorage.getItem(k+'align');if(al)r.setAttribute('data-align',al);var fn=localStorage.getItem(k+'font');if(fn)r.setAttribute('data-font',fn);}catch(e){document.documentElement.setAttribute('data-theme','paper');}})();</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="page-ref">
+<a class="skip" href="#content">Перейти к тексту</a>
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+<header class="top">
+  <div class="top-inner">
+    <div class="brand-wrap">
+      <button type="button" class="icon-btn" id="drawer-open" aria-expanded="false" aria-controls="drawer" aria-label="Открыть содержание книги" title="Содержание">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+      </button>
+      <a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.5L15 8.5V21H9V8.5L12 2.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 12.5H15M6 12L9 14V21H5V13.5L6 12ZM18 12L15 14V21H19V13.5L18 12Z" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round" opacity="0.72"/></svg><span>Джуд Незаметный</span></a>
+    </div>
+    <button type="button" class="icon-btn menu-btn" id="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Меню разделов">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <span>Разделы</span>
+    </button>
+    <nav class="links" id="site-nav" aria-label="Основные разделы">
+      <a href="index.html">Оглавление</a>
+      <a href="merigrin-1.html">Читать с начала</a>
+      <a href="personazhi.html">Герои</a>
+      <a href="geografiya.html" aria-current="page">Уэссекс</a>
+      <a href="citati.html">Цитаты</a>
+      <a href="o-knige.html">О книге</a>
+    </nav>
+    <div class="tools">
+      <div class="seg" role="group" aria-label="Тема оформления">
+        <button type="button" data-set-theme="paper" aria-pressed="false">Бумага</button>
+        <button type="button" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+        <button type="button" data-set-theme="night" aria-pressed="false">Ночь</button>
+      </div>
+      <div class="seg" role="group" aria-label="Размер шрифта">
+        <button type="button" id="fs-down" aria-label="Уменьшить шрифт" title="Меньше">А−</button>
+        <button type="button" id="fs-up" aria-label="Увеличить шрифт" title="Больше">А+</button>
+      </div>
+      <button type="button" class="icon-btn" id="typo-toggle" aria-expanded="false" aria-controls="typo-pop" aria-label="Настройки текста" title="Вид текста">
+        <span>Вид</span>
+      </button>
+      <div class="typo-pop" id="typo-pop" hidden role="dialog" aria-label="Настройки оформления текста">
+        <div class="typo-row">
+          <span class="typo-label">Межстрочный интервал</span>
+          <div class="seg" role="group" aria-label="Межстрочный интервал">
+            <button type="button" data-set-lh="tight" aria-pressed="false">Плотный</button>
+            <button type="button" data-set-lh="normal" aria-pressed="true">Книжный</button>
+            <button type="button" data-set-lh="loose" aria-pressed="false">Свободный</button>
+          </div>
+        </div>
+        <div class="typo-row">
+          <span class="typo-label">Ширина колонки</span>
+          <div class="seg" role="group" aria-label="Ширина колонки">
+            <button type="button" data-set-w="narrow" aria-pressed="false">Узкая</button>
+            <button type="button" data-set-w="normal" aria-pressed="true">Средняя</button>
+            <button type="button" data-set-w="wide" aria-pressed="false">Широкая</button>
+          </div>
+        </div>
+        <div class="typo-row">
+          <span class="typo-label">Выравнивание</span>
+          <div class="seg" role="group" aria-label="Выравнивание текста">
+            <button type="button" data-set-align="justify" aria-pressed="true">По ширине</button>
+            <button type="button" data-set-align="left" aria-pressed="false">По левому</button>
+          </div>
+        </div>
+        <div class="typo-row">
+          <span class="typo-label">Гарнитура</span>
+          <div class="seg" role="group" aria-label="Выбор шрифта">
+            <button type="button" data-set-font="serif" aria-pressed="true">С засечками</button>
+            <button type="button" data-set-font="sans" aria-pressed="false">Без засечек</button>
+          </div>
+        </div>
+        <button type="button" class="typo-reset" id="typo-reset">Сбросить настройки текста</button>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+<aside class="drawer" id="drawer" hidden aria-label="Содержание книги">
+  <div class="drawer-head">
+    <strong>Содержание</strong>
+    <button type="button" class="icon-btn" id="drawer-close" aria-label="Закрыть содержание">✕</button>
+  </div>
+  <div class="drawer-body">
+    <section class="drawer-sec" id="drawer-bm-sec" hidden>
+      <h3>Ваши закладки</h3>
+      <ul class="drawer-list" id="drawer-bm-list"></ul>
+    </section>
+    <section class="drawer-sec">
+      <h3>Предисловие автора</h3>
+      <ul class="drawer-list">
+        <li><a href="predislovie.html" data-dslug="predislovie"><span>Предисловие автора (1895 / 1912)</span><span class="d-mark" aria-hidden="true"></span></a></li>
+      </ul>
+    </section>
+    <section class="drawer-sec">
+      <h3>Часть первая. В Меригрине</h3>
+      <ul class="drawer-list">
+        <li><a href="merigrin-1.html" data-dslug="merigrin-1"><span>I. Колодец, грачи и далёкий город</span><span class="d-mark" aria-hidden="true"></span></a></li>
+        <li><a href="merigrin-2.html" data-dslug="merigrin-2"><span>II. Латынь, ремесло и столб «ТУДА»</span><span class="d-mark" aria-hidden="true"></span></a></li>
+        <li><a href="merigrin-3.html" data-dslug="merigrin-3"><span>III. Арабелла Донн и свадьба</span><span class="d-mark" aria-hidden="true"></span></a></li>
+        <li><a href="merigrin-4.html" data-dslug="merigrin-4"><span>IV. Разрыв с Арабеллой и отъезд</span><span class="d-mark" aria-hidden="true"></span></a></li>
+      </ul>
+    </section>
+    <section class="drawer-sec">
+      <h3>Часть вторая. В Кристминстере</h3>
+      <ul class="drawer-list">
+        <li><a href="kristminster-1.html" data-dslug="kristminster-1"><span>V. Вход в Кристминстер</span><span class="d-mark" aria-hidden="true"></span></a></li>
+        <li><a href="kristminster-2.html" data-dslug="kristminster-2"><span>VI. Первая встреча со Сью</span><span class="d-mark" aria-hidden="true"></span></a></li>
+        <li><a href="kristminster-3.html" data-dslug="kristminster-3"><span>VII. Статуэтки и старый учитель</span><span class="d-mark" aria-hidden="true"></span></a></li>
+        <li><a href="kristminster-4.html" data-dslug="kristminster-4"><span>VIII. Ответ Библиол-колледжа</span><span class="d-mark" aria-hidden="true"></span></a></li>
+      </ul>
+    </section>
+    <section class="drawer-sec">
+      <h3>Часть третья. В Мелчестере</h3>
+      <ul class="drawer-list">
+        <li><a href="melchester-1.html" data-dslug="melchester-1"><span>IX. Соборный город и обещание Сью</span><span class="d-mark" aria-hidden="true"></span></a></li>
+        <li><a href="melchester-2.html" data-dslug="melchester-2"><span>X. День в замке и бегство из семинарии</span><span class="d-mark" aria-hidden="true"></span></a></li>
+        <li><a href="melchester-3.html" data-dslug="melchester-3"><span>XI. Признание и венчание Сью</span><span class="d-mark" aria-hidden="true"></span></a></li>
+        <li><a href="melchester-4.html" data-dslug="melchester-4"><span>XII. Возвращение Арабеллы и похороны тётушки</span><span class="d-mark" aria-hidden="true"></span></a></li>
+      </ul>
+    </section>
+    <section class="drawer-sec">
+      <h3>Часть четвёртая. В Шастоне</h3>
+      <ul class="drawer-list">
+        <li><a href="shaston-1.html" data-dslug="shaston-1"><span>XIII. Олд-Гроувз-Плейс в Шастоне</span><span class="d-mark" aria-hidden="true"></span></a></li>
+        <li><a href="shaston-2.html" data-dslug="shaston-2"><span>XIV. Прыжок Сью и решение учителя</span><span class="d-mark" aria-hidden="true"></span></a></li>
+        <li><a href="shaston-3.html" data-dslug="shaston-3"><span>XV. Свобода Сью и расправа над Филлотсоном</span><span class="d-mark" aria-hidden="true"></span></a></li>
+      </ul>
+    </section>
+    <section class="drawer-sec">
+      <h3>Часть пятая. В Олдбрикэме и в других местах</h3>
+      <ul class="drawer-list">
+        <li><a href="oldbrikem-1.html" data-dslug="oldbrikem-1"><span>XVI. Тихая жизнь в Олдбрикэме</span><span class="d-mark" aria-hidden="true"></span></a></li>
+        <li><a href="oldbrikem-2.html" data-dslug="oldbrikem-2"><span>XVII. Ночной визит и ревность Сью</span><span class="d-mark" aria-hidden="true"></span></a></li>
+        <li><a href="oldbrikem-3.html" data-dslug="oldbrikem-3"><span>XVIII. Приезд сына и ярмарка в Сток-Бэрхилз</span><span class="d-mark" aria-hidden="true"></span></a></li>
+        <li><a href="oldbrikem-4.html" data-dslug="oldbrikem-4"><span>XIX. Травли, нищета и пряники-колледжи</span><span class="d-mark" aria-hidden="true"></span></a></li>
+      </ul>
+    </section>
+    <section class="drawer-sec">
+      <h3>Часть шестая. Снова в Кристминстере</h3>
+      <ul class="drawer-list">
+        <li><a href="vozvrashchenie-1.html" data-dslug="vozvrashchenie-1"><span>XX. Трагедия в Кристминстере</span><span class="d-mark" aria-hidden="true"></span></a></li>
+        <li><a href="vozvrashchenie-2.html" data-dslug="vozvrashchenie-2"><span>XXI. Покаяние и перемена ролей</span><span class="d-mark" aria-hidden="true"></span></a></li>
+        <li><a href="vozvrashchenie-3.html" data-dslug="vozvrashchenie-3"><span>XXII. Разрыв и возврат к прошлому</span><span class="d-mark" aria-hidden="true"></span></a></li>
+        <li><a href="vozvrashchenie-4.html" data-dslug="vozvrashchenie-4"><span>XXIII. Последний путь и смерть Джуда</span><span class="d-mark" aria-hidden="true"></span></a></li>
+      </ul>
+    </section>
+    <section class="drawer-sec">
+      <h3>Послесловие</h3>
+      <ul class="drawer-list">
+        <li><a href="epilog.html" data-dslug="epilog"><span>Послесловие. Буря 1895 года</span><span class="d-mark" aria-hidden="true"></span></a></li>
+      </ul>
+    </section>
+    <section class="drawer-sec">
+      <h3>Справочные разделы</h3>
+      <ul class="drawer-list">
+        <li><a href="personazhi.html"><span>Герои и прототипы</span></a></li>
+        <li><a href="geografiya.html"><span>Карта Уэссекса</span></a></li>
+        <li><a href="citati.html"><span>Эпиграфы и строки</span></a></li>
+        <li><a href="o-knige.html"><span>О романе и об издании</span></a></li>
+      </ul>
+    </section>
+  </div>
+</aside>
+<main id="content" class="reader">
+  <header class="ch-head">
+    <p class="where"><a href="index.html">Джуд Незаметный</a> <span aria-hidden="true">·</span> <span>География романа</span></p>
+    <h1>Карта Уэссекса</h1>
+    <p class="ch-sub">Нажмите на любой город на схеме, чтобы увидеть его реальный прототип и перейти к связанной части романа</p>
+  </header>
+
+  <section class="map-wrap" aria-label="Интерактивная схема маршрута Джуда">
+    <svg class="map-svg" viewBox="0 0 600 440" role="img" aria-label="Схематическая карта Северного и Среднего Уэссекса с маршрутом романа">
+      <rect width="600" height="440" fill="var(--bg)" rx="6"/>
+      <rect x="10" y="10" width="580" height="420" fill="none" stroke="var(--line-strong)" stroke-width="1"/>
+      <rect x="15" y="15" width="570" height="410" fill="none" stroke="var(--line)" stroke-width="0.7" stroke-dasharray="3 4"/>
+
+      <!-- Схематические линии рек (Темза и Кеннет) -->
+      <path d="M220 35 C280 55 320 82 362 96 C410 112 456 178 492 224 C525 232 558 212 582 218" fill="none" stroke="var(--line-strong)" stroke-width="2" opacity="0.55"/>
+      <path d="M210 264 C270 258 320 260 368 256 C414 252 448 238 472 224" fill="none" stroke="var(--line-strong)" stroke-width="1.6" opacity="0.5"/>
+
+      <!-- Надписи областей -->
+      <text x="58" y="64" font-family="Georgia, serif" font-size="11" letter-spacing="3.5" fill="var(--muted-soft)" opacity="0.7">СЕВЕРНЫЙ УЭССЕКС</text>
+      <text x="64" y="316" font-family="Georgia, serif" font-size="10.5" letter-spacing="3" fill="var(--muted-soft)" opacity="0.65">СРЕДНИЙ УЭССЕКС</text>
+      <text x="488" y="388" font-family="Georgia, serif" font-size="10" letter-spacing="2.2" fill="var(--muted-soft)" opacity="0.6" text-anchor="middle">ЮЖНЫЙ УЭССЕКС</text>
+
+      <!-- Компас -->
+      <g transform="translate(534 64)" stroke="var(--muted-soft)" fill="none" opacity="0.72">
+        <circle r="18" stroke-width="0.8"/>
+        <path d="M0 -22 V22 M-16 0 H16" stroke-width="0.7"/>
+        <polygon points="0,-19 -4,-2 0,-6 4,-2" fill="var(--accent)" stroke="none"/>
+        <text x="0" y="-25" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.5" fill="var(--muted)" stroke="none">С</text>
+      </g>
+
+      <!-- Линии переездов Джуда -->
+      <g fill="none" stroke="var(--gold)" stroke-width="1.7" stroke-dasharray="5 5" opacity="0.78">
+        <path d="M286 205 L256 162 L296 96 L340 78"/>
+        <path d="M340 78 Q330 220 244 356"/>
+        <path d="M244 356 L132 382"/>
+        <path d="M132 382 Q305 335 472 224"/>
+        <path d="M472 224 L452 310"/>
+        <path d="M472 224 L354 256"/>
+        <path d="M354 256 L340 78" stroke="var(--accent)" stroke-dasharray="3 4" opacity="0.7"/>
+      </g>
+
+      <!-- Узлы городов -->
+      <g class="map-node" role="button" tabindex="0" aria-pressed="false"
+        data-id="christminster"
+        data-name="Кристминстер — Оксфорд (Oxford)"
+        data-desc="«Город света» и древних колледжей, чьи шпили одиннадцатилетний Джуд впервые видит с крыши Браун-Хауса. Здесь он работает каменотёсом-реставратором, знакомится со Сью, получает отказ ректора Библиол-колледжа — и сюда же возвращается в финале, чтобы потерять детей и умереть в День памяти."
+        data-href="kristminster-1.html"
+        data-label="Открыть часть II →">
+        <circle cx="340" cy="78" r="14" fill="transparent"/>
+        <circle class="dot" cx="340" cy="78" r="6.5"/>
+        <text x="354" y="76">Кристминстер</text>
+        <text class="real" x="354" y="88">Оксфорд</text>
+      </g>
+      <g class="map-node" role="button" tabindex="0" aria-pressed="false"
+        data-id="lumsdon"
+        data-name="Ламсдон — Камнор (Cumnor)"
+        data-desc="Тихая деревня в нескольких милях к западу от Кристминстера, куда Джуд приводит Сью познакомиться с постаревшим учителем Филлотсоном и где Сью служит его помощницей."
+        data-href="kristminster-3.html"
+        data-label="К встрече в Ламсдоне →">
+        <circle cx="296" cy="96" r="14" fill="transparent"/>
+        <circle class="dot" cx="296" cy="96" r="6.5"/>
+        <text x="282" y="100" text-anchor="end">Ламсдон</text>
+        <text class="real" x="282" y="112" text-anchor="end">Камнор</text>
+      </g>
+      <g class="map-node" role="button" tabindex="0" aria-pressed="false"
+        data-id="alfredston"
+        data-name="Альфредстон — Вантаж (Wantage)"
+        data-desc="Старинный городок в Беркшире, где юный Джуд проходит обучение в мастерской церковного каменотёса и откладывает деньги на дорогу в Кристминстер."
+        data-href="merigrin-2.html"
+        data-label="К годам ученичества →">
+        <circle cx="256" cy="162" r="14" fill="transparent"/>
+        <circle class="dot" cx="256" cy="162" r="6.5"/>
+        <text x="242" y="166" text-anchor="end">Альфредстон</text>
+        <text class="real" x="242" y="178" text-anchor="end">Вантаж</text>
+      </g>
+      <g class="map-node active" role="button" tabindex="0" aria-pressed="true"
+        data-id="marygreen"
+        data-name="Меригрин — Фоли (Fawley)"
+        data-desc="Глухая деревушка на меловых холмах Беркшир-Даунс, откуда родом сам род Фоули (как и настоящая бабушка Томаса Харди!). Здесь стоят колодец, булочная тётушки Друзиллы, амбар Браун-Хаус и верстовой столб с надписью «THITHER · J. F.». Сюда возвращаются Филлотсон и Сью в конце книги."
+        data-href="merigrin-1.html"
+        data-label="Начать с Меригрина →">
+        <circle cx="286" cy="205" r="14" fill="transparent"/>
+        <circle class="dot" cx="286" cy="205" r="6.5"/>
+        <text x="300" y="209">Меригрин</text>
+        <text class="real" x="300" y="221">Фоли</text>
+      </g>
+      <g class="map-node" role="button" tabindex="0" aria-pressed="false"
+        data-id="kennetbridge"
+        data-name="Кеннетбридж — Ньюбери (Newbury)"
+        data-desc="Торговый город на реке Кеннет. Сюда Джуд приезжает искать автора любимого церковного гимна (оказавшегося виноторговцем), а позднее здесь на ярмарке Сью продаёт пряники в виде кристминстерских колледжей."
+        data-href="oldbrikem-4.html"
+        data-label="К ярмарке →">
+        <circle cx="354" cy="256" r="14" fill="transparent"/>
+        <circle class="dot" cx="354" cy="256" r="6.5"/>
+        <text x="340" y="260" text-anchor="end">Кеннетбридж</text>
+        <text class="real" x="340" y="272" text-anchor="end">Ньюбери</text>
+      </g>
+      <g class="map-node" role="button" tabindex="0" aria-pressed="false"
+        data-id="aldbrickham"
+        data-name="Олдбрикэм — Рединг (Reading)"
+        data-desc="Крупный оживлённый город из красного кирпича, символ современной индустриальной Англии. Здесь Джуд и Сью проводят самые спокойные — и самые хрупкие — месяцы свободного союза, получают разводы, встречают Маленького Отца-Времени и вскоре подвергаются тихой травле соседей."
+        data-href="oldbrikem-1.html"
+        data-label="Открыть часть V →">
+        <circle cx="472" cy="224" r="14" fill="transparent"/>
+        <circle class="dot" cx="472" cy="224" r="6.5"/>
+        <text x="486" y="228">Олдбрикэм</text>
+        <text class="real" x="486" y="240">Рединг</text>
+      </g>
+      <g class="map-node" role="button" tabindex="0" aria-pressed="false"
+        data-id="stoke"
+        data-name="Сток-Бэрхилз — Бейзингсток (Basingstoke)"
+        data-desc="Место Большой Уэссекской сельскохозяйственной выставки, где Джуд, Сью и Маленький Отец-Время проводят один редкий, счастливый солнечный день среди роз и павильонов."
+        data-href="oldbrikem-3.html"
+        data-label="К ярмарке →">
+        <circle cx="452" cy="310" r="14" fill="transparent"/>
+        <circle class="dot" cx="452" cy="310" r="6.5"/>
+        <text x="466" y="314">Сток-Бэрхилз</text>
+        <text class="real" x="466" y="326">Бейзингсток</text>
+      </g>
+      <g class="map-node" role="button" tabindex="0" aria-pressed="false"
+        data-id="melchester"
+        data-name="Мелчестер — Солсбери (Salisbury)"
+        data-desc="Древний соборный город с высоким каменным шпилем. Здесь Сью учится в закрытой учительской семинарии, совершает побег через реку после поездки к замку Уордур и венчается с Филлотсоном в церкви Святого Фомы."
+        data-href="melchester-1.html"
+        data-label="Открыть часть III →">
+        <circle cx="244" cy="356" r="14" fill="transparent"/>
+        <circle class="dot" cx="244" cy="356" r="6.5"/>
+        <text x="258" y="360">Мелчестер</text>
+        <text class="real" x="258" y="372">Солсбери</text>
+      </g>
+      <g class="map-node" role="button" tabindex="0" aria-pressed="false"
+        data-id="shaston"
+        data-name="Шастон — Шафтсбери (Shaftesbury)"
+        data-desc="«Город на гребне холма», открытый ветрам над долиной Блэкмор. В старом доме Олд-Гроувз-Плейс Сью живёт в невыносимом браке, слышит крик кролика в капкане, прыгает из окна и получает от Филлотсона долгожданную свободу."
+        data-href="shaston-1.html"
+        data-label="Открыть часть IV →">
+        <circle cx="132" cy="382" r="14" fill="transparent"/>
+        <circle class="dot" cx="132" cy="382" r="6.5"/>
+        <text x="132" y="404" text-anchor="middle">Шастон</text>
+        <text class="real" x="132" y="416" text-anchor="middle">Шафтсбери</text>
+      </g>
+    </svg>
+
+    <div class="map-detail" aria-live="polite">
+      <div>
+        <h3 id="map-title">Меригрин — Фоли (Fawley)</h3>
+        <p id="map-desc">Глухая деревушка на меловых холмах Беркшир-Даунс, откуда родом сам род Фоули (как и настоящая бабушка Томаса Харди!). Здесь стоят колодец, булочная тётушки Друзиллы, амбар Браун-Хаус и верстовой столб с надписью «THITHER · J. F.». Сюда возвращаются Филлотсон и Сью в конце книги.</p>
+      </div>
+      <a class="btn main" id="map-link" href="merigrin-1.html">Начать с Меригрина →</a>
+    </div>
+  </section>
+
+  <section class="ref-section">
+    <h2>Соответствие реальной Англии</h2>
+    <div class="ref-table-wrap">
+      <table class="ref-table">
+        <thead>
+          <tr>
+            <th>В романе</th>
+            <th>Прототип</th>
+            <th>Части</th>
+            <th>Роль в повествовании</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr id="christminster">
+        <td><strong>Кристминстер</strong><br><small style="color:var(--muted)">Christminster</small></td>
+        <td>Оксфорд (Oxford)</td>
+        <td>Части II и VI</td>
+        <td>«Город света» и древних колледжей, чьи шпили одиннадцатилетний Джуд впервые видит с крыши Браун-Хауса. Здесь он работает каменотёсом-реставратором, знакомится со Сью, получает отказ ректора Библиол-колледжа — и сюда же возвращается в финале, чтобы потерять детей и умереть в День памяти. <a href="kristminster-1.html">Открыть часть II →</a></td>
+      </tr>
+      <tr id="lumsdon">
+        <td><strong>Ламсдон</strong><br><small style="color:var(--muted)">Lumsdon</small></td>
+        <td>Камнор (Cumnor)</td>
+        <td>Часть II</td>
+        <td>Тихая деревня в нескольких милях к западу от Кристминстера, куда Джуд приводит Сью познакомиться с постаревшим учителем Филлотсоном и где Сью служит его помощницей. <a href="kristminster-3.html">К встрече в Ламсдоне →</a></td>
+      </tr>
+      <tr id="alfredston">
+        <td><strong>Альфредстон</strong><br><small style="color:var(--muted)">Alfredston</small></td>
+        <td>Вантаж (Wantage)</td>
+        <td>Часть I</td>
+        <td>Старинный городок в Беркшире, где юный Джуд проходит обучение в мастерской церковного каменотёса и откладывает деньги на дорогу в Кристминстер. <a href="merigrin-2.html">К годам ученичества →</a></td>
+      </tr>
+      <tr id="marygreen">
+        <td><strong>Меригрин</strong><br><small style="color:var(--muted)">Marygreen</small></td>
+        <td>Фоли (Fawley)</td>
+        <td>Части I, III, VI</td>
+        <td>Глухая деревушка на меловых холмах Беркшир-Даунс, откуда родом сам род Фоули (как и настоящая бабушка Томаса Харди!). Здесь стоят колодец, булочная тётушки Друзиллы, амбар Браун-Хаус и верстовой столб с надписью «THITHER · J. F.». Сюда возвращаются Филлотсон и Сью в конце книги. <a href="merigrin-1.html">Начать с Меригрина →</a></td>
+      </tr>
+      <tr id="kennetbridge">
+        <td><strong>Кеннетбридж</strong><br><small style="color:var(--muted)">Kennetbridge</small></td>
+        <td>Ньюбери (Newbury)</td>
+        <td>Части III и V</td>
+        <td>Торговый город на реке Кеннет. Сюда Джуд приезжает искать автора любимого церковного гимна (оказавшегося виноторговцем), а позднее здесь на ярмарке Сью продаёт пряники в виде кристминстерских колледжей. <a href="oldbrikem-4.html">К ярмарке →</a></td>
+      </tr>
+      <tr id="aldbrickham">
+        <td><strong>Олдбрикэм</strong><br><small style="color:var(--muted)">Aldbrickham</small></td>
+        <td>Рединг (Reading)</td>
+        <td>Части III и V</td>
+        <td>Крупный оживлённый город из красного кирпича, символ современной индустриальной Англии. Здесь Джуд и Сью проводят самые спокойные — и самые хрупкие — месяцы свободного союза, получают разводы, встречают Маленького Отца-Времени и вскоре подвергаются тихой травле соседей. <a href="oldbrikem-1.html">Открыть часть V →</a></td>
+      </tr>
+      <tr id="stoke">
+        <td><strong>Сток-Бэрхилз</strong><br><small style="color:var(--muted)">Stoke-Barehills</small></td>
+        <td>Бейзингсток (Basingstoke)</td>
+        <td>Часть V</td>
+        <td>Место Большой Уэссекской сельскохозяйственной выставки, где Джуд, Сью и Маленький Отец-Время проводят один редкий, счастливый солнечный день среди роз и павильонов. <a href="oldbrikem-3.html">К ярмарке →</a></td>
+      </tr>
+      <tr id="melchester">
+        <td><strong>Мелчестер</strong><br><small style="color:var(--muted)">Melchester</small></td>
+        <td>Солсбери (Salisbury)</td>
+        <td>Часть III</td>
+        <td>Древний соборный город с высоким каменным шпилем. Здесь Сью учится в закрытой учительской семинарии, совершает побег через реку после поездки к замку Уордур и венчается с Филлотсоном в церкви Святого Фомы. <a href="melchester-1.html">Открыть часть III →</a></td>
+      </tr>
+      <tr id="shaston">
+        <td><strong>Шастон</strong><br><small style="color:var(--muted)">Shaston</small></td>
+        <td>Шафтсбери (Shaftesbury)</td>
+        <td>Часть IV</td>
+        <td>«Город на гребне холма», открытый ветрам над долиной Блэкмор. В старом доме Олд-Гроувз-Плейс Сью живёт в невыносимом браке, слышит крик кролика в капкане, прыгает из окна и получает от Филлотсона долгожданную свободу. <a href="shaston-1.html">Открыть часть IV →</a></td>
+      </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+<button type="button" class="to-top" id="to-top" aria-label="Вернуться к началу страницы" title="Наверх">
+  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
+</button>
+<footer class="foot">
+  <p><strong>«Джуд Незаметный»</strong> (Jude the Obscure) — Томас Харди, 1895. Многостраничное издание-путеводитель для спокойного чтения: предисловие автора, все шесть частей (пятьдесят три главы в двадцати трёх эпизодах) и послесловие.</p>
+  <p>Английский оригинал романа находится в общественном достоянии. Страницы этого издания содержат подробное редакционное литературное изложение, комментарии и оригинальные переводы авторских эпиграфов и ключевых строк, без воспроизведения охраняемых переводов. Выбранная тема, настройки шрифта, прогресс чтения и закладки сохраняются локально в вашем браузере.</p>
+  <p class="foot-nav">
+    <a href="index.html">Оглавление</a>
+    <a href="predislovie.html">Предисловие</a>
+    <a href="merigrin-1.html">Начать чтение</a>
+    <a href="personazhi.html">Герои</a>
+    <a href="geografiya.html">Карта Уэссекса</a>
+    <a href="citati.html">Цитаты</a>
+    <a href="o-knige.html">О книге</a>
+  </p>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
