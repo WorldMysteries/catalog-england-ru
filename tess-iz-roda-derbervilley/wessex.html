@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Карта Уэссекса — Тэсс из рода д’Эрбервиллей</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/book.css">
+</head>
+<body data-page-id="wessex">
+  <div class="progress-ribbon" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-link">
+        <span class="brand-mark">Т</span>
+        <span>Тэсс из рода д’Эрбервиллей</span>
+      </a>
+      <nav class="nav-links" aria-label="Разделы издания">
+        <a href="index.html">Оглавление</a>
+        <a href="geroi.html">Герои и места</a>
+        <a href="wessex.html" class="active">Карта Уэссекса</a>
+        <a href="o-romane.html">О романе</a>
+      </nav>
+      <div class="reader-tools">
+        <button type="button" class="tool-btn" data-cycle-theme title="Сменить тему бумаги">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2"/></svg>
+        </button>
+        <button type="button" class="tool-btn" data-open-drawer title="Оглавление и настройки">
+          <svg viewBox="0 0 24 24"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="14" y2="18"/></svg>
+          <span>Меню</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <nav class="breadcrumb" aria-label="Путь">
+      <a href="index.html">Оглавление</a>
+      <span>/</span>
+      <span>Карта Уэссекса</span>
+    </nav>
+
+    <div class="section-heading">
+      <h2>Карта странствий Тэсс по Уэссексу</h2>
+      <span>Дорсет, Уилтшир и побережье Ла-Манша</span>
+    </div>
+
+    <div class="route-controls">
+      <button type="button" class="filter-pill active" id="toggle-route-btn">Показать весь путь (фазы I–VII)</button>
+      <span style="font-family:var(--font-ui);font-size:0.8rem;color:var(--text-muted);align-self:center;">
+        Нажимайте на отмеченные точки карты, чтобы узнать о каждой стоянке Тэсс.
+      </span>
+    </div>
+
+    <div class="map-layout">
+      <div class="map-frame">
+        <svg viewBox="0 0 760 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Карта Уэссекса с маршрутом Тэсс">
+          <!-- Вода (Ла-Манш) -->
+          <rect x="0" y="0" width="760" height="520" fill="var(--map-land)"/>
+          <path d="M 0,430 Q 150,415 260,445 T 530,418 T 760,390 L 760,520 L 0,520 Z" fill="var(--map-water)"/>
+          <path d="M 0,430 Q 150,415 260,445 T 530,418 T 760,390" fill="none" stroke="var(--border-strong)" stroke-width="1.5"/>
+
+          <!-- Топографические холмы -->
+          <ellipse cx="260" cy="145" rx="95" ry="42" fill="var(--map-hill)" opacity="0.7"/>
+          <ellipse cx="470" cy="110" rx="110" ry="38" fill="var(--map-hill)" opacity="0.55"/>
+          <ellipse cx="250" cy="275" rx="85" ry="34" fill="var(--map-hill)" opacity="0.65"/>
+
+          <!-- Реки -->
+          <path d="M 110,330 Q 220,340 310,355 T 490,378" fill="none" stroke="var(--map-water)" stroke-width="6" stroke-linecap="round"/>
+          <path d="M 110,330 Q 220,340 310,355 T 490,378" fill="none" stroke="var(--border-strong)" stroke-width="0.9" stroke-dasharray="3 3"/>
+          <text x="275" y="380" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="13" fill="var(--text-muted)">река Фром</text>
+
+          <!-- Подписи регионов -->
+          <text x="195" y="132" font-family="Inter, sans-serif" font-size="10" letter-spacing="2" fill="var(--text-muted)">ДОЛИНА БЛЭКМУР</text>
+          <text x="415" y="96" font-family="Inter, sans-serif" font-size="10" letter-spacing="2" fill="var(--text-muted)">РАВНИНА СОЛСБЕРИ</text>
+          <text x="45" y="485" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="16" fill="var(--text-secondary)">Ла-Манш</text>
+
+          <!-- Маршрут Тэсс (пунктирная линия) -->
+          <path id="tess-route-path"
+            d="M 245,165 L 365,175 L 245,165 L 240,338 L 352,360 L 210,262 L 108,295 L 388,332 L 548,395 L 488,125 L 652,175"
+            fill="none" stroke="var(--accent)" stroke-width="2.4" stroke-dasharray="6 5" opacity="0.88"
+            style="transition: opacity 0.35s ease;"/>
+
+          <!-- Роза ветров -->
+          <g transform="translate(685, 65)" opacity="0.55" stroke="var(--text-muted)" fill="none" stroke-width="1">
+            <circle cx="0" cy="0" r="24"/>
+            <line x1="0" y1="-30" x2="0" y2="30"/>
+            <line x1="-30" y1="0" x2="30" y2="0"/>
+            <polygon points="0,-24 -4,-6 0,-10 4,-6" fill="var(--accent)" stroke="none"/>
+            <text x="-4" y="-34" font-family="Inter, sans-serif" font-size="9" fill="var(--text-main)" stroke="none">С</text>
+          </g>
+
+          <!-- Станции маршрута -->
+          <g class="map-pin active" data-loc="marlott" transform="translate(245,165)">
+            <circle class="dot" r="6.5"/>
+            <text x="-10" y="-14" text-anchor="middle">Марлотт</text>
+          </g>
+          <g class="map-pin" data-loc="trantridge" transform="translate(365,175)">
+            <circle class="dot" r="6.5"/>
+            <text x="16" y="-10">Трентбридж и Чейз</text>
+          </g>
+          <g class="map-pin" data-loc="talbothays" transform="translate(240,338)">
+            <circle class="dot" r="6.5"/>
+            <text x="-14" y="24" text-anchor="end">Талботхейс</text>
+          </g>
+          <g class="map-pin" data-loc="wellbridge" transform="translate(352,360)">
+            <circle class="dot" r="6.5"/>
+            <text x="0" y="24" text-anchor="middle">Уэлбридж</text>
+          </g>
+          <g class="map-pin" data-loc="flintcomb" transform="translate(210,262)">
+            <circle class="dot" r="6.5"/>
+            <text x="14" y="-10">Флинткомб-Эш</text>
+          </g>
+          <g class="map-pin" data-loc="emminster" transform="translate(108,295)">
+            <circle class="dot" r="6.5"/>
+            <text x="-8" y="-14" text-anchor="middle">Эмминстер</text>
+          </g>
+          <g class="map-pin" data-loc="kingsbere" transform="translate(388,332)">
+            <circle class="dot" r="6.5"/>
+            <text x="14" y="4">Кингсбир</text>
+          </g>
+          <g class="map-pin" data-loc="sandbourne" transform="translate(548,395)">
+            <circle class="dot" r="6.5"/>
+            <text x="0" y="26" text-anchor="middle">Сэндборн</text>
+          </g>
+          <g class="map-pin" data-loc="stonehenge" transform="translate(488,125)">
+            <circle class="dot" r="6.5"/>
+            <text x="0" y="-15" text-anchor="middle">Стоунхендж</text>
+          </g>
+          <g class="map-pin" data-loc="wintoncester" transform="translate(652,175)">
+            <circle class="dot" r="6.5"/>
+            <text x="0" y="-15" text-anchor="middle">Уинтончестер</text>
+          </g>
+        </svg>
+      </div>
+
+      <aside class="map-detail-card" id="map-detail">
+        <div class="companion-kicker" id="md-phase">Фазы I–II · Точка отправления</div>
+        <h2 id="md-title">Марлотт</h2>
+        <div class="map-real-name" id="md-real">Прототип в Дорсете: деревня Марнхалл (Marnhull)</div>
+        <p id="md-desc" style="color:var(--text-secondary);line-height:1.6;font-size:0.95rem;">
+          Родная деревня семьи Дарбейфилдов, утопающая в зелени Блэкмурской долины. Здесь проходит весенний
+          «танец клубов», где Тэсс впервые видит Энджела, здесь гибнет старый конь Принц и покоится маленький Сорроу.
+        </p>
+        <blockquote class="map-quote" id="md-quote">
+          «Долина Блэкмур лежит как зелёная чаша, укрытая от мира и ветров, где каждый ручей хранит старинное имя».
+        </blockquote>
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.7rem;">
+          <span style="font-family:var(--font-ui);font-size:0.78rem;color:var(--text-muted);" id="md-dist">Пеший переход далее: ~18 миль на восток</span>
+          <a href="faza-1.html" class="btn-primary" id="md-link" style="padding:0.58rem 1.1rem;font-size:0.82rem;">Читать фазу →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-bottom" style="margin-top:0;border-top:none;padding-top:0;">
+      <span>Тэсс из рода д’Эрбервиллей · Карта Уэссекса</span>
+      <span><a href="index.html" style="color:var(--accent);">← К оглавлению</a></span>
+    </div>
+  </footer>
+
+  <script src="assets/book.js"></script>
+  <script>
+    (function () {
+      const LOCATIONS = {
+        marlott: {
+          phase: "Фазы I–II · Точка отправления",
+          title: "Марлотт",
+          real: "Прототип в Дорсете: деревня Марнхалл (Marnhull)",
+          desc: "Родная деревня семьи Дарбейфилдов в туманной долине Блэкмур. Здесь проходит майский «танец клубов», начинается беда со смертью Принца, а позже рождается и умирает Сорроу.",
+          quote: "«Долина Блэкмур лежит как зелёная чаша, укрытая от мира и ветров, где каждый ручей хранит старинное имя».",
+          dist: "Путь далее: ~18 миль к Трентбриджу",
+          href: "faza-1.html"
+        },
+        trantridge: {
+          phase: "Фаза I · Лес Чейз",
+          title: "Трентбридж и Чейз",
+          real: "Прототип: особняки на краю древнего леса Крэнборн-Чейз",
+          desc: "Поместье выскочек Стоков, присвоивших фамилию д’Эрбервиллей. Служба у птичника и осенняя ночь в густом тумане древнего леса становятся переломом судьбы Тэсс.",
+          quote: "«На прекрасной девственной ткани должна была пролечь грубая черта…»",
+          dist: "Возвращение пешком в Марлотт",
+          href: "faza-1.html"
+        },
+        talbothays: {
+          phase: "Фаза III · Золотое лето",
+          title: "Мыза Талботхейс",
+          real: "Прототип: луга долины Фром восточнее Дорчестера",
+          desc: "Щедрый край молочных ферм, где Тэсс обретает покой, дружбу трёх молочниц и любовь Энджела Клэра под звуки вечерней арфы.",
+          quote: "«Ему казалось, что она — первозданный образ женщины, чистая сущность всего женского начала».",
+          dist: "Далее: ~10 миль вниз по течению к Уэлбриджу",
+          href: "faza-3.html"
+        },
+        wellbridge: {
+          phase: "Фаза IV · Роковая зима",
+          title: "Усадьба Уэлбридж",
+          real: "Прототип: замок Уолбридж-хаус (Woolbridge Manor) и руины Биндон",
+          desc: "Бывшая усадьба настоящих д’Эрбервиллей с суровыми портретами дам на лестнице. Именно у здешнего камина взаимная исповедь разрушает брак в первую ночь.",
+          quote: "«Та женщина, которую я любил, умерла. Ты — другая женщина в её обличье».",
+          dist: "Разлука: на север к холодным нагорьям",
+          href: "faza-4.html"
+        },
+        flintcomb: {
+          phase: "Фазы V–VI · Каторга",
+          title: "Флинткомб-Эш",
+          real: "Прототип: меловые фермы в районе Пьюдлхинтэн (Дорсет)",
+          desc: "Каменистая пустошь под снегом и пронизывающим ветром. Здесь Тэсс выкапывает мёрзлую брюкву у фермера Гроби и работает на паровой молотилке.",
+          quote: "«Острые кремнёвые обломки на пашне глядели в серое небо, как бесчисленные белые лица».",
+          dist: "Пеший поход в Эмминстер: 15 миль в одну сторону",
+          href: "faza-5.html"
+        },
+        emminster: {
+          phase: "Фаза V · Несостоявшийся визит",
+          title: "Эмминстер",
+          real: "Прототип: городок Биминстер (Beaminster) в западном Дорсете",
+          desc: "Дом родителей Энджела. Пройдя всю ночь пешком, Тэсс слышит у ворот резкие слова его братьев и не решается постучать в дверь.",
+          quote: "«Она спрятала добрые башмаки в живой изгороди и переобулась, чтобы не показаться нищенкой».",
+          dist: "Обратный путь мимо камня Кросс-ин-Хэнд",
+          href: "faza-5.html"
+        },
+        kingsbere: {
+          phase: "Фаза VI · Склеп предков",
+          title: "Кингсбир",
+          real: "Прототип: посёлок Бере-Регис (Bere Regis)",
+          desc: "Древний приход с фамильным склепом настоящих д’Эрбервиллей. Выселенная на Леди-День семья Дарбейфилдов ночует на каменной паперти прямо над могилами предков.",
+          quote: "«За этими дверями лежат в броне мои предки… а живым потомкам негде укрыть детей».",
+          dist: "Отчаяние вынуждает принять помощь Алека",
+          href: "faza-6.html"
+        },
+        sandbourne: {
+          phase: "Фаза VII · Развязка",
+          title: "Сэндборн (пансион «Херонс»)",
+          real: "Прототип: приморский курорт Борнмут (Bournemouth)",
+          desc: "Блестящий город среди сосен на берегу Ла-Манша. Здесь Энджел слишком поздно находит Тэсс — и на белом потолке пансиона проступает алое пятно.",
+          quote: "«Слишком поздно, Энджел! Он купил моих родных, а я отдала ему себя…»",
+          dist: "Ночное бегство на север через леса",
+          href: "faza-7.html"
+        },
+        stonehenge: {
+          phase: "Фаза VII · Последний сон",
+          title: "Стоунхендж",
+          real: "Древний мегалитический круг на равнине Солсбери (Уилтшир)",
+          desc: "Грандиозный каменный алтарь под открытым небом. Здесь обессиленная Тэсс встречает рассвет и без сопротивления отдаётся в руки пришедшей погони.",
+          quote: "«Я дома… мне так хорошо и спокойно на этом тёплом камне».",
+          dist: "Последняя дорога — в Уинтончестер",
+          href: "faza-7.html"
+        },
+        wintoncester: {
+          phase: "Фаза VII · Финал",
+          title: "Уинтончестер",
+          real: "Прототип: Уинчестер (Winchester), древняя столица Уэссекса",
+          desc: "Город с высокой тюремной башней на холме. В жаркий июльский полдень над нею поднимается чёрный флаг, извещающий о конце земного пути Тэсс.",
+          quote: "«“Правосудие” свершилось, и Президент Бессмертных завершил свою забаву с Тэсс».",
+          dist: "Конец маршрута",
+          href: "faza-7.html"
+        }
+      };
+
+      const pins = document.querySelectorAll(".map-pin");
+      const routePath = document.getElementById("tess-route-path");
+      const toggleBtn = document.getElementById("toggle-route-btn");
+      let routeVisible = true;
+
+      pins.forEach(pin => {
+        pin.addEventListener("click", () => {
+          const data = LOCATIONS[pin.dataset.loc];
+          if (!data) return;
+          pins.forEach(p => p.classList.remove("active"));
+          pin.classList.add("active");
+          document.getElementById("md-phase").textContent = data.phase;
+          document.getElementById("md-title").textContent = data.title;
+          document.getElementById("md-real").textContent = data.real;
+          document.getElementById("md-desc").textContent = data.desc;
+          document.getElementById("md-quote").textContent = data.quote;
+          document.getElementById("md-dist").textContent = data.dist;
+          document.getElementById("md-link").href = data.href;
+        });
+      });
+
+      toggleBtn.addEventListener("click", () => {
+        routeVisible = !routeVisible;
+        routePath.style.opacity = routeVisible ? "0.88" : "0";
+        toggleBtn.classList.toggle("active", routeVisible);
+        toggleBtn.textContent = routeVisible ? "Показать весь путь (фазы I–VII)" : "Скрыт — нажмите, чтобы показать путь";
+      });
+    })();
+  </script>
+</body>
+</html>

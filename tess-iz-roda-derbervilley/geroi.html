@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Герои и места — Тэсс из рода д’Эрбервиллей</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/book.css">
+</head>
+<body data-page-id="geroi">
+  <div class="progress-ribbon" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-link">
+        <span class="brand-mark">Т</span>
+        <span>Тэсс из рода д’Эрбервиллей</span>
+      </a>
+      <nav class="nav-links" aria-label="Разделы издания">
+        <a href="index.html">Оглавление</a>
+        <a href="geroi.html" class="active">Герои и места</a>
+        <a href="wessex.html">Карта Уэссекса</a>
+        <a href="o-romane.html">О романе</a>
+      </nav>
+      <div class="reader-tools">
+        <button type="button" class="tool-btn" data-cycle-theme title="Сменить тему бумаги">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2"/></svg>
+        </button>
+        <button type="button" class="tool-btn" data-open-drawer title="Оглавление и настройки">
+          <svg viewBox="0 0 24 24"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="14" y2="18"/></svg>
+          <span>Меню</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <nav class="breadcrumb" aria-label="Путь">
+      <a href="index.html">Оглавление</a>
+      <span>/</span>
+      <span>Герои и места</span>
+    </nav>
+
+    <div class="section-heading">
+      <h2>Герои и места Уэссекса</h2>
+      <span id="entity-counter">Показано 12 записей</span>
+    </div>
+
+    <div class="directory-controls">
+      <input type="search" class="search-input" id="entity-search" placeholder="Поиск по имени, роли или месту…">
+      <div class="filter-pills" role="group" aria-label="Фильтр категорий">
+        <button type="button" class="filter-pill active" data-filter="all">Все</button>
+        <button type="button" class="filter-pill" data-filter="main">Главные герои</button>
+        <button type="button" class="filter-pill" data-filter="support">Семья и окружение</button>
+        <button type="button" class="filter-pill" data-filter="place">Места Уэссекса</button>
+      </div>
+    </div>
+
+    <div class="cards-grid" id="entities-grid">
+      <article class="entity-card" id="tess" data-category="main">
+        <span class="entity-card-tag">Главная героиня</span>
+        <h3>Тэсс Дарбейфилд (д’Эрбервилль)</h3>
+        <p>Старшая дочь разорившегося сельского торговца, потомок древнего норманнского рода. Обладает редкой природной красотой, гордым чувством собственного достоинства и болезненно обострённой совестью. Проходит путь от юной майской танцовщицы в Марлотте до жертвы на камнях Стоунхенджа.</p>
+        <div class="entity-card-foot"><span>Фазы I–VII</span><a href="faza-1.html">В начало →</a></div>
+      </article>
+
+      <article class="entity-card" id="angel" data-category="main">
+        <span class="entity-card-tag">Главный герой</span>
+        <h3>Энджел Клэр</h3>
+        <p>Младший сын викария из Эмминстера, отказавшийся от церковной карьеры ради свободного труда на земле. Утончён, играет на арфе, верит в просвещение — но в решающую ночь в Уэлбридже оказывается пленником книжного идеала и викторианского двойного стандарта. Поздно раскаивается после лихорадки в Бразилии.</p>
+        <div class="entity-card-foot"><span>Фазы I, III–IV, VII</span><a href="faza-3.html">К фазе III →</a></div>
+      </article>
+
+      <article class="entity-card" id="alec" data-category="main">
+        <span class="entity-card-tag">Главный антагонист</span>
+        <h3>Алек Сток-д’Эрбервилль</h3>
+        <p>Наследник богатого торговца, купившего старинную фамилию. Дерзкий, чувственный, склонный к мгновенным переменам — от циничного соблазнителя до фанатичного проповедника-евангелиста и обратно. Его упорное преследование Тэсс ведёт к роковой развязке в Сэндборне.</p>
+        <div class="entity-card-foot"><span>Фазы I–II, V–VII</span><a href="faza-1.html">К фазе I →</a></div>
+      </article>
+
+      <article class="entity-card" id="john" data-category="support">
+        <span class="entity-card-tag">Семья Дарбейфилдов</span>
+        <h3>Джон Дарбейфилд</h3>
+        <p>Отец Тэсс, мелкий разносчик с больным сердцем и слабостью к элю. Узнав от антиквара о древнем рыцарском происхождении, мгновенно теряет остатки здравого смысла, перекладывая заботы о семье на старшую дочь. Его внезапная смерть лишает близких дома.</p>
+        <div class="entity-card-foot"><span>Фазы I–II, VI</span><a href="faza-6.html">К фазе VI →</a></div>
+      </article>
+
+      <article class="entity-card" id="joan" data-category="support">
+        <span class="entity-card-tag">Семья Дарбейфилдов</span>
+        <h3>Джоан Дарбейфилд и Лиза-Лу</h3>
+        <p>Мать Тэсс — добрая, простодушная и фаталистичная женщина, сверяющая жизнь по старинной «Гадальной книге». Младшая сестра Лиза-Лу символизирует нетронутую чистоту юности, на которую Тэсс завещает заботу Энджела в последние часы жизни.</p>
+        <div class="entity-card-foot"><span>Фазы I–II, VI–VII</span><a href="faza-2.html">К фазе II →</a></div>
+      </article>
+
+      <article class="entity-card" id="milkmaids" data-category="support">
+        <span class="entity-card-tag">Подруги на мызе</span>
+        <h3>Мэриан, Иззи Хьюетт и Ретти Приддл</h3>
+        <p>Три верные молочницы из Талботхейса, все тайно и безответно влюблённые в Энджела Клэра. Их нежная солидарность с Тэсс и тихая печаль после её замужества образуют один из самых человечных пластов романа.</p>
+        <div class="entity-card-foot"><span>Фазы III, V–VI</span><a href="faza-3.html">К фазе III →</a></div>
+      </article>
+
+      <article class="entity-card" id="crick" data-category="support">
+        <span class="entity-card-tag">Хозяин мызы</span>
+        <h3>Ричард Крик</h3>
+        <p>Добродушный, словоохотливый хозяин молочной фермы Талботхейс. Его щедрость, весёлые байки о прежнем веке и отеческое отношение к работникам создают атмосферу земного рая в третьей фазе.</p>
+        <div class="entity-card-foot"><span>Фазы III–IV</span><a href="faza-3.html">К фазе III →</a></div>
+      </article>
+
+      <article class="entity-card" id="groby" data-category="support">
+        <span class="entity-card-tag">Антагонист-хозяин</span>
+        <h3>Фермер Гроби</h3>
+        <p>Суровый и мстительный арендатор холодной фермы Флинткомб-Эш. Однажды опознав в Тэсс бывшую «фаворитку» д’Эрбервилля, он нарочно поручает ей самую тяжёлую работу в мороз и на паровой молотилке.</p>
+        <div class="entity-card-foot"><span>Фазы V–VI</span><a href="faza-5.html">К фазе V →</a></div>
+      </article>
+
+      <article class="entity-card" id="clare-parents" data-category="support">
+        <span class="entity-card-tag">Эмминстер</span>
+        <h3>Преподобный Джеймс Клэр и его супруга</h3>
+        <p>Честные, строго евангельские родители Энджела. Им чужд мирской расчёт, но узость догм мешает им сразу принять выбор сына. Именно проповедь старого Клэра ненадолго обращает Алека к вере.</p>
+        <div class="entity-card-foot"><span>Фазы IV–V</span><a href="faza-4.html">К фазе IV →</a></div>
+      </article>
+
+      <article class="entity-card" data-category="place">
+        <span class="entity-card-tag">Место Уэссекса</span>
+        <h3>Марлотт и долина Блэкмур</h3>
+        <p>Тихая деревня, укрытая в туманной впадине среди густых пастбищ и лесов (прототип — Марнхалл в Дорсете). Здесь начинается и надолго задерживается жизнь Тэсс среди майских обрядов и бедности семьи.</p>
+        <div class="entity-card-foot"><span>Фазы I–II, VI</span><a href="wessex.html">На карте →</a></div>
+      </article>
+
+      <article class="entity-card" data-category="place">
+        <span class="entity-card-tag">Место Уэссекса</span>
+        <h3>Талботхейс и Уэлбридж</h3>
+        <p>Два лица долины реки Фром. Талботхейс — щедрая молочная ферма лета и любви. Уэлбридж (реальная усадьба Woolbridge Manor) — мрачный особняк с портретами д’Эрбервиллей, где в новогоднюю ночь рушится брак.</p>
+        <div class="entity-card-foot"><span>Фазы III–IV</span><a href="wessex.html">На карте →</a></div>
+      </article>
+
+      <article class="entity-card" data-category="place">
+        <span class="entity-card-tag">Место Уэссекса</span>
+        <h3>Флинткомб-Эш, Стоунхендж, Уинтончестер</h3>
+        <p>Суровая траектория финала: бесплодные меловые пустоши зимнего нагорья, древнейшее каменное святилище на равнине Солсбери и башня тюрьмы в древней столице Уэссекса (Уинчестер).</p>
+        <div class="entity-card-foot"><span>Фазы V–VII</span><a href="wessex.html">На карте →</a></div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-bottom" style="margin-top:0;border-top:none;padding-top:0;">
+      <span>Тэсс из рода д’Эрбервиллей · Томас Харди</span>
+      <span><a href="index.html" style="color:var(--accent);">← К оглавлению</a></span>
+    </div>
+  </footer>
+
+  <script src="assets/book.js"></script>
+  <script>
+    (function () {
+      const search = document.getElementById("entity-search");
+      const pills = document.querySelectorAll(".filter-pill");
+      const cards = document.querySelectorAll("#entities-grid .entity-card");
+      const counter = document.getElementById("entity-counter");
+      let activeFilter = "all";
+
+      function applyFilter() {
+        const q = (search.value || "").trim().toLowerCase();
+        let shown = 0;
+        cards.forEach(card => {
+          const catOk = activeFilter === "all" || card.dataset.category === activeFilter;
+          const textOk = !q || card.textContent.toLowerCase().includes(q);
+          const visible = catOk && textOk;
+          card.style.display = visible ? "flex" : "none";
+          if (visible) shown++;
+        });
+        counter.textContent = "Показано " + shown + " из " + cards.length + " записей";
+      }
+
+      pills.forEach(pill => {
+        pill.addEventListener("click", () => {
+          pills.forEach(p => p.classList.remove("active"));
+          pill.classList.add("active");
+          activeFilter = pill.dataset.filter;
+          applyFilter();
+        });
+      });
+
+      search.addEventListener("input", applyFilter);
+    })();
+  </script>
+</body>
+</html>

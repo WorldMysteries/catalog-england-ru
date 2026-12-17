@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тэсс из рода д’Эрбервиллей — Томас Харди — Книжное издание</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/book.css">
+</head>
+<body data-page-id="index">
+  <div class="progress-ribbon" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-link">
+        <span class="brand-mark">Т</span>
+        <span>Тэсс из рода д’Эрбервиллей</span>
+      </a>
+      <nav class="nav-links" aria-label="Разделы издания">
+        <a href="index.html" class="active">Оглавление</a>
+        <a href="geroi.html">Герои и места</a>
+        <a href="wessex.html">Карта Уэссекса</a>
+        <a href="o-romane.html">О романе</a>
+      </nav>
+      <div class="reader-tools">
+        <button type="button" class="tool-btn" data-cycle-theme title="Сменить тему бумаги">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg>
+        </button>
+        <button type="button" class="tool-btn" data-toggle-bookmark title="Поставить закладку">
+          <svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+        </button>
+        <span class="tool-divider"></span>
+        <button type="button" class="tool-btn" data-open-drawer title="Оглавление и настройки">
+          <svg viewBox="0 0 24 24"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="14" y2="18"/></svg>
+          <span>Меню</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-cover">
+      <img class="hero-bg" src="https://images.pexels.com/photos/19404339/pexels-photo-19404339.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Утренний туман над пастбищами Уэссекса">
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-kicker">Томас Харди · 1891</div>
+        <h1 class="hero-title">Тэсс из рода д’Эрбервиллей</h1>
+        <p class="hero-subtitle">Чистая женщина, правдиво изображённая</p>
+        <p class="hero-lead">
+          Иллюстрированное издание-путеводитель по одному из самых трагических романов XIX века:
+          семь фаз судьбы — от майского праздника в долине Блэкмур и предрассветных лугов Талботхейса
+          до камней Стоунхенджа — с послесловием о судьбе книги, словарём героев и картой Уэссекса.
+        </p>
+        <div class="hero-actions">
+          <a href="faza-1.html" class="btn-primary">Начать чтение — Фаза I →</a>
+          <a href="faza-1.html" class="btn-ghost" id="continue-bookmark-btn" style="display:none;">
+            <span>⌖</span> <span class="bm-label">Продолжить чтение</span>
+          </a>
+          <a href="wessex.html" class="btn-ghost">Карта маршрута</a>
+        </div>
+        <div class="hero-meta-strip">
+          <div class="hero-meta-item"><strong>7 фаз и послесловие</strong>59 глав в подробном изложении</div>
+          <div class="hero-meta-item"><strong>Три темы бумаги</strong>Светлая, тёплая сепия и ночь</div>
+          <div class="hero-meta-item"><strong>Удобное чтение</strong>Сноски, закладки и лента прогресса</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="page-shell">
+      <section class="epigraph-section" aria-label="Эпиграф">
+        <p class="epigraph-quote">
+          «…Бедное, израненное имя! Мой гроб вместит твоё печальное паденье…»
+        </p>
+        <div class="epigraph-source">Уильям Шекспир, «Два веронца» — эпиграф Томаса Харди к роману</div>
+      </section>
+
+      <div class="reading-status-bar">
+        <div class="status-label">
+          Ваш путь по роману: прочитано <strong id="read-count-text">0 из 7</strong> фаз
+        </div>
+        <div class="status-pips" aria-label="Прогресс по фазам">
+          <span class="status-pip" data-pip="faza-1" title="Фаза I"></span>
+          <span class="status-pip" data-pip="faza-2" title="Фаза II"></span>
+          <span class="status-pip" data-pip="faza-3" title="Фаза III"></span>
+          <span class="status-pip" data-pip="faza-4" title="Фаза IV"></span>
+          <span class="status-pip" data-pip="faza-5" title="Фаза V"></span>
+          <span class="status-pip" data-pip="faza-6" title="Фаза VI"></span>
+          <span class="status-pip" data-pip="faza-7" title="Фаза VII"></span>
+        </div>
+      </div>
+
+      <div class="section-heading">
+        <h2>Семь фаз судьбы</h2>
+        <span>от долины Блэкмур до Уинтончестера</span>
+      </div>
+
+      <ol class="toc-list">
+        <li class="toc-item">
+          <a href="faza-1.html" class="toc-link">
+            <div class="toc-numeral">I<small>гл. I–XI</small></div>
+            <div>
+              <h3 class="toc-title">
+                Девушка
+                <span class="read-badge" data-read-badge="faza-1" style="display:none;">Прочитано</span>
+              </h3>
+              <p class="toc-desc">Деревня Марлотт и новость о знатных предках. Майский праздник в белых платьях, ночная гибель коня Принца, визит в поместье Сток-д’Эрбервиллей и роковой туман леса Чейз.</p>
+              <div class="toc-meta"><span>Марлотт · Трентбридж · Чейз</span><span>~7 мин чтения</span></div>
+            </div>
+            <div class="toc-thumb"><img src="https://images.pexels.com/photos/19404339/pexels-photo-19404339.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Долина Блэкмур в утреннем тумане" loading="lazy"></div>
+          </a>
+        </li>
+
+        <li class="toc-item">
+          <a href="faza-2.html" class="toc-link">
+            <div class="toc-numeral">II<small>гл. XII–XV</small></div>
+            <div>
+              <h3 class="toc-title">
+                Девушка уже не девушка
+                <span class="read-badge" data-read-badge="faza-2" style="display:none;">Прочитано</span>
+              </h3>
+              <p class="toc-desc">Осеннее возвращение Тэсс в родную долину, работа на жнитве, упрёк художника-проповедника на заборе, рождение и полуночное крещение младенца по имени Сорроу.</p>
+              <div class="toc-meta"><span>Марлотт · долина Блэкмур</span><span>~6 мин чтения</span></div>
+            </div>
+            <div class="toc-thumb"><img src="https://images.pexels.com/photos/36147342/pexels-photo-36147342.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Туманный дубовый лес" loading="lazy"></div>
+          </a>
+        </li>
+
+        <li class="toc-item">
+          <a href="faza-3.html" class="toc-link">
+            <div class="toc-numeral">III<small>гл. XVI–XXIV</small></div>
+            <div>
+              <h3 class="toc-title">
+                Пробуждение
+                <span class="read-badge" data-read-badge="faza-3" style="display:none;">Прочитано</span>
+              </h3>
+              <p class="toc-desc">Долина Великих молочных ферм и золотое лето на мызе Талботхейс. Вечерние звуки арфы, встреча с Энджелом Клэром, робкая любовь подруг-молочниц и предрассветное признание.</p>
+              <div class="toc-meta"><span>мыза Талботхейс · река Фром</span><span>~7 мин чтения</span></div>
+            </div>
+            <div class="toc-thumb"><img src="https://images.pexels.com/photos/29778731/pexels-photo-29778731.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Пастбище у реки Фром" loading="lazy"></div>
+          </a>
+        </li>
+
+        <li class="toc-item">
+          <a href="faza-4.html" class="toc-link">
+            <div class="toc-numeral">IV<small>гл. XXV–XXXIV</small></div>
+            <div>
+              <h3 class="toc-title">
+                Последствие
+                <span class="read-badge" data-read-badge="faza-4" style="display:none;">Прочитано</span>
+              </h3>
+              <p class="toc-desc">Письмо, проскользнувшее под ковром. Зимнее венчание, первая брачная ночь в старинном замке Уэлбридж под портретами предков, взаимная исповедь у камина и страшное отчуждение.</p>
+              <div class="toc-meta"><span>Уэлбридж · Эмминстер</span><span>~7 мин чтения</span></div>
+            </div>
+            <div class="toc-thumb"><img src="https://images.pexels.com/photos/40131561/pexels-photo-40131561.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Старинная каменная усадьба" loading="lazy"></div>
+          </a>
+        </li>
+
+        <li class="toc-item">
+          <a href="faza-5.html" class="toc-link">
+            <div class="toc-numeral">V<small>гл. XXXV–XLIV</small></div>
+            <div>
+              <h3 class="toc-title">
+                Женщина расплачивается
+                <span class="read-badge" data-read-badge="faza-5" style="display:none;">Прочитано</span>
+              </h3>
+              <p class="toc-desc">Отъезд Энджела в Бразилию и суровая зима на каменистом нагорье Флинткомб-Эш. Выкапывание брюквы под снегом, пеший путь в Эмминстер и неожиданная встреча со странствующим проповедником.</p>
+              <div class="toc-meta"><span>Флинткомб-Эш · Эмминстер</span><span>~7 мин чтения</span></div>
+            </div>
+            <div class="toc-thumb"><img src="https://images.pexels.com/photos/9807798/pexels-photo-9807798.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Заиндевевшие поля Флинткомб-Эш" loading="lazy"></div>
+          </a>
+        </li>
+
+        <li class="toc-item">
+          <a href="faza-6.html" class="toc-link">
+            <div class="toc-numeral">VI<small>гл. XLV–LII</small></div>
+            <div>
+              <h3 class="toc-title">
+                Обращённый
+                <span class="read-badge" data-read-badge="faza-6" style="display:none;">Прочитано</span>
+              </h3>
+              <p class="toc-desc">Отречение Алека от проповеди, паровой молотильный ад, смерть Джона Дарбейфилда и выселение семьи. Ночь у семейного склепа в Кингсбире и отчаянное письмо мужу, пришедшее слишком поздно.</p>
+              <div class="toc-meta"><span>Флинткомб-Эш · Кингсбир</span><span>~6 мин чтения</span></div>
+            </div>
+            <div class="toc-thumb"><img src="https://images.pexels.com/photos/35901118/pexels-photo-35901118.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Одинокое дерево на рассвете" loading="lazy"></div>
+          </a>
+        </li>
+
+        <li class="toc-item">
+          <a href="faza-7.html" class="toc-link">
+            <div class="toc-numeral">VII<small>гл. LIII–LIX</small></div>
+            <div>
+              <h3 class="toc-title">
+                Осуществление
+                <span class="read-badge" data-read-badge="faza-7" style="display:none;">Прочитано</span>
+              </h3>
+              <p class="toc-desc">Пансион «Херонс» у моря в Сэндборне и запоздалое возвращение Энджела. Алое пятно на потолке, краткие дни счастья в бегах, сон на жертвенном камне Стоунхенджа и чёрный флаг над Уинтончестером.</p>
+              <div class="toc-meta"><span>Сэндборн · Стоунхендж · Уинтончестер</span><span>~7 мин чтения</span></div>
+            </div>
+            <div class="toc-thumb"><img src="https://images.pexels.com/photos/38452769/pexels-photo-38452769.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Древние камни Стоунхенджа на закате" loading="lazy"></div>
+          </a>
+        </li>
+      </ol>
+
+      <div class="section-heading">
+        <h2>Послесловие и материалы</h2>
+        <span>контекст, лица, география</span>
+      </div>
+
+      <div class="companion-grid">
+        <a href="posleslovie.html" class="companion-card">
+          <div class="companion-kicker">Послесловие</div>
+          <h3>Судьба романа</h3>
+          <p>Викторианская цензура, буря вокруг подзаголовка «Чистая женщина», правки 1892–1912 годов и жизнь Тэсс в кино и культуре.</p>
+          <span class="companion-cta">Читать послесловие →</span>
+        </a>
+        <a href="geroi.html" class="companion-card">
+          <div class="companion-kicker">Справочник</div>
+          <h3>Герои и места</h3>
+          <p>Портреты действующих лиц и путеводитель по долинам, мызам и городкам Уэссекса с быстрым поиском и фильтрами.</p>
+          <span class="companion-cta">Открыть справочник →</span>
+        </a>
+        <a href="wessex.html" class="companion-card">
+          <div class="companion-kicker">Картография</div>
+          <h3>Карта Уэссекса</h3>
+          <p>Интерактивный маршрут странствий Тэсс через Дорсет и Уилтшир с расстояниями, цитатами и реальными прототипами.</p>
+          <span class="companion-cta">Исследовать карту →</span>
+        </a>
+        <a href="o-romane.html" class="companion-card">
+          <div class="companion-kicker">Комментарий</div>
+          <h3>О романе и словарь</h3>
+          <p>Хронология Томаса Харди, композиция семи фаз и словарь сельских обычаев, праздников и диалектных слов эпохи.</p>
+          <span class="companion-cta">Читать комментарий →</span>
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand">Тэсс из рода д’Эрбервиллей</div>
+        <p style="margin:0;line-height:1.6;">
+          Издание-путеводитель по роману Томаса Харди (<em>Tess of the d’Urbervilles</em>, 1891).
+          Каждая фаза сопровождается подробным пересказом, ключевой сценой, примечаниями и списком героев и мест.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Чтение</h4>
+        <ul>
+          <li><a href="faza-1.html">Фаза I. Девушка</a></li>
+          <li><a href="faza-3.html">Фаза III. Пробуждение</a></li>
+          <li><a href="faza-5.html">Фаза V. Женщина расплачивается</a></li>
+          <li><a href="faza-7.html">Фаза VII. Осуществление</a></li>
+          <li><a href="posleslovie.html">Послесловие</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Путеводитель</h4>
+        <ul>
+          <li><a href="geroi.html">Герои и места</a></li>
+          <li><a href="wessex.html">Карта Уэссекса</a></li>
+          <li><a href="o-romane.html">О романе и словарь</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Оригинальный роман Томаса Харди (1891) находится в общественном достоянии.</span>
+      <span>Страницы издания содержат редакционное изложение, ключевые сцены и исторический комментарий.</span>
+    </div>
+  </footer>
+
+  <script src="assets/book.js"></script>
+</body>
+</html>
