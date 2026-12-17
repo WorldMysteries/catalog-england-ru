@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="ru" data-theme="paper" data-font="serif" data-leading="normal" data-width="normal">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Герои, вещи и места — Сторож — Гарольд Пинтер</title>
+  <meta name="description" content="Справочник действующих лиц (Мик, Астон, Дэвис), ключевых предметов-символов и мест, упоминаемых в пьесе Гарольда Пинтера «Сторож».">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232c5558'/%3E%3Cline x1='16' y1='4' x2='16' y2='10' stroke='%23f6f4ef' stroke-width='2'/%3E%3Cpath d='M9 14 H23 L21 26 H11 Z' fill='none' stroke='%23f6f4ef' stroke-width='2' stroke-linejoin='round'/%3E%3Cpath d='M10 14 Q16 7 22 14' fill='none' stroke='%23f6f4ef' stroke-width='1.8'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400..500&display=swap&subset=cyrillic">
+  <script>(function(){try{var p=JSON.parse(localStorage.getItem('storozh:prefs')||'{}');var r=document.documentElement;if(p.theme==='sepia'||p.theme==='night')r.setAttribute('data-theme',p.theme);if(p.font==='sans')r.setAttribute('data-font','sans');if(p.leading==='compact'||p.leading==='airy')r.setAttribute('data-leading',p.leading);if(p.width==='narrow'||p.width==='wide')r.setAttribute('data-width',p.width);if(typeof p.size==='number'&&p.size>=15&&p.size<=24)r.style.setProperty('--read-size',p.size+'px');}catch(e){}})();</script>
+  <link rel="stylesheet" href="styles/book.css">
+</head>
+<body data-page="personazhi">
+  <a class="skip-link" href="#main-content">Перейти к тексту</a>
+  <div class="progress-rail" aria-hidden="true"><div class="progress-fill" id="progress-fill"></div></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-left"><a class="brand-link" href="index.html" aria-label="Вернуться к оглавлению"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3.5 L5.5 8 L10 12.5"/></svg><span>Оглавление</span></a></div>
+      <div class="header-center" id="header-center">Герои и вещи</div>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="btn-bookmark" aria-pressed="false" aria-label="Поставить закладку" title="Поставить закладку">
+        <svg class="bookmark-outline" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3.5 2.5a1 1 0 0 1 1-1h7a1 1 0 0 1 1 1v11.6a.4.4 0 0 1-.64.32L8 11.4l-3.86 3.02a.4.4 0 0 1-.64-.32V2.5z"/></svg>
+        <svg class="bookmark-filled" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3 2a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v12.5a.5.5 0 0 1-.8.4L8 11.75 3.8 14.9a.5.5 0 0 1-.8-.4V2z"/></svg>
+        <span class="btn-label">Закладка</span>
+      </button>
+        <button type="button" class="icon-btn" id="btn-settings" aria-expanded="false" aria-controls="settings-popover" aria-label="Настройки чтения" title="Вид и шрифт">
+          <span class="btn-glyph" aria-hidden="true">Аа</span>
+          <span class="btn-label">Вид</span>
+        </button>
+        <button type="button" class="icon-btn" id="btn-toc" aria-expanded="false" aria-controls="toc-drawer" aria-label="Открыть оглавление и поиск" title="Оглавление и поиск">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><line x1="2.5" y1="4" x2="13.5" y2="4"/><line x1="2.5" y1="8" x2="13.5" y2="8"/><line x1="2.5" y1="12" x2="10.5" y2="12"/></svg>
+          <span class="btn-label">Оглавление</span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main-content">
+    <div class="reading-shell">
+      <div class="reading-column reading-column--wide">
+        <header class="article-header">
+          <p class="article-kicker">Справочник</p>
+          <h1 class="article-title">Герои, вещи и места</h1>
+          <p class="article-subtitle">В пьесе всего три действующих лица, зато каждая вещь в комнате и каждое упомянутое на карте имя играет собственную роль</p>
+        </header>
+
+        <div class="filter-bar" role="group" aria-label="Фильтр по разделам">
+          <button type="button" class="filter-pill" data-filter="all" aria-pressed="true">Все (15)</button>
+          <button type="button" class="filter-pill" data-filter="heroes" aria-pressed="false">Герои (3)</button>
+          <button type="button" class="filter-pill" data-filter="objects" aria-pressed="false">Вещи и символы (8)</button>
+          <button type="button" class="filter-pill" data-filter="places" aria-pressed="false">Места (4)</button>
+        </div>
+
+        <section class="glossary-section" data-category="heroes" aria-labelledby="cat-heroes">
+          <h2 class="glossary-section-title" id="cat-heroes">Действующие лица</h2>
+          <div class="entry-list">
+          <article class="entry-card" id="mik">
+            <div class="entry-head">
+              <h3 class="entry-name">Мик</h3>
+              <span class="entry-role">Около двадцати восьми лет · младший брат, хозяин дома</span>
+            </div>
+            <p>Формально и фактически — владелец старого дома в Западном Лондоне, человек уличной сноровки, носящий кожаную куртку и, по собственным словам, занятый в строительном деле и разъездах на фургоне. Он появляется в пьесе первым — без единого слова — и задаёт невидимую рамку всему действию.</p>
+            <p>Мик блестяще владеет речью и постоянно меняет маски: сурового стража, балагура с историями про дядиного брата, въедливого адвоката, дружелюбного собеседника с бутербродом, мечтательного декоратора. При внешней жёсткости он глубоко привязан к старшему брату и не прощает Дэвису именно пренебрежительного слова об Астоне. Вспышка с разбитым Буддой выдаёт его скрытую усталость и одиночество.</p>
+            <div class="entry-links">
+              <span>Упоминается:</span>
+              <a href="akt-1-1.html">Эп. 1</a><a href="akt-2-1.html">Эп. 5</a><a href="akt-2-3.html">Эп. 7</a><a href="akt-3-1.html">Эп. 9</a><a href="akt-3-3.html">Эп. 11</a>
+            </div>
+          </article>
+          <article class="entry-card" id="aston">
+            <div class="entry-head">
+              <h3 class="entry-name">Астон</h3>
+              <span class="entry-role">Чуть за тридцать · старший брат</span>
+            </div>
+            <p>Тихий, неторопливый, бережный к мелочам человек, носящий поношенный твидовый пиджак. В прошлом — как выясняется из его монолога в конце второго акта — он пережил принудительное помещение в психиатрическую больницу и курс электросудорожной терапии, после которого стал говорить и думать медленнее.</p>
+            <p>Именно Астон спасает Дэвиса в кафе, приводит его в дом, даёт табак, ключ, шиллинги, одежду и предлагает место сторожа. Его единственная мечта — построить в саду сарай, чтобы затем привести в порядок верхний этаж. Но когда гость нарушает негласный предел и бьёт по самой болезненной ране, мягкость Астона сменяется спокойной, непреклонной твёрдостью.</p>
+            <div class="entry-links">
+              <span>Упоминается:</span>
+              <a href="akt-1-1.html">Эп. 1</a><a href="akt-1-2.html">Эп. 2</a><a href="akt-2-4.html">Эп. 8</a><a href="akt-3-2.html">Эп. 10</a><a href="akt-3-4.html">Эп. 12</a>
+            </div>
+          </article>
+          <article class="entry-card" id="devis">
+            <div class="entry-head">
+              <h3 class="entry-name">Дэвис</h3>
+              <span class="entry-role">Старик, около шестидесяти лет · Мак Дэвис / Бернард Дженкинс</span>
+            </div>
+            <p>Бездомный в старом коричневом пальто, потерявший подённую работу в кафе после ссоры из-за ведра с отбросами. Живёт по чужому имени — Бернард Дженкинс, — но признаётся Астону, что его настоящее имя Мак Дэвис, а все документы якобы остались пятнадцать лет назад в Сидкапе. О месте своего рождения и прошлом говорит путано и уклончиво.</p>
+            <p>Характер Дэвиса соткан из противоречий: он сварлив, полон бытовых предрассудков, неблагодарен и хитроват — но за всем этим стоит панический страх человека, который знает, что такое оказаться зимой на улице. Его попытка столкнуть братьев лбами заканчивается полным крахом, превращая его в финале из заносчивого интригана в жалкого, брошенного старика.</p>
+            <div class="entry-links">
+              <span>Упоминается:</span>
+              <a href="akt-1-1.html">Эп. 1</a><a href="akt-1-3.html">Эп. 3</a><a href="akt-2-2.html">Эп. 6</a><a href="akt-3-2.html">Эп. 10</a><a href="akt-3-4.html">Эп. 12</a>
+            </div>
+          </article>
+          </div>
+        </section>
+        <section class="glossary-section" data-category="objects" aria-labelledby="cat-objects">
+          <h2 class="glossary-section-title" id="cat-objects">Ключевые вещи и символы</h2>
+          <div class="entry-list">
+          <article class="entry-card" id="vedro">
+            <div class="entry-head">
+              <h3 class="entry-name">Ведро под потолком</h3>
+              <span class="entry-role">Предмет-лейтмотив</span>
+            </div>
+            <p>Обычное ведро, подвешенное на верёвке в центре комнаты под прохудившейся крышей. Оно напоминает, что даже это «убежище» едва защищает от зимнего дождя. Короткий стук капли в самом начале второго акта становится знаком замершего времени и немого напряжения между Миком и Дэвисом.</p>
+            <div class="entry-links">
+              <span>Упоминается:</span>
+              <a href="akt-1-1.html">Эп. 1</a><a href="akt-2-1.html">Эп. 5</a>
+            </div>
+          </article>
+          <article class="entry-card" id="budda">
+            <div class="entry-head">
+              <h3 class="entry-name">Статуэтка Будды</h3>
+              <span class="entry-role">Вещь Астона</span>
+            </div>
+            <p>Небольшая фигурка сидящего Будды, которая странно и трогательно выделяется среди строительного хлама. Астон держит её в буфете, а во втором акте бережно ставит на газовую плиту. В финальной вспышке Мик разбивает статуэтку вдребезги — наглядный образ рухнувшей надежды на тишину и мир в доме.</p>
+            <div class="entry-links">
+              <span>Упоминается:</span>
+              <a href="akt-1-4.html">Эп. 4</a><a href="akt-2-2.html">Эп. 6</a><a href="akt-3-3.html">Эп. 11</a>
+            </div>
+          </article>
+          <article class="entry-card" id="plita">
+            <div class="entry-head">
+              <h3 class="entry-name">Газовая плита</h3>
+              <span class="entry-role">Неподключённый очаг</span>
+            </div>
+            <p>Стоит у стены, но не подведена к газовой трубе. Она обещает домашнее тепло и горячую еду, но ничего из этого не даёт. Вначале Дэвис опасается, не травит ли газ, потом украдкой проверяет её сам, а позже плита служит пьедесталом для статуэтки Будды.</p>
+            <div class="entry-links">
+              <span>Упоминается:</span>
+              <a href="akt-1-2.html">Эп. 2</a><a href="akt-1-4.html">Эп. 4</a>
+            </div>
+          </article>
+          <article class="entry-card" id="tufli">
+            <div class="entry-head">
+              <h3 class="entry-name">Туфли и одежда</h3>
+              <span class="entry-role">Повод для отсрочки</span>
+            </div>
+            <p>Сандалии Дэвиса разваливаются, но ни коричневые туфли в первом акте, ни остроносые чёрные во втором (тем более с коричневыми шнурками!), ни следующая пара в третьем его не устраивают. Пока нет «настоящей» обуви, старик может не проверять, ждут ли его на самом деле в Сидкапе.</p>
+            <div class="entry-links">
+              <span>Упоминается:</span>
+              <a href="akt-1-2.html">Эп. 2</a><a href="akt-2-4.html">Эп. 8</a>
+            </div>
+          </article>
+          <article class="entry-card" id="saraj">
+            <div class="entry-head">
+              <h3 class="entry-name">Сарай в саду</h3>
+              <span class="entry-role">Замысел Астона</span>
+            </div>
+            <p>Деревянная мастерская, которую Астон неизменно собирается построить «сначала», прежде чем браться за ремонт этажа. Для него это способ вернуть чувство собственной нужности и ясной цели после больницы. В финале Дэвис отчаянно предлагает помочь с постройкой, но Астон отказывается.</p>
+            <div class="entry-links">
+              <span>Упоминается:</span>
+              <a href="akt-1-2.html">Эп. 2</a><a href="akt-2-4.html">Эп. 8</a><a href="akt-3-4.html">Эп. 12</a>
+            </div>
+          </article>
+          <article class="entry-card" id="sumka">
+            <div class="entry-head">
+              <h3 class="entry-name">Дорожная сумка</h3>
+              <span class="entry-role">Единственное имущество Дэвиса</span>
+            </div>
+            <p>Оставлена в кафе во время драки. Астон приносит её обратно во втором акте, но братья тут же превращают передачу вещи в издевательскую игру в перехваты. Вся человеческая уязвимость Дэвиса умещается в этой потрёпанной, полупустой сумке.</p>
+            <div class="entry-links">
+              <span>Упоминается:</span>
+              <a href="akt-2-2.html">Эп. 6</a><a href="akt-3-2.html">Эп. 10</a>
+            </div>
+          </article>
+          <article class="entry-card" id="electrolux">
+            <div class="entry-head">
+              <h3 class="entry-name">Пылесос «Электролюкс»</h3>
+              <span class="entry-role">Орудие ночного розыгрыша</span>
+            </div>
+            <p>Хранится под кроватью Астона и появляется лишь однажды — в темноте второго акта. Подключённый к потолочному патрону, он превращается в ревущего монстра, с помощью которого Мик ломает волю Дэвиса, чтобы затем тем легче приручить его бутербродом.</p>
+            <div class="entry-links">
+              <span>Упоминается:</span>
+              <a href="akt-2-3.html">Эп. 7</a>
+            </div>
+          </article>
+          <article class="entry-card" id="nozh">
+            <div class="entry-head">
+              <h3 class="entry-name">Нож Дэвиса</h3>
+              <span class="entry-role">Оружие загнанного</span>
+            </div>
+            <p>Складной нож, который старик носит при себе. Первый раз он выхватывает его в панике против пылесоса; второй — против безоружного Астона в третьем акте. Оба раза нож не приносит ему ни власти, ни уважения — только разоблачает его страх.</p>
+            <div class="entry-links">
+              <span>Упоминается:</span>
+              <a href="akt-2-3.html">Эп. 7</a><a href="akt-3-2.html">Эп. 10</a>
+            </div>
+          </article>
+          </div>
+        </section>
+        <section class="glossary-section" data-category="places" aria-labelledby="cat-places">
+          <h2 class="glossary-section-title" id="cat-places">Места и география</h2>
+          <div class="entry-list">
+          <article class="entry-card" id="west-london">
+            <div class="entry-head">
+              <h3 class="entry-name">Западный Лондон</h3>
+              <span class="entry-role">Место действия пьесы</span>
+            </div>
+            <p>Единственное пространство, которое видит зритель, — верхняя комната в обветшалом доме на западе Лондона. Все остальные районы и города существуют лишь в словах персонажей. Реальным прототипом послужил дом на Чизик-Хай-Роуд, где сам Пинтер жил в конце 1950-х годов.</p>
+            <div class="entry-links">
+              <span>Упоминается:</span>
+              <a href="komnata.html">План комнаты</a><a href="o-pese.html">О пьесе</a>
+            </div>
+          </article>
+          <article class="entry-card" id="sidkap">
+            <div class="entry-head">
+              <h3 class="entry-name">Сидкап (Sidcup)</h3>
+              <span class="entry-role">Юго-восточный пригород Лондона</span>
+            </div>
+            <p>В реальности — ничем не примечательный пригород на окраине Лондона, куда легко доехать пригородным поездом. В воображении Дэвиса — недосягаемая земля обетованная, где будто бы хранятся его бумаги и ответ на вопрос, кто он такой.</p>
+            <div class="entry-links">
+              <span>Упоминается:</span>
+              <a href="akt-1-3.html">Эп. 3</a><a href="akt-3-4.html">Эп. 12</a>
+            </div>
+          </article>
+          <article class="entry-card" id="luton">
+            <div class="entry-head">
+              <h3 class="entry-name">Лутон (Luton)</h3>
+              <span class="entry-role">Город к северу от Лондона</span>
+            </div>
+            <p>Дэвис рассказывает, что добрался туда пешком в надежде получить крепкие ботинки в тамошнем монастыре, но встретил лишь грубого монаха. Характерная для старика история о том, как весь мир будто бы сговорился отказать ему в положенном.</p>
+            <div class="entry-links">
+              <span>Упоминается:</span>
+              <a href="akt-1-2.html">Эп. 2</a>
+            </div>
+          </article>
+          <article class="entry-card" id="shorditch">
+            <div class="entry-head">
+              <h3 class="entry-name">Шордич, Олдгейт и лондонские маршруты</h3>
+              <span class="entry-role">Речевая карта Мика</span>
+            </div>
+            <p>В своих стремительных допросах Мик сыплет точными названиями кварталов, улиц и автобусных направлений (Шордич, Олдгейт, Далстон, Уэмбли, Брик-Лейн, Фулхэм). Для Пинтера это родной лондонский рельеф, а в устах Мика — способ подавить бродягу, доказав, кто здесь настоящий горожанин.</p>
+            <div class="entry-links">
+              <span>Упоминается:</span>
+              <a href="akt-2-1.html">Эп. 5</a>
+            </div>
+          </article>
+          </div>
+        </section>
+
+        <nav class="pager" aria-label="Переход между страницами"><a class="pager-link" href="posleslovie.html" data-nav="prev"><span class="pager-dir">← Послесловие</span><span class="pager-title">Угроза, пауза и одиночество</span></a><a class="pager-link pager-link--next" href="komnata.html" data-nav="next"><span class="pager-dir">Далее →</span><span class="pager-title">Комната: схема и время действия</span></a></nav>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-title">«Сторож» (The Caretaker) — Гарольд Пинтер, 1960</p>
+      <p class="footer-note">Многостраничное читательское издание-путеводитель по пьесе в трёх актах: двенадцать эпизодов с комментариями, послесловие, словарь героев и вещей и план комнаты. Оригинальный текст пьесы и её русские переводы охраняются авторским правом; страницы содержат самостоятельное подробное редакционное изложение и разбор, а не полный текст оригинала или перевода. Тема оформления, размер шрифта, прогресс чтения и закладки сохраняются локально на вашем устройстве.</p>
+      <ul class="footer-nav">
+        <li><a href="index.html">Оглавление</a></li>
+        <li><a href="akt-1-1.html">Начать чтение</a></li>
+        <li><a href="posleslovie.html">Послесловие</a></li>
+        <li><a href="personazhi.html">Герои и вещи</a></li>
+        <li><a href="komnata.html">Комната</a></li>
+        <li><a href="o-pese.html">О пьесе</a></li>
+      </ul>
+    </div>
+  </footer>
+  
+  <div class="settings-popover" id="settings-popover" role="dialog" aria-label="Настройки внешнего вида" aria-hidden="true">
+    <div class="settings-head">
+      <h2 class="settings-title">Оформление</h2>
+      <button type="button" class="settings-reset" data-settings-reset>Сбросить</button>
+    </div>
+    <div class="setting-group">
+      <div class="setting-label"><span>Тема страницы</span></div>
+      <div class="theme-grid">
+        <button type="button" class="theme-chip" data-theme-opt="paper" aria-pressed="true"><span class="theme-swatch" aria-hidden="true">Аа</span><span>Бумага</span></button>
+        <button type="button" class="theme-chip" data-theme-opt="sepia" aria-pressed="false"><span class="theme-swatch" aria-hidden="true">Аа</span><span>Сепия</span></button>
+        <button type="button" class="theme-chip" data-theme-opt="night" aria-pressed="false"><span class="theme-swatch" aria-hidden="true">Аа</span><span>Ночь</span></button>
+      </div>
+    </div>
+    <div class="setting-group">
+      <div class="setting-label"><span>Размер шрифта</span><span class="setting-value" id="setting-size-val">19 пт</span></div>
+      <div class="stepper">
+        <button type="button" class="stepper-btn" data-size-delta="-1" aria-label="Уменьшить шрифт">А−</button>
+        <button type="button" class="stepper-btn" data-size-delta="1" aria-label="Увеличить шрифт">А+</button>
+      </div>
+    </div>
+    <div class="setting-group">
+      <div class="setting-label"><span>Гарнитура</span></div>
+      <div class="seg-control">
+        <button type="button" class="seg-btn" data-font-opt="serif" aria-pressed="true">С засечками</button>
+        <button type="button" class="seg-btn" data-font-opt="sans" aria-pressed="false">Без засечек</button>
+      </div>
+    </div>
+    <div class="setting-group">
+      <div class="setting-label"><span>Межстрочный интервал</span></div>
+      <div class="seg-control">
+        <button type="button" class="seg-btn" data-leading-opt="compact" aria-pressed="false">Плотный</button>
+        <button type="button" class="seg-btn" data-leading-opt="normal" aria-pressed="true">Обычный</button>
+        <button type="button" class="seg-btn" data-leading-opt="airy" aria-pressed="false">Свободный</button>
+      </div>
+    </div>
+    <div class="setting-group">
+      <div class="setting-label"><span>Ширина строки</span></div>
+      <div class="seg-control">
+        <button type="button" class="seg-btn" data-width-opt="narrow" aria-pressed="false">Узкая</button>
+        <button type="button" class="seg-btn" data-width-opt="normal" aria-pressed="true">Обычная</button>
+        <button type="button" class="seg-btn" data-width-opt="wide" aria-pressed="false">Широкая</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
+  <aside class="drawer" id="toc-drawer" role="dialog" aria-modal="true" aria-label="Оглавление и поиск" aria-hidden="true">
+    <div class="drawer-header">
+      <h2 class="drawer-title">Сторож</h2>
+      <button type="button" class="icon-btn" id="btn-drawer-close" aria-label="Закрыть оглавление">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><line x1="3.5" y1="3.5" x2="12.5" y2="12.5"/><line x1="12.5" y1="3.5" x2="3.5" y2="12.5"/></svg>
+      </button>
+    </div>
+    <div class="drawer-tabs" role="tablist">
+      <button type="button" class="drawer-tab" id="drawer-tab-toc" role="tab" aria-selected="true">Содержание</button>
+      <button type="button" class="drawer-tab" id="drawer-tab-bm" role="tab" aria-selected="false">Закладки</button>
+    </div>
+    <div class="drawer-search" id="drawer-search-box">
+      <div class="search-field">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><line x1="10.4" y1="10.4" x2="13.8" y2="13.8" stroke-linecap="round"/></svg>
+        <input type="search" class="search-input" id="drawer-search-input" placeholder="Найти по тексту (Сидкап, Будда…)" autocomplete="off">
+        <button type="button" class="search-clear" id="drawer-search-clear" aria-label="Очистить поиск">×</button>
+      </div>
+    </div>
+    <div class="drawer-body" id="drawer-body"></div>
+  </aside>
+
+  <div class="term-popover" id="term-popover" role="dialog" aria-label="Пояснение" aria-hidden="true">
+    <div class="term-popover-head">
+      <h3 class="term-popover-title" id="term-popover-title"></h3>
+      <button type="button" class="term-popover-close" id="term-popover-close" aria-label="Закрыть пояснение">×</button>
+    </div>
+    <p class="term-popover-body" id="term-popover-body"></p>
+    <a class="term-popover-link" id="term-popover-link" href="personazhi.html">Подробнее в справочнике →</a>
+  </div>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Вернуться к началу страницы" title="Наверх">
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10 L8 5.5 L12.5 10"/></svg>
+  </button>
+
+  <div class="toast" id="reader-toast" role="status" aria-live="polite"></div>
+  <script src="scripts/book-data.js" defer></script>
+  <script src="scripts/reader.js" defer></script>
+</body>
+</html>

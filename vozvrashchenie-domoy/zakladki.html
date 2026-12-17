@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru" data-theme="paper" data-size="md" data-font="serif" data-width="normal" data-leading="normal">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Закладки и ход чтения — Возвращение домой — Гарольд Пинтер</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>try{var p=JSON.parse(localStorage.getItem('homecoming_prefs_v1')||'{}');var r=document.documentElement;if(p.theme)r.setAttribute('data-theme',p.theme);if(p.size)r.setAttribute('data-size',p.size);if(p.font)r.setAttribute('data-font',p.font);if(p.width)r.setAttribute('data-width',p.width);if(p.leading)r.setAttribute('data-leading',p.leading);}catch(e){}</script>
+</head>
+<body data-page="zakladki">
+  <main class="article-shell" style="max-width: 820px;">
+    <nav class="breadcrumbs" aria-label="Путь">
+      <a href="index.html">Оглавление</a>
+      <span>/</span>
+      <span>Закладки и ход чтения</span>
+    </nav>
+
+    <header class="episode-header">
+      <div class="episode-kicker"><span>Кабинет читателя</span><span>Локальное хранение</span></div>
+      <h1 class="episode-title">Закладки и ход чтения</h1>
+      <p class="episode-subtitle">Ваши сохранённые места и отметки прочитанных эпизодов. Всё хранится прямо в браузере и доступно без подключения к сети.</p>
+    </header>
+
+    <div class="overall-progress-strip" style="margin-bottom:30px;">
+      <span id="overall-read-count">Прочитано: 0 из 13 (0%)</span>
+      <div class="progress-track" aria-hidden="true">
+        <div class="progress-fill" id="overall-progress-fill"></div>
+      </div>
+    </div>
+
+    <h2 style="font-family:var(--font-display);font-size:28px;margin:0 0 14px;">Сохранённые закладки</h2>
+    <div id="bookmarks-list"></div>
+
+    <h2 style="font-family:var(--font-display);font-size:28px;margin:38px 0 14px;">Прогресс по всем эпизодам</h2>
+    <div id="read-summary-list"></div>
+
+    <div style="margin-top:34px;padding-top:20px;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+      <a class="btn-secondary" href="index.html">← Вернуться к оглавлению</a>
+      <button type="button" class="btn-secondary" id="btn-reset-all" style="color:var(--accent);border-color:color-mix(in srgb,var(--accent) 40%,transparent);">Сбросить весь прогресс</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>«Возвращение домой»</strong> — Гарольд Пинтер (1965). Закладки.
+        <nav class="footer-links">
+          <a href="index.html">Оглавление</a>
+          <a href="nozhnicy.html">Начать чтение</a>
+          <a href="personazhi.html">Герои и дом</a>
+        </nav>
+      </div>
+      <div class="footer-colophon">Данные не отправляются на сервер и остаются исключительно у вас.</div>
+    </div>
+  </footer>
+
+  <script src="search-index.js"></script>
+  <script src="reader.js"></script>
+</body>
+</html>
