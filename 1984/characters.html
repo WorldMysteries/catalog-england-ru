@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper" data-fs="m">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Герои романа · 1984</title>
+<meta name="description" content="Характеристики действующих лиц романа Оруэлла: Уинстон Смит, Джулия, О’Брайен, Голдстейн, Большой Брат и второстепенные персонажи.">
+<script>
+  try {
+    var t = JSON.parse(localStorage.getItem("orwell-theme"));
+    var f = JSON.parse(localStorage.getItem("orwell-fs"));
+    if (t) document.documentElement.setAttribute("data-theme", t);
+    if (f) document.documentElement.setAttribute("data-fs", f);
+  } catch (e) {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,600;1,700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="progress" id="progressBar"></div>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">1984</span>
+      <span class="brand-name">Океания · Антиутопия</span>
+    </a>
+    <nav class="main-nav" aria-label="Разделы">
+      <a href="index.html">Главная</a>
+      <a href="part-i.html">Часть I</a>
+      <a href="part-ii.html">Часть II</a>
+      <a href="part-iii.html">Часть III</a>
+      <a href="characters.html">Герои</a>
+      <a href="world.html">Мир</a>
+      <a href="quotes.html">Цитаты</a>
+      <a href="author.html">Об авторе</a>
+      <a href="timeline.html">Хроника</a>
+    </nav>
+    <div class="top-controls">
+      <button class="ctl-btn" id="themeBtn" title="Сменить тему">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" stroke="none"/></svg>
+        <span class="ctl-label">Бума́га</span>
+      </button>
+      <button class="ctl-btn" id="sizeBtn" title="Размер шрифта">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20l5-16 5 16"/><path d="M8.2 13h7.6"/></svg>
+        <span class="ctl-label">А</span>
+      </button>
+      <button class="ctl-btn" id="bmBtn" title="Закладка страницы">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v18l-5-4-5 4z"/></svg>
+        <span class="ctl-label">Точка</span>
+      </button>
+      <button class="ctl-btn" id="bmOpenBtn" title="Открыть закладки" data-open-drawer>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9h10M7 13h10M7 17h6"/></svg>
+        <span class="bm-badge" id="bmCount" style="display:none">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="page-content">
+
+  <div class="wrap page-head">
+    <div class="kicker"><span class="dash"></span>Действующие лица · 8 персонажей</div>
+    <h1>Герои и их <em>идеологические</em> ловушки</h1>
+    <p>Практически каждый персонаж романа — функция системы. Каждый из них или служит Партии, или мечтает её свергнуть, или терпит её судьбу. Их расставание и бегство друг к другу — главное действие.</p>
+  </div>
+
+  <div class="wrap" style="padding-bottom:64px;">
+    <div class="char-grid">
+
+      <article class="char-card hero-char reveal" id="winston">
+        <div class="char-head">
+          <div class="avatar-wrap"><div class="avatar a-winston">WS</div></div>
+          <div>
+            <div class="char-name">Уинстон Смит</div>
+            <div class="char-role">Главный герой · 39 лет</div>
+          </div>
+        </div>
+        <p>Служатый член партии, сотрудник Министерства Правды. Переписывает историю — и втайне ведёт дневник о мире, который притворно не замечает. Внешне идеален, внутренне — постоянный сомневшийся. Названный автором в честь Черчилля, с идеями которого Оруэлл не сходился.</p>
+        <p>Смит не боится мыслепреступления и мечтает о восстании пролов — и всё же он глубоко личен: его дневник, его стыд перед матерью, его слабость к шоколаду. В конце романа он становится тем, кем должны стать все — но с таким сомнением, что его существование всё равно остаётся найденным.</p>
+        <div class="char-quote">«Если партия может забрать руку в прошлое и сказать о событии, что его никогда не было — это пострашнее пытки»</div>
+        <div class="char-parts">
+          <a class="chip" href="part-i.html">Часть I</a>
+          <a class="chip" href="part-ii.html">Часть II</a>
+          <a class="chip" href="part-iii.html">Часть III</a>
+        </div>
+      </article>
+
+      <article class="char-card reveal" id="julia">
+        <div class="char-head">
+          <div class="avatar-wrap"><div class="avatar a-julia">JU</div></div>
+          <div>
+            <div class="char-name">Джулия</div>
+            <div class="char-role">Девушка Смита · 26 лет</div>
+          </div>
+        </div>
+        <p>Темноволосая девушка, работница отдела беллетристики Министерства Правды (в прошлом — Pornosec, производство низкопробной беллетристики для пролов). Прекрасно владеет стратегией внешнего подчинения — «знаете, как сохранить маленькие правила, чтобы нарушить большие».</p>
+        <p>Джулия не боится партийных значков, и ей всё равно, какая Политика. Она эгоистична, практичная и глубоко романтична. Её протест — личный: спать в эпоху, где всё контролируется.</p>
+        <div class="char-quote">«Если ты соблюдаешь маленькие правила, можно нарушить большие»</div>
+        <div class="char-parts">
+          <a class="chip" href="part-ii.html">Часть II</a>
+          <a class="chip" href="part-iii.html#p3-5">Камера 101</a>
+        </div>
+      </article>
+
+      <article class="char-card reveal" id="obrien">
+        <div class="char-head">
+          <div class="avatar-wrap"><div class="avatar a-obrien">OB</div></div>
+          <div>
+            <div class="char-name">О’Брайен</div>
+            <div class="char-role">Чиновник · Соперник</div>
+          </div>
+        </div>
+        <p>Высокий чиновник Внутренней партии, обаятельный и умный. Сначала Смит и Джулия считают его членом Братства — а на деле он специалист Полиции мыслей, который приладил всю историю, чтобы арестовать их.</p>
+        <p>О’Брайен — единственный персонаж, который понимает систему с полной ясностью. Он знает всё о Смите, и именно поэтому он столько времени тратит, чтобы «перевоспитать» его, и при этом доволен собой.</p>
+        <div class="char-quote">«Целью власти — власть»</div>
+        <div class="char-parts">
+          <a class="chip" href="part-ii.html#p2-6">Часть II · VI</a>
+          <a class="chip" href="part-iii.html">Часть III</a>
+        </div>
+      </article>
+
+      <article class="char-card reveal" id="big-brother">
+        <div class="char-head">
+          <div class="avatar-wrap"><div class="avatar a-big">BB</div></div>
+          <div>
+            <div class="char-name">Большой Брат</div>
+            <div class="char-role">Фигура · Враг</div>
+          </div>
+        </div>
+        <p>Плакатное воплощение партии — старый человек с чёрными усами, надзирающий за всеми через телекраны и плакаты. Он не главный министр, не вождь, не Бог, — просто инструмент для удержания человека в абсолютной зависимости.</p>
+        <p>Его и лень считать реальным человеком — система нуждается в образе, а не в персонале. Он — символ разрушенной личности, потерявшей всё своё тайное пространство.</p>
+        <div class="char-quote">«Большой Брат следит за тобой»</div>
+        <div class="char-parts">
+          <a class="chip" href="world.html">Мир Океании</a>
+        </div>
+      </article>
+
+      <article class="char-card reveal" id="goldstein">
+        <div class="char-head">
+          <div class="avatar-wrap"><div class="avatar a-gold">GS</div></div>
+          <div>
+            <div class="char-name">Голдстейн</div>
+            <div class="char-role">Убийца иллюзий · Автор книги</div>
+          </div>
+        </div>
+        <p>Эммануэль Голдстейн — фигура, изображённая як врага партии. На деле он — тот, чья книга «Теория и практика олигархического коллективизма» — единственное пособие о новом мире. Смит читает её, как пролитый свет.</p>
+        <p>Книга, по сути, — инструмент Партии: она написана О’Брайеном и могла быть одним из её инструментов — и в ней нет никакой правды.</p>
+        <div class="char-quote">«Теория и практика олигархического коллективизма»</div>
+        <div class="char-parts">
+          <a class="chip" href="part-ii.html#p2-9">Часть II · IX</a>
+        </div>
+      </article>
+
+      <article class="char-card reveal" id="parsons">
+        <div class="char-head">
+          <div class="avatar-wrap"><div class="avatar a-parsons">P</div></div>
+          <div>
+            <div class="char-name">Парсонс</div>
+            <div class="char-role">Сосед · Партийцу</div>
+          </div>
+        </div>
+        <p>Сосед и друг Уинстона — чистый член партии, идеальный для системы: доволен своей судьбой, знает правила, любит ребёнка и верит в войну. В камере 101 его дочь выдает его — и всё, что казалось решённым, исчезает.</p>
+        <div class="char-parts">
+          <a class="chip" href="part-i.html#p1-2">Часть I · II</a>
+          <a class="chip" href="part-iii.html#p3-1">Часть III · I</a>
+        </div>
+      </article>
+
+      <article class="char-card reveal" id="syme">
+        <div class="char-head">
+          <div class="avatar-wrap"><div class="avatar a-sy">SM</div></div>
+          <div>
+            <div class="char-name">Сайм</div>
+            <div class="char-role">Коллега · Словарь</div>
+          </div>
+        </div>
+        <p>Молодой сотрудник исследовательского отдела — пишет 11-е издание «Словаря новояза». Winston видит, что Сайм-вскоре «будет вычищен» — язык для неё слишком прогрессирующий, чтобы сохраниться. Он — потенциальный очевидец, который слишком рано это понимает.</p>
+        <div class="char-parts">
+          <a class="chip" href="part-i.html#p1-5">Часть I · V</a>
+          <a class="chip" href="part-ii.html#p2-5">Часть II · V</a>
+        </div>
+      </article>
+
+      <article class="char-card reveal" id="charrington">
+        <div class="char-head">
+          <div class="avatar-wrap"><div class="avatar a-char">C</div></div>
+          <div>
+            <div class="char-name">Чаррингтон</div>
+            <div class="char-role">Торговец · Лукавый</div>
+          </div>
+        </div>
+        <p>Пожилой владелец старьевщика — кажется безобидным и скучным. Смит снимает у него комнату для встреч. На деле Чаррингтон — агентом Полиции мыслей, который подготовил ловушку. Он прятал телекран в самой комнате.</p>
+        <div class="char-quote">«Старьевщик, который следит за вами сверху»</div>
+        <div class="char-parts">
+          <a class="chip" href="part-ii.html#p2-4">Часть II · IV</a>
+          <a class="chip" href="part-ii.html#p2-10">Часть II · X</a>
+        </div>
+      </article>
+
+      <article class="char-card reveal" id="martin">
+        <div class="char-head">
+          <div class="avatar-wrap"><div class="avatar a-syringe">M</div></div>
+          <div>
+            <div class="char-name">Мартин</div>
+            <div class="char-role">Слуга О’Брайена</div>
+          </div>
+        </div>
+        <p>Слуга, которого О’Брайен представляет друзьям в районе. Их приглашение в дом — тоже часть игры: каждая деталь в комнате должна незаметно привести их к решению в Братство.</p>
+        <div class="char-parts">
+          <a class="chip" href="part-ii.html#p2-8">Часть II · VIII</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand"><span class="fb-mark">1984</span>
+      <div><span class="fb-text">Герои романа. Каждый — функция системы или личное столкновение с ней.</span></div>
+    </div>
+    <div class="footer-col">
+      <h4>Разделы</h4>
+      <a href="part-i.html">Часть I</a>
+      <a href="part-ii.html">Часть II</a>
+      <a href="part-iii.html">Часть III</a>
+      <a href="world.html">Мир Океании</a>
+    </div>
+    <div class="footer-col">
+      <h4>Сведения</h4>
+      <a href="index.html">Главная</a>
+      <a href="quotes.html">Цитаты</a>
+      <a href="author.html">Об авторе</a>
+    </div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 · Редакционное издание</span><span>8 персонажей</span></div>
+</footer>
+
+<div class="drawer-overlay" id="drawerOverlay"></div>
+<aside class="drawer" id="drawer" aria-label="Закладки">
+  <div class="drawer-head"><h3>Закладки</h3><button class="drawer-close" data-close-drawer aria-label="Закрыть">×</button></div>
+  <div class="drawer-body" id="drawerBody"></div>
+  <div class="drawer-foot">Браузер хранит всё локально</div>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="Наверх">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
+</button>
+<div class="grain" aria-hidden="true"></div>
+<script src="assets/main.js"></script>
+</body>
+</html>

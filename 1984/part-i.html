@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper" data-fs="m">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Часть I · Океания глазами Уинстона Смита · 1984</title>
+<meta name="description" content="Часть первая романа Оруэлла «1984»: Уинстон Смит в Лондоне — 8 глав, от дневника до трущоб.">
+<script>
+  try {
+    var t = JSON.parse(localStorage.getItem("orwell-theme"));
+    var f = JSON.parse(localStorage.getItem("orwell-fs"));
+    if (t) document.documentElement.setAttribute("data-theme", t);
+    if (f) document.documentElement.setAttribute("data-fs", f);
+  } catch (e) {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,600;1,700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="progress" id="progressBar"></div>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">1984</span>
+      <span class="brand-name">Океания · Антиутопия</span>
+    </a>
+    <nav class="main-nav" aria-label="Разделы">
+      <a href="index.html">Главная</a>
+      <a href="part-i.html">Часть I</a>
+      <a href="part-ii.html">Часть II</a>
+      <a href="part-iii.html">Часть III</a>
+      <a href="characters.html">Герои</a>
+      <a href="world.html">Мир</a>
+      <a href="quotes.html">Цитаты</a>
+      <a href="author.html">Об авторе</a>
+      <a href="timeline.html">Хроника</a>
+    </nav>
+    <div class="top-controls">
+      <button class="ctl-btn" id="themeBtn" title="Сменить тему">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" stroke="none"/></svg>
+        <span class="ctl-label">Бума́га</span>
+      </button>
+      <button class="ctl-btn" id="sizeBtn" title="Размер шрифта">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20l5-16 5 16"/><path d="M8.2 13h7.6"/></svg>
+        <span class="ctl-label">А</span>
+      </button>
+      <button class="ctl-btn" id="bmBtn" title="Закладка страницы">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v18l-5-4-5 4z"/></svg>
+        <span class="ctl-label">Точка</span>
+      </button>
+      <button class="ctl-btn" id="bmOpenBtn" title="Открыть закладки" data-open-drawer>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9h10M7 13h10M7 17h6"/></svg>
+        <span class="bm-badge" id="bmCount" style="display:none">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="page-content">
+
+  <div class="wrap page-head">
+    <div class="kicker"><span class="dash"></span>Часть первая · 8 глав</div>
+    <h1>Океания глазами <em>Уинстона Смита</em></h1>
+    <p>Апрель 1984 года, Лондон. Город, который видит всё, и человек, который всё время ловит себя на мысли, что смотреть назад куда удобнее. От дневника, начатый 9 апреля, до трущоб, где исчезают вещи.</p>
+  </div>
+
+  <div class="wrap layout">
+
+    <aside class="toc" aria-label="Содержание части">
+      <p class="toc-title">Содержание</p>
+      <ol>
+        <li><a href="#p1-1"><span class="no">I·1</span><span>Новая сверхдержава</span></a></li>
+        <li><a href="#p1-2"><span class="no">I·2</span><span>Недетские шалости</span></a></li>
+        <li><a href="#p1-3"><span class="no">I·3</span><span>Сны и воспоминания</span></a></li>
+        <li><a href="#p1-4"><span class="no">I·4</span><span>Миниправда</span></a></li>
+        <li><a href="#p1-5"><span class="no">I·5</span><span>Рабочие будни</span></a></li>
+        <li><a href="#p1-6"><span class="no">I·6</span><span>Интимные признания</span></a></li>
+        <li><a href="#p1-7"><span class="no">I·7</span><span>Преступные размышления</span></a></li>
+        <li><a href="#p1-8"><span class="no">I·8</span><span>Прогулка в трущобах</span></a></li>
+      </ol>
+    </aside>
+
+    <div class="content">
+
+      <article class="chapter reveal" id="p1-1">
+        <div class="chapter-kicker">Часть I · Глава I</div>
+        <h2>Новая сверхдержава и её подпольный «антигражданин»</h2>
+        <p>Лондон — главная провинция Океании — холоден, сер и бесцветен. Уинстон Смит, 39 лет, смотрит в окно своей квартиры и читает на стене три лозунга партийной армии: ВОЙНА — ЭТО МИР. СВОБОДА — ЭТО РАБСТВО. НЕЗНАНИЕ — СИЛА. Он видит на стене портрет старого человека с чёрными усами — Большого Брата — и цифры выполнения Девятого Трёхлетнего Плана, которые демонстрирует его монитор.</p>
+        <p>Смит — член внешней партии, сотрудник Министерства Правды. Дома он прячется в «слепую зону», куда не достаёт взгляд прибора, и задаётся вопросом, запишет ли он что-нибудь в дневник. Записывать правду — почти преступление. И именно это делает героя тем, кем он и должен быть: опасным вдвойне — мыслепреступником и напарником свободной мысли.</p>
+        <div class="chapter-facts">
+          <div class="fact-box">
+            <span class="fact-label">Кто в сцене</span>
+            <div class="chips">
+              <a class="chip" href="characters.html#winston">Уинстон Смит</a>
+              <a class="chip" href="characters.html#big-brother">Старший Брат</a>
+              <a class="chip" href="world.html">Океания</a>
+            </div>
+          </div>
+          <div class="fact-box">
+            <span class="fact-label">Точки движения</span>
+            <ol class="fact-list">
+              <li>три партийных лозунга на фасаде</li>
+              <li>портрет Большого Брата и монитор с цифрами Плана</li>
+              <li>«слепая зона» у окна — место первого дневника</li>
+            </ol>
+          </div>
+        </div>
+      </article>
+
+      <article class="chapter reveal" id="p1-2">
+        <div class="chapter-kicker">Часть I · Глава II</div>
+        <h2>Недетские шалости</h2>
+        <p>Преступная запись Уинстона прерывает миссис Парсонс — соседка по подъезду с детьми. Ей нужно, чтобы человек прочистил засор в раковине. Дети сосут мимо нескольких плакатов и суют ему деньги — ловят себя на простой драме наслаждения «смыслами» Партии: они играют с ним в казнь военных преступников и в хитрое варьирование игры.</p>
+        <p>Цена ловли: Смит замечает, что дети Парсонс не знают ничего о том мире, который им представляется — обывательский герой романа учится слышать детские голоса как память о взрослой жизни.</p>
+        <div class="chapter-facts">
+          <div class="fact-box">
+            <span class="fact-label">Кто в сцене</span>
+            <div class="chips">
+              <a class="chip" href="characters.html#parsons">Парсонс</a>
+              <a class="chip" href="characters.html#winston">Уинстон Смит</a>
+            </div>
+          </div>
+          <div class="fact-box">
+            <span class="fact-label">Точки движения</span>
+            <ol class="fact-list">
+              <li>визит миссис Парсонс за раковиной</li>
+              <li>дети и двухминутки ненавистников</li>
+              <li>игрушка с «казнью врагов народа»</li>
+            </ol>
+          </div>
+        </div>
+      </article>
+
+      <article class="chapter reveal" id="p1-3">
+        <div class="chapter-kicker">Часть I · Глава III</div>
+        <h2>Сны и всплывающие воспоминания Смита</h2>
+        <p>Во сне Уинстона мать и младшая сестра; из прошлых бесед вспоминается отец, исчезнувший в годы «зачисток». Грезит герою «золотая страна» и темноволосая красавица, сбрасывающая с себя одеяние перед заводью.</p>
+        <p>Пробуждаясь, Смит вспоминает детства; в утренней зарядке размышляет о войне. Останавливается на идее, что война между Океанией и Евразией — одно и то же, как война между реальностью и иллюзией.</p>
+        <div class="chapter-facts">
+          <div class="fact-box">
+            <span class="fact-label">Кто в сцене</span>
+            <div class="chips">
+              <a class="chip" href="characters.html#winston">Уинстон Смит</a>
+            </div>
+          </div>
+          <div class="fact-box">
+            <span class="fact-label">Точки движения</span>
+            <ol class="fact-list">
+              <li>сон: мать, сестра, отец 50-х</li>
+              <li>золотая страна и красавица с заводи</li>
+              <li>детство и война с Евразией</li>
+            </ol>
+          </div>
+        </div>
+      </article>
+
+      <article class="chapter reveal" id="p1-4">
+        <div class="chapter-kicker">Часть I · Глава IV</div>
+        <h2>Вся правда о «Миниправде»</h2>
+        <p>На новоязе (явном языке Океании) Министерство Правды сокращают до «Миниправда». Работа Уинстона — переписывать историческую документацию, пригоняя цифры СМИ под нужды партии: он исправляет приводимые в документах цифры и формулы Большого Брата.</p>
+        <p>Рядом работают другие — правят стихи и опасные для партии издания, типографским способом выдают низкопробные книги для пролов и исправляют имена исчезнувших граждан. Система нуждается в служащих не меньше, чем в лозунгах.</p>
+        <div class="chapter-facts">
+          <div class="fact-box">
+            <span class="fact-label">Кто в сцене</span>
+            <div class="chips">
+              <a class="chip" href="characters.html#winston">Уинстон Смит</a>
+              <a class="chip" href="world.html">Министерство Правды</a>
+            </div>
+          </div>
+          <div class="fact-box">
+            <span class="fact-label">Точки движения</span>
+            <ol class="fact-list">
+              <li>правка цифры и фиксирование положения</li>
+              <li>правка стихов и изданий</li>
+              <li>исправление имён исчезнувших</li>
+            </ol>
+          </div>
+        </div>
+      </article>
+
+      <article class="chapter reveal" id="p1-5">
+        <div class="chapter-kicker">Часть I · Глава V</div>
+        <h2>Рабочие будни Смита</h2>
+        <p>В обеденном перерыве Winston разговаривает с Саймом — коллегой из исследовательского отдела, работающим над 11-м изданием «Словаря новояза». Смит осознаёт грустью, что Сайм скоро будет «вычищен» — на повестке дня смена типа языка.</p>
+        <p>К трапезе присоединяется Парсонс. В радиорепортаже сладкие речи о славной жизни в прекрасной Океании. Рядом пристально смотрит на Смита темноволосая девушка — и ему кажется, что она подозревает что-то о нём.</p>
+        <div class="chapter-facts">
+          <div class="fact-box">
+            <span class="fact-label">Кто в сцене</span>
+            <div class="chips">
+              <a class="chip" href="characters.html#winston">Уинстон Смит</a>
+              <a class="chip" href="characters.html#julia">Джулия (?)</a>
+              <a class="chip" href="world.html">Словарь новояза</a>
+            </div>
+          </div>
+          <div class="fact-box">
+            <span class="fact-label">Точки движения</span>
+            <ol class="fact-list">
+              <li>разговор со Саймом о 11-м издании</li>
+              <li>Парсонс и праздничный радиоэфир</li>
+              <li>темноволосая девушка за столом</li>
+            </ol>
+          </div>
+        </div>
+      </article>
+
+      <article class="chapter reveal" id="p1-6">
+        <div class="chapter-kicker">Часть I · Глава VI</div>
+        <h2>Интимные признания в дневнике Смита</h2>
+        <p>Новая запись в дневнике повествует о секретной связи героя с проституткой — и о его прежней любви: с женой, которая не испытывала к нему страсти, но делала вид, и делала это, чтобы родить ребёнка на Партию.</p>
+        <p>Дневник становится единственным личным пространством героя, где можно говорить вслух о том, что официально не существует.</p>
+        <div class="chapter-facts">
+          <div class="fact-box">
+            <span class="fact-label">Кто в сцене</span>
+            <div class="chips">
+              <a class="chip" href="characters.html#winston">Уинстон Смит</a>
+            </div>
+          </div>
+          <div class="fact-box">
+            <span class="fact-label">Точки движения</span>
+            <ol class="fact-list">
+              <li>секретная связь и проститутка</li>
+              <li>прежние чувства (жена, брак ради Партии)</li>
+              <li>дневник как пространство личного</li>
+            </ol>
+          </div>
+        </div>
+      </article>
+
+      <article class="chapter reveal" id="p1-7">
+        <div class="chapter-kicker">Часть I · Глава VII</div>
+        <h2>Преступные размышления набирают обороты</h2>
+        <p>Уинстон делает вывод: этот мир надо спасти — и его единственная надежда — восстание пролов, опускаемых Партией до животного уровня.</p>
+        <p>Он всё время думает, что прошлое невозможно изменить — и не может вразумить себя, зачем партии вообще нужна подтасовка фактов и зачем человеку решать, какой его мир.</p>
+        <div class="chapter-facts">
+          <div class="fact-box">
+            <span class="fact-label">Кто в сцене</span>
+            <div class="chips">
+              <a class="chip" href="characters.html#winston">Уинстон Смит</a>
+              <a class="chip" href="world.html">пролы</a>
+            </div>
+          </div>
+          <div class="fact-box">
+            <span class="fact-label">Точки движения</span>
+            <ol class="fact-list">
+              <li>восстание пролов как единственная надежда</li>
+              <li>прошлое — неизменность</li>
+              <li>загадка партийного редактирования фактов</li>
+            </ol>
+          </div>
+        </div>
+      </article>
+
+      <article class="chapter reveal" id="p1-8">
+        <div class="chapter-kicker">Часть I · Глава VIII</div>
+        <h2>Прогулка в трущобах</h2>
+        <p>Смит пропускает вечер в общественном центре и выходит в просторы. В трущобах оказывается недалеко от падения ракеты: подслушивает спор пролов, наливает пиво старику и выуживает историю из прошлого.</p>
+        <p>Он покупает старое пресс-папье в лавке, где когда-то купил свой дневник. На улице снова встречает темноволосую девушку — в голове возникает мысль о её убийстве. Герой, который мечтает об общей революции, робко тикает мысль о насилии над отдельной женщиной: ещё один пример, как система не только запрещает плохие мысли, но и искажает их в личности.</p>
+        <div class="chapter-facts">
+          <div class="fact-box">
+            <span class="fact-label">Кто в сцене</span>
+            <div class="chips">
+              <a class="chip" href="characters.html#winston">Уинстон Смит</a>
+              <a class="chip" href="characters.html#julia">Джулия (встречная)</a>
+            </div>
+          </div>
+          <div class="fact-box">
+            <span class="fact-label">Точки движения</span>
+            <ol class="fact-list">
+              <li>спор пролов и пиво старику</li>
+              <li>прессипапье в лавке чаще</li>
+              <li>встреча с темноволосой — и мысль об убийстве</li>
+            </ol>
+          </div>
+        </div>
+      </article>
+
+      <nav class="chapter-nav" aria-label="Навигация по частям">
+        <a href="index.html"><div class="cn-label">← Назад</div><div class="cn-title">Оглавление</div></a>
+        <a class="next" href="part-ii.html"><div class="cn-label">Далее →</div><div class="cn-title">Часть II · Инакомыслящий</div></a>
+      </nav>
+
+    </div>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand"><span class="fb-mark">1984</span>
+      <div><span class="fb-text">Часть первая — «Океания глазами Уинстона Смита». 8 глав: город, дневник, мечта и обычная работа.</span></div>
+    </div>
+    <div class="footer-col">
+      <h4>Разделы</h4>
+      <a href="part-ii.html">Часть II</a>
+      <a href="part-iii.html">Часть III</a>
+      <a href="characters.html">Герои</a>
+      <a href="world.html">Мир Океании</a>
+    </div>
+    <div class="footer-col">
+      <h4>Сведения</h4>
+      <a href="index.html">Главная</a>
+      <a href="quotes.html">Цитаты</a>
+      <a href="timeline.html">Хроника</a>
+    </div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 · Редакционное издание</span><span>Часть I · 8 глав</span></div>
+</footer>
+
+<div class="drawer-overlay" id="drawerOverlay"></div>
+<aside class="drawer" id="drawer" aria-label="Закладки">
+  <div class="drawer-head"><h3>Закладки</h3><button class="drawer-close" data-close-drawer aria-label="Закрыть">×</button></div>
+  <div class="drawer-body" id="drawerBody"></div>
+  <div class="drawer-foot">Браузер хранит всё локально</div>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="Наверх">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
+</button>
+<div class="grain" aria-hidden="true"></div>
+<script src="assets/main.js"></script>
+</body>
+</html>

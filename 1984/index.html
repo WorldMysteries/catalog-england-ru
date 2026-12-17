@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper" data-fs="m">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>1984 — антиутопия Джорджа Оруэлла</title>
+<meta name="description" content="Редакционное издание романа Джорджа Оруэлла «1984»: части, главы, герои, мир Океании, цитаты, хроника и биография автора.">
+<script>
+  try {
+    var t = JSON.parse(localStorage.getItem("orwell-theme"));
+    var f = JSON.parse(localStorage.getItem("orwell-fs"));
+    if (t) document.documentElement.setAttribute("data-theme", t);
+    if (f) document.documentElement.setAttribute("data-fs", f);
+  } catch (e) {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,600;1,700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="progress" id="progressBar"></div>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">1984</span>
+      <span class="brand-name">Океания · Антиутопия</span>
+    </a>
+    <nav class="main-nav" aria-label="Разделы">
+      <a href="index.html">Главная</a>
+      <a href="part-i.html">Часть I</a>
+      <a href="part-ii.html">Часть II</a>
+      <a href="part-iii.html">Часть III</a>
+      <a href="characters.html">Герои</a>
+      <a href="world.html">Мир</a>
+      <a href="quotes.html">Цитаты</a>
+      <a href="author.html">Об авторе</a>
+      <a href="timeline.html">Хроника</a>
+    </nav>
+    <div class="top-controls">
+      <button class="ctl-btn" id="themeBtn" title="Сменить тему">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" stroke="none"/></svg>
+        <span class="ctl-label">Бума́га</span>
+      </button>
+      <button class="ctl-btn" id="sizeBtn" title="Размер шрифта">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20l5-16 5 16"/><path d="M8.2 13h7.6"/></svg>
+        <span class="ctl-label">А</span>
+      </button>
+      <button class="ctl-btn" id="bmBtn" title="Закладка страницы">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v18l-5-4-5 4z"/></svg>
+        <span class="ctl-label">Точка</span>
+      </button>
+      <button class="ctl-btn" id="bmOpenBtn" title="Открыть закладки" data-open-drawer>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9h10M7 13h10M7 17h6"/></svg>
+        <span class="bm-badge" id="bmCount" style="display:none">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="page-content">
+
+  <!-- HERO -->
+  <section class="hero">
+    <svg class="hero-eye" viewBox="0 0 260 170" fill="none" aria-hidden="true">
+      <ellipse cx="130" cy="85" rx="112" ry="60" stroke="currentColor" stroke-width="2.4"/>
+      <ellipse cx="130" cy="85" rx="33" ry="33" stroke="currentColor" stroke-width="2.4"/>
+      <circle cx="130" cy="85" r="11" fill="currentColor"/>
+      <path d="M18 85H50M210 85H242" stroke="currentColor" stroke-width="2.4"/>
+      <path d="M52 30 18 13M208 30 242 13M52 140 18 157M208 140 242 157" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+    </svg>
+    <div class="hero-kicker">Антиутопия · 1949</div>
+    <h1><span>1</span><span>9</span><span>8</span><span>4</span></h1>
+    <p class="hero-tag">Роман о том, как государство насильно отбирает у человека прошлое, — а вместе с ним и будущее.</p>
+    <div class="hero-cta">
+      <a class="btn btn-solid" href="part-i.html">Начать чтение <span aria-hidden="true">→</span></a>
+      <a class="btn btn-ghost" href="characters.html">Ключевые герои</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="n">1949</div><div class="l">год первой публикации</div></div>
+      <div class="hero-stat"><div class="n">24</div><div class="l">главы в трёх частях</div></div>
+      <div class="hero-stat"><div class="n">3</div><div class="l">сверхдержавы мира</div></div>
+      <div class="hero-stat"><div class="n">1984</div><div class="l">год действия романа</div></div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span class="ticker-item">Война — это мир <i>◆</i></span>
+      <span class="ticker-item">Свободa — это рабство <i>◆</i></span>
+      <span class="ticker-item">Незнание — сила <i>◆</i></span>
+      <span class="ticker-item">Большой Брат следит за тобой <i>◆</i></span>
+      <span class="ticker-item">Внутренность веселит — взгляд нарушает <i>◆</i></span>
+      <span class="ticker-item">История правится заново <i>◆</i></span>
+      <span class="ticker-item">Война — это мир <i>◆</i></span>
+      <span class="ticker-item">Свободa — это рабство <i>◆</i></span>
+      <span class="ticker-item">Незнание — сила <i>◆</i></span>
+      <span class="ticker-item">Большой Брат следит за тобой <i>◆</i></span>
+      <span class="ticker-item">Внутренность веселит — взгляд нарушает <i>◆</i></span>
+      <span class="ticker-item">История правится заново <i>◆</i></span>
+    </div>
+  </div>
+
+  <!-- СОДЕРЖАНИЕ -->
+  <section class="wrap section" id="toc">
+    <div class="section-head reveal">
+      <h2>Содержание издания</h2>
+      <a class="more" href="part-i.html">Часть I →</a>
+    </div>
+    <div class="cards">
+      <a class="card reveal" href="part-i.html">
+        <span class="card-kicker">Часть первая</span>
+        <h3>Океания глазами <em>Уинстона Смита</em></h3>
+        <p>Город, в котором искусство настроено против человека, и человек, который не умеет в него вписаться. 8 глав: от дневника до трущоб.</p>
+        <div class="card-foot"><span class="n">I</span><span class="l">8 глав</span></div>
+      </a>
+      <a class="card reveal" href="part-ii.html">
+        <span class="card-kicker">Часть вторая</span>
+        <h3>Инакомыслящий</h3>
+        <p>Любовь, которая запрещена государством, — и единственная, что в нём подлинна. 10 глав: от знакомства с Джулией до ареста.</p>
+        <div class="card-foot"><span class="n">II</span><span class="l">10 глав</span></div>
+      </a>
+      <a class="card reveal" href="part-iii.html">
+        <span class="card-kicker">Часть третья</span>
+        <h3>Испытание тюрьмой</h3>
+        <p>Пытки, которые лечат, — и перевоспитание как метод. 6 глав, приложение о Новоязе, финал романа.</p>
+        <div class="card-foot"><span class="n">III</span><span class="l">6 глав + приложение</span></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ГЕРОИ -->
+  <section class="wrap section" id="heroes">
+    <div class="section-head reveal">
+      <h2>Ключевые герои</h2>
+      <a class="more" href="characters.html">Все герои →</a>
+    </div>
+    <div class="cards">
+      <a class="card reveal" href="characters.html#winston">
+        <span class="card-kicker">Главный герой</span>
+        <h3>Уинстон Смит</h3>
+        <p>39 лет, сотрудник Министерства Правды. Переписывает историю — и втайне ведёт дневник.</p>
+        <div class="card-foot"><span class="n">WS</span><span class="l">против системы</span></div>
+      </a>
+      <a class="card reveal" href="characters.html#julia">
+        <span class="card-kicker">Девушка</span>
+        <h3>Джулия</h3>
+        <p>26 лет, работница отдела беллетристики. Влюблена в системного нарушителя и знает, как прятаться от государства.</p>
+        <div class="card-foot"><span class="n">JU</span><span class="l">на две жизни</span></div>
+      </a>
+      <a class="card reveal" href="characters.html#obrien">
+        <span class="card-kicker">Антипод</span>
+        <h3>О’Брайен</h3>
+        <p>Чиновник, после которого Смит думает, что нашёл друга. И заодно — собеседник, который знает всё о Смите.</p>
+        <div class="card-foot"><span class="n">OB</span><span class="l">хранитель порядка</span></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ФУНКЦИИ ЧТЕНИЯ -->
+  <section class="wrap section" id="reading">
+    <div class="section-head reveal">
+      <h2>Сделано для чтения</h2>
+      <a class="more" href="timeline.html">Хроника романа →</a>
+    </div>
+    <div class="cards">
+      <div class="card reveal" style="cursor:default">
+        <span class="card-kicker">Темы оформления</span>
+        <h3>Бума́га · Полночь · Пресс</h3>
+        <p>Три темы для глаз: бумага, архивная полночь и тёплый пресс. Переключение сохраняется в браузере.</p>
+        <div class="card-foot"><span class="n">◐</span><span class="l">по умолчанию</span></div>
+      </div>
+      <div class="card reveal" style="cursor:default">
+        <span class="card-kicker">Масштаб</span>
+        <h3>Размер шрифта</h3>
+        <p>Четыре ступени, от сжатой записи до широкого текста. Масштаб сохраняется на страницах.</p>
+        <div class="card-foot"><span class="n">А</span><span class="l">4 ступени</span></div>
+      </div>
+      <div class="card reveal" style="cursor:default">
+        <span class="card-kicker">Закладки</span>
+        <h3>Точки чтения</h3>
+        <p>Отмечайте страницы закладками, открывайте собрание в боковой панели — всё хранится локально.</p>
+        <div class="card-foot"><span class="n">❖</span><span class="l">локально</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ЦИТАТЫ -->
+  <section class="wrap section" id="quotes">
+    <div class="section-head reveal">
+      <h2>Полотно цитат</h2>
+      <a class="more" href="quotes.html">Все цитаты →</a>
+    </div>
+    <div class="cards">
+      <a class="card reveal" href="quotes.html#q-1">
+        <span class="card-kicker">Лозунг</span>
+        <h3>«Война — это мир, свобода — это рабство, незнание — сила»</h3>
+        <p>Три фразы, нанесённые на стены. Их смысл можно хранить, повторяя.</p>
+        <div class="card-foot"><span class="n">I</span><span class="l">лозунг Партии</span></div>
+      </a>
+      <a class="card reveal" href="quotes.html#q-3">
+        <span class="card-kicker">Истина</span>
+        <h3>«Свобода — это возможность сказать, что дважды два — четыре»</h3>
+        <p>Единственная свобода, ради которой всё остальное имело бы смысл.</p>
+        <div class="card-foot"><span class="n">II</span><span class="l">о сознании</span></div>
+      </a>
+      <a class="card reveal" href="quotes.html#q-8">
+        <span class="card-kicker">Финал</span>
+        <h3>«Он полюбил Большого Брата»</h3>
+        <p>Последняя мысль Смита — и самое печальное пирровское триумфальное слово романа.</p>
+        <div class="card-foot"><span class="n">III</span><span class="l">финальный поворот</span></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- О ИЗДАНИИ -->
+  <section class="wrap section" id="about">
+    <div class="quotes-note reveal">
+      <strong>О пересказе.</strong> Это редакционное издание: содержание глав — пересказ по мотивам романа, а не его текст. Цитаты приведены в известных переводах, формулировки могут отличаться. Ссылки на основные моменты навигации ведут к героям и связанным главам. Тема, размер шрифта и закладки сохраняются в вашем браузере и работают без сети.
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="fb-mark">1984</span>
+      <div>
+        <span class="fb-text">Редакционное издание романа-антиутопии Джорджа Оруэлла — о контроле сознания, памяти и слове. 24 главы, шесть разделов, три темы оформления.</span>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Разделы</h4>
+      <a href="part-i.html">Часть I — Океания глазами Уинстона</a>
+      <a href="part-ii.html">Часть II — Инакомыслящий</a>
+      <a href="part-iii.html">Часть III — Тюрьма</a>
+      <a href="characters.html">Герои</a>
+      <a href="world.html">Мир Океании</a>
+    </div>
+    <div class="footer-col">
+      <h4>Сведения</h4>
+      <a href="quotes.html">Цитаты</a>
+      <a href="author.html">Об авторе</a>
+      <a href="timeline.html">Хроника</a>
+      <a href="index.html">Оглавление</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 · Антиутопия редакционного издания</span>
+    <span>Финал держит рекорд ненависти: 1984</span>
+  </div>
+</footer>
+
+<!-- Drawer -->
+<div class="drawer-overlay" id="drawerOverlay"></div>
+<aside class="drawer" id="drawer" aria-label="Закладки">
+  <div class="drawer-head">
+    <h3>Закладки</h3>
+    <button class="drawer-close" data-close-drawer aria-label="Закрыть">×</button>
+  </div>
+  <div class="drawer-body" id="drawerBody"></div>
+  <div class="drawer-foot">Браузер хранит всё локально</div>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<button class="to-top" id="toTop" aria-label="Наверх">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
+</button>
+
+<div class="grain" aria-hidden="true"></div>
+
+<script src="assets/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper" data-fs="m">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Мир Океании · 1984</title>
+<meta name="description" content="География, идеология, министерства и структура общества в романе Оруэлла «1984».">
+<script>
+  try {
+    var t = JSON.parse(localStorage.getItem("orwell-theme"));
+    var f = JSON.parse(localStorage.getItem("orwell-fs"));
+    if (t) document.documentElement.setAttribute("data-theme", t);
+    if (f) document.documentElement.setAttribute("data-fs", f);
+  } catch (e) {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,600;1,700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="progress" id="progressBar"></div>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">1984</span>
+      <span class="brand-name">Океания · Антиутопия</span>
+    </a>
+    <nav class="main-nav" aria-label="Разделы">
+      <a href="index.html">Главная</a>
+      <a href="part-i.html">Часть I</a>
+      <a href="part-ii.html">Часть II</a>
+      <a href="part-iii.html">Часть III</a>
+      <a href="characters.html">Герои</a>
+      <a href="world.html">Мир</a>
+      <a href="quotes.html">Цитаты</a>
+      <a href="author.html">Об авторе</a>
+      <a href="timeline.html">Хроника</a>
+    </nav>
+    <div class="top-controls">
+      <button class="ctl-btn" id="themeBtn" title="Сменить тему">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" stroke="none"/></svg>
+        <span class="ctl-label">Бума́га</span>
+      </button>
+      <button class="ctl-btn" id="sizeBtn" title="Размер шрифта">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20l5-16 5 16"/><path d="M8.2 13h7.6"/></svg>
+        <span class="ctl-label">А</span>
+      </button>
+      <button class="ctl-btn" id="bmBtn" title="Закладка страницы">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v18l-5-4-5 4z"/></svg>
+        <span class="ctl-label">Точка</span>
+      </button>
+      <button class="ctl-btn" id="bmOpenBtn" title="Открыть закладки" data-open-drawer>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9h10M7 13h10M7 17h6"/></svg>
+        <span class="bm-badge" id="bmCount" style="display:none">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="page-content">
+
+  <div class="wrap page-head">
+    <div class="kicker"><span class="dash"></span>Кто управляет миром?</div>
+    <h1>Мир <em>Океании</em></h1>
+    <p>Единственное здравое суждение из романа: тот, кто контролирует прошлое, контролирует будущее. Контролёры пользуются историей, спорными территориями и лозунгами, чтобы управлять всеми тремя.</p>
+  </div>
+
+  <div class="wrap" style="padding-bottom:64px;">
+
+    <section class="reveal" style="padding-top:8px;">
+      <h2 style="font-family:'Playfair Display',serif;font-size:clamp(24px,3vw,32px);margin-bottom:6px;">Три сверхдержавы</h2>
+      <p style="color:var(--muted);max-width:70ch;margin-bottom:18px;">Мир романа — это три тоталитарных государства, которые всегда воюют друг с другом, причём подлинная картина меняется каждые 4 года. Их лозунг — «вечная война».</p>
+      <div class="world-grid">
+        <div class="state-card">
+          <div class="state-flag" style="background:linear-gradient(90deg,#8c2f26,#e58f6e);"></div>
+          <h3>Океания</h3>
+          <div class="state-sub">Английский социализм · Ingsoc</div>
+          <p>Океания объединила Америку, Британские острова, Австралазию и южную часть Африки. Главный город — Лондон (Airstrip One, «Сектор дыхания один»). Идеология — ангсоц: партия как всё и все.</p>
+          <div class="state-stats"><div><b>3</b><span>сверхдержавы</span></div><div><b>85%</b><span>пролов</span></div><div><b>2%</b><span>Внутр. партии</span></div></div>
+        </div>
+        <div class="state-card">
+          <div class="state-flag" style="background:linear-gradient(90deg,#2c3040,#5d6b8b);"></div>
+          <h3>Евразия</h3>
+          <div class="state-sub">Необольшевизм</div>
+          <p>Северная часть Евразии — от Португалии до Берингова пролива. После Второй мировой осуществила экспансию в Западную Европу. Её идеология — необольшевизм, сходная с ангсоцем.</p>
+          <div class="state-stats"><div><b>2</b><span>идеологии сходны</span></div><div><b>?</b><span>граница</span></div><div><b>—</b><span>прозрачна</span></div></div>
+        </div>
+        <div class="state-card">
+          <div class="state-flag" style="background:linear-gradient(90deg,#3d2a15,#a8642c);"></div>
+          <h3>Остазия</h3>
+          <div class="state-sub">Стирание личности</div>
+          <p>Самая маленькая держава: Китай, страны южнее него, Японские острова и непостоянные части Маньчжурии, Монголии и Тибета. Идеология — «стирание личности».</p>
+          <div class="state-stats"><div><b>1</b><span>держава</span></div><div><b>1960-е</b><span>формирование</span></div><div><b>?</b><span>граница</span></div></div>
+        </div>
+      </div>
+      <p style="color:var(--muted);font-size:14.5px;max-width:74ch;">Спорные территории окрашивают треугольник, у которого углы — Танжер, Бразавилль, Дарвин и Гонконг: около пятой части населения мира. Войны суть лишь выгодный механизм между странами, которые на самом деле разделены лишь гравитацией и выгодой.</p>
+    </section>
+
+    <section class="reveal" style="padding-top:44px;">
+      <h2 style="font-family:'Playfair Display',serif;font-size:clamp(24px,3vw,32px);margin-bottom:6px;">Лозунги партии</h2>
+      <p style="color:var(--muted);max-width:70ch;margin-bottom:18px;">Три лозунга — единственные магические формулы, которые партия даёт своим людям. Их написание в обратном порядке («Сила / Рабство / Мир») описывает идеологию.</p>
+      <div class="mandate-grid">
+        <div class="mandate">
+          <div class="m-slogan">Война — это мир</div>
+          <div class="m-sub">Политическая война, которую окружает «мир на фронте» — стабильность, на которой держится весь режим.</div>
+        </div>
+        <div class="mandate">
+          <div class="m-slogan">Свободa — это рабство</div>
+          <div class="m-sub">Свобода — одна иллюзия, которую поддерживает страх. Человек — машина, внушённая обещанием «не свободы».</div>
+        </div>
+        <div class="mandate">
+          <div class="m-slogan">Незнание — сила</div>
+          <div class="m-sub">Невежество — идеальный материал для пропаганды. Чем меньше человек знает, тем удобнее управлять им.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reveal" style="padding-top:44px;">
+      <h2 style="font-family:'Playfair Display',serif;font-size:clamp(24px,3vw,32px);margin-bottom:6px;">Министерства</h2>
+      <p style="color:var(--muted);max-width:70ch;margin-bottom:22px;">В Океании четыре министерства — все равно: гибкие и ненавидящие друг друга.</p>
+      <div class="ministry">
+        <div class="m-no">01</div>
+        <div>
+          <h3>Министерство Правды <small>Ministry of Truth · Миниправда</small></h3>
+          <p>Переписывает историю, правит снова вытесняя старые факты, переводит статистику. Смит — его сотрудник: его работа — сделать так, чтобы версия партии стала единственной.</p>
+        </div>
+      </div>
+      <div class="ministry">
+        <div class="m-no">02</div>
+        <div>
+          <h3>Министерство Мира <small>Ministry of Peace · Минимир</small></h3>
+          <p>Ведение бесконечных войн с воображаемым врагом. Именно тут формируются новости, радио и плакаты — всё, что делает врага реальным и постоянным.</p>
+        </div>
+      </div>
+      <div class="ministry">
+        <div class="m-no">03</div>
+        <div>
+          <h3>Министерство Изобилия <small>Ministry of Plenty · Минимал</small></h3>
+          <p>Распределение товаров. Рабочая программа дьявола то, что партизаны могут выжить в Океании. Звучит смешно — и является главной катастрофой.</p>
+        </div>
+      </div>
+      <div class="ministry">
+        <div class="m-no">04</div>
+        <div>
+          <h3>Министерство Любви <small>Ministry of Love · Министерство любви</small></h3>
+          <p>Тюрьмы, допросы, пытки, перевоспитание. Сюда отправляется тот, кто мыслит неправильно.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="reveal" style="padding-top:44px;">
+      <h2 style="font-family:'Playfair Display',serif;font-size:clamp(24px,3vw,32px);margin-bottom:6px;">Структура общества</h2>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px;" class="world-grid">
+        <div class="state-card">
+          <h3>Внутренняя партия</h3>
+          <div class="state-sub">~2% населения</div>
+          <p>Правительство. Достопочтенные — полные подчиненные, власть которых выше закона.</p>
+        </div>
+        <div class="state-card">
+          <h3>Внешняя партия</h3>
+          <div class="state-sub">~13% населения</div>
+          <p>Работники министерств. Желание подчиниться внешнему — и живое доказательство недоверия к внутренней структуре.</p>
+        </div>
+        <div class="state-card">
+          <h3>Пролы</h3>
+          <div class="state-sub">~85% населения</div>
+          <p>Роботы-правоохранители и неинтересные люди, которых партия использует и не познаёт.</p>
+        </div>
+      </div>
+      <p style="color:var(--muted);max-width:74ch;margin-top:18px;">Партия никогда не говорила своей идеологической программы вслух — и в ней нет единого «правительства», которое можно свергнуть. Внутренняя партия — всего лишь «партия партии», средство нейтрализации непослушания и сохранения системы власти.</p>
+    </section>
+
+    <section class="reveal" style="padding-top:44px;">
+      <h2 style="font-family:'Playfair Display',serif;font-size:clamp(24px,3vw,32px);margin-bottom:6px;">Теле, ненависть и слово</h2>
+      <div class="ministry">
+        <div class="m-no">01</div>
+        <div>
+          <h3>Телекраны</h3>
+          <p>Приборы, установленные в каждой комнате, которые выглядит вежливо, но показывает только показанное партией. Никто не знает точного расположения телекранов — но каждый ощущает, что монитор всегда готов сверху.</p>
+        </div>
+      </div>
+      <div class="ministry">
+        <div class="m-no">02</div>
+        <div>
+          <h3>Двухминутки ненависти</h3>
+          <p>Спор, показывающий ежедневно две минуты ненависти к врагам народа — Голдстейну и Евразии. Это — инструмент «эмоциональной переподготовки»: люди, безмятежные в будние дни, в течение двух минут становятся яростными и готовыми к любым действиям.</p>
+        </div>
+      </div>
+      <div class="ministry">
+        <div class="m-no">03</div>
+        <div>
+          <h3>Мыслепреступление</h3>
+          <p>Единственное преступное действие в партийном праве — мысль, по которой действует человек, мыслит неправильно, сомневаясь. Оно не требует улик, доказательств или возмущения — счёт идёт на полное перевоспитание.</p>
+        </div>
+      </div>
+      <div class="ministry">
+        <div class="m-no">04</div>
+        <div>
+          <h3>Новояз</h3>
+          <p>Язык, который обрезает слова, сужая тем самым диапазон мысли: чем меньше слов — тем меньше мыслей. В его словарных файлах уничтожаются остатки старых значений — и становится невозможным говорить о своей негативной тёмно-синей вере в прошлое.</p>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand"><span class="fb-mark">1984</span>
+      <div><span class="fb-text">Мир Океании — география, лозунги, министерства, структура и механизмы контроля.</span></div>
+    </div>
+    <div class="footer-col">
+      <h4>Разделы</h4>
+      <a href="part-i.html">Часть I</a>
+      <a href="part-ii.html">Часть II</a>
+      <a href="part-iii.html">Часть III</a>
+      <a href="characters.html">Герои</a>
+    </div>
+    <div class="footer-col">
+      <h4>Сведения</h4>
+      <a href="index.html">Главная</a>
+      <a href="quotes.html">Цитаты</a>
+      <a href="timeline.html">Хроника</a>
+    </div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 · Редакционное издание</span><span>Мир Океании</span></div>
+</footer>
+
+<div class="drawer-overlay" id="drawerOverlay"></div>
+<aside class="drawer" id="drawer" aria-label="Закладки">
+  <div class="drawer-head"><h3>Закладки</h3><button class="drawer-close" data-close-drawer aria-label="Закрыть">×</button></div>
+  <div class="drawer-body" id="drawerBody"></div>
+  <div class="drawer-foot">Браузер хранит всё локально</div>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="Наверх">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
+</button>
+<div class="grain" aria-hidden="true"></div>
+<script src="assets/main.js"></script>
+</body>
+</html>

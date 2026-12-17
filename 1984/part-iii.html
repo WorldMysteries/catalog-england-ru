@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper" data-fs="m">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Часть III · Испытание тюрьмой · 1984</title>
+<meta name="description" content="Часть третья романа Оруэлла «1984»: тюрьма, пытки, камера 101 и перевоспитание — 6 глав и приложение о Новоязе.">
+<script>
+  try {
+    var t = JSON.parse(localStorage.getItem("orwell-theme"));
+    var f = JSON.parse(localStorage.getItem("orwell-fs"));
+    if (t) document.documentElement.setAttribute("data-theme", t);
+    if (f) document.documentElement.setAttribute("data-fs", f);
+  } catch (e) {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,600;1,700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="progress" id="progressBar"></div>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">1984</span>
+      <span class="brand-name">Океания · Антиутопия</span>
+    </a>
+    <nav class="main-nav" aria-label="Разделы">
+      <a href="index.html">Главная</a>
+      <a href="part-i.html">Часть I</a>
+      <a href="part-ii.html">Часть II</a>
+      <a href="part-iii.html">Часть III</a>
+      <a href="characters.html">Герои</a>
+      <a href="world.html">Мир</a>
+      <a href="quotes.html">Цитаты</a>
+      <a href="author.html">Об авторе</a>
+      <a href="timeline.html">Хроника</a>
+    </nav>
+    <div class="top-controls">
+      <button class="ctl-btn" id="themeBtn" title="Сменить тему">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" stroke="none"/></svg>
+        <span class="ctl-label">Бума́га</span>
+      </button>
+      <button class="ctl-btn" id="sizeBtn" title="Размер шрифта">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20l5-16 5 16"/><path d="M8.2 13h7.6"/></svg>
+        <span class="ctl-label">А</span>
+      </button>
+      <button class="ctl-btn" id="bmBtn" title="Закладка страницы">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v18l-5-4-5 4z"/></svg>
+        <span class="ctl-label">Точка</span>
+      </button>
+      <button class="ctl-btn" id="bmOpenBtn" title="Открыть закладки" data-open-drawer>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9h10M7 13h10M7 17h6"/></svg>
+        <span class="bm-badge" id="bmCount" style="display:none">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="page-content">
+
+  <div class="wrap page-head">
+    <div class="kicker"><span class="dash"></span>Часть третья · 6 глав + приложение</div>
+    <h1>Испытание <em>тюрьмой</em></h1>
+    <p>После ареста — Министерство Любви, камера 101, единственная цель: чтобы Смит полюбил Партию. Часть завершается тем, что главное преступление заканчивается — и занимает его место плакат.</p>
+  </div>
+
+  <div class="wrap layout">
+
+    <aside class="toc" aria-label="Содержание части">
+      <p class="toc-title">Содержание</p>
+      <ol>
+        <li><a href="#p3-1"><span class="no">III·1</span><span>Тюрьма</span></a></li>
+        <li><a href="#p3-2"><span class="no">III·2</span><span>Пытки</span></a></li>
+        <li><a href="#p3-3"><span class="no">III·3</span><span>Этап осмысления</span></a></li>
+        <li><a href="#p3-4"><span class="no">III·4</span><span>Передышка</span></a></li>
+        <li><a href="#p3-5"><span class="no">III·5</span><span>Камера 101</span></a></li>
+        <li><a href="#p3-6"><span class="no">III·6</span><span>Партия, Большой Брат</span></a></li>
+        <li><a href="#p3-appendix"><span class="no">—</span><span>Приложение: Новояз</span></a></li>
+      </ol>
+    </aside>
+
+    <div class="content">
+
+      <article class="chapter reveal" id="p3-1">
+        <div class="chapter-kicker">Часть III · Глава I</div>
+        <h2>Тюрьма</h2>
+        <p>Уинстон Смит арестован. Он помещён в высокую камеру в белом кафеле. Кроме него в камере появляются и другие заключённые: поэт, допустивший слово «молитва» в стихах, Парсонс, которого сдала родная дочь, и так далее. Время от времени других задержанных уводят. Больше всего заключённые боятся камеры номер 101.</p>
+        <p>Когда Смит остаётся один, к нему приходит О’Брайен и отбивает несчастному дубинкой локоть. Герой понимает: он сильно ошибся на счёт чиновника.</p>
+        <div class="chapter-facts">
+          <div class="fact-box">
+            <span class="fact-label">Кто в сцене</span>
+            <div class="chips">
+              <a class="chip" href="characters.html#winston">Уинстон Смит</a>
+              <a class="chip" href="characters.html#obrien">О’Брайен</a>
+              <a class="chip" href="characters.html#parsons">Парсонс</a>
+            </div>
+          </div>
+          <div class="fact-box">
+            <span class="fact-label">Точки движения</span>
+            <ol class="fact-list">
+              <li>высокие камеры в кафеле</li>
+              <li>другие заключённые и их страхи</li>
+              <li>О’Брайен и дубинка</li>
+            </ol>
+          </div>
+        </div>
+      </article>
+
+      <article class="chapter reveal" id="p3-2">
+        <div class="chapter-kicker">Часть III · Глава II</div>
+        <h2>Пытки</h2>
+        <p>Допросы в Министерстве Любви — сплошные пытки. Смита сначала бьют, затем унижают, пытают электрическим током. О’Брайен утверждает, что всё это — особые методы для исправления личности. Он объясняет заключенному, что вскоре всё его сознание заполнится партией.</p>
+        <div class="chapter-facts">
+          <div class="fact-box">
+            <span class="fact-label">Кто в сцене</span>
+            <div class="chips">
+              <a class="chip" href="characters.html#winston">Уинстон Смит</a>
+              <a class="chip" href="characters.html#obrien">О’Брайен</a>
+            </div>
+          </div>
+          <div class="fact-box">
+            <span class="fact-label">Точки движения</span>
+            <ol class="fact-list">
+              <li>Министерство Любви</li>
+              <li>электрический ток и унижения</li>
+              <li>обещание полного перевоспитания</li>
+            </ol>
+          </div>
+        </div>
+      </article>
+
+      <article class="chapter reveal" id="p3-3">
+        <div class="chapter-kicker">Часть III · Глава III</div>
+        <h2>Этап осмысления</h2>
+        <p>После первого этапа работы над Уинстоном наступает второй. Он связан с пониманием целей Партии. О’Брайен поясняет, что целью власти является власть, репрессий — репрессии, пыток — пытки. Партия Океании стремится к абсолютной власти. Человек, как отдельный человек, ничего из себя не представляет, но в системе обретает бессмертие.</p>
+        <p>Мучитель заставляет Смита посмотреть в зеркало. Герой видит в отражении старика без зубов и волос. Он плачет и утешает себя мыслью: не предал Джулию, потому что сохранил её в сердце.</p>
+        <div class="chapter-facts">
+          <div class="fact-box">
+            <span class="fact-label">Кто в сцене</span>
+            <div class="chips">
+              <a class="chip" href="characters.html#winston">Уинстон Смит</a>
+              <a class="chip" href="characters.html#obrien">О’Брайен</a>
+            </div>
+          </div>
+          <div class="fact-box">
+            <span class="fact-label">Точки движения</span>
+            <ol class="fact-list">
+              <li>власть — ради власти</li>
+              <li>зеркало и отражение старика</li>
+              <li>утешение памятью о Джулии</li>
+            </ol>
+          </div>
+        </div>
+      </article>
+
+      <article class="chapter reveal" id="p3-4">
+        <div class="chapter-kicker">Часть III · Глава IV</div>
+        <h2>Передышка</h2>
+        <p>Прессинг позади. Уинстона переводят в другую камеру. Здесь его ждёт хорошее питание. Он восстанавливается, но во сне зовёт любимую. О’Брайен считает, что внутри его заключенный мало изменился.</p>
+        <div class="chapter-facts">
+          <div class="fact-box">
+            <span class="fact-label">Кто в сцене</span>
+            <div class="chips">
+              <a class="chip" href="characters.html#winston">Уинстон Смит</a>
+              <a class="chip" href="characters.html#obrien">О’Брайен</a>
+            </div>
+          </div>
+          <div class="fact-box">
+            <span class="fact-label">Точки движения</span>
+            <ol class="fact-list">
+              <li>хорошее питание; другая камера</li>
+              <li>сон зовёт Джулию</li>
+              <li>О’Брайен видит, что перегибов не было</li>
+            </ol>
+          </div>
+        </div>
+      </article>
+
+      <article class="chapter reveal" id="p3-5">
+        <div class="chapter-kicker">Часть III · Глава V</div>
+        <h2>Камера 101 — «Прощай, Любовь!»</h2>
+        <p>Уинстона отправляют в камеру 101. Страшнее места не придумать. Ему готовят пытку крысами. В разгар кошмара Смит кричит: «Отдайте им Джулию!»</p>
+        <p>Это момент, когда героя наконец ломают — не побоями, а той самой любовью, которой он хранил ради Партии.</p>
+        <div class="chapter-facts">
+          <div class="fact-box">
+            <span class="fact-label">Кто в сцене</span>
+            <div class="chips">
+              <a class="chip" href="characters.html#winston">Уинстон Смит</a>
+              <a class="chip" href="characters.html#julia">Джулия (призрак)</a>
+            </div>
+          </div>
+          <div class="fact-box">
+            <span class="fact-label">Точки движения</span>
+            <ol class="fact-list">
+              <li>камера 101</li>
+              <li>пытка крысами</li>
+              <li>крик о Джулии</li>
+            </ol>
+          </div>
+        </div>
+      </article>
+
+      <article class="chapter reveal" id="p3-6">
+        <div class="chapter-kicker">Часть III · Глава VI</div>
+        <h2>Только Партия, только Большой Брат…</h2>
+        <p>Кафе «Под каштаном». Уинстон Смит сидит за столиком и слушает новости с фронта. Играя в шахматы, вспоминает встречу с Джулией. Иногда он вспоминает о своём детстве — но сейчас всё это уже не важно, герой гонит эти воспоминания как ложные.</p>
+        <p>Он продолжил службу в Министерстве Правды и прекратил всю свою «несанкционированную» деятельность. Вся его жизнь теперь — сон, алкоголь и однообразные посиделки в кафе. Герой осознаёт, что любит только Большого Брата и Партию. Роман завершается сводкой с фронта — о победе Океании.</p>
+        <div class="chapter-facts">
+          <div class="fact-box">
+            <span class="fact-label">Кто в сцене</span>
+            <div class="chips">
+              <a class="chip" href="characters.html#winston">Уинстон Смит</a>
+              <a class="chip" href="characters.html#big-brother">Большой Брат</a>
+            </div>
+          </div>
+          <div class="fact-box">
+            <span class="fact-label">Точки движения</span>
+            <ol class="fact-list">
+              <li>кафе «Под каштаном»</li>
+              <li>шахматы и воспоминания</li>
+              <li>новость о победе — финал</li>
+            </ol>
+          </div>
+        </div>
+      </article>
+
+      <article class="chapter reveal" id="p3-appendix">
+        <div class="chapter-kicker">Приложение роману</div>
+        <h2>Новояз — язык, сокращающий мышление</h2>
+        <p>В конце романа Оруэлл описывает Новояз — язык Океании, полностью перестроенный под цели партии. Язык сокращает число слов, упрощая конструкции: каждая концепция в чём-то сужается, проблемы теряют язык, а значит — способ мыслиться. Результат — ограниченный диапазон мысли: «чем меньше слов, тем меньше мыслей».</p>
+        <p>Новояз был частью общей процедуры мышления, врождённой к «двоемыслию», когда человек умеет высказывать две взаимоисключающие фразы как две истины.</p>
+        <div class="newspeak-term">
+          <div class="term"><span class="raw">Newspeak</span>Новояз</div>
+          <div class="def">Государственный язык Океании, созданный для сокращения и упрощения словаря. Новые слова заменяют старые — и каждое новое слово сужает нужность высказывания. Судьба новоязыка — открытая ирония: он создан, чтобы устранить идею недовольства Партии.</div>
+        </div>
+        <div class="newspeak-term">
+          <div class="term"><span class="raw">Doublethink</span>Двоемыслие</div>
+          <div class="def">Одновременно истинное и отрицаемое: разделять и помнить две взаимоисключающие фразы как две истины. Именно то, что позволяет Океании уверять — и менять — историю.</div>
+        </div>
+        <div class="newspeak-term">
+          <div class="term"><span class="raw">Thoughtcrime</span>Мыслепреступление</div>
+          <div class="def">Единственное преступление, которое партия считает непоправимым: не значит совершить действие, но выдуматься идею, противоречащую идеологии Партии. Именно оно — предмет особого наказания.</div>
+        </div>
+        <div class="newspeak-term">
+          <div class="term"><span class="raw">Self-stopping</span>Самостоятельная остановка</div>
+          <div class="def">Само-остановка — низшая ступень партийной дисциплины: человек сам останавливает свою мысль на пороге опасного вывода, подавляет аналогии и сообщает себя «самостопу». Она — сохранение «спасительной глупости».</div>
+        </div>
+        <div class="chapter-facts">
+          <div class="fact-box">
+            <span class="fact-label">Идеология</span>
+            <div class="chips">
+              <a class="chip" href="world.html">Новояз</a>
+              <a class="chip" href="quotes.html">Цитаты</a>
+            </div>
+          </div>
+          <div class="fact-box">
+            <span class="fact-label">Смысл</span>
+            <ol class="fact-list">
+              <li>закрепление навязанных фактов в языке</li>
+              <li>утоление мышления</li>
+              <li>разделение «двух мыслей» в сознании</li>
+            </ol>
+          </div>
+        </div>
+      </article>
+
+      <nav class="chapter-nav" aria-label="Навигация по частям">
+        <a href="part-ii.html"><div class="cn-label">← Назад</div><div class="cn-title">Часть II · Инакомыслящий</div></a>
+        <a class="next" href="characters.html"><div class="cn-label">Далее →</div><div class="cn-title">Герои романа</div></a>
+      </nav>
+
+    </div>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand"><span class="fb-mark">1984</span>
+      <div><span class="fb-text">Часть третья — «Испытание тюрьмой». Пытки, перевоспитание и финал, в котором отсутствует герой.</span></div>
+    </div>
+    <div class="footer-col">
+      <h4>Разделы</h4>
+      <a href="part-i.html">Часть I</a>
+      <a href="part-ii.html">Часть II</a>
+      <a href="characters.html">Герои</a>
+      <a href="world.html">Мир Океании</a>
+    </div>
+    <div class="footer-col">
+      <h4>Сведения</h4>
+      <a href="index.html">Главная</a>
+      <a href="quotes.html">Цитаты</a>
+      <a href="timeline.html">Хроника</a>
+    </div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 · Редакционное издание</span><span>Часть III · 6 глав</span></div>
+</footer>
+
+<div class="drawer-overlay" id="drawerOverlay"></div>
+<aside class="drawer" id="drawer" aria-label="Закладки">
+  <div class="drawer-head"><h3>Закладки</h3><button class="drawer-close" data-close-drawer aria-label="Закрыть">×</button></div>
+  <div class="drawer-body" id="drawerBody"></div>
+  <div class="drawer-foot">Браузер хранит всё локально</div>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="Наверх">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
+</button>
+<div class="grain" aria-hidden="true"></div>
+<script src="assets/main.js"></script>
+</body>
+</html>
