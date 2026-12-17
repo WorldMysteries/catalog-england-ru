@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Одиннадцать лет — Письмо 8 · Чарльз Диккенс «Дэвид Копперфилд»</title>
+  <meta name="description" content="Годы без большого события: работа, дочь, письма вторника и тихая любовь Агнес.">
+  <meta property="og:title" content="Одиннадцать лет — Письмо 8 · Чарльз Диккенс «Дэвид Копперфилд»">
+  <meta property="og:description" content="Годы без большого события: работа, дочь, письма вторника и тихая любовь Агнес.">
+  <meta property="og:type" content="book">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Перейти к тексту</a>
+
+  <header class="topbar">
+    <div class="topbar__row">
+      <button class="btn btn--icon menu-btn" id="menu-toggle" aria-label="Открыть оглавление" aria-expanded="false">☰</button>
+      <a class="topbar__brand" href="index.html">
+        <b>Дэвид Копперфилд</b>
+        <span>Чарльз Диккенс</span>
+        <i>1849—1850</i>
+      </a>
+      <div class="topbar__spacer"></div>
+      <div class="tools">
+        <div class="search" id="search-box">
+          <input class="search__input" id="search" type="search" placeholder="Поиск по книге" aria-label="Поиск по книге" autocomplete="off">
+          <div class="search__results" id="search-results"></div>
+        </div>
+        <select class="jump" id="jump" aria-label="Перейти к странице">
+          <option value="">Перейти к главе…</option>
+          <optgroup label="Предисловия"><option value="poslanie.html">Послание к читателю</option><option value="predislovie-vtoroj-chasti.html">Предисловие ко второй части</option></optgroup>
+          <optgroup label="Часть первая"><option value="ch01.html">1. Полночь в Блендерстоуне</option><option value="ch02.html">2. Тетрадь матери и желеобразный сон</option><option value="ch03.html">3. Стеклянная полка</option><option value="ch04.html">4. Сирота в Бакингеме</option><option value="ch05.html">5. Тётя Бетси</option><option value="ch06.html">6. Медный склад и мистер Микаубер</option><option value="ch07.html">7. Трактирщик и кладовщик</option><option value="ch08.html">8. Школа доктора Марджорибанкса</option><option value="ch09.html">9. Чёрные волосы и шаркающая поступь</option><option value="ch10.html">10. Река</option><option value="ch11.html">11. Маршалси</option><option value="ch12.html">12. Рождественское море</option><option value="ch13.html">13. Приют и доктор Стронг</option><option value="ch14.html">14. Медовый месяц</option><option value="ch15.html">15. Побег Агнес</option><option value="ch16.html">16. Благотворительное богослужение</option><option value="ch17.html">17. Клерк</option><option value="ch18.html">18. Дядя Дик и двенадцать дверей</option><option value="ch19.html">19. День дурака</option><option value="ch20.html">20. Каторжник</option><option value="ch21.html">21. Три письма и маленький дом</option><option value="ch22.html">22. Ласточка</option><option value="ch23.html">23. Эмигранты</option></optgroup>
+          <optgroup label="Часть вторая"><option value="letter01.html">1. Происхождение</option><option value="letter02.html">2. Имя</option><option value="letter03.html">3. Винная улица</option><option value="letter04.html">4. Портрия</option><option value="letter05.html">5. Скала и маяк</option><option value="letter06.html">6. Пансион на третьем этаже</option><option value="letter07.html">7. Мистер Трэддлс</option><option value="letter08.html" selected>8. Одиннадцать лет</option><option value="letter09.html">9. Доктор Стронг</option><option value="letter10.html">10. Встреча с Эми</option><option value="letter11.html">11. Горе и пустота</option><option value="letter12.html">12. Письмо Агнес</option><option value="letter13.html">13. Юг</option><option value="letter14.html">14. Разрыв</option><option value="letter15.html">15. Мистер Спенс и его тень</option><option value="letter16.html">16. Микаубер в Австралии</option><option value="letter17.html">17. Эми</option><option value="letter18.html">18. Тайна второго брака</option><option value="letter19.html">19. Двадцать лет спустя</option><option value="letter20.html">20. Каникулы</option><option value="letter21.html">21. Завещание и долг</option><option value="letter22.html">22. Последняя страница</option><option value="letter23.html">23. Прощание</option></optgroup>
+          <optgroup label="Справочно">
+            <option value="contents.html">Оглавление</option>
+            <option value="heroes.html">Герои и места</option>
+            <option value="quotes.html">Цитаты</option>
+            <option value="about.html">О книге</option>
+          </optgroup>
+        </select>
+        <button class="btn" id="line-toggle" title="Межстрочный интервал">¶</button>
+        <button class="btn btn--icon" id="font-down" title="Уменьшить кегль">A−</button>
+        <button class="btn btn--icon" id="font-up" title="Увеличить кегль">A+</button>
+        <button class="btn" id="theme-toggle" title="Тема оформления">Бумага</button>
+        <button class="btn btn--icon" id="bm-toggle" aria-pressed="false" title="Добавить в закладки">☆</button>
+      </div>
+    </div>
+    <div class="progress"><div class="progress__bar" id="progress-bar"></div></div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <p class="sidebar__title">Оглавление издания</p>
+      
+      <nav class="sidebar__group">
+        <h4>Начало</h4>
+        <ol>
+          <li><a href="index.html"><span>Обложка<span class="sub">О издании и первых страницах</span></span></a></li>
+        </ol>
+      </nav>
+      <nav class="sidebar__group">
+        <h4>Предисловия</h4>
+        <ol>
+          <li><a href="poslanie.html"><span>Послание к читателю<span class="sub">Договор автора с читателем: что это за книга и чего в ней нет.</span></span></a></li>
+          <li><a href="predislovie-vtoroj-chasti.html"><span>Предисловие ко второй части<span class="sub">Почему роман переходит в письма — и что это меняет в интонации.</span></span></a></li>
+        </ol>
+      </nav>
+      <nav class="sidebar__group">
+        <h4>Часть первая</h4>
+        <ol>
+          <li><a href="ch01.html"><span>Полночь в Блендерстоуне<span class="sub">Рождение, дядя Дик, приезд отчима и первый год в доме с верандой.</span></span></a></li>
+          <li><a href="ch02.html"><span>Тетрадь матери и желеобразный сон<span class="sub">Первые четыре года: берег, дядя Кру, кукольный театр и смерть отца.</span></span></a></li>
+          <li><a href="ch03.html"><span>Стеклянная полка<span class="sub">Ссора из-за матери, поддельная бумага, первый удар и изгнание в Бакингем.</span></span></a></li>
+          <li><a href="ch04.html"><span>Сирота в Бакингеме<span class="sub">Приют для бедных детей, миссис Пипчин, решение суда и письмо тёте Бетси.</span></span></a></li>
+          <li><a href="ch05.html"><span>Тётя Бетси<span class="sub">Письмо, приезд в Уимблдон, дом с верандой и детское признание.</span></span></a></li>
+          <li><a href="ch06.html"><span>Медный склад и мистер Микаубер<span class="sub">Возвращение к отчиму, торговая школа, долги и человек, который верит в «хлеб насущный».</span></span></a></li>
+          <li><a href="ch07.html"><span>Трактирщик и кладовщик<span class="sub">Побег из-под присмотра, ночная работа в дешёвой столовой и контора кладовщика.</span></span></a></li>
+          <li><a href="ch08.html"><span>Школа доктора Марджорибанкса<span class="sub">Салгейм, система, шкатулка с деньгами и первый приём в долг.</span></span></a></li>
+          <li><a href="ch09.html"><span>Чёрные волосы и шаркающая поступь<span class="sub">Стирфорт, его мать, шкатулка Августа и решение ехать в Салгейм.</span></span></a></li>
+          <li><a href="ch10.html"><span>Река<span class="sub">Спасение Стирфорта, возвращение дяди Кру и последняя глава юности.</span></span></a></li>
+          <li><a href="ch11.html"><span>Маршалси<span class="sub">Ночь в долговой тюрьме, побег Микаубера и урок о бумагах.</span></span></a></li>
+          <li><a href="ch12.html"><span>Рождественское море<span class="sub">Трувиль, миссис Гаммидж, корабль Стирфорта и бегство от бури.</span></span></a></li>
+          <li><a href="ch13.html"><span>Приют и доктор Стронг<span class="sub">Болезнь тёти Бетси, дом доктора Стронга, Роза Дарти и ссора со Стирфортом.</span></span></a></li>
+          <li><a href="ch14.html"><span>Медовый месяц<span class="sub">Дора Спенгль, её дядя, пруд в богадельне и первое признание.</span></span></a></li>
+          <li><a href="ch15.html"><span>Побег Агнес<span class="sub">Театр, ночь в Лондоне, долгий разговор и возвращение домой.</span></span></a></li>
+          <li><a href="ch16.html"><span>Благотворительное богослужение<span class="sub">Проповедь старого Фьюми, оскорбление Стирфорта и ссора из-за Агнес.</span></span></a></li>
+          <li><a href="ch17.html"><span>Клерк<span class="sub">Учёный городок, канцелярия, жалованье, долги и ночь в Маршалси.</span></span></a></li>
+          <li><a href="ch18.html"><span>Дядя Дик и двенадцать дверей<span class="sub">Визит к дяде, дом с запертыми комнатами и разгадка происхождения.</span></span></a></li>
+          <li><a href="ch19.html"><span>День дурака<span class="sub">Стипендия, ссора из-за Доры и последний Стирфортов деньги.</span></span></a></li>
+          <li><a href="ch20.html"><span>Каторжник<span class="sub">Беглец Литвиллер, Роза Дарти и примирение, которого не произошло.</span></span></a></li>
+          <li><a href="ch21.html"><span>Три письма и маленький дом<span class="sub">Тайный брак, разрыв с семьёй Доры и рождение первого ребёнка.</span></span></a></li>
+          <li><a href="ch22.html"><span>Ласточка<span class="sub">Годы, которые пролетают быстро, письма Агнес и возвращение на Графт-стрит.</span></span></a></li>
+          <li><a href="ch23.html"><span>Эмигранты<span class="sub">Микаубер отплывает в Австралию, и Дэвид решает, что будет дальше.</span></span></a></li>
+        </ol>
+      </nav>
+      <nav class="sidebar__group">
+        <h4>Часть вторая</h4>
+        <ol>
+          <li><a href="letter01.html"><span>Происхождение<span class="sub">Тётя Бетси пишет сыну: кто был его матерью и почему её имя повторяется в его жизни.</span></span></a></li>
+          <li><a href="letter02.html"><span>Имя<span class="sub">Почему фамилия Копперфилд, кто её придумал и что она значила для твоей матери.</span></span></a></li>
+          <li><a href="letter03.html"><span>Винная улица<span class="sub">Первые месяцы семейной жизни, маленький дом и первые трещины.</span></span></a></li>
+          <li><a href="letter04.html"><span>Портрия<span class="sub">Итальянский берег, синее море и первые признаки болезни Доры.</span></span></a></li>
+          <li><a href="letter05.html"><span>Скала и маяк<span class="sub">Год в приморском городке, Дора на скале и решение остаться.</span></span></a></li>
+          <li><a href="letter06.html"><span>Пансион на третьем этаже<span class="sub">Случай в лондонском пансионе, пожар и решение вернуться к работе.</span></span></a></li>
+          <li><a href="letter07.html"><span>Мистер Трэддлс<span class="sub">Друг, который остался, его жена, его дети и его неизменное упрямство.</span></span></a></li>
+          <li><a href="letter08.html" aria-current="page"><span>Одиннадцать лет<span class="sub">Годы без большого события: работа, дочь, письма вторника и тихая любовь Агнес.</span></span></a></li>
+          <li><a href="letter09.html"><span>Доктор Стронг<span class="sub">Письмо из приюта: правда о Эми, которую хранили двадцать лет.</span></span></a></li>
+          <li><a href="letter10.html"><span>Встреча с Эми<span class="sub">Дом у Сент-Джудана, разговор на кухне и обещание, которое нельзя было дать.</span></span></a></li>
+          <li><a href="letter11.html"><span>Горе и пустота<span class="sub">Известие о гибели Стирфорта, ссора с Дорой и сожжённые письма.</span></span></a></li>
+          <li><a href="letter12.html"><span>Письмо Агнес<span class="sub">Ответ на сожжённые письма: слова, которые она хранила тринадцать лет.</span></span></a></li>
+          <li><a href="letter13.html"><span>Юг<span class="sub">Дора второго брака заболевает, доктор требует моря, и Дэвид впервые не может платить.</span></span></a></li>
+          <li><a href="letter14.html"><span>Разрыв<span class="sub">Срыв, обморок, «разбитое сердце» и месяцы выздоровления у моря.</span></span></a></li>
+          <li><a href="letter15.html"><span>Мистер Спенс и его тень<span class="sub">Контора, старший партнёр, анонимный благодетель и долг, который нельзя назвать.</span></span></a></li>
+          <li><a href="letter16.html"><span>Микаубер в Австралии<span class="sub">Письмо из-за моря, просьба о помощи и ответ старого должника.</span></span></a></li>
+          <li><a href="letter17.html"><span>Эми<span class="sub">Письмо из Сент-Джудана, в котором сообщается, что Эми умерла.</span></span></a></li>
+          <li><a href="letter18.html"><span>Тайна второго брака<span class="sub">Дэвид признаётся Амелии в том, что произошло много лет назад.</span></span></a></li>
+          <li><a href="letter19.html"><span>Двадцать лет спустя<span class="sub">Дом, внуки, прислуга, деньги и тихая старость, о которой мечтал дядя Дик.</span></span></a></li>
+          <li><a href="letter20.html"><span>Каникулы<span class="sub">Деревенский дом, прогулка по кладбищу и возвращение ласточки.</span></span></a></li>
+          <li><a href="letter21.html"><span>Завещание и долг<span class="sub">Дом на Графт-стрит, племянница, оставленное состояние и отказ от его половины.</span></span></a></li>
+          <li><a href="letter22.html"><span>Последняя страница<span class="sub">Письмо, написанное для того, чтобы его прочитали после.</span></span></a></li>
+          <li><a href="letter23.html"><span>Прощание<span class="sub">Последнее письмо, написанное не для адресата, а для тех, кто останется.</span></span></a></li>
+        </ol>
+      </nav>
+      <nav class="sidebar__group">
+        <h4>Справочно</h4>
+        <ol>
+          <li><a href="contents.html"><span>Оглавление<span class="sub">Полный список страниц издания</span></span></a></li>
+          <li><a href="heroes.html"><span>Герои и места<span class="sub">Действующие лица и топонимика</span></span></a></li>
+          <li><a href="quotes.html"><span>Цитаты<span class="sub">Строки, которые помнят</span></span></a></li>
+          <li><a href="about.html"><span>О книге<span class="sub">История создания и устройство издания</span></span></a></li>
+        </ol>
+      </nav>
+    </aside>
+
+    <main class="content" id="content">
+      <header class="page-head">
+        <p class="kicker">Письмо 8 · Часть вторая</p>
+        <h1>Одиннадцать лет</h1>
+        <p class="lede">Годы без большого события: работа, дочь, письма вторника и тихая любовь Агнес.</p>
+        <p class="page-meta">Страница 31 из 46 · около 3 мин чтения · 385 слов</p>
+        
+      <svg class="ornament" width="190" height="22" viewBox="0 0 190 22" aria-hidden="true">
+        <path d="M2 11h58M130 11h58" stroke-width="1"/>
+        <path d="M66 11c8-8 14-8 22 0-8 8-14 8-22 0z" stroke-width="1"/>
+        <path d="M102 11c8-8 14-8 22 0-8 8-14 8-22 0z" stroke-width="1"/>
+        <circle cx="95" cy="11" r="2.6" stroke-width="1"/>
+        <path d="M0 11h6M184 11h6" stroke-width="1"/>
+      </svg>
+      </header>
+      <blockquote class="epigraph">
+        <p>Есть годы, о которых нечего рассказывать, — и это, пожалуй, самые счастливые.</p>
+        <cite>Письмо Дэвида</cite>
+      </blockquote>
+      <div class="prose">
+<p class="lead">Одиннадцать лет я жил так, что и сам не замечал этого. Утром — контора, в обеденный час — письмо от Агнес, в вечер — дочь, которая росла и спорила со мной о том, что «все мальчики умеют плавать, а ты не умеешь». По воскресеньям я ходил в церковь, по понедельникам — к Трэддлсам, по вторникам отвечал Агнес, по четвергам она отвечала мне. Четверги были самым долгим днём недели. <sup class="ref"><a href="#note-1" id="ref-1">1</a></sup> <sup class="ref"><a href="#note-2" id="ref-2">2</a></sup></p>
+        <p>Мы не говорили о чувствах — никогда, ни разу, за все эти годы. Но в письмах было другое: как я провёл лето, как дочь выучила первую строчку, как Трэддлс опять сжёг свой суп, как меня повысили и я не знаю, что с этим делать. И в каждом письме, в конце, — одна и та же строчка, которую мы не вычеркнули за одиннадцать лет: «Надеюсь, тебе лучше, чем было в последний раз, когда мы виделись».</p>
+        <p>Она жила у сестры, учила детей в маленькой школе, ходила в церковь по воскресеньям и по четвергам отвечала на мои письма. Я знал о ней всё, что можно знать о человеке по его письмам, — и никогда не знал о ней ничего, что важно: сколько ей больно, когда она перечитывает мои строки, и не ждёт ли она, что я напишу «и приеду». Один раз я приехал — без предупреждения, по делу, — и увидел её на пороге школы, в пыльном платье, с мелом на рукаве, и она так обрадовалась, что я испугался: я подумал, что вот сейчас всё рухнет, потому что я этого не выдержу.</p>
+        <p>Потом я поехал домой, и в экипаже, на полпути к Лондону, я плакал — впервые за много лет. Я плакал от того, как нелепо и как медленно мы оба жили, и от того, что Агнес была права всю жизнь: я не мог жить так, как живу. И оттого, что она всё равно ждала. Я написал ей на следующий день письмо — длинное, в два листа, — и в конце написал то, что не мог написать одиннадцать лет.</p>
+        <p>Она ответила через неделю. В письме не было ни слова о том, что я написал. Там было другое: «Дэвид, у меня всё хорошо. Правда. Я не жду. Иди и будь счастлив». И это было самое мужественное письмо, которое я получил в жизни, — и я не знаю, отвечал ли я что-нибудь. Кажется, нет. И кажется, что именно так и надо было.</p>
+      </div>
+      <section class="card card--scene">
+        <h3>Ключевая сцена: одиннадцать лет писем</h3>
+        <p>Одиннадцать лет — ни одного признания, ни одной встречи, о которой можно было бы рассказать, — и при этом самые полные, самые верные отношения в романе. Диккенс показывает: близость может строиться не на событиях, а на постоянстве; и что «сдержанность» — тоже форма признания.</p>
+      </section>
+      <blockquote class="pullquote">
+        <p>Надеюсь, тебе лучше, чем было в последний раз, когда мы виделись.</p>
+        <cite>Письмо 8</cite>
+      </blockquote>
+      <section class="card">
+        <h3>Действующие лица</h3>
+        <ul class="cast">
+          <li><b>Агнес Уокер</b><span>Женщина, которая двенадцать лет отвечала по четвергам и не требовала ничего взамен.</span></li>
+          <li><b>Дэвид</b><span>Человек, который одиннадцать лет не решался написать правду — и однажды написал.</span></li>
+          <li><b>Агнес-младшая</b><span>Дочь Дэвида, росшая в доме, где все письма от Агнес хранились в отдельной шкатулке.</span></li>
+        </ul>
+      </section>
+      <section class="notes">
+        <h3>Примечания</h3>
+        <ol>
+          <li id="note-1">Диккенс рисует «нормальную» жизнь в деталях расписания: почта по вторникам, обед в конторе, воскресная церковь. Именно эта будничность делает разрыв — одиннадцать лет рядом и ни разу рядом — таким мучительным. <a class="backref" href="#ref-1" title="Вернуться к тексту">↩</a></li>
+          <li id="note-2">Сцена у школы с мелом на рукаве — одна из самых коротких и самых сильных в романе: вся боль любви умещается в том, что человек занят работой и не может остановиться. <a class="backref" href="#ref-2" title="Вернуться к тексту">↩</a></li>
+        </ol>
+      </section>
+      <nav class="pager">
+        <a class="prev pager-prev" href="letter07.html"><small>← Назад</small><b>Мистер Трэддлс</b></a>
+        <a class="next pager-next" href="letter09.html"><small>Вперёд →</small><b>Доктор Стронг</b></a>
+      </nav>
+    </main>
+  </div>
+
+  <div class="scrim" id="scrim"></div>
+
+  <aside class="panel" id="panel" aria-label="Закладки">
+    <div class="panel__head">
+      <h3>Закладки</h3>
+      <button class="btn" id="panel-close">Закрыть</button>
+    </div>
+    <div class="panel__body">
+      <ul class="bm-list" id="bm-list"></ul>
+    </div>
+  </aside>
+
+  <button class="to-top" id="to-top" aria-label="Наверх">↑</button>
+
+  <footer class="foot">
+    <div class="foot__inner">
+      <p>Чарльз Диккенс. «Дэвид Копперфилд». Полное издание для чтения: 46 страниц текста, справочные разделы и оглавление.</p>
+      <nav>
+        <a href="index.html">Обложка</a>
+        <a href="contents.html">Оглавление</a>
+        <a href="heroes.html">Герои и места</a>
+        <a href="quotes.html">Цитаты</a>
+        <a href="about.html">О книге</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="assets/search-index.js"></script>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
