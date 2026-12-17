@@ -1,0 +1,3474 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper" data-font="literata" data-measure="normal" data-leading="normal">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Дракула — Брэм Стокер</title>
+  <meta name="description" content="Цифровое издание готического романа Брэма Стокера «Дракула» (1897): двенадцать глав, послесловие, словарь героев и мест, хронология событий, закладки и три темы для чтения.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f6f2ea;
+      --bg-elevated: #fcfaf5;
+      --bg-subtle: #ece5d8;
+      --bg-header: rgba(246, 242, 234, 0.92);
+      --text: #1f1b18;
+      --text-soft: #4e463e;
+      --text-muted: #786e62;
+      --border: #d8cfc0;
+      --border-strong: #c2b6a3;
+      --accent: #7a1e26;
+      --accent-soft: rgba(122, 30, 38, 0.1);
+      --accent-hover: #5e151c;
+      --plate-filter: sepia(0.14) contrast(1.03) brightness(0.96);
+      --shadow-sm: 0 2px 10px rgba(31, 27, 24, 0.06);
+      --shadow-lg: 0 18px 48px rgba(31, 27, 24, 0.16);
+      --font-display: 'Cormorant Garamond', 'Georgia', serif;
+      --font-literata: 'Literata', 'PT Serif', 'Georgia', serif;
+      --font-ptserif: 'PT Serif', 'Georgia', serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      --font-body: var(--font-literata);
+      --font-size: 18px;
+      --line-height: 1.78;
+      --measure: 68ch;
+      --measure-px: 700px;
+      --header-h: 58px;
+      --radius: 4px;
+      --radius-lg: 8px;
+    }
+
+    [data-theme="sepia"] {
+      --bg: #ede1c9;
+      --bg-elevated: #f3e9d6;
+      --bg-subtle: #e0d1b5;
+      --bg-header: rgba(237, 225, 201, 0.94);
+      --text: #2a2017;
+      --text-soft: #544233;
+      --text-muted: #7c6753;
+      --border: #cfbe9f;
+      --border-strong: #b8a381;
+      --accent: #742220;
+      --accent-soft: rgba(116, 34, 32, 0.11);
+      --accent-hover: #581816;
+      --plate-filter: sepia(0.42) contrast(1.02) brightness(0.94);
+      --shadow-sm: 0 2px 12px rgba(42, 32, 23, 0.08);
+      --shadow-lg: 0 18px 48px rgba(42, 32, 23, 0.2);
+    }
+
+    [data-theme="night"] {
+      --bg: #141210;
+      --bg-elevated: #1c1916;
+      --bg-subtle: #25211d;
+      --bg-header: rgba(20, 18, 16, 0.92);
+      --text: #ded6c9;
+      --text-soft: #b2a899;
+      --text-muted: #847a6c;
+      --border: #2f2a24;
+      --border-strong: #433c34;
+      --accent: #c85860;
+      --accent-soft: rgba(200, 88, 96, 0.14);
+      --accent-hover: #de7078;
+      --plate-filter: grayscale(0.55) contrast(1.06) brightness(0.76);
+      --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.35);
+      --shadow-lg: 0 20px 56px rgba(0, 0, 0, 0.62);
+    }
+
+    [data-font="literata"] { --font-body: var(--font-literata); }
+    [data-font="cormorant"] { --font-body: var(--font-display); }
+    [data-font="ptserif"] { --font-body: var(--font-ptserif); }
+    [data-font="sans"] { --font-body: var(--font-sans); }
+
+    [data-leading="compact"] { --line-height: 1.56; }
+    [data-leading="normal"] { --line-height: 1.78; }
+    [data-leading="airy"] { --line-height: 2.02; }
+
+    [data-measure="narrow"] { --measure-px: 580px; }
+    [data-measure="normal"] { --measure-px: 700px; }
+    [data-measure="wide"] { --measure-px: 840px; }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--text);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background-color: var(--bg);
+      background-image: radial-gradient(rgba(128, 110, 90, 0.04) 1px, transparent 0);
+      background-size: 28px 28px;
+      color: var(--text);
+      font-family: var(--font-body);
+      font-size: var(--font-size);
+      line-height: var(--line-height);
+      transition: background-color 0.28s ease, color 0.28s ease;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      transition: color 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+    }
+
+    button {
+      font-family: var(--font-sans);
+      cursor: pointer;
+      border: none;
+      background: none;
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+      border-radius: 3px;
+    }
+
+    /* Reading progress strip */
+    .progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      background: var(--accent);
+      z-index: 1200;
+      transition: width 0.08s linear;
+      pointer-events: none;
+    }
+
+    /* Sticky minimal header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      height: var(--header-h);
+      background: var(--bg-header);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 clamp(14px, 3vw, 28px);
+      gap: 12px;
+    }
+
+    .topbar-left,
+    .topbar-right {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .brand-link {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      color: var(--text);
+      font-family: var(--font-display);
+      font-size: 1.32rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+      padding: 4px 6px;
+      border-radius: var(--radius);
+    }
+
+    .brand-link:hover {
+      color: var(--accent);
+    }
+
+    .brand-sep {
+      color: var(--border-strong);
+      font-weight: 400;
+    }
+
+    .brand-author {
+      font-size: 0.92rem;
+      font-family: var(--font-sans);
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+      font-weight: 400;
+    }
+
+    .topbar-center {
+      display: none;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    @media (min-width: 820px) {
+      .topbar-center {
+        display: flex;
+      }
+    }
+
+    .topbar-center .current-chapter {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 340px;
+      color: var(--text-soft);
+      font-weight: 500;
+    }
+
+    .topbar-center .read-pct {
+      font-variant-numeric: tabular-nums;
+      color: var(--text-muted);
+      border-left: 1px solid var(--border);
+      padding-left: 10px;
+      white-space: nowrap;
+    }
+
+    .icon-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      height: 36px;
+      min-width: 36px;
+      padding: 0 9px;
+      border-radius: var(--radius);
+      font-size: 0.82rem;
+      color: var(--text-soft);
+      transition: background-color 0.16s ease, color 0.16s ease;
+      position: relative;
+    }
+
+    .icon-btn:hover {
+      background: var(--bg-subtle);
+      color: var(--text);
+    }
+
+    .icon-btn.is-active {
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .icon-btn svg {
+      width: 18px;
+      height: 18px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.75;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .icon-btn.bookmarked svg {
+      fill: var(--accent);
+      stroke: var(--accent);
+    }
+
+    .btn-label {
+      display: none;
+      font-size: 0.78rem;
+      font-weight: 500;
+    }
+
+    @media (min-width: 640px) {
+      .btn-label {
+        display: inline;
+      }
+    }
+
+    .badge-dot {
+      position: absolute;
+      top: 5px;
+      right: 5px;
+      min-width: 15px;
+      height: 15px;
+      padding: 0 4px;
+      border-radius: 99px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.62rem;
+      line-height: 15px;
+      font-weight: 600;
+      text-align: center;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Main container */
+    main {
+      width: 100%;
+      padding: clamp(28px, 5vw, 56px) clamp(18px, 4vw, 32px) clamp(64px, 8vw, 104px);
+    }
+
+    .view-enter {
+      animation: pageReveal 0.3s ease both;
+    }
+
+    @keyframes pageReveal {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .container-toc {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .container-read {
+      max-width: var(--measure-px);
+      margin: 0 auto;
+      transition: max-width 0.25s ease;
+    }
+
+    /* Title / Home page */
+    .hero {
+      text-align: center;
+      padding: clamp(8px, 2vw, 24px) 0 clamp(28px, 4vw, 44px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-eyebrow {
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 12px;
+      font-weight: 600;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(3.1rem, 8.2vw, 5.4rem);
+      line-height: 0.96;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin: 0;
+      color: var(--text);
+    }
+
+    .hero-year {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-style: italic;
+      color: var(--text-muted);
+      margin: 12px 0 22px;
+      letter-spacing: 0.08em;
+    }
+
+    .hero-lead {
+      max-width: 640px;
+      margin: 0 auto 28px;
+      font-size: clamp(1rem, 1.4vw, 1.1rem);
+      line-height: 1.65;
+      color: var(--text-soft);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 24px;
+      border-radius: var(--radius);
+      background: var(--accent);
+      color: #fdfaf5;
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      box-shadow: var(--shadow-sm);
+      transition: background-color 0.18s ease, transform 0.16s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      color: #fff;
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border-strong);
+      background: var(--bg-elevated);
+      color: var(--text);
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      font-weight: 500;
+      transition: border-color 0.18s ease, background-color 0.18s ease, color 0.18s ease;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* Archival photographic plate */
+    .hero-plate {
+      margin: 0 auto 30px;
+      max-width: 820px;
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      padding: 10px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .hero-plate img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      filter: var(--plate-filter);
+      transition: filter 0.3s ease;
+    }
+
+    .plate-caption {
+      font-family: var(--font-sans);
+      font-size: 0.74rem;
+      letter-spacing: 0.03em;
+      color: var(--text-muted);
+      margin: 10px 4px 2px;
+      text-align: center;
+    }
+
+    .epigraph {
+      max-width: 600px;
+      margin: 28px auto 0;
+      padding: 0 18px;
+      font-family: var(--font-display);
+      font-size: clamp(1.22rem, 2.2vw, 1.48rem);
+      font-style: italic;
+      line-height: 1.5;
+      color: var(--text-soft);
+      position: relative;
+    }
+
+    .epigraph::before {
+      content: "«";
+      color: var(--accent);
+      margin-right: 4px;
+    }
+
+    .epigraph::after {
+      content: "»";
+      color: var(--accent);
+      margin-left: 4px;
+    }
+
+    .epigraph-src {
+      display: block;
+      margin-top: 8px;
+      font-family: var(--font-sans);
+      font-size: 0.75rem;
+      font-style: normal;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    /* Reading overview strip on TOC */
+    .toc-meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 18px 22px;
+      margin: 32px 0 36px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    .meta-progress-wrap {
+      flex: 1 1 280px;
+    }
+
+    .meta-progress-label {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      color: var(--text-soft);
+      margin-bottom: 8px;
+    }
+
+    .meta-progress-track {
+      height: 5px;
+      background: var(--bg-subtle);
+      border-radius: 99px;
+      overflow: hidden;
+    }
+
+    .meta-progress-fill {
+      height: 100%;
+      background: var(--accent);
+      border-radius: 99px;
+      transition: width 0.35s ease;
+    }
+
+    .toc-quick-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+    }
+
+    .toc-quick-links a {
+      color: var(--text-soft);
+      border-bottom: 1px solid var(--border-strong);
+      padding-bottom: 1px;
+    }
+
+    .toc-quick-links a:hover {
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    /* TOC Groups */
+    .toc-group {
+      margin-bottom: 42px;
+    }
+
+    .toc-group-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 1px solid var(--border-strong);
+      padding-bottom: 8px;
+      margin-bottom: 16px;
+    }
+
+    .toc-group-title {
+      font-family: var(--font-display);
+      font-size: 1.65rem;
+      font-weight: 600;
+      margin: 0;
+      color: var(--text);
+    }
+
+    .toc-group-range {
+      font-family: var(--font-sans);
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .toc-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 720px) {
+      .toc-list {
+        grid-template-columns: 1fr 1fr;
+      }
+      .toc-list.single-col {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .toc-card {
+      display: flex;
+      gap: 16px;
+      padding: 18px 20px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      color: inherit;
+      transition: border-color 0.2s ease, transform 0.18s ease, box-shadow 0.2s ease;
+      position: relative;
+      height: 100%;
+    }
+
+    .toc-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-sm);
+      color: inherit;
+    }
+
+    .toc-card.is-read {
+      border-left: 3px solid var(--accent);
+    }
+
+    .toc-num {
+      font-family: var(--font-display);
+      font-size: 1.75rem;
+      font-weight: 600;
+      line-height: 1;
+      color: var(--accent);
+      min-width: 34px;
+      text-align: center;
+      padding-top: 2px;
+    }
+
+    .toc-body {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .toc-card-title {
+      font-family: var(--font-display);
+      font-size: 1.32rem;
+      font-weight: 600;
+      line-height: 1.2;
+      margin: 0 0 6px;
+      color: var(--text);
+    }
+
+    .toc-card-desc {
+      margin: 0 0 10px;
+      font-size: 0.88rem;
+      line-height: 1.5;
+      color: var(--text-soft);
+      font-family: var(--font-sans);
+    }
+
+    .toc-card-foot {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      letter-spacing: 0.03em;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 7px;
+      border-radius: 99px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.68rem;
+      letter-spacing: 0.03em;
+    }
+
+    .toc-note {
+      margin-top: 26px;
+      padding: 18px 22px;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      font-family: var(--font-sans);
+      font-size: 0.84rem;
+      line-height: 1.6;
+      color: var(--text-muted);
+    }
+
+    /* Reference Cards on Home */
+    .ref-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    @media (min-width: 680px) {
+      .ref-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .ref-card {
+      padding: 18px 20px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      color: inherit;
+      transition: border-color 0.18s ease, transform 0.18s ease;
+    }
+
+    .ref-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+      color: inherit;
+    }
+
+    .ref-card h4 {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      margin: 0 0 6px;
+      color: var(--text);
+    }
+
+    .ref-card p {
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      line-height: 1.5;
+      color: var(--text-soft);
+      margin: 0;
+    }
+
+    /* Chapter reading layout */
+    .chapter-header {
+      margin-bottom: 30px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .breadcrumb {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+    }
+
+    .breadcrumb a {
+      color: var(--text-muted);
+    }
+
+    .breadcrumb a:hover {
+      color: var(--accent);
+    }
+
+    .chapter-numeral {
+      font-family: var(--font-sans);
+      font-size: 0.76rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+      margin: 0 0 8px;
+    }
+
+    .chapter-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.1rem, 4.8vw, 3.25rem);
+      line-height: 1.08;
+      font-weight: 600;
+      margin: 0 0 12px;
+      color: var(--text);
+    }
+
+    .chapter-source {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-style: italic;
+      color: var(--text-soft);
+      margin: 0 0 14px;
+    }
+
+    .chapter-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .meta-action-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.76rem;
+      padding: 4px 10px;
+      border-radius: 99px;
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      color: var(--text-soft);
+    }
+
+    .meta-action-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .meta-action-btn.active {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .chapter-plate {
+      margin: 0 0 32px;
+      padding: 8px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+    }
+
+    .chapter-plate img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      display: block;
+      filter: var(--plate-filter);
+    }
+
+    .chapter-plate.portrait {
+      max-width: 380px;
+      margin: 0 auto 30px;
+    }
+
+    .chapter-plate.portrait img {
+      aspect-ratio: 3 / 4;
+    }
+
+    /* Prose styling */
+    .prose {
+      font-family: var(--font-body);
+      font-size: var(--font-size);
+      line-height: var(--line-height);
+      color: var(--text);
+    }
+
+    .prose p {
+      margin: 0 0 1.25em;
+      text-align: left;
+      hyphens: auto;
+      -webkit-hyphens: auto;
+      position: relative;
+    }
+
+    .prose p.dropcap::first-letter {
+      float: left;
+      font-family: var(--font-display);
+      font-size: 3.7em;
+      line-height: 0.82;
+      padding: 0.08em 0.14em 0 0;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .diary-date {
+      font-family: var(--font-display);
+      font-size: 1.38rem;
+      font-weight: 600;
+      font-style: italic;
+      color: var(--accent);
+      margin: 2em 0 0.7em;
+      padding-bottom: 4px;
+      border-bottom: 1px solid var(--border);
+      letter-spacing: 0.01em;
+    }
+
+    .doc-letter {
+      margin: 1.7em 0;
+      padding: 20px 24px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      font-size: 0.95em;
+    }
+
+    .doc-letter .doc-tag {
+      display: block;
+      font-family: var(--font-sans);
+      font-size: 0.7rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    .doc-clipping {
+      margin: 1.7em 0;
+      padding: 20px 24px;
+      background: var(--bg-subtle);
+      border: 1px dashed var(--border-strong);
+      font-size: 0.93em;
+    }
+
+    .doc-clipping .doc-tag {
+      display: block;
+      font-family: var(--font-sans);
+      font-size: 0.7rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .doc-phonograph {
+      margin: 1.6em 0;
+      padding: 16px 22px;
+      border-top: 1px solid var(--border-strong);
+      border-bottom: 1px solid var(--border-strong);
+      font-style: italic;
+      color: var(--text-soft);
+      background: var(--bg-elevated);
+    }
+
+    .doc-phonograph .doc-tag {
+      display: block;
+      font-family: var(--font-sans);
+      font-style: normal;
+      font-size: 0.69rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .fleuron {
+      text-align: center;
+      margin: 2em 0;
+      color: var(--accent);
+      font-size: 1.15rem;
+      letter-spacing: 0.6em;
+      opacity: 0.75;
+      user-select: none;
+    }
+
+    /* Inline footnotes */
+    .fn-ref {
+      display: inline-block;
+      vertical-align: super;
+      font-family: var(--font-sans);
+      font-size: 0.68em;
+      line-height: 1;
+      font-weight: 600;
+      color: var(--accent);
+      padding: 0 3px;
+      margin-left: 1px;
+      border-radius: 2px;
+      cursor: pointer;
+    }
+
+    .fn-ref:hover {
+      background: var(--accent-soft);
+    }
+
+    .fn-list {
+      margin-top: 38px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+
+    .fn-list h3 {
+      font-family: var(--font-sans);
+      font-size: 0.76rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin: 0 0 12px;
+    }
+
+    .fn-list ol {
+      margin: 0;
+      padding-left: 20px;
+      font-family: var(--font-sans);
+      font-size: 0.84rem;
+      line-height: 1.6;
+      color: var(--text-soft);
+    }
+
+    .fn-list li {
+      margin-bottom: 8px;
+    }
+
+    /* Key scene quote card */
+    .key-quote {
+      margin: 36px 0;
+      padding: 24px 26px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 var(--radius) var(--radius) 0;
+    }
+
+    .key-quote-label {
+      font-family: var(--font-sans);
+      font-size: 0.7rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .key-quote blockquote {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 1.38rem;
+      line-height: 1.48;
+      font-style: italic;
+      color: var(--text);
+    }
+
+    /* Chapter cast pills */
+    .cast-block {
+      margin: 32px 0;
+      padding: 18px 20px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    .cast-label {
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pill-link {
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      padding: 5px 11px;
+      border-radius: 99px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text-soft);
+    }
+
+    .pill-link:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* Chapter Footer Navigation */
+    .chapter-nav {
+      margin-top: 44px;
+      padding-top: 26px;
+      border-top: 1px solid var(--border-strong);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 600px) {
+      .chapter-nav {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .nav-card {
+      display: flex;
+      flex-direction: column;
+      padding: 16px 20px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      color: inherit;
+      transition: border-color 0.18s ease, transform 0.16s ease;
+    }
+
+    .nav-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+      color: inherit;
+    }
+
+    .nav-card.next {
+      text-align: right;
+      align-items: flex-end;
+    }
+
+    .nav-card-dir {
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 5px;
+    }
+
+    .nav-card-title {
+      font-family: var(--font-display);
+      font-size: 1.28rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    /* Dossier / Characters page */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin: 22px 0 26px;
+    }
+
+    .filter-btn {
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      padding: 6px 14px;
+      border-radius: 99px;
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      color: var(--text-soft);
+    }
+
+    .filter-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .filter-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .dossier-search {
+      flex: 1 1 200px;
+      min-width: 180px;
+      padding: 7px 13px;
+      border-radius: 99px;
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      color: var(--text);
+      font-family: var(--font-sans);
+      font-size: 0.84rem;
+    }
+
+    .dossier-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 720px) {
+      .dossier-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .dossier-card {
+      padding: 20px 22px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      transition: border-color 0.2s ease;
+    }
+
+    .dossier-card.highlight {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px var(--accent-soft);
+    }
+
+    .dossier-cat {
+      font-family: var(--font-sans);
+      font-size: 0.68rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .dossier-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.48rem;
+      margin: 0 0 4px;
+      color: var(--text);
+    }
+
+    .dossier-role {
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-style: italic;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    .dossier-card p {
+      font-family: var(--font-sans);
+      font-size: 0.86rem;
+      line-height: 1.6;
+      color: var(--text-soft);
+      margin: 0 0 12px;
+    }
+
+    .dossier-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-family: var(--font-sans);
+      font-size: 0.74rem;
+    }
+
+    /* Chronology timeline */
+    .timeline {
+      position: relative;
+      margin: 28px 0;
+      padding-left: 26px;
+      border-left: 2px solid var(--border-strong);
+    }
+
+    .timeline-item {
+      position: relative;
+      padding: 0 0 26px 14px;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -33px;
+      top: 5px;
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: var(--bg);
+      border: 2px solid var(--accent);
+    }
+
+    .timeline-date {
+      font-family: var(--font-display);
+      font-size: 1.24rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 3px;
+    }
+
+    .timeline-src {
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .timeline-text {
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      line-height: 1.58;
+      color: var(--text-soft);
+      margin: 0 0 6px;
+    }
+
+    /* Settings Popover & Drawers */
+    .backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 12, 10, 0.45);
+      z-index: 1000;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease;
+    }
+
+    .backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .drawer {
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      width: min(390px, 92vw);
+      background: var(--bg-elevated);
+      border-right: 1px solid var(--border);
+      z-index: 1050;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-lg);
+      transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .drawer-left {
+      left: 0;
+      transform: translateX(-100%);
+    }
+
+    .drawer-right {
+      right: 0;
+      border-right: none;
+      border-left: 1px solid var(--border);
+      transform: translateX(100%);
+    }
+
+    .drawer.open {
+      transform: translateX(0);
+    }
+
+    .drawer-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .drawer-head h3 {
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      margin: 0;
+      color: var(--text);
+    }
+
+    .drawer-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 16px 20px 28px;
+    }
+
+    .drawer-section-label {
+      font-family: var(--font-sans);
+      font-size: 0.7rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin: 18px 0 8px;
+      font-weight: 600;
+    }
+
+    .drawer-section-label:first-child {
+      margin-top: 2px;
+    }
+
+    .drawer-nav-item {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 8px 10px;
+      border-radius: var(--radius);
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      color: var(--text-soft);
+      margin-bottom: 2px;
+    }
+
+    .drawer-nav-item:hover {
+      background: var(--bg-subtle);
+      color: var(--text);
+    }
+
+    .drawer-nav-item.active {
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .drawer-nav-item .check {
+      font-size: 0.75rem;
+      color: var(--accent);
+    }
+
+    /* Settings popover */
+    .settings-popover {
+      position: fixed;
+      top: calc(var(--header-h) + 8px);
+      right: clamp(12px, 3vw, 28px);
+      width: min(320px, calc(100vw - 24px));
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      padding: 18px;
+      z-index: 1080;
+      display: none;
+      font-family: var(--font-sans);
+    }
+
+    .settings-popover.open {
+      display: block;
+      animation: pageReveal 0.18s ease both;
+    }
+
+    .setting-row {
+      margin-bottom: 16px;
+    }
+
+    .setting-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .setting-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.74rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+
+    .seg-group {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+    }
+
+    .seg-group.cols-4 {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .seg-btn {
+      padding: 7px 6px;
+      font-size: 0.78rem;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text-soft);
+      transition: all 0.15s ease;
+    }
+
+    .seg-btn:hover {
+      border-color: var(--accent);
+      color: var(--text);
+    }
+
+    .seg-btn.active {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .theme-swatch-paper { background: #f6f2ea !important; color: #1f1b18 !important; }
+    .theme-swatch-sepia { background: #ede1c9 !important; color: #2a2017 !important; }
+    .theme-swatch-night { background: #1c1916 !important; color: #ded6c9 !important; }
+
+    .size-stepper {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .size-stepper button {
+      flex: 1;
+      height: 36px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    .size-stepper button:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .size-val {
+      min-width: 52px;
+      text-align: center;
+      font-size: 0.85rem;
+      font-variant-numeric: tabular-nums;
+      color: var(--text);
+    }
+
+    /* Bookmark item */
+    .bm-item {
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--bg);
+      margin-bottom: 10px;
+    }
+
+    .bm-item-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .bm-item-title {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .bm-item-meta {
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .bm-item-note {
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      color: var(--text-soft);
+      font-style: italic;
+      margin: 6px 0 0;
+    }
+
+    .bm-del {
+      color: var(--text-muted);
+      font-size: 1rem;
+      padding: 0 4px;
+      line-height: 1;
+    }
+
+    .bm-del:hover {
+      color: var(--accent);
+    }
+
+    .bm-add-box {
+      padding: 14px;
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius);
+      background: var(--bg);
+      margin-bottom: 18px;
+    }
+
+    .bm-add-box textarea {
+      width: 100%;
+      margin: 8px 0 10px;
+      padding: 8px 10px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--bg-elevated);
+      color: var(--text);
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      resize: vertical;
+      min-height: 54px;
+    }
+
+    /* Search Modal */
+    .search-modal {
+      position: fixed;
+      top: 10vh;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(620px, 92vw);
+      max-height: 76vh;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      z-index: 1120;
+      display: none;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .search-modal.open {
+      display: flex;
+      animation: pageReveal 0.18s ease both;
+    }
+
+    .search-input-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .search-input-wrap input {
+      flex: 1;
+      border: none;
+      background: transparent;
+      color: var(--text);
+      font-family: var(--font-sans);
+      font-size: 0.98rem;
+      outline: none;
+    }
+
+    .search-results {
+      overflow-y: auto;
+      padding: 12px 16px 20px;
+    }
+
+    .search-hit {
+      display: block;
+      padding: 12px 14px;
+      border-radius: var(--radius);
+      border-bottom: 1px solid var(--border);
+      color: inherit;
+    }
+
+    .search-hit:last-child {
+      border-bottom: none;
+    }
+
+    .search-hit:hover {
+      background: var(--bg-subtle);
+      color: inherit;
+    }
+
+    .search-hit-kind {
+      font-family: var(--font-sans);
+      font-size: 0.68rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .search-hit-title {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 2px 0;
+    }
+
+    .search-hit-snip {
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      line-height: 1.48;
+      color: var(--text-soft);
+    }
+
+    .search-hit mark {
+      background: var(--accent-soft);
+      color: var(--accent);
+      padding: 0 2px;
+      border-radius: 2px;
+      font-weight: 600;
+    }
+
+    /* Footnote floating card */
+    .fn-toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      width: min(520px, calc(100vw - 32px));
+      padding: 16px 20px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      border-left: 3px solid var(--accent);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-lg);
+      z-index: 1150;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      font-family: var(--font-sans);
+      font-size: 0.86rem;
+      line-height: 1.55;
+      color: var(--text);
+    }
+
+    .fn-toast.open {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+      pointer-events: auto;
+    }
+
+    .fn-toast-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* Subtle feedback toast */
+    .notify-toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      padding: 10px 16px;
+      border-radius: var(--radius);
+      background: var(--text);
+      color: var(--bg);
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      box-shadow: var(--shadow-lg);
+      z-index: 1160;
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .notify-toast.open {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* About page table */
+    .kbd {
+      display: inline-block;
+      padding: 2px 7px;
+      font-family: var(--font-sans);
+      font-size: 0.76rem;
+      border: 1px solid var(--border-strong);
+      border-radius: 3px;
+      background: var(--bg-elevated);
+      color: var(--text);
+      margin-right: 4px;
+    }
+
+    .shortcut-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin: 20px 0 28px;
+    }
+
+    @media (min-width: 580px) {
+      .shortcut-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .shortcut-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 14px;
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      border-radius: var(--radius);
+      font-family: var(--font-sans);
+      font-size: 0.84rem;
+      color: var(--text-soft);
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 36px clamp(18px, 4vw, 32px) 48px;
+      background: var(--bg);
+    }
+
+    .footer-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      line-height: 1.6;
+      color: var(--text-muted);
+    }
+
+    .footer-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .footer-nav a {
+      color: var(--text-soft);
+      border-bottom: 1px solid transparent;
+    }
+
+    .footer-nav a:hover {
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    @media print {
+      .topbar, .progress-bar, .chapter-nav, .site-footer, .drawer, .backdrop, .settings-popover, .search-modal, .fn-toast, .notify-toast, .meta-action-btn {
+        display: none !important;
+      }
+      body {
+        background: #fff !important;
+        color: #000 !important;
+      }
+      main {
+        padding: 0;
+      }
+      .container-read {
+        max-width: 100%;
+      }
+      .chapter-plate img {
+        filter: grayscale(1);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+
+  <header class="topbar" role="banner">
+    <div class="topbar-left">
+      <button class="icon-btn" id="btnTocDrawer" type="button" aria-label="Открыть оглавление" title="Оглавление (O)">
+        <svg viewBox="0 0 24 24"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="14" y2="18"/></svg>
+        <span class="btn-label">Оглавление</span>
+      </button>
+      <a class="brand-link" href="#index.html">
+        <span>Дракула</span>
+        <span class="brand-sep" aria-hidden="true">·</span>
+        <span class="brand-author">Б. Стокер</span>
+      </a>
+    </div>
+
+    <div class="topbar-center" id="topbarCenter" aria-live="polite">
+      <span class="current-chapter" id="currentChapterLabel"></span>
+      <span class="read-pct" id="readPctLabel"></span>
+    </div>
+
+    <div class="topbar-right">
+      <button class="icon-btn" id="btnSearch" type="button" aria-label="Поиск по книге" title="Поиск (/)">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg>
+      </button>
+      <button class="icon-btn" id="btnBookmarkDrawer" type="button" aria-label="Закладки" title="Закладки">
+        <svg viewBox="0 0 24 24"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg>
+        <span class="badge-dot" id="bmBadge" hidden>0</span>
+      </button>
+      <button class="icon-btn" id="btnSettings" type="button" aria-label="Настройки чтения" aria-expanded="false" title="Оформление и шрифт">
+        <span style="font-family: var(--font-display); font-size: 1.15rem; font-weight: 600; line-height: 1;">Аа</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="appMain" role="main" tabindex="-1"></main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <nav class="footer-nav" aria-label="Разделы издания">
+        <a href="#index.html">Оглавление</a>
+        <a href="#bistritz.html">Начало чтения</a>
+        <a href="#personazhi.html">Герои и места</a>
+        <a href="#hronologiya.html">Хронология</a>
+        <a href="#epilog.html">Послесловие</a>
+        <a href="#o-knige.html">Об издании</a>
+      </nav>
+      <div>
+        «Дракула» — Брэм Стокер, 1897. Подробное литературное издание в двенадцати главах с послесловием, документальными вставками, примечаниями и справочником действующих лиц.
+      </div>
+      <div>
+        Темы оформления, параметры шрифта, прочитанные главы и закладки сохраняются локально на вашем устройстве.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Backdrop -->
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- Table of Contents Drawer -->
+  <aside class="drawer drawer-left" id="tocDrawer" aria-label="Оглавление книги">
+    <div class="drawer-head">
+      <h3>Оглавление</h3>
+      <button class="icon-btn" type="button" id="closeTocDrawer" aria-label="Закрыть оглавление">
+        <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="drawer-body" id="tocDrawerBody"></div>
+  </aside>
+
+  <!-- Bookmarks Drawer -->
+  <aside class="drawer drawer-right" id="bmDrawer" aria-label="Закладки">
+    <div class="drawer-head">
+      <h3>Закладки</h3>
+      <button class="icon-btn" type="button" id="closeBmDrawer" aria-label="Закрыть закладки">
+        <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="drawer-body" id="bmDrawerBody"></div>
+  </aside>
+
+  <!-- Reading Settings Popover -->
+  <div class="settings-popover" id="settingsPopover" role="dialog" aria-label="Настройки чтения">
+    <div class="setting-row">
+      <div class="setting-label"><span>Тема</span></div>
+      <div class="seg-group">
+        <button type="button" class="seg-btn theme-swatch-paper" data-set-theme="paper">Бумага</button>
+        <button type="button" class="seg-btn theme-swatch-sepia" data-set-theme="sepia">Сепия</button>
+        <button type="button" class="seg-btn theme-swatch-night" data-set-theme="night">Ночь</button>
+      </div>
+    </div>
+
+    <div class="setting-row">
+      <div class="setting-label"><span>Размер шрифта</span></div>
+      <div class="size-stepper">
+        <button type="button" id="fontDec" aria-label="Уменьшить шрифт">A−</button>
+        <span class="size-val" id="fontSizeVal">18 px</span>
+        <button type="button" id="fontInc" aria-label="Увеличить шрифт">A+</button>
+      </div>
+    </div>
+
+    <div class="setting-row">
+      <div class="setting-label"><span>Шрифт</span></div>
+      <div class="seg-group cols-4">
+        <button type="button" class="seg-btn" data-set-font="literata">Литерата</button>
+        <button type="button" class="seg-btn" data-set-font="ptserif">ПТ Сериф</button>
+        <button type="button" class="seg-btn" data-set-font="cormorant">Гарамон</button>
+        <button type="button" class="seg-btn" data-set-font="sans">Без засечек</button>
+      </div>
+    </div>
+
+    <div class="setting-row">
+      <div class="setting-label"><span>Межстрочный интервал</span></div>
+      <div class="seg-group">
+        <button type="button" class="seg-btn" data-set-leading="compact">Плотный</button>
+        <button type="button" class="seg-btn" data-set-leading="normal">Обычный</button>
+        <button type="button" class="seg-btn" data-set-leading="airy">Свободный</button>
+      </div>
+    </div>
+
+    <div class="setting-row">
+      <div class="setting-label"><span>Ширина строки</span></div>
+      <div class="seg-group">
+        <button type="button" class="seg-btn" data-set-measure="narrow">Узкая</button>
+        <button type="button" class="seg-btn" data-set-measure="normal">Обычная</button>
+        <button type="button" class="seg-btn" data-set-measure="wide">Широкая</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Search Modal -->
+  <div class="search-modal" id="searchModal" role="dialog" aria-modal="true" aria-label="Поиск по изданию">
+    <div class="search-input-wrap">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" style="color: var(--text-muted);"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg>
+      <input type="text" id="searchInput" placeholder="Поиск по главам, примечаниям, героям и датам…" autocomplete="off">
+      <button class="icon-btn" type="button" id="closeSearchModal" aria-label="Закрыть поиск">
+        <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+
+  <!-- Footnote Popover -->
+  <div class="fn-toast" id="fnToast" role="dialog" aria-live="polite">
+    <div class="fn-toast-head">
+      <span id="fnToastTitle">Примечание</span>
+      <button type="button" id="fnToastClose" aria-label="Закрыть примечание" style="color: var(--text-muted); font-size: 1rem;">×</button>
+    </div>
+    <div id="fnToastText"></div>
+  </div>
+
+  <!-- Brief notification -->
+  <div class="notify-toast" id="notifyToast" aria-live="polite"></div>
+
+  <script>
+  (() => {
+    'use strict';
+
+    /* =====================================================================
+       ДАННЫЕ ИЗДАНИЯ: БРЭМ СТОКЕР — «ДРАКУЛА» (1897)
+       ===================================================================== */
+
+    const PARTS = [
+      { id: 'p1', title: 'Часть I. Карпаты и замок графа', range: 'Главы I–IV оригинала' },
+      { id: 'p2', title: 'Часть II. Уитби и тень с моря', range: 'Главы V–X оригинала' },
+      { id: 'p3', title: 'Часть III. Лондон и Совет Света', range: 'Главы XI–XXI оригинала' },
+      { id: 'p4', title: 'Часть IV. Погоня и последний закат', range: 'Главы XXII–XXVII оригинала' },
+      { id: 'p5', title: 'Послесловие', range: 'Семь лет спустя и судьба текста' }
+    ];
+
+    const CHAPTERS = [
+      /* 1 */
+      {
+        slug: 'bistritz.html',
+        part: 'p1',
+        roman: 'I',
+        canon: 'Глава I оригинала',
+        title: 'Дорога через Борго',
+        subtitle: 'Майский вечер в гостинице «Золотая корона», крестик от старой хозяйки, чёрный экипаж на перевале и блуждающие синие огни над пропастью.',
+        source: 'Дневник Джонатана Харкера · стенограмма · 3–5 мая',
+        readTime: '6 мин',
+        image: 'https://images.pexels.com/photos/19033943/pexels-photo-19033943.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+        imageAlt: 'Туманные осенние горы и леса Румынии',
+        imageCaption: 'Восточные Карпаты и лесистые склоны Трансильвании в вечернем тумане',
+        characters: ['harker', 'dracula', 'borgo'],
+        quote: 'Помните: сегодня канун дня святого Георгия. Разве вы не знаете, что этой ночью, ровно в полночь, все злые силы мира получают безграничную власть?',
+        footnotes: {
+          1: 'В Британском музее Харкер знакомится с описаниями Трансильвании как края, где сходятся четыре народа: саксы, валахи, мадьяры и секеи.',
+          2: 'Канун дня святого Георгия (ночь на 23 апреля по старому стилю, 5 мая по новому) в восточноевропейском фольклоре считался временем разгула нечистой силы и поиска зарытых кладов.',
+          3: '«Стрегойка», «вруколак», «ордог», «покол» — местные слова, означающие ведьму, оборотня, дьявола и ад, которые Харкер заботливо выписал в свой словарь.'
+        },
+        blocks: [
+          { type: 'date', text: '3 мая. Бистрица' },
+          { type: 'p', dropcap: true, text: 'Покинув Мюнхен вечером первого мая и проехав через Вену и Будапешт, молодой лондонский поверенный Джонатан Харкер почувствовал, как незаметно меняется сама ткань мира. По ту сторону Дуная кончался Запад с его точным расписанием поездов и начиналась земля{{fn:1}}, где даже на самых подробных картах Военного ведомства не значился замок его клиента — графа Дракулы. В маленьком городке Бистрица, у гостиницы «Золотая корона», его уже ждала записка с извинениями и просьбой немедленно сесть в дилижанс до Буковины.' },
+          { type: 'p', text: 'Странности начались на следующее утро, когда хозяева гостиницы узнали о конечной цели путешествия. Старик и его жена переглянулись и поспешно перекрестились; женщина спустилась к экипажу и дрожащей рукой протянула англичанину своё распятие. Как ни убеждал её воспитанник Англиканской церкви, что носит подобную вещь лишь из уважения к чужому обычаю, отказать он не смог. Позднее она твердила ему слова, которые поначалу показались всего лишь суеверным бредом{{fn:2}}.' },
+          { type: 'letter', tag: 'Запись из путевого блокнота Харкера', text: '«Когда я стал расспрашивать их, люди лишь крестились и бормотали непонятные слова. Пришлось достать многоязычный словарь. Одни переводились как «дьявол», другие как «ад», а два слова заставили меня нахмуриться: “вруколак” и “стрегойка”{{fn:3}} — вампир и ведьма».' },
+          { type: 'p', text: 'Дилижанс нёсся вдоль цветущих долин и садов, но по мере подъёма к перевалу Борго небо затягивалось низкими тучами, и весна сменялась суровым дыханием гор. Попутчики — словаки и крестьяне в расшитых жилетах — шептались между собой, указывая на Харкера, и повторяли по-немецки, по-венгерски, по-латыни одно и то же: в эту ночь нельзя ехать одному.' },
+          { type: 'fleuron' },
+          { type: 'date', text: '5 мая. Перевал Борго' },
+          { type: 'p', text: 'У развилки дорог, в густых сумерках, где ветер свистел среди голых скал, дилижанс замер. Из темноты бесшумно выкатилась четвёрка вороных коней, запряжённых в чёрную карету с блестящими медными фонарями. Кучер в широкополой шляпе соскользнул с козел, и при одном взгляде на его смуглое лицо и горящие в темноте глаза спутники Харкера попятились. Он поднял тяжёлый дорожный сундук англичанина так легко, словно тот был пуст, и помог пассажиру занять место внутри.' },
+          { type: 'p', text: 'То, что произошло дальше, Харкер занёс в дневник уже под утро, пытаясь убедить себя, что не сошёл с ума. Карета вновь и вновь кружила по одним и тем же лесным просекам. Всякий раз, когда между елями мелькало бледное голубоватое пламя — знак того, что под землёй схоронено золото, — кучер останавливал лошадей, уходил в чащу и складывал камни на краю дороги. А потом из темноты донёсся долгий, пробирающий до костей волчий вой.' },
+          { type: 'p', text: 'Стая окружила экипаж кольцом, и сквозь узкие оконца блестели белые клыки. Кони бились в упряжи, но кучер вышел прямо к зверям, поднял длинные руки и тихо приказал им разойтись. Стая мгновенно отступила в лес, словно повинуясь невидимому кнуту. Лишь много часов спустя в разрывах облаков показалась зубчатая громада замка на краю отвесной пропасти — чёрные башни, ни одного освещённого окна и зияющий, словно пасть, каменный портал.' }
+        ]
+      },
+      /* 2 */
+      {
+        slug: 'zamok.html',
+        part: 'p1',
+        roman: 'II',
+        canon: 'Глава II оригинала',
+        title: 'Хозяин замка Дракула',
+        subtitle: 'Рукопожатие, холодное как лёд, беседа о родословной, отсутствие отражения в зеркале и внезапный гнев при виде капли крови на щеке гостя.',
+        source: 'Дневник Джонатана Харкера · 5–12 мая',
+        readTime: '6 мин',
+        image: 'https://images.pexels.com/photos/5105467/pexels-photo-5105467.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+        imageAlt: 'Замок Бран среди деревьев в Трансильвании',
+        imageCaption: 'Средневековая твердыня Трансильвании — литературный прообраз резиденции графа',
+        characters: ['harker', 'dracula', 'castle'],
+        quote: 'Мы, секеи, имеем право гордиться собой, ибо в наших жилах течёт кровь множества отважных племён, сражавшихся как львы за власть и славу.',
+        footnotes: {
+          1: 'Собственность в Пёрфлите — заброшенное аббатство Карфакс к востоку от Лондона с огромным каменным прудом и старинной часовней.',
+          2: 'Отсутствие отражения в зеркале — одно из самых известных новшеств Брэма Стокера, закрепившееся затем во всей мировой литературе и кино.'
+        },
+        blocks: [
+          { type: 'date', text: '5 мая. Замок графа' },
+          { type: 'p', dropcap: true, text: 'Когда массивная дубовая дверь, окованная железом, со скрипом распахнулась, на пороге стоял высокий старик, чисто выбритый, если не считать длинных белых усов. С головы до ног он был одет в чёрное — ни одного цветного пятна. В левой руке граф держал старинную серебряную лампу без абажура, а правой широким жестом пригласил гостя внутрь. Его рукопожатие обожгло Харкера: рука была холодной как лёд, больше похожей на руку мертвеца, чем живого человека, но сжимала пальцы словно стальными тисками.' },
+          { type: 'p', text: 'В просторном зале с огромным камином англичанина ждал горячий ужин из запечённого цыплёнка с паприкой и графин превосходного токайского вина. Сам же хозяин не притронулся ни к одному блюду, сославшись на то, что уже поужинал. Когда на башне забили часы и с улицы снова донёсся вой волчьих стай, граф улыбнулся, обнажив неестественно острые белые зубы, и заметил: «Слушайте их — дети ночи! Какую музыку они творят!»' },
+          { type: 'p', text: 'На следующий день Харкер приступил к делу: его фирма «Хоукинс и К°» оформила для графа покупку старинного поместья Карфакс в Пёрфлите{{fn:1}}, неподалёку от Лондона. Граф изучал карты, справочники и расписания английских поездов с лихорадочным вниманием. Он говорил на превосходном английском, но сокрушался, что иностранный акцент выдаст его на улицах столицы. «Я хочу, — проговорил он, — ходить по Лондону так же свободно, как любой из его жителей, чтобы никто не остановился и не сказал: “Смотрите, иностранец!”»' },
+          { type: 'fleuron' },
+          { type: 'date', text: '8 мая. Утро в башне' },
+          { type: 'p', text: 'Лишь на третье утро Харкер по-настоящему осознал странность замка: за всё время он не видел ни одного слуги, а хозяин неизменно исчезал перед самым рассветом и появлялся только после полудня. Стоя у окна с бритвой, Харкер повесил маленькое дорожное зеркальце над умывальником и начал бриться. Вдруг чья-то рука легко легла ему на плечо, и спокойный голос произнёс: «Доброе утро!»' },
+          { type: 'p', text: 'Джонатан вздрогнул и порезал подбородок. Но ужас пронзил его не от боли: в зеркале отражалась вся комната — кровать, стол, шкаф и собственное испуганное лицо, — но позади него никого не было{{fn:2}}. Когда он обернулся, граф стоял вплотную, и его глаза вспыхнули демонической яростью при виде тонкой струйки крови на коже гостя. Пальцы хозяина потянулись к горлу Харкера, но случайно задели маленькое распятие от хозяйки гостиницы. Граф мгновенно отпрянул, будто от раскалённого железа.' },
+          { type: 'letter', tag: 'Отрывок из дневника', text: '«Берегитесь! — вырвалось у него шёпотом. — Не доверяйте себе и не раньте себя в этой стране. Эта проклятая вещь — это зеркало — лишь игрушка человеческого тщеславия!». С этими словами он подхватил зеркальце и швырнул его с балкона. Оно разбилось о камни двора на тысячи осколков».' },
+          { type: 'p', text: 'Спустя час Харкер обошёл весь замок, дёргая тяжёлые ручки. Каждая дверь, ведущая наружу или к спускам вниз, была заперта наглухо. Замок оказался не пристанищем гостеприимного аристократа, а каменной клеткой, нависшей над бездной.' }
+        ]
+      },
+      /* 3 */
+      {
+        slug: 'tri-nevesty.html',
+        part: 'p1',
+        roman: 'III',
+        canon: 'Главы III–IV оригинала',
+        title: 'Три невесты и тайная гробница',
+        subtitle: 'Спуск графа по отвесной стене лицом вниз, видение трёх женщин в лунном свете и ящики со святой землёй в разрушенной часовне.',
+        source: 'Дневник Джонатана Харкера · 12 мая — 29 июня',
+        readTime: '7 мин',
+        image: 'https://images.pexels.com/photos/35430194/pexels-photo-35430194.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+        imageAlt: 'Старинный замок над туманным озером в сумерках',
+        imageCaption: 'Полумрак старых крыльев замка, где Харкер обнаружил запретную комнату и гробницу',
+        characters: ['harker', 'dracula', 'brides', 'castle'],
+        quote: 'Он никогда не любил! Он не умеет любить! — прозвенел серебряный смех, но граф прервал их ледяным шёпотом: «Этот человек принадлежит мне!»',
+        footnotes: {
+          1: 'Сюжет со спуском графа вниз головой вдоль стены стал одной из самых пугающих визуальных сцен готической прозы XIX века.',
+          2: 'Пятьдесят деревянных ящиков, заполненных свежевыкопанной трансильванской землёй, — условие выживания графа вдали от родины.'
+        },
+        blocks: [
+          { type: 'date', text: '12 мая. Южное крыло' },
+          { type: 'p', dropcap: true, text: 'Едва граф потребовал написать три коротких письма — своему хозяину мистеру Хоукинсу и невесте Мине — и указать даты наперёд, вплоть до конца июня, Харкер понял, что дни его сочтены. В ту же ночь он заметил, как из окна этажом ниже высунулась знакомая чёрная фигура. Плащ графа раздулся словно перепончатые крылья летучей мыши, и хозяин пополз прямо по отвесной стене лицом вниз, цепляясь пальцами за щели между камнями, пока не исчез в глубине пропасти{{fn:1}}.' },
+          { type: 'p', text: 'Не выдержав гнетущей тишины своей комнаты, Джонатан отыскал незапертый переход в старое крыло замка и заснул на длинной софе, затянутой лунной полосой. Разбудил его звонкий, нечеловечески сладкий смех. Перед ним стояли три молодые женщины с белоснежными плечами и алыми губами. Две были темноволосы, с орлиными профилями, третья — светловолосая, с огромными голубыми глазами и волнистыми золотыми волосами. Все трое не отбрасывали теней на лунный пол.' },
+          { type: 'p', text: 'Блондинка опустилась на колени, притянула голову юноши к себе, и Харкер почувствовал, как её острые зубы уже касаются кожи на его шее, — странное оцепенение мешало ему пошевелиться. Внезапно воздух прорезала молния гнева: граф швырнул женщину прочь одним движением руки. «Как вы смеете прикасаться к нему! — гремел он. — Он нужен мне! А когда я закончу с ним, целуйте его сколько угодно!» Чтобы утихомирить отчаянный голод невест, он бросил им на пол шевелящийся полотняный мешок, и дверь захлопнулась.' },
+          { type: 'fleuron' },
+          { type: 'date', text: '25 июня. Разрушенная часовня' },
+          { type: 'p', text: 'На исходе июня Харкер решился на отчаянный шаг: при свете дня он сам повторил спуск по наружной стене, проник в кабинет графа и отыскал потайную винтовую лестницу. Она привела его в сырое подземелье разрушенной часовни, где стояло пятьдесят огромных деревянных ящиков, набитых свежей землёй{{fn:2}}. В одном из них покоился сам граф. Он выглядел на двадцать лет моложе: седина в волосах потемнела, впалые щёки налились свежим румянцем, а в уголке приоткрытых алых губ блестела свежая капля крови.' },
+          { type: 'p', text: 'Охваченный яростью, Джонатан схватил тяжёлую лопату и ударил по лицу вампира, но лезвие лишь скользнуло по недвижному лбу — солнце уже клонилось к западу, и глаза существа широко распахнулись. Вскоре во двор замка въехали цыганские подводы: под присмотром графа нанятые работники погрузили ящики с землёй, чтобы отправить их к Чёрному морю в порт Варна.' },
+          { type: 'letter', tag: 'Последняя запись в замке · 29 июня', text: '«Я остаюсь один с теми тремя женщинами и голыми камнями. Пусть это останется здесь — если они убьют меня, быть может, кто-нибудь прочтёт. Я спущусь по стене к тем же дверям, куда уходили ящики. Лучше умереть, чем стать таким, как они».' }
+        ]
+      },
+      /* 4 */
+      {
+        slug: 'uitbi.html',
+        part: 'p2',
+        roman: 'IV',
+        canon: 'Главы V–VI оригинала',
+        title: 'Письма из Уитби',
+        subtitle: 'Три предложения руки и сердца в один майский день, знакомство с Миной Мюррей, старое кладбище над Северным морем и мрачные предзнаменования.',
+        source: 'Письма Люси Вестенра и дневник Мины Мюррей · май — июль',
+        readTime: '5 мин',
+        image: 'https://images.pexels.com/photos/37884651/pexels-photo-37884651.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+        imageAlt: 'Готические руины аббатства Уитби на чёрно-белой фотографии',
+        imageCaption: 'Руины аббатства Уитби на высоком утёсе над Северным морем, Йоркшир',
+        characters: ['mina', 'lucy', 'arthur', 'seward', 'quincey', 'whitby'],
+        quote: 'Почему девушке нельзя выйти замуж сразу за троих, если все трое её любят и она не хочет никому причинять боль?',
+        footnotes: {
+          1: 'Уитби — портовый городок в Йоркшире, куда Брэм Стокер приезжал летом 1890 года. Именно в местной библиотеке он нашёл книгу Уилкинсона об истории Валахии и князе Владе Цепеше.',
+          2: '199 ступеней, ведущих от старого города к кладбищу церкви святой Марии и руинам аббатства Уитби, существуют по сей день.'
+        },
+        blocks: [
+          { type: 'date', text: '24 мая. Переписка подруг' },
+          { type: 'p', dropcap: true, text: 'Пока Джонатан Харкер боролся за рассудок в Карпатах, в Англии царил безмятежный май. Мина Мюррей, помощница школьной учительницы и невеста Харкера, получила восторженное письмо от своей лучшей подруги Люси Вестенра. Сияющая, доверчивая, бесконечно добрая Люси признавалась, что в один и тот же день получила три предложения руки и сердца: от благородного доктора Джона Сьюарда, заведующего психиатрической лечебницей; от отважного техасца Куинси Морриса с винтовкой и добрым сердцем; и от Артура Холмвуда, единственного сына лорда Годалминга.' },
+          { type: 'letter', tag: 'Письмо Люси Вестенра Мине Мюррей', text: '«Милая моя, ты знаешь, что мне дорог Артур — я обещала ему руку ещё раньше, чем решилась тебе написать. Но как же тяжело было отказывать Джону и Куинси! Поверь, если бы только позволяли законы, я вышла бы замуж за всех троих, лишь бы не видеть слёз в их честных глазах».' },
+          { type: 'p', text: 'Двумя неделями позже подруги встретились на побережье Северного моря, в старинном рыбацком городке Уитби{{fn:1}}. Его узкие мощёные улочки сбегали с крутого берега, а наверху, на продуваемом всеми ветрами холме, темнели величественные руины бенедиктинского аббатства и церковь святой Марии с сотнями почерневших от соли надгробий. Снизу к кладбищу вела длинная лестница в сто девяносто девять каменных ступеней{{fn:2}}.' },
+          { type: 'p', text: 'Девушки полюбили скамью на самом краю обрыва — оттуда открывался бесконечный простор залива и маяки у входа в гавань. Там же Мина познакомилась со старым морским волком мистером Суоллсом, который ворчал на лживые эпитафии: мол, камни хвалят усопших, которых при жизни никто не назвал бы святыми. А по ночам, когда за окнами пансиона завывал солёный ветер, Мина с тревогой записывала в свой дневник, что от Джонатана из Трансильвании всё нет настоящих писем — только две короткие открытки, написанные чужим, словно механическим стилем.' }
+        ]
+      },
+      /* 5 */
+      {
+        slug: 'demetra.html',
+        part: 'p2',
+        roman: 'V',
+        canon: 'Глава VII оригинала',
+        title: 'Гибель «Деметры»',
+        subtitle: 'Шторм у берегов Йоркшира, русская шхуна с мёртвым капитаном у штурвала, исчезновение команды и гигантский чёрный пёс, растворившийся во тьме.',
+        source: 'Бортовой журнал «Деметры» и газета «Дейлиграф» · 6 июля — 8 августа',
+        readTime: '6 мин',
+        image: 'https://images.pexels.com/photos/6847781/pexels-photo-6847781.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+        imageAlt: 'Скалистый берег и мрачное неспокойное море под тучами',
+        imageCaption: 'Каменистое побережье, куда шторм вынес неуправляемую шхуну из Варны',
+        characters: ['dracula', 'mina', 'whitby'],
+        quote: 'Она шла прямо в бухту на всех парусах, словно ею правил сам дьявол, и ни одного живого лица не было видно на залитой пеной палубе.',
+        footnotes: {
+          1: 'Название корабля «Деметра» (в честь греческой богини плодородия и земли) иронично подчёркивает груз шхуны: ящики с родной землёй графа.',
+          2: 'Вырезка из уитбийской газеты «Дейлиграф» от 8 августа — один из самых выразительных примеров документального монтажа, созданного Стокером.'
+        },
+        blocks: [
+          { type: 'date', text: '8 августа. Уитби' },
+          { type: 'p', dropcap: true, text: 'Августовская гроза обрушилась на Уитби внезапно. Весь день над гаванью висел низкий свинцовый туман, море почернело и билось о мол тяжелыми серо-зелёными валами. Когда стемнело, луч портового прожектора выхватил из пенной завесы очертания двухмачтовой шхуны, мчащейся на всех парусах прямо на прибрежные скалы. Судно называлось «Деметра»{{fn:1}} и вышло из черноморского порта Варна с грузом пятидесяти ящиков песка и земли.' },
+          { type: 'p', text: 'Шхуна прошла узкий проход между молами с чудовищной, неестественной точностью и вылетела на отмель под самым кладбищенским утёсом. В тот же миг по мокрым доскам к носу метнулась огромная чёрная тень — похожая на гигантского пса — и одним прыжком перемахнула на берег, растворившись в темноте в направлении лестницы к старому аббатству. Когда береговая охрана поднялась на борт, на палубе не нашлось ни единого матроса. Лишь у штурвала стояло привязанное тело капитана, сжимавшего в окоченевших пальцах чётки и распятие.' },
+          { type: 'doc-clipping', tag: 'Из бортового журнала «Деметры» (перевод с русского){{fn:2}}', text: '«16 июля. Одного человека нет. Петров пропал ночью — никто не слышал всплеска. Матросы боятся спускаться в трюм… 22 июля. Вчера Абрамов бросился за борт: кричал, что не станет ждать, пока ОНО доберётся до него… 30 июля. Остался я один. Вчера видел ЕГО — бледное лицо, красные глаза, оно шло прямо сквозь туман. Я привязал руки к штурвалу и положил крест на кисть. Молю Бога, пусть судно дойдёт и правда откроется людям».' },
+          { type: 'p', text: 'Береговая стража обнаружила в трюме запечатанные ящики, адресованные некоему адвокатскому агенту в Лондоне. На следующее утро местные псы ещё долго выли, отказываясь приближаться к причалу. В тот же день Мина с удивлением обнаружила, что исчезновение корабля не прошло бесследно: именно той ночью её подруга Люси впервые за много лет встала во сне и пошла к распахнутому окну.' }
+        ]
+      },
+      /* 6 */
+      {
+        slug: 'son-lyusi.html',
+        part: 'p2',
+        roman: 'VI',
+        canon: 'Главы VIII–X оригинала',
+        title: 'Ночи на кладбище',
+        subtitle: 'Лунатизм Люси, чёрный силуэт с алыми глазами на старой скамье, две крошечные ранки на шее и долгожданное письмо из Будапешта.',
+        source: 'Дневник Мины Мюррей и письма · 10–25 августа',
+        readTime: '6 мин',
+        image: 'https://images.pexels.com/photos/32542768/pexels-photo-32542768.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+        imageAlt: 'Старинное кладбище с каменными надгробиями и голыми деревьями в сумерках',
+        imageCaption: 'Скамья над обрывом среди надгробий церкви святой Марии в Уитби',
+        characters: ['mina', 'lucy', 'dracula', 'harker', 'whitby'],
+        quote: 'Я успела разглядеть над ней высокую чёрную фигуру, но в ту же секунду облака закрыли луну — и лишь два алых угля блеснули из темноты.',
+        footnotes: {
+          1: 'Стенографический дневник Мины — символ новой эпохи: она пользуется пишущей машинкой и фонографом, противопоставляя древнему злу систематическую память.',
+          2: 'Сёстры милосердия госпиталя святого Иосифа в Будапеште выхаживали Джонатана Харкера от жестокой «мозговой горячки», вызванной ужасом в замке.'
+        },
+        blocks: [
+          { type: 'date', text: '11 августа. Три часа ночи' },
+          { type: 'p', dropcap: true, text: 'Разбуженная странным предчувствием, Мина обнаружила, что постель подруги пуста, а уличная дверь приоткрыта. Накинув тяжёлую шаль, девушка побежала вверх по ступеням кладбища, где над руинами аббатства сияла полная луна. Когда она добралась до их любимой скамьи на самом краю обрыва, дыхание её остановилось: Люси полулежала на камне в белой ночной рубашке, а над ней склонялось нечто высокое, облачённое в длинный чёрный плащ.' },
+          { type: 'p', text: 'На мгновение фигура подняла голову — бледное лицо и горящие красные глаза, — и тут же растворилась за могильными плитами. Подбежав, Мина увидела, что шея подруги затянута красной полоской, а на коже светятся две крошечные алые точки, похожие на укол булавки. Решив, что сама нечаянно оцарапала Люси булавкой от шали, Мина поспешно укрыла её и повела домой. Но уже на следующий день бледность девушки стала пугающей, а на подоконнике спальни заскреблась огромная летучая мышь.' },
+          { type: 'p', text: 'Спасение, казалось, пришло с неожиданной стороны. Почта принесла долгожданное письмо из монастырского госпиталя в Будапеште{{fn:2}}. Сёстры милосердия писали, что к ним доставили истощённого молодого англичанина в бреду — его звали Джонатан Харкер. В своём полубессознательном состоянии он твердил о волках, крови и ящиках с землёй.' },
+          { type: 'fleuron' },
+          { type: 'date', text: '24 августа. Свадьба в Будапеште' },
+          { type: 'p', text: 'Не медля ни часа, Мина выехала в Венгрию. Джонатан был жив, но в его густых волосах за два месяца пробилась широкая седая прядь, а сам он в ужасе боялся вспоминать пережитое. Он вручил невесте заклеенный конверт со своим карпатским дневником: «Если тебе понадобится узнать правду — прочти, но сейчас пусть это останется тайной». Прямо в больничной палате священник обвенчал их, и Мина поклялась оберегать покой мужа{{fn:1}}.' },
+          { type: 'p', text: 'Тем временем Люси вернулась в лондонский дом в Хиллингеме, и состояние её стремительно ухудшалось. Никакие тоники не помогали: каждую ночь с наступлением темноты силы покидали девушку, а утром на подушках обнаруживали капли свежей крови. Встревоженный Артур Холмвуд попросил своего друга доктора Сьюарда осмотреть невесту — и Сьюард, не доверяя собственным догадкам, отправил срочную телеграмму своему учителю в Амстердам.' }
+        ]
+      },
+      /* 7 */
+      {
+        slug: 'van-helsing.html',
+        part: 'p3',
+        roman: 'VII',
+        canon: 'Главы X–XII оригинала',
+        title: 'Консилиум в Хиллингем-Лодж',
+        subtitle: 'Приезд профессора Абрахама Ван Хелсинга, переливания крови, венки из цветов чеснока, бегство волка из зоопарка и смерть Люси.',
+        source: 'Дневник доктора Джона Сьюарда · 2–17 сентября',
+        readTime: '6 мин',
+        image: 'https://images.pexels.com/photos/17032863/pexels-photo-17032863.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800',
+        imageAlt: 'Старинный письменный стол с книгами в мягком свете',
+        imageCaption: 'Медицинские заметки, трактаты и старинные фолианты в кабинете профессора',
+        imageOrientation: 'portrait',
+        characters: ['vanhelsing', 'seward', 'lucy', 'arthur', 'quincey', 'dracula'],
+        quote: 'Есть тайны в природе, мой друг Джон, которых не объяснит ни один учебник. Мы должны научиться верить в невозможное.',
+        footnotes: {
+          1: 'В конце XIX века переливание крови было ещё экспериментальной процедурой — группы крови открыли лишь в 1900 году, спустя три года после выхода романа.',
+          2: 'Волк Берсерк (Bersicker) сбежал из Лондонского зоопарка в ночь нападения на Хиллингем-Лодж, подчинённый воле графа.'
+        },
+        blocks: [
+          { type: 'date', text: '2 сентября. Приезд профессора' },
+          { type: 'p', dropcap: true, text: 'Абрахам Ван Хелсинг оказался человеком среднего роста с тяжёлым квадратным подбородком, густыми бровями и удивительно ясными, проницательными серо-голубыми глазами. Доктор медицины, философии и права, он с одного взгляда оценил восковую бледность Люси и потребовал, чтобы ни один врач не оставлял её без присмотра до утра. «Мы имеем дело не с простым малокровием, друг мой Джон, — тихо проговорил он. — Кровь уходит из неё, словно из опрокинутого кувшина».' },
+          { type: 'p', text: 'Четыре раза подряд мужчины отдавали девушке свою кровь — сначала Артур, затем Джон Сьюард, сам профессор и, наконец, приехавший прямо с дороги Куинси Моррис{{fn:1}}. После каждого переливания Люси ненадолго возвращалась к жизни, её губы розовели, она улыбалась женихам, но стоило ночи опуститься на сад — всё повторялось снова. Тогда Ван Хелсинг вынул из саквояжа пучок пахучих белых цветов чеснока и украсил ими всю спальню, надев плотный венок на шею больной.' },
+          { type: 'doc-phonograph', tag: 'Запись с фонографа доктора Сьюарда · 17 сентября', text: '«Её мать, не зная зачем в комнате столько едкого запаха, открыла окна и убрала цветы. А в полночь в стекло ударился огромный волк, сбежавший из зоопарка{{fn:2}}! Сердце миссис Вестенра не выдержало. Я нашёл бедную Люси почти бездыханной среди осколков».' },
+          { type: 'p', text: 'Перед самым концом черты Люси странно переменились: зубы её стали острее, в голосе прозвучала незнакомая, ласково-хищная интонация, и она просила Артура обнять и поцеловать её. Ван Хелсинг резко оттолкнул жениха в сторону, не дав ему приблизиться. В предрассветный час лицо девушки вновь обрело прежнюю нежность, и она тихо выдохнула: «Артур… милый…». Но профессор не снял с губ сурового выражения. «Это не конец, Джон, — шепнул он у гроба. — Это только самое начало».' }
+        ]
+      },
+      /* 8 */
+      {
+        slug: 'blufer.html',
+        part: 'p3',
+        roman: 'VIII',
+        canon: 'Главы XIII–XVI оригинала',
+        title: 'Неупокоенная и склеп',
+        subtitle: 'Загадочная «блуфер-леди» в сумерках Хэмпстед-Хита, ночное испытание в фамильном склепе и страшная клятва четырёх охотников.',
+        source: 'Газетная вырезка и дневник доктора Сьюарда · 22–29 сентября',
+        readTime: '6 мин',
+        image: 'https://images.pexels.com/photos/30547080/pexels-photo-30547080.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+        imageAlt: 'Старинные каменные склепы и гробницы в сумрачном свете',
+        imageCaption: 'Каменные фамильные склепы, скрывающие правду о посмертном существовании',
+        characters: ['vanhelsing', 'seward', 'arthur', 'quincey', 'lucy'],
+        quote: 'Она лежала в гробу, сияя красотой, но на её губах алела свежая кровь — и Артуру пришлось увидеть, что это уже не его Люси.',
+        footnotes: {
+          1: '«Блуфер-леди» — детское искажение английских слов «beautiful lady» («прекрасная дама»). Встреченные малыши все без исключения имели на шее крошечные парные следы укусов.',
+          2: 'После обретения покоя черты Люси мгновенно разглаживаются — вера в то, что обряд освобождает заточённую душу, определяет этическую основу финала.'
+        },
+        blocks: [
+          { type: 'doc-clipping', tag: 'Хроника происшествий Хэмпстед-Хита · 25 сентября', text: '«Полиция обеспокоена серией загадочных исчезновений маленьких детей. Все найденные малыши целы и невредимы, однако ослаблены и жалуются на боль в горле. На расспросы они одинаково отвечают, что гулять с ними ходила “блуфер-леди”{{fn:1}}, обещавшая сладкие угощения и ласковые объятия».' },
+          { type: 'p', dropcap: true, text: 'Прочтя заметку, Ван Хелсинг мгновенно отправился осматривать детей в больнице — и нашёл на каждой детской шее знакомые парные следы. В ту же ночь профессор привёл потрясённого доктора Сьюарда к фамильному склепу Вестенра. Когда тяжёлая крышка гроба сдвинулась, внутри было пусто. Лишь под утро, спрятавшись за старыми надгробиями, они увидели белую женскую фигуру, скользящую меж тисовых деревьев с плачущим ребёнком на руках. Увидев свет фонаря и распятие, она с нечеловеческим шипением отпрянула в темноту.' },
+          { type: 'p', text: 'Ван Хелсинг настоял, чтобы в следующую ночь в склеп вошли все четверо — Артур Холмвуд, Куинси Моррис, Джон Сьюард и он сам. Гроб вновь оказался занят, и Люси — в сияющем белом саване, с окровавленным ртом и дьявольским огнём в глазах — поднялась, чтобы звать жениха сладким голосом. Артур пошатнулся, готовый шагнуть к ней, но профессор встал между ними, подняв золотой крест. Неупокоенная взвыла от ярости и рухнула обратно на бархатную подушку.' },
+          { type: 'p', text: 'Наутро, когда солнце залило кладбище холодным светом, Артур взял на себя самое тяжёлое испытание: чтобы освободить душу любимой от проклятия вечной ночи, именно его рука должна была совершить древний обряд успокоения. Когда всё завершилось, мертвенный румянец спал, и в гробу вновь лежала кроткая, невыразимо прекрасная девушка с тихой улыбкой на губах{{fn:2}}. На выходе из склепа четверо мужчин соединили руки и поклялись не останавливаться, пока породивший это зло демон не будет уничтожен.' }
+        ]
+      },
+      /* 9 */
+      {
+        slug: 'renfild.html',
+        part: 'p3',
+        roman: 'IX',
+        canon: 'Главы XVIII–XXI оригинала',
+        title: 'Блокнот Ренфилда и Карфакс',
+        subtitle: 'Странный пациент-зоофаг, объединение всех дневников Мины, покупка домов в Лондоне и ночное нападение графа на супругу Харкера.',
+        source: 'Фонографический дневник Сьюарда и хроника Мины · 30 сентября — 3 октября',
+        readTime: '7 мин',
+        image: 'https://images.pexels.com/photos/14541770/pexels-photo-14541770.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+        imageAlt: 'Дождливая ночная улица со старинными светящимися фонарями',
+        imageCaption: 'Туманный Лондон и старые кварталы, куда граф перевёз свои ящики с землёй',
+        characters: ['renfield', 'mina', 'harker', 'seward', 'vanhelsing', 'dracula', 'carfax'],
+        quote: 'Я не безумец! — кричал Ренфилд. — Позвольте мне выйти, потому что кровь — это жизнь, и сам Повелитель уже здесь!',
+        footnotes: {
+          1: 'Термин «зоофаг» (поедающий живых существ) доктор Сьюард придумал специально для Ренфилда, скармливавшего мух паукам, пауков — воробьям, чтобы «накапливать жизни».',
+          2: 'С помощью Мины все разрозненные записи — фонограф, стенография, письма, телеграммы и газетные вырезки — превращаются в единый отпечатанный на машинке архив.'
+        },
+        blocks: [
+          { type: 'date', text: '30 сентября. Лечебница Сьюарда' },
+          { type: 'p', dropcap: true, text: 'Приезд Мины и Джонатана Харкера в лечебницу доктора Сьюарда переменил ход всей охоты. Джонатан, встретив графа однажды на лондонской улице, понял, что враг уже в самом сердце Британии. Мина взялась за титанический труд: с помощью пишущей машинки она расшифровала карпатский дневник мужа, письма Люси и фонографические валики Сьюарда, собрав все разрозненные улики в единое хронологическое досье{{fn:2}}.' },
+          { type: 'p', text: 'Из этого свода стало ясно, какую роль играет мрачное поместье Карфакс, расположенное буквально за стеной самой клиники Сьюарда. Там, в сырой заброшенной часовне, пахло плесенью и старой землёй: граф перевёз туда свои ящики, а затем через подставные конторы распределил часть из них по домам в разных концах Лондона — на Пикадилли, в Майл-Энде и Бермондси.' },
+          { type: 'p', text: 'Тем временем странный пациент лечебницы — мистер Ренфилд, которого Сьюард называл «зоофагом»{{fn:1}}, — стал всё чаще биться о решётки. То он вежливо умолял выпустить его, то впадал в ярость, требуя «жизни». Он был тайно связан со своим «Повелителем» из-за стены: именно Ренфилд, соблазнённый обещанием миллионов душ, однажды прошептал заклятые слова приглашения, позволив графу войти внутрь здания клиники.' },
+          { type: 'fleuron' },
+          { type: 'date', text: '3 октября. Ночь в комнате Харкеров' },
+          { type: 'p', text: 'Опомнившись, когда граф вместо наград принялся тянуть кровь из спящей Мины, Ренфилд попытался преградить ему путь в коридоре. Схватка была короткой и страшной: на рассвете доктора нашли пациента со сломанной спиной, едва способным говорить. Умирая, он успел предупредить: «Он приходил сюда… Он поднялся к миссис Харкер!»' },
+          { type: 'p', text: 'Четверо мужчин выбили запертую дверь спальни Харкеров. Картина, открывшаяся им в свете фонарей, навсегда врезалась в память: Джонатан лежал в глубоком противоестественном забытьи, а над белым телом Мины, сжимая её за шею, навис высокий человек в чёрном. Он вскрыл вену на собственной груди и силой прижимал губы женщины к кровоточащей ране. Когда в комнату ворвался свет освящённых символов, граф рассыпался в серую туманную завесу и выскользнул сквозь щель в оконной раме.' }
+        ]
+      },
+      /* 10 */
+      {
+        slug: 'kreshenie-krovyu.html',
+        part: 'p3',
+        roman: 'X',
+        canon: 'Главы XXI–XXIV оригинала',
+        title: 'Багровая метка и очищение',
+        subtitle: 'Ожог от священной облатки на лбу Мины, гипнотический транс на закате, освящение ящиков в Лондоне и бегство графа к морю.',
+        source: 'Дневники Мины, Джонатана и Ван Хелсинга · 3–12 октября',
+        readTime: '6 мин',
+        image: 'https://images.pexels.com/photos/160932/cemetery-path-hall-horror-160932.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+        imageAlt: 'Старинная каменная галерея готического кладбища в чёрно-белых тонах',
+        imageCaption: 'Каменные своды убежищ, одно за другим лишаемых графом родной земли',
+        characters: ['mina', 'vanhelsing', 'harker', 'seward', 'arthur', 'quincey', 'dracula', 'carfax'],
+        quote: 'Я нечиста! Я нечиста! Прошу вас, друзья, убейте меня прежде, чем я начну причинять зло тому, кого люблю!',
+        footnotes: {
+          1: 'Освящённая облатка (Гостия) в романе — не просто церковная деталь, а живой нравственный знак границы между светом и тьмой.',
+          2: 'Невольная телепатическая связь, возникшая после «крещения кровью», оборачивается против самого Дракулы: под гипнозом Мина слышит шум воды и скрип мачт корабля, на котором он бежит.'
+        },
+        blocks: [
+          { type: 'date', text: '3 октября. Рассвет' },
+          { type: 'p', dropcap: true, text: 'Отвращение к самой себе охватило Мину с первыми лучами солнца. Когда профессор Ван Хелсинг осторожно коснулся её лба освящённой облаткой{{fn:1}}, желая защитить женщину от нового визита тьмы, кожа зашипела, и на белом челе остался алый, глубокий рубец. Мина разрыдалась: она знала, что враг посеял в ней своё проклятие — и теперь только гибель графа способна вернуть ей чистоту. Она сама потребовала, чтобы отныне от неё не скрывали ни одного плана, но если проклятие возьмёт верх — её не колебались бы остановить.' },
+          { type: 'p', text: 'Чтобы лишить графа убежищ, отряд начал методичную осаду: в каждый из найденных ящиков с трансильванской землёй мужчины закладывали частицу освящённой облатки, после чего вампир больше не мог укрыться в этой земле до наступления ночи. Из пятидесяти ящиков сорок девять были очищены в Карфаксе и на складах — оставался лишь последний ящик на Пикадилли.' },
+          { type: 'p', text: 'Именно там граф устроил засаду. Когда отряд взломал дверь особняка, он внезапно возник из сумрака, отбросил Джонатана и, перепрыгнув через окно со скоростью пантеры, оставил на полу пачку золотых монет, которые тут же смел в плащ. Крикнув врагам, что его месть ещё только начинается и что Мина уже принадлежит ему, он растворился в тумане лондонских крыш.' },
+          { type: 'fleuron' },
+          { type: 'date', text: '12 октября. Транс на рассвете' },
+          { type: 'p', text: 'Казалось, нить погони оборвана, но тут Мина сама предложила неожиданное оружие. «В те минуты, когда встаёт или заходит солнце, — сказала она, — мой ум словно открывается. Усыпите меня, профессор!» Подчиняясь гипнотическому внушению Ван Хелсинга, девушка впадала в глубокий транс{{fn:2}} и шёпотом описывала то, что видела глазами графа: кромешную тьму, узкое дерево над головой, равномерный плеск воды за бортом, топот матросских сапог и скрип такелажа. Граф бежал из Англии морем — на судне «Царица Екатерина», направлявшемся обратно к Чёрному морю, в Варну.' }
+        ]
+      },
+      /* 11 */
+      {
+        slug: 'pogoniya.html',
+        part: 'p4',
+        roman: 'XI',
+        canon: 'Главы XXV–XXVI оригинала',
+        title: 'На восток через Европу',
+        subtitle: 'Стремительный путь через Париж и Будапешт, гонка по рекам Серет и Прут, разделение отряда и зимний перевал перед лицом волков.',
+        source: 'Дневники Мины, Джонатана и Сьюарда · 15 октября — 2 ноября',
+        readTime: '6 мин',
+        image: 'https://images.pexels.com/photos/19160283/pexels-photo-19160283.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+        imageAlt: 'Тёмный хвойный лес на склоне горы, окутанный густым туманом',
+        imageCaption: 'Позднеосенние карпатские леса, где каждый день приближал погоню к развязке',
+        characters: ['vanhelsing', 'mina', 'harker', 'seward', 'arthur', 'quincey', 'dracula', 'borgo'],
+        quote: 'Он идёт к дому через бурю и лёд; и мы должны успеть туда раньше, чем последний луч солнца погаснет над башнями.',
+        footnotes: {
+          1: 'С помощью географического справочника и расписаний Мина вычисляет маршрут: граф сменил порт высадки с Варны на Галац в устье Дуная.',
+          2: 'Артур и Джонатан плывут вверх по реке Серет на паровом катере; Джон и Куинси преследуют берегом верхом; Ван Хелсинг и Мина мчатся в карете прямо к замку.'
+        },
+        blocks: [
+          { type: 'date', text: '15 октября. Варна' },
+          { type: 'p', dropcap: true, text: 'Пока «Царица Екатерина» боролась с осенними бурями Гибралтара и Средиземного моря, охотники воспользовались «Восточным экспрессом». Прибыв в Варну раньше корабля, они прождали несколько томительных дней — и вдруг телеграф принёс ошеломляющее известие: судно изменило курс, прошло мимо Варны и вошло в устье Дуная, к порту Галац{{fn:1}}. Хитрый граф почувствовал ловушку.' },
+          { type: 'p', text: 'В Галаце следы ящика вновь всплыли: его погрузили на быструю лодку и повезли вверх по Серету, в сторону предгорий, где уже ждали верные ему цыгане. У отряда оставались считанные дни, прежде чем ящик пересечёт перевал Борго и окажется в неприступном замке.' },
+          { type: 'p', text: 'Мина, несмотря на усиливающуюся слабость и растущий ужас перед приближением родных мест графа, разложила на столе дорожные карты и предложила чёткий план окружения{{fn:2}}. Артур Холмвуд и Джонатан арендовали быстроходный паровой катер для преследования по реке. Доктор Сьюард и Куинси Моррис оседлали крепких лошадей, чтобы перехватить обоз на суше. А профессор Ван Хелсинг вместе с самой Миной сел в почтовый экипаж, чтобы первым достичь стен замка и преградить врагу путь внутрь.' },
+          { type: 'fleuron' },
+          { type: 'date', text: '2 ноября. Снег в горах' },
+          { type: 'p', text: 'Погода стремительно портилась: дождь сменился колючей крупой, а затем густым карпатским снегопадом. По вечерам вокруг бивуачного костра Ван Хелсинга смыкалось кольцо зелёных волчьих глаз. Профессор очертил вокруг дрожащей Мины магический круг из крошек освящённой облатки — и впервые увидел, как страшная перемена подбирается к самой спутнице: ночью, при свете звёзд, три невесты графа вышли из заснеженных елей и звали её по имени, словно равную себе сестру.' }
+        ]
+      },
+      /* 12 */
+      {
+        slug: 'zakat.html',
+        part: 'p4',
+        roman: 'XII',
+        canon: 'Глава XXVII оригинала',
+        title: 'Последний закат у замка',
+        subtitle: 'Очищение часовни Ван Хелсингом, бешеная гонка сквозь снежный буран, удар кукри и ножа боуи в миг захода солнца и исчезновение метки.',
+        source: 'Дневник Мины Харкер · 3–6 ноября',
+        readTime: '6 мин',
+        image: 'https://images.pexels.com/photos/41425580/pexels-photo-41425580.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+        imageAlt: 'Окутанные туманом руины старинного замка на рассвете',
+        imageCaption: 'Каменные стены над бездной в час последнего заката 6 ноября',
+        characters: ['mina', 'vanhelsing', 'harker', 'quincey', 'arthur', 'seward', 'dracula', 'brides', 'castle'],
+        quote: 'Солнце уже касалось гребня гор; одно мгновение промедления — и он вновь обрёл бы власть над ночью.',
+        footnotes: {
+          1: 'Кукри — традиционный изогнутый гуркхский нож, который Джонатан носил с собой в финальной погоне. Боуи — тяжёлый американский охотничий нож Куинси Морриса.',
+          2: 'Свидетельство торжества света: в миг гибели графа на лице Мины бесследно исчезает огненный шрам, оставленный облаткой.'
+        },
+        blocks: [
+          { type: 'date', text: '5 ноября. В стенах замка' },
+          { type: 'p', dropcap: true, text: 'Оставляя Мину под защитой священного круга среди заснеженных скал, Ван Хелсинг в одиночку проник в мрачные залы замка Дракулы. Он спустился в разрушенную часовню и отыскал три каменные гробницы невест. Впервые за всю жизнь рука старого профессора задрожала: красота спящих женщин была столь совершенной и жалобной, что казалось невозможным разрушить её. Но, вспомнив судьбу Люси и страдания Мины, он довёл страшное дело до конца, подарив покой трём загубленным душам. Четвёртая гробница — самого хозяина — оставалась пустой.' },
+          { type: 'p', text: 'На следующий день, когда зимнее солнце клонилось к заснеженным вершинам, на дороге под самыми стенами замка показался бешено несущийся цыганский обоз. Четвёрка взмыленных коней тащила телегу, в центре которой покоился огромный деревянный ящик. По пятам за обозом скакали двое всадников — Сьюард и Куинси, — а навстречу с другой стороны неслись Артур и Джонатан, едва успевшие перехватить дорогу.' },
+          { type: 'p', text: 'В завязавшейся рукопашной схватке цыгане яростно защищали телегу ятаганами и ножами. Куинси Моррис получил смертельное ранение в бок, но не выпустил оружие из рук. Джонатан первым вскочил на повозку и ударом тяжёлого гуркхского ножа кукри{{fn:1}} сбил крышку с ящика, в то время как Куинси, собрав последние силы, бросился наперерез и вонзил свой охотничий нож боуи прямо в сердце существа.' },
+          { type: 'p', text: 'Удар пришёлся в то самое мгновение, когда огненный край солнца коснулся горизонта. В глазах графа на долю секунды вспыхнул неистовый гнев — и сменился непостижимым, тихим покоем, каким-то давним облегчением. И в следующую секунду всё тело рассыпалось в лёгкую серую пыль, которую подхватил карпатский ветер.' },
+          { type: 'fleuron' },
+          { type: 'date', text: '6 ноября. Закат' },
+          { type: 'p', text: 'Снег под ногами алел от крови Куинси Морриса. Опустившись на колени, друзья поддерживали его, пока улыбка не осветила измученное лицо техасца: «Слава Богу, всё это было не напрасно… Смотрите на лоб миссис Харкер!» Все обернулись к Мине. Алый шрам, мучивший её с начала октября, бесследно исчез, оставив кожу чистой и светлой{{fn:2}}. С этими словами отважный Куинси тихо ушёл из жизни, как настоящий рыцарь.' }
+        ]
+      },
+      /* Epilogue */
+      {
+        slug: 'epilog.html',
+        part: 'p5',
+        roman: 'Эпилог',
+        canon: 'Финальная заметка и очерк о романе',
+        title: 'Семь лет спустя и судьба текста',
+        subtitle: 'Маленький Куинси Харкер, поездка к развалинам над пропастью и история того, как театральный администратор из Дублина создал главный миф о вампире.',
+        source: 'Записка Джонатана Харкера и послесловие к изданию',
+        readTime: '5 мин',
+        image: 'https://images.pexels.com/photos/6287748/pexels-photo-6287748.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+        imageAlt: 'Осенний туманный лес в горах Румынии, усыпанный жёлтыми листьями',
+        imageCaption: 'Карпатский лес спустя семь лет — память о тех, кто прошёл через тьму',
+        characters: ['mina', 'harker', 'quincey', 'vanhelsing', 'arthur', 'seward'],
+        quote: 'Нам не нужны никакие подлинные документы: пусть этот мальчик вырастет, глядя на смелость своих крёстных отцов.',
+        footnotes: {
+          1: 'Роман впервые вышел 26 мая 1897 года в лондонском издательстве Archibald Constable and Company. Первое издание имело жёлтую тканевую обложку с алыми буквами.',
+          2: 'Брэм Стокер работал над «Дракулой» около семи лет (1890–1897), собирая газетные вырезки, карты поездов, записи фольклористов и путеводители по Румынии.'
+        },
+        blocks: [
+          { type: 'date', text: 'Семь лет спустя. Финальная записка Джонатана Харкера' },
+          { type: 'p', dropcap: true, text: 'Прошло семь лет с той осенней схватки на заснеженном перевале. Летом мы вновь вернулись в Трансильванию — на этот раз без страха, вместе с сыном, родившимся в годовщину гибели нашего верного друга. Мальчик носит все наши имена, но зовём мы его просто Куинси. Над глубоким ущельем всё так же темнеют камни замка, и ветер шумит в верхушках елей, но на душе больше нет ледяной тяжести.' },
+          { type: 'p', text: 'Когда мы перечитали всю огромную стопу отпечатанных дневников, писем, вырезок и записей, меня поразило одно: среди этих бумаг почти не осталось оригиналов — лишь копии на тонкой бумаге, склеенные Миной в тревожные осенние вечера. Никто не поверил бы нам на слово. Но профессор Ван Хелсинг, положив руку на плечо маленького Куинси, улыбнулся: «Мы не станем ничего доказывать. Этот мальчик — живое свидетельство победы».' },
+          { type: 'fleuron' },
+          { type: 'date', text: 'Как создавался роман' },
+          { type: 'p', text: 'Абрахам «Брэм» Стокер, почти тридцать лет прослуживший верным управляющим лондонского театра «Лицеум» при знаменитом актёре Генри Ирвинге, замыслил свой роман летом 1890 года в том самом йоркширском Уитби{{fn:2}}. Просматривая старые тома местной библиотеки, он наткнулся на книгу о княжествах Валахии и Молдавии, где упоминался суровый правитель XV века — воевода Дракула. Само слово «дракула» на старом языке означало одновременно «дьявол» и «дракон», сын рыцаря ордена Дракона.' },
+          { type: 'p', text: 'Главная находка Стокера заключалась в форме. Вместо того чтобы рассказывать готическую сказку голосом всеведущего автора, он выстроил роман как судебное или журналистское досье{{fn:1}}: дневники, телеграммы, счета из транспортных контор, записи на восковых цилиндрах фонографа и вырезки из газет. Читатель словно держит в руках папку вещественных доказательств, где древняя карпатская легенда сталкивается с точным расписанием викторианских поездов.' },
+          { type: 'p', text: 'Несмотря на то что первые рецензенты приняли книгу сдержанно — хваля за «здоровый трепет», но упрекая за длину финала, — роман ни разу не переставал переиздаваться с 1897 года. Его мрачная поэтика определила образ всего XX века: от немого шедевра Фридриха Мурнау «Носферату» до бесчисленных экранизаций, где Дракула стал воплощением вечного противостояния между умирающим прошлым и живым будущим.' }
+        ]
+      }
+    ];
+
+    const CHARACTERS = [
+      { id: 'dracula', cat: 'Тьма и слуги', name: 'Граф Дракула', role: 'Секейский воевода, древний вампир', desc: 'Высокий, безупречно вежливый аристократ с холодными как лёд руками и отсутствием отражения в зеркале. Покупает имения в Лондоне, чтобы перенести древнее проклятие в сердце Британской империи.', chapters: ['bistritz.html', 'zamok.html', 'tri-nevesty.html', 'demetra.html', 'renfild.html', 'kreshenie-krovyu.html', 'zakat.html'] },
+      { id: 'harker', cat: 'Охотники', name: 'Джонатан Харкер', role: 'Молодой лондонский поверенный', desc: 'Едет в Трансильванию оформить продажу поместья Карфакс и первым сталкивается с истинной природой графа. Сумев бежать из замка, принимает участие в финальном уничтожении врага.', chapters: ['bistritz.html', 'zamok.html', 'tri-nevesty.html', 'son-lyusi.html', 'renfild.html', 'zakat.html', 'epilog.html'] },
+      { id: 'mina', cat: 'Охотники', name: 'Мина Мюррей (Харкер)', role: 'Учительница, стенографистка и душа отряда', desc: 'Обладает железной волей и ясным аналитическим умом. Объединяет разрозненные дневники и записи в единое досье; даже оказавшись под меткой графа, обращает связь с ним против самого врага.', chapters: ['uitbi.html', 'son-lyusi.html', 'renfild.html', 'kreshenie-krovyu.html', 'pogoniya.html', 'zakat.html', 'epilog.html'] },
+      { id: 'vanhelsing', cat: 'Охотники', name: 'Абрахам Ван Хелсинг', role: 'Профессор медицины, философии и права из Амстердама', desc: 'Наставник доктора Сьюарда и главный стратег борьбы. Сочетает точную науку XIX века с глубоким знанием фольклора и церковных обрядов; единственный, кто сразу распознаёт природу болезни Люси.', chapters: ['van-helsing.html', 'blufer.html', 'kreshenie-krovyu.html', 'pogoniya.html', 'zakat.html', 'epilog.html'] },
+      { id: 'seward', cat: 'Охотники', name: 'Джон Сьюард', role: 'Врач-психиатр, глава лечебницы близ Карфакса', desc: 'Один из трёх женихов Люси, человек науки, ведущий дневник на фонографических цилиндрах. Наблюдает за загадочным пациентом Ренфилдом и первым вызывает Ван Хелсинга.', chapters: ['uitbi.html', 'van-helsing.html', 'blufer.html', 'renfild.html', 'pogoniya.html'] },
+      { id: 'arthur', cat: 'Охотники', name: 'Артур Холмвуд', role: 'Будущий лорд Годалминг, жених Люси', desc: 'Преданный и благородный англичанин, первым отдавший кровь для спасения Люси. Берёт на себя тяжелейший долг освобождения её души в фамильном склепе.', chapters: ['uitbi.html', 'van-helsing.html', 'blufer.html', 'pogoniya.html', 'zakat.html'] },
+      { id: 'quincey', cat: 'Охотники', name: 'Куинси Моррис', role: 'Отважный путешественник из Техаса', desc: 'Скромный и бесстрашный друг Артура и Джона. Приносит в финальную битву охотничий нож боуи и ценой собственной жизни обеспечивает победу над графом.', chapters: ['uitbi.html', 'van-helsing.html', 'blufer.html', 'pogoniya.html', 'zakat.html', 'epilog.html'] },
+      { id: 'lucy', cat: 'Жертвы', name: 'Люси Вестенра', role: 'Ближайшая подруга Мины Мюррей', desc: 'Обаятельная, чистая сердцем девушка, ставшая первой жертвой графа в Англии. После гибели превращается в «блуфер-леди», пока обряд в склепе не возвращает её душе покой.', chapters: ['uitbi.html', 'son-lyusi.html', 'van-helsing.html', 'blufer.html'] },
+      { id: 'renfield', cat: 'Тьма и слуги', name: 'Р. М. Ренфилд', role: 'Пациент лечебницы Сьюарда («зоофаг»)', desc: 'Трагически одержимый идеей, что «кровь есть жизнь». Тайно служит связным графа и открывает ему доступ в клинику, но в последний момент пытается защитить Мину.', chapters: ['renfild.html'] },
+      { id: 'brides', cat: 'Тьма и слуги', name: 'Три невесты графа', role: 'Обитательницы старого крыла замка', desc: 'Очаровательные и беспощадные вампиры, живущие в замке Дракулы. Их смех и хищная красота преследуют Харкера в Карпатах и угрожают Мине во время снежного ожидания у стен.', chapters: ['tri-nevesty.html', 'zakat.html'] },
+      { id: 'borgo', cat: 'Места', name: 'Перевал Борго', role: 'Горная дорога в Восточных Карпатах', desc: 'Пограничный перевал, где кончается привычный мир Европы. Место встречи Харкера с таинственным чёрным экипажем и последней гонки через волчью стаю и метель.', chapters: ['bistritz.html', 'pogoniya.html'] },
+      { id: 'castle', cat: 'Места', name: 'Замок Дракула', role: 'Мрачная твердыня над пропастью', desc: 'Старинный замок без слуг и зеркал, стоящий на отвесной скале. В его разрушенной часовне хранятся ящики со священной родной землёй и каменные гробницы невест.', chapters: ['zamok.html', 'tri-nevesty.html', 'zakat.html'] },
+      { id: 'whitby', cat: 'Места', name: 'Уитби', role: 'Портовый город в Йоркшире', desc: 'Суровый приморский городок с руинами аббатства и кладбищем над утёсом. Именно сюда шторм приносит корабль «Деметра» и здесь начинаются ночные визиты к Люси.', chapters: ['uitbi.html', 'demetra.html', 'son-lyusi.html'] },
+      { id: 'carfax', cat: 'Места', name: 'Поместье Карфакс', role: 'Заброшенное аббатство в Пёрфлите', desc: 'Английское логово графа неподалёку от Лондона, граничащее со стенами клиники доктора Сьюарда. В его старой часовне временно укрываются сорок девять ящиков с землёй.', chapters: ['zamok.html', 'renfild.html', 'kreshenie-krovyu.html'] }
+    ];
+
+    const CHRONOLOGY = [
+      { date: '3 мая', src: 'Дневник Харкера', text: 'Приезд Джонатана Харкера в Бистрицу; хозяйка гостиницы «Золотая корона» вручает ему распятие.', slug: 'bistritz.html' },
+      { date: '5 мая', src: 'Дневник Харкера', text: 'Встреча с таинственным кучером на перевале Борго и прибытие в замок Дракула.', slug: 'zamok.html' },
+      { date: '8 мая', src: 'Дневник Харкера', text: 'Инцидент с зеркалом во время бритья: отсутствие отражения и ярость графа при виде крови.', slug: 'zamok.html' },
+      { date: '12–15 мая', src: 'Дневник Харкера', text: 'Граф спускается по стене лицом вниз; встреча Джонатана с тремя невестами в старом крыле.', slug: 'tri-nevesty.html' },
+      { date: '24 мая', src: 'Письма', text: 'Люси Вестенра получает предложения от Артура Холмвуда, Джона Сьюарда и Куинси Морриса.', slug: 'uitbi.html' },
+      { date: '25–29 июня', src: 'Дневник Харкера', text: 'Находка ящиков в часовне, отправка груза в Варну и отчаянный побег Харкера по стене.', slug: 'tri-nevesty.html' },
+      { date: '8 августа', src: '«Дейлиграф» и журнал', text: 'Шторм выбрасывает русскую шхуну «Деметра» на берег Уитби; чёрный пёс исчезает на утёсе.', slug: 'demetra.html' },
+      { date: '11 августа', src: 'Дневник Мины', text: 'Мина находит лунатирующую Люси на скамье кладбища с чёрной фигурой за спиной и двумя ранками на шее.', slug: 'son-lyusi.html' },
+      { date: '24 августа', src: 'Письмо из Будапешта', text: 'Мина приезжает в монастырский госпиталь в Венгрии и венчается с выздоравливающим Джонатаном.', slug: 'son-lyusi.html' },
+      { date: '2–17 сентября', src: 'Дневник Сьюарда', text: 'Приезд Ван Хелсинга, серия переливаний крови, чесночные венки, нападение волка и кончина Люси.', slug: 'van-helsing.html' },
+      { date: '25–29 сентября', src: 'Пресса и дневники', text: 'Появление «блуфер-леди» в Хэмпстед-Хите; ночное раскрытие тайны и обряд успокоения в склепе.', slug: 'blufer.html' },
+      { date: '3 октября', src: 'Фонограф и хроника', text: 'Гибель Ренфилда; нападение графа на Мину Харкер и ожог от освящённой облатки на её лбу.', slug: 'renfild.html' },
+      { date: '12 октября', src: 'Транс Мины', text: 'Мина под гипнозом Ван Хелсинга раскрывает бегство графа морем на судне «Царица Екатерина».', slug: 'kreshenie-krovyu.html' },
+      { date: '15–31 октября', src: 'Телеграммы и дневники', text: 'Смена маршрута из Варны к Галацу; разделение отряда на три направления вверх по рекам к горам.', slug: 'pogoniya.html' },
+      { date: '5 ноября', src: 'Дневник Мины', text: 'Ван Хелсинг в одиночку проникает в часовню замка и дарует покой трём невестам графа.', slug: 'zakat.html' },
+      { date: '6 ноября', src: 'Дневник Мины', text: 'Схватка на закате у ворот замка: гибель Куинси Морриса, прах графа и исчезновение метки на лбу Мины.', slug: 'zakat.html' },
+      { date: 'Семь лет спустя', src: 'Заключительная записка', text: 'Семья Харкеров возвращается в мирную Трансильванию вместе с сыном, названным в честь Куинси.', slug: 'epilog.html' }
+    ];
+
+    /* =====================================================================
+       СОСТОЯНИЕ И ЛОКАЛЬНОЕ ХРАНИЛИЩЕ
+       ===================================================================== */
+
+    const STORE_KEY = 'dracula_edition_v1';
+    const DEFAULT_PREFS = {
+      theme: window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'night' : 'paper',
+      fontSize: 18,
+      font: 'literata',
+      leading: 'normal',
+      measure: 'normal',
+      read: [],
+      bookmarks: [],
+      lastPos: null
+    };
+
+    let state = loadState();
+    let currentRoute = 'index.html';
+    let restoreNextRoute = false;
+    let scrollSaveTimer = null;
+    let notifyTimer = null;
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORE_KEY);
+        if (!raw) return { ...DEFAULT_PREFS };
+        const parsed = JSON.parse(raw);
+        return {
+          ...DEFAULT_PREFS,
+          ...parsed,
+          read: Array.isArray(parsed.read) ? parsed.read : [],
+          bookmarks: Array.isArray(parsed.bookmarks) ? parsed.bookmarks : []
+        };
+      } catch {
+        return { ...DEFAULT_PREFS };
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORE_KEY, JSON.stringify(state));
+      } catch { /* ignore quota */ }
+    }
+
+    /* =====================================================================
+       ПРИМЕНЕНИЕ НАСТРОЕК ОФОРМЛЕНИЯ
+       ===================================================================== */
+
+    function applyPrefs() {
+      const root = document.documentElement;
+      root.setAttribute('data-theme', state.theme);
+      root.setAttribute('data-font', state.font);
+      root.setAttribute('data-leading', state.leading);
+      root.setAttribute('data-measure', state.measure);
+      root.style.setProperty('--font-size', state.fontSize + 'px');
+
+      document.getElementById('fontSizeVal').textContent = state.fontSize + ' px';
+      document.querySelectorAll('[data-set-theme]').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.setTheme === state.theme);
+      });
+      document.querySelectorAll('[data-set-font]').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.setFont === state.font);
+      });
+      document.querySelectorAll('[data-set-leading]').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.setLeading === state.leading);
+      });
+      document.querySelectorAll('[data-set-measure]').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.setMeasure === state.measure);
+      });
+      updateBmBadge();
+    }
+
+    function updateBmBadge() {
+      const badge = document.getElementById('bmBadge');
+      const count = state.bookmarks.length;
+      badge.textContent = count;
+      badge.hidden = count === 0;
+      const bmBtn = document.getElementById('btnBookmarkDrawer');
+      if (bmBtn) {
+        const isCurrentBm = state.bookmarks.some(b => b.slug === currentRoute);
+        bmBtn.classList.toggle('bookmarked', isCurrentBm);
+      }
+    }
+
+    function notify(msg) {
+      const el = document.getElementById('notifyToast');
+      el.textContent = msg;
+      el.classList.add('open');
+      clearTimeout(notifyTimer);
+      notifyTimer = setTimeout(() => el.classList.remove('open'), 2400);
+    }
+
+    /* =====================================================================
+       ВСПОМОГАТЕЛЬНЫЕ ФУНКЦИИ ТЕКСТА
+       ===================================================================== */
+
+    function escapeHtml(s) {
+      return String(s).replace(/[&<>"']/g, ch => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[ch]));
+    }
+
+    function renderInline(text, chapterSlug) {
+      return escapeHtml(text).replace(/\{\{fn:(\d+)\}\}/g, (_, id) => {
+        return `<button type="button" class="fn-ref" data-fn-slug="${chapterSlug}" data-fn-id="${id}" aria-label="Примечание ${id}">${id}</button>`;
+      });
+    }
+
+    function stripInlineTokens(text) {
+      return String(text).replace(/\{\{fn:\d+\}\}/g, '');
+    }
+
+    function findChapter(slug) {
+      return CHAPTERS.find(c => c.slug === slug) || null;
+    }
+
+    function getPart(partId) {
+      return PARTS.find(p => p.id === partId) || { title: '', range: '' };
+    }
+
+    /* =====================================================================
+       РЕНДЕР СТРАНИЦ
+       ===================================================================== */
+
+    const appMain = document.getElementById('appMain');
+
+    function renderHome() {
+      document.title = 'Дракула — Брэм Стокер';
+      document.getElementById('currentChapterLabel').textContent = 'Оглавление';
+      document.getElementById('readPctLabel').textContent = `${state.read.length} из ${CHAPTERS.length}`;
+
+      const readPct = Math.round((state.read.length / CHAPTERS.length) * 100);
+      const lastChap = state.lastPos ? findChapter(state.lastPos.slug) : null;
+      const resumeBtn = lastChap
+        ? `<a class="btn-primary" id="resumeLastBtn" href="#${lastChap.slug}">Продолжить: ${escapeHtml(lastChap.title)}</a>`
+        : `<a class="btn-primary" href="#bistritz.html">Начать чтение</a>`;
+
+      const groupsHtml = PARTS.map(part => {
+        const items = CHAPTERS.filter(c => c.part === part.id);
+        const listCls = items.length === 1 ? 'toc-list single-col' : 'toc-list';
+        return `
+          <section class="toc-group">
+            <div class="toc-group-header">
+              <h2 class="toc-group-title">${escapeHtml(part.title)}</h2>
+              <span class="toc-group-range">${escapeHtml(part.range)}</span>
+            </div>
+            <ul class="${listCls}">
+              ${items.map(ch => {
+                const isRead = state.read.includes(ch.slug);
+                const isBm = state.bookmarks.some(b => b.slug === ch.slug);
+                return `
+                  <li>
+                    <a class="toc-card ${isRead ? 'is-read' : ''}" href="#${ch.slug}">
+                      <div class="toc-num">${escapeHtml(ch.roman === 'Эпилог' ? '✦' : ch.roman)}</div>
+                      <div class="toc-body">
+                        <h3 class="toc-card-title">${escapeHtml(ch.title)}</h3>
+                        <p class="toc-card-desc">${escapeHtml(ch.subtitle)}</p>
+                        <div class="toc-card-foot">
+                          <span>${escapeHtml(ch.canon)} · ${escapeHtml(ch.readTime)}</span>
+                          <span style="display:flex; gap:6px; align-items:center;">
+                            ${isBm ? '<span class="status-pill">Закладка</span>' : ''}
+                            ${isRead ? '<span class="status-pill">Прочитано</span>' : ''}
+                          </span>
+                        </div>
+                      </div>
+                    </a>
+                  </li>`;
+              }).join('')}
+            </ul>
+          </section>
+        `;
+      }).join('');
+
+      appMain.innerHTML = `
+        <div class="container-toc view-enter">
+          <section class="hero">
+            <p class="hero-eyebrow">Брэм Стокер</p>
+            <h1 class="hero-title">Дракула</h1>
+            <p class="hero-year">Лондон, 1897 · эпистолярный роман в двенадцати главах</p>
+            <p class="hero-lead">
+              Подробное издание романа: от майской дороги через перевал Борго и шхуны «Деметры»
+              до лондонского заговора, преследования по Европе и заката у стен замка.
+              С послесловием, примечаниями, хронологией, словарём героев и тремя темами для чтения.
+            </p>
+            <div class="hero-actions">
+              ${resumeBtn}
+              <a class="btn-secondary" href="#personazhi.html">Герои и места</a>
+              <a class="btn-secondary" href="#hronologiya.html">Хронология</a>
+            </div>
+            <figure class="hero-plate">
+              <img src="https://images.pexels.com/photos/5105467/pexels-photo-5105467.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Средневековый замок Бран среди деревьев в Трансильвании" loading="eager">
+              <figcaption class="plate-caption">Замок Бран в Восточных Карпатах — легендарный образ трансильванской цитадели</figcaption>
+            </figure>
+            <blockquote class="epigraph">
+              Слушайте их — дети ночи! Какую музыку они творят!
+              <span class="epigraph-src">Запись Джонатана Харкера · 5 мая</span>
+            </blockquote>
+          </section>
+
+          <div class="toc-meta-strip">
+            <div class="meta-progress-wrap">
+              <div class="meta-progress-label">
+                <span>Прогресс чтения</span>
+                <strong>${state.read.length} из ${CHAPTERS.length} (${readPct}%)</strong>
+              </div>
+              <div class="meta-progress-track">
+                <div class="meta-progress-fill" style="width:${readPct}%"></div>
+              </div>
+            </div>
+            <div class="toc-quick-links">
+              <a href="#bistritz.html">Глава I</a>
+              <a href="#epilog.html">Послесловие</a>
+              <a href="#o-knige.html">Об издании</a>
+            </div>
+          </div>
+
+          ${groupsHtml}
+
+          <section class="toc-group">
+            <div class="toc-group-header">
+              <h2 class="toc-group-title">Справочный аппарат</h2>
+              <span class="toc-group-range">Дополнительные разделы</span>
+            </div>
+            <div class="ref-grid">
+              <a class="ref-card" href="#personazhi.html">
+                <h4>Герои и места</h4>
+                <p>Словарь из ${CHARACTERS.length} статей: охотники, слуги тьмы, крепости и города с фильтрами и переходами к главам.</p>
+              </a>
+              <a class="ref-card" href="#hronologiya.html">
+                <h4>Хронология</h4>
+                <p>Лента событий от 3 мая до 6 ноября с указанием документального источника — дневника, письма или газеты.</p>
+              </a>
+              <a class="ref-card" href="#o-knige.html">
+                <h4>Об издании</h4>
+                <p>Устройство книги, советы по настройке шрифта и тем, клавиатурные сокращения и управление закладками.</p>
+              </a>
+            </div>
+          </section>
+
+          <div class="toc-note">
+            Деление на двенадцать глав сгруппировано из двадцати семи глав канонического издания 1897 года.
+            Каждая страница содержит подробное литературное изложение событий с сохранением ключевых сцен,
+            документальных вставок и справочных примечаний.
+          </div>
+        </div>
+      `;
+
+      const resumeEl = document.getElementById('resumeLastBtn');
+      if (resumeEl) {
+        resumeEl.addEventListener('click', () => {
+          restoreNextRoute = true;
+        });
+      }
+    }
+
+    function renderChapter(ch) {
+      const idx = CHAPTERS.findIndex(c => c.slug === ch.slug);
+      const prev = idx > 0 ? CHAPTERS[idx - 1] : null;
+      const next = idx < CHAPTERS.length - 1 ? CHAPTERS[idx + 1] : null;
+      const part = getPart(ch.part);
+      const isRead = state.read.includes(ch.slug);
+      const isBm = state.bookmarks.some(b => b.slug === ch.slug);
+
+      document.title = `${ch.title} — Дракула — Брэм Стокер`;
+      document.getElementById('currentChapterLabel').textContent = ch.roman === 'Эпилог' ? `Послесловие: ${ch.title}` : `Глава ${ch.roman}. ${ch.title}`;
+
+      const bodyHtml = ch.blocks.map(b => {
+        if (b.type === 'date') return `<h2 class="diary-date">${escapeHtml(b.text)}</h2>`;
+        if (b.type === 'p') return `<p${b.dropcap ? ' class="dropcap"' : ''}>${renderInline(b.text, ch.slug)}</p>`;
+        if (b.type === 'letter') return `<div class="doc-letter"><span class="doc-tag">${renderInline(b.tag, ch.slug)}</span><p style="margin:0;">${renderInline(b.text, ch.slug)}</p></div>`;
+        if (b.type === 'doc-clipping') return `<div class="doc-clipping"><span class="doc-tag">${renderInline(b.tag, ch.slug)}</span><p style="margin:0;">${renderInline(b.text, ch.slug)}</p></div>`;
+        if (b.type === 'doc-phonograph') return `<div class="doc-phonograph"><span class="doc-tag">${renderInline(b.tag, ch.slug)}</span><p style="margin:0;">${renderInline(b.text, ch.slug)}</p></div>`;
+        if (b.type === 'fleuron') return `<div class="fleuron" aria-hidden="true">✦ ✦ ✦</div>`;
+        return '';
+      }).join('');
+
+      const fnEntries = Object.entries(ch.footnotes || {});
+      const fnHtml = fnEntries.length ? `
+        <section class="fn-list" aria-label="Примечания">
+          <h3>Примечания к главе</h3>
+          <ol>
+            ${fnEntries.map(([id, text]) => `<li id="fn-${id}">${escapeHtml(text)}</li>`).join('')}
+          </ol>
+        </section>
+      ` : '';
+
+      const castPills = (ch.characters || []).map(cid => {
+        const entry = CHARACTERS.find(x => x.id === cid);
+        return entry ? `<a class="pill-link" href="#personazhi.html?id=${entry.id}">${escapeHtml(entry.name)}</a>` : '';
+      }).join('');
+
+      const plateCls = ch.imageOrientation === 'portrait' ? 'chapter-plate portrait' : 'chapter-plate';
+
+      appMain.innerHTML = `
+        <article class="container-read view-enter">
+          <header class="chapter-header">
+            <nav class="breadcrumb" aria-label="Путь">
+              <a href="#index.html">Оглавление</a>
+              <span>/</span>
+              <span>${escapeHtml(part.title)}</span>
+            </nav>
+            <p class="chapter-numeral">${escapeHtml(ch.roman === 'Эпилог' ? 'Послесловие' : 'Глава ' + ch.roman)} · ${escapeHtml(ch.canon)}</p>
+            <h1 class="chapter-title">${escapeHtml(ch.title)}</h1>
+            <p class="chapter-source">${escapeHtml(ch.source)}</p>
+            <div class="chapter-meta-row">
+              <span>Время чтения: ~${escapeHtml(ch.readTime)}</span>
+              <button type="button" class="meta-action-btn ${isRead ? 'active' : ''}" id="toggleReadBtn">
+                ${isRead ? '✓ Прочитано' : 'Отметить прочитанным'}
+              </button>
+              <button type="button" class="meta-action-btn ${isBm ? 'active' : ''}" id="toggleBmInlineBtn">
+                ${isBm ? '★ В закладках' : '☆ В закладки'}
+              </button>
+            </div>
+          </header>
+
+          ${ch.image ? `
+            <figure class="${plateCls}">
+              <img src="${ch.image}" alt="${escapeHtml(ch.imageAlt)}" loading="eager">
+              <figcaption class="plate-caption">${escapeHtml(ch.imageCaption)}</figcaption>
+            </figure>
+          ` : ''}
+
+          <div class="prose">
+            ${bodyHtml}
+          </div>
+
+          <aside class="key-quote">
+            <div class="key-quote-label">Ключевой голос главы</div>
+            <blockquote>«${escapeHtml(ch.quote)}»</blockquote>
+          </aside>
+
+          ${castPills ? `
+            <div class="cast-block">
+              <div class="cast-label">Действующие лица и места</div>
+              <div class="pill-row">${castPills}</div>
+            </div>
+          ` : ''}
+
+          ${fnHtml}
+
+          <nav class="chapter-nav" aria-label="Навигация по главам">
+            ${prev ? `
+              <a class="nav-card prev" href="#${prev.slug}">
+                <span class="nav-card-dir">← Предыдущая</span>
+                <span class="nav-card-title">${escapeHtml(prev.title)}</span>
+              </a>
+            ` : `
+              <a class="nav-card prev" href="#index.html">
+                <span class="nav-card-dir">← К началу</span>
+                <span class="nav-card-title">Оглавление</span>
+              </a>
+            `}
+            ${next ? `
+              <a class="nav-card next" href="#${next.slug}">
+                <span class="nav-card-dir">Следующая →</span>
+                <span class="nav-card-title">${escapeHtml(next.title)}</span>
+              </a>
+            ` : `
+              <a class="nav-card next" href="#personazhi.html">
+                <span class="nav-card-dir">Справочник →</span>
+                <span class="nav-card-title">Герои и места</span>
+              </a>
+            `}
+          </nav>
+        </article>
+      `;
+
+      document.getElementById('toggleReadBtn').addEventListener('click', () => {
+        toggleRead(ch.slug);
+        renderChapter(ch);
+      });
+
+      document.getElementById('toggleBmInlineBtn').addEventListener('click', () => {
+        quickToggleBookmark(ch);
+        renderChapter(ch);
+      });
+    }
+
+    function renderDossier(focusId) {
+      document.title = 'Герои и места — Дракула — Брэм Стокер';
+      document.getElementById('currentChapterLabel').textContent = 'Герои и места';
+      document.getElementById('readPctLabel').textContent = `${CHARACTERS.length} статей`;
+
+      const cats = ['Все', 'Охотники', 'Жертвы', 'Тьма и слуги', 'Места'];
+      appMain.innerHTML = `
+        <div class="container-toc view-enter">
+          <header class="chapter-header">
+            <nav class="breadcrumb"><a href="#index.html">Оглавление</a><span>/</span><span>Справочник</span></nav>
+            <p class="chapter-numeral">Словарь издания</p>
+            <h1 class="chapter-title">Герои и места</h1>
+            <p class="chapter-source">Действующие лица, города, крепости и убежища романа с переходами к главам</p>
+          </header>
+
+          <div class="filter-bar">
+            ${cats.map((c, i) => `<button type="button" class="filter-btn ${i === 0 ? 'active' : ''}" data-cat="${escapeHtml(c)}">${escapeHtml(c)}</button>`).join('')}
+            <input type="search" class="dossier-search" id="dossierFilterInput" placeholder="Фильтр по имени или описанию…">
+          </div>
+
+          <div class="dossier-grid" id="dossierGrid"></div>
+        </div>
+      `;
+
+      let activeCat = 'Все';
+      let query = '';
+      const grid = document.getElementById('dossierGrid');
+
+      function draw() {
+        const list = CHARACTERS.filter(item => {
+          const catOk = activeCat === 'Все' || item.cat === activeCat;
+          const qOk = !query || (item.name + ' ' + item.role + ' ' + item.desc).toLowerCase().includes(query);
+          return catOk && qOk;
+        });
+
+        grid.innerHTML = list.length ? list.map(item => `
+          <article class="dossier-card ${focusId === item.id ? 'highlight' : ''}" id="char-${item.id}">
+            <div class="dossier-cat">${escapeHtml(item.cat)}</div>
+            <h3>${escapeHtml(item.name)}</h3>
+            <div class="dossier-role">${escapeHtml(item.role)}</div>
+            <p>${escapeHtml(item.desc)}</p>
+            <div class="dossier-links">
+              ${item.chapters.map(slug => {
+                const c = findChapter(slug);
+                return c ? `<a class="pill-link" href="#${c.slug}">${escapeHtml(c.roman === 'Эпилог' ? 'Эпилог' : 'Гл. ' + c.roman)}</a>` : '';
+              }).join('')}
+            </div>
+          </article>
+        `).join('') : `<p style="color: var(--text-muted); font-family: var(--font-sans);">Ничего не найдено по вашему запросу.</p>`;
+      }
+
+      draw();
+
+      if (focusId) {
+        setTimeout(() => {
+          const el = document.getElementById('char-' + focusId);
+          if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }, 80);
+      }
+
+      appMain.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          appMain.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          activeCat = btn.dataset.cat;
+          draw();
+        });
+      });
+
+      document.getElementById('dossierFilterInput').addEventListener('input', e => {
+        query = e.target.value.trim().toLowerCase();
+        draw();
+      });
+    }
+
+    function renderChronology() {
+      document.title = 'Хронология — Дракула — Брэм Стокер';
+      document.getElementById('currentChapterLabel').textContent = 'Хронология событий';
+      document.getElementById('readPctLabel').textContent = `${CHRONOLOGY.length} вех`;
+
+      appMain.innerHTML = `
+        <div class="container-read view-enter">
+          <header class="chapter-header">
+            <nav class="breadcrumb"><a href="#index.html">Оглавление</a><span>/</span><span>Хронология</span></nav>
+            <p class="chapter-numeral">Свод дат романа</p>
+            <h1 class="chapter-title">Хронология</h1>
+            <p class="chapter-source">От мая в Бистрице до ноябрьского заката в Карпатах — и записки семь лет спустя</p>
+          </header>
+
+          <div class="timeline">
+            ${CHRONOLOGY.map(ev => {
+              const ch = findChapter(ev.slug);
+              return `
+                <div class="timeline-item">
+                  <div class="timeline-date">${escapeHtml(ev.date)}</div>
+                  <div class="timeline-src">${escapeHtml(ev.src)}</div>
+                  <p class="timeline-text">${escapeHtml(ev.text)}</p>
+                  ${ch ? `<a href="#${ch.slug}" style="font-family:var(--font-sans); font-size:0.8rem;">Читать: ${escapeHtml(ch.title)} →</a>` : ''}
+                </div>
+              `;
+            }).join('')}
+          </div>
+
+          <nav class="chapter-nav">
+            <a class="nav-card prev" href="#index.html">
+              <span class="nav-card-dir">← На главную</span>
+              <span class="nav-card-title">Оглавление</span>
+            </a>
+            <a class="nav-card next" href="#bistritz.html">
+              <span class="nav-card-dir">Читать →</span>
+              <span class="nav-card-title">Глава I. Дорога через Борго</span>
+            </a>
+          </nav>
+        </div>
+      `;
+    }
+
+    function renderAbout() {
+      document.title = 'Об издании — Дракула — Брэм Стокер';
+      document.getElementById('currentChapterLabel').textContent = 'Об издании';
+      document.getElementById('readPctLabel').textContent = '';
+
+      appMain.innerHTML = `
+        <div class="container-read view-enter">
+          <header class="chapter-header">
+            <nav class="breadcrumb"><a href="#index.html">Оглавление</a><span>/</span><span>Об издании</span></nav>
+            <p class="chapter-numeral">Памятка читателю</p>
+            <h1 class="chapter-title">Об издании</h1>
+            <p class="chapter-source">Оформление, навигация, сохранение прогресса и устройство книги</p>
+          </header>
+
+          <div class="prose">
+            <p class="dropcap">Это цифровое издание «Дракулы» создано для спокойного, вдумчивого чтения на любом экране — от телефона до настольного монитора. Все двенадцать глав, послесловие, словарь персонажей и хронология связаны между собой мгновенными переходами.</p>
+            <p>Вы можете подобрать удобную тему оформления — светлую «Бумагу», тёплую архивную «Сепию» или приглушённую «Ночь», — изменить размер шрифта, выбрать гарнитуру, межстрочный интервал и ширину колонки через кнопку <strong>«Аа»</strong> в верхней панели. Выбранные настройки, прочитанные главы и закладки автоматически сохраняются на вашем устройстве.</p>
+          </div>
+
+          <h3 style="font-family: var(--font-display); font-size: 1.5rem; margin: 28px 0 8px;">Клавиатурные сокращения</h3>
+          <div class="shortcut-grid">
+            <div class="shortcut-item"><span>Следующая глава</span><span><kbd class="kbd">→</kbd></span></div>
+            <div class="shortcut-item"><span>Предыдущая глава</span><span><kbd class="kbd">←</kbd></span></div>
+            <div class="shortcut-item"><span>Оглавление</span><span><kbd class="kbd">O</kbd></span></div>
+            <div class="shortcut-item"><span>Поиск по книге</span><span><kbd class="kbd">/</kbd></span></div>
+            <div class="shortcut-item"><span>Закладка для главы</span><span><kbd class="kbd">B</kbd></span></div>
+            <div class="shortcut-item"><span>Сменить тему</span><span><kbd class="kbd">T</kbd></span></div>
+          </div>
+
+          <div class="toc-meta-strip" style="margin-top:24px;">
+            <div>
+              <div style="font-family:var(--font-sans); font-size:0.86rem; font-weight:600; color:var(--text);">Сброс данных чтения</div>
+              <div style="font-family:var(--font-sans); font-size:0.8rem; color:var(--text-muted);">Очистить отметки о прочитанных главах, сохранённой позиции и закладках.</div>
+            </div>
+            <button type="button" class="btn-secondary" id="resetProgressBtn">Сбросить прогресс</button>
+          </div>
+
+          <nav class="chapter-nav">
+            <a class="nav-card prev" href="#index.html">
+              <span class="nav-card-dir">← На главную</span>
+              <span class="nav-card-title">Оглавление</span>
+            </a>
+            <a class="nav-card next" href="#bistritz.html">
+              <span class="nav-card-dir">Начать →</span>
+              <span class="nav-card-title">Глава I. Дорога через Борго</span>
+            </a>
+          </nav>
+        </div>
+      `;
+
+      document.getElementById('resetProgressBtn').addEventListener('click', () => {
+        if (!confirm('Очистить все закладки и отметки о прочтении?')) return;
+        state.read = [];
+        state.bookmarks = [];
+        state.lastPos = null;
+        saveState();
+        updateBmBadge();
+        notify('Прогресс и закладки очищены');
+        renderAbout();
+      });
+    }
+
+    /* =====================================================================
+       МАРШРУТИЗАТОР
+       ===================================================================== */
+
+    function parseHash() {
+      const raw = (location.hash || '#index.html').slice(1);
+      const [page, queryStr] = raw.split('?');
+      const params = new URLSearchParams(queryStr || '');
+      return { page: page || 'index.html', params };
+    }
+
+    function route(restoreScroll = false) {
+      closeAllOverlays();
+      const { page, params } = parseHash();
+      currentRoute = page;
+
+      const ch = findChapter(page);
+      if (ch) {
+        renderChapter(ch);
+        if (restoreScroll && state.lastPos && state.lastPos.slug === ch.slug) {
+          requestAnimationFrame(() => {
+            const max = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+            window.scrollTo({ top: max * state.lastPos.ratio, behavior: 'auto' });
+          });
+        } else {
+          window.scrollTo({ top: 0, behavior: 'auto' });
+        }
+        state.lastPos = { slug: ch.slug, ratio: state.lastPos && state.lastPos.slug === ch.slug ? state.lastPos.ratio : 0 };
+        saveState();
+      } else if (page === 'personazhi.html') {
+        renderDossier(params.get('id'));
+        window.scrollTo({ top: 0, behavior: 'auto' });
+      } else if (page === 'hronologiya.html') {
+        renderChronology();
+        window.scrollTo({ top: 0, behavior: 'auto' });
+      } else if (page === 'o-knige.html') {
+        renderAbout();
+        window.scrollTo({ top: 0, behavior: 'auto' });
+      } else {
+        currentRoute = 'index.html';
+        renderHome();
+        window.scrollTo({ top: 0, behavior: 'auto' });
+      }
+
+      updateBmBadge();
+      updateScrollProgress();
+      renderTocDrawer();
+    }
+
+    /* =====================================================================
+       ПРОГРЕСС ЧТЕНИЯ И АВТОМАТИЧЕСКАЯ ОТМЕТКА
+       ===================================================================== */
+
+    function updateScrollProgress() {
+      const doc = document.documentElement;
+      const max = Math.max(0, doc.scrollHeight - window.innerHeight);
+      const ratio = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+      document.getElementById('progressBar').style.width = (ratio * 100).toFixed(1) + '%';
+
+      const ch = findChapter(currentRoute);
+      if (ch) {
+        document.getElementById('readPctLabel').textContent = Math.round(ratio * 100) + '%';
+        clearTimeout(scrollSaveTimer);
+        scrollSaveTimer = setTimeout(() => {
+          state.lastPos = { slug: ch.slug, ratio };
+          if (ratio >= 0.88 && !state.read.includes(ch.slug)) {
+            state.read.push(ch.slug);
+            const btn = document.getElementById('toggleReadBtn');
+            if (btn) {
+              btn.classList.add('active');
+              btn.textContent = '✓ Прочитано';
+            }
+            renderTocDrawer();
+            notify(`Глава «${ch.title}» отмечена прочитанной`);
+          }
+          saveState();
+        }, 250);
+      }
+    }
+
+    function toggleRead(slug) {
+      const idx = state.read.indexOf(slug);
+      if (idx >= 0) {
+        state.read.splice(idx, 1);
+        notify('Отметка о прочтении снята');
+      } else {
+        state.read.push(slug);
+        notify('Отмечено прочитанным');
+      }
+      saveState();
+      renderTocDrawer();
+    }
+
+    /* =====================================================================
+       ЗАКЛАДКИ
+       ===================================================================== */
+
+    function quickToggleBookmark(ch) {
+      const idx = state.bookmarks.findIndex(b => b.slug === ch.slug);
+      if (idx >= 0) {
+        state.bookmarks.splice(idx, 1);
+        notify('Закладка удалена');
+      } else {
+        const max = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+        const ratio = max > 0 ? window.scrollY / max : 0;
+        state.bookmarks.unshift({
+          slug: ch.slug,
+          title: ch.title,
+          roman: ch.roman,
+          ratio,
+          note: '',
+          date: new Date().toLocaleDateString('ru-RU')
+        });
+        notify(`Закладка сохранена: ${ch.title}`);
+      }
+      saveState();
+      updateBmBadge();
+    }
+
+    function renderBookmarksDrawer() {
+      const body = document.getElementById('bmDrawerBody');
+      const ch = findChapter(currentRoute);
+
+      const addBox = ch ? `
+        <div class="bm-add-box">
+          <div style="font-family:var(--font-sans); font-size:0.78rem; color:var(--text-soft); font-weight:600;">
+            Текущая глава: ${escapeHtml(ch.title)}
+          </div>
+          <textarea id="bmNoteInput" placeholder="Короткая заметка к закладке (необязательно)…"></textarea>
+          <button type="button" class="btn-primary" id="saveBmWithNote" style="width:100%; justify-content:center; padding:9px 14px; font-size:0.82rem;">
+            Сохранить закладку на этом месте
+          </button>
+        </div>
+      ` : `<p style="font-family:var(--font-sans); font-size:0.82rem; color:var(--text-muted); margin-top:0;">Откройте любую главу, чтобы поставить закладку с личной заметкой.</p>`;
+
+      const listHtml = state.bookmarks.length ? state.bookmarks.map((bm, idx) => `
+        <div class="bm-item">
+          <div class="bm-item-head">
+            <a class="bm-item-title" href="#${bm.slug}" data-bm-jump="${idx}">
+              ${bm.roman === 'Эпилог' ? 'Эпилог' : 'Гл. ' + escapeHtml(bm.roman)} · ${escapeHtml(bm.title)}
+            </a>
+            <button type="button" class="bm-del" data-bm-del="${idx}" aria-label="Удалить закладку">×</button>
+          </div>
+          <div class="bm-item-meta">${escapeHtml(bm.date || '')} · позиция ${Math.round((bm.ratio || 0) * 100)}%</div>
+          ${bm.note ? `<p class="bm-item-note">«${escapeHtml(bm.note)}»</p>` : ''}
+        </div>
+      `).join('') : `<p style="font-family:var(--font-sans); font-size:0.84rem; color:var(--text-muted);">Сохранённых закладок пока нет.</p>`;
+
+      body.innerHTML = addBox + `<div class="drawer-section-label">Сохранённые (${state.bookmarks.length})</div>` + listHtml;
+
+      const saveBtn = document.getElementById('saveBmWithNote');
+      if (saveBtn && ch) {
+        saveBtn.addEventListener('click', () => {
+          const note = document.getElementById('bmNoteInput').value.trim();
+          const max = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+          const ratio = max > 0 ? window.scrollY / max : 0;
+          state.bookmarks = state.bookmarks.filter(b => b.slug !== ch.slug);
+          state.bookmarks.unshift({
+            slug: ch.slug,
+            title: ch.title,
+            roman: ch.roman,
+            ratio,
+            note,
+            date: new Date().toLocaleDateString('ru-RU')
+          });
+          saveState();
+          updateBmBadge();
+          renderBookmarksDrawer();
+          if (findChapter(currentRoute)) renderChapter(ch);
+          notify('Закладка сохранена');
+        });
+      }
+
+      body.querySelectorAll('[data-bm-del]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.bookmarks.splice(Number(btn.dataset.bmDel), 1);
+          saveState();
+          updateBmBadge();
+          renderBookmarksDrawer();
+          if (findChapter(currentRoute)) renderChapter(findChapter(currentRoute));
+        });
+      });
+
+      body.querySelectorAll('[data-bm-jump]').forEach(link => {
+        link.addEventListener('click', e => {
+          const bm = state.bookmarks[Number(link.dataset.bmJump)];
+          if (!bm) return;
+          e.preventDefault();
+          state.lastPos = { slug: bm.slug, ratio: bm.ratio || 0 };
+          saveState();
+          closeAllOverlays();
+          if (location.hash === '#' + bm.slug) {
+            route(true);
+          } else {
+            location.hash = '#' + bm.slug;
+          }
+        });
+      });
+    }
+
+    /* =====================================================================
+       БОКОВОЕ ОГЛАВЛЕНИЕ
+       ===================================================================== */
+
+    function renderTocDrawer() {
+      const body = document.getElementById('tocDrawerBody');
+      const html = `
+        <a class="drawer-nav-item ${currentRoute === 'index.html' ? 'active' : ''}" href="#index.html">
+          <span>Титульный лист и оглавление</span>
+        </a>
+        ${PARTS.map(part => `
+          <div class="drawer-section-label">${escapeHtml(part.title)}</div>
+          ${CHAPTERS.filter(c => c.part === part.id).map(c => `
+            <a class="drawer-nav-item ${currentRoute === c.slug ? 'active' : ''}" href="#${c.slug}">
+              <span>${c.roman === 'Эпилог' ? 'Эпилог.' : c.roman + '.'} ${escapeHtml(c.title)}</span>
+              ${state.read.includes(c.slug) ? '<span class="check">✓</span>' : ''}
+            </a>
+          `).join('')}
+        `).join('')}
+        <div class="drawer-section-label">Справочный аппарат</div>
+        <a class="drawer-nav-item ${currentRoute === 'personazhi.html' ? 'active' : ''}" href="#personazhi.html"><span>Герои и места</span></a>
+        <a class="drawer-nav-item ${currentRoute === 'hronologiya.html' ? 'active' : ''}" href="#hronologiya.html"><span>Хронология</span></a>
+        <a class="drawer-nav-item ${currentRoute === 'o-knige.html' ? 'active' : ''}" href="#o-knige.html"><span>Об издании</span></a>
+      `;
+      body.innerHTML = html;
+    }
+
+    /* =====================================================================
+       ПОЛНОТЕКСТОВЫЙ ПОИСК
+       ===================================================================== */
+
+    function highlightSnippet(text, query) {
+      const lower = text.toLowerCase();
+      const idx = lower.indexOf(query);
+      if (idx === -1) return escapeHtml(text.slice(0, 140)) + (text.length > 140 ? '…' : '');
+      const start = Math.max(0, idx - 46);
+      const end = Math.min(text.length, idx + query.length + 74);
+      const prefix = start > 0 ? '…' : '';
+      const suffix = end < text.length ? '…' : '';
+      const before = escapeHtml(text.slice(start, idx));
+      const match = escapeHtml(text.slice(idx, idx + query.length));
+      const after = escapeHtml(text.slice(idx + query.length, end));
+      return `${prefix}${before}<mark>${match}</mark>${after}${suffix}`;
+    }
+
+    function runSearch(rawQuery) {
+      const resultsEl = document.getElementById('searchResults');
+      const q = rawQuery.trim().toLowerCase();
+      if (q.length < 2) {
+        resultsEl.innerHTML = `<p style="font-family:var(--font-sans); font-size:0.84rem; color:var(--text-muted); margin:6px 4px;">Введите хотя бы две буквы — например, «Бистрица», «Уитби», «зеркало» или «Ренфилд».</p>`;
+        return;
+      }
+
+      const hits = [];
+
+      CHAPTERS.forEach(ch => {
+        const plainBlocks = ch.blocks.map(b => stripInlineTokens(b.text || '')).join(' ');
+        const fnText = Object.values(ch.footnotes || {}).join(' ');
+        const full = `${ch.title} ${ch.subtitle} ${ch.source} ${plainBlocks} ${fnText}`;
+        if (full.toLowerCase().includes(q)) {
+          const snipSrc = plainBlocks.toLowerCase().includes(q)
+            ? plainBlocks
+            : fnText.toLowerCase().includes(q) ? fnText : ch.subtitle;
+          hits.push({
+            href: '#' + ch.slug,
+            kind: ch.roman === 'Эпилог' ? 'Послесловие' : `Глава ${ch.roman}`,
+            title: ch.title,
+            snip: highlightSnippet(snipSrc, q)
+          });
+        }
+      });
+
+      CHARACTERS.forEach(item => {
+        const full = `${item.name} ${item.role} ${item.desc}`;
+        if (full.toLowerCase().includes(q)) {
+          hits.push({
+            href: `#personazhi.html?id=${item.id}`,
+            kind: `Словарь · ${item.cat}`,
+            title: item.name,
+            snip: highlightSnippet(item.desc, q)
+          });
+        }
+      });
+
+      CHRONOLOGY.forEach(ev => {
+        const full = `${ev.date} ${ev.src} ${ev.text}`;
+        if (full.toLowerCase().includes(q)) {
+          hits.push({
+            href: `#${ev.slug}`,
+            kind: `Хронология · ${ev.date}`,
+            title: ev.src,
+            snip: highlightSnippet(ev.text, q)
+          });
+        }
+      });
+
+      resultsEl.innerHTML = hits.length ? hits.slice(0, 24).map(h => `
+        <a class="search-hit" href="${h.href}">
+          <div class="search-hit-kind">${escapeHtml(h.kind)}</div>
+          <div class="search-hit-title">${escapeHtml(h.title)}</div>
+          <div class="search-hit-snip">${h.snip}</div>
+        </a>
+      `).join('') : `<p style="font-family:var(--font-sans); font-size:0.86rem; color:var(--text-muted); margin:10px 4px;">По запросу «${escapeHtml(rawQuery)}» ничего не найдено.</p>`;
+    }
+
+    /* =====================================================================
+       УПРАВЛЕНИЕ ПАНЕЛЯМИ И СОБЫТИЯМИ
+       ===================================================================== */
+
+    const backdrop = document.getElementById('backdrop');
+    const tocDrawer = document.getElementById('tocDrawer');
+    const bmDrawer = document.getElementById('bmDrawer');
+    const settingsPopover = document.getElementById('settingsPopover');
+    const searchModal = document.getElementById('searchModal');
+    const fnToast = document.getElementById('fnToast');
+
+    function closeAllOverlays() {
+      backdrop.classList.remove('open');
+      tocDrawer.classList.remove('open');
+      bmDrawer.classList.remove('open');
+      settingsPopover.classList.remove('open');
+      searchModal.classList.remove('open');
+      document.getElementById('btnSettings').setAttribute('aria-expanded', 'false');
+    }
+
+    document.getElementById('btnTocDrawer').addEventListener('click', () => {
+      const open = tocDrawer.classList.contains('open');
+      closeAllOverlays();
+      if (!open) {
+        renderTocDrawer();
+        tocDrawer.classList.add('open');
+        backdrop.classList.add('open');
+      }
+    });
+
+    document.getElementById('btnBookmarkDrawer').addEventListener('click', () => {
+      const open = bmDrawer.classList.contains('open');
+      closeAllOverlays();
+      if (!open) {
+        renderBookmarksDrawer();
+        bmDrawer.classList.add('open');
+        backdrop.classList.add('open');
+      }
+    });
+
+    document.getElementById('btnSettings').addEventListener('click', e => {
+      e.stopPropagation();
+      const open = settingsPopover.classList.contains('open');
+      closeAllOverlays();
+      if (!open) {
+        settingsPopover.classList.add('open');
+        document.getElementById('btnSettings').setAttribute('aria-expanded', 'true');
+      }
+    });
+
+    document.getElementById('btnSearch').addEventListener('click', () => {
+      closeAllOverlays();
+      searchModal.classList.add('open');
+      backdrop.classList.add('open');
+      const input = document.getElementById('searchInput');
+      runSearch(input.value);
+      setTimeout(() => input.focus(), 40);
+    });
+
+    document.getElementById('closeTocDrawer').addEventListener('click', closeAllOverlays);
+    document.getElementById('closeBmDrawer').addEventListener('click', closeAllOverlays);
+    document.getElementById('closeSearchModal').addEventListener('click', closeAllOverlays);
+    backdrop.addEventListener('click', closeAllOverlays);
+    document.getElementById('fnToastClose').addEventListener('click', () => fnToast.classList.remove('open'));
+
+    settingsPopover.addEventListener('click', e => e.stopPropagation());
+    document.addEventListener('click', () => {
+      if (settingsPopover.classList.contains('open')) {
+        settingsPopover.classList.remove('open');
+        document.getElementById('btnSettings').setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    document.getElementById('searchInput').addEventListener('input', e => runSearch(e.target.value));
+
+    /* Настройки */
+    document.querySelectorAll('[data-set-theme]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.theme = btn.dataset.setTheme;
+        applyPrefs();
+        saveState();
+      });
+    });
+
+    document.querySelectorAll('[data-set-font]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.font = btn.dataset.setFont;
+        applyPrefs();
+        saveState();
+      });
+    });
+
+    document.querySelectorAll('[data-set-leading]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.leading = btn.dataset.setLeading;
+        applyPrefs();
+        saveState();
+      });
+    });
+
+    document.querySelectorAll('[data-set-measure]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.measure = btn.dataset.setMeasure;
+        applyPrefs();
+        saveState();
+      });
+    });
+
+    document.getElementById('fontDec').addEventListener('click', () => {
+      state.fontSize = Math.max(15, state.fontSize - 1);
+      applyPrefs();
+      saveState();
+    });
+
+    document.getElementById('fontInc').addEventListener('click', () => {
+      state.fontSize = Math.min(25, state.fontSize + 1);
+      applyPrefs();
+      saveState();
+    });
+
+    /* Примечания по клику */
+    appMain.addEventListener('click', e => {
+      const ref = e.target.closest('.fn-ref');
+      if (!ref) return;
+      const ch = findChapter(ref.dataset.fnSlug);
+      const id = ref.dataset.fnId;
+      if (!ch || !ch.footnotes || !ch.footnotes[id]) return;
+      document.getElementById('fnToastTitle').textContent = `Примечание ${id}`;
+      document.getElementById('fnToastText').textContent = ch.footnotes[id];
+      fnToast.classList.add('open');
+    });
+
+    /* Клавиатурные сокращения */
+    document.addEventListener('keydown', e => {
+      const tag = (e.target.tagName || '').toLowerCase();
+      const typing = tag === 'input' || tag === 'textarea';
+
+      if (e.key === 'Escape') {
+        closeAllOverlays();
+        fnToast.classList.remove('open');
+        return;
+      }
+
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        document.getElementById('btnSearch').click();
+        return;
+      }
+
+      if (typing) return;
+
+      if (e.key === '/') {
+        e.preventDefault();
+        document.getElementById('btnSearch').click();
+      } else if (e.key.toLowerCase() === 'o' || e.key.toLowerCase() === 'щ') {
+        document.getElementById('btnTocDrawer').click();
+      } else if (e.key.toLowerCase() === 'b' || e.key.toLowerCase() === 'и') {
+        const ch = findChapter(currentRoute);
+        if (ch) {
+          quickToggleBookmark(ch);
+          renderChapter(ch);
+        }
+      } else if (e.key.toLowerCase() === 't' || e.key.toLowerCase() === 'е') {
+        const order = ['paper', 'sepia', 'night'];
+        state.theme = order[(order.indexOf(state.theme) + 1) % order.length];
+        applyPrefs();
+        saveState();
+        const names = { paper: 'Бумага', sepia: 'Сепия', night: 'Ночь' };
+        notify('Тема: ' + names[state.theme]);
+      } else if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+        const idx = CHAPTERS.findIndex(c => c.slug === currentRoute);
+        if (idx === -1) return;
+        const target = e.key === 'ArrowRight' ? CHAPTERS[idx + 1] : CHAPTERS[idx - 1];
+        if (target) location.hash = '#' + target.slug;
+      }
+    });
+
+    window.addEventListener('scroll', updateScrollProgress, { passive: true });
+    window.addEventListener('hashchange', () => {
+      fnToast.classList.remove('open');
+      const shouldRestore = restoreNextRoute;
+      restoreNextRoute = false;
+      route(shouldRestore);
+    });
+
+    /* Запуск */
+    applyPrefs();
+    route(true);
+  })();
+  </script>
+</body>
+</html>
