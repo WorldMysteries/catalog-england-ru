@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="view-transition" content="same-origin">
+  <title>Закладки и прогресс чтения — Скотный двор</title>
+  <meta name="description" content="Личные закладки и отметки прочитанных глав издания «Скотный двор» Джорджа Оруэлла.">
+  <script>
+    (function () {
+      try {
+        var p = JSON.parse(localStorage.getItem("af_prefs_v1") || "{}");
+        if (p.theme) document.documentElement.setAttribute("data-theme", p.theme);
+        if (p.font) document.documentElement.setAttribute("data-font", p.font);
+        if (p.leading) document.documentElement.setAttribute("data-leading", p.leading);
+        if (p.align) document.documentElement.setAttribute("data-align", p.align);
+        if (p.fontSize) document.documentElement.style.setProperty("--font-size", p.fontSize + "px");
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;0,7..72,700;1,7..72,400;1,7..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/book.css">
+</head>
+<body data-page="zakladki">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <a class="nav-btn" href="index.html">← <span class="hide-xs">Оглавление</span></a>
+        <button type="button" class="nav-btn" id="btn-toc" aria-label="Список глав">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+        </button>
+      </div>
+      <div class="topbar-center">Закладки</div>
+      <div class="topbar-right">
+        <button type="button" class="nav-btn" id="btn-settings" aria-haspopup="dialog" aria-expanded="false">
+          <span style="font-family:var(--font-serif);font-size:15px;font-weight:600;">Аа</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-wide">
+    <header class="chapter-header" style="text-align:left;padding-bottom:22px;margin-bottom:24px;">
+      <p class="chapter-kicker">Личная полка</p>
+      <h1 class="chapter-title">Закладки и прогресс чтения</h1>
+      <p class="chapter-subtitle" style="margin-bottom:0;">Все отметки и выбранное оформление хранятся прямо в вашем браузере и не передаются на серверы.</p>
+    </header>
+
+    <section>
+      <h2 class="index-group-title" style="margin-top:0;">Прочитанные разделы</h2>
+      <p id="bm-summary-text" style="font-family:var(--font-sans);font-size:14px;color:var(--muted);margin:0;">Завершено разделов: 0 из 11.</p>
+      <div class="bm-progress-grid" id="bm-progress-grid"></div>
+    </section>
+
+    <section>
+      <h2 class="index-group-title">Сохранённые закладки</h2>
+      <div id="bm-list"></div>
+    </section>
+
+    <section style="margin-top:40px;padding-top:24px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-family:var(--font-sans);font-size:13px;color:var(--muted);">
+      <span>Вы можете в любой момент очистить всю историю чтения.</span>
+      <button type="button" class="btn-secondary" id="btn-reset-progress">Сбросить прогресс и закладки</button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <nav class="footer-nav" aria-label="Разделы издания">
+      <a href="index.html">Оглавление</a>
+      <a href="glava-1.html">Начать чтение</a>
+      <a href="zapovedi.html">Семь заповедей</a>
+      <a href="personazhi.html">Герои и места</a>
+      <a href="posleslovie.html">Послесловие</a>
+      <a href="o-knige.html">О книге</a>
+    </nav>
+  </footer>
+
+  <script src="js/book.js" defer></script>
+</body>
+</html>

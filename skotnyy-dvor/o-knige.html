@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="view-transition" content="same-origin">
+  <title>О повести и об издании — Скотный двор</title>
+  <meta name="description" content="Об авторе Джордже Оруэлле, жанре политической притчи и особенностях этого многостраничного издания «Скотного двора».">
+  <script>
+    (function () {
+      try {
+        var p = JSON.parse(localStorage.getItem("af_prefs_v1") || "{}");
+        if (p.theme) document.documentElement.setAttribute("data-theme", p.theme);
+        if (p.font) document.documentElement.setAttribute("data-font", p.font);
+        if (p.leading) document.documentElement.setAttribute("data-leading", p.leading);
+        if (p.align) document.documentElement.setAttribute("data-align", p.align);
+        if (p.fontSize) document.documentElement.style.setProperty("--font-size", p.fontSize + "px");
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;0,7..72,700;1,7..72,400;1,7..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/book.css">
+</head>
+<body data-page="o-knige">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <a class="nav-btn" href="index.html">← <span class="hide-xs">Оглавление</span></a>
+        <button type="button" class="nav-btn" id="btn-toc" aria-label="Список глав">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+        </button>
+      </div>
+      <div class="topbar-center">О книге</div>
+      <div class="topbar-right">
+        <button type="button" class="nav-btn" id="btn-settings" aria-haspopup="dialog" aria-expanded="false">
+          <span style="font-family:var(--font-serif);font-size:15px;font-weight:600;">Аа</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="reader-article">
+    <header class="chapter-header" style="text-align:left;padding-bottom:22px;margin-bottom:28px;">
+      <p class="chapter-kicker">Справочный раздел</p>
+      <h1 class="chapter-title">О повести и об издании</h1>
+      <p class="chapter-subtitle" style="margin-bottom:0;">Биография Джорджа Оруэлла, природа сказки-притчи и пояснения к этой читалке.</p>
+    </header>
+
+    <div class="chapter-body">
+      <h2>Автор</h2>
+      <p class="no-indent">
+        Джордж Оруэлл (настоящее имя — Эрик Артур Блэр, 1903–1950) родился в Индии в семье чиновника, учился в Итоне, пять лет прослужил в колониальной полиции Бирмы, добровольцем воевал в Испании и стал одним из самых честных и беспощадных эссеистов XX века. Его творчество выросло из острого чувства социальной несправедливости и ненависти к любому вранью, которым власть прикрывает насилие.
+      </p>
+
+      <h2>Жанр: сказка для взрослых</h2>
+      <p class="no-indent">
+        Оруэлл намеренно выбрал жанр старинной басни о животных — той самой, какой писали Эзоп, Лафонтен и Свифт. Простодушный тон, ясная композиция и короткие выразительные сцены делают книгу прозрачной даже для юного читателя, однако за мягкой формой скрывается суровая политическая драма о перерождении идеалов, о власти слова над памятью и о цене покорного молчания.
+      </p>
+
+      <h2>Как устроено это издание</h2>
+      <p class="no-indent">
+        Перед вами многостраничное книжное издание в десяти главах с послесловием, построенное так, чтобы читать было спокойно и удобно на любом экране — от телефона до настольного монитора:
+      </p>
+      <ul style="padding-left:1.3em;margin:0 0 1.4em;color:var(--ink-soft);">
+        <li style="margin-bottom:6px;">три цветовые темы оформления — <em>Бумага</em>, <em>Сепия</em> и <em>Ночь</em>;</li>
+        <li style="margin-bottom:6px;">тонкая настройка размера шрифта, гарнитуры (антиква или гротеск), межстрочного интервала и выключки строк;</li>
+        <li style="margin-bottom:6px;">раскрывающиеся примечания с историческими параллелями — по щелчку на номер на полях или сразу все кнопкой «Примечания» в верхней панели;</li>
+        <li style="margin-bottom:6px;">лента прогресса вверху страницы, запоминание места чтения, отметка прочитанных глав и личные закладки;</li>
+        <li style="margin-bottom:6px;">управление с клавиатуры: стрелки <strong>←</strong> и <strong>→</strong> перелистывают главы, а клавиша <strong>B</strong> ставит или снимает закладку.</li>
+      </ul>
+
+      <h2>Примечание о тексте</h2>
+      <p class="no-indent">
+        Страницы этого издания представляют собой подробное литературное изложение всех десяти глав повести с ключевыми сценами, подлинными мотивами, репликами героев и редакционными комментариями, сверенными с оригинальным английским изданием 1945 года. Все ваши настройки, прочитанные разделы и закладки сохраняются исключительно в памяти вашего браузера.
+      </p>
+    </div>
+
+    <section class="chapter-endnotes">
+      <nav class="chapter-pager" aria-label="Навигация">
+        <a class="pager-link prev" href="index.html">
+          <span class="pager-dir">← Оглавление</span>
+          <span class="pager-title">Вернуться к списку глав</span>
+        </a>
+        <a class="pager-link next" href="glava-1.html">
+          <span class="pager-dir">Начать чтение →</span>
+          <span class="pager-title">I. Сон Старого Майора</span>
+        </a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <nav class="footer-nav" aria-label="Разделы издания">
+      <a href="index.html">Оглавление</a>
+      <a href="zapovedi.html">Семь заповедей</a>
+      <a href="personazhi.html">Герои и места</a>
+      <a href="posleslovie.html">Послесловие</a>
+      <a href="zakladki.html">Закладки</a>
+    </nav>
+  </footer>
+
+  <script src="js/book.js" defer></script>
+</body>
+</html>

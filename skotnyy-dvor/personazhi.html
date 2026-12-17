@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="view-transition" content="same-origin">
+  <title>Действующие лица и места — Скотный двор</title>
+  <meta name="description" content="Словарь героев, исторических параллелей и мест действия повести Джорджа Оруэлла «Скотный двор».">
+  <script>
+    (function () {
+      try {
+        var p = JSON.parse(localStorage.getItem("af_prefs_v1") || "{}");
+        if (p.theme) document.documentElement.setAttribute("data-theme", p.theme);
+        if (p.font) document.documentElement.setAttribute("data-font", p.font);
+        if (p.leading) document.documentElement.setAttribute("data-leading", p.leading);
+        if (p.align) document.documentElement.setAttribute("data-align", p.align);
+        if (p.fontSize) document.documentElement.style.setProperty("--font-size", p.fontSize + "px");
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;0,7..72,700;1,7..72,400;1,7..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/book.css">
+</head>
+<body data-page="personazhi">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <a class="nav-btn" href="index.html">← <span class="hide-xs">Оглавление</span></a>
+        <button type="button" class="nav-btn" id="btn-toc" aria-label="Список глав">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+        </button>
+      </div>
+      <div class="topbar-center">Герои и места</div>
+      <div class="topbar-right">
+        <button type="button" class="nav-btn" id="btn-settings" aria-haspopup="dialog" aria-expanded="false">
+          <span style="font-family:var(--font-serif);font-size:15px;font-weight:600;">Аа</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-wide">
+    <header class="chapter-header" style="text-align:left;padding-bottom:22px;margin-bottom:20px;">
+      <p class="chapter-kicker">Справочник издания</p>
+      <h1 class="chapter-title">Действующие лица и места</h1>
+      <p class="chapter-subtitle" style="margin-bottom:0;">Краткий путеводитель по всем персонажам, сословиям фермы и соседним владениям с переходами к главам.</p>
+    </header>
+
+    <div class="filter-bar">
+      <input type="search" id="char-search" class="search-input" placeholder="Поиск по имени или описанию…" aria-label="Поиск героя">
+      <button type="button" class="filter-chip is-active" data-char-filter="all">Все</button>
+      <button type="button" class="filter-chip" data-char-filter="pigs">Свиньи</button>
+      <button type="button" class="filter-chip" data-char-filter="animals">Звери</button>
+      <button type="button" class="filter-chip" data-char-filter="humans">Люди</button>
+      <button type="button" class="filter-chip" data-char-filter="places">Места</button>
+    </div>
+
+    <section data-char-section="pigs">
+      <h2 class="index-group-title">Свиньи — идеологи и правители</h2>
+      <div class="char-grid">
+        <article class="char-card" id="major" data-group="pigs">
+          <div class="char-head">
+            <h3 class="char-name">Старый Майор</h3>
+            <span class="char-role">Уиллингдонский Красавец</span>
+          </div>
+          <p class="char-desc">Мудрый двенадцатилетний боров, увидевший сон о свободе без человека. Произносит пророческую речь в большом амбаре, передаёт зверям песню «Звери Англии» и умирает за три дня до начала подготовки к бунту.</p>
+          <div class="char-links"><a class="char-link" href="glava-1.html">Глава I</a><a class="char-link" href="glava-2.html">Глава II</a><a class="char-link" href="glava-10.html">Глава X</a></div>
+        </article>
+        <article class="char-card" id="napoleon" data-group="pigs">
+          <div class="char-head">
+            <h3 class="char-name">Наполеон</h3>
+            <span class="char-role">Единоличный вождь</span>
+          </div>
+          <p class="char-desc">Крупный угрюмый беркширский хряк, не блещущий красноречием, но умеющий добиваться своего тихой настойчивостью. Тайно выращивает девятерых псов, изгоняет Снежка, упраздняет собрания, переписывает прошлое и в финале садится за карточный стол с людьми.</p>
+          <div class="char-links"><a class="char-link" href="glava-2.html">Глава II</a><a class="char-link" href="glava-5.html">Глава V</a><a class="char-link" href="glava-7.html">Глава VII</a><a class="char-link" href="glava-10.html">Глава X</a></div>
+        </article>
+        <article class="char-card" id="snowball" data-group="pigs">
+          <div class="char-head">
+            <h3 class="char-name">Снежок</h3>
+            <span class="char-role">Организатор и изгнанник</span>
+          </div>
+          <p class="char-desc">Красноречивый и изобретательный боров. Пишет Семь заповедей на стене, придумывает флаг, командует обороной в Битве у коровника и чертит план ветряной мельницы. Изгнан псами Наполеона и превращён в мифического «врага народа».</p>
+          <div class="char-links"><a class="char-link" href="glava-2.html">Глава II</a><a class="char-link" href="glava-3.html">Глава III</a><a class="char-link" href="glava-4.html">Глава IV</a><a class="char-link" href="glava-5.html">Глава V</a></div>
+        </article>
+        <article class="char-card" id="squealer" data-group="pigs">
+          <div class="char-head">
+            <h3 class="char-name">Визгун</h3>
+            <span class="char-role">Голос власти</span>
+          </div>
+          <p class="char-desc">Шустрый поросёнок с живыми глазками и пронзительным голосом, про которого говорили, что он способен «белое выдать за чёрное». Оправдывает любые привилегии свиней, пугает всех возвращением Джонса и ночами переписывает краской заповеди на стене амбара.</p>
+          <div class="char-links"><a class="char-link" href="glava-2.html">Глава II</a><a class="char-link" href="glava-3.html">Глава III</a><a class="char-link" href="glava-6.html">Глава VI</a><a class="char-link" href="glava-8.html">Глава VIII</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section data-char-section="animals">
+      <h2 class="index-group-title">Лошади, псы и обитатели двора</h2>
+      <div class="char-grid">
+        <article class="char-card" id="boxer" data-group="animals">
+          <div class="char-head">
+            <h3 class="char-name">Боксёр</h3>
+            <span class="char-role">Конь-тяжеловоз</span>
+          </div>
+          <p class="char-desc">Огромный, добрый и преданный труженик, на плечах которого держится весь урожай и стройка мельницы. Его два девиза — «Я буду работать ещё больше» и «Наполеон всегда прав». Когда силы его иссякают, свиньи продают старого коня живодёру.</p>
+          <div class="char-links"><a class="char-link" href="glava-1.html">Глава I</a><a class="char-link" href="glava-3.html">Глава III</a><a class="char-link" href="glava-4.html">Глава IV</a><a class="char-link" href="glava-9.html">Глава IX</a></div>
+        </article>
+        <article class="char-card" id="clover" data-group="animals">
+          <div class="char-head">
+            <h3 class="char-name">Кловер</h3>
+            <span class="char-role">Материнская совесть двора</span>
+          </div>
+          <p class="char-desc">Добрая степенная кобыла, укрывающая утят своей ногой. Одной из первых чувствует подмену на стене амбара и скорбит на холме после показательных казней, не умея выразить словами, что мечта Старого Майора предана.</p>
+          <div class="char-links"><a class="char-link" href="glava-1.html">Глава I</a><a class="char-link" href="glava-6.html">Глава VI</a><a class="char-link" href="glava-7.html">Глава VII</a><a class="char-link" href="glava-10.html">Глава X</a></div>
+        </article>
+        <article class="char-card" id="benjamin" data-group="animals">
+          <div class="char-head">
+            <h3 class="char-name">Бенджамин</h3>
+            <span class="char-role">Старый осёл</span>
+          </div>
+          <p class="char-desc">Самое старое и неразговорчивое существо на ферме. Умеет читать не хуже свиней, с самого начала понимает, что новая власть ничем не лучше прежней, но молчит из убеждения, что жизнь неизменна. Лишь при виде фургона живодёра впервые срывается с места.</p>
+          <div class="char-links"><a class="char-link" href="glava-1.html">Глава I</a><a class="char-link" href="glava-3.html">Глава III</a><a class="char-link" href="glava-9.html">Глава IX</a><a class="char-link" href="glava-10.html">Глава X</a></div>
+        </article>
+        <article class="char-card" id="mollie" data-group="animals">
+          <div class="char-head">
+            <h3 class="char-name">Молли</h3>
+            <span class="char-role">Белоснежная кобылка</span>
+          </div>
+          <p class="char-desc">Легкомысленная любительница сахара и цветных ленточек в гриве. Боится выстрелов, отлынивает от труда и в конце концов сбегает в соседнее владение за сытой и нарядной службой.</p>
+          <div class="char-links"><a class="char-link" href="glava-1.html">Глава I</a><a class="char-link" href="glava-2.html">Глава II</a><a class="char-link" href="glava-5.html">Глава V</a></div>
+        </article>
+        <article class="char-card" id="muriel" data-group="animals">
+          <div class="char-head">
+            <h3 class="char-name">Мюриель</h3>
+            <span class="char-role">Белая коза</span>
+          </div>
+          <p class="char-desc">Умеет хорошо читать и несколько раз по просьбе Кловер вслух разбирает новые, тайно дописанные слова в заповедях на стене амбара.</p>
+          <div class="char-links"><a class="char-link" href="glava-1.html">Глава I</a><a class="char-link" href="glava-6.html">Глава VI</a><a class="char-link" href="glava-7.html">Глава VII</a><a class="char-link" href="glava-8.html">Глава VIII</a></div>
+        </article>
+        <article class="char-card" id="moses" data-group="animals">
+          <div class="char-head">
+            <h3 class="char-name">Ворон Моисей</h3>
+            <span class="char-role">Вестник Леденцовой горы</span>
+          </div>
+          <p class="char-desc">Ручной ворон мистера Джонса, рассказывающий о прекрасной стране за облаками, где круглый год воскресенье и цветёт клевер. После бунта исчезает, но в главе IX возвращается и получает от свиней ежедневную кружку пива.</p>
+          <div class="char-links"><a class="char-link" href="glava-1.html">Глава I</a><a class="char-link" href="glava-2.html">Глава II</a><a class="char-link" href="glava-9.html">Глава IX</a></div>
+        </article>
+        <article class="char-card" id="dogs" data-group="animals">
+          <div class="char-head">
+            <h3 class="char-name">Девять псов Наполеона</h3>
+            <span class="char-role">Тайная стража</span>
+          </div>
+          <p class="char-desc">Щенки Джесси и Блюбелл, отнятые у матерей и воспитанные в тайне на чердаке. Вырастая в свирепых сторожевых зверей, они изгоняют Снежка, охраняют вождя и приводят в исполнение приговоры во дворе.</p>
+          <div class="char-links"><a class="char-link" href="glava-3.html">Глава III</a><a class="char-link" href="glava-5.html">Глава V</a><a class="char-link" href="glava-7.html">Глава VII</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section data-char-section="humans">
+      <h2 class="index-group-title">Люди</h2>
+      <div class="char-grid">
+        <article class="char-card" id="jones" data-group="humans">
+          <div class="char-head">
+            <h3 class="char-name">Мистер Джонс</h3>
+            <span class="char-role">Прежний хозяин</span>
+          </div>
+          <p class="char-desc">Некогда крепкий фермер, впоследствии опустившийся и запивший. Забывает задать корм скоту в Иванов день, что и вызывает Восстание. Его именем свиньи годами пугают животных, пресекая всякий ропот.</p>
+          <div class="char-links"><a class="char-link" href="glava-1.html">Глава I</a><a class="char-link" href="glava-2.html">Глава II</a><a class="char-link" href="glava-4.html">Глава IV</a></div>
+        </article>
+        <article class="char-card" id="pilkington" data-group="humans">
+          <div class="char-head">
+            <h3 class="char-name">Мистер Пилкингтон</h3>
+            <span class="char-role">Хозяин «Лисьей рощи»</span>
+          </div>
+          <p class="char-desc">Старомодный добродушный помещик-рыболов, вечно враждующий с Фредериком. В десятой главе приезжает на дружеский пир в дом фермера и ссорится с Наполеоном из-за лишнего туза пик.</p>
+          <div class="char-links"><a class="char-link" href="glava-4.html">Глава IV</a><a class="char-link" href="glava-8.html">Глава VIII</a><a class="char-link" href="glava-10.html">Глава X</a></div>
+        </article>
+        <article class="char-card" id="frederick" data-group="humans">
+          <div class="char-head">
+            <h3 class="char-name">Мистер Фредерик</h3>
+            <span class="char-role">Хозяин «Пинчфилда»</span>
+          </div>
+          <p class="char-desc">Жёсткий, хищный и расчётливый сосед. Покупает у Наполеона штабель леса за фальшивые банкноты и на следующий день нападает на ферму, взрывая каменную ветряную мельницу.</p>
+          <div class="char-links"><a class="char-link" href="glava-4.html">Глава IV</a><a class="char-link" href="glava-8.html">Глава VIII</a></div>
+        </article>
+        <article class="char-card" id="whymper" data-group="humans">
+          <div class="char-head">
+            <h3 class="char-name">Мистер Уимпер</h3>
+            <span class="char-role">Посредник из Уиллингдона</span>
+          </div>
+          <p class="char-desc">Пронырливый стряпчий с бакенбардами, через которого «Скотный двор» ведёт торговлю с людьми. Его легко вводят в заблуждение, показывая песок, присыпанный тонким слоем зерна.</p>
+          <div class="char-links"><a class="char-link" href="glava-6.html">Глава VI</a><a class="char-link" href="glava-7.html">Глава VII</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section data-char-section="places">
+      <h2 class="index-group-title">Места действия</h2>
+      <div class="char-grid">
+        <article class="char-card" data-group="places">
+          <div class="char-head">
+            <h3 class="char-name">«Помещичья ферма» / «Скотный двор»</h3>
+            <span class="char-role">Главное пространство</span>
+          </div>
+          <p class="char-desc">Старинное английское хозяйство близ городка Уиллингдон. После изгнания Джонса меняет название на «Скотный двор», а в финале вновь возвращается к прежнему имени.</p>
+          <div class="char-links"><a class="char-link" href="glava-2.html">Глава II</a><a class="char-link" href="glava-10.html">Глава X</a></div>
+        </article>
+        <article class="char-card" data-group="places">
+          <div class="char-head">
+            <h3 class="char-name">Большой амбар</h3>
+            <span class="char-role">Сцена собраний и закона</span>
+          </div>
+          <p class="char-desc">Здесь при свете фонаря произносит речь Старый Майор, здесь же на тёмной просмоленной стене выводят Семь заповедей — и здесь же они исчезают под слоем белил.</p>
+          <div class="char-links"><a class="char-link" href="glava-1.html">Глава I</a><a class="char-link" href="zapovedi.html">Хроника заповедей</a></div>
+        </article>
+        <article class="char-card" data-group="places">
+          <div class="char-head">
+            <h3 class="char-name">Холм ветряной мельницы</h3>
+            <span class="char-role">Символ обещанного будущего</span>
+          </div>
+          <p class="char-desc">Самая высокая точка фермы. Мельницу строят трижды: первую сносит ноябрьская буря, вторую взрывает Фредерик, а третья приносит прибыль лишь свиньям.</p>
+          <div class="char-links"><a class="char-link" href="glava-5.html">Глава V</a><a class="char-link" href="glava-6.html">Глава VI</a><a class="char-link" href="glava-8.html">Глава VIII</a></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <nav class="footer-nav" aria-label="Разделы издания">
+      <a href="index.html">Оглавление</a>
+      <a href="glava-1.html">Начать чтение</a>
+      <a href="zapovedi.html">Семь заповедей</a>
+      <a href="posleslovie.html">Послесловие</a>
+      <a href="o-knige.html">О книге</a>
+      <a href="zakladki.html">Закладки</a>
+    </nav>
+  </footer>
+
+  <script src="js/book.js" defer></script>
+</body>
+</html>

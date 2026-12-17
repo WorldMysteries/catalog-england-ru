@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="view-transition" content="same-origin">
+  <title>Скотный двор — Джордж Оруэлл</title>
+  <meta name="description" content="Многостраничное литературное издание повести-притчи Джорджа Оруэлла «Скотный двор» (1945): десять глав, послесловие, хроника подмены Семи заповедей, словарь героев и закладочная книга.">
+  <script>
+    (function () {
+      try {
+        var p = JSON.parse(localStorage.getItem("af_prefs_v1") || "{}");
+        if (p.theme) document.documentElement.setAttribute("data-theme", p.theme);
+        if (p.font) document.documentElement.setAttribute("data-font", p.font);
+        if (p.leading) document.documentElement.setAttribute("data-leading", p.leading);
+        if (p.align) document.documentElement.setAttribute("data-align", p.align);
+        if (p.fontSize) document.documentElement.style.setProperty("--font-size", p.fontSize + "px");
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;0,7..72,700;1,7..72,400;1,7..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/book.css">
+</head>
+<body data-page="index" data-next="glava-1.html">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <a class="nav-btn nav-btn-brand" href="index.html">Скотный двор</a>
+        <button type="button" class="nav-btn" id="btn-toc" aria-label="Открыть оглавление">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+          <span class="hide-xs">Главы</span>
+        </button>
+      </div>
+      <div class="topbar-center">Оруэлл · 1945</div>
+      <div class="topbar-right">
+        <a class="nav-btn hide-xs" href="zakladki.html" aria-label="Мои закладки">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 4h12v16l-6-4-6 4V4z"/></svg>
+          <span>Закладки</span>
+        </a>
+        <button type="button" class="nav-btn" id="btn-settings" aria-haspopup="dialog" aria-expanded="false" aria-label="Настройки чтения">
+          <span style="font-family:var(--font-serif);font-size:15px;font-weight:600;">Аа</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <section class="cover-hero">
+      <div>
+        <p class="cover-author">Джордж Оруэлл</p>
+        <h1 class="cover-title">Скотный двор</h1>
+        <p class="cover-subtitle">Повесть-притча · 1945</p>
+        <p class="cover-lead">
+          Полное многостраничное издание-путеводитель в десяти главах — от полуночной речи Старого Майора в большом амбаре до карточной партии в доме фермера — с послесловием о судьбе книги, хроникой переписывания Семи заповедей, словарём героев и примечаниями на полях.
+        </p>
+        <blockquote class="cover-epigraph">
+          «Все животные равны, но некоторые животные равнее других».
+        </blockquote>
+        <div class="cover-actions">
+          <a class="btn-primary" href="glava-1.html">Начать чтение →</a>
+          <a class="btn-secondary" href="zapovedi.html">Семь заповедей</a>
+        </div>
+        <div class="reading-stats">
+          <div class="stat-bar"><div class="stat-bar-fill" id="reading-stat-fill"></div></div>
+          <span id="reading-stat-text">Прочитано 0 из 11 разделов</span>
+        </div>
+      </div>
+
+      <figure class="cover-plate">
+        <img class="plate-img" src="images/cover-farm.png" alt="Старый кирпичный амбар и каменная ветряная мельница на холме на закате">
+        <figcaption class="plate-caption">Ферма на закате · Иллюстрация к изданию</figcaption>
+      </figure>
+    </section>
+
+    <div class="resume-banner" id="resume-banner" hidden>
+      <div class="resume-banner-meta">
+        <span class="resume-banner-label">Продолжить чтение</span>
+        <span class="resume-banner-title" id="resume-title">Глава I</span>
+      </div>
+      <a class="btn-primary" id="resume-link" href="glava-1.html">Открыть →</a>
+    </div>
+
+    <section class="toc-section" id="toc">
+      <div class="toc-group-header">
+        <h2 class="toc-group-title">Повесть — десять глав</h2>
+        <span class="toc-group-note">≈ 65 мин чтения</span>
+      </div>
+
+      <ol class="toc-list">
+        <li class="toc-item" data-toc-id="glava-1">
+          <a class="toc-link" href="glava-1.html">
+            <span class="toc-num">I</span>
+            <span class="toc-body">
+              <span class="toc-chapter-title">Помещичья ферма: сон Старого Майора</span>
+              <span class="toc-chapter-desc">Мистер Джонс забывает запереть курятник; при свете фонаря звери собираются в большом амбаре, слушают пророчество умирающего борова и запевают «Звери Англии».</span>
+            </span>
+            <span class="toc-meta"><span class="toc-status"></span><span>6 мин</span></span>
+          </a>
+        </li>
+        <li class="toc-item" data-toc-id="glava-2">
+          <a class="toc-link" href="glava-2.html">
+            <span class="toc-num">II</span>
+            <span class="toc-body">
+              <span class="toc-chapter-title">Восстание и Семь заповедей</span>
+              <span class="toc-chapter-desc">Смерть Майора, рождение анимализма и внезапный бунт в Иванов день: звери изгоняют людей, переименовывают ферму и выводят белой краской Семь заповедей.</span>
+            </span>
+            <span class="toc-meta"><span class="toc-status"></span><span>6 мин</span></span>
+          </a>
+        </li>
+        <li class="toc-item" data-toc-id="glava-3">
+          <a class="toc-link" href="glava-3.html">
+            <span class="toc-num">III</span>
+            <span class="toc-body">
+              <span class="toc-chapter-title">Первый сенокос и флаг с рогом и копытом</span>
+              <span class="toc-chapter-desc">Радостный урожай без кнута, девиз Боксёра «Я буду работать ещё больше», уроки грамоты, зелёное знамя и первая речь Визгуна о молоке и яблоках для свиней.</span>
+            </span>
+            <span class="toc-meta"><span class="toc-status"></span><span>6 мин</span></span>
+          </a>
+        </li>
+        <li class="toc-item" data-toc-id="glava-4">
+          <a class="toc-link" href="glava-4.html">
+            <span class="toc-num">IV</span>
+            <span class="toc-body">
+              <span class="toc-chapter-title">Битва у коровника</span>
+              <span class="toc-chapter-desc">Голуби разносят песню свободы над округой; Джонс с соседями возвращается с ружьями, но засада Снежка обращает людей в бегство.</span>
+            </span>
+            <span class="toc-meta"><span class="toc-status"></span><span>6 мин</span></span>
+          </a>
+        </li>
+        <li class="toc-item" data-toc-id="glava-5">
+          <a class="toc-link" href="glava-5.html">
+            <span class="toc-num">V</span>
+            <span class="toc-body">
+              <span class="toc-chapter-title">Ветряная мельница и изгнание Снежка</span>
+              <span class="toc-chapter-desc">Бегство Молли, чертёж мельницы мелом на полу сарая, ожесточённые споры и внезапное появление девяти огромных псов Наполеона.</span>
+            </span>
+            <span class="toc-meta"><span class="toc-status"></span><span>7 мин</span></span>
+          </a>
+        </li>
+        <li class="toc-item" data-toc-id="glava-6">
+          <a class="toc-link" href="glava-6.html">
+            <span class="toc-num">VI</span>
+            <span class="toc-body">
+              <span class="toc-chapter-title">Камень для мельницы и первые уступки</span>
+              <span class="toc-chapter-desc">Шестидесятичасовая неделя, «добровольный» воскресный труд, торговля через стряпчего Уимпера, переезд свиней в хозяйский дом и первая поправка на стене амбара.</span>
+            </span>
+            <span class="toc-meta"><span class="toc-status"></span><span>6 мин</span></span>
+          </a>
+        </li>
+        <li class="toc-item" data-toc-id="glava-7">
+          <a class="toc-link" href="glava-7.html">
+            <span class="toc-num">VII</span>
+            <span class="toc-body">
+              <span class="toc-chapter-title">Голодная зима и покаяние</span>
+              <span class="toc-chapter-desc">Стужа и нехватка корма, мятеж кур, показательные признания и казни во дворе под надзором псов, а следом — запрет песни «Звери Англии».</span>
+            </span>
+            <span class="toc-meta"><span class="toc-status"></span><span>7 мин</span></span>
+          </a>
+        </li>
+        <li class="toc-item" data-toc-id="glava-8">
+          <a class="toc-link" href="glava-8.html">
+            <span class="toc-num">VIII</span>
+            <span class="toc-body">
+              <span class="toc-chapter-title">Битва у мельницы и стихи о вожде</span>
+              <span class="toc-chapter-desc">Сделка с Фредериком, фальшивые банкноты, взрыв готовой мельницы, победная канонада и ночная попойка с виски, после которой меняется пятая заповедь.</span>
+            </span>
+            <span class="toc-meta"><span class="toc-status"></span><span>7 мин</span></span>
+          </a>
+        </li>
+        <li class="toc-item" data-toc-id="glava-9">
+          <a class="toc-link" href="glava-9.html">
+            <span class="toc-num">IX</span>
+            <span class="toc-body">
+              <span class="toc-chapter-title">Последний путь Боксёра</span>
+              <span class="toc-chapter-desc">Провозглашение республики с единственным кандидатом, возвращение ворона Моисея, обвал здоровья Боксёра и фургон с надписью «Живодёр».</span>
+            </span>
+            <span class="toc-meta"><span class="toc-status"></span><span>7 мин</span></span>
+          </a>
+        </li>
+        <li class="toc-item" data-toc-id="glava-10">
+          <a class="toc-link" href="glava-10.html">
+            <span class="toc-num">X</span>
+            <span class="toc-body">
+              <span class="toc-chapter-title">Пир в доме: лица не различить</span>
+              <span class="toc-chapter-desc">Проходят годы; свиньи выходят на задних ногах с кнутами, на стене остаётся одна фраза, а за окном дома лица людей и свиней перестают различаться.</span>
+            </span>
+            <span class="toc-meta"><span class="toc-status"></span><span>7 мин</span></span>
+          </a>
+        </li>
+      </ol>
+
+      <div class="toc-group-header">
+        <h2 class="toc-group-title">Послесловие</h2>
+        <span class="toc-group-note">история текста</span>
+      </div>
+
+      <ol class="toc-list">
+        <li class="toc-item" data-toc-id="posleslovie">
+          <a class="toc-link" href="posleslovie.html">
+            <span class="toc-num">П</span>
+            <span class="toc-body">
+              <span class="toc-chapter-title">Судьба повести: отказы издателей, «Сказка» и XX век</span>
+              <span class="toc-chapter-desc">Испанские корни замысла, четыре отказа лондонских издательств в 1944 году, неизданное предисловие «Свобода печати» и мировой отклик.</span>
+            </span>
+            <span class="toc-meta"><span class="toc-status"></span><span>6 мин</span></span>
+          </a>
+        </li>
+      </ol>
+
+      <div class="toc-group-header">
+        <h2 class="toc-group-title">Материалы издания</h2>
+        <span class="toc-group-note">справочники и чтение</span>
+      </div>
+
+      <div class="companion-grid">
+        <a class="companion-card" href="zapovedi.html">
+          <span class="companion-kicker">Хроника подмены</span>
+          <h3 class="companion-title">Семь заповедей на стене амбара</h3>
+          <p class="companion-desc">Проследите шаг за шагом, как с главы II до главы X белые буквы стирались и переписывались на новый лад.</p>
+        </a>
+        <a class="companion-card" href="personazhi.html">
+          <span class="companion-kicker">Справочник</span>
+          <h3 class="companion-title">Действующие лица и места</h3>
+          <p class="companion-desc">Свиньи, лошади, птицы, собаки и соседние фермеры с поиском и переходом к главам, где они действуют.</p>
+        </a>
+        <a class="companion-card" href="o-knige.html">
+          <span class="companion-kicker">Об авторе и книге</span>
+          <h3 class="companion-title">О повести и об издании</h3>
+          <p class="companion-desc">Биография Джорджа Оруэлла, жанр политической притчи, устройство текста и пояснения к редакции.</p>
+        </a>
+        <a class="companion-card" href="zakladki.html">
+          <span class="companion-kicker">Личная полка</span>
+          <h3 class="companion-title">Закладки и прогресс чтения</h3>
+          <p class="companion-desc">Список прочитанных глав и сохранённых закладок. Все настройки и отметки хранятся прямо в вашем браузере.</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      «Скотный двор» (<em>Animal Farm: A Fairy Story</em>) — Джордж Оруэлл, 1945. Многостраничное книжное издание с подробным литературным изложением всех десяти глав, ключевыми сценами, историческими примечаниями, словарём героев и послесловием.
+    </p>
+    <p>
+      Настройки оформления, размер шрифта, положение чтения и закладки сохраняются локально в вашем браузере.
+    </p>
+    <nav class="footer-nav" aria-label="Разделы издания">
+      <a href="index.html">Оглавление</a>
+      <a href="glava-1.html">Начать чтение</a>
+      <a href="zapovedi.html">Семь заповедей</a>
+      <a href="personazhi.html">Герои и места</a>
+      <a href="posleslovie.html">Послесловие</a>
+      <a href="o-knige.html">О книге</a>
+      <a href="zakladki.html">Закладки</a>
+    </nav>
+  </footer>
+
+  <script src="js/book.js" defer></script>
+</body>
+</html>
