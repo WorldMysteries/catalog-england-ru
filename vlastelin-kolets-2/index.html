@@ -1,0 +1,3880 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="sepia" data-font="serif" data-width="medium" data-leading="normal">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Властелин колец — Дж. Р. Р. Толкин | Книжное издание</title>
+  <meta name="description" content="Иллюстрированное издание-путеводитель по трилогии Дж. Р. Р. Толкина «Властелин колец»: оглавление, пятнадцать глав всех трёх томов, словарь героев и мест, карта пути, хронология и удобный режим чтения.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <style>
+    /* ============================================================
+       КНИЖНЫЕ ТЕМЫ И ТИПОГРАФИЧЕСКАЯ СИСТЕМА
+       ============================================================ */
+    :root {
+      --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+      --font-serif: 'Lora', Georgia, 'Times New Roman', serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+      --reader-font: var(--font-serif);
+      --reader-size: 18px;
+      --reader-leading: 1.78;
+      --reader-max: 43rem;
+      --shell-max: 68rem;
+
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 18px;
+
+      --transition: 220ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Тема: Сепия (архивная бумага — по умолчанию) */
+    [data-theme="sepia"] {
+      --bg: #f6f0e3;
+      --bg-elev: #ede4d1;
+      --surface: #fbf7ee;
+      --surface-soft: #f0e8d7;
+      --ink: #241d15;
+      --ink-soft: #43372b;
+      --muted: #6e5f4d;
+      --border: rgba(58, 42, 24, 0.14);
+      --border-strong: rgba(58, 42, 24, 0.28);
+      --accent: #8c3726;
+      --accent-hover: #6e281b;
+      --accent-soft: rgba(140, 55, 38, 0.09);
+      --gold: #9a742b;
+      --gold-soft: rgba(154, 116, 43, 0.13);
+      --shadow: 0 18px 46px rgba(48, 33, 18, 0.10);
+      --shadow-sm: 0 6px 20px rgba(48, 33, 18, 0.07);
+      --img-filter: sepia(0.18) contrast(0.98) brightness(0.96);
+      --map-sea: #e6dcc6;
+      --map-land: #f4ecda;
+      --map-land-stroke: #b9a482;
+      --map-mountain: #7b664b;
+      --map-forest: #6e7c58;
+      --map-river: #7b939c;
+      --map-mordor: #dfd0ba;
+    }
+
+    /* Тема: Светлая (хлопковая бумага) */
+    [data-theme="light"] {
+      --bg: #faf9f6;
+      --bg-elev: #f1efe9;
+      --surface: #ffffff;
+      --surface-soft: #f4f2ec;
+      --ink: #1a1917;
+      --ink-soft: #363430;
+      --muted: #656159;
+      --border: rgba(26, 25, 23, 0.11);
+      --border-strong: rgba(26, 25, 23, 0.24);
+      --accent: #7f2d20;
+      --accent-hover: #5e1e14;
+      --accent-soft: rgba(127, 45, 32, 0.08);
+      --gold: #8c6925;
+      --gold-soft: rgba(140, 105, 37, 0.11);
+      --shadow: 0 18px 46px rgba(20, 18, 15, 0.08);
+      --shadow-sm: 0 6px 20px rgba(20, 18, 15, 0.05);
+      --img-filter: saturate(0.92) contrast(1.01);
+      --map-sea: #ebeef0;
+      --map-land: #fbfaf7;
+      --map-land-stroke: #b5b0a3;
+      --map-mountain: #6f6a61;
+      --map-forest: #677d5c;
+      --map-river: #6f8ea1;
+      --map-mordor: #ece4df;
+    }
+
+    /* Тема: Ночная (при свечах) */
+    [data-theme="dark"] {
+      --bg: #151311;
+      --bg-elev: #1d1a16;
+      --surface: #211d18;
+      --surface-soft: #28231d;
+      --ink: #e9e1d4;
+      --ink-soft: #cec3b1;
+      --muted: #9f917d;
+      --border: rgba(233, 225, 212, 0.12);
+      --border-strong: rgba(233, 225, 212, 0.24);
+      --accent: #cf7255;
+      --accent-hover: #e1886c;
+      --accent-soft: rgba(207, 114, 85, 0.15);
+      --gold: #d5af5d;
+      --gold-soft: rgba(213, 175, 93, 0.14);
+      --shadow: 0 22px 54px rgba(0, 0, 0, 0.45);
+      --shadow-sm: 0 8px 24px rgba(0, 0, 0, 0.30);
+      --img-filter: brightness(0.80) contrast(1.04) sepia(0.14);
+      --map-sea: #1a1816;
+      --map-land: #25201b;
+      --map-land-stroke: #564a3b;
+      --map-mountain: #9b886d;
+      --map-forest: #607052;
+      --map-river: #5e7884;
+      --map-mordor: #2d211d;
+    }
+
+    [data-font="sans"] { --reader-font: var(--font-sans); }
+    [data-font="serif"] { --reader-font: var(--font-serif); }
+
+    [data-leading="tight"] { --reader-leading: 1.56; }
+    [data-leading="normal"] { --reader-leading: 1.78; }
+    [data-leading="loose"] { --reader-leading: 1.98; }
+
+    [data-width="narrow"] { --reader-max: 37rem; }
+    [data-width="medium"] { --reader-max: 43rem; }
+    [data-width="wide"] { --reader-max: 52rem; }
+
+    /* ============================================================
+       БАЗОВЫЙ СБРОС И СТРУКТУРА
+       ============================================================ */
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      transition: background-color var(--transition), color var(--transition);
+      /* Лёгкая фактура бумаги без внешних файлов */
+      background-image:
+        radial-gradient(ellipse 80% 50% at 50% -10%, var(--gold-soft), transparent 70%);
+      background-attachment: fixed;
+    }
+
+    ::selection {
+      background: var(--accent-soft);
+      color: var(--ink);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      background: none;
+      border: 0;
+      cursor: pointer;
+    }
+
+    button:focus-visible, a:focus-visible, input:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 2px;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    /* ============================================================
+       ЛЕНТА ПРОГРЕССА ЧТЕНИЯ
+       ============================================================ */
+    .progress-rail {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: transparent;
+      z-index: 120;
+      pointer-events: none;
+    }
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--gold), var(--accent));
+      transition: width 120ms linear;
+    }
+
+    /* ============================================================
+       ВЕРХНЯЯ ШАПКА ИЗДАНИЯ
+       ============================================================ */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      background: color-mix(in srgb, var(--bg) 88%, transparent);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      transition: background-color var(--transition), border-color var(--transition);
+    }
+
+    .header-inner {
+      max-width: var(--shell-max);
+      margin: 0 auto;
+      padding: 0 1.25rem;
+      height: 62px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      width: 28px;
+      height: 28px;
+      color: var(--gold);
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.05;
+    }
+
+    .brand-title {
+      font-family: var(--font-display);
+      font-size: 1.32rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+    }
+
+    .brand-author {
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--muted);
+    }
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+    }
+
+    .nav-link {
+      padding: 0.42rem 0.78rem;
+      font-size: 0.87rem;
+      color: var(--muted);
+      border-radius: 999px;
+      transition: color var(--transition), background-color var(--transition);
+      white-space: nowrap;
+    }
+    .nav-link:hover { color: var(--ink); background: var(--bg-elev); }
+    .nav-link.active { color: var(--accent); background: var(--accent-soft); font-weight: 500; }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.32rem;
+      flex-shrink: 0;
+    }
+
+    .icon-btn {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.35rem;
+      height: 36px;
+      min-width: 36px;
+      padding: 0 0.55rem;
+      border-radius: 999px;
+      color: var(--ink-soft);
+      border: 1px solid transparent;
+      font-size: 0.84rem;
+      transition: background-color var(--transition), border-color var(--transition), color var(--transition);
+    }
+    .icon-btn:hover {
+      background: var(--bg-elev);
+      color: var(--ink);
+    }
+    .icon-btn.is-active {
+      background: var(--accent-soft);
+      border-color: rgba(140, 55, 38, 0.22);
+      color: var(--accent);
+    }
+    .icon-btn svg { width: 17px; height: 17px; stroke-width: 1.7; }
+
+    .btn-badge {
+      position: absolute;
+      top: 2px;
+      right: 2px;
+      min-width: 16px;
+      height: 16px;
+      padding: 0 4px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.65rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      line-height: 1;
+    }
+
+    .mobile-menu-btn { display: none; }
+
+    /* ============================================================
+       ОСНОВНОЙ КОНТЕЙНЕР И АНИМАЦИЯ ПЕРЕХОДА СТРАНИЦ
+       ============================================================ */
+    main {
+      min-height: calc(100vh - 200px);
+    }
+
+    .page-view {
+      animation: pageReveal 320ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    @keyframes pageReveal {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .container {
+      max-width: var(--shell-max);
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    .reader-container {
+      max-width: var(--reader-max);
+      margin: 0 auto;
+      padding: 0 1.25rem;
+      transition: max-width var(--transition);
+    }
+
+    /* ============================================================
+       ГЛАВНАЯ / ТИТУЛЬНЫЙ РАЗВОРОТ (В СТИЛЕ КЛАССИЧЕСКОЙ КНИГИ)
+       ============================================================ */
+    .hero-spread {
+      padding: 3.6rem 0 2.8rem;
+      display: grid;
+      grid-template-columns: minmax(0, 1.18fr) minmax(260px, 0.82fr);
+      gap: 3rem;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-eyebrow {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--gold);
+      font-weight: 600;
+      margin: 0 0 0.85rem;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.85rem, 6vw, 4.65rem);
+      font-weight: 600;
+      line-height: 0.98;
+      letter-spacing: -0.015em;
+      margin: 0 0 1.15rem;
+      color: var(--ink);
+    }
+
+    .hero-subtitle {
+      font-family: var(--font-serif);
+      font-size: 1.07rem;
+      line-height: 1.68;
+      color: var(--ink-soft);
+      margin: 0 0 1.4rem;
+      max-width: 38rem;
+    }
+
+    .hero-epigraph {
+      margin: 0 0 1.75rem;
+      padding: 0.2rem 0 0.2rem 1.15rem;
+      border-left: 2px solid var(--gold);
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: 1.28rem;
+      line-height: 1.42;
+      color: var(--ink-soft);
+    }
+
+    .hero-epigraph cite {
+      display: block;
+      margin-top: 0.4rem;
+      font-style: normal;
+      font-family: var(--font-sans);
+      font-size: 0.76rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.8rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.78rem 1.45rem;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #fbf7ee;
+      font-size: 0.92rem;
+      font-weight: 500;
+      box-shadow: var(--shadow-sm);
+      transition: transform var(--transition), background-color var(--transition), box-shadow var(--transition);
+    }
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.76rem 1.3rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 0.91rem;
+      font-weight: 500;
+      transition: background-color var(--transition), border-color var(--transition);
+    }
+    .btn-secondary:hover {
+      background: var(--bg-elev);
+      border-color: var(--gold);
+    }
+
+    .hero-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem 1.35rem;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .hero-stats span {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.42rem;
+    }
+
+    .hero-stats .dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 999px;
+      background: var(--gold);
+    }
+
+    /* Художественная книжная гравюра (SVG-фронтиспис) */
+    .frontispiece {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 1.25rem;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .frontispiece-frame {
+      border: 1px solid var(--border);
+      border-radius: calc(var(--radius-lg) - 6px);
+      overflow: hidden;
+      background: var(--bg-elev);
+    }
+
+    .frontispiece svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .frontispiece-caption {
+      margin: 0.75rem 0 0;
+      text-align: center;
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: 0.98rem;
+      color: var(--muted);
+    }
+
+    /* Плашка продолжения чтения */
+    .reading-status-bar {
+      margin: 2rem 0 0.5rem;
+      padding: 1rem 1.3rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .status-left {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      min-width: 220px;
+      flex: 1;
+    }
+
+    .status-ring {
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      border: 2px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      flex-shrink: 0;
+    }
+
+    .status-meta { flex: 1; }
+    .status-title {
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin: 0 0 0.28rem;
+    }
+    .status-bar-track {
+      height: 6px;
+      background: var(--bg-elev);
+      border-radius: 999px;
+      overflow: hidden;
+      max-width: 260px;
+    }
+    .status-bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--gold), var(--accent));
+      border-radius: 999px;
+      transition: width 350ms ease;
+    }
+
+    /* ============================================================
+       ОГЛАВЛЕНИЕ (ТОМА И ГЛАВЫ)
+       ============================================================ */
+    .toc-section {
+      padding: 2.5rem 0 3.5rem;
+    }
+
+    .toc-header-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .section-kicker {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--gold);
+      font-weight: 600;
+      margin: 0 0 0.35rem;
+    }
+
+    .section-heading {
+      font-family: var(--font-display);
+      font-size: clamp(1.9rem, 3.2vw, 2.55rem);
+      font-weight: 600;
+      margin: 0;
+      line-height: 1.1;
+    }
+
+    .volume-filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+    }
+
+    .pill-tab {
+      padding: 0.38rem 0.82rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 0.82rem;
+      color: var(--muted);
+      transition: all var(--transition);
+    }
+    .pill-tab:hover { color: var(--ink); border-color: var(--border-strong); }
+    .pill-tab.active {
+      background: var(--ink);
+      color: var(--bg);
+      border-color: var(--ink);
+    }
+
+    .toc-group {
+      margin-bottom: 2.75rem;
+    }
+
+    .toc-group-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-bottom: 0.65rem;
+      margin-bottom: 0.9rem;
+      border-bottom: 1px solid var(--border-strong);
+    }
+
+    .toc-group-title {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      font-weight: 600;
+      margin: 0;
+      color: var(--ink);
+    }
+
+    .toc-group-meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .toc-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 0.6rem;
+    }
+
+    .toc-item-link {
+      display: grid;
+      grid-template-columns: 3.1rem minmax(0, 1fr) auto;
+      gap: 0.35rem 1.15rem;
+      align-items: start;
+      padding: 1.05rem 1.2rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      transition: border-color var(--transition), transform var(--transition), box-shadow var(--transition), background-color var(--transition);
+    }
+
+    .toc-item-link:hover {
+      border-color: var(--gold);
+      transform: translateX(3px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .toc-num {
+      font-family: var(--font-display);
+      font-size: 1.65rem;
+      font-weight: 600;
+      line-height: 1.05;
+      color: var(--gold);
+      padding-top: 0.08rem;
+    }
+
+    .toc-body { min-width: 0; }
+
+    .toc-title {
+      font-family: var(--font-display);
+      font-size: 1.36rem;
+      font-weight: 600;
+      line-height: 1.2;
+      margin: 0 0 0.3rem;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .toc-desc {
+      font-family: var(--font-serif);
+      font-size: 0.93rem;
+      line-height: 1.54;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .toc-right {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 0.45rem;
+      padding-top: 0.2rem;
+    }
+
+    .toc-tag {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .toc-flags {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.38rem;
+    }
+
+    .flag-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.24rem;
+      font-size: 0.7rem;
+      padding: 0.16rem 0.5rem;
+      border-radius: 999px;
+      font-weight: 500;
+    }
+    .flag-read {
+      background: rgba(88, 128, 78, 0.14);
+      color: #46693c;
+    }
+    [data-theme="dark"] .flag-read { color: #9bc48e; background: rgba(120, 170, 108, 0.16); }
+    .flag-mark {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .editorial-note {
+      margin-top: 2rem;
+      padding: 1.25rem 1.45rem;
+      background: var(--surface-soft);
+      border-left: 3px solid var(--gold);
+      border-radius: 0 var(--radius-md) var(--radius-md) 0;
+      font-family: var(--font-serif);
+      font-size: 0.92rem;
+      line-height: 1.65;
+      color: var(--ink-soft);
+    }
+
+    /* ============================================================
+       СТРАНИЦА ЧТЕНИЯ ГЛАВЫ
+       ============================================================ */
+    .chapter-topbar {
+      padding: 1.5rem 0 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .breadcrumb {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.83rem;
+      color: var(--muted);
+    }
+    .breadcrumb a:hover { color: var(--accent); }
+
+    .chapter-quick-tools {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .chip-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.36rem 0.78rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 0.8rem;
+      color: var(--ink-soft);
+      transition: all var(--transition);
+    }
+    .chip-btn:hover { border-color: var(--gold); color: var(--ink); }
+    .chip-btn.is-active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .chip-btn svg { width: 14px; height: 14px; }
+
+    .chapter-header {
+      padding: 2rem 0 1.75rem;
+      text-align: center;
+    }
+
+    .chapter-vol {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--gold);
+      font-weight: 600;
+      margin: 0 0 0.7rem;
+    }
+
+    .chapter-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.15rem, 4.6vw, 3.35rem);
+      font-weight: 600;
+      line-height: 1.08;
+      margin: 0 0 0.75rem;
+      color: var(--ink);
+    }
+
+    .chapter-subtitle {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: 1.28rem;
+      line-height: 1.4;
+      color: var(--muted);
+      margin: 0 auto 1.2rem;
+      max-width: 34rem;
+    }
+
+    .chapter-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.45rem 1.35rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+      padding-top: 0.9rem;
+      border-top: 1px solid var(--border);
+      max-width: 38rem;
+      margin: 0 auto;
+    }
+
+    /* Мини-маршрут главы */
+    .journey-strip {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin: 1.4rem auto 0;
+      padding: 0.55rem 0.9rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      width: fit-content;
+      max-width: 100%;
+    }
+    .journey-step {
+      font-size: 0.74rem;
+      color: var(--muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+    .journey-step.current {
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .journey-arrow { opacity: 0.45; font-size: 0.7rem; }
+
+    /* Иллюстрация-пластина главы */
+    .chapter-plate {
+      margin: 1.75rem auto 2.35rem;
+      max-width: calc(var(--reader-max) + 6rem);
+    }
+    .plate-frame {
+      aspect-ratio: 16 / 9;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+      box-shadow: var(--shadow-sm);
+    }
+    .plate-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: var(--img-filter);
+      transition: filter var(--transition);
+    }
+    .plate-caption {
+      margin: 0.6rem 0 0;
+      text-align: center;
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: 0.96rem;
+      color: var(--muted);
+    }
+
+    /* Текст для чтения */
+    .prose {
+      font-family: var(--reader-font);
+      font-size: var(--reader-size);
+      line-height: var(--reader-leading);
+      color: var(--ink-soft);
+      transition: font-size var(--transition), line-height var(--transition);
+    }
+
+    .prose p {
+      margin: 0 0 1.38em;
+      text-align: justify;
+      hyphens: auto;
+      -webkit-hyphens: auto;
+    }
+
+    /* Классическая буквица первого абзаца */
+    .prose p.has-dropcap::first-letter {
+      font-family: var(--font-display);
+      float: left;
+      font-size: 4.15em;
+      line-height: 0.82;
+      padding: 0.06em 0.14em 0 0;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    /* Орнаментальный разделитель */
+    .ornament {
+      text-align: center;
+      margin: 2.2rem 0;
+      color: var(--gold);
+      letter-spacing: 0.55em;
+      font-size: 0.9rem;
+      user-select: none;
+    }
+
+    /* Интерактивная сноска в тексте */
+    .fn-ref {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-sans);
+      font-size: 0.68em;
+      font-weight: 600;
+      min-width: 1.4em;
+      height: 1.4em;
+      padding: 0 0.25em;
+      vertical-align: super;
+      line-height: 1;
+      margin-left: 0.12em;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      color: var(--gold);
+      cursor: pointer;
+      transition: background-color var(--transition), color var(--transition), transform var(--transition);
+    }
+    .fn-ref:hover {
+      background: var(--accent);
+      color: #fff;
+      transform: translateY(-1px);
+    }
+
+    /* Блок ключевой сцены */
+    .key-scene {
+      margin: 2.2rem 0;
+      padding: 1.45rem 1.65rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 0 var(--radius-md) var(--radius-md) 0;
+      box-shadow: var(--shadow-sm);
+    }
+    .box-label {
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      font-weight: 600;
+      color: var(--accent);
+      margin: 0 0 0.55rem;
+    }
+    .key-scene-title {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      font-weight: 600;
+      margin: 0 0 0.65rem;
+      color: var(--ink);
+    }
+    .key-scene p {
+      margin: 0;
+      font-size: 0.96em;
+      text-align: left;
+    }
+
+    /* Поэтический/канонический эпиграф-цитата */
+    .verse-block {
+      margin: 2rem auto;
+      padding: 1.15rem 1.5rem;
+      max-width: 30rem;
+      text-align: center;
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: 1.26rem;
+      line-height: 1.5;
+      color: var(--ink);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .verse-block cite {
+      display: block;
+      margin-top: 0.55rem;
+      font-style: normal;
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    /* Блок «Смысл и мотив» */
+    .motif-box {
+      margin: 2rem 0;
+      padding: 1.3rem 1.5rem;
+      background: var(--surface-soft);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+    }
+    .motif-box .box-label { color: var(--gold); }
+    .motif-box p { margin: 0; font-size: 0.94em; text-align: left; }
+
+    /* Действующие лица и места главы */
+    .chapter-refs {
+      margin: 2.6rem 0 2rem;
+      padding-top: 1.6rem;
+      border-top: 1px solid var(--border);
+    }
+    .refs-heading {
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      font-weight: 600;
+      margin: 0 0 0.85rem;
+    }
+    .ref-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .ref-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.42rem;
+      padding: 0.44rem 0.88rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 0.84rem;
+      color: var(--ink);
+      transition: all var(--transition);
+    }
+    .ref-chip:hover {
+      border-color: var(--gold);
+      background: var(--gold-soft);
+    }
+    .ref-chip-kind {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: var(--gold);
+    }
+    .ref-chip[data-cat="place"] .ref-chip-kind { background: #5a7a61; }
+    .ref-chip[data-cat="shadow"] .ref-chip-kind { background: var(--accent); }
+
+    /* Примечания внизу главы */
+    .footnotes-section {
+      margin: 2rem 0 2.5rem;
+      padding: 1.35rem 1.5rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+    }
+    .footnotes-section h3 {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      margin: 0 0 0.85rem;
+      color: var(--ink);
+    }
+    .footnotes-list {
+      margin: 0;
+      padding-left: 1.3rem;
+      font-family: var(--font-serif);
+      font-size: 0.9rem;
+      line-height: 1.62;
+      color: var(--muted);
+    }
+    .footnotes-list li { margin-bottom: 0.55rem; }
+    .footnotes-list li:last-child { margin-bottom: 0; }
+    .footnotes-list strong { color: var(--ink); }
+
+    /* Перелистывание глав (Назад / Далее) */
+    .chapter-pager {
+      margin: 2.8rem 0 4rem;
+      padding-top: 1.75rem;
+      border-top: 1px solid var(--border-strong);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+    .pager-card {
+      padding: 1.15rem 1.3rem;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+      transition: border-color var(--transition), transform var(--transition), box-shadow var(--transition);
+    }
+    .pager-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-sm);
+    }
+    .pager-card.next { text-align: right; align-items: flex-end; }
+    .pager-dir {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--muted);
+    }
+    .pager-title {
+      font-family: var(--font-display);
+      font-size: 1.28rem;
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.2;
+    }
+
+    .keyboard-hint {
+      text-align: center;
+      font-size: 0.76rem;
+      color: var(--muted);
+      margin: -2.4rem 0 3.5rem;
+    }
+    kbd {
+      display: inline-block;
+      padding: 0.12rem 0.4rem;
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      border: 1px solid var(--border-strong);
+      border-radius: 4px;
+      background: var(--surface);
+      color: var(--ink);
+    }
+
+    /* ============================================================
+       СЛОВАРЬ ГЕРОЕВ И МЕСТ
+       ============================================================ */
+    .subpage-head {
+      padding: 3rem 0 2rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .subpage-head h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.2rem, 4.5vw, 3.2rem);
+      font-weight: 600;
+      line-height: 1.08;
+      margin: 0 0 0.7rem;
+    }
+    .subpage-lead {
+      font-family: var(--font-serif);
+      font-size: 1.04rem;
+      line-height: 1.65;
+      color: var(--muted);
+      max-width: 44rem;
+      margin: 0;
+    }
+
+    .glossary-controls {
+      padding: 1.5rem 0 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .search-input-wrap {
+      position: relative;
+      flex: 1;
+      min-width: 240px;
+      max-width: 360px;
+    }
+    .search-input-wrap svg {
+      position: absolute;
+      left: 0.85rem;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 16px;
+      height: 16px;
+      color: var(--muted);
+      pointer-events: none;
+    }
+    .text-input {
+      width: 100%;
+      padding: 0.56rem 0.9rem 0.56rem 2.45rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 0.9rem;
+      font-family: var(--font-sans);
+    }
+    .text-input::placeholder { color: var(--muted); }
+
+    .glossary-grid {
+      padding: 0.75rem 0 4rem;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .entry-card {
+      padding: 1.25rem 1.35rem;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      transition: border-color var(--transition), box-shadow var(--transition);
+    }
+    .entry-card:hover { border-color: var(--gold); box-shadow: var(--shadow-sm); }
+
+    .entry-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .entry-name {
+      font-family: var(--font-display);
+      font-size: 1.42rem;
+      font-weight: 600;
+      margin: 0;
+      line-height: 1.15;
+    }
+    .entry-orig {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+    .entry-badge {
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      background: var(--bg-elev);
+      color: var(--muted);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .entry-desc {
+      font-family: var(--font-serif);
+      font-size: 0.93rem;
+      line-height: 1.6;
+      color: var(--ink-soft);
+      margin: 0;
+    }
+    .entry-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: auto;
+      padding-top: 0.4rem;
+    }
+    .mini-ch-link {
+      font-size: 0.75rem;
+      color: var(--accent);
+      padding: 0.16rem 0.5rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      transition: background-color var(--transition);
+    }
+    .mini-ch-link:hover { background: var(--gold-soft); color: var(--ink); }
+
+    /* ============================================================
+       ИНТЕРАКТИВНАЯ КАРТА ПУТИ И ХРОНОЛОГИЯ
+       ============================================================ */
+    .map-layout {
+      padding: 2rem 0 3rem;
+      display: grid;
+      grid-template-columns: minmax(0, 1.55fr) minmax(280px, 0.75fr);
+      gap: 1.4rem;
+      align-items: start;
+    }
+
+    .map-board {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 1rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .map-board svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+    }
+
+    .map-node { cursor: pointer; transition: transform 180ms ease; }
+    .map-node circle.pin-dot {
+      fill: var(--surface);
+      stroke: var(--accent);
+      stroke-width: 2.5;
+      transition: fill 180ms ease, r 180ms ease;
+    }
+    .map-node:hover circle.pin-dot,
+    .map-node.active circle.pin-dot {
+      fill: var(--accent);
+      stroke: var(--gold);
+      stroke-width: 3;
+    }
+    .map-node text {
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 700;
+      fill: var(--ink);
+      paint-order: stroke;
+      stroke: var(--surface);
+      stroke-width: 3.5px;
+      stroke-linejoin: round;
+    }
+    .map-node.active text { fill: var(--accent); }
+
+    .map-detail {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 1.4rem;
+      box-shadow: var(--shadow-sm);
+      position: sticky;
+      top: 84px;
+    }
+    .map-detail-step {
+      font-size: 0.73rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--gold);
+      font-weight: 600;
+      margin: 0 0 0.4rem;
+    }
+    .map-detail h2 {
+      font-family: var(--font-display);
+      font-size: 1.78rem;
+      margin: 0 0 0.3rem;
+      line-height: 1.12;
+    }
+    .map-detail-date {
+      font-size: 0.83rem;
+      color: var(--muted);
+      margin: 0 0 1rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .map-detail p {
+      font-family: var(--font-serif);
+      font-size: 0.94rem;
+      line-height: 1.65;
+      color: var(--ink-soft);
+      margin: 0 0 1.25rem;
+    }
+
+    .map-nav-row {
+      display: flex;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+
+    /* Хронология */
+    .timeline-section {
+      padding: 1.5rem 0 4rem;
+      border-top: 1px solid var(--border);
+    }
+    .timeline-list {
+      margin: 1.5rem 0 0;
+      padding: 0;
+      list-style: none;
+      position: relative;
+      border-left: 2px solid var(--border-strong);
+      margin-left: 0.65rem;
+    }
+    .timeline-item {
+      position: relative;
+      padding: 0 0 1.6rem 1.75rem;
+    }
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -7px;
+      top: 0.45rem;
+      width: 12px;
+      height: 12px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 2.5px solid var(--gold);
+    }
+    .timeline-date {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.2rem;
+    }
+    .timeline-title {
+      font-family: var(--font-display);
+      font-size: 1.32rem;
+      font-weight: 600;
+      margin: 0 0 0.25rem;
+    }
+    .timeline-desc {
+      font-family: var(--font-serif);
+      font-size: 0.93rem;
+      line-height: 1.58;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    /* ============================================================
+       О КНИГЕ / КОЛОФОН
+       ============================================================ */
+    .about-grid {
+      padding: 2.2rem 0 4rem;
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(260px, 0.75fr);
+      gap: 2.2rem;
+      align-items: start;
+    }
+
+    .about-prose h2 {
+      font-family: var(--font-display);
+      font-size: 1.72rem;
+      font-weight: 600;
+      margin: 1.8rem 0 0.7rem;
+      color: var(--ink);
+    }
+    .about-prose h2:first-child { margin-top: 0; }
+    .about-prose p {
+      font-family: var(--font-serif);
+      font-size: 1rem;
+      line-height: 1.75;
+      color: var(--ink-soft);
+      margin: 0 0 1rem;
+    }
+
+    .translation-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.2rem 0;
+      font-size: 0.88rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+    .translation-table th, .translation-table td {
+      text-align: left;
+      padding: 0.72rem 0.9rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    .translation-table th {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      background: var(--surface-soft);
+    }
+    .translation-table tr:last-child td { border-bottom: 0; }
+
+    .aside-card {
+      padding: 1.35rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      margin-bottom: 1.15rem;
+    }
+    .aside-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      margin: 0 0 0.7rem;
+    }
+    .aside-stat-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      font-size: 0.88rem;
+      display: grid;
+      gap: 0.55rem;
+    }
+    .aside-stat-list li {
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px dashed var(--border);
+      padding-bottom: 0.45rem;
+      color: var(--muted);
+    }
+    .aside-stat-list strong { color: var(--ink); font-weight: 500; }
+
+    /* ============================================================
+       ПОДВАЛ ИЗДАНИЯ
+       ============================================================ */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      background: var(--bg-elev);
+      padding: 2.5rem 0 2.75rem;
+      margin-top: 2rem;
+    }
+    .footer-inner {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+      gap: 2rem;
+      align-items: start;
+    }
+    .footer-brand {
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      font-weight: 600;
+      margin: 0 0 0.45rem;
+    }
+    .footer-copy {
+      font-family: var(--font-serif);
+      font-size: 0.87rem;
+      line-height: 1.62;
+      color: var(--muted);
+      margin: 0;
+      max-width: 36rem;
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 0.5rem 1.25rem;
+      font-size: 0.86rem;
+    }
+    .footer-links a { color: var(--ink-soft); }
+    .footer-links a:hover { color: var(--accent); }
+
+    /* ============================================================
+       ВСПЛЫВАЮЩИЕ ПАНЕЛИ: НАСТРОЙКИ ЧТЕНИЯ, ЗАКЛАДКИ, ПОИСК, СНОСКА
+       ============================================================ */
+    .settings-popover {
+      position: fixed;
+      top: 70px;
+      right: max(1rem, calc((100vw - var(--shell-max)) / 2 + 1rem));
+      width: 292px;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      padding: 1.15rem;
+      box-shadow: var(--shadow);
+      z-index: 110;
+      display: none;
+    }
+    .settings-popover.open { display: block; animation: popIn 170ms ease; }
+
+    @keyframes popIn {
+      from { opacity: 0; transform: translateY(-6px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .set-group { margin-bottom: 1rem; }
+    .set-group:last-child { margin-bottom: 0; }
+    .set-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--muted);
+      font-weight: 600;
+      margin-bottom: 0.45rem;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .seg-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.35rem;
+    }
+    .seg-row.two { grid-template-columns: repeat(2, 1fr); }
+
+    .seg-btn {
+      padding: 0.46rem 0.4rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--bg);
+      font-size: 0.8rem;
+      color: var(--ink-soft);
+      text-align: center;
+      transition: all 160ms ease;
+    }
+    .seg-btn:hover { border-color: var(--gold); }
+    .seg-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .font-size-stepper {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 0.4rem;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 0.25rem;
+    }
+    .font-size-stepper button {
+      padding: 0.35rem;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+    .font-size-stepper button:hover { background: var(--bg-elev); }
+
+    /* Оверлей и модальные окна / ящики */
+    .overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 11, 8, 0.48);
+      backdrop-filter: blur(3px);
+      z-index: 130;
+      display: none;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 6vh 1rem 2rem;
+      overflow-y: auto;
+    }
+    .overlay.open { display: flex; animation: fadeBg 180ms ease; }
+    @keyframes fadeBg { from { opacity: 0; } to { opacity: 1; } }
+
+    .modal-card {
+      width: 100%;
+      max-width: 600px;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      animation: popIn 200ms ease;
+    }
+
+    .modal-head {
+      padding: 1rem 1.25rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .modal-head h3 {
+      font-family: var(--font-display);
+      font-size: 1.42rem;
+      margin: 0;
+    }
+    .modal-body {
+      padding: 1.15rem 1.25rem 1.35rem;
+      max-height: 68vh;
+      overflow-y: auto;
+    }
+
+    .search-result-item {
+      display: block;
+      padding: 0.78rem 0.9rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      transition: background-color 150ms ease, border-color 150ms ease;
+      margin-bottom: 0.3rem;
+    }
+    .search-result-item:hover {
+      background: var(--bg-elev);
+      border-color: var(--border);
+    }
+    .sr-type {
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--gold);
+      font-weight: 600;
+    }
+    .sr-title {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin: 0.1rem 0 0.2rem;
+      color: var(--ink);
+    }
+    .sr-snippet {
+      font-family: var(--font-serif);
+      font-size: 0.85rem;
+      color: var(--muted);
+      line-height: 1.48;
+    }
+    .sr-snippet mark {
+      background: var(--gold-soft);
+      color: var(--ink);
+      border-radius: 3px;
+      padding: 0 2px;
+    }
+
+    /* Боковой ящик (Закладки / Быстрое оглавление) */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 11, 8, 0.45);
+      z-index: 125;
+      display: none;
+    }
+    .drawer-backdrop.open { display: block; }
+
+    .side-drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      width: min(360px, 92vw);
+      background: var(--surface);
+      border-left: 1px solid var(--border-strong);
+      box-shadow: var(--shadow);
+      z-index: 135;
+      transform: translateX(100%);
+      transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1);
+      display: flex;
+      flex-direction: column;
+    }
+    .side-drawer.open { transform: translateX(0); }
+
+    .drawer-head {
+      padding: 1.15rem 1.25rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .drawer-head h3 {
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      margin: 0;
+    }
+    .drawer-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.35rem;
+      padding: 0.85rem 1.25rem 0;
+    }
+    .drawer-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 0.9rem 1.25rem 1.5rem;
+    }
+    .drawer-list-item {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 0.7rem;
+      padding: 0.7rem 0.75rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      margin-bottom: 0.35rem;
+      transition: background-color 150ms ease, border-color 150ms ease;
+    }
+    .drawer-list-item:hover { background: var(--bg-elev); border-color: var(--border); }
+    .drawer-list-item.current { background: var(--accent-soft); border-color: rgba(140, 55, 38, 0.2); }
+    .drawer-item-title {
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      font-weight: 600;
+      line-height: 1.22;
+      display: block;
+    }
+    .drawer-item-sub {
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    /* Тост-уведомление и карточка сноски */
+    .footnote-toast {
+      position: fixed;
+      left: 50%;
+      bottom: 1.5rem;
+      transform: translateX(-50%) translateY(16px);
+      width: min(500px, calc(100vw - 2rem));
+      background: var(--surface);
+      border: 1px solid var(--gold);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow);
+      padding: 1rem 1.2rem;
+      z-index: 150;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 220ms ease, transform 220ms ease;
+    }
+    .footnote-toast.open {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+      pointer-events: auto;
+    }
+    .ft-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.35rem;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--gold);
+      font-weight: 600;
+    }
+    .ft-body {
+      font-family: var(--font-serif);
+      font-size: 0.92rem;
+      line-height: 1.58;
+      color: var(--ink-soft);
+      margin: 0;
+    }
+
+    .mini-toast {
+      position: fixed;
+      bottom: 1.5rem;
+      right: 1.5rem;
+      background: var(--ink);
+      color: var(--bg);
+      padding: 0.62rem 1.05rem;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      box-shadow: var(--shadow-sm);
+      z-index: 160;
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: all 220ms ease;
+    }
+    .mini-toast.show { opacity: 1; transform: translateY(0); }
+
+    /* ============================================================
+       АДАПТИВНОСТЬ
+       ============================================================ */
+    @media (max-width: 920px) {
+      .hero-spread { grid-template-columns: 1fr; gap: 2rem; padding: 2.4rem 0 2rem; }
+      .frontispiece { max-width: 440px; }
+      .map-layout { grid-template-columns: 1fr; }
+      .map-detail { position: static; }
+      .about-grid { grid-template-columns: 1fr; }
+      .glossary-grid { grid-template-columns: 1fr; }
+      .footer-inner { grid-template-columns: 1fr; }
+      .footer-links { justify-content: flex-start; }
+    }
+
+    @media (max-width: 740px) {
+      .header-nav { display: none; }
+      .mobile-menu-btn { display: inline-flex; }
+      .toc-item-link { grid-template-columns: 2.4rem minmax(0, 1fr); }
+      .toc-right { grid-column: 2; flex-direction: row; align-items: center; justify-content: flex-start; }
+      .chapter-pager { grid-template-columns: 1fr; }
+      .pager-card.next { text-align: left; align-items: flex-start; }
+      .prose p { text-align: left; }
+    }
+
+    @media (max-width: 460px) {
+      .brand-author { display: none; }
+      .brand-title { font-size: 1.15rem; }
+      .header-inner { padding: 0 0.9rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Лента прогресса чтения -->
+  <div class="progress-rail" aria-hidden="true">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <!-- Верхняя шапка -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#index" class="brand" aria-label="Властелин колец — на оглавление">
+        <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <circle cx="18" cy="18" r="13.5" stroke="currentColor" stroke-width="2.4"/>
+          <circle cx="18" cy="18" r="9.8" stroke="currentColor" stroke-width="0.9" stroke-dasharray="2.4 2.6" opacity="0.72"/>
+          <path d="M18 2.5 L19.6 6 L18 5.2 L16.4 6 Z" fill="currentColor"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-title">Властелин колец</span>
+          <span class="brand-author">Дж. Р. Р. Толкин</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Основная навигация">
+        <a href="#index" class="nav-link" data-nav="index">Оглавление</a>
+        <a href="#personazhi" class="nav-link" data-nav="personazhi">Герои и места</a>
+        <a href="#karta" class="nav-link" data-nav="karta">Карта пути</a>
+        <a href="#o-knige" class="nav-link" data-nav="o-knige">О книге</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="searchBtn" title="Поиск по книге (/)" aria-label="Поиск по книге">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button type="button" class="icon-btn" id="drawerBtn" title="Содержание и закладки" aria-label="Содержание и закладки">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h11a2 2 0 0 1 2 2v14l-7-3.5L5 20V6a2 2 0 0 1 1-1.7"/></svg>
+          <span class="btn-badge" id="bookmarkCountBadge" hidden>0</span>
+        </button>
+        <button type="button" class="icon-btn" id="settingsBtn" title="Оформление чтения" aria-label="Оформление чтения">
+          <span style="font-family:var(--font-display);font-weight:700;font-size:1.05rem;line-height:1;">Аа</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Поповер настроек чтения -->
+  <aside class="settings-popover" id="settingsPopover" aria-label="Настройки чтения">
+    <div class="set-group">
+      <div class="set-label"><span>Тема бумаги</span></div>
+      <div class="seg-row" role="group" aria-label="Тема оформления">
+        <button type="button" class="seg-btn" data-set-theme="light">Светлая</button>
+        <button type="button" class="seg-btn" data-set-theme="sepia">Сепия</button>
+        <button type="button" class="seg-btn" data-set-theme="dark">Ночь</button>
+      </div>
+    </div>
+    <div class="set-group">
+      <div class="set-label"><span>Размер шрифта</span><span id="fontSizeReadout">18 px</span></div>
+      <div class="font-size-stepper">
+        <button type="button" id="fontDecBtn" aria-label="Уменьшить шрифт">A−</button>
+        <span style="font-size:0.8rem;color:var(--muted);">текст</span>
+        <button type="button" id="fontIncBtn" aria-label="Увеличить шрифт">A+</button>
+      </div>
+    </div>
+    <div class="set-group">
+      <div class="set-label"><span>Шрифт</span></div>
+      <div class="seg-row two">
+        <button type="button" class="seg-btn" data-set-font="serif" style="font-family:var(--font-serif);">Антиква</button>
+        <button type="button" class="seg-btn" data-set-font="sans" style="font-family:var(--font-sans);">Гротеск</button>
+      </div>
+    </div>
+    <div class="set-group">
+      <div class="set-label"><span>Межстрочный интервал</span></div>
+      <div class="seg-row">
+        <button type="button" class="seg-btn" data-set-leading="tight">Теснее</button>
+        <button type="button" class="seg-btn" data-set-leading="normal">Обычный</button>
+        <button type="button" class="seg-btn" data-set-leading="loose">Свободнее</button>
+      </div>
+    </div>
+    <div class="set-group">
+      <div class="set-label"><span>Ширина строки</span></div>
+      <div class="seg-row">
+        <button type="button" class="seg-btn" data-set-width="narrow">Узкая</button>
+        <button type="button" class="seg-btn" data-set-width="medium">Средняя</button>
+        <button type="button" class="seg-btn" data-set-width="wide">Широкая</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Главная область представления -->
+  <main id="appRoot"></main>
+
+  <!-- Подвал -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">Властелин колец — Дж. Р. Р. Толкин</p>
+        <p class="footer-copy">
+          Иллюстрированное издание-путеводитель по трилогии (1954–1955): пятнадцать глав чтения от зелёных холмов Шира до огненной расселины Ородруина и Серых Гаваней, словарь героев и мест, карта пути и хронология Войны Кольца. Настройки чтения, закладки и отметки о прочитанном сохраняются локально на вашем устройстве.
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="#index">Оглавление</a>
+        <a href="#glava/prolog">Начать чтение</a>
+        <a href="#personazhi">Герои и места</a>
+        <a href="#karta">Карта пути</a>
+        <a href="#o-knige">О книге</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Модальное окно поиска -->
+  <div class="overlay" id="searchOverlay" role="dialog" aria-modal="true" aria-label="Поиск по изданию">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>Поиск по книге</h3>
+        <button type="button" class="icon-btn" id="closeSearchBtn" aria-label="Закрыть поиск">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="search-input-wrap" style="max-width:none;margin-bottom:1rem;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="search" class="text-input" id="globalSearchInput" placeholder="Имя героя, место, событие или слово…" autocomplete="off">
+        </div>
+        <div id="searchResults"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Модальное окно карточки героя/места из главы -->
+  <div class="overlay" id="dossierOverlay" role="dialog" aria-modal="true" aria-label="Статья словаря">
+    <div class="modal-card" style="max-width:500px;">
+      <div class="modal-head">
+        <h3 id="dossierTitle">Статья</h3>
+        <button type="button" class="icon-btn" id="closeDossierBtn" aria-label="Закрыть">✕</button>
+      </div>
+      <div class="modal-body" id="dossierBody"></div>
+    </div>
+  </div>
+
+  <!-- Боковой ящик: Содержание / Закладки -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="side-drawer" id="sideDrawer" aria-label="Содержание и закладки">
+    <div class="drawer-head">
+      <h3>Навигация</h3>
+      <button type="button" class="icon-btn" id="closeDrawerBtn" aria-label="Закрыть панель">✕</button>
+    </div>
+    <div class="drawer-tabs">
+      <button type="button" class="seg-btn active" data-drawer-tab="toc">Главы</button>
+      <button type="button" class="seg-btn" data-drawer-tab="bookmarks">Закладки</button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+  </aside>
+
+  <!-- Карточка интерактивной сноски -->
+  <div class="footnote-toast" id="footnoteToast" role="status" aria-live="polite">
+    <div class="ft-head">
+      <span id="ftLabel">Примечание</span>
+      <button type="button" id="closeFtBtn" style="color:var(--muted);font-size:0.9rem;" aria-label="Закрыть примечание">✕</button>
+    </div>
+    <p class="ft-body" id="ftBody"></p>
+  </div>
+
+  <!-- Короткое уведомление -->
+  <div class="mini-toast" id="miniToast" role="status" aria-live="polite"></div>
+
+  <script>
+    /* ============================================================
+       РЕДАКЦИОННЫЕ ДАННЫЕ ИЗДАНИЯ: ГЛАВЫ, СЛОВАРЬ, КАРТА, ХРОНОЛОГИЯ
+       Каждая глава — подробный авторский редакционный пересказ,
+       ключевая сцена, тематический разбор и научные примечания.
+       ============================================================ */
+
+    const IMAGES = {
+      shire:      "https://images.pexels.com/photos/6871916/pexels-photo-6871916.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+      forestMist: "https://images.pexels.com/photos/12519053/pexels-photo-12519053.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+      rivendell:  "https://images.pexels.com/photos/10344315/pexels-photo-10344315.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+      lothlorien: "https://images.pexels.com/photos/14332271/pexels-photo-14332271.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+      goldenLake: "https://images.pexels.com/photos/14332266/pexels-photo-14332266.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+      peaks:      "https://images.pexels.com/photos/28732822/pexels-photo-28732822.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+      rohan:      "https://images.pexels.com/photos/12365571/pexels-photo-12365571.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+      crags:      "https://images.pexels.com/photos/5667528/pexels-photo-5667528.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+      volcano:    "https://images.pexels.com/photos/20105776/pexels-photo-20105776.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+      firePeak:   "https://images.pexels.com/photos/9398261/pexels-photo-9398261.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+      hillsDawn:  "https://images.pexels.com/photos/18724573/pexels-photo-18724573.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200"
+    };
+
+    const VOLUMES = [
+      { id: "intro", title: "Пролог", meta: "1 глава · вводный очерк" },
+      { id: "vol1",  title: "Том I. Братство Кольца", meta: "Книги I–II · 5 глав" },
+      { id: "vol2",  title: "Том II. Две крепости", meta: "Книги III–IV · 4 главы" },
+      { id: "vol3",  title: "Том III. Возвращение короля", meta: "Книги V–VI · 4 главы" },
+      { id: "after", title: "Послесловие", meta: "1 глава · судьба книги" }
+    ];
+
+    const CHAPTERS = [
+      {
+        slug: "prolog",
+        num: "П",
+        volume: "intro",
+        volumeLabel: "Пролог · Третья Эпоха",
+        title: "О хоббитах и о том, как Тень сгустилась над Широм",
+        subtitle: "Мирная страна зелёных холмов и невидимый след давно минувшей войны",
+        summary: "Как устроена жизнь тихого Шира, откуда у Бильбо Бэггинса оказалось простое золотое кольцо и почему мудрые вновь тревожатся о Востоке.",
+        tag: "пролог",
+        readMin: 4,
+        eraDate: "3001 г. Т. Э.",
+        location: "Шир · Бэг-Энд",
+        mapNode: "shire",
+        image: IMAGES.shire,
+        caption: "Холмы зелёного края в утреннем тумане — образ мирного Шира перед началом пути",
+        routeTrail: ["Шир"],
+        paragraphs: [
+          "Большая сказка Толкина начинается не с лязга мечей и не с дворцовых заговоров, а с тихой этнографии: кто такие хоббиты, чем пахнет их трубочное зелье, как глубоко устроены круглые двери их нор и отчего им столь милы добрый ужин, ясная погода и мирный порядок. Вся книга впоследствии будет держаться на этой исходной мере покоя — лишь зная цену тихого сада под Хоббитоном, читатель способен ощутить вес того, что ставится на кон в войне за Средиземье.",
+          "Наследство Бильбо Бэггинса, оставленное племяннику Фродо после прощального праздника, кажется поначалу всего лишь любопытной диковиной. Маленькое золотое колечко, найденное шестьдесят лет назад в тёмных пещерах Мглистых гор, умеет скрывать владельца от чужих глаз. Однако проницательный Гэндальф Серый угадывает в нём не игрушку, а потерянную частицу воли самого Тёмного Властелина — Единое Кольцо, выкованное в глубокой древности для подчинения всех остальных колец власти.[1]",
+          "Странствие старого мага по архивам Минас-Тирита и выслеживание Голлума подтверждают худшее: в огне камина на гладком золоте проступают огненные знаки на Чёрном наречии. С этого мгновения домашний уют Бэг-Энда раскалывается навсегда. Кольцо не просто притягивает преследователей в чёрных плащах — оно само стремится вернуться к хозяину и медленно искажает сердце всякого, кто рискнёт владеть им."
+        ],
+        verse: {
+          text: "Три кольца — премудрым эльфам — для добра их гордого, семь колец — пещерным гномам — для труда их скорбного…",
+          cite: "Из древнего предания о Кольцах Власти"
+        },
+        keyScene: {
+          title: "Испытание огнём у камина Бэг-Энда",
+          text: "Тёплый вечер в уютной хоббичьей комнате внезапно наполняется холодом, когда Гэндальф бросает кольцо в угли. Металл остаётся холодным, но на его ободке вспыхивают тонкие багровые письмена. Поражённый Фродо предлагает магу забрать кольцо себе — и впервые видит, как сам могущественный Гэндальф пугается собственного искушения. Так с первых глав утверждается главный закон романа: истинная сила Кольца заключается не в магии, а в обещании власти, перед которым бессильна даже мудрость."
+        },
+        paragraphsAfter: [
+          "Фродо принимает решение покинуть родину тихо, чтобы не навлечь беду на соседей. Так складывается первое малое товарищество: верный садовник Сэмуайз Гэмджи, а также беспечные на первый взгляд кузены Мерри и Пиппин, тайком раскрывшие заговор друга. Осенью 3018 года они выходят на Восток, ещё не зная, что их неспешная дорога обернётся величайшим походом эпохи.[2]"
+        ],
+        motif: "Главная мысль пролога — контраст между малым и великим. Устойчивость мира держится не на непобедимых богатырях, а на привязанности к дому, верности и готовности обычного человека взвалить на себя ношу, которая оказалась бы не по плечам королям.",
+        refs: ["frodo", "bilbo", "gandalf", "sam", "ring", "shire"],
+        footnotes: [
+          "По замыслу Толкина, «Властелин колец» вырастает из тона детской сказки «Хоббит» (1937), однако уже в первых главах меняет масштаб, превращая найденный клад в нравственную и метафизическую проблему.",
+          "Знаменитое чередование эпох и месяцев в романе выверено автором по лунному календарю Шира с исключительной точностью — даты писем, фазы луны и переходы героев строго согласованы между собой."
+        ]
+      },
+      {
+        slug: "bree",
+        num: "I",
+        volume: "vol1",
+        volumeLabel: "Том I · Книга I",
+        title: "От Шира до Пригорья и гроза на Заверти",
+        subtitle: "Чёрные всадники, древние холмы и человек у огня в трактире «Гарцующий пони»",
+        summary: "Погоня назгулов по мирным просёлкам, встреча с загадочным Странником в Пригорье и роковой клинок на развалинах Амон-Сул.",
+        tag: "книга I",
+        readMin: 5,
+        eraDate: "Сентябрь — октябрь 3018",
+        location: "Пригорье · Заверть",
+        mapNode: "bree",
+        image: IMAGES.forestMist,
+        caption: "Лесная дорога сквозь туман — первые тревожные переходы за границами Шира",
+        routeTrail: ["Шир", "Пригорье"],
+        paragraphs: [
+          "Путь через Старый лес и Могильники быстро разрушает иллюзию лёгкой прогулки. На просёлках впервые возникают безликие всадники в чёрных плащах — назгулы, некогда бывшие великими людскими королями, но порабощённые властью девяти колец. Они почти слепы при дневном свете, но безошибочно чуют живой страх и близость Единого Кольца.",
+          "Недолгое прибежище в доме загадочного Тома Бомбадила[1] становится удивительной паузой среди нарастающей тревоги — этот весёлый хозяин леса стоит вне власти Кольца, словно память о самой юности земли. Но уже в Пригорье, за стенами шумного трактира «Гарцующий пони», реальность снова берет верх: хоббиты встречают мрачного следопыта по прозвищу Странник, который оказывается единственным, кому можно довериться.",
+          "Переход к развалинам древней сторожевой башни Заверть (Амон-Сул) оборачивается первой настоящей бедой. Ночью пятеро Чёрных всадников нападают на лагерь у подножия холма. Повинуясь тёмному зову, Фродо надевает кольцо, видит истинные призрачные лики королей-теней и получает удар моргульским клинком в плечо."
+        ],
+        keyScene: {
+          title: "Брод Бруинен: на границе двух миров",
+          text: "Измученный ядом Фродо стремительно уходит в мир теней, и лишь неистовая скачка на белом эльфийском коне Глорфиндела позволяет оторваться от погони. У брода реки Бруинен, на самом пороге Ривенделла, Фродо поворачивается к преследователям и в одиночку отвергает их приказ. В этот миг яростный паводок, призванный силой Элронда и Гэндальфа, срывает всадников в пучину."
+        },
+        paragraphsAfter: [
+          "Здесь читатель впервые замечает, как меняется сама интонация повествования: путевые шутки хоббитов отступают перед дыханием древних трагедий и эхом позабытых королевств Арнора.[2]"
+        ],
+        motif: "Пригорье и Заверть показывают, что свобода и благополучие Шира не случайны: их десятилетиями охраняли неприметные, неблагодарно осмеянные обывателями следопыты Севера во главе с Арагорном.",
+        refs: ["aragorn", "frodo", "nazgul", "bree", "weathertop"],
+        footnotes: [
+          "Образ Тома Бомбадила часто обсуждается исследователями: Толкин намеренно оставил его загадкой, олицетворением бескорыстного созерцания мира без жажды обладания.",
+          "Заверть (Амон-Сул) — одна из главных башен погибшего северного королевства Арнор; руины служат постоянным напоминанием о том, что история Средиземья уходит в глубь веков."
+        ]
+      },
+      {
+        slug: "elrond",
+        num: "II",
+        volume: "vol1",
+        volumeLabel: "Том I · Книга II",
+        title: "Последний Приют и Совет у Элронда",
+        subtitle: "Шум водопадов Имладриса, спор народов и рождение Братства Девяти",
+        summary: "Посланцы эльфов, гномов и людей собираются в Ривенделле; становится ясно, что Кольцо нельзя ни спрятать, ни использовать во благо — его можно только уничтожить.",
+        tag: "книга II",
+        readMin: 5,
+        eraDate: "25 октября 3018",
+        location: "Ривенделл (Имладрис)",
+        mapNode: "rivendell",
+        image: IMAGES.rivendell,
+        caption: "Лесной водопад и золотые краски осени — образ потаённой долины Имладрис",
+        routeTrail: ["Пригорье", "Ривенделл"],
+        paragraphs: [
+          "Исцелённый Элрондом Фродо просыпается в светлой долине Ривенделла — Доме на краю времени, где поют эльфийские хоры, текут серебряные водопады и вновь встречаются старый Бильбо, Гэндальф и друзья. Но передышка обманчива: случайное совпадение сводит здесь посланцев всех свободных народов Средиземья.",
+          "На Совете у Элронда сталкиваются не только народы, но и две логики истории. Гордый воитель Боромир из Гондора убеждён, что врага следует побеждать его же оружием и обратить Кольцо на защиту умирающего королевства. Мудрецы отвечают иначе: творение Саурона невозможно подчинить добру — оно лишь сменит имя тирана.[1]",
+          "Хранить Кольцо в тайне тоже безнадёжно: рано или поздно Мордор одолеет все крепости силой. Остаётся единственный, кажущийся безумием путь — тайно принести реликвию к огню горы Ородруин, где она была выкована, и уничтожить навсегда."
+        ],
+        keyScene: {
+          title: "Голос хоббита в тишине Совета",
+          text: "Когда спор между эльфами, гномами и людьми доходит до горького тупика, в наступившей тишине звучит негромкий голос самого маленького из собравшихся. Фродо говорит, что понесёт Кольцо, хотя и не знает дороги. В этот момент на сцену выходят его спутники — и складывается Братство Кольца: девять пеших вопреки девяти всадникам Тьмы."
+        },
+        paragraphsAfter: [
+          "Элронд собирает в отряд представителей всех народов: хоббитов Фродо, Сэма, Мерри и Пиппина, эльфа Леголаса, гнома Гимли, людей Арагорна и Боромира и мудрого Гэндальфа.[2] Арагорну вновь скован меч Андурил — Пламя Запада, возрождённый из обломков Нарсила."
+        ],
+        motif: "Выбор пути на Совете раскрывает главную парадоксальную этику Толкина: победить силу можно только добровольным отказом от самой возможности властвовать.",
+        refs: ["elrond", "frodo", "aragorn", "boromir", "legolas", "gimli", "rivendell"],
+        footnotes: [
+          "Название «Ривенделл» буквально означает «Расколотая долина» (на синдарине — Имладрис). В английском литературном контексте прообраз долины связан с швейцарским Лаутербрунненом, который Толкин посетил в юности.",
+          "Число девять намеренно противопоставлено девяти назгулам: симметрия добра и зла отражает эпическую структуру древнегерманских и кельтских сказаний."
+        ]
+      },
+      {
+        slug: "moria",
+        num: "III",
+        volume: "vol1",
+        volumeLabel: "Том I · Книга II",
+        title: "Мглистые горы и сумрак Мории",
+        subtitle: "Гнев перевала Карадрас, звёздные врата гномов и мост Казад-Дума",
+        summary: "После неудачной попытки одолеть снежный перевал отряд спускается в покинутое подземное царство гномов, где его поджидает древний ужас глубин.",
+        tag: "книга II",
+        readMin: 5,
+        eraDate: "Январь 3019",
+        location: "Карадрас · Мория",
+        mapNode: "moria",
+        image: IMAGES.peaks,
+        caption: "Суровые каменные хребты под низкими тучами — путь сквозь Мглистые горы",
+        routeTrail: ["Ривенделл", "Мория"],
+        paragraphs: [
+          "Зима в Эрегионе отбрасывает Братство со снежных склонов Карадраса, и перед путниками остаётся страшный выбор — спуститься во тьму Мории, некогда величественного чертога гномов Казад-Дума. Врата Запада, начертанные эльфийским мастером Келебримбором и гномом Нарви, открываются на простейшее слово — «друг».[1]",
+          "Но внутри царят запустение и тишина. Колоннады, своды и гигантские залы, освещаемые лишь посохом Гэндальфа, оказываются гробницей: дневник Балина из Чертога Мазарбул обрывается леденящими строками о бое, а внизу, в бездне, уже бьют барабаны гоблинов и пробуждается неведомая древняя сила.",
+          "Бегство сквозь залы завершается у узкого каменного моста над пропастью, где отряд настигает Балрог — огненный демон былых времён, тень и пламя Моргота."
+        ],
+        keyScene: {
+          title: "«Ты не пройдёшь!» — поединок на мосту Казад-Дума",
+          text: "Гэндальф остаётся на узкой арке лицом к лицу с древним пламенем, прикрывая бегство спутников. Один удар посоха рушит каменный пролёт под ногами чудовища — но огненный бич успевает захлестнуть колено мага и увлечь его в пропасть. Последний его крик — «Бегите, глупцы!» — надолго лишает Братство мудрого наставника."
+        },
+        paragraphsAfter: [
+          "Обессиленные и потрясённые потерей путники вырываются на солнечный свет долины Азанулбизар.[2] Впереди их ждёт утешение и прощальный свет Лотлориэна, но прежнее детское чувство защищённости больше не вернётся."
+        ],
+        motif: "Надпись на вратах Мории — мягкая ирония над человеческой самонадеянностью: Гэндальф ищет сложные заклятия, забывая, что ключ к древнему союзу двух народов — самое простое слово «друг».",
+        refs: ["gandalf", "gimli", "frodo", "aragorn", "moria"],
+        footnotes: [
+          "Надпись «Скажи “друг” и входи» выполнена на синдарине письменами тенгвар. Потеряв смысл во времена вражды гномов и эльфов, фраза стала восприниматься как загадка, хотя в мире мира она была приветствием.",
+          "Слово «Мория» переводится с эльфийского как «Чёрная бездна» — мрачное имя вытеснило гордое гномье название Казад-Дум («Чертог гномов») после гибели подгорного царства."
+        ]
+      },
+      {
+        slug: "lothlorien",
+        num: "IV",
+        volume: "vol1",
+        volumeLabel: "Том I · Книга II",
+        title: "Золотой лес Лотлориэн и Зеркало Галадриэль",
+        subtitle: "Земля за пределами времени, серебряные стволы маллорнов и испытание Владычицы",
+        summary: "Оплакав Гэндальфа, Братство обретает приют у владычицы Галадриэль, заглядывает в зеркало грядущего и получает бесценные дары для дальнейшей дороги.",
+        tag: "книга II",
+        readMin: 4,
+        eraDate: "Январь — февраль 3019",
+        location: "Лотлориэн · Карас-Галадон",
+        mapNode: "lothlorien",
+        image: IMAGES.lothlorien,
+        caption: "Солнечные лучи сквозь золотой туман леса — память об уходящей красоте Лотлориэна",
+        routeTrail: ["Мория", "Лотлориэн"],
+        paragraphs: [
+          "Перешагнув реку Серебрень, путники попадают словно в иную эпоху мира: здесь нет гниения, листва золотых деревьев маллорнов не вянет, а цвета и звуки обретают хрустальную ясность. В этом чуде таится печальный секрет — покой Лотлориэна хранит эльфийское кольцо Нэнья, а значит, даже в случае победы Фродо этот край обречён поблекнуть и уйти в прошлое.[1]",
+          "Эльфы и гномы здесь впервые за столетия откладывают застарелую неприязнь: благородная обходительность Галадриэль покоряет упрямого Гимли, просящего вместо сокровищ лишь один золотой волос владычицы. Но для самого Фродо главная встреча происходит ночью у серебряной чаши в тихом саду."
+        ],
+        keyScene: {
+          title: "Испытание Галадриэль: отказ от величия",
+          text: "Фродо заглядывает в Зеркало Галадриэль и видит страшные картины возможного будущего — сожжённый Шир и недремлющее Око. Затем он сам протягивает эльфийской владычице Кольцо. На одно мгновение Галадриэль вырастает до грозного и прекрасного божества, которому поклонится вся земля — и тут же с тихой улыбкой отступает: «Я выдержала испытание. Я умалюсь, уйду на Запад и останусь Галадриэль»."
+        },
+        paragraphsAfter: [
+          "Покидая золотой лес на эльфийских лодках вниз по великой реке Андуин, каждый получает дар — от плащей, скрывающих от вражеского взора, и хлебцев лембас до хрустального фиала со светом звезды Эарендила, который в самую тёмную ночь спасёт Фродо и Сэма.[2]"
+        ],
+        motif: "Трагическая красота Лотлориэна задаёт элегический нерв трилогии: чтобы мир жил дальше, прекрасные осколки прошлого должны согласиться исчезнуть.",
+        refs: ["galadriel", "frodo", "gimli", "legolas", "lothlorien"],
+        footnotes: [
+          "Эльфийские Три Кольца не были тронуты рукой Саурона, однако их сила неразрывно привязана к Единому Кольцу — уничтожение зла означает неизбежное увядание дивных владений Перворождённых.",
+          "Фиал Галадриэль заключает в себе свет сильмариля — древнейшей святыни из «Сильмариллиона», тем самым напрямую соединяя судьбу маленьких хоббитов с мифологией Первой Эпохи."
+        ]
+      },
+      {
+        slug: "amonhen",
+        num: "V",
+        volume: "vol1",
+        volumeLabel: "Том I · Книга II",
+        title: "Распадение Братства у водопадов Раурос",
+        subtitle: "Искушение Боромира, битва на Амон-Хен и верность у самого берега",
+        summary: "Кольцо сеет раздор в рядах защитников: Боромир пытается силой забрать ношу Фродо, и Хранитель уходит в Мордор, думая спасти друзей от гибели.",
+        tag: "книга II",
+        readMin: 5,
+        eraDate: "26 февраля 3019",
+        location: "Амон-Хен · Парт-Гален",
+        mapNode: "amonhen",
+        image: IMAGES.goldenLake,
+        caption: "Тихая вода на закате — последний вечер, когда Братство Кольца было едино",
+        routeTrail: ["Лотлориэн", "Амон-Хен"],
+        paragraphs: [
+          "Чем ближе великая река Андуин подносит лодки к порогам Рауроса, тем острее становится вопрос о дальнейшем пути: поворачивать ли на запад, к столице Гондора, или уходить на восток, в мёртвые земли Мордора. Страх за осаждённый родной город точит волю Боромира, и Кольцо находит самую благородную трещину в его душе — желание спасти свой народ любой ценой.",
+          "На склоне холма Амон-Хен Боромир не выдерживает и требует у Фродо отдать реликвию. Хранитель спасается бегством, надев Кольцо, а спустя миг на отряд обрушиваются урук-хай Сарумана. Сражаясь до последнего вздоха, чтобы защитить Мерри и Пиппина, Боромир получает смертельные стрелы, но перед смертью успевает очиститься раскаянием и признать в Арагорне своего короля.[1]"
+        ],
+        keyScene: {
+          title: "Две лодки на берегу: клятва Сэмуайза",
+          text: "Твёрдо решив идти на восток в одиночку, чтобы яд Кольца больше не губил друзей, Фродо сталкивает лодку в воду. Но верный Сэм бросается в реку вслед за ним, не умея плавать и едва не утонув. Фродо вытаскивает его на борт — и с этой минуты дорога в Мордор принадлежит им двоим: упорному Хранителю и простому садовнику, без которого замысел бы давно погиб."
+        },
+        paragraphsAfter: [
+          "В этом финале первого тома единая линия повествования расходится на три ветви: погоня Арагорна, Леголаса и Гимли за похищенными друзьями, плен Мерри и Пиппина и одинокое восхождение Фродо и Сэма в страну теней.[2]"
+        ],
+        motif: "Фигура Боромира — возможно, самый человечный портрет во всём романе. Он падает не от злобы, а от отчаянной любви к отчизне — и тем выше звучит его предсмертное прозрение.",
+        refs: ["boromir", "frodo", "sam", "aragorn", "amonhen"],
+        footnotes: [
+          "Погребальная песня Арагорна и Леголаса у челна Боромира — одно из самых пронзительных стихотворений трилогии, перекликающееся со скандинавскими традициями речных погребений.",
+          "Именно с разделения отряда у Парт-Галена начинается параллельная композиция «Двух крепостей»: книга III следит за войной на Западе, а книга IV возвращает читателя к тихой тропе двух хоббитов."
+        ]
+      },
+      {
+        slug: "rohan",
+        num: "VI",
+        volume: "vol2",
+        volumeLabel: "Том II · Книга III",
+        title: "Степи Рохана, лес Фангорн и Белый Всадник",
+        subtitle: "Великая погоня через холмы, совет энтов и возвращение из глубин огня",
+        summary: "Три охотника мчатся сквозь бескрайние степи всадников Рохана, пленники находят убежище у древних древопасов, а под сенью Фангорна является Гэндальф Белый.",
+        tag: "книга III",
+        readMin: 5,
+        eraDate: "Конец февраля — март 3019",
+        location: "Рохан · Фангорн · Эдорас",
+        mapNode: "edoras",
+        image: IMAGES.rohan,
+        caption: "Бескрайние предгорья и ветреные перевалы — просторы вольного Рохана",
+        routeTrail: ["Амон-Хен", "Эдорас"],
+        paragraphs: [
+          "Вторая книга открывается безостановочной погоней: Арагорн, Леголас и Гимли за четверо суток пробегают сорок пять лиг по широкой траве Рохана вслед за отрядом урук-хай. В степи они встречают Эомера и всадников Марки, а вскоре на краю леса Фангорн происходит невероятная встреча с тем, кого считали погибшим: вернувшись после долгого боя с Балрогом на вершине Зирак-Зигила, к ним выходит Гэндальф Белый.[1]",
+          "Тем временем сбежавшие в суматохе Мерри и Пиппин находят в чаще старейшего энта Древоборода. Неторопливый, словно шум ветра в кронах, пастырь деревьев долго взвешивает судьбы леса, пока не видит своими глазами вырубку, учинённую по приказу Сарумана вокруг Изенгарда."
+        ],
+        keyScene: {
+          title: "Исцеление короля Теодена в Золотом чертоге",
+          text: "В Медусельде король Теоден сидит согбенным, опутанный ядовитым шёпотом советника Гримы Гнилоуста и тенью Сарумана. Гэндальф отбрасывает серый плащ, рассеивает колдовской морок и выводит государя на крыльцо. Опираясь на меч, Теоден вновь распрямляет плечи и смотрит на просторы своего королевства свободным взглядом."
+        },
+        paragraphsAfter: [
+          "В эти же часы с юга, от самого подножия Чёрных гор, поднимается гнев древней природы — энты собираются на Совет и готовятся к последнему походу против машин и печей Изенгарда.[2]"
+        ],
+        motif: "Линия Фангорна и Сарумана отражает глубокое отвращение Толкина к слепому индустриальному насилию над природой: бездушная шестерня и топор рано или поздно пробуждают ответный гнев земли.",
+        refs: ["gandalf", "aragorn", "merry", "pippin", "theoden", "edoras"],
+        footnotes: [
+          "Воплощение Гэндальфа в образе Белого — не просто «усиление», а принятие той миссии и чистоты власти, от которой отрёкся впавший в гордыню Саруман Многоцветный.",
+          "Древобород говорит медленно и не любит поспешных слов; имя «энт» Толкин заимствовал из древнеанглийского слова «eoten» («великан»)."
+        ]
+      },
+      {
+        slug: "helmsdeep",
+        num: "VII",
+        volume: "vol2",
+        volumeLabel: "Том II · Книга III",
+        title: "Ночь у Хельмовой Пади и падение Изенгарда",
+        subtitle: "Пролом в стене под проливным дождём, рассветный рог и голос Сарумана",
+        summary: "Десятитысячное войско орков штурмует древнюю твердыню Рохана, а в ту же ночь затопленный Изенгард падает под натиском энтов.",
+        tag: "книга III",
+        readMin: 5,
+        eraDate: "3–5 марта 3019",
+        location: "Хельмова Падь · Изенгард",
+        mapNode: "helmsdeep",
+        image: IMAGES.crags,
+        caption: "Неприступные скалы в предрассветных облаках — крепость у подножия Белых гор",
+        routeTrail: ["Эдорас", "Хельмова Падь", "Изенгард"],
+        paragraphs: [
+          "Ливень хлещет по каменным зубцам Хорнбурга, когда к стенам Хельмовой Пади подступает десятитысячное войско Сарумана. Горстка защитников во главе с королём Теоденом, Арагорном, Леголасом и Гимли держит оборону всю бесконечную ночь — то отбивая приставные лестницы, то затыкая пролом, прорванный «огнём Изенгарда». Кажется, что к утру надежда угаснет.",
+          "Но с первыми лучами солнца над гребнем холма появляется белый всадник — Гэндальф приводит подмогу Эркенбранда, а в низине вместо голой равнины вырастает мрачный движущийся лес хуорнов, пришедших добить вражеское войско.[1]"
+        ],
+        keyScene: {
+          title: "Голос Сарумана у башни Ортханка",
+          text: "Когда победители прибывают в разрушенный и залитый рекой Изенгард, некогда грозный маг стоит на балконе тёмной башни и пытается обмануть всех своей последней силой — чарующей музыкой голоса. Даже воины начинают сомневаться в собственной правоте, но трезвая ирония Гэндальфа ломает посох отступника. Из окна вылетает тёмный шар палантира — древний камень дальнего видения.[2]"
+        },
+        paragraphsAfter: [
+          "Неосторожное любопытство Пиппина, взглянувшего ночью в палантир, неожиданно обращается на пользу Западу: Саурон решает, что Кольцо уже находится у наследника королей в Изенгарде, и торопит удар по Гондору, не глядя в сторону своих собственных пустынных гор."
+        ],
+        motif: "Название «Две крепости» Толкин оставил намеренно многозначным, но в противостоянии Ортханка и Барад-Дура раскрывается природа зла: союз двух тиранов всегда строится на зависти и взаимном предательстве.",
+        refs: ["theoden", "saruman", "gandalf", "aragorn", "pippin", "helmsdeep"],
+        footnotes: [
+          "Эта битва воплощает любимый толкиновский принцип «эвкатастрофы» — внезапного, почти чудесного поворота к спасению в миг, когда все человеческие расчёты уже исчерпаны.",
+          "Палантиры («далеко видящие камни») были выкованы эльфами в глубокой древности для связи королевств, но в руках Саурона превратились в орудие искажённой полуправды и отчаяния."
+        ]
+      },
+      {
+        slug: "marshes",
+        num: "VIII",
+        volume: "vol2",
+        volumeLabel: "Том II · Книга IV",
+        title: "Мёртвые топи и тропы к Чёрным Вратам",
+        subtitle: "Жалость к Голлуму, огни над болотами и благородство Фарамира",
+        summary: "Фродо и Сэм берут в проводники несчастного Голлума, пересекают гиблые болота, видят неприступный Мораннон и встречают брата Боромира — Фарамира.",
+        tag: "книга IV",
+        readMin: 5,
+        eraDate: "Март 3019",
+        location: "Мёртвые топи · Итилиэн",
+        mapNode: "marshes",
+        image: IMAGES.hillsDawn,
+        caption: "Туманные низины и медленные воды на подступах к угрюмым границам Мордора",
+        routeTrail: ["Амон-Хен", "Мёртвые топи"],
+        paragraphs: [
+          "Повествование возвращается к маленькой паре, затерянной в голых камнях Эмин-Муила. Ночью их выслеживает Голлум — тень бывшего существа Смеагола, иссушённого веками одержимости Кольцом. Фродо вспоминает слова Гэндальфа о том, что милосердие решает судьбы мира, и вместо казни принимает у Голлума клятву на самой «Прелести» вести их в Мордор.[1]",
+          "Сквозь гиблые Мёртвые топи, где под чёрной водой мерцают мёртвые лица древних воинов, путники подходят к исполинским железным створам Чёрных Врат — и убеждаются, что открытый вход невозможен. Тогда Голлум шепчет о тайной горной лестнице далеко на юге."
+        ],
+        keyScene: {
+          title: "Испытание Фарамира в Итилиэне",
+          text: "В зелёных садах Итилиэна хоббитов перехватывают следопыты Гондора под началом Фарамира — младшего брата погибшего Боромира. Узнав, какую страшную ношу несёт Фродо, Фарамир произносит одни из самых светлых слов всей книги: он не поднял бы эту вещь, даже лежащую на дороге, и не купил бы спасение своего города ложью. Так он избегает падения, погубившего старшего брата."
+        },
+        paragraphsAfter: [
+          "Снарядив путников едой и посохами, Фарамир отпускает их в путь на восток — к зловещему перевалу Минас-Моргул, хотя его собственное сердце тревожит мрачное предчувствие грядущего предательства проводника.[2]"
+        ],
+        motif: "Фигура Голлума — живое зеркало возможной судьбы Фродо. Хранитель жалеет несчастного именно потому, что смутно чувствует в своей груди ту же начинающуюся зависимость.",
+        refs: ["frodo", "sam", "gollum", "faramir", "marshes"],
+        footnotes: [
+          "Милосердие Фродо к Голлуму — ключевой нравственный узел всего сюжета: без пощады в горах Эмин-Муила никто бы впоследствии не смог завершить миссию в жерле Ородруина.",
+          "Толкин признавался в письмах, что Фарамир оказался наиболее близок ему самому по духу и взглядам на войну: тот, кто любит меч не ради блеска, а ради того, что он защищает."
+        ]
+      },
+      {
+        slug: "cirithungol",
+        num: "IX",
+        volume: "vol2",
+        volumeLabel: "Том II · Книга IV",
+        title: "Лестница Кирит-Унгол и логово Шелоб",
+        subtitle: "Багровый луч над Минас-Моргулом, предательство и выбор Сэмуайза",
+        summary: "В тени мёртвой крепости колдуна путники взбираются по бесконечной лестнице в тьму пещер, где Голлум обрекает их на верную гибель.",
+        tag: "книга IV",
+        readMin: 5,
+        eraDate: "12–14 марта 3019",
+        location: "Минас-Моргул · Кирит-Унгол",
+        mapNode: "cirithungol",
+        image: IMAGES.peaks,
+        caption: "Холодные тёмные отроги над перевалом — порог последней страны врага",
+        routeTrail: ["Мёртвые топи", "Кирит-Унгол"],
+        paragraphs: [
+          "Мимо города-призрака Минас-Моргул, из которого в этот миг выступает войско Предводителя назгулов на осаду Минас-Тирита, трое ползут по крутой каменной лестнице Кирит-Унгол. В какой-то миг в душе Голлума почти просыпается забытое человеческое тепло, но резкий окрик уставшего Сэма гасит последнюю искру доверия — и проводник окончательно отдаётся задуманному коварству.[1]",
+          "В беззвёздном зловонном туннеле перевала хоббиты остаются одни против Шелоб — порождения изначальной тьмы, ненасытной паучихи, старше самой башни Барад-Дура. Свет фиала Галадриэль и старый клинок Жало едва сдерживают тварь, но ядовитый удар настигает Фродо со спины."
+        ],
+        keyScene: {
+          title: "Одиночество Сэма перед запертыми вратами",
+          text: "Отбросив Шелоб в тьму раненым клинком, Сэм склоняется над неподвижным телом хозяина и считает его мёртвым. В страшную минуту он принимает решение нести Кольцо сам, но едва прячет его на груди, как подслушивает разговор орков, тащащих пленника в башню: Фродо жив, просто парализован ядом. Всю тяжесть надежды и вины теперь несёт простой садовник из Шира."
+        },
+        paragraphsAfter: [
+          "С этой отчаянной нотой завершается второй том трилогии: ворота крепости Кирит-Унгол захлопываются, и на всём пространстве Средиземья начинается решающая буря.[2]"
+        ],
+        motif: "Незавершённое раскаяние Голлума у спящего Фродо — самый печальный момент второго тома: зло побеждает не только жестокостью врагов, но и нечаянной грубостью добрых людей, потерявших терпение.",
+        refs: ["frodo", "sam", "gollum", "ring", "cirithungol"],
+        footnotes: [
+          "Толкин называл сцену, где Голлум гладит колено спящего Фродо и почти отказывается от предательства, самой трогательной страницей всей книги.",
+          "Имя «Кирит-Унгол» переводится как «Паучий перевал» — название давно предупреждало о беде, но Фродо и Сэм не знали древнего эльфийского смысла этих слов."
+        ]
+      },
+      {
+        slug: "minastirith",
+        num: "X",
+        volume: "vol3",
+        volumeLabel: "Том III · Книга V",
+        title: "Осада Минас-Тирита и Пеленнорская битва",
+        subtitle: "Семь белых стен Гондора, рог Рохана и рассвет над дымным полем",
+        summary: "Ослеплённый отчаянием наместник Денетор, железный таран Гронд у главных врат и грозная скачка рохиррим на помощь Белому городу.",
+        tag: "книга V",
+        readMin: 6,
+        eraDate: "14–15 марта 3019",
+        location: "Минас-Тирит · Пеленнорские поля",
+        mapNode: "minastirith",
+        image: IMAGES.crags,
+        caption: "Белоснежный камень на горном плече — столица южного королевства перед бурей",
+        routeTrail: ["Изенгард", "Минас-Тирит"],
+        paragraphs: [
+          "Пятая книга сходится в великой точке напряжения — белой крепости Минас-Тирит, взбирающейся семью ярусами по скале горы Миндоллуин. Правящий городом наместник Денетор давно смотрит в свой палантир; Саурон умело отравляет его разум зрелищем бесконечных полчищ, и старец впадает в ледяное оцепенение отчаяния, забыв о долге перед живыми.",
+          "Ночь на 15 марта превращается в испытание стали и воли. Осадный таран Гронд дробит главные врата Гондора, а через порог въезжает сам Король-Чародей Ангмара — один против седого Гэндальфа Белого. В эту самую секунду вдали сквозь темноту доносится чистый звук поющих рогов: на рассвете к стенам города прорвались всадники Рохана во главе с Теоденом.[1]"
+        ],
+        keyScene: {
+          title: "Эовин и Мерри против Короля-Чародея",
+          text: "Вождь назгулов поражает короля Теодена и хвалится древним пророчеством: «Ни один живой муж не сможет меня сразить». Но стоящая на защите раненого дяди дева-воительница Эовин срывает шлем и отвечает тихим, непреклонным голосом: «Но я не муж». А мигом ранее маленький хоббит Мерри ударяет тёмного властелина древним арнорским клинком, разрушая чары бессмертия.[2]"
+        },
+        paragraphsAfter: [
+          "К полудню с юга, по реке Андуин, подходят чёрные корабли корсаров — но на флагманском судне вместо чёрной метки расцветает знамя с Белым Древом и семью звёздами. Арагорн, проведя мёртвую армию тропами неверных, освобождает южные земли Гондора и приносит победу на поле Пеленнора."
+        ],
+        motif: "Пеленнорская битва показывает, как гордыня и отчаяние (Денетор) губят людей быстрее вражеских стрел, тогда как простая верность и самоотверженность (Теоден, Эовин, Мерри) опровергают любые мрачные предсказания.",
+        refs: ["gandalf", "aragorn", "theoden", "eowyn", "merry", "nazgul", "minastirith"],
+        footnotes: [
+          "Шекспировская перекличка в пророчестве о Короле-Чародее («не муж») была вполне сознательной игрой Толкина с мотивами «Макбета», где лес «приходит» к стенам — так же, как хуорны движутся к Хельмовой Пади.",
+          "Знаменитая фраза Пиппина и спасение Фарамира от погребального костра отца усиливают противопоставление двух отцовских фигур — слепого отчаяния Денетора и светлой надежды Теодена."
+        ]
+      },
+      {
+        slug: "blackgate",
+        num: "XI",
+        volume: "vol3",
+        volumeLabel: "Том III · Книга V",
+        title: "Поход к Чёрным Вратам ради надежды",
+        subtitle: "Выход малого войска на заведомый риск, чтобы отвлечь недремлющее Око",
+        summary: "Победив под стенами столицы, вожди Запада понимают: новая осада неизбежна, и единственный шанс помочь Фродо — добровольно бросить вызов самому Мордору.",
+        tag: "книга V",
+        readMin: 4,
+        eraDate: "18–25 марта 3019",
+        location: "Мораннон · Чёрные Врата",
+        mapNode: "blackgate",
+        image: IMAGES.volcano,
+        caption: "Дым и суровое небо над выжженными отрогами вражеской земли",
+        routeTrail: ["Минас-Тирит", "Чёрные Врата"],
+        paragraphs: [
+          "После Палаты исцеления в Минас-Тирите, где королевские руки Арагорна возвращают к жизни Фарамира, Эовин и Мерри, перед вождями встаёт суровая правда: одержанная победа не решила войну. Мордор способен собрать новую рать вдесятеро больше прежней. И тогда Гэндальф предлагает дерзкий обман — выступить со смелым, но малым войском прямо к Чёрным Вратам.[1]",
+          "Арагорн ведёт всего шесть тысяч человек, притворяясь самоуверенным государем, якобы присвоившим Кольцо. Цель проста и жертвенна: приковать внимание Саурона к себе, освободить выжженную равнину Горгорот и дать Фродо ещё несколько драгоценных дней."
+        ],
+        keyScene: {
+          title: "«Мы не торгуемся со злом»",
+          text: "Из раскрывшихся створов Мораннона выезжает Уста Саурона — изуродованный посол, предъявляющий мифриловую кольчугу и плащ Фродо и требующий полной покорности всех земель до Андуина. Горе пронзает сердца друзей, но Гэндальф с ледяной твёрдостью отвергает условия: лучше погибнуть в открытом бою, чем принять мир на условиях рабства."
+        },
+        paragraphsAfter: [
+          "Чёрные врата распахиваются, и бескрайнее море орков окружает холмы, на которых стоят воины Запада. Над их головами всё сгущается мгла — и битва начинается за одного маленького путника, о котором никто здесь не знает, жив ли он ещё.[2]"
+        ],
+        motif: "Выход к Мораннону — высшая форма мужества в трилогии: сражаться не ради уверенной победы, а ради тихой возможности чужому долгу свершиться.",
+        refs: ["aragorn", "gandalf", "gimli", "legolas", "pippin", "blackgate"],
+        footnotes: [
+          "В этом походе принимает участие маленький Пиппин, сражающийся в рядах стражи Цитадели; именно он спасает раненого Берегонда и остаётся в гуще сечи до прилёта Великих Орлов.",
+          "Тактическая жертвенность Запада зеркально отражает душевный подвиг Фродо: каждый делает то единственное, что в его силах, доверяя итог неведомому высшему замыслу."
+        ]
+      },
+      {
+        slug: "mountdoom",
+        num: "XII",
+        volume: "vol3",
+        volumeLabel: "Том III · Книга VI",
+        title: "Равнина Горгорот и огонь Роковой Горы",
+        subtitle: "Спасение из башни, последний шаг Сэмуайза и крушение Барад-Дура",
+        summary: "Вырвавшись из плена в Кирит-Унголе, измученные хоббиты пересекают выжженную пустыню Мордора и достигают расщелины Саумат-Наур.",
+        tag: "книга VI",
+        readMin: 6,
+        eraDate: "25 марта 3019",
+        location: "Ородруин (Роковая Гора)",
+        mapNode: "mountdoom",
+        image: IMAGES.firePeak,
+        caption: "Пламя и пепел над огненной вершиной — кульминация пути Фродо и Сэма",
+        routeTrail: ["Кирит-Унгол", "Ородруин"],
+        paragraphs: [
+          "Освободив Фродо из переполненной междоусобной резнёй башни Кирит-Унгол, Сэм выводит ослабевшего друга на безводное пепельное плато Горгорот. Кольцо становится невыносимой тяжестью на шее: из памяти Фродо постепенно стираются даже вкус клубники, шелест листвы и очертания родных холмов — остаётся лишь слепое огненное колесо в темноте.",
+          "Подобно самому верному рыцарю во всей книге, Сэм подхватывает обессилевшего друга на спину и взбирается по осыпающимся камням Ородруина со словами: «Я не могу нести его за тебя — но могу нести тебя самого».[1] В этот час на краю расщелины огня сходятся все линии судьбы."
+        ],
+        keyScene: {
+          title: "Роковая расщелина Саумат-Наур",
+          text: "На самом пороге исполнения клятвы воля Фродо наконец надламывается: ни одно живое существо в Средиземье не смогло бы добровольно уничтожить Кольцо у места его наивысшей силы. Фродо объявляет его своим и надевает на палец. Мгновенно пробуждённый Саурон забывает обо всех армиях у Чёрных Врат — но в этот же миг на невидимого Хранителя набрасывается Голлум. Одержимый откусывает палец с заветной добычей, торжествует — и, оступившись на скользком карнизе, срывается в лавовую бездну.[2]"
+        },
+        paragraphsAfter: [
+          "Ородруин взрывается столбом пламени. Чёрная башня Барад-Дура рушится, армии врага рассыпаются в панике, а ветры Запада впервые за много дней разгоняют удушливый мрак. Крылатые Великие Орлы уносят двух бесчувственных хоббитов с горящего склона к жизни и свету."
+        ],
+        motif: "Финал у Ородруина опровергает простую сказку о всесильном герое. Побеждает не сверхчеловеческая воля Фродо (он честно терпит поражение у самого края), а цепочка милосердий, протянувшаяся через всю книгу.",
+        refs: ["frodo", "sam", "gollum", "ring", "mountdoom"],
+        footnotes: [
+          "Фраза Сэмуайза у склона Роковой Горы стала одной из самых любимых цитат в мировой литературе XX века — тихим гимном дружеской верности перед лицом невозможного.",
+          "Толкин подчёркивал в письмах, что падение Голлума в огонь стало результатом столкновения человеческого выбора с провиденциальным порядком: «Сломанная клятва и пощада обернулись спасением мира»."
+        ]
+      },
+      {
+        slug: "greyhavens",
+        num: "XIII",
+        volume: "vol3",
+        volumeLabel: "Том III · Книга VI",
+        title: "Очищение Шира и путь к Серым Гаваням",
+        subtitle: "Проза возвращения домой, заживление старых ран и белый корабль на Запад",
+        summary: "После торжественной коронации Арагорна хоббиты возвращаются в разорённый родной край, восстанавливают мир — и Фродо прощается со Средиземьем.",
+        tag: "книга VI",
+        readMin: 5,
+        eraDate: "Май 3019 — сентябрь 3021",
+        location: "Шир · Серые Гавани",
+        mapNode: "greyhavens",
+        image: IMAGES.shire,
+        caption: "Возвращение к спокойным зелёным долинам — цена мира, спасённого за морем",
+        routeTrail: ["Ородруин", "Минас-Тирит", "Шир", "Серые Гавани"],
+        paragraphs: [
+          "В яркий весенний день на поле Кормаллен звучит слава, и в белом городе Минас-Тирит Гэндальф венчает Арагорна Элессара короной Воссоединённого королевства, а на крыльце цветёт новый росток Белого Древа. Казалось бы, история могла бы оборваться на этой высокой ноте — но Толкин ведёт читателя обратно домой.",
+          "Вернувшись в Шир, путники обнаруживают, что беда добралась и сюда: вырубленные деревья, запертые кладовые, угрюмые пришлые стражники и скрывающийся под именем «Шарки» униженный Саруман. Закалённые в великой войне Мерри, Пиппин, Фродо и Сэм поднимают соседей и очищают родину, а золотая земля из ларца Галадриэль возрождает погубленные сады.[1]"
+        ],
+        keyScene: {
+          title: "У пристани Митлонда под серой луной",
+          text: "Однако старые раны на плече Фродо от моргульского клинка и укус Голлума ноют всякий раз в годовщину беды: «Мы спасли Шир, Сэм, но не для меня». Осенью 3021 года вместе с Бильбо, Гэндальфом, Элрондом и Галадриэль Фродо ступает на палубу эльфийского корабля. Уходя за горизонт в сторону Валинора, он оставляет другу Алую книгу Западного Предела — и место на земле, где Сэм ещё должен дожить свою добрую человеческую жизнь."
+        },
+        paragraphsAfter: [
+          "Последняя строка романа, когда Сэм возвращается домой, сажает на колени дочку Эланор и тихо выдыхает «Ну вот, я и дома», замыкает круг странствий: история началась у порога норы — и возвращается к теплу очага.[2]"
+        ],
+        motif: "Очищение Шира напоминает: никакая далёкая победа не гарантирует вечного покоя дома — свободу приходится защищать и беречь собственными руками.",
+        refs: ["frodo", "sam", "merry", "pippin", "galadriel", "elrond", "shire", "greyhavens"],
+        footnotes: [
+          "Глава об очищении Шира часто опускается в экранизациях, однако для самого Толкина она была неотъемлемой частью книги: именно здесь окончательно взрослеют Мерри, Пиппин и Сэм.",
+          "Серые Гавани (Митлонд) символизируют закат Третьей Эпохи: с уходом последних Хранителей Колец наступает Эпоха Людей."
+        ]
+      },
+      {
+        slug: "afterword",
+        num: "Пс",
+        volume: "after",
+        volumeLabel: "Послесловие издания",
+        title: "Судьба трилогии: замысел, миф и переводы",
+        subtitle: "Как филологическая сказка профессора Оксфорда стала главной эпопеей XX века",
+        summary: "История создания книги с 1937 по 1955 год, почему Толкин не любил название «трилогия» и как книга зазвучала в разных русских переводах.",
+        tag: "послесловие",
+        readMin: 4,
+        eraDate: "1937–1955 гг. и наши дни",
+        location: "Оксфорд · Средиземье",
+        mapNode: "shire",
+        image: IMAGES.hillsDawn,
+        caption: "Утренний свет над холмами — продолжение жизни великого литературного мифа",
+        routeTrail: ["Шир", "Серые Гавани"],
+        paragraphs: [
+          "Джон Рональд Руэл Толкин начал писать «Властелин колец» в конце 1937 года как продолжение успешного «Хоббита», поначалу сам не зная, кем окажется загадочный «Странник» в трактире и чем кончится история кольца. Работа заняла двенадцать долгих лет: главы переписывались в годы Второй мировой войны, отправлялись по почте сыну Кристоферу на службу и рождались из глубинного увлечения профессора древними языками — англосаксонским, валлийским и финским.",
+          "Сам автор считал книгу единым целым романом, состоящим из шести частей, и лишь из-за высокой цены бумаги в послевоенной Англии издательство разделило текст на три отдельных тома: «Братство Кольца» и «Две крепости» вышли в 1954 году, а «Возвращение короля» — в октябре 1955-го.[1]"
+        ],
+        motif: "Любимый термин Толкина — «вторичный мир» (Secondary World). Настоящая фантастическая книга не бежит от реальности, а даёт читателю более ясный взгляд на природу власти, сострадания, времени и красоты.",
+        paragraphsAfter: [
+          "В русскую культуру Средиземье пришло сразу через несколько ярких школ перевода — от классической эпической прозы Муравьёва и Кистяковского до лирической интонации Григорьевой и Грушецкого и подробной комментированной версии Каменкович и Каррика.[2] Подробнее о переводах и истории текста читайте в разделе «О книге»."
+        ],
+        refs: ["bilbo", "frodo", "shire"],
+        footnotes: [
+          "Толкин возражал даже против названия «Возвращение короля», считая, что оно слишком рано раскрывает читателю развязку судьбы Арагорна.",
+          "Вымышленные языки квенья и синдарин появились раньше самого сюжета о Кольце: как филолог, Толкин шутил, что придумал Средиземье лишь для того, чтобы было кому здороваться на созданных им эльфийских языках."
+        ]
+      }
+    ];
+
+    const GLOSSARY = [
+      { id: "frodo", name: "Фродо Бэггинс", orig: "Frodo Baggins", cat: "fellowship", catLabel: "Братство", desc: "Хоббит из Шира, племянник Бильбо и Хранитель Единого Кольца. Вызвался нести проклятую реликвию к Ородруину не ради славы, а чтобы спасти родной край от тени войны.", chapters: ["prolog", "bree", "elrond", "moria", "lothlorien", "amonhen", "marshes", "cirithungol", "mountdoom", "greyhavens"] },
+      { id: "sam", name: "Сэмуайз Гэмджи", orig: "Samwise Gamgee", cat: "fellowship", catLabel: "Братство", desc: "Садовник Бэг-Энда и самый верный спутник Фродо. Неотступная доброта и трезвость рассудка Сэма позволяют довести поход до конца в самом сердце Мордора.", chapters: ["prolog", "amonhen", "marshes", "cirithungol", "mountdoom", "greyhavens"] },
+      { id: "gandalf", name: "Гэндальф Серый / Белый", orig: "Gandalf / Mithrandir", cat: "fellowship", catLabel: "Братство", desc: "Мудрый странствующий маг ордена Истари, наставник хоббитов и неустанный противник Саурона. Пал в поединке с Балрогом в Мории и вернулся в белом облачении.", chapters: ["prolog", "elrond", "moria", "rohan", "helmsdeep", "minastirith", "blackgate"] },
+      { id: "aragorn", name: "Арагорн II (Элессар)", orig: "Aragorn / Strider", cat: "fellowship", catLabel: "Братство", desc: "Предводитель следопытов Севера и законный наследник тронов Арнора и Гондора. Долго скрывался под прозвищем Странник, пока не повел народы Запада к победе.", chapters: ["bree", "elrond", "moria", "amonhen", "rohan", "helmsdeep", "minastirith", "blackgate"] },
+      { id: "merry", name: "Мериадок Брендибак", orig: "Meriadoc Brandybuck", cat: "fellowship", catLabel: "Братство", desc: "Смышлёный кузен Фродо, прозванный Мерри. Побывал в лесу Фангорн, стал оруженосцем короля Теодена и помог сокрушить Короля-Чародея на Пеленнорском поле.", chapters: ["rohan", "minastirith", "greyhavens"] },
+      { id: "pippin", name: "Перегрин Тук", orig: "Peregrin Took", cat: "fellowship", catLabel: "Братство", desc: "Неугомонный и отважный хоббит Пиппин. Разбудил гнев энтов, заглянул в палантир Ортханка и поступил на службу в стражу цитадели Минас-Тирита.", chapters: ["rohan", "helmsdeep", "blackgate", "greyhavens"] },
+      { id: "legolas", name: "Леголас", orig: "Legolas Greenleaf", cat: "fellowship", catLabel: "Братство", desc: "Эльфийский царевич из Лихолесья, меткий лучник с зорким взором. Его крепкая дружба с гномом Гимли преодолела вековую вражду двух народов.", chapters: ["elrond", "lothlorien", "blackgate"] },
+      { id: "gimli", name: "Гимли", orig: "Gimli, son of Glóin", cat: "fellowship", catLabel: "Братство", desc: "Гордый и прямодушный гном, сын Глоина. Завоевал восхищение самой Галадриэль и стал ближайшим товарищем Леголаса в битвах при Хельмовой Пади и Моранноне.", chapters: ["elrond", "moria", "lothlorien", "blackgate"] },
+      { id: "boromir", name: "Боромир", orig: "Boromir of Gondor", cat: "fellowship", catLabel: "Братство", desc: "Старший сын наместника Гондора, отважный полководец. Поддался искушению Кольца, желая спасти свой народ, но искупил вину героической гибелью у Парт-Галена.", chapters: ["elrond", "amonhen"] },
+
+      { id: "bilbo", name: "Бильбо Бэггинс", orig: "Bilbo Baggins", cat: "free", catLabel: "Свободные народы", desc: "Старый путешественник, некогда нашедший Кольцо в пещерах Мглистых гор и добровольно передавший его Фродо. В старости жил и писал стихи в Ривенделле.", chapters: ["prolog", "afterword"] },
+      { id: "elrond", name: "Элронд Полуэльф", orig: "Elrond of Rivendell", cat: "free", catLabel: "Свободные народы", desc: "Владыка потаённой долины Имладрис, хранитель одного из Трёх эльфийских колец (Вильи) и мудрый летописец былых эпох Средиземья.", chapters: ["elrond", "greyhavens"] },
+      { id: "galadriel", name: "Галадриэль", orig: "Galadriel", cat: "free", catLabel: "Свободные народы", desc: "Владычица золотого леса Лотлориэн, древнейшая и могущественнейшая из эльфов Средиземья. Выдержала испытание, отказавшись принять Единое Кольцо из рук Фродо.", chapters: ["lothlorien", "greyhavens"] },
+      { id: "theoden", name: "Теоден", orig: "Théoden King", cat: "free", catLabel: "Свободные народы", desc: "Семнадцатый король Рохана. Избавленный Гэндальфом от колдовского оцепенения, возглавил всадников у Хельмовой Пади и пал смертью героя на Пеленнорских полях.", chapters: ["rohan", "helmsdeep", "minastirith"] },
+      { id: "eowyn", name: "Эовин", orig: "Éowyn", cat: "free", catLabel: "Свободные народы", desc: "Племянница короля Теодена, отважная дева-воительница Марки. Под именем Дернхельма выступила на битву и сокрушила Предводителя назгулов.", chapters: ["minastirith"] },
+      { id: "faramir", name: "Фарамир", orig: "Faramir", cat: "free", catLabel: "Свободные народы", desc: "Младший брат Боромира, командир следопытов Итилиэна. Мудрый и сдержанный человек, сумевший отказаться от власти Единого Кольца.", chapters: ["marshes"] },
+
+      { id: "gollum", name: "Голлум (Смеагол)", orig: "Gollum / Sméagol", cat: "shadow", catLabel: "Враги и тени", desc: "Несчастное существо, некогда близкое к хоббитам, но веками искажённое жаждой владения Кольцом. Его трагическая одержимость невольно привела к гибели реликвии.", chapters: ["marshes", "cirithungol", "mountdoom"] },
+      { id: "saruman", name: "Саруман Белый", orig: "Saruman / Sharkey", cat: "shadow", catLabel: "Враги и тени", desc: "Падший глава ордена магов, запершийся в башне Ортханк. Предав Запад ради собственной власти, потерял Изенгард и закончил дни мелким тираном в Шире.", chapters: ["helmsdeep"] },
+      { id: "nazgul", name: "Назгулы (Чёрные всадники)", orig: "Nazgûl", cat: "shadow", catLabel: "Враги и тени", desc: "Девять некогда великих людских королей, полностью порабощённых Сауроном через девять колец. Их предводитель — Король-Чародей Ангмара.", chapters: ["bree", "minastirith"] },
+
+      { id: "shire", name: "Шир", orig: "The Shire", cat: "place", catLabel: "Место", desc: "Уютная зелёная страна хоббитов на северо-западе Средиземья. Символ дома, мирного труда и тихой привязанности, ради которой ведётся великая война.", chapters: ["prolog", "greyhavens", "afterword"] },
+      { id: "bree", name: "Пригорье", orig: "Bree", cat: "place", catLabel: "Место", desc: "Древнее селение на перекрёстке великих дорог, где мирно уживаются люди и хоббиты; здесь стоит знаменитый трактир «Гарцующий пони».", chapters: ["bree"] },
+      { id: "weathertop", name: "Заверть (Амон-Сул)", orig: "Weathertop", cat: "place", catLabel: "Место", desc: "Руины великой сторожевой башни королевства Арнор, где Фродо получил рану моргульским клинком в ночной схватке с назгулами.", chapters: ["bree"] },
+      { id: "rivendell", name: "Ривенделл (Имладрис)", orig: "Rivendell", cat: "place", catLabel: "Место", desc: "Скрытая эльфийская долина водопадов у подножия Мглистых гор — место исцеления, памяти и проведения Великого Совета.", chapters: ["elrond"] },
+      { id: "moria", name: "Мория (Казад-Дум)", orig: "Moria", cat: "place", catLabel: "Место", desc: "Огромное подгорное царство гномов под Мглистыми горами, погрузившееся во мрак после пробуждения древнего огненного демона Балрога.", chapters: ["moria"] },
+      { id: "lothlorien", name: "Лотлориэн", orig: "Lothlórien", cat: "place", catLabel: "Место", desc: "Зачарованный лес золотых деревьев маллорнов за рекой Серебрень, хранимый силой кольца Галадриэль вне течения увядающего времени.", chapters: ["lothlorien"] },
+      { id: "amonhen", name: "Амон-Хен", orig: "Amon Hen", cat: "place", catLabel: "Место", desc: "Холм Зрения над рекой Андуин и порогами Рауроса — место горького разрыва Братства Кольца и гибели Боромира.", chapters: ["amonhen"] },
+      { id: "edoras", name: "Эдорас", orig: "Edoras", cat: "place", catLabel: "Место", desc: "Столица всадников Рохана на зелёном холме, увенчанная сияющим соломенной кровлей Золотым чертогом Медусельд.", chapters: ["rohan"] },
+      { id: "helmsdeep", name: "Хельмова Падь", orig: "Helm's Deep", cat: "place", catLabel: "Место", desc: "Каменная цитадель Хорнбург в глубоком ущелье Белых гор, выдержавшая ночной штурм многотысячного войска Изенгарда.", chapters: ["helmsdeep"] },
+      { id: "marshes", name: "Мёртвые топи", orig: "Dead Marshes", cat: "place", catLabel: "Место", desc: "Гиблые болота на подступах к Мордору, хранящие под тёмной водой призрачные огни и лица павших в древней битве Последнего Союза.", chapters: ["marshes"] },
+      { id: "minastirith", name: "Минас-Тирит", orig: "Minas Tirith", cat: "place", catLabel: "Место", desc: "Семиярусный Белый город-крепость Гондора, врезанный в плечо горы Миндоллуин — последний великий оплот Запада перед Тьмой.", chapters: ["minastirith"] },
+      { id: "blackgate", name: "Чёрные Врата (Мораннон)", orig: "The Black Gate", cat: "place", catLabel: "Место", desc: "Исполинский железный заслон, запирающий северный проход в Мордор между двумя отвесными клыками гор.", chapters: ["blackgate"] },
+      { id: "cirithungol", name: "Кирит-Унгол", orig: "Cirith Ungol", cat: "place", catLabel: "Место", desc: "Высокий «Паучий перевал» над долиной Минас-Моргул, ведущий в Мордор сквозь тёмные пещеры Шелоб и мимо сторожевой башни орков.", chapters: ["cirithungol", "mountdoom"] },
+      { id: "mountdoom", name: "Ородруин (Роковая Гора)", orig: "Mount Doom", cat: "place", catLabel: "Место", desc: "Огненная вулканическая вершина в сердце Мордора, в расщелине которой Саурон выковал Единое Кольцо — и единственное место, где его можно расплавить.", chapters: ["mountdoom"] },
+      { id: "greyhavens", name: "Серые Гавани (Митлонд)", orig: "Grey Havens", cat: "place", catLabel: "Место", desc: "Западный порт у Великого моря, откуда белые эльфийские корабли уносят ушедших из Средиземья за край видимого мира.", chapters: ["greyhavens"] },
+
+      { id: "ring", name: "Единое Кольцо", orig: "The One Ring", cat: "relic", catLabel: "Реликвия", desc: "Главное орудие воли Саурона. Опасность Кольца не в чарах невидимости, а в том, что оно необратимо искажает даже самые светлые намерения всякого владельца.", chapters: ["prolog", "cirithungol", "mountdoom"] }
+    ];
+
+    const MAP_NODES = [
+      { id: "shire",       x: 112, y: 158, label: "Шир",           step: "Старт · 1",  date: "23 сентября 3018", chapter: "prolog",      desc: "Фродо и Сэм покидают уютный Бэг-Энд под покровом осенних сумерек, унося маленькое золотое кольцо прочь от надвигающихся всадников." },
+      { id: "bree",        x: 186, y: 162, label: "Пригорье",      step: "Этап 2",     date: "29 сентября 3018", chapter: "bree",        desc: "В трактире «Гарцующий пони» хоббиты встречают таинственного следопыта Странника; впереди — опасная ночь под холмом Заверть." },
+      { id: "rivendell",   x: 288, y: 146, label: "Ривенделл",     step: "Этап 3",     date: "25 октября 3018",  chapter: "elrond",      desc: "На Великом Совете у Элронда решается судьба реликвии и складывается Братство Девяти. Здесь отряд готовится к зимнему переходу." },
+      { id: "moria",       x: 312, y: 214, label: "Мория",         step: "Этап 4",     date: "13–15 января 3019",chapter: "moria",       desc: "Заваленные снегом склоны Карадраса гонят отряд под землю. На мосту Казад-Дума Гэндальф останавливает Балрога и уходит в бездну." },
+      { id: "lothlorien",  x: 368, y: 238, label: "Лотлориэн",     step: "Этап 5",     date: "Январь — фев. 3019",chapter: "lothlorien", desc: "Приют в золотом лесу Галадриэль дарит измученным путникам передышку, эльфийские плащи и хрустальный фиал со светом звезды." },
+      { id: "amonhen",     x: 422, y: 298, label: "Амон-Хен",      step: "Этап 6",     date: "26 февраля 3019",  chapter: "amonhen",     desc: "У водопадов Раурос Братство распадается: гибнет Боромир, орки уводят Мерри и Пиппина, а Фродо и Сэм уплывают на восточный берег." },
+      { id: "edoras",      x: 348, y: 316, label: "Эдорас",        step: "Запад · 7",  date: "2 марта 3019",     chapter: "rohan",       desc: "Вернувшийся Гэндальф Белый исцеляет короля Теодена от чар в Золотом чертоге и поднимает всадников Рохана на войну." },
+      { id: "helmsdeep",   x: 298, y: 334, label: "Хельмова Падь", step: "Запад · 8",  date: "3–4 марта 3019",   chapter: "helmsdeep",   desc: "Ночная оборона древней твердыни завершается рассветным прорывом и падением башни Сарумана под натиском энтов." },
+      { id: "marshes",     x: 492, y: 312, label: "Топи",          step: "Восток · 9", date: "Март 3019",        chapter: "marshes",     desc: "Под водительством Голлума Фродо и Сэм пробираются сквозь Мёртвые топи к южному проходу и встречают мудрого Фарамира." },
+      { id: "cirithungol", x: 540, y: 356, label: "Кирит-Унгол",   step: "Восток · 10",date: "12–14 марта 3019", chapter: "cirithungol", desc: "Ловушка в туннеле Шелоб и плен Фродо в сторожевой башне — здесь отвага Сэмуайза спасает поход от неминуемой гибели." },
+      { id: "minastirith", x: 472, y: 378, label: "Минас-Тирит",   step: "Запад · 11", date: "15 марта 3019",    chapter: "minastirith", desc: "Великая осада столицы Гондора и битва на Пеленнорских полях: падение Короля-Чародея и приход чёрных парусов с юга." },
+      { id: "blackgate",   x: 526, y: 276, label: "Мораннон",      step: "Финал · 12", date: "25 марта 3019",    chapter: "blackgate",   desc: "Малое войско Арагорна и Гэндальфа бросает вызов самому Мордору, чтобы отвлечь Око от последних шагов Хранителя." },
+      { id: "mountdoom",   x: 598, y: 332, label: "Ородруин",      step: "Финал · 13", date: "25 марта 3019",    chapter: "mountdoom",   desc: "Расщелина Саумат-Наур в огненном чреве Роковой Горы: гибель Единого Кольца и обрушение башни Барад-Дура." },
+      { id: "greyhavens",  x: 68,  y: 138, label: "Серые Гавани",  step: "Эпилог · 14",date: "29 сентября 3021", chapter: "greyhavens",  desc: "Пристань Митлонда на берегу Великого моря, откуда белый корабль уносит Хранителей Колец за пределы Средиземья." }
+    ];
+
+    const TIMELINE = [
+      { date: "3001 г. Т. Э.", title: "Прощальный праздник Бильбо", desc: "Бильбо покидает Шир, оставляя Фродо скромное наследство вместе с золотым кольцом." },
+      { date: "Апрель 3018", title: "Тайна письма в огне", desc: "Гэндальф доказывает, что кольцо Бильбо — утраченное Единое Кольцо Тёмного Властелина." },
+      { date: "25 октября 3018", title: "Совет у Элронда", desc: "В долине Ривенделла девять спутников объединяются в Братство Кольца." },
+      { date: "15 января 3019", title: "Поединок в Мории", desc: "На мосту Казад-Дума Гэндальф побеждает Балрога, жертвуя собой ради спасения отряда." },
+      { date: "26 февраля 3019", title: "Распадение Братства", desc: "Гибель Боромира у Парт-Галена; Фродо и Сэм в одиночку уходят на восточный берег Андуина." },
+      { date: "3–5 марта 3019", title: "Хельмова Падь и Изенгард", desc: "Войска Рохана побеждают орков Сарумана, а энты сокрушают плотины и стены Ортханка." },
+      { date: "15 марта 3019", title: "Битва на Пеленнорских полях", desc: "Теоден, Эовин, Мерри и Арагорн снимают осаду с Минас-Тирита; гибнет Предводитель назгулов." },
+      { date: "25 марта 3019", title: "Падение Барад-Дура", desc: "В то время как войско Запада сражается у Чёрных Врат, Кольцо гибнет в расщелине Ородруина." },
+      { date: "1 мая 3019", title: "Коронация короля Элессара", desc: "Гэндальф венчает Арагорна на восстановленный трон Арнора и Гондора." },
+      { date: "29 сентября 3021", title: "Отплытие из Серых Гаваней", desc: "Бильбо, Фродо, Гэндальф и эльфийские владыки покидают Средиземье — наступает Эпоха Людей." }
+    ];
+
+    /* ============================================================
+       СОСТОЯНИЕ ЧИТАТЕЛЯ (СОХРАНЯЕТСЯ ЛОКАЛЬНО)
+       ============================================================ */
+    const STORE_KEY = "lotr_edition_state_v1";
+    const DEFAULT_STATE = {
+      theme: "sepia",
+      font: "serif",
+      fontSize: 18,
+      leading: "normal",
+      width: "medium",
+      bookmarks: [],
+      read: [],
+      lastChapter: "prolog",
+      tocFilter: "all",
+      glossaryCat: "all",
+      activeMapNode: "shire"
+    };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORE_KEY);
+        if (!raw) return { ...DEFAULT_STATE };
+        return { ...DEFAULT_STATE, ...JSON.parse(raw) };
+      } catch {
+        return { ...DEFAULT_STATE };
+      }
+    }
+
+    let state = loadState();
+    function saveState() {
+      try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch {}
+    }
+
+    function applyPrefs() {
+      const root = document.documentElement;
+      root.setAttribute("data-theme", state.theme);
+      root.setAttribute("data-font", state.font);
+      root.setAttribute("data-leading", state.leading);
+      root.setAttribute("data-width", state.width);
+      root.style.setProperty("--reader-size", `${state.fontSize}px`);
+
+      const ro = document.getElementById("fontSizeReadout");
+      if (ro) ro.textContent = `${state.fontSize} px`;
+
+      document.querySelectorAll("[data-set-theme]").forEach(b => b.classList.toggle("active", b.dataset.setTheme === state.theme));
+      document.querySelectorAll("[data-set-font]").forEach(b => b.classList.toggle("active", b.dataset.setFont === state.font));
+      document.querySelectorAll("[data-set-leading]").forEach(b => b.classList.toggle("active", b.dataset.setLeading === state.leading));
+      document.querySelectorAll("[data-set-width]").forEach(b => b.classList.toggle("active", b.dataset.setWidth === state.width));
+
+      const badge = document.getElementById("bookmarkCountBadge");
+      if (badge) {
+        badge.hidden = state.bookmarks.length === 0;
+        badge.textContent = String(state.bookmarks.length);
+      }
+    }
+
+    /* Уведомления */
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById("miniToast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 2200);
+    }
+
+    /* Карточка сноски */
+    function openFootnote(num, text) {
+      document.getElementById("ftLabel").textContent = `Примечание ${num}`;
+      document.getElementById("ftBody").textContent = text;
+      document.getElementById("footnoteToast").classList.add("open");
+    }
+
+    /* Вспомогательные функции */
+    function getChapter(slug) {
+      return CHAPTERS.find(c => c.slug === slug);
+    }
+    function getChapterIndex(slug) {
+      return CHAPTERS.findIndex(c => c.slug === slug);
+    }
+    function getRef(id) {
+      return GLOSSARY.find(g => g.id === id);
+    }
+
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>"']/g, m => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[m]));
+    }
+
+    function ruPlural(n, one, few, many) {
+      const m10 = n % 10, m100 = n % 100;
+      if (m10 === 1 && m100 !== 11) return `${n} ${one}`;
+      if (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) return `${n} ${few}`;
+      return `${n} ${many}`;
+    }
+
+    /* Преобразование маркеров [1], [2] в интерактивные кнопки сносок */
+    function formatParagraphWithNotes(text, footnotes) {
+      return escapeHtml(text).replace(/\[(\d+)\]/g, (_, n) => {
+        const idx = Number(n) - 1;
+        if (!footnotes || !footnotes[idx]) return "";
+        return `<button type="button" class="fn-ref" data-fn-idx="${idx}" data-fn-num="${n}" aria-label="Открыть примечание ${n}">${n}</button>`;
+      });
+    }
+
+    /* ============================================================
+       РЕНДЕР ГЛАВНОЙ СТРАНИЦЫ (ОГЛАВЛЕНИЕ + ФРОНТИСПИС)
+       ============================================================ */
+    function renderFrontispieceSVG() {
+      return `
+        <svg viewBox="0 0 420 290" role="img" aria-label="Книжная гравюра Средиземья: Кольцо Всевластия, Мглистые горы и холмы Шира">
+          <defs>
+            <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="var(--gold-soft)" />
+              <stop offset="65%" stop-color="var(--bg)" />
+              <stop offset="100%" stop-color="var(--bg-elev)" />
+            </linearGradient>
+          </defs>
+          <rect width="420" height="290" fill="url(#skyGrad)"/>
+
+          <!-- Звёзды / созвездие Запада -->
+          <g fill="var(--gold)" opacity="0.65">
+            <circle cx="62" cy="48" r="1.6"/>
+            <circle cx="94" cy="34" r="1.1"/>
+            <circle cx="342" cy="54" r="1.6"/>
+            <circle cx="368" cy="38" r="1.2"/>
+            <circle cx="310" cy="30" r="1"/>
+          </g>
+
+          <!-- Небесный диск и Кольцо Всевластия -->
+          <circle cx="210" cy="108" r="64" fill="none" stroke="var(--gold)" stroke-width="2.4" opacity="0.88"/>
+          <circle cx="210" cy="108" r="55" fill="none" stroke="var(--gold)" stroke-width="0.9" stroke-dasharray="3.2 3.8" opacity="0.58"/>
+          <circle cx="210" cy="108" r="44" fill="var(--accent-soft)" opacity="0.65"/>
+
+          <!-- Силуэт пиков Мглистых гор и Ородруина -->
+          <path d="M0 198 L58 148 L96 172 L148 118 L194 166 L210 132 L242 168 L286 126 L342 174 L378 144 L420 184 L420 290 L0 290 Z" fill="var(--map-mountain)" opacity="0.32"/>
+          <path d="M0 212 L86 164 L134 196 L186 150 L234 194 L298 158 L352 198 L420 170 L420 290 L0 290 Z" fill="var(--ink-soft)" opacity="0.22"/>
+
+          <!-- Холмы зелёного Шира на переднем плане -->
+          <path d="M-10 228 Q105 186 220 224 T430 218 L430 290 L-10 290 Z" fill="var(--map-forest)" opacity="0.34"/>
+          <path d="M-10 246 Q130 216 250 246 T430 238 L430 290 L-10 290 Z" fill="var(--surface-soft)" stroke="var(--border-strong)" stroke-width="1"/>
+
+          <!-- Извилистая дорога из Шира -->
+          <path d="M114 290 C138 264 176 262 204 242 C226 226 220 206 208 192" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" opacity="0.72"/>
+
+          <!-- Круглая дверь Бэг-Энда в левом холме -->
+          <circle cx="88" cy="248" r="14" fill="var(--bg)" stroke="var(--gold)" stroke-width="1.8"/>
+          <circle cx="88" cy="248" r="10.5" fill="var(--accent)" opacity="0.82"/>
+          <circle cx="88" cy="248" r="1.8" fill="var(--gold)"/>
+
+          <!-- Посох и звезда над вершиной -->
+          <circle cx="210" cy="108" r="3" fill="var(--gold)"/>
+          <path d="M210 92 L212 104 L224 108 L212 112 L210 124 L208 112 L196 108 L208 104 Z" fill="var(--gold)" opacity="0.88"/>
+
+          <!-- Декоративная кайма -->
+          <rect x="12" y="12" width="396" height="266" rx="8" fill="none" stroke="var(--gold)" stroke-width="0.9" opacity="0.4"/>
+          <text x="210" y="274" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="11.5" letter-spacing="3.5" fill="var(--muted)">СРЕДИЗЕМЬЕ · ТРЕТЬЯ ЭПОХА</text>
+        </svg>
+      `;
+    }
+
+    function renderHome() {
+      const readCount = state.read.length;
+      const total = CHAPTERS.length;
+      const pct = Math.round((readCount / total) * 100);
+      const lastCh = getChapter(state.lastChapter) || CHAPTERS[0];
+      const hasProgress = readCount > 0 || state.lastChapter !== "prolog";
+
+      const filter = state.tocFilter || "all";
+      const groups = VOLUMES.filter(v => filter === "all" || v.id === filter);
+
+      const groupsHtml = groups.map(v => {
+        const items = CHAPTERS.filter(c => c.volume === v.id);
+        return `
+          <section class="toc-group" aria-label="${escapeHtml(v.title)}">
+            <div class="toc-group-head">
+              <h3 class="toc-group-title">${escapeHtml(v.title)}</h3>
+              <span class="toc-group-meta">${escapeHtml(v.meta)}</span>
+            </div>
+            <ol class="toc-list">
+              ${items.map(c => {
+                const isRead = state.read.includes(c.slug);
+                const isMark = state.bookmarks.includes(c.slug);
+                return `
+                  <li>
+                    <a href="#glava/${c.slug}" class="toc-item-link">
+                      <span class="toc-num">${escapeHtml(c.num)}</span>
+                      <div class="toc-body">
+                        <h4 class="toc-title">${escapeHtml(c.title)}</h4>
+                        <p class="toc-desc">${escapeHtml(c.summary)}</p>
+                      </div>
+                      <div class="toc-right">
+                        <span class="toc-tag">${escapeHtml(c.tag)} · ${c.readMin} мин</span>
+                        <span class="toc-flags">
+                          ${isRead ? `<span class="flag-chip flag-read">✓ прочитано</span>` : ""}
+                          ${isMark ? `<span class="flag-chip flag-mark">★ закладка</span>` : ""}
+                        </span>
+                      </div>
+                    </a>
+                  </li>
+                `;
+              }).join("")}
+            </ol>
+          </section>
+        `;
+      }).join("");
+
+      return `
+        <div class="page-view">
+          <div class="container">
+            <section class="hero-spread">
+              <div>
+                <p class="hero-eyebrow">Джон Рональд Руэл Толкин · 1954–1955</p>
+                <h1 class="hero-title">Властелин колец</h1>
+                <p class="hero-subtitle">
+                  Иллюстрированное издание-путеводитель по великой трилогии: пятнадцать глав чтения — от тихого уюта Бэг-Энда и Совета у Элронда до Пеленнорской битвы, Роковой Горы и Серых Гаваней. Словарь героев и мест, интерактивная карта пути, хронология, примечания и три спокойные темы для долгого чтения.
+                </p>
+                <blockquote class="hero-epigraph">
+                  «Одно Кольцо, чтоб править всеми, оно главнее всех, оно соберёт всех вместе и заключит во тьме…»
+                  <cite>Из древнего предания Третьей Эпохи</cite>
+                </blockquote>
+                <div class="hero-cta-row">
+                  <a href="#glava/${hasProgress ? lastCh.slug : "prolog"}" class="btn-primary">
+                    <span>${hasProgress ? `Продолжить: ${lastCh.num === "П" ? "Пролог" : lastCh.num === "Пс" ? "Послесловие" : "Глава " + lastCh.num}` : "Начать чтение"}</span>
+                    <span aria-hidden="true">→</span>
+                  </a>
+                  <a href="#karta" class="btn-secondary">Карта пути</a>
+                </div>
+                <div class="hero-stats">
+                  <span><i class="dot"></i>${ruPlural(total, "глава", "главы", "глав")} чтения</span>
+                  <span><i class="dot"></i>${ruPlural(GLOSSARY.length, "статья", "статьи", "статей")} в словаре</span>
+                  <span><i class="dot"></i>${ruPlural(MAP_NODES.length, "узел", "узла", "узлов")} карты</span>
+                  <span><i class="dot"></i>Закладки и темы бумаги</span>
+                </div>
+              </div>
+              <figure class="frontispiece">
+                <div class="frontispiece-frame">
+                  ${renderFrontispieceSVG()}
+                </div>
+                <figcaption class="frontispiece-caption">От холмов Шира сквозь Мглистые горы — к огненной вершине Ородруина</figcaption>
+              </figure>
+            </section>
+
+            ${(readCount > 0 || state.bookmarks.length > 0) ? `
+              <div class="reading-status-bar">
+                <div class="status-left">
+                  <div class="status-ring">${pct}%</div>
+                  <div class="status-meta">
+                    <p class="status-title">Прочитано ${readCount} из ${total} глав</p>
+                    <div class="status-bar-track"><div class="status-bar-fill" style="width:${pct}%"></div></div>
+                  </div>
+                </div>
+                <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+                  ${state.bookmarks.length > 0 ? `<button type="button" class="chip-btn" id="openBookmarksFromHome">★ Закладки (${state.bookmarks.length})</button>` : ""}
+                  <a href="#glava/${lastCh.slug}" class="chip-btn is-active">К последней открытой →</a>
+                </div>
+              </div>
+            ` : ""}
+
+            <section class="toc-section" id="toc">
+              <div class="toc-header-row">
+                <div>
+                  <p class="section-kicker">Полный указатель издания</p>
+                  <h2 class="section-heading">Оглавление</h2>
+                </div>
+                <div class="volume-filter-row" role="group" aria-label="Фильтр по томам">
+                  <button type="button" class="pill-tab ${filter === "all" ? "active" : ""}" data-toc-filter="all">Все тома</button>
+                  <button type="button" class="pill-tab ${filter === "vol1" ? "active" : ""}" data-toc-filter="vol1">Братство Кольца</button>
+                  <button type="button" class="pill-tab ${filter === "vol2" ? "active" : ""}" data-toc-filter="vol2">Две крепости</button>
+                  <button type="button" class="pill-tab ${filter === "vol3" ? "active" : ""}" data-toc-filter="vol3">Возвращение короля</button>
+                </div>
+              </div>
+
+              ${groupsHtml}
+
+              <div class="editorial-note">
+                Каждая страница этого издания представляет собой подробный редакционный пересказ и литературный разбор главы с ключевой сценой, историко-мифологическими примечаниями и списком действующих лиц, не подменяющий собой полный авторский текст романа и русских переводов.
+              </div>
+            </section>
+          </div>
+        </div>
+      `;
+    }
+
+    /* ============================================================
+       РЕНДЕР СТРАНИЦЫ ЧТЕНИЯ ГЛАВЫ
+       ============================================================ */
+    function renderChapter(slug) {
+      const idx = getChapterIndex(slug);
+      if (idx === -1) return renderHome();
+      const ch = CHAPTERS[idx];
+      const prev = idx > 0 ? CHAPTERS[idx - 1] : null;
+      const next = idx < CHAPTERS.length - 1 ? CHAPTERS[idx + 1] : null;
+
+      state.lastChapter = ch.slug;
+      saveState();
+
+      const isMark = state.bookmarks.includes(ch.slug);
+      const isRead = state.read.includes(ch.slug);
+
+      const refsHtml = (ch.refs || []).map(id => {
+        const g = getRef(id);
+        if (!g) return "";
+        return `
+          <button type="button" class="ref-chip" data-open-dossier="${g.id}" data-cat="${g.cat}">
+            <span class="ref-chip-kind"></span>
+            <span>${escapeHtml(g.name)}</span>
+          </button>
+        `;
+      }).join("");
+
+      const routeHtml = (ch.routeTrail || []).map((place, i, arr) => `
+        <span class="journey-step ${i === arr.length - 1 ? "current" : ""}">${escapeHtml(place)}</span>
+        ${i < arr.length - 1 ? `<span class="journey-arrow" aria-hidden="true">→</span>` : ""}
+      `).join("");
+
+      return `
+        <div class="page-view" data-chapter-slug="${ch.slug}">
+          <div class="reader-container">
+            <div class="chapter-topbar">
+              <div class="breadcrumb">
+                <a href="#index">Оглавление</a>
+                <span aria-hidden="true">/</span>
+                <span>${escapeHtml(ch.volumeLabel)}</span>
+              </div>
+              <div class="chapter-quick-tools">
+                <button type="button" class="chip-btn ${isMark ? "is-active" : ""}" id="toggleBookmarkBtn" data-slug="${ch.slug}">
+                  <svg viewBox="0 0 24 24" fill="${isMark ? "currentColor" : "none"}" stroke="currentColor" stroke-width="1.8"><path d="M6 4h12a1 1 0 0 1 1 1v15l-7-4-7 4V5a1 1 0 0 1 1-1z"/></svg>
+                  <span>${isMark ? "В закладках" : "Закладка"}</span>
+                </button>
+                <button type="button" class="chip-btn ${isRead ? "is-active" : ""}" id="toggleReadBtn" data-slug="${ch.slug}">
+                  <span>${isRead ? "✓ Прочитано" : "Отметить"}</span>
+                </button>
+              </div>
+            </div>
+
+            <header class="chapter-header">
+              <p class="chapter-vol">${escapeHtml(ch.volumeLabel)} · ${idx + 1} из ${CHAPTERS.length}</p>
+              <h1 class="chapter-title">${escapeHtml(ch.title)}</h1>
+              <p class="chapter-subtitle">${escapeHtml(ch.subtitle)}</p>
+              <div class="chapter-meta">
+                <span>⏱ ~${ch.readMin} мин чтения</span>
+                <span>📅 ${escapeHtml(ch.eraDate)}</span>
+                <span>📍 ${escapeHtml(ch.location)}</span>
+              </div>
+              <a href="#karta" class="journey-strip" data-focus-node="${ch.mapNode}" title="Показать отрезок пути на карте Средиземья">
+                ${routeHtml}
+              </a>
+            </header>
+          </div>
+
+          <figure class="chapter-plate reader-container">
+            <div class="plate-frame">
+              <img src="${ch.image}" alt="${escapeHtml(ch.caption)}" loading="eager">
+            </div>
+            <figcaption class="plate-caption">${escapeHtml(ch.caption)}</figcaption>
+          </figure>
+
+          <article class="reader-container prose">
+            ${ch.paragraphs.map((p, i) => `
+              <p class="${i === 0 ? "has-dropcap" : ""}">${formatParagraphWithNotes(p, ch.footnotes)}</p>
+            `).join("")}
+
+            ${ch.verse ? `
+              <blockquote class="verse-block">
+                «${escapeHtml(ch.verse.text)}»
+                <cite>${escapeHtml(ch.verse.cite)}</cite>
+              </blockquote>
+            ` : ""}
+
+            ${ch.keyScene ? `
+              <aside class="key-scene">
+                <p class="box-label">Ключевая сцена</p>
+                <h2 class="key-scene-title">${escapeHtml(ch.keyScene.title)}</h2>
+                <p>${escapeHtml(ch.keyScene.text)}</p>
+              </aside>
+            ` : ""}
+
+            ${(ch.paragraphsAfter || []).map(p => `
+              <p>${formatParagraphWithNotes(p, ch.footnotes)}</p>
+            `).join("")}
+
+            <div class="ornament" aria-hidden="true">✦ ✦ ✦</div>
+
+            <aside class="motif-box">
+              <p class="box-label">Смысл и лейтмотив</p>
+              <p>${escapeHtml(ch.motif)}</p>
+            </aside>
+
+            ${refsHtml ? `
+              <section class="chapter-refs">
+                <h3 class="refs-heading">Действующие лица и места</h3>
+                <div class="ref-chips">${refsHtml}</div>
+              </section>
+            ` : ""}
+
+            ${(ch.footnotes && ch.footnotes.length) ? `
+              <section class="footnotes-section" id="notes">
+                <h3>Примечания</h3>
+                <ol class="footnotes-list">
+                  ${ch.footnotes.map((fn, i) => `<li id="fn-${i+1}"><strong>[${i+1}]</strong> ${escapeHtml(fn)}</li>`).join("")}
+                </ol>
+              </section>
+            ` : ""}
+
+            <nav class="chapter-pager" aria-label="Переход между главами">
+              ${prev ? `
+                <a href="#glava/${prev.slug}" class="pager-card">
+                  <span class="pager-dir">← Предыдущая глава</span>
+                  <span class="pager-title">${escapeHtml(prev.title)}</span>
+                </a>
+              ` : `
+                <a href="#index" class="pager-card">
+                  <span class="pager-dir">← К началу</span>
+                  <span class="pager-title">Оглавление издания</span>
+                </a>
+              `}
+              ${next ? `
+                <a href="#glava/${next.slug}" class="pager-card next">
+                  <span class="pager-dir">Следующая глава →</span>
+                  <span class="pager-title">${escapeHtml(next.title)}</span>
+                </a>
+              ` : `
+                <a href="#o-knige" class="pager-card next">
+                  <span class="pager-dir">Далее →</span>
+                  <span class="pager-title">О книге и переводах</span>
+                </a>
+              `}
+            </nav>
+            <p class="keyboard-hint">Листайте главы клавишами <kbd>←</kbd> <kbd>→</kbd> · закладка <kbd>B</kbd> · поиск <kbd>/</kbd></p>
+          </article>
+        </div>
+      `;
+    }
+
+    /* ============================================================
+       РЕНДЕР СЛОВАРЯ ГЕРОЕВ И МЕСТ
+       ============================================================ */
+    function renderGlossary() {
+      const cat = state.glossaryCat || "all";
+      const cats = [
+        { id: "all", label: "Все статьи" },
+        { id: "fellowship", label: "Братство" },
+        { id: "free", label: "Свободные народы" },
+        { id: "shadow", label: "Враги и тени" },
+        { id: "place", label: "Места" },
+        { id: "relic", label: "Реликвии" }
+      ];
+
+      return `
+        <div class="page-view">
+          <div class="container">
+            <header class="subpage-head">
+              <p class="section-kicker">Справочный указатель</p>
+              <h1>Герои, народы и места Средиземья</h1>
+              <p class="subpage-lead">Краткий путеводитель по ключевым персонажам, крепостям, лесам и реликвиям трилогии. Из каждой статьи можно сразу перейти к нужной главе.</p>
+            </header>
+
+            <div class="glossary-controls">
+              <div class="volume-filter-row" role="group" aria-label="Категории словаря">
+                ${cats.map(c => `<button type="button" class="pill-tab ${cat === c.id ? "active" : ""}" data-glossary-cat="${c.id}">${c.label}</button>`).join("")}
+              </div>
+              <div class="search-input-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                <input type="search" class="text-input" id="glossarySearchInput" placeholder="Фильтр по имени или описанию…">
+              </div>
+            </div>
+
+            <div class="glossary-grid" id="glossaryGrid">
+              ${buildGlossaryCards(cat, "")}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function buildGlossaryCards(cat, query) {
+      const q = (query || "").trim().toLowerCase();
+      const items = GLOSSARY.filter(g => {
+        if (cat !== "all" && g.cat !== cat) return false;
+        if (!q) return true;
+        return (g.name + " " + g.orig + " " + g.desc).toLowerCase().includes(q);
+      });
+      if (!items.length) {
+        return `<p style="color:var(--muted);grid-column:1/-1;padding:2rem 0;">По вашему запросу статей не найдено.</p>`;
+      }
+      return items.map(g => `
+        <article class="entry-card">
+          <div class="entry-top">
+            <div>
+              <h2 class="entry-name">${escapeHtml(g.name)}</h2>
+              <span class="entry-orig">${escapeHtml(g.orig)}</span>
+            </div>
+            <span class="entry-badge">${escapeHtml(g.catLabel)}</span>
+          </div>
+          <p class="entry-desc">${escapeHtml(g.desc)}</p>
+          <div class="entry-links">
+            ${g.chapters.slice(0, 4).map(slug => {
+              const ch = getChapter(slug);
+              return ch ? `<a href="#glava/${slug}" class="mini-ch-link">${ch.num === "П" ? "Пролог" : ch.num === "Пс" ? "Послесловие" : "Гл. " + ch.num}</a>` : "";
+            }).join("")}
+          </div>
+        </article>
+      `).join("");
+    }
+
+    /* ============================================================
+       РЕНДЕР ИНТЕРАКТИВНОЙ КАРТЫ ПУТИ И ХРОНОЛОГИИ
+       ============================================================ */
+    function renderMapSVG(activeId) {
+      const pathFellowship = "M68,138 L112,158 L186,162 L288,146 L312,214 L368,238 L422,298";
+      const pathFrodo = "M422,298 Q465,302 492,312 Q522,334 540,356 Q568,348 598,332";
+      const pathWest = "M422,298 Q384,306 348,316 L298,334 Q395,382 472,378 Q505,332 526,276";
+
+      return `
+        <svg viewBox="0 0 700 460" role="img" aria-label="Стилизованная карта пути Братства Кольца по Средиземью">
+          <!-- Великое море -->
+          <rect width="700" height="460" fill="var(--map-sea)"/>
+
+          <!-- Континент Средиземье -->
+          <path d="M44,0 L700,0 L700,460 L210,460 C172,418 158,365 112,318 C72,274 88,216 56,166 C34,132 54,68 44,0 Z"
+                fill="var(--map-land)" stroke="var(--map-land-stroke)" stroke-width="2"/>
+
+          <!-- Земли Мордора -->
+          <path d="M518,266 L660,262 L668,412 L526,410 L536,348 Z"
+                fill="var(--map-mordor)" stroke="var(--map-land-stroke)" stroke-width="1.2" stroke-dasharray="4 4"/>
+
+          <!-- Реки: Брендивайн и Андуин -->
+          <path d="M138,118 C134,160 156,214 148,268" fill="none" stroke="var(--map-river)" stroke-width="2" opacity="0.65"/>
+          <path d="M326,112 C348,162 384,218 424,296 C444,344 438,390 402,438" fill="none" stroke="var(--map-river)" stroke-width="3" opacity="0.72"/>
+
+          <!-- Леса: Фангорн и Лихолесье / Лотлориэн -->
+          <g fill="var(--map-forest)" opacity="0.28">
+            <ellipse cx="424" cy="148" rx="46" ry="52"/>
+            <ellipse cx="366" cy="240" rx="22" ry="16"/>
+            <ellipse cx="332" cy="282" rx="26" ry="20"/>
+            <ellipse cx="164" cy="196" rx="18" ry="16"/>
+          </g>
+
+          <!-- Горные хребты (Мглистые горы, Белые горы, Пепельные горы) -->
+          <g fill="none" stroke="var(--map-mountain)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.7">
+            <!-- Мглистые -->
+            <path d="M300,72 l12,-18 l12,18 M304,104 l12,-18 l12,18 M306,136 l12,-18 l12,18 M302,172 l12,-18 l12,18 M296,204 l12,-18 l12,18 M288,236 l12,-18 l12,18"/>
+            <!-- Белые -->
+            <path d="M236,348 l12,-18 l12,18 M274,352 l12,-18 l12,18 M316,356 l12,-18 l12,18 M366,364 l12,-18 l12,18 M418,370 l12,-18 l12,18"/>
+            <!-- Эфель-Дуат и Эред-Литуи -->
+            <path d="M518,262 l10,-15 l10,15 M552,258 l10,-15 l10,15 M590,258 l10,-15 l10,15 M518,308 l10,-15 l10,15 M522,386 l10,-15 l10,15 M566,406 l10,-15 l10,15"/>
+          </g>
+
+          <!-- Названия регионов -->
+          <g font-family="Cormorant Garamond, Georgia, serif" font-style="italic" fill="var(--muted)" opacity="0.72" font-size="13">
+            <text x="150" y="96">ЭРИАДОР</text>
+            <text x="386" y="152">ЛИХОЛЕСЬЕ</text>
+            <text x="328" y="346">РОХАН</text>
+            <text x="378" y="408">ГОНДОР</text>
+            <text x="580" y="302" font-style="normal" letter-spacing="2" font-size="12" fill="var(--accent)">МОРДОР</text>
+            <text x="14" y="294" transform="rotate(-90 14 294)" letter-spacing="2.5" font-size="11">ВЕЛИКОЕ МОРЕ</text>
+          </g>
+
+          <!-- Маршруты пути -->
+          <path d="${pathFellowship}" fill="none" stroke="var(--gold)" stroke-width="2.6" stroke-dasharray="5 4" opacity="0.9"/>
+          <path d="${pathFrodo}" fill="none" stroke="var(--accent)" stroke-width="2.6" stroke-dasharray="3 4"/>
+          <path d="${pathWest}" fill="none" stroke="var(--ink-soft)" stroke-width="1.9" stroke-dasharray="6 5" opacity="0.68"/>
+
+          <!-- Роза ветров -->
+          <g transform="translate(86 388)" stroke="var(--gold)" stroke-width="1" fill="none" opacity="0.8">
+            <circle cx="0" cy="0" r="22" stroke-dasharray="2 3"/>
+            <path d="M0,-28 L4,-4 L28,0 L4,4 L0,28 L-4,4 L-28,0 L-4,-4 Z" fill="var(--gold-soft)"/>
+            <text x="0" y="-33" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="10" fill="var(--ink)" stroke="none">С</text>
+          </g>
+
+          <!-- Узлы карты -->
+          ${MAP_NODES.map(n => {
+            const overrides = {
+              greyhavens:  { dx: 4,   dy: -14, anchor: "middle" },
+              shire:       { dx: 0,   dy: 20,  anchor: "middle" },
+              bree:        { dx: 0,   dy: -12, anchor: "middle" },
+              rivendell:   { dx: 12,  dy: -10, anchor: "start"  },
+              moria:       { dx: -12, dy: 4,   anchor: "end"    },
+              lothlorien:  { dx: 12,  dy: 4,   anchor: "start"  },
+              amonhen:     { dx: -12, dy: -8,  anchor: "end"    },
+              edoras:      { dx: 0,   dy: -12, anchor: "middle" },
+              helmsdeep:   { dx: -12, dy: 4,   anchor: "end"    },
+              marshes:     { dx: -12, dy: 4,   anchor: "end"    },
+              blackgate:   { dx: 12,  dy: -10, anchor: "start"  },
+              cirithungol: { dx: 0,   dy: 20,  anchor: "middle" },
+              minastirith: { dx: -12, dy: 6,   anchor: "end"    },
+              mountdoom:   { dx: 10,  dy: -12, anchor: "middle" }
+            };
+            const cfg = overrides[n.id] || { dx: 12, dy: 4, anchor: "start" };
+            return `
+              <g class="map-node ${n.id === activeId ? "active" : ""}" data-map-node="${n.id}" role="button" tabindex="0" aria-label="${escapeHtml(n.label)}">
+                <circle cx="${n.x}" cy="${n.y}" r="14" fill="transparent"/>
+                <circle class="pin-dot" cx="${n.x}" cy="${n.y}" r="${n.id === activeId ? 7.5 : 5.5}"/>
+                <text x="${n.x + cfg.dx}" y="${n.y + cfg.dy}" text-anchor="${cfg.anchor}">${escapeHtml(n.label)}</text>
+              </g>
+            `;
+          }).join("")}
+        </svg>
+      `;
+    }
+
+    function renderMapDetailCard(node) {
+      const idx = MAP_NODES.findIndex(n => n.id === node.id);
+      const prev = idx > 0 ? MAP_NODES[idx - 1] : null;
+      const next = idx < MAP_NODES.length - 1 ? MAP_NODES[idx + 1] : null;
+      return `
+        <p class="map-detail-step">${escapeHtml(node.step)}</p>
+        <h2>${escapeHtml(node.label)}</h2>
+        <p class="map-detail-date">📅 ${escapeHtml(node.date)}</p>
+        <p>${escapeHtml(node.desc)}</p>
+        <a href="#glava/${node.chapter}" class="btn-primary" style="width:100%;justify-content:center;">Читать главу →</a>
+        <div class="map-nav-row">
+          <button type="button" class="chip-btn" style="flex:1;justify-content:center;" ${prev ? `data-step-node="${prev.id}"` : "disabled"}>← Назад</button>
+          <button type="button" class="chip-btn" style="flex:1;justify-content:center;" ${next ? `data-step-node="${next.id}"` : "disabled"}>Далее →</button>
+        </div>
+      `;
+    }
+
+    function renderMapPage() {
+      const node = MAP_NODES.find(n => n.id === state.activeMapNode) || MAP_NODES[0];
+      return `
+        <div class="page-view">
+          <div class="container">
+            <header class="subpage-head">
+              <p class="section-kicker">География похода</p>
+              <h1>Карта пути и хронология Войны Кольца</h1>
+              <p class="subpage-lead">Нажмите на любую точку маршрута от Шира до Ородруина и Серых Гаваней, чтобы узнать дату, краткий ход событий и перейти прямо к соответствующей главе.</p>
+            </header>
+
+            <section class="map-layout">
+              <div class="map-board" id="mapBoard">
+                ${renderMapSVG(node.id)}
+                <div style="display:flex;flex-wrap:wrap;gap:1.1rem;font-size:0.78rem;color:var(--muted);padding:0.75rem 0.4rem 0.15rem;">
+                  <span><strong style="color:var(--gold);">— —</strong> Путь Братства</span>
+                  <span><strong style="color:var(--accent);">· · ·</strong> Тропа Фродо и Сэма</span>
+                  <span><strong style="color:var(--ink-soft);">—  —</strong> Поход на Западе</span>
+                </div>
+              </div>
+              <aside class="map-detail" id="mapDetail">
+                ${renderMapDetailCard(node)}
+              </aside>
+            </section>
+
+            <section class="timeline-section">
+              <p class="section-kicker">3001–3021 гг. Третьей Эпохи</p>
+              <h2 class="section-heading">Основные вехи хронологии</h2>
+              <ol class="timeline-list">
+                ${TIMELINE.map(t => `
+                  <li class="timeline-item">
+                    <div class="timeline-date">${escapeHtml(t.date)}</div>
+                    <h3 class="timeline-title">${escapeHtml(t.title)}</h3>
+                    <p class="timeline-desc">${escapeHtml(t.desc)}</p>
+                  </li>
+                `).join("")}
+              </ol>
+            </section>
+          </div>
+        </div>
+      `;
+    }
+
+    /* ============================================================
+       РЕНДЕР СТРАНИЦЫ «О КНИГЕ»
+       ============================================================ */
+    function renderAbout() {
+      return `
+        <div class="page-view">
+          <div class="container">
+            <header class="subpage-head">
+              <p class="section-kicker">Колофон издания</p>
+              <h1>О книге и русских переводах</h1>
+              <p class="subpage-lead">История создания главного фэнтези-романа XX века, замысел разделения на шесть книг и основные традиции его звучания на русском языке.</p>
+            </header>
+
+            <div class="about-grid">
+              <div class="about-prose">
+                <h2>Рождение эпопеи</h2>
+                <p>Дж. Р. Р. Толкин писал «Властелин колец» на протяжении двенадцати лет, с 1937 по 1949 год, соединив опыт профессора древней филологии с тревогой Европы середины столетия. По собственному замыслу автора, это не три отдельных произведения, а единая сага из шести книг с прологом и обширными приложениями, охватывающими языки, календари и родословные Средиземья.</p>
+                <p>Лишь требование издательства Allen & Unwin, опасавшегося убытков в послевоенные годы дефицита бумаги, разделило роман на три тома: «Братство Кольца» и «Две крепости» (1954), а затем «Возвращение короля» (1955).</p>
+
+                <h2>Эвкатастрофа и тихий героизм</h2>
+                <p>Для описания внутренней логики волшебных историй Толкин ввёл понятие <em>эвкатастрофы</em> — внезапного, радостного поворота к спасению, пробивающего самую безнадёжную тьму. Во «Властелине колец» оно проявляется не в непобедимой силе героев, а в верности простого садовника, милосердии к жалкому врагу и готовности отказаться от соблазна власти ради покоя мира.</p>
+
+                <h2>Основные русские переводы</h2>
+                <table class="translation-table">
+                  <thead>
+                    <tr>
+                      <th>Переводчики</th>
+                      <th>Характерная интонация</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>В. Муравьёв, А. Кистяковский</strong></td>
+                      <td>Высокий, поэтичный эпический слог и смелое русифицированное звучание имён («Сумникс», «Торбинс», «Хоббитания»).</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Н. Григорьева, В. Грушецкий</strong></td>
+                      <td>Мягкое лирическое повествование и привычные многим читателям имена: Бэггинс, Шир, Бродяжник, Голлум.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>М. Каменкович, В. Каррик</strong></td>
+                      <td>Бережная передача филологической точности оригинала с подробными научными комментариями.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>В. Волковский</strong></td>
+                      <td>Сдержанный, ровный стиль, стремящийся сохранить нейтральную плавность авторской прозы.</td>
+                    </tr>
+                  </tbody>
+                </table>
+
+                <h2>Об этом издании</h2>
+                <p>Настоящее издание создано для спокойного чтения и ориентирования в огромном мире Толкина: оно объединяет редакционные пересказы всех глав, выделенные ключевые сцены, справочный словарь, интерактивную карту пути и бережную типографику с настройкой бумаги и шрифта. Все закладки и отметки о прочитанном хранятся исключительно на вашем устройстве.</p>
+              </div>
+
+              <aside>
+                <div class="aside-card">
+                  <h3>Сводка издания</h3>
+                  <ul class="aside-stat-list">
+                    <li><span>Автор</span><strong>Дж. Р. Р. Толкин</strong></li>
+                    <li><span>Годы публикации</span><strong>1954–1955</strong></li>
+                    <li><span>Томов / книг</span><strong>3 тома · 6 книг</strong></li>
+                    <li><span>Глав в путеводителе</span><strong>${CHAPTERS.length}</strong></li>
+                    <li><span>Статей в словаре</span><strong>${GLOSSARY.length}</strong></li>
+                    <li><span>Прочитано вами</span><strong>${state.read.length} из ${CHAPTERS.length}</strong></li>
+                    <li><span>Сохранено закладок</span><strong>${state.bookmarks.length}</strong></li>
+                  </ul>
+                </div>
+
+                <div class="aside-card">
+                  <h3>Управление чтением</h3>
+                  <p style="font-size:0.86rem;color:var(--muted);line-height:1.55;margin:0 0 1rem;">Можно сбросить отметки о прочитанном и закладки, если вы хотите начать чтение заново с чистого листа.</p>
+                  <button type="button" class="btn-secondary" id="resetProgressBtn" style="width:100%;justify-content:center;">Сбросить закладки и прогресс</button>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    /* ============================================================
+       РОУТЕР И ПРИВЯЗКА СОБЫТИЙ
+       ============================================================ */
+    const appRoot = document.getElementById("appRoot");
+
+    function updateActiveNav(route) {
+      document.querySelectorAll(".nav-link").forEach(a => {
+        const match = (route === "glava" && a.dataset.nav === "index") || a.dataset.nav === route;
+        a.classList.toggle("active", match);
+      });
+    }
+
+    function updateScrollProgress() {
+      const bar = document.getElementById("progressBar");
+      const doc = document.documentElement;
+      const max = doc.scrollHeight - doc.clientHeight;
+      const pct = max > 0 ? Math.min(100, Math.max(0, (window.scrollY / max) * 100)) : 0;
+      bar.style.width = `${pct}%`;
+    }
+
+    function renderRoute() {
+      const raw = (location.hash || "#index").replace(/^#/, "");
+      let html = "";
+      let activeNav = "index";
+
+      if (raw.startsWith("glava/")) {
+        const slug = raw.slice(6);
+        html = renderChapter(slug);
+        activeNav = "glava";
+      } else if (raw === "personazhi") {
+        html = renderGlossary();
+        activeNav = "personazhi";
+      } else if (raw === "karta") {
+        html = renderMapPage();
+        activeNav = "karta";
+      } else if (raw === "o-knige") {
+        html = renderAbout();
+        activeNav = "o-knige";
+      } else {
+        html = renderHome();
+        activeNav = "index";
+      }
+
+      appRoot.innerHTML = html;
+      updateActiveNav(activeNav);
+      window.scrollTo({ top: 0, behavior: "instant" });
+      updateScrollProgress();
+      bindDynamicEvents();
+    }
+
+    function bindDynamicEvents() {
+      // Фильтр томов на главной
+      document.querySelectorAll("[data-toc-filter]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.tocFilter = btn.dataset.tocFilter;
+          saveState();
+          renderRoute();
+          document.getElementById("toc")?.scrollIntoView({ behavior: "smooth" });
+        });
+      });
+
+      // Кнопка закладок на главной
+      document.getElementById("openBookmarksFromHome")?.addEventListener("click", () => openDrawer("bookmarks"));
+
+      // Закладка внутри главы
+      document.getElementById("toggleBookmarkBtn")?.addEventListener("click", e => {
+        const slug = e.currentTarget.dataset.slug;
+        toggleBookmark(slug);
+      });
+
+      // Отметка о прочитанном внутри главы
+      document.getElementById("toggleReadBtn")?.addEventListener("click", e => {
+        const slug = e.currentTarget.dataset.slug;
+        toggleRead(slug);
+      });
+
+      // Переход с мини-маршрута главы прямо к узлу карты
+      document.querySelectorAll("[data-focus-node]").forEach(el => {
+        el.addEventListener("click", () => {
+          state.activeMapNode = el.dataset.focusNode;
+          saveState();
+        });
+      });
+
+      // Интерактивные сноски в тексте
+      const chSlug = document.querySelector("[data-chapter-slug]")?.dataset.chapterSlug;
+      if (chSlug) {
+        const ch = getChapter(chSlug);
+        document.querySelectorAll("[data-fn-idx]").forEach(btn => {
+          btn.addEventListener("click", () => {
+            const idx = Number(btn.dataset.fnIdx);
+            openFootnote(btn.dataset.fnNum, ch.footnotes[idx]);
+          });
+        });
+      }
+
+      // Открытие карточки словаря из чипов главы
+      document.querySelectorAll("[data-open-dossier]").forEach(btn => {
+        btn.addEventListener("click", () => openDossier(btn.dataset.openDossier));
+      });
+
+      // Словарь: фильтры и живой поиск
+      const glInput = document.getElementById("glossarySearchInput");
+      document.querySelectorAll("[data-glossary-cat]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.glossaryCat = btn.dataset.glossaryCat;
+          saveState();
+          document.querySelectorAll("[data-glossary-cat]").forEach(b => b.classList.toggle("active", b.dataset.glossaryCat === state.glossaryCat));
+          document.getElementById("glossaryGrid").innerHTML = buildGlossaryCards(state.glossaryCat, glInput?.value || "");
+        });
+      });
+      if (glInput) {
+        glInput.addEventListener("input", () => {
+          document.getElementById("glossaryGrid").innerHTML = buildGlossaryCards(state.glossaryCat, glInput.value);
+        });
+      }
+
+      // Карта: клик по узлам и шагам
+      bindMapNodeClicks();
+
+      // Сброс прогресса
+      document.getElementById("resetProgressBtn")?.addEventListener("click", () => {
+        if (confirm("Очистить все сохранённые закладки и отметки о прочитанных главах?")) {
+          state.bookmarks = [];
+          state.read = [];
+          state.lastChapter = "prolog";
+          saveState();
+          applyPrefs();
+          renderRoute();
+          showToast("Закладки и прогресс очищены");
+        }
+      });
+    }
+
+    function bindMapNodeClicks() {
+      function selectNode(id) {
+        const node = MAP_NODES.find(n => n.id === id);
+        if (!node) return;
+        state.activeMapNode = id;
+        saveState();
+        document.querySelectorAll("[data-map-node]").forEach(g => {
+          const isAct = g.dataset.mapNode === id;
+          g.classList.toggle("active", isAct);
+          const dot = g.querySelector(".pin-dot");
+          if (dot) dot.setAttribute("r", isAct ? "7.5" : "5.5");
+        });
+        const detail = document.getElementById("mapDetail");
+        if (detail) {
+          detail.innerHTML = renderMapDetailCard(node);
+          detail.querySelectorAll("[data-step-node]").forEach(b => {
+            b.addEventListener("click", () => selectNode(b.dataset.stepNode));
+          });
+        }
+      }
+
+      document.querySelectorAll("[data-map-node]").forEach(g => {
+        g.addEventListener("click", () => selectNode(g.dataset.mapNode));
+        g.addEventListener("keydown", e => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            selectNode(g.dataset.mapNode);
+          }
+        });
+      });
+
+      document.querySelectorAll("[data-step-node]").forEach(b => {
+        b.addEventListener("click", () => selectNode(b.dataset.stepNode));
+      });
+    }
+
+    function toggleBookmark(slug) {
+      const i = state.bookmarks.indexOf(slug);
+      if (i === -1) {
+        state.bookmarks.push(slug);
+        showToast("Глава добавлена в закладки");
+      } else {
+        state.bookmarks.splice(i, 1);
+        showToast("Закладка снята");
+      }
+      saveState();
+      applyPrefs();
+      const btn = document.getElementById("toggleBookmarkBtn");
+      if (btn && btn.dataset.slug === slug) {
+        const active = state.bookmarks.includes(slug);
+        btn.classList.toggle("is-active", active);
+        btn.querySelector("span").textContent = active ? "В закладках" : "Закладка";
+        btn.querySelector("svg").setAttribute("fill", active ? "currentColor" : "none");
+      }
+      if (document.getElementById("sideDrawer").classList.contains("open")) {
+        renderDrawerContent(currentDrawerTab);
+      }
+    }
+
+    function toggleRead(slug) {
+      const i = state.read.indexOf(slug);
+      if (i === -1) {
+        state.read.push(slug);
+        showToast("Отмечено как прочитанное");
+      } else {
+        state.read.splice(i, 1);
+        showToast("Отметка снята");
+      }
+      saveState();
+      const btn = document.getElementById("toggleReadBtn");
+      if (btn && btn.dataset.slug === slug) {
+        const active = state.read.includes(slug);
+        btn.classList.toggle("is-active", active);
+        btn.querySelector("span").textContent = active ? "✓ Прочитано" : "Отметить";
+      }
+      if (document.getElementById("sideDrawer").classList.contains("open")) {
+        renderDrawerContent(currentDrawerTab);
+      }
+    }
+
+    /* Досье героя / места */
+    function openDossier(id) {
+      const g = getRef(id);
+      if (!g) return;
+      document.getElementById("dossierTitle").textContent = g.name;
+      document.getElementById("dossierBody").innerHTML = `
+        <p style="font-style:italic;color:var(--muted);margin:0 0 0.7rem;font-family:var(--font-serif);">${escapeHtml(g.orig)} · ${escapeHtml(g.catLabel)}</p>
+        <p style="font-family:var(--font-serif);font-size:1rem;line-height:1.68;color:var(--ink-soft);margin:0 0 1.2rem;">${escapeHtml(g.desc)}</p>
+        <p style="font-size:0.74rem;text-transform:uppercase;letter-spacing:0.12em;color:var(--muted);margin:0 0 0.5rem;">Упоминается в главах</p>
+        <div style="display:flex;flex-wrap:wrap;gap:0.45rem;margin-bottom:1.1rem;">
+          ${g.chapters.map(slug => {
+            const ch = getChapter(slug);
+            return ch ? `<a href="#glava/${slug}" class="mini-ch-link" onclick="closeAllOverlays()">${escapeHtml(ch.title)}</a>` : "";
+          }).join("")}
+        </div>
+        <a href="#personazhi" class="btn-secondary" onclick="closeAllOverlays()">Открыть весь словарь →</a>
+      `;
+      document.getElementById("dossierOverlay").classList.add("open");
+    }
+
+    /* Глобальный поиск */
+    function runGlobalSearch(rawQ) {
+      const q = (rawQ || "").trim().toLowerCase();
+      const box = document.getElementById("searchResults");
+      if (!q) {
+        box.innerHTML = `<p style="color:var(--muted);font-size:0.9rem;">Введите имя героя, место или слово — поиск пройдёт по всем главам, ключевым сценам, примечаниям и словарю.</p>`;
+        return;
+      }
+
+      const hits = [];
+      CHAPTERS.forEach(ch => {
+        const hay = [ch.title, ch.subtitle, ch.summary, ch.motif, ...(ch.paragraphs || []), ...(ch.paragraphsAfter || []), ch.keyScene?.text || "", ...(ch.footnotes || [])].join(" ");
+        const idx = hay.toLowerCase().indexOf(q);
+        if (idx !== -1) {
+          const start = Math.max(0, idx - 46);
+          const snippet = escapeHtml(hay.slice(start, start + 140));
+          const re = new RegExp(`(${escapeRegExp(q)})`, "gi");
+          hits.push({
+            href: `#glava/${ch.slug}`,
+            type: ch.volumeLabel,
+            title: ch.title,
+            snippet: (start > 0 ? "…" : "") + snippet.replace(re, "<mark>$1</mark>") + "…"
+          });
+        }
+      });
+
+      GLOSSARY.forEach(g => {
+        const hay = g.name + " " + g.orig + " " + g.desc;
+        if (hay.toLowerCase().includes(q)) {
+          hits.push({
+            href: `#personazhi`,
+            type: "Словарь · " + g.catLabel,
+            title: g.name,
+            snippet: escapeHtml(g.desc)
+          });
+        }
+      });
+
+      if (!hits.length) {
+        box.innerHTML = `<p style="color:var(--muted);font-size:0.92rem;">Ничего не найдено по запросу «${escapeHtml(rawQ)}».</p>`;
+        return;
+      }
+
+      box.innerHTML = hits.slice(0, 12).map(h => `
+        <a href="${h.href}" class="search-result-item" onclick="closeAllOverlays()">
+          <div class="sr-type">${escapeHtml(h.type)}</div>
+          <div class="sr-title">${escapeHtml(h.title)}</div>
+          <div class="sr-snippet">${h.snippet}</div>
+        </a>
+      `).join("");
+    }
+
+    function escapeRegExp(s) {
+      return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    }
+
+    /* Боковой ящик: Главы и Закладки */
+    let currentDrawerTab = "toc";
+    function openDrawer(tab = "toc") {
+      currentDrawerTab = tab;
+      document.getElementById("drawerBackdrop").classList.add("open");
+      document.getElementById("sideDrawer").classList.add("open");
+      document.querySelectorAll("[data-drawer-tab]").forEach(b => b.classList.toggle("active", b.dataset.drawerTab === tab));
+      renderDrawerContent(tab);
+    }
+
+    function closeDrawer() {
+      document.getElementById("drawerBackdrop").classList.remove("open");
+      document.getElementById("sideDrawer").classList.remove("open");
+    }
+
+    function renderDrawerContent(tab) {
+      const body = document.getElementById("drawerBody");
+      const currentSlug = location.hash.startsWith("#glava/") ? location.hash.slice(7) : null;
+
+      if (tab === "bookmarks") {
+        if (!state.bookmarks.length) {
+          body.innerHTML = `<p style="color:var(--muted);font-family:var(--font-serif);font-size:0.94rem;line-height:1.6;">Закладок пока нет. Откройте любую главу и нажмите «Закладка» (или клавишу B), чтобы вернуться к ней позже.</p>`;
+          return;
+        }
+        body.innerHTML = state.bookmarks.map(slug => {
+          const ch = getChapter(slug);
+          if (!ch) return "";
+          return `
+            <div class="drawer-list-item ${ch.slug === currentSlug ? "current" : ""}">
+              <a href="#glava/${ch.slug}" style="flex:1;" onclick="closeDrawer()">
+                <span class="drawer-item-title">${escapeHtml(ch.title)}</span>
+                <span class="drawer-item-sub">${escapeHtml(ch.volumeLabel)}</span>
+              </a>
+              <button type="button" class="icon-btn" style="height:28px;min-width:28px;" data-remove-bm="${ch.slug}" aria-label="Удалить закладку">✕</button>
+            </div>
+          `;
+        }).join("");
+        body.querySelectorAll("[data-remove-bm]").forEach(b => {
+          b.addEventListener("click", () => toggleBookmark(b.dataset.removeBm));
+        });
+      } else {
+        body.innerHTML = `
+          <div style="display:flex;gap:0.4rem;flex-wrap:wrap;margin-bottom:0.85rem;">
+            <a href="#index" class="mini-ch-link" onclick="closeDrawer()">Оглавление</a>
+            <a href="#personazhi" class="mini-ch-link" onclick="closeDrawer()">Герои и места</a>
+            <a href="#karta" class="mini-ch-link" onclick="closeDrawer()">Карта пути</a>
+            <a href="#o-knige" class="mini-ch-link" onclick="closeDrawer()">О книге</a>
+          </div>
+          ${CHAPTERS.map(ch => `
+            <a href="#glava/${ch.slug}" class="drawer-list-item ${ch.slug === currentSlug ? "current" : ""}" onclick="closeDrawer()">
+              <div style="flex:1;">
+                <span class="drawer-item-title">${escapeHtml(ch.num)}. ${escapeHtml(ch.title)}</span>
+                <span class="drawer-item-sub">${escapeHtml(ch.volumeLabel)}${state.read.includes(ch.slug) ? " · ✓ прочитано" : ""}</span>
+              </div>
+              ${state.bookmarks.includes(ch.slug) ? `<span style="color:var(--accent);font-size:0.85rem;">★</span>` : ""}
+            </a>
+          `).join("")}
+        `;
+      }
+    }
+
+    function closeAllOverlays() {
+      document.getElementById("searchOverlay").classList.remove("open");
+      document.getElementById("dossierOverlay").classList.remove("open");
+      document.getElementById("settingsPopover").classList.remove("open");
+      document.getElementById("footnoteToast").classList.remove("open");
+      closeDrawer();
+    }
+
+    /* ============================================================
+       ГЛОБАЛЬНЫЕ ОБРАБОТЧИКИ
+       ============================================================ */
+    document.getElementById("settingsBtn").addEventListener("click", e => {
+      e.stopPropagation();
+      document.getElementById("settingsPopover").classList.toggle("open");
+    });
+
+    document.getElementById("settingsPopover").addEventListener("click", e => e.stopPropagation());
+    document.addEventListener("click", () => {
+      document.getElementById("settingsPopover").classList.remove("open");
+    });
+
+    document.querySelectorAll("[data-set-theme]").forEach(b => b.addEventListener("click", () => {
+      state.theme = b.dataset.setTheme; saveState(); applyPrefs();
+    }));
+    document.querySelectorAll("[data-set-font]").forEach(b => b.addEventListener("click", () => {
+      state.font = b.dataset.setFont; saveState(); applyPrefs();
+    }));
+    document.querySelectorAll("[data-set-leading]").forEach(b => b.addEventListener("click", () => {
+      state.leading = b.dataset.setLeading; saveState(); applyPrefs();
+    }));
+    document.querySelectorAll("[data-set-width]").forEach(b => b.addEventListener("click", () => {
+      state.width = b.dataset.setWidth; saveState(); applyPrefs();
+    }));
+    document.getElementById("fontDecBtn").addEventListener("click", () => {
+      state.fontSize = Math.max(15, state.fontSize - 1); saveState(); applyPrefs();
+    });
+    document.getElementById("fontIncBtn").addEventListener("click", () => {
+      state.fontSize = Math.min(23, state.fontSize + 1); saveState(); applyPrefs();
+    });
+
+    document.getElementById("drawerBtn").addEventListener("click", () => openDrawer("toc"));
+    document.getElementById("closeDrawerBtn").addEventListener("click", closeDrawer);
+    document.getElementById("drawerBackdrop").addEventListener("click", closeDrawer);
+    document.querySelectorAll("[data-drawer-tab]").forEach(b => {
+      b.addEventListener("click", () => {
+        currentDrawerTab = b.dataset.drawerTab;
+        document.querySelectorAll("[data-drawer-tab]").forEach(x => x.classList.toggle("active", x === b));
+        renderDrawerContent(currentDrawerTab);
+      });
+    });
+
+    document.getElementById("searchBtn").addEventListener("click", () => {
+      document.getElementById("searchOverlay").classList.add("open");
+      const inp = document.getElementById("globalSearchInput");
+      runGlobalSearch(inp.value);
+      setTimeout(() => inp.focus(), 50);
+    });
+    document.getElementById("closeSearchBtn").addEventListener("click", () => document.getElementById("searchOverlay").classList.remove("open"));
+    document.getElementById("searchOverlay").addEventListener("click", e => {
+      if (e.target.id === "searchOverlay") e.target.classList.remove("open");
+    });
+    document.getElementById("globalSearchInput").addEventListener("input", e => runGlobalSearch(e.target.value));
+
+    document.getElementById("closeDossierBtn").addEventListener("click", () => document.getElementById("dossierOverlay").classList.remove("open"));
+    document.getElementById("dossierOverlay").addEventListener("click", e => {
+      if (e.target.id === "dossierOverlay") e.target.classList.remove("open");
+    });
+
+    document.getElementById("closeFtBtn").addEventListener("click", () => document.getElementById("footnoteToast").classList.remove("open"));
+
+    window.addEventListener("scroll", updateScrollProgress, { passive: true });
+    window.addEventListener("hashchange", () => {
+      document.getElementById("footnoteToast").classList.remove("open");
+      renderRoute();
+    });
+
+    /* Клавиатурные сокращения как в настоящей читалке */
+    document.addEventListener("keydown", e => {
+      const inField = ["INPUT", "TEXTAREA"].includes(document.activeElement?.tagName);
+      if (e.key === "Escape") { closeAllOverlays(); return; }
+      if (inField) return;
+
+      if (e.key === "/") {
+        e.preventDefault();
+        document.getElementById("searchBtn").click();
+        return;
+      }
+
+      if (location.hash.startsWith("#glava/")) {
+        const slug = location.hash.slice(7);
+        const idx = getChapterIndex(slug);
+        if (e.key === "ArrowLeft" && idx > 0) location.hash = `#glava/${CHAPTERS[idx - 1].slug}`;
+        if (e.key === "ArrowRight" && idx < CHAPTERS.length - 1) location.hash = `#glava/${CHAPTERS[idx + 1].slug}`;
+        if (e.key.toLowerCase() === "b" || e.key.toLowerCase() === "и") toggleBookmark(slug);
+      }
+    });
+
+    /* Инициализация */
+    applyPrefs();
+    renderRoute();
+  </script>
+</body>
+</html>

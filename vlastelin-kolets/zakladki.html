@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Закладки и прогресс — Властелин колец | Средиземье</title>
+  <meta name="description" content="Ваше место в путеводителе по «Властелину колец»: продолжение чтения, сохранённые закладки и прогресс по шести книгам.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231C2A24'/%3E%3Ccircle cx='32' cy='32' r='17' fill='none' stroke='%23C9A46A' stroke-width='5'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&amp;family=Inter:wght@400;500;600&amp;family=Literata:ital,opsz,wght@0,7..72,300..700;1,7..72,300..600&amp;display=swap" rel="stylesheet">
+  <script src="assets/app.js"></script>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="saved">
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header" data-header>
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Средиземье — на главную">
+        <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="14.5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="20" cy="20" r="6" fill="none" stroke="currentColor" stroke-width="1" opacity=".55"/><circle cx="20" cy="20" r="1.6" fill="currentColor"/></svg>
+        <span class="brand__text"><span class="brand__name">Средиземье</span><span class="brand__tag">путеводитель</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a class="nav-link" href="soderzhanie.html">Содержание</a>
+        <details class="nav-drop">
+          <summary class="nav-link">Книги <svg class="icon nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <div class="drop-panel">
+            <a class="drop-link" href="kniga-1.html"><span class="drop-link__num">I</span><span class="drop-link__title">Дорога из Шира</span><span class="drop-link__meta">12 глав</span></a>
+            <a class="drop-link" href="kniga-2.html"><span class="drop-link__num">II</span><span class="drop-link__title">Совет и путь</span><span class="drop-link__meta">10 глав</span></a>
+            <a class="drop-link" href="kniga-3.html"><span class="drop-link__num">III</span><span class="drop-link__title">Измена Изенгарда</span><span class="drop-link__meta">11 глав</span></a>
+            <a class="drop-link" href="kniga-4.html"><span class="drop-link__num">IV</span><span class="drop-link__title">К востоку</span><span class="drop-link__meta">10 глав</span></a>
+            <a class="drop-link" href="kniga-5.html"><span class="drop-link__num">V</span><span class="drop-link__title">Война Кольца</span><span class="drop-link__meta">10 глав</span></a>
+            <a class="drop-link" href="kniga-6.html"><span class="drop-link__num">VI</span><span class="drop-link__title">Конец Третьей эпохи</span><span class="drop-link__meta">9 глав</span></a>
+          </div>
+        </details>
+        <a class="nav-link" href="geroi.html">Герои</a>
+        <a class="nav-link" href="hronika.html">Хроника</a>
+        <a class="nav-link" href="o-romane.html">О романе</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" type="button" data-open-search aria-label="Поиск по главам и героям" title="Поиск (Ctrl+K)">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+        </button>
+        <button class="icon-btn" type="button" data-open-settings aria-label="Настройки чтения" title="Настройки чтения">
+          <span class="icon-type" aria-hidden="true">Aa</span>
+        </button>
+        <a class="btn btn--primary btn--small header-cta" href="kniga-1.html" data-header-read>Читать</a>
+        <button class="icon-btn menu-btn" type="button" data-menu-toggle aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"><i data-scroll-bar></i></div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="shell">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span aria-hidden="true">/</span><span>Закладки и прогресс</span></nav>
+        <p class="eyebrow">Ваше чтение</p>
+        <h1>Закладки и прогресс</h1>
+        <p class="page-hero__lead">Всё, что вы отметили и успели пройти, хранится в вашем браузере. Здесь можно вернуться к отложенной главе, посмотреть, сколько уже пройдено, или начать путешествие заново.</p>
+        <p class="page-hero__note">Данные не покидают ваше устройство</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="shell">
+        <div class="dash-grid">
+          <div>
+            <div class="dash-card">
+              <div class="dash-card__head">
+                <h2>Продолжить</h2>
+                <span class="dash-card__meta">ваше место</span>
+              </div>
+              <div id="continueSlot">
+                <p class="dash-intro">Здесь появится глава, на которой вы остановились, и ссылка, чтобы вернуться к ней.</p>
+              </div>
+            </div>
+
+            <div class="dash-card">
+              <div class="dash-card__head">
+                <h2>Закладки</h2>
+                <span class="dash-card__meta" data-bookmarks-count>пока пусто</span>
+              </div>
+              <div id="bookmarksList">
+                <p class="dash-intro">Отмечайте важные главы кнопкой с закладкой в их заголовке — они появятся здесь в обратном порядке добавления.</p>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="dash-card">
+              <div class="dash-card__head">
+                <h2>Путь по путеводителю</h2>
+                <span class="dash-card__meta" data-overall-progress>0 из 62</span>
+              </div>
+              <p class="dash-intro">Отметка появляется, когда вы дочитываете главу до конца. Главы из разных книг складываются в общий счётчик.</p>
+              <div id="progressList">
+                <p class="dash-intro">Здесь будет видно, сколько глав пройдено в каждой из шести книг.</p>
+              </div>
+            </div>
+
+            <div class="dash-card dash-controls">
+              <div class="dash-card__head">
+                <h2>Начать заново</h2>
+              </div>
+              <p class="dash-intro">Очистятся только закладки и прогресс. Настройки оформления — тема, размер текста и ширина строки — останутся прежними.</p>
+              <div class="dash-actions">
+                <button class="btn btn--ghost btn--small" type="button" id="resetProgress">Очистить прогресс и закладки</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="callout" style="margin-top: 28px;" data-reveal>
+          <h3>Как это работает</h3>
+          <p>Прогресс и закладки хранятся в локальном хранилище браузера. Если открыть сайт с другого устройства или в режиме инкогнито, они не перенесутся; если очистить данные сайта в браузере, отметки исчезнут. Настройки чтения подчиняются тому же правилу.</p>
+          <p>Хотите начать с начала? Откройте <a href="kniga-1.html#glava-1">первую главу «Дороги из Шира»</a> или вернитесь к <a href="soderzhanie.html">полному содержанию</a>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Средиземье — на главную">
+            <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="14.5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="20" cy="20" r="6" fill="none" stroke="currentColor" stroke-width="1" opacity=".55"/><circle cx="20" cy="20" r="1.6" fill="currentColor"/></svg>
+            <span class="brand__text"><span class="brand__name">Средиземье</span><span class="brand__tag">путеводитель</span></span>
+          </a>
+          <p>Неофициальный читательский путеводитель по «Властелину колец»: пересказ глав, герои, хроника и заметки для тех, кто хочет идти рядом с книгой.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Издание</h4>
+          <a href="soderzhanie.html">Содержание</a>
+          <a href="materialy.html">Пролог и приложения</a>
+          <a href="geroi.html">Герои</a>
+          <a href="hronika.html">Хроника</a>
+          <a href="o-romane.html">О романе</a>
+        </div>
+        <div class="footer-col">
+          <h4>Читателю</h4>
+          <button type="button" data-open-search>Поиск по главам</button>
+          <button type="button" data-open-settings>Настройки чтения</button>
+          <a href="zakladki.html">Закладки и прогресс</a>
+          <a href="o-romane.html#pravo">Права и цитирование</a>
+        </div>
+      </div>
+      <p class="footer-legal">«Властелин колец», имена героев и связанные с ними обозначения принадлежат правообладателям наследия Дж. Р. Р. Толкина. Этот сайт — независимый неофициальный путеводитель: он не заменяет книгу и не воспроизводит её текст. Пересказ глав и справочные материалы написаны специально для этого издания.</p>
+      <div class="footer-bottom">
+        <span>Средиземье · читательский путеводитель</span>
+        <span>Для тех, кто возвращается к книге</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

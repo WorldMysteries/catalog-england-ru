@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Герои — Властелин колец | Средиземье</title>
+  <meta name="description" content="Герои «Властелина колец»: двадцать семь карточек — хранители Кольца, их союзники и противники. Роли, мотивы и краткие описания.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231C2A24'/%3E%3Ccircle cx='32' cy='32' r='17' fill='none' stroke='%23C9A46A' stroke-width='5'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&amp;family=Inter:wght@400;500;600&amp;family=Literata:ital,opsz,wght@0,7..72,300..700;1,7..72,300..600&amp;display=swap" rel="stylesheet">
+  <script src="assets/app.js"></script>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="cast">
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header" data-header>
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Средиземье — на главную">
+        <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="14.5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="20" cy="20" r="6" fill="none" stroke="currentColor" stroke-width="1" opacity=".55"/><circle cx="20" cy="20" r="1.6" fill="currentColor"/></svg>
+        <span class="brand__text"><span class="brand__name">Средиземье</span><span class="brand__tag">путеводитель</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a class="nav-link" href="soderzhanie.html">Содержание</a>
+        <details class="nav-drop">
+          <summary class="nav-link">Книги <svg class="icon nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <div class="drop-panel">
+            <a class="drop-link" href="kniga-1.html"><span class="drop-link__num">I</span><span class="drop-link__title">Дорога из Шира</span><span class="drop-link__meta">12 глав</span></a>
+            <a class="drop-link" href="kniga-2.html"><span class="drop-link__num">II</span><span class="drop-link__title">Совет и путь</span><span class="drop-link__meta">10 глав</span></a>
+            <a class="drop-link" href="kniga-3.html"><span class="drop-link__num">III</span><span class="drop-link__title">Измена Изенгарда</span><span class="drop-link__meta">11 глав</span></a>
+            <a class="drop-link" href="kniga-4.html"><span class="drop-link__num">IV</span><span class="drop-link__title">К востоку</span><span class="drop-link__meta">10 глав</span></a>
+            <a class="drop-link" href="kniga-5.html"><span class="drop-link__num">V</span><span class="drop-link__title">Война Кольца</span><span class="drop-link__meta">10 глав</span></a>
+            <a class="drop-link" href="kniga-6.html"><span class="drop-link__num">VI</span><span class="drop-link__title">Конец Третьей эпохи</span><span class="drop-link__meta">9 глав</span></a>
+          </div>
+        </details>
+        <a class="nav-link" href="geroi.html">Герои</a>
+        <a class="nav-link" href="hronika.html">Хроника</a>
+        <a class="nav-link" href="o-romane.html">О романе</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" type="button" data-open-search aria-label="Поиск по главам и героям" title="Поиск (Ctrl+K)">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+        </button>
+        <button class="icon-btn" type="button" data-open-settings aria-label="Настройки чтения" title="Настройки чтения">
+          <span class="icon-type" aria-hidden="true">Aa</span>
+        </button>
+        <a class="btn btn--primary btn--small header-cta" href="kniga-1.html" data-header-read>Читать</a>
+        <button class="icon-btn menu-btn" type="button" data-menu-toggle aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"><i data-scroll-bar></i></div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="shell">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span aria-hidden="true">/</span><span>Герои</span></nav>
+        <p class="eyebrow">Действующие лица</p>
+        <h1>Герои</h1>
+        <p class="page-hero__lead">Двадцать семь карточек о тех, кто несёт Кольцо, помогает ему дойти или мешает. Здесь нет «положительных» и «отрицательных» функций: у каждого — своя роль, свой выбор и своя цена.</p>
+        <p class="page-hero__note">27 карточек · Хранители · Союзники · Противники</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="shell">
+        <div class="cast-controls">
+          <div class="chips" id="castFilters" role="group" aria-label="Фильтр по группам героев">
+            <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">Все</button>
+            <button class="chip" type="button" data-filter="guardians" aria-pressed="false">Хранители</button>
+            <button class="chip" type="button" data-filter="allies" aria-pressed="false">Союзники</button>
+            <button class="chip" type="button" data-filter="shadows" aria-pressed="false">Противники</button>
+          </div>
+          <div class="cast-tools">
+            <label class="cast-search">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+              <input type="search" id="castSearch" placeholder="Имя или роль" aria-label="Поиск по героям" autocomplete="off">
+            </label>
+            <span class="cast-count" data-cast-count aria-live="polite">Показано 27 героев</span>
+          </div>
+        </div>
+
+        <div class="cast-grid">
+          <article class="cast-card" id="frodo" data-group="guardians">
+            <div class="cast-card__head"><span class="monogram" aria-hidden="true">Ф</span><div><span class="cast-card__role">Хранитель Кольца</span><h3 class="cast-card__name">Фродо Бэггинс</h3></div></div>
+            <p class="cast-card__motto">Не самый сильный — тот, кто несёт.</p>
+            <p class="cast-card__text">Хоббит из Хоббитона, унаследовавший Кольцо от Бильбо. Он не ищет подвига и не обладает силой, которая могла бы ему помочь, — только упрямством, жалостью и умением идти дальше, когда идти уже тяжело.</p>
+          </article>
+
+          <article class="cast-card" id="sam" data-group="guardians">
+            <div class="cast-card__head"><span class="monogram" aria-hidden="true">С</span><div><span class="cast-card__role">Садовник и самый надёжный спутник</span><h3 class="cast-card__name">Сэмуайз Гэмджи</h3></div></div>
+            <p class="cast-card__motto">Верность, которая доходит до конца.</p>
+            <p class="cast-card__text">Сэм отправляется в путь, чтобы помочь хозяину, а остаётся в истории как тот, кто не отступил. Его простое сердце и крестьянская стойкость не раз спасают Фродо и всё предприятие.</p>
+          </article>
+
+          <article class="cast-card" id="merry" data-group="guardians">
+            <div class="cast-card__head"><span class="monogram" aria-hidden="true">М</span><div><span class="cast-card__role">Хранитель, рыцарь Рохана</span><h3 class="cast-card__name">Мериадок Брендибак</h3></div></div>
+            <p class="cast-card__motto">Весельчак, который оказывается воином.</p>
+            <p class="cast-card__text">Мерри — самый обстоятельный из хоббитов-заговорщиков: он первым начинает действовать и лучше других понимает, что дружба требует участия. В Рохане он становится оруженосцем Теодена и вместе с Эовин выходит на Пеленнорские поля.</p>
+          </article>
+
+          <article class="cast-card" id="pippin" data-group="guardians">
+            <div class="cast-card__head"><span class="monogram" aria-hidden="true">П</span><div><span class="cast-card__role">Хранитель, воин Гондора</span><h3 class="cast-card__name">Перегрин Тук</h3></div></div>
+            <p class="cast-card__motto">Любопытство, которое взрослеет в мужество.</p>
+            <p class="cast-card__text">Перегрин, или просто Пиппин, младший из четверых, поначалу попадает в неприятности быстрее, чем успевает подумать. В Гондоре он взрослеет, поступает на службу к Денетору и становится свидетелем и участником последних дней Войны Кольца.</p>
+          </article>
+
+          <article class="cast-card" id="gandalf" data-group="guardians">
+            <div class="cast-card__head"><span class="monogram" aria-hidden="true">Г</span><div><span class="cast-card__role">Истари, маг</span><h3 class="cast-card__name">Гэндальф</h3></div></div>
+            <p class="cast-card__motto">Тот, кто указывает путь, но не проходит его за других.</p>
+            <p class="cast-card__text">Гэндальф Серый, а после падения в Мории — Гэндальф Белый. Он направляет и советует, но не может пройти путь за хоббитов; его сила — в умении вовремя оказаться рядом и вовремя отойти в сторону.</p>
+          </article>
+
+          <article class="cast-card" id="aragorn" data-group="guardians">
+            <div class="cast-card__head"><span class="monogram" aria-hidden="true">А</span><div><span class="cast-card__role">Вождь следопытов, наследник Исилдура</span><h3 class="cast-card__name">Арагорн</h3></div></div>
+            <p class="cast-card__motto">Король, который слишком долго был странником.</p>
+            <p class="cast-card__text">Потомок древних королей, долгие годы скрывающийся под именем Бродяжника. Он идёт с Братством как проводник и воин, а к финалу возвращает себе трон Гондора и Арнора.</p>
+          </article>
+
+          <article class="cast-card" id="boromir" data-group="guardians">
+            <div class="cast-card__head"><span class="monogram" aria-hidden="true">Б</span><div><span class="cast-card__role">Сын наместника Гондора</span><h3 class="cast-card__name">Боромир</h3></div></div>
+            <p class="cast-card__motto">Храбрость, которой не хватило смирения.</p>
+            <p class="cast-card__text">Храбрый и гордый полководец, который хочет спасти свой народ любой ценой. Его падение и запоздалое раскаяние — одна из самых человечных трагедий книги.</p>
+          </article>
+
+          <article class="cast-card" id="legolas" data-group="guardians">
+            <div class="cast-card__head"><span class="monogram" aria-hidden="true">Л</span><div><span class="cast-card__role">Эльф Лихолесья</span><h3 class="cast-card__name">Леголас</h3></div></div>
+            <p class="cast-card__motto">Зоркий глаз и лёгкий шаг.</p>
+            <p class="cast-card__text">Сын Трандуила, неутомимый стрелок и чуткий спутник. В пути он становится близким другом Гимли, и их дружба начинает примирять давнюю вражду эльфов и гномов.</p>
+          </article>
+
+          <article class="cast-card" id="gimli" data-group="guardians">
+            <div class="cast-card__head"><span class="monogram" aria-hidden="true">Г</span><div><span class="cast-card__role">Гном из Эребора</span><h3 class="cast-card__name">Гимли</h3></div></div>
+            <p class="cast-card__motto">Упрямство, которое умеет учиться.</p>
+            <p class="cast-card__text">Сын Глоина, крепкий воин, которому предстоит узнать о гибели гномьего царства в Мории, полюбить красоту Лотлориэна и первым заметить, что за внешностью эльфов может скрываться свет.</p>
+          </article>
+
+          <article class="cast-card" id="bilbo" data-group="allies">
+            <div class="cast-card__head"><span class="monogram" aria-hidden="true">Б</span><div><span class="cast-card__role">Хоббит, нашедший Кольцо</span><h3 class="cast-card__name">Бильбо Бэггинс</h3></div></div>
+            <p class="cast-card__motto">Тот, с кого началась эта история.</p>
+            <p class="cast-card__text">Тот, кто когда-то нашёл Кольцо в пещере Голлума и написал «Хоббита». Ко времени Войны Кольца он стар и устал, но остаётся другом и напоминанием о том, что приключение может быть и благословением, и приговором.</p>
+          </article>
+
+          <article class="cast-card" id="elrond" data-group="allies">
+            <div class="cast-card__head"><span class="monogram" aria-hidden="true">Э</span><div><span class="cast-card__role">Владыка Ривенделла</span><h3 class="cast-card__name">Элронд</h3></div></div>
+            <p class="cast-card__motto">Память, которая умеет ждать.</p>
+            <p class="cast-card__text">Полуэльф, хранитель знаний о Первой и Второй эпохах; на его совете решается судьба Кольца. Мудрый хозяин дома, который умеет не только принимать гостей, но и говорить правду.</p>
+          </article>
+
+          <article class="cast-card" id="galadriel" data-group="allies">
+            <div class="cast-card__head"><span class="monogram" aria-hidden="true">Г</span><div><span class="cast-card__role">Владычица Лотлориэна</span><h3 class="cast-card__name">Галадриэль</h3></div></div>
+            <p class="cast-card__motto">Величие, которое отказывается от власти.</p>
+            <p class="cast-card__text">Одна из древнейших эльфов Средиземья, владычица Лотлориэна и хранительница Нении. Её отказ принять Кольцо Всевластия — один из поворотных моментов книги: она могла бы стать великой королевой, но выбирает остаться собой.</p>
+          </article>
+
+          <article class="cast-card" id="celeborn" data-group="allies">
+            <div class="cast-card__head"><span class="monogram" aria-hidden="true">К</span><div><span class="cast-card__role">Владыка Лотлориэна</span><h3 class="cast-card__name">Келеборн</h3></div></div>
+            <p class="cast-card__motto">Осторожность, которая умеет признавать ошибки.</p>
+            <p class="cast-card__text">Эльф-синдар, правитель Золотого леса и супруг Галадриэли. Он осторожен с чужаками и особенно с гномами, но умеет признавать ошибки и ценить мужество.</p>
+          </article>
+
+          <article class="cast-card" id="bombadil" data-group="allies">
+            <div class="cast-card__head"><span class="monogram" aria-hidden="true">Т</span><div><span class="cast-card__role">Хозяин Старого леса</span><h3 class="cast-card__name">Том Бомбадил</h3></div></div>
+            <p class="cast-card__motto">Самый старый и никуда не спешит.</p>
+            <p class="cast-card__text">Загадочный обитатель Старого леса, не подвластный Кольцу и неспешный, как сам лес. Он не участвует в войне, но дважды спасает хоббитов и даёт им приют.</p>
+          </article>
+
+          <article class="cast-card" id="treebeard" data-group="allies">
+            <div class="cast-card__head"><span class="monogram" aria-hidden="true">Д</span><div><span class="cast-card__role">Энт, пастух Фангорна</span><h3 class="cast-card__name">Древень</h3></div></div>
+            <p class="cast-card__motto">Терпение, которое однажды приходит в движение.</p>
+            <p class="cast-card__text">Древнейший из энтов, неторопливый и обстоятельный пастух деревьев. Он долго размышляет, прежде чем решиться на войну, но когда приходит срок, ведёт своих подопечных на Изенгард. В других переводах его зовут Древобородом.</p>
+          </article>
+
+          <article class="cast-card" id="theoden" data-group="allies">
+            <div class="cast-card__head"><span class="monogram" aria-hidden="true">Т</span><div><span class="cast-card__role">Король Рохана</span><h3 class="cast-card__name">Теоден</h3></div></div>
+            <p class="cast-card__motto">Король, который снова становится собой.</p>
+            <p class="cast-card__text">Правитель Рохана, в начале книги ослабленный советами Гримы и собственной усталостью. Освобождённый от чар, он снова становится королём и погибает в битве на Пеленнорских полях, как подобает конунгу.</p>
+          </article>
+
+          <article class="cast-card" id="eowyn" data-group="allies">
+            <div class="cast-card__head"><span class="monogram" aria-hidden="true">Э</span><div><span class="cast-card__role">Леди Рохана</span><h3 class="cast-card__name">Эовин</h3></div></div>
+            <p class="cast-card__motto">Подвиг, которого от неё не ждали.</p>
+            <p class="cast-card__text">Дочь короля, живущая при дворе дяди и мечтающая о подвиге. В облике Дернхельма она тайно уходит на войну и вместе с Мерри противостоит Королю-чародею.</p>
+          </article>
+
+          <article class="cast-card" id="eomer" data-group="allies">
+            <div class="cast-card__head"><span class="monogram" aria-hidden="true">Э</span><div><span class="cast-card__role">Маршал, затем король Рохана</span><h3 class="cast-card__name">Эомер</h3></div></div>
+            <p class="cast-card__motto">Прямота, которая не боится сказать правду.</p>
+            <p class="cast-card__text">Племянник Теодена, горячий и прямой маршал, готовый отвечать за свои слова перед королём. После гибели Теодена он становится королём и ведёт рохиррим в бой.</p>
+          </article>
+
+          <article class="cast-card" id="faramir" data-group="allies">
+            <div class="cast-card__head"><span class="monogram" aria-hidden="true">Ф</span><div><span class="cast-card__role">Сын наместника, полководец Итилиэна</span><h3 class="cast-card__name">Фарамир</h3></div></div>
+            <p class="cast-card__motto">Сила, которая умеет отказываться.</p>
+            <p class="cast-card__text">Младший сын Денетора, разведчик и командир следопытов Итилиэна. В отличие от брата, он знает, что власть Кольца губительна, и не пытается им завладеть; его рассудительность и сострадание спасают хоббитам жизнь.</p>
+          </article>
+
+          <article class="cast-card" id="denethor" data-group="allies">
+            <div class="cast-card__head"><span class="monogram" aria-hidden="true">Д</span><div><span class="cast-card__role">Наместник Гондора</span><h3 class="cast-card__name">Денетор II</h3></div></div>
+            <p class="cast-card__motto">Ум, который не сумел надеяться.</p>
+            <p class="cast-card__text">Умный и гордый наместник Гондора, привыкший полагаться только на себя. Пытаясь увидеть будущее в палантире, он попадает в ловушку Саурона и умирает, потеряв надежду.</p>
+          </article>
+
+          <article class="cast-card" id="sauron" data-group="shadows">
+            <div class="cast-card__head"><span class="monogram" aria-hidden="true">С</span><div><span class="cast-card__role">Тёмный Властелин Мордора</span><h3 class="cast-card__name">Саурон</h3></div></div>
+            <p class="cast-card__motto">Воля, которой мало всего мира.</p>
+            <p class="cast-card__text">Один из майар, служивший когда-то Мелькору и ставший владыкой Колец. Он утратил физическую форму, но его воля ищет Кольцо через палантиры, орков и назгулов; его сила — не только армия, но и страх.</p>
+          </article>
+
+          <article class="cast-card" id="witchking" data-group="shadows">
+            <div class="cast-card__head"><span class="monogram" aria-hidden="true">К</span><div><span class="cast-card__role">Предводитель назгулов</span><h3 class="cast-card__name">Король-чародей</h3></div></div>
+            <p class="cast-card__motto">Ужас, который боится света.</p>
+            <p class="cast-card__text">Глава Девяти, бывший властитель Ангмара, превратившийся в призрака на службе Саурона. Пророчество сулило ему смерть не от руки мужа, но не делало его неуязвимым для меча Эовин и кинжала Мерри.</p>
+          </article>
+
+          <article class="cast-card" id="nazgul" data-group="shadows">
+            <div class="cast-card__head"><span class="monogram" aria-hidden="true">9</span><div><span class="cast-card__role">Девять всадников</span><h3 class="cast-card__name">Назгулы</h3></div></div>
+            <p class="cast-card__motto">Короли, ставшие тенью.</p>
+            <p class="cast-card__text">Кольцепризраки, бывшие короли и воины, подчинённые Саурону. Они ищут Кольцо и сеют ужас, но их сила растёт там, где есть страх; перед лицом света и мужества она даёт трещину.</p>
+          </article>
+
+          <article class="cast-card" id="saruman" data-group="shadows">
+            <div class="cast-card__head"><span class="monogram" aria-hidden="true">С</span><div><span class="cast-card__role">Глава Белого Совета, предатель</span><h3 class="cast-card__name">Саруман</h3></div></div>
+            <p class="cast-card__motto">Мудрость, которая выбрала власть.</p>
+            <p class="cast-card__text">Мудрейший из истари, предпочёвший власть и порядок и начавший войну с собственными союзниками. Его голос, армия и промышленная сила кажутся грозными, но он проигрывает собственному высокомерию и мелкой мести.</p>
+          </article>
+
+          <article class="cast-card" id="grima" data-group="shadows">
+            <div class="cast-card__head"><span class="monogram" aria-hidden="true">Г</span><div><span class="cast-card__role">Советник Теодена</span><h3 class="cast-card__name">Грима Змеуст</h3></div></div>
+            <p class="cast-card__motto">Слово, которое ранит вернее кинжала.</p>
+            <p class="cast-card__text">Льстивый и трусливый советник при дворе Рохана. Он губит Теодена не кинжалом, а словами и страхом, но в финале оказывается ненадёжным слугой и для нового хозяина.</p>
+          </article>
+
+          <article class="cast-card" id="gollum" data-group="shadows">
+            <div class="cast-card__head"><span class="monogram" aria-hidden="true">Г</span><div><span class="cast-card__role">Бывший хранитель Кольца</span><h3 class="cast-card__name">Голлум</h3></div></div>
+            <p class="cast-card__motto">Жертва, которая стала приманкой судьбы.</p>
+            <p class="cast-card__text">Смеагорл, убивший из-за Кольца своего родича Деагола, веками оставался его рабом. Его ненависть и жалкая преданность Фродо ведут сюжет к развязке; в нём одновременно враг, жертва и орудие судьбы.</p>
+          </article>
+
+          <article class="cast-card" id="shelob" data-group="shadows">
+            <div class="cast-card__head"><span class="monogram" aria-hidden="true">Ш</span><div><span class="cast-card__role">Древнее чудовище</span><h3 class="cast-card__name">Шелоб</h3></div></div>
+            <p class="cast-card__motto">Голод, которому нет дела до войн.</p>
+            <p class="cast-card__text">Паучиха, обитающая в туннелях над Кирит Унголом. Она не служит Мордору и не подчиняется ничьей воле; она — голод, древняя жажда и проверка на прочность для двух хоббитов.</p>
+          </article>
+
+          <p class="cast-empty" id="castEmpty" hidden>Похоже, такого героя здесь нет. Попробуйте другое имя или сбросьте фильтр.</p>
+        </div>
+
+        <div class="callout" style="margin-top: 34px;" data-reveal>
+          <h3>О включении в список</h3>
+          <p>Карточки собраны по роли героя в романе, а не по «степени важности». Отнесение к союзникам или противникам условно: Голлум, например, одновременно жертва Кольца и его орудие, а Денетор — не злодей, а человек, потерявший надежду. Для поиска по главам используйте <a href="soderzhanie.html">содержание</a> или кнопку поиска в шапке.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Средиземье — на главную">
+            <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="14.5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="20" cy="20" r="6" fill="none" stroke="currentColor" stroke-width="1" opacity=".55"/><circle cx="20" cy="20" r="1.6" fill="currentColor"/></svg>
+            <span class="brand__text"><span class="brand__name">Средиземье</span><span class="brand__tag">путеводитель</span></span>
+          </a>
+          <p>Неофициальный читательский путеводитель по «Властелину колец»: пересказ глав, герои, хроника и заметки для тех, кто хочет идти рядом с книгой.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Издание</h4>
+          <a href="soderzhanie.html">Содержание</a>
+          <a href="materialy.html">Пролог и приложения</a>
+          <a href="geroi.html">Герои</a>
+          <a href="hronika.html">Хроника</a>
+          <a href="o-romane.html">О романе</a>
+        </div>
+        <div class="footer-col">
+          <h4>Читателю</h4>
+          <button type="button" data-open-search>Поиск по главам</button>
+          <button type="button" data-open-settings>Настройки чтения</button>
+          <a href="zakladki.html">Закладки и прогресс</a>
+          <a href="o-romane.html#pravo">Права и цитирование</a>
+        </div>
+      </div>
+      <p class="footer-legal">«Властелин колец», имена героев и связанные с ними обозначения принадлежат правообладателям наследия Дж. Р. Р. Толкина. Этот сайт — независимый неофициальный путеводитель: он не заменяет книгу и не воспроизводит её текст. Пересказ глав и справочные материалы написаны специально для этого издания.</p>
+      <div class="footer-bottom">
+        <span>Средиземье · читательский путеводитель</span>
+        <span>Для тех, кто возвращается к книге</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

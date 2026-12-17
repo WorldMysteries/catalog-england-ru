@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Пролог и приложения — Властелин колец | Средиземье</title>
+  <meta name="description" content="Пролог «О хоббитах» и шесть приложений к «Властелину колец»: летописи, хронология, родословные, календарь Шира, письмена и языки Третьей эпохи.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231C2A24'/%3E%3Ccircle cx='32' cy='32' r='17' fill='none' stroke='%23C9A46A' stroke-width='5'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&amp;family=Inter:wght@400;500;600&amp;family=Literata:ital,opsz,wght@0,7..72,300..700;1,7..72,300..600&amp;display=swap" rel="stylesheet">
+  <script src="assets/app.js"></script>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="materials">
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header" data-header>
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Средиземье — на главную">
+        <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="14.5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="20" cy="20" r="6" fill="none" stroke="currentColor" stroke-width="1" opacity=".55"/><circle cx="20" cy="20" r="1.6" fill="currentColor"/></svg>
+        <span class="brand__text"><span class="brand__name">Средиземье</span><span class="brand__tag">путеводитель</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a class="nav-link" href="soderzhanie.html">Содержание</a>
+        <details class="nav-drop">
+          <summary class="nav-link">Книги <svg class="icon nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <div class="drop-panel">
+            <a class="drop-link" href="kniga-1.html"><span class="drop-link__num">I</span><span class="drop-link__title">Дорога из Шира</span><span class="drop-link__meta">12 глав</span></a>
+            <a class="drop-link" href="kniga-2.html"><span class="drop-link__num">II</span><span class="drop-link__title">Совет и путь</span><span class="drop-link__meta">10 глав</span></a>
+            <a class="drop-link" href="kniga-3.html"><span class="drop-link__num">III</span><span class="drop-link__title">Измена Изенгарда</span><span class="drop-link__meta">11 глав</span></a>
+            <a class="drop-link" href="kniga-4.html"><span class="drop-link__num">IV</span><span class="drop-link__title">К востоку</span><span class="drop-link__meta">10 глав</span></a>
+            <a class="drop-link" href="kniga-5.html"><span class="drop-link__num">V</span><span class="drop-link__title">Война Кольца</span><span class="drop-link__meta">10 глав</span></a>
+            <a class="drop-link" href="kniga-6.html"><span class="drop-link__num">VI</span><span class="drop-link__title">Конец Третьей эпохи</span><span class="drop-link__meta">9 глав</span></a>
+          </div>
+        </details>
+        <a class="nav-link" href="geroi.html">Герои</a>
+        <a class="nav-link" href="hronika.html">Хроника</a>
+        <a class="nav-link" href="o-romane.html">О романе</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" type="button" data-open-search aria-label="Поиск по главам и героям" title="Поиск (Ctrl+K)">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+        </button>
+        <button class="icon-btn" type="button" data-open-settings aria-label="Настройки чтения" title="Настройки чтения">
+          <span class="icon-type" aria-hidden="true">Aa</span>
+        </button>
+        <a class="btn btn--primary btn--small header-cta" href="kniga-1.html" data-header-read>Читать</a>
+        <button class="icon-btn menu-btn" type="button" data-menu-toggle aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"><i data-scroll-bar></i></div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="shell">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span aria-hidden="true">/</span><span>Пролог и приложения</span></nav>
+        <p class="eyebrow">После шести книг</p>
+        <h1>Пролог и приложения</h1>
+        <p class="page-hero__lead">У романа есть ещё один слой: рассказ о хоббитах, летописи, родословные, календарь и заметки о языках. Здесь коротко о том, что в них спрятано и с чего начинать, если хочется заглянуть за пределы основного сюжета.</p>
+        <p class="page-hero__note">Материалы не входят в основной сюжет, но объясняют его рамку</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="shell">
+        <div class="two-col">
+          <div class="prose" id="prolog" style="scroll-margin-top: 110px;" data-reveal>
+            <p class="eyebrow">Перед началом</p>
+            <h2>Пролог. О хоббитах</h2>
+            <p>«О хоббитах» — короткий этнографический очерк, с которого начинается роман. Толкин рассказывает, откуда пришли хоббиты, как они расселились в Шире, какие у них были обычаи, семейные уклады и представления о приличиях. Многие детали, которые потом кажутся само собой разумеющимися — любовь к еде, табаку, праздникам и уютным норам, — впервые названы именно здесь.</p>
+            <p>Пролог нужен не только для справки. Он задаёт угол зрения: история о Кольце будет рассказана языком летописи, где рядом с войной и пророчеством всегда остаются урожай, дни рождения и решения маленьких людей. Без этого вступления поход Фродо мог бы показаться просто сказкой.</p>
+            <div class="ornament" aria-hidden="true"><i></i></div>
+            <h3>Зачем Толкин начинает с быта</h3>
+            <p>Шир описан как страна обычая, а не власти: здесь ценят умеренность, гостеприимство и умение не вмешиваться в чужие дела. Именно поэтому Кольцо, предлагающее своему владельцу силу и превосходство, не может ничего предложить хоббитам по-настоящему — только страх и соблазн. Эта мера «маленького человека» будет важна на протяжении всех шести книг.</p>
+            <p>В прологе же появляется и сама возможность повествования: история Шира сохраняется в семейных преданиях и записях, а значит, у книги есть рассказчик и точка зрения. Дальше эта рамка будет время от времени напоминать о себе.</p>
+          </div>
+
+          <div class="stack" data-reveal>
+            <div class="callout">
+              <h3>Коротко</h3>
+              <p>Пролог — краткий очерк о хоббитах: их происхождении, расселении в Шире, обычаях и семейном укладе. Он задаёт тон всей книге: летопись начинается с урожая, а не с пророчества.</p>
+            </div>
+            <div class="callout">
+              <h3>Что важно запомнить</h3>
+              <p>Хоббиты — самостоятельный народ, а не уменьшенные люди. Их мир держится на обычае, соседстве и чувстве меры — и именно поэтому Кольцо не может дать им ничего, кроме страха.</p>
+            </div>
+            <div class="callout">
+              <h3>Где продолжение</h3>
+              <p>Хронология событий от Колец Власти до конца Третьей эпохи собрана в <a href="hronika.html">«Хронике»</a>, а путь по главам — в <a href="soderzhanie.html">«Содержании»</a>.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="toc-section" id="prilozheniya" style="margin-top: clamp(42px, 6vw, 72px);">
+          <div class="toc-section__head">
+            <h2 class="toc-section__title"><i>Послесловие:</i> Приложения</h2>
+            <span class="toc-section__meta">A–F · справочный аппарат</span>
+          </div>
+          <div class="appendix-list">
+            <article class="appendix" id="a" data-reveal>
+              <div class="appendix__letter" aria-hidden="true">A</div>
+              <div>
+                <h3>Летописи королей и правителей</h3>
+                <span class="appendix__orig">The Annals of the Kings and Rulers</span>
+                <p>Родословные и краткие истории Нуменора, Гондора, Арнора и гномьего рода Дурина. Здесь объясняется, откуда у Арагорна право на престол и почему королевства Гондора и Арнора так почитались.</p>
+              </div>
+            </article>
+            <article class="appendix" id="b" data-reveal>
+              <div class="appendix__letter" aria-hidden="true">B</div>
+              <div>
+                <h3>Сказание о годах</h3>
+                <span class="appendix__orig">The Tale of Years</span>
+                <p>Хронология Западных земель от Второй эпохи до конца Третьей: даты войн, путешествий и правлений. Удобно проверять, где Братство находилось в тот или иной месяц и что в это время происходило в других краях.</p>
+              </div>
+            </article>
+            <article class="appendix" id="c" data-reveal>
+              <div class="appendix__letter" aria-hidden="true">C</div>
+              <div>
+                <h3>Родословные</h3>
+                <span class="appendix__orig">The Family Trees</span>
+                <p>Семьи хоббитов: Бэггинсы, Туки, Брендибэки и прежде всего родня Фродо и Бильбо. Без этих таблиц немудрено запутаться, кто кому кем приходится в Шире.</p>
+              </div>
+            </article>
+            <article class="appendix" id="d" data-reveal>
+              <div class="appendix__letter" aria-hidden="true">D</div>
+              <div>
+                <h3>Календарь Шира</h3>
+                <span class="appendix__orig">The Shire Calendar</span>
+                <p>Как устроен счёт дней и месяцев у хоббитов, чем их год отличался от гондорского и как соотносить даты романа с привычным календарём. Полезно, если хочется восстановить точную последовательность событий.</p>
+              </div>
+            </article>
+            <article class="appendix" id="e" data-reveal>
+              <div class="appendix__letter" aria-hidden="true">E</div>
+              <div>
+                <h3>Письмена и произношение</h3>
+                <span class="appendix__orig">Writing and Spelling</span>
+                <p>Правила чтения имён и названий, а также краткий очерк двух письменностей Средиземья — тенгвара и кирта. Здесь объясняется, почему одни имена звучат как эльфийские, а другие — как северные.</p>
+              </div>
+            </article>
+            <article class="appendix" id="f" data-reveal>
+              <div class="appendix__letter" aria-hidden="true">F</div>
+              <div>
+                <h3>Народы и языки Третьей эпохи</h3>
+                <span class="appendix__orig">The Languages and Peoples of the Third Age</span>
+                <p>Обзор языков эльфов, людей, гномов и хоббитов и объяснение того, почему в книге они звучат как разные наречия одного мира. Сюда же относится заметка о переводе имён и названий.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="callout" style="margin-top: 30px;" data-reveal>
+            <h3>Как пользоваться приложениями</h3>
+            <p>Читать их подряд необязательно. Начните со «Сказания о годах», если хочется уложить события в хронологию; откройте «Народы и языки», если интересует, как устроены имена и речь; загляните в «Летописи королей», если нужен политический контекст Войны Кольца.</p>
+            <p>Наш краткий пересказ этих сюжетных линий и основных дат — в разделе <a href="hronika.html">«Хроника»</a>. Оглавление всех шести книг и приложений — в <a href="soderzhanie.html">«Содержании»</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Средиземье — на главную">
+            <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="14.5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="20" cy="20" r="6" fill="none" stroke="currentColor" stroke-width="1" opacity=".55"/><circle cx="20" cy="20" r="1.6" fill="currentColor"/></svg>
+            <span class="brand__text"><span class="brand__name">Средиземье</span><span class="brand__tag">путеводитель</span></span>
+          </a>
+          <p>Неофициальный читательский путеводитель по «Властелину колец»: пересказ глав, герои, хроника и заметки для тех, кто хочет идти рядом с книгой.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Издание</h4>
+          <a href="soderzhanie.html">Содержание</a>
+          <a href="materialy.html">Пролог и приложения</a>
+          <a href="geroi.html">Герои</a>
+          <a href="hronika.html">Хроника</a>
+          <a href="o-romane.html">О романе</a>
+        </div>
+        <div class="footer-col">
+          <h4>Читателю</h4>
+          <button type="button" data-open-search>Поиск по главам</button>
+          <button type="button" data-open-settings>Настройки чтения</button>
+          <a href="zakladki.html">Закладки и прогресс</a>
+          <a href="o-romane.html#pravo">Права и цитирование</a>
+        </div>
+      </div>
+      <p class="footer-legal">«Властелин колец», имена героев и связанные с ними обозначения принадлежат правообладателям наследия Дж. Р. Р. Толкина. Этот сайт — независимый неофициальный путеводитель: он не заменяет книгу и не воспроизводит её текст. Пересказ глав и справочные материалы написаны специально для этого издания.</p>
+      <div class="footer-bottom">
+        <span>Средиземье · читательский путеводитель</span>
+        <span>Для тех, кто возвращается к книге</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
