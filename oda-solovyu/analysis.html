@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="ru" data-theme="night">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Разбор оды соловью: строфа, метр, повороты мысли · Джон Китс</title>
+<meta name="description" content="Разбор «Ode to a Nightingale» Джона Китса: десятерострочная строфа, ямбический пятистопник с трёхстопной восьмой строкой, рифменная схема ABABCDECDE, мотивная карта и комментарий к каждой из восьми строф.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Spectral:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="assets/keats.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E%F0%9F%8D%82%3C/text%3E%3C/svg%3E">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem("keats:theme"))}catch(e){}document.documentElement.setAttribute("data-theme",t||"night")})();</script>
+<style>
+  .arch { display: grid; grid-template-columns: repeat(8, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--r-m); overflow: hidden; }
+  .arch button { background: var(--bg); padding: 1rem .7rem 1.1rem; text-align: left; transition: background .4s, color .4s; }
+  .arch button:hover { background: var(--surface-2); }
+  .arch button.on { background: var(--gold); color: #0f1e18; }
+  .arch b { display: block; font-family: var(--ff-display); font-size: 1.4rem; }
+  .arch span { font-family: var(--ff-ui); font-size: .6rem; letter-spacing: .14em; text-transform: uppercase; display: block; margin-top: .3rem; line-height: 1.4; opacity: .82; }
+  @media (max-width: 900px) { .arch { grid-template-columns: repeat(4, 1fr); } }
+  @media (max-width: 520px) { .arch { grid-template-columns: repeat(2, 1fr); } }
+
+  .scan { border: 1px solid var(--line); border-radius: var(--r-l); background: var(--surface); padding: clamp(1.2rem,3vw,2.2rem); }
+  .srow { display: grid; grid-template-columns: 2rem minmax(0,1fr) 2.2rem; gap: 1rem; align-items: center; padding: .55rem .6rem; border-radius: var(--r-s); cursor: pointer; transition: background .35s, opacity .35s; }
+  .srow:hover { background: var(--surface-2); }
+  .srow .no { font-family: var(--ff-ui); font-size: .7rem; color: var(--muted); }
+  .srow .syl { display: flex; flex-wrap: wrap; gap: 2px; align-items: stretch; }
+  .srow .wd { display: flex; gap: 2px; margin-right: .3rem; }
+  .syl i { font-style: normal; font-family: var(--ff-read); font-size: .88rem; padding: .1rem .32rem; border-radius: 3px; border: 1px solid var(--line); color: var(--muted); transition: .3s var(--ease); }
+  .syl i.st { background: color-mix(in srgb, var(--gold) 22%, transparent); border-color: var(--line-strong); color: var(--gold-2); font-weight: 600; }
+  .srow:hover .syl i.st { background: var(--gold); color: #10201a; }
+  .srow .rh { font-family: var(--ff-ui); font-size: .78rem; font-weight: 700; width: 2rem; height: 2rem; border-radius: 50%; display: grid; place-items: center; border: 1px solid currentColor; }
+  .srow.trimeter { border-left: 2px solid var(--crimson); }
+  .rh-A{color:#d9ab53}.rh-B{color:#79b39c}.rh-C{color:#c26a5c}.rh-D{color:#9fb4d8}.rh-E{color:#e0c88f}
+  html[data-theme="paper"] .rh-D{color:#4a6fa5}
+  .scan-legend { display: flex; flex-wrap: wrap; gap: 1.4rem; margin-top: 1.4rem; padding-top: 1.2rem; border-top: 1px solid var(--line); font-family: var(--ff-ui); font-size: .72rem; color: var(--muted); }
+  .scan-legend span { display: inline-flex; align-items: center; gap: .5rem; }
+  .dot { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+
+  .ac { border-top: 1px solid var(--line); }
+  .ac > .row { border-bottom: 1px solid var(--line); transition: opacity .5s; }
+  .ac > .row > button { width: 100%; display: grid; grid-template-columns: 3.4rem 1fr auto; gap: 1.2rem; align-items: center; text-align: left; padding: 1.5rem .4rem; transition: padding .4s var(--ease); }
+  .ac > .row > button:hover { padding-left: 1rem; }
+  .ac .rn { font-family: var(--ff-display); font-size: 1.9rem; color: var(--gold); line-height: 1; }
+  .ac .hd b { font-family: var(--ff-display); font-size: 1.5rem; font-weight: 600; display: block; }
+  .ac .hd span { font-family: var(--ff-ui); font-size: .68rem; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
+  .ac .i { color: var(--muted); transition: transform .45s var(--ease); }
+  .ac .row.open .i { transform: rotate(45deg); color: var(--gold); }
+  .ac .body { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .6s var(--ease); }
+  .ac .row.open .body { grid-template-rows: 1fr; }
+  .ac .body > div { overflow: hidden; }
+  .ac .inner { display: grid; grid-template-columns: 1.45fr .55fr; gap: 2rem; padding: .4rem .4rem 2.4rem; }
+  @media (max-width: 820px){ .ac .inner { grid-template-columns: 1fr; } }
+  .ac .inner p { color: var(--fg-2); font-size: 1.02rem; line-height: 1.78; }
+  .ac .key { font-family: var(--ff-ui); font-size: .64rem; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); margin: 1.2rem 0 .5rem; }
+  .ac .row > button + .body .key:first-child { margin-top: 0; }
+  .ac .q { font-family: var(--ff-display); font-size: 1.45rem; font-style: italic; line-height: 1.4; border-left: 1px solid var(--line-strong); padding-left: 1.1rem; margin: 0 0 1.2rem; color: var(--fg); }
+  .ac .row.dim { opacity: .3; }
+  .mchip { cursor: pointer; }
+  .side-note { border: 1px solid var(--line); border-radius: var(--r-m); padding: 1.1rem 1.2rem; background: var(--surface); font-size: .92rem; color: var(--fg-2); }
+</style>
+</head>
+<body>
+
+<div class="ambient" aria-hidden="true">
+  <div class="amb-moon"></div><div class="amb-verd"></div>
+  <div class="amb-fog f1"></div><canvas class="motes"></canvas>
+  <div class="amb-trees"></div><div class="grain"></div>
+</div>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<div class="page">
+
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="На главную">
+      <svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--gold)">
+        <path d="M9 31c1-9 8-15 17-15 4 0 7 1 9 4l7-3-5 6c2 3 1 6-1 9-3 4-10 6-18 6-5 0-8-2-9-7Z"/>
+        <path d="M20 27c4-4 10-4 13 0"/><path d="M9 31 2 33l8 2"/>
+        <circle cx="31" cy="21" r="1" fill="currentColor" stroke="none"/>
+      </svg>
+      <span class="brand-txt"><b>Ода соловью</b><small>Keats · 1819</small></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="poem.html">Поэма</a>
+      <a href="translation.html">Перевод</a>
+      <a href="background.html">История</a>
+      <a href="analysis.html" aria-current="page">Разбор</a>
+      <a href="glossary.html">Словарь</a>
+      <a href="keats.html">Китс</a>
+      <a href="legacy.html">Наследие</a>
+    </nav>
+    <div class="tools">
+      <button class="tool" data-bird title="Голос соловья" aria-label="Голос соловья"><i class="fa-solid fa-dove"></i></button>
+      <button class="tool" data-theme-toggle title="Сменить тему" aria-label="Сменить тему"><i class="fa-solid fa-moon"></i></button>
+      <button class="tool burger" data-nav-toggle aria-expanded="false" aria-label="Меню"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="banner">
+    <div class="wrap banner-grid">
+      <div>
+        <p class="crumb"><a href="index.html">Издание</a> · Разбор</p>
+        <h1>Как устроена<br><span style="font-style:italic;color:var(--gold-2)">ода</span></h1>
+        <p class="lede" style="margin-top:1.2rem;max-width:48ch">«Ода соловью» — не поток чувств, а механизм из восьми одинаковых строф: десять строк, пятистопный ямб, рифма ABABCDECDE и одна укороченная строка, которая в каждом куплете делает вдох.</p>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.6rem">
+          <a class="chip" href="poem.html"><i class="fa-solid fa-book-open"></i> Текст с примечаниями</a>
+          <a class="chip" href="glossary.html">Словарь</a>
+        </div>
+      </div>
+      <figure class="fig rv">
+        <div class="kb"><img src="images/grave.jpg" alt="Кипарисы и лунный свет на старом кладбище"></div>
+        <figcaption>«To cease upon the midnight with no pain»: мотив сладкой смерти проходит через всю оду и растворяется в последнем вопросе.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="blk" style="padding-top:1rem">
+    <div class="wrap">
+      <div class="sec-hd rv">
+        <div><p class="eyebrow">Одна строфа — один шаг</p><h2 class="h-m">Аргумент оды</h2></div>
+        <p class="small" style="max-width:30ch">Нажмите на ступень — откроется разбор соответствующей строфы.</p>
+      </div>
+      <div class="arch rv" id="arch">
+        <button data-go="st-1"><b>I</b><span>онемение</span></button>
+        <button data-go="st-2"><b>II</b><span>желание кубка</span></button>
+        <button data-go="st-3"><b>III</b><span>описание мира</span></button>
+        <button data-go="st-4"><b>IV</b><span>перелёт</span></button>
+        <button data-go="st-5"><b>V</b><span>мир на ощупь</span></button>
+        <button data-go="st-6"><b>VI</b><span>желание смерти</span></button>
+        <button data-go="st-7"><b>VII</b><span>голос сквозь века</span></button>
+        <button data-go="st-8"><b>VIII</b><span>возврат</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk" style="padding-top:1.5rem">
+    <div class="wrap">
+      <div class="sec-hd rv">
+        <div><p class="eyebrow">Строфа I · построчно</p><h2 class="h-l">Ритм и рифма</h2></div>
+        <p class="small" style="max-width:26ch">Клик по строке — произнести её вслух; наведение на букву — подсветка всех рифм этого типа.</p>
+      </div>
+
+      <div class="scan rv" id="scan"></div>
+
+      <div class="split" style="margin-top:2.8rem">
+        <div class="rv">
+          <h3 class="h-m" style="font-size:1.6rem">Строфа, собранная заново</h3>
+          <p class="lede" style="margin-top:1rem">Все большие оды 1819 года написаны в одной форме: десять строк, ямбический пятистопник, рифма ABABCDECDE. Это не пиндарическая ода с вольными строфами и не горацианское четырёхстишие: Китс собирает строфу под каждую задачу заново, оставляя её неизменной внутри стихотворения. Читатель успевает выучить форму — и потому слышит каждое отклонение от неё.</p>
+        </div>
+        <div class="rv rv-d2">
+          <h3 class="h-m" style="font-size:1.6rem">Зачем короткая восьмая строка</h3>
+          <p class="lede" style="margin-top:1rem">Трёхстопная строка обрывает фразу на середине дыхания — и стоит она всегда там, где мысль проваливается: «In some melodious plot…», «And purple-stained mouth;…», «And leaden-eyed despairs,…». Пауза не описана, а физически произнесена; в этом же месте рифма C возвращается из пятой строки, замыкая секстет.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-hd rv">
+        <div><p class="eyebrow">Мотивная карта</p><h2 class="h-m">Шесть нитей</h2></div>
+        <div style="display:flex;gap:.6rem;flex-wrap:wrap">
+          <button class="chip mchip" data-motif="death"><i class="fa-solid fa-moon"></i> смерть</button>
+          <button class="chip mchip" data-motif="wine">вино и забвение</button>
+          <button class="chip mchip" data-motif="senses">слепота и чувства</button>
+          <button class="chip mchip" data-motif="myth">миф и Писание</button>
+          <button class="chip mchip" data-motif="time">время и голос</button>
+          <button class="chip mchip" data-motif="flight">полёт</button>
+          <button class="chip mchip" data-motif="">сбросить фильтр</button>
+        </div>
+      </div>
+
+      <div class="ac" id="acc">
+
+        <div class="row" id="st-1" data-motif="wine flight senses">
+          <button><span class="rn">I</span><span class="hd"><b>Слишком много счастья</b><span>онемение · 11 слогов в первой строке</span></span><i class="fa-solid fa-plus i"></i></button>
+          <div class="body"><div><div class="inner">
+            <div>
+              <p>Ода начинается с тела: сердце ноет, чувства оглушены, как после цикуты или «тупого опиата». Причина названа — и тотчас отрицается: это не зависть к счастливой птице, а «слишком большая радость в её радости». Парадокс задаёт всю конструкцию: приятное и болезненное оказываются одним веществом в разной концентрации.</p>
+              <p>«Lethe-wards» — наречие направления, собранное на ходу (по модели слов вроде «heavenward»). Забытие здесь не метафора сна, а география: вниз, к реке. В ту же строфу входит обращение к птице как к древесной нимфе — существу, которое вот-вот останется голосом без тела.</p>
+            </div>
+            <aside>
+              <p class="key">Ключевая строка</p>
+              <p class="q">But being too happy in thine happiness,—</p>
+              <p class="key">Звук</p>
+              <div class="side-note">Повтор «happy / happiness» на стыке строк 5–6 размывает границу между «твоим» и «моим» чувством; глухие согласные первых строк (aches, drowsy, numbed) звучат как речь ещё не очнувшегося человека.</div>
+            </aside>
+          </div></div></div>
+        </div>
+
+        <div class="row" id="st-2" data-motif="wine flight">
+          <button><span class="rn">II</span><span class="hd"><b>Кубок юга</b><span>желание · анафора «O for»</span></span><i class="fa-solid fa-plus i"></i></button>
+          <div class="body"><div><div class="inner">
+            <div>
+              <p>Вторая строфа — список отсутствующего: вино, веками лежавшее в глубоко врытом погребе, вкус Флоры, зелёных полей, плясок, провансальских песен и «загорелого веселья». Дважды звучит «O for…» — это не просьба, а вздох; глагол появляется только на девятой строке, и то в сослагательном наклонении: «That I might drink».</p>
+              <p>Здесь происходит подмена: вино — это вода Иппокрены, то есть поэзия. Значит, «выпить и оставить мир невидимым» — не пьянство, а отказ от зрения в пользу слуха. И у «fade away» двойное дно: в разговоре XIX века так говорили об умирающих.</p>
+            </div>
+            <aside>
+              <p class="key">Ключевая строка</p>
+              <p class="q">With beaded bubbles winking at the brim,</p>
+              <p class="key">Звук</p>
+              <div class="side-note">Ряд взрывных «b» и открытое «-im» на конце: строка не описывает пену, она её произносит. «Purple-stained mouth» — тот же рот, что и «full-throated ease» из первой строфы: рот пьющего и рот поющего не различены.</div>
+            </aside>
+          </div></div></div>
+        </div>
+
+        <div class="row" id="st-3" data-motif="death senses">
+          <button><span class="rn">III</span><span class="hd"><b>Пять «where»</b><span>анафора · каталог страдания</span></span><i class="fa-solid fa-plus i"></i></button>
+          <div class="body"><div><div class="inner">
+            <div>
+              <p>Строфа собрана как перечисление: пять раз «Where» и один раз «Here». Мир людей описан не географически, а симптоматически — паралич, седые волосы, бледность, истощение, стоны, «свинцовоглазые» отчаяния. Риторически это силлогизм наоборот: вывода нет, потому что он уже прозвучал в девятой строке предыдущей строфы.</p>
+              <p>«Where youth grows pale, and spectre-thin, and dies» — самая короткая формулировка чахотки в английской поэзии. Три глагола, идущих подряд по возрастанию: цвет, объём, отсутствие. Подлежащее при третьем уже не человек, а «юность».</p>
+            </div>
+            <aside>
+              <p class="key">Ключевая строка</p>
+              <p class="q">Where but to think is to be full of sorrow</p>
+              <p class="key">Звук</p>
+              <div class="side-note">«weariness, the fever, and the fret» — три слова на f, произносимые как шёпот; в «spectre-thin» скопление st и th имитирует тот самый призрак, о котором говорит строка.</div>
+            </aside>
+          </div></div></div>
+        </div>
+
+        <div class="row" id="st-4" data-motif="flight senses myth">
+          <button><span class="rn">IV</span><span class="hd"><b>Уже я с тобой</b><span>перелёт · цезура</span></span><i class="fa-solid fa-plus i"></i></button>
+          <div class="body"><div><div class="inner">
+            <div>
+              <p>Поворотный пункт: «Away! away!» — императив вместо сослагательного наклонения двух предыдущих строф. Вакх (то есть вино) отвергнут, выбраны «невидимые крылья Поэзии» — но Китс тут же оговаривается: «хотя тупой ум сбивает и медлит». Полёт фантазии у него не свободное парение, а преодоление инерции тела.</p>
+              <p>И всё же — два слова, и он уже там: «Already with thee!». Дальше строфа только темнеет: луна на троне, «звёздные феи», но «здесь нет света, кроме того, что наветрен с неба сквозь зелёные мглы и извилистые мшистые тропы». Пространство оды смещается от зрения к слуху; к пятой строфе глаз не останется вовсе.</p>
+            </div>
+            <aside>
+              <p class="key">Ключевая строка</p>
+              <p class="q">Already with thee! tender is the night,</p>
+              <p class="key">Звук</p>
+              <div class="side-note">Восклицание ставит цезуру ровно посередине строки: первая половина — утверждение, вторая — определение ночи. Прилагательное «tender» — нежный, мягкий, ранний, болезненно чувствительный; Фицджеральд позже вынесёт всю строку в заглавие романа.</div>
+            </aside>
+          </div></div></div>
+        </div>
+
+        <div class="row" id="st-5" data-motif="senses">
+          <button><span class="rn">V</span><span class="hd"><b>Угадать в темноте</b><span>обонятельный каталог</span></span><i class="fa-solid fa-plus i"></i></button>
+          <div class="body"><div><div class="inner">
+            <div>
+              <p>«I cannot see» — и вместо глаз работает нос. Боярышник, шиповник, фиалки, укрытые листвой, мускусная роза — майский список, порядок в котором не ботанический, а нарастающий: от белого и простого к мускусу, вину и гуденью мух. Последняя строка строфы — почти равная соловью по громкости.</p>
+              <p>Слово «embalmed» (умащённый, забальзамированный) держит весь смысл: тьма ароматна, как гробница. Китс делает из приятного жуткое одним прилагательным, без единого готического реквизита.</p>
+            </div>
+            <aside>
+              <p class="key">Ключевая строка</p>
+              <p class="q">The murmurous haunt of flies on summer eves.</p>
+              <p class="key">Звук</p>
+              <div class="side-note">«Murmurous» — слово-жужжание: m, рифмующиеся «-our» и «-eves» на конце. В тех же строках Китс описывает не птичье, а насекомое пение — и оду заканчивает именно звуком, который уходит, а не тем, который начинается.</div>
+            </aside>
+          </div></div></div>
+        </div>
+
+        <div class="row" id="st-6" data-motif="death senses">
+          <button><span class="rn">VI</span><span class="hd"><b>Наполовину влюблён в смерть</b><span>requiem без адресата</span></span><i class="fa-solid fa-plus i"></i></button>
+          <div class="body"><div><div class="inner">
+            <div>
+              <p>«Darkling I listen» — одиночное наречие, дающее темноте статус обстоятельства, а не образа. Здесь ода впервые говорит о смерти не как о бегстве, а как о роскоши: «now more than ever seems it rich to die» — «богато умереть», в полночь, без боли, пока звучит голос.</p>
+              <p>И Китс тут же подставляет себе подножку: птица пела бы дальше, а у мёртвого нет ушей — «to thy high requiem become a sod». Реквием исполняет не человек; и адресован он не умершему, а ночи, в которой умереть было бы красиво.</p>
+            </div>
+            <aside>
+              <p class="key">Ключевая строка</p>
+              <p class="q">Still wouldst thou sing, and I have ears in vain—</p>
+              <p class="key">Звук</p>
+              <div class="side-note">«Soft names», «mused rhyme», «quiet breath» — строфа собрана из глухих придыханий; тире в конце девятой строки обрывает фразу так же резко, как трёхстопная восьмая строка в остальных куплетах.</div>
+            </aside>
+          </div></div></div>
+        </div>
+
+        <div class="row" id="st-7" data-motif="time myth">
+          <button><span class="rn">VII</span><span class="hd"><b>Император, пахарь, Рифа</b><span>бессмертие как повторяемость</span></span><i class="fa-solid fa-plus i"></i></button>
+          <div class="body"><div><div class="inner">
+            <div>
+              <p>«Thou wast not born for death, immortal Bird!» — обращение, не соответствующее биологии и потому сильное: Китс имеет в виду не птицу, а звук, который слышат заново каждое поколение. «No hungry generations tread thee down» — человечество, которое ест, плодится и вытаптывает; соловей вне этого круга.</p>
+              <p>Три остановки времени: древние дни (император и пахарь), библейская Рифа, стоящая в слезах среди чужого хлеба, и, наконец, волшебные окна над бурным морем — средневековый романс, прочитанный встарь. Заметьте «Perhaps»: конструкция держится на допущении. Китс не утверждает, что песня та же самая, — он утверждает, что она могла бы быть той же.</p>
+            </div>
+            <aside>
+              <p class="key">Ключевая строка</p>
+              <p class="q">Of perilous seas, in faery lands forlorn.</p>
+              <p class="key">Звук</p>
+              <div class="side-note">Чистая звучность: «faery» — архаизм, возвращённый Спенсером, слово почти без денотата. Строка, из-за которой в XX веке выросла целая линия поэзии, где смысл — побочный продукт фонетики.</div>
+            </aside>
+          </div></div></div>
+        </div>
+
+        <div class="row" id="st-8" data-motif="time death">
+          <button><span class="rn">VIII</span><span class="hd"><b>Колокол слова</b><span>возврат · два «adieu»</span></span><i class="fa-solid fa-plus i"></i></button>
+          <div class="body"><div><div class="inner">
+            <div>
+              <p>Видение разрушает не соловей, а слово предыдущей строки: «Forlorn!» бьёт как погребальный колокол и вызывает поэта обратно к «sole self» — к оставшемуся себе единственному «я». Возвращение описано как отмена путешествия: фантазия, которая «славится» умением обманывать, обманула в последний раз.</p>
+              <p>Дальше — двойное прощание и исчезновение звука в пространстве: луга, тихий поток, склон, следующая долина. Глаголы движения сменяются погребальным «buried deep» — той же лексикой, что в шестой строфе. Финал оставляет музыку впереди, а поэта — позади неё: «Fled is that music:—Do I wake or sleep?»</p>
+            </div>
+            <aside>
+              <p class="key">Ключевая строка</p>
+              <p class="q">Forlorn! the very word is like a bell</p>
+              <p class="key">Звук</p>
+              <div class="side-note">Колокол назван — и немедленно названо его действие. В издании 1820 года напечатано «toil» (тащить с усилием); современные издания обычно читают «toll» (бить в колокол). Спор идёт уже двести лет, и он полезен: оба чтения работают.</div>
+            </aside>
+          </div></div></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="next-strip">
+      <a class="rv" href="glossary.html"><span>Дальше</span><b>Словарь имён и слов</b></a>
+      <a class="rv rv-d1" href="poem.html"><span>Рядом</span><b>Текст с примечаниями</b></a>
+      <a class="rv rv-d2" href="legacy.html"><span>Дальше</span><b>Наследие оды</b></a>
+    </div>
+  </div>
+</main>
+
+<div class="bird-now" aria-hidden="true"></div>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-base" style="border-top:0;margin-top:0;padding-top:0">
+      <span>Разбор подготовлен по тексту издания 1820 года. Разметка ударений иллюстративная: она показывает преобладающий ритм, а не единственно возможное прочтение.</span>
+      <a href="index.html"><i class="fa-solid fa-arrow-left-long"></i> К содержанию</a>
+    </div>
+  </div>
+</footer>
+
+</div>
+
+<script src="assets/keats.js" defer></script>
+<script defer>
+/* ---------- метрическая карта строфы I ---------- */
+var LINES = [
+  { text: "My heart aches, and a drowsy numbness pains", w: [["My",0],["heart",1],["a",0],["ches,",1],["and",0],["a",0],["drows",1],["y",0],["numb",1],["ness",0],["pains",1]], r: "A" },
+  { text: "My sense, as though of hemlock I had drunk,", w: [["My",0],["sense,",1],["as",0],["though",1],["of",0],["hem",1],["lock",0],["I",0],["had",0],["drunk,",1]], r: "B" },
+  { text: "Or emptied some dull opiate to the drains", w: [["Or",0],["emp",1],["tied",0],["some",0],["dull",1],["o",1],["pi",0],["ate",0],["to",0],["the",0],["drains",1]], r: "A" },
+  { text: "One minute past, and Lethe-wards had sunk:", w: [["One",0],["min",1],["ute",0],["past,",1],["and",0],["Lethe",1],["wards",0],["had",0],["sunk:",1]], r: "B" },
+  { text: "’Tis not through envy of thy happy lot,", w: [["’Tis",0],["not",1],["through",0],["en",1],["vy",0],["of",0],["thy",0],["hap",1],["py",0],["lot,",1]], r: "C" },
+  { text: "But being too happy in thine happiness,—", w: [["But",0],["be",1],["ing",0],["too",1],["hap",0],["py",0],["in",0],["thine",1],["hap",0],["pi",1],["ness,—",0]], r: "D" },
+  { text: "That thou, light-wingèd Dryad of the trees,", w: [["That",0],["thou,",1],["light",0],["wing",1],["èd",0],["Dry",1],["ad",0],["of",0],["the",0],["trees,",1]], r: "E" },
+  { text: "In some melodious plot", w: [["In",0],["some",1],["me",0],["lo",1],["di",0],["ous",0],["plot",1]], r: "C", short: true },
+  { text: "Of beechen green, and shadows numberless,", w: [["Of",0],["beech",1],["en",0],["green,",1],["and",0],["shad",1],["ows",0],["num",1],["ber",0],["less,",1]], r: "D" },
+  { text: "Singest of summer in full-throated ease.", w: [["Sing",1],["est",0],["of",0],["sum",1],["mer",0],["in",0],["full",1],["throat",0],["ed",0],["ease.",1]], r: "E" }
+];
+
+(function () {
+  var host = document.getElementById("scan");
+  if (!host) return;
+
+  LINES.forEach(function (l, i) {
+    var syl = l.w.map(function (sy) {
+      return '<i class="' + (sy[1] ? "st" : "") + '">' + sy[0] + "</i>";
+    }).join("");
+    var row = document.createElement("div");
+    row.className = "srow" + (l.short ? " trimeter" : "");
+    row.innerHTML =
+      '<span class="no">' + (i + 1) + "</span>" +
+      '<span class="syl">' + syl + "</span>" +
+      '<span class="rh rh-' + l.r + '" title="рифма ' + l.r + '">' + l.r + "</span>";
+    row.addEventListener("click", function () { say(l.text); });
+    row.addEventListener("mouseenter", function () { mark(l.r); });
+    row.addEventListener("mouseleave", function () { mark(null); });
+    host.appendChild(row);
+  });
+
+  var legend = document.createElement("div");
+  legend.className = "scan-legend";
+  legend.innerHTML =
+    '<span><i class="dot" style="background:var(--gold)"></i> ударный слог</span>' +
+    '<span><i class="dot" style="border:1px solid var(--line-strong)"></i> безударный</span>' +
+    '<span style="color:var(--crimson)">красная черта — трёхстопная восьмая строка</span>' +
+    '<span>схема: A B A B C D E C D E</span>';
+  host.appendChild(legend);
+
+  function mark(r) {
+    host.querySelectorAll(".srow").forEach(function (el) {
+      el.style.opacity = (!r || el.querySelector(".rh").textContent === r) ? "1" : ".28";
+    });
+  }
+  function say(text) {
+    if (!window.speechSynthesis) return;
+    var u = new SpeechSynthesisUtterance(text);
+    u.lang = "en-GB"; u.rate = 0.78; u.pitch = 0.95;
+    var v = window.speechSynthesis.getVoices().filter(function (x) { return /^en/i.test(x.lang); })[0];
+    if (v) u.voice = v;
+    window.speechSynthesis.cancel();
+    window.speechSynthesis.speak(u);
+  }
+})();
+
+/* ---------- аккордеон ---------- */
+(function () {
+  var rows = Array.prototype.slice.call(document.querySelectorAll("#acc .row"));
+  rows.forEach(function (r) {
+    r.querySelector("button").addEventListener("click", function () {
+      var open = r.classList.contains("open");
+      rows.forEach(function (x) { x.classList.remove("open"); });
+      if (!open) r.classList.add("open");
+    });
+  });
+  document.querySelectorAll("[data-go]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var t = document.getElementById(b.dataset.go);
+      if (!t) return;
+      rows.forEach(function (x) { x.classList.remove("open"); });
+      t.classList.add("open");
+      document.querySelectorAll("#arch button").forEach(function (x) { x.classList.toggle("on", x === b); });
+      t.scrollIntoView({ behavior: window.Keats && window.Keats.reduce ? "auto" : "smooth", block: "center" });
+    });
+  });
+  if (location.hash) {
+    var h = document.querySelector(location.hash);
+    if (h && h.classList.contains("row")) h.classList.add("open");
+  }
+})();
+
+/* ---------- мотивы ---------- */
+(function () {
+  var rows = Array.prototype.slice.call(document.querySelectorAll("#acc .row"));
+  document.querySelectorAll(".mchip").forEach(function (c) {
+    c.addEventListener("click", function () {
+      var m = c.dataset.motif;
+      document.querySelectorAll(".mchip").forEach(function (x) { x.classList.toggle("is-on", x === c && !!m); });
+      rows.forEach(function (r) {
+        var has = (r.dataset.motif || "").split(" ").indexOf(m) > -1;
+        r.classList.toggle("dim", !!m && !has);
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>

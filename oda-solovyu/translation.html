@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="ru" data-theme="night">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ода соловью — перевод на русский · Джон Китс</title>
+<meta name="description" content="Русский перевод оды Джона Китса «Ode to a Nightingale» белым стихом, строфа за строфой, с заметками переводчика и вариантами ключевых строк.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Spectral:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="assets/keats.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E%F0%9F%8D%82%3C/text%3E%3C/svg%3E">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem("keats:theme"))}catch(e){}document.documentElement.setAttribute("data-theme",t||"night")})();</script>
+<style>
+  .tr { max-width: 40rem; margin: 0 auto 4rem; scroll-margin-top: 120px; }
+  .tr-hd { display: flex; align-items: baseline; gap: 1rem; margin-bottom: 1.2rem; }
+  .tr-hd .rn { font-family: var(--ff-display); font-size: 2.2rem; color: var(--gold); line-height: 1; }
+  .tr-hd .ghost { font-family: var(--ff-display); font-style: italic; color: var(--muted); font-size: .95rem; }
+  .tr-hd .rule { flex: 1; height: 1px; background: var(--line); }
+  .tr-lines { font-family: var(--ff-display); font-size: clamp(1.28rem, 2.1vw, 1.66rem); line-height: 1.62; }
+  .tr-lines .ln { padding-left: 0; }
+  .tr-lines .ln.b { padding-left: 1.6em; }
+  .tr-lines .ln.c { padding-left: 3em; color: var(--gold-2); }
+  .tr-orig { margin-top: 1.6rem; font-family: var(--ff-ui); font-size: .82rem; color: var(--muted); line-height: 1.7; border-top: 1px solid var(--line); padding-top: .9rem; }
+  .tr-orig span { color: var(--fg-2); font-family: var(--ff-display); font-size: 1.05rem; font-style: italic; display: block; }
+  .tr-interlude { margin: 0 auto 4rem; max-width: 40rem; }
+  .tr-interlude img { aspect-ratio: 16/7; object-fit: cover; }
+  .variants { display: grid; gap: 1rem; }
+  .variants .v { text-align: left; padding: .9rem 1.1rem; border: 1px solid var(--line); border-radius: var(--r-m); background: var(--surface); transition: .35s var(--ease); display: grid; gap: .2rem; }
+  .variants .v:hover { border-color: var(--line-strong); transform: translateX(4px); }
+  .variants .v.is-on { border-color: var(--gold); background: var(--surface-2); }
+  .variants .v b { font-family: var(--ff-display); font-size: 1.35rem; font-weight: 600; color: var(--fg); }
+  .variants .v i { font-style: normal; font-family: var(--ff-ui); font-size: .68rem; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+  #liveLine { font-family: var(--ff-display); font-size: clamp(1.5rem,3vw,2.2rem); font-style: italic; color: var(--gold-2); min-height: 1.4em; transition: opacity .35s; }
+  .tnote { counter-increment: tn; }
+  .tnote .no::before { content: counter(tn); }
+  .tnotes { counter-reset: tn; display: grid; gap: 1.6rem; }
+  .tnote { display: grid; grid-template-columns: 3rem 1fr; gap: 1rem; }
+  .tnote .no { font-family: var(--ff-display); font-size: 1.9rem; color: var(--gold); line-height: 1; }
+  .tnote p { margin: 0; color: var(--fg-2); font-size: 1rem; }
+  .tnote h4 { font-size: 1.15rem; margin-bottom: .3rem; }
+</style>
+</head>
+<body>
+
+<div class="ambient" aria-hidden="true">
+  <div class="amb-moon"></div><div class="amb-verd"></div>
+  <div class="amb-fog f1"></div><canvas class="motes"></canvas>
+  <div class="amb-trees"></div><div class="grain"></div>
+</div>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<div class="page">
+
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="На главную">
+      <svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--gold)">
+        <path d="M9 31c1-9 8-15 17-15 4 0 7 1 9 4l7-3-5 6c2 3 1 6-1 9-3 4-10 6-18 6-5 0-8-2-9-7Z"/>
+        <path d="M20 27c4-4 10-4 13 0"/><path d="M9 31 2 33l8 2"/>
+        <circle cx="31" cy="21" r="1" fill="currentColor" stroke="none"/>
+      </svg>
+      <span class="brand-txt"><b>Ода соловью</b><small>Keats · 1819</small></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="poem.html">Поэма</a>
+      <a href="translation.html" aria-current="page">Перевод</a>
+      <a href="background.html">История</a>
+      <a href="analysis.html">Разбор</a>
+      <a href="glossary.html">Словарь</a>
+      <a href="keats.html">Китс</a>
+      <a href="legacy.html">Наследие</a>
+    </nav>
+    <div class="tools">
+      <button class="tool" data-bird title="Голос соловья" aria-label="Голос соловья"><i class="fa-solid fa-dove"></i></button>
+      <button class="tool" data-theme-toggle title="Сменить тему" aria-label="Сменить тему"><i class="fa-solid fa-moon"></i></button>
+      <button class="tool burger" data-nav-toggle aria-expanded="false" aria-label="Меню"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="banner">
+    <div class="wrap banner-grid">
+      <div>
+        <p class="crumb"><a href="index.html">Издание</a> · Перевод</p>
+        <h1>Ода соловью<br><span style="font-style:italic;color:var(--gold-2)">по-русски</span></h1>
+        <p class="lede" style="margin-top:1.2rem;max-width:46ch">Белый стих: пятистопная ямба сохраняются восемь строк, восьмая — трёхстопная, как в подлиннике. Рифма сознательно не восстановлена — вместо неё попытка удержать синтаксическое дыхание Китса, его спешку и его паузы.</p>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.8rem">
+          <button class="chip" data-show-orig aria-pressed="false"><i class="fa-solid fa-shuffle"></i> Подлинник под каждой строфой</button>
+          <button class="chip" data-copy><i class="fa-regular fa-copy"></i> Скопировать перевод</button>
+          <button class="chip" onclick="window.print()"><i class="fa-solid fa-print"></i> Версия для печати</button>
+          <a class="chip" href="poem.html"><i class="fa-solid fa-book-open"></i> Читать с примечаниями</a>
+        </div>
+      </div>
+      <figure class="fig rv">
+        <div class="kb"><img src="images/manuscript.jpg" alt="Рукописный лист с пером и свечой"></div>
+        <figcaption>Пером, по свидетельству Чарлза Брауна, Китс записывал строки в саду — а потом склеивал листы в порядок оды.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="blk" style="padding-top:1.4rem">
+    <div class="wrap">
+      <article id="trRoot">
+
+        <div class="tr rv" id="t1" data-rn="I">
+          <div class="tr-hd"><span class="rn">I</span><span class="ghost">My heart aches…</span><span class="rule"></span></div>
+          <div class="tr-lines">
+            <span class="ln">Болит сердце, и дремная истома</span>
+            <span class="ln b">Смысл затуманила — будто я выпил</span>
+            <span class="ln">Цикуты, иль тупого зелья до дна</span>
+            <span class="ln b">Минуту назад — и в Летову мглу канул.</span>
+            <span class="ln">Не от зависти к счастливому жребию —</span>
+            <span class="ln b">Счастьем твоего счастья убитый: ты, дриада,</span>
+            <span class="ln">Легкокрылая, в певучем затоне,</span>
+            <span class="ln c">Где букова зелень,</span>
+            <span class="ln">Где тени без счёта, — летишь и поёшь</span>
+            <span class="ln b">О лете, во всю полную грудь, не таясь.</span>
+          </div>
+          <div class="tr-orig" hidden><span>My heart aches, and a drowsy numbness pains / My sense, as though of hemlock I had drunk…</span>Сердце ноет не от горя, а от избытка радости; ода начинается с диагноза.</div>
+        </div>
+
+        <div class="tr rv" id="t2" data-rn="II">
+          <div class="tr-hd"><span class="rn">II</span><span class="ghost">O, for a draught of vintage!…</span><span class="rule"></span></div>
+          <div class="tr-lines">
+            <span class="ln">О, глоток того вина, которое</span>
+            <span class="ln b">Века холодило в глубокой земле,</span>
+            <span class="ln">Со вкусом Флоры, зелёных полей,</span>
+            <span class="ln b">Плясок, провансальских песен и солнца!</span>
+            <span class="ln">О, полный кубок тёплого юга,</span>
+            <span class="ln b">Подлинной, румяной воды Иппокрены,</span>
+            <span class="ln">Где бусины пузырьков подмигивают у края</span>
+            <span class="ln c">И пурпур на устах; —</span>
+            <span class="ln">Чтоб я выпил и мир оставил невидимым</span>
+            <span class="ln b">И с тобой растаял в темнеющем бору.</span>
+          </div>
+          <div class="tr-orig" hidden><span>O, for a draught of vintage! that hath been / Cool’d a long age in the deep-delved earth…</span>Вино здесь — это поэзия (вода Иппокрены), а «fade away» — вежливое слово для смерти.</div>
+        </div>
+
+        <div class="tr-interlude rv">
+          <figure class="fig">
+            <div class="kb"><img src="images/beaker.jpg" alt="Бокал красного вина в лунном свете"></div>
+            <figcaption>«With beaded bubbles winking at the brim» — строка, в которой Китс sound-ом рисует пену на стекле.</figcaption>
+          </figure>
+        </div>
+
+        <div class="tr rv" id="t3" data-rn="III">
+          <div class="tr-hd"><span class="rn">III</span><span class="ghost">Fade far away, dissolve…</span><span class="rule"></span></div>
+          <div class="tr-lines">
+            <span class="ln">Уйти далеко, растаять, совсем позабыть</span>
+            <span class="ln b">То, чего ты меж листьев не знал никогда:</span>
+            <span class="ln">Усталость, и жар, и напрасную тревогу —</span>
+            <span class="ln b">Там, где люди сидят и слышат стон друг друга;</span>
+            <span class="ln">Где паралич трясёт последние седые волосы,</span>
+            <span class="ln b">Где юноша белеет, худеет тенью и умирает;</span>
+            <span class="ln">Где стоит подумать — и полон печали</span>
+            <span class="ln c">Свинцовоглазой тоски;</span>
+            <span class="ln">Где Красота не сбережёт своих блестящих глаз</span>
+            <span class="ln b">И новой Любви их не пережить за кулисы.</span>
+          </div>
+          <div class="tr-orig" hidden><span>Where youth grows pale, and spectre-thin, and dies;</span>Самая автобиографичная строка: Китсу двадцать пять, брат Том умер от чахотки годом ранее.</div>
+        </div>
+
+        <div class="tr rv" id="t4" data-rn="IV">
+          <div class="tr-hd"><span class="rn">IV</span><span class="ghost">Away! away! for I will fly to thee…</span><span class="rule"></span></div>
+          <div class="tr-lines">
+            <span class="ln">Долой, долой! я полечу к тебе</span>
+            <span class="ln b">Не в колеснице Вакха и его товарищей,</span>
+            <span class="ln">А на невидимых крылах Поэзии, —</span>
+            <span class="ln b">Хотя тупой ум мучит и медлит.</span>
+            <span class="ln">Уже я с тобой! <em class="term" id="liveLine">нежна ночь,</em></span>
+            <span class="ln b">И, может быть, королева-Луна на троне</span>
+            <span class="ln">В окруженьи всех своих звёздных фей;</span>
+            <span class="ln c">Только здесь нет света,</span>
+            <span class="ln">Кроме того, что с неба приносит ветер</span>
+            <span class="ln b">Сквозь зелёные мглы и мох на тропах.</span>
+          </div>
+          <div class="tr-orig" hidden><span>Already with thee! tender is the night…</span>«Tender» — одновременно нежный, ранимый и мягкий; полностью перевести слово невозможно.</div>
+        </div>
+
+        <div class="tr rv" id="t5" data-rn="V">
+          <div class="tr-hd"><span class="rn">V</span><span class="ghost">I cannot see what flowers are at my feet…</span><span class="rule"></span></div>
+          <div class="tr-lines">
+            <span class="ln">Не вижу, какие цветы у моих ног,</span>
+            <span class="ln b">Ни какое мягкое куренье висит на ветвях,</span>
+            <span class="ln">Но в умащённой тьме угадываю сладость,</span>
+            <span class="ln b">Которой щедрый месяц наделяет</span>
+            <span class="ln">Траву, и куст, и дикое плодовое дерево:</span>
+            <span class="ln b">Белый боярышник, пастушью шиповницу,</span>
+            <span class="ln">Фиалки, быстро вялые под листвой,</span>
+            <span class="ln c">И средины мая первенца —</span>
+            <span class="ln">Грядущую мускусную розу, полную росного вина,</span>
+            <span class="ln b">Гудное пристанище мух летних вечеров.</span>
+          </div>
+          <div class="tr-orig" hidden><span>But, in embalmed darkness, guess each sweet…</span>«Embalmed» — умащённый и одновременно забальзамированный: тьма пахнет сладко и по-погребальному.</div>
+        </div>
+
+        <div class="tr rv" id="t6" data-rn="VI">
+          <div class="tr-hd"><span class="rn">VI</span><span class="ghost">Darkling I listen…</span><span class="rule"></span></div>
+          <div class="tr-lines">
+            <span class="ln">Во мраке я слушаю; и не однажды</span>
+            <span class="ln b">Я был наполовину влюблён в покойную Смерть,</span>
+            <span class="ln">И нежно звал её во многих задумчивых строфах,</span>
+            <span class="ln b">Чтоб растворить в воздухе тихое дыханье;</span>
+            <span class="ln">Ныне пуще когда-либо богато умереть —</span>
+            <span class="ln b">Погаснуть в полночь, без боли,</span>
+            <span class="ln">Пока ты изливаешь душу вовне</span>
+            <span class="ln c">В таком восторге!</span>
+            <span class="ln">Ты б и дальше пел — только уши мне ни к чему:</span>
+            <span class="ln b">Под твоим requiem я стал бы дёрном.</span>
+          </div>
+          <div class="tr-orig" hidden><span>Still wouldst thou sing, and I have ears in vain— / To thy high requiem become a sod.</span>Requiem — заупокойная месса: песня соловья уже звучит как служба по умершему.</div>
+        </div>
+
+        <div class="tr-interlude rv">
+          <figure class="fig">
+            <div class="kb"><img src="images/casements.jpg" alt="Волшебное окно над бурным морем"></div>
+            <figcaption>«…magic casements, opening on the foam / Of perilous seas, in faery lands forlorn» — две строки, породившие целую традицию поэзии чистого звука.</figcaption>
+          </figure>
+        </div>
+
+        <div class="tr rv" id="t7" data-rn="VII">
+          <div class="tr-hd"><span class="rn">VII</span><span class="ghost">Thou wast not born for death, immortal Bird!</span><span class="rule"></span></div>
+          <div class="tr-lines">
+            <span class="ln">Не для смерти создан ты, бессмертная Птица!</span>
+            <span class="ln b">Тебя не сомнут голодные поколенья;</span>
+            <span class="ln">Голос, что слышу я этой ночью, слыхали</span>
+            <span class="ln b">В старинные дни император и пахарь:</span>
+            <span class="ln">Быть может, та песня нашла себе путь</span>
+            <span class="ln b">Через печальное сердце Рифи, когда, заболев по дому,</span>
+            <span class="ln">Она стояла в слезах среди чужого хлеба;</span>
+            <span class="ln c">Та же, что порою</span>
+            <span class="ln">Чаровала волшебные окна над пеной</span>
+            <span class="ln b">Бурных морей, в зачарованных, брошенных краях.</span>
+          </div>
+          <div class="tr-orig" hidden><span>Perhaps the self-same song that found a path / Through the sad heart of Ruth…</span>Рифа — моавитянка, собирающая колосья в чужом поле (Книга Руфь, 2-я глава): чужачка, вспомнившая дом.</div>
+        </div>
+
+        <div class="tr rv" id="t8" data-rn="VIII">
+          <div class="tr-hd"><span class="rn">VIII</span><span class="ghost">Forlorn! the very word is like a bell…</span><span class="rule"></span></div>
+          <div class="tr-lines">
+            <span class="ln">«Брошенный!» — само это слово — как колокол,</span>
+            <span class="ln b">Что вызывает меня от тебя к единственному «я»!</span>
+            <span class="ln">Прощай! Фантазия не умеет обманывать так,</span>
+            <span class="ln b">Как славится: эльф, обманывающий легко.</span>
+            <span class="ln">Прощай, прощай! твой печальный напев стихает</span>
+            <span class="ln b">Мимо ближних лугов, над тихим потоком,</span>
+            <span class="ln">Вверх по склону; и нынче он погребён глубоко</span>
+            <span class="ln c">В ложбинках следующей долины:</span>
+            <span class="ln">Было ли виденье или явью сон?</span>
+            <span class="ln b">Унеслась музыка — проснуться мне или уснуть?</span>
+          </div>
+          <div class="tr-orig" hidden><span>Was it a vision, or a waking dream? / Fled is that music:—Do I wake or sleep?</span>Русское « Брошенный!» теряет звон слова forlorn — поэтому в подлиннике колокол бьёт ровно на последнем слове предыдущей строфы.</div>
+        </div>
+
+      </article>
+    </div>
+  </section>
+
+  <!-- варианты строки -->
+  <section class="blk" style="padding-top:0">
+    <div class="wrap split rev">
+      <div class="rv">
+        <p class="eyebrow">Мастерская</p>
+        <h2 class="h-m">Одно слово — пять решений</h2>
+        <p class="lede" style="margin-top:1rem">Строка «Already with thee! tender is the night» — центральный поворот оды: фантазия уже перенесла поэта к птице.Выберите прилагательное — и строфа IV наверху перепишется.</p>
+      </div>
+      <div class="variants rv rv-d2">
+        <button class="v is-on" data-line="нежна ночь,"><b>нежна ночь,</b><i>нейтрально-ласкательное; ближе всего к «tender»</i></button>
+        <button class="v" data-line="мягка ночь,"><b>мягка ночь,</b><i>тактильность; теряет оттенок ранимости</i></button>
+        <button class="v" data-line="ночь нежна и тепла,"><b>ночь нежна и тепла,</b><i>развёрнуто, но ломает пятистопник</i></button>
+        <button class="v" data-line="негодует ночь? — нет, нежна,"><b>нет, нежна ночь,</b><i>инверсия удерживает цезуру после «уже я с тобой»</i></button>
+        <button class="v" data-line="ранима ночь,"><b>ранима ночь,</b><i>тот же корень, но с болью; перекликается со строфой III</i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- заметки переводчика -->
+  <section class="blk" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-hd rv">
+        <div><p class="eyebrow">Заметки переводчика</p><h2 class="h-l">Что пришлось оставить за бортом</h2></div>
+        <p class="small" style="max-width:24ch">Пять признаний — о том, где русский текст расходится с английским.</p>
+      </div>
+      <div class="tnotes">
+        <div class="tnote rv"><span class="no"></span><div><h4>Рифма</h4><p>В подлиннике — ABABCDECDE, сплетение, которое Китс в последних строфах заметно растягивает (mouth / dim / ways). Русская рифма такой свободы не прощает: она либо точная, либо заметная как натяжка. Поэтому перевод сделан белым стихом.</p></div></div>
+        <div class="tnote rv"><span class="no"></span><div><h4>Длина строки</h4><p>Пятистопный ямб по-русски длиннее английского примерно на два-три слога, поэтому мысли Китса местами пришлось уплотнять: «the weariness, the fever, and the fret» становится «усталость, и жар, и напрасную тревогу».</p></div></div>
+        <div class="tnote rv"><span class="no"></span><div><h4>«Fade away»</h4><p>В 1819 году это и «удаляться», и вежливое «угасать, умирать». По-русски двойственность не держится: выбрано «растаял», чтобы смерть осталась в тексте намёком, а не объяснением.</p></div></div>
+        <div class="tnote rv"><span class="no"></span><div><h4>«Forlorn»</h4><p>Слово звучит как старинный колокол и буквально означает «покинутый, погибельный» (from Old English forloren). В переводе — «брошенный»: звон теряется, зато сохраняется смысл, которым Китс обрывает видение.</p></div></div>
+        <div class="tnote rv"><span class="no"></span><div><h4>«Faery lands»</h4><p>«Faery» — архаизм, возрождённый Спенсером; это не «страна фей», а страна волшебного как состояния. Написано «зачарованные, брошенные края» — с потерей слова, но с сохранением двойного удара.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="next-strip">
+      <a class="rv" href="poem.html"><span>Рядом</span><b>Подлинник с примечаниями</b></a>
+      <a class="rv rv-d1" href="analysis.html"><span>Дальше</span><b>Разбор строф</b></a>
+      <a class="rv rv-d2" href="glossary.html"><span>Дальше</span><b>Словарь имён и слов</b></a>
+    </div>
+  </div>
+</main>
+
+<div class="bird-now" aria-hidden="true"></div>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-base" style="border-top:0;margin-top:0;padding-top:0">
+      <span>Перевод выполнен для этого издания; подлинник Джона Китса — общественное достояние.</span>
+      <a href="index.html"><i class="fa-solid fa-arrow-left-long"></i> К содержанию</a>
+    </div>
+  </div>
+</footer>
+
+</div>
+
+<script src="assets/keats.js" defer></script>
+<script defer>
+  window.addEventListener("DOMContentLoaded", function () {
+    /* показать подлинник */
+    var btn = document.querySelector("[data-show-orig]");
+    if (btn) btn.addEventListener("click", function () {
+      var on = btn.getAttribute("aria-pressed") === "true";
+      btn.setAttribute("aria-pressed", on ? "false" : "true");
+      btn.classList.toggle("is-on", !on);
+      document.querySelectorAll(".tr-orig").forEach(function (b) { b.hidden = on; });
+    });
+
+    /* варианты строки */
+    var live = document.getElementById("liveLine");
+    document.querySelectorAll(".variants .v").forEach(function (v) {
+      v.addEventListener("click", function () {
+        document.querySelectorAll(".variants .v").forEach(function (x) { x.classList.remove("is-on"); });
+        v.classList.add("is-on");
+        live.style.opacity = 0;
+        setTimeout(function () { live.textContent = v.dataset.line; live.style.opacity = 1; }, 220);
+        document.getElementById("t4").scrollIntoView({ behavior: Keats.reduce ? "auto" : "smooth", block: "center" });
+      });
+    });
+
+    /* копирование */
+    var cp = document.querySelector("[data-copy]");
+    if (cp) cp.addEventListener("click", async function () {
+      var txt = Array.prototype.map.call(document.querySelectorAll(".tr"), function (s) {
+        var rn = s.dataset.rn;
+        var lines = Array.prototype.map.call(s.querySelectorAll(".tr-lines .ln"), function (l) { return l.textContent.trim(); });
+        return rn + "\n" + lines.join("\n");
+      }).join("\n\n");
+      try {
+        await navigator.clipboard.writeText("Джон Китс. Ода соловью (перевод)\n\n" + txt);
+        cp.innerHTML = "<i class='fa-solid fa-check'></i> Перевод скопирован";
+        cp.classList.add("is-on");
+        setTimeout(function () { cp.innerHTML = "<i class='fa-regular fa-copy'></i> Скопировать перевод"; cp.classList.remove("is-on"); }, 2400);
+      } catch (e) {
+        cp.innerHTML = "<i class='fa-solid fa-xmark'></i> Буфер обмена недоступен";
+      }
+    });
+  });
+</script>
+</body>
+</html>

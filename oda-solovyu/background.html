@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ru" data-theme="night">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Как была написана «Ода соловью» — Хемпстед, май 1819 · Джон Китс</title>
+<meta name="description" content="История создания оды Джона Китса «Ode to a Nightingale»: Уэнтворт-плейс, Чарлз Браун, смерть брата, Фанни Брон, публикация 1819 года и судьба текста 1820 года.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Spectral:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="assets/keats.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E%F0%9F%8D%82%3C/text%3E%3C/svg%3E">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem("keats:theme"))}catch(e){}document.documentElement.setAttribute("data-theme",t||"night")})();</script>
+<style>
+  .wide-fig { margin: 0 0 3.4rem; }
+  .wide-fig img { aspect-ratio: 21/9; object-fit: cover; }
+  @media (max-width: 700px){ .wide-fig img { aspect-ratio: 16/10; } }
+  .margin-note {
+    float: right; width: 15rem; margin: .4rem -13rem 1.4rem 2.4rem;
+    font-family: var(--ff-ui); font-size: .82rem; line-height: 1.55; color: var(--muted);
+    border-top: 1px solid var(--line-strong); padding-top: .7rem;
+  }
+  .margin-note b { display: block; color: var(--gold); font-size: .62rem; letter-spacing: .24em; text-transform: uppercase; margin-bottom: .4rem; }
+  @media (max-width: 1280px) { .margin-note { float: none; width: auto; margin: 2rem 0; } }
+  .wit { display: grid; gap: .9rem; }
+  .wit div { display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; padding-bottom: .9rem; border-bottom: 1px solid var(--line); font-size: .96rem; color: var(--fg-2); }
+  .wit .k { font-family: var(--ff-ui); font-size: .68rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); padding-top: .3rem; }
+  .quote-grid { display: grid; gap: 1.4rem; grid-template-columns: 1fr 1fr; margin: 2.6rem 0; }
+  .quote-grid .card { font-family: var(--ff-display); font-size: 1.2rem; line-height: 1.5; font-style: italic; }
+  .quote-grid .card .who { display: block; margin-top: 1rem; font-family: var(--ff-ui); font-style: normal; font-size: .66rem; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+  @media (max-width: 760px){ .quote-grid, .wit div { grid-template-columns: 1fr; } }
+  .factbox { display: grid; grid-template-columns: repeat(auto-fit,minmax(180px,1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--r-m); overflow: hidden; margin: 2.6rem 0; }
+  .factbox div { background: var(--bg); padding: 1.1rem 1.2rem; }
+  .factbox b { display: block; font-family: var(--ff-display); font-size: 1.5rem; color: var(--gold); }
+  .factbox span { font-family: var(--ff-ui); font-size: .66rem; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+</style>
+</head>
+<body>
+
+<div class="ambient" aria-hidden="true">
+  <div class="amb-moon"></div><div class="amb-verd"></div>
+  <div class="amb-fog f1"></div><canvas class="motes"></canvas>
+  <div class="amb-trees"></div><div class="grain"></div>
+</div>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<div class="page">
+
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="На главную">
+      <svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--gold)">
+        <path d="M9 31c1-9 8-15 17-15 4 0 7 1 9 4l7-3-5 6c2 3 1 6-1 9-3 4-10 6-18 6-5 0-8-2-9-7Z"/>
+        <path d="M20 27c4-4 10-4 13 0"/><path d="M9 31 2 33l8 2"/>
+        <circle cx="31" cy="21" r="1" fill="currentColor" stroke="none"/>
+      </svg>
+      <span class="brand-txt"><b>Ода соловью</b><small>Keats · 1819</small></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="poem.html">Поэма</a>
+      <a href="translation.html">Перевод</a>
+      <a href="background.html" aria-current="page">История</a>
+      <a href="analysis.html">Разбор</a>
+      <a href="glossary.html">Словарь</a>
+      <a href="keats.html">Китс</a>
+      <a href="legacy.html">Наследие</a>
+    </nav>
+    <div class="tools">
+      <button class="tool" data-bird title="Голос соловья" aria-label="Голос соловья"><i class="fa-solid fa-dove"></i></button>
+      <button class="tool" data-theme-toggle title="Сменить тему" aria-label="Сменить тему"><i class="fa-solid fa-moon"></i></button>
+      <button class="tool burger" data-nav-toggle aria-expanded="false" aria-label="Меню"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="banner">
+    <div class="wrap banner-grid">
+      <div>
+        <p class="crumb"><a href="index.html">Издание</a> · История создания</p>
+        <h1>Ночь, в которую<br>птица оказалась<br><span style="font-style:italic;color:var(--gold-2)">бессмертной</span></h1>
+        <p class="lede" style="margin-top:1.4rem;max-width:46ch">Весной 1819 года двадцатитрёхлетний Китс снимал половину свежепостроенного домика на краю Хемпстед-хит. За забором — сад, в саду — слива, в кроне — соловей. Ода выросла из одного вечернего слушания; но за этим слушанием стоят шесть лет больниц, смерти и разгромной критики.</p>
+        <div style="display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.8rem">
+          <a class="btn btn--solid" href="#s-1"><span>Читать историю</span> <i class="fa-solid fa-angle-down"></i></a>
+          <a class="btn btn--ghost" href="poem.html"><span>К тексту оды</span> <i class="fa-solid fa-book-open"></i></a>
+        </div>
+      </div>
+      <figure class="fig rv">
+        <div class="kb"><img src="images/wentworth.jpg" alt="Коттедж на краю пустоши в сумерках"></div>
+        <figcaption>Уэнтворт-плейс, Хемпстед: два симметричных домика на краю вересковой пустоши. Сегодня в одном из них — музей Keats House.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="blk">
+    <div class="wrap">
+      <figure class="fig wide-fig rv">
+        <div class="kb"><img src="images/nightingale-hero.jpg" alt="Соловей в лунной роще"></div>
+        <figcaption>«Легкокрылая дриада деревьев» — соловей обычно невидим: слышна песня, а не птица. Именно эту невидимость и использует ода, постепенно лишая поэта зрения.</figcaption>
+      </figure>
+
+      <article class="prose" id="s-1">
+        <p class="dropcap">К маю 1819 года Джон Китс три года был «поэтом» в том оскорбительном смысле, в каком это слово употребляли лондонские рецензенты. Он отдал пять лет аптекарскому ученичеству и два — больнице Гая, где служил помощником хирурга и получил премию за перевод Виргилия; он оставил медицину ради стихов; он выпустил книгу «Стихотворений» (1817), о которой почти не писали, а если и писали — то дурное; и в 1818-м «Blackwood's Magazine» разгромил его поэму «Эндимион» так старательно, что имя Китса сделалось в Лондоне ярлыком бездарности из «кокнейской школы поэзии».</p>
+
+        <aside class="margin-note">
+          <b>Что такое «кокнейская школа»</b>
+          Так враждебные критики называли кружок лондонских писателей вокруг Ли Ханта — за городское происхождение, «низкие» темы и отказ следовать аристократическому канону. Ярлык был социальным, а не стиховедческим.
+        </aside>
+
+        <p>Зимой 1818–1819 годов он ухаживал за братом Томом, который умирал от чахотки в том же доме; Том умер в декабре. Китсу было двадцать три. Денег не было: наследство деда по материнской линии до совершеннолетия удерживал опекун, и пришло оно поздно и вразброд. Была работа над «Гиперионом», которую он собирался бросить, и был друг Чарлз Армитадж Браун, снимавший половину только что отстроенного домика Уэнтворт-плейс на краю Хемпстед-хит; вторую половину он уговорил снять Китса.</p>
+
+        <div class="factbox rv">
+          <div><b>май 1819</b><span>предполагаемая дата</span></div>
+          <div><b>23 года</b><span>поэту</span></div>
+          <div><b>1 дом</b><span>на двоих с Брауном</span></div>
+          <div><b>80 строк</b><span>итог одной ночи</span></div>
+        </div>
+
+        <h2><span class="sec-no">01 · Свидетель</span>Рассказ соседа</h2>
+        <p>Главное свидетельство принадлежит Брауну — и оно записано примерно через двадцать лет после событий. Версия такова: однажды вечером поэт долго не возвращался с прогулки, стоял в темноте, слушая соловья; потом внёс в дом бумагу и перо, вынес обрывки строк и прочитал их вслух; лишь после этого, уже в комнате, обрывки были сведены в оду. Браун добавлял, что слушал соловья в этом саду не раз, но никогда — с таким волнением.</p>
+
+        <div class="quote-grid">
+          <div class="card rv">«He snatched away some verses… and they then and there he read to me, and I found they were the fragments of the immortal Ode».
+            <span class="who">Чарлз Армитадж Браун, воспоминания о Хемпстеде</span></div>
+          <div class="card rv rv-d2">«I have been half in love with easeful Death» — строка, написанная человеком, который несколькими месяцами раньше закрыл глаза брату.
+            <span class="who">Заметка издания</span></div>
+        </div>
+
+        <p>О двух вещах стоит помнить. Во-первых, Браун писал поздно, уже держа в руках знаменитый текст, — его «под сливовым деревом» отчасти принадлежит легенде, а не протоколу. Во-вторых, сам Китс о появлении оды почти не сообщил: в переписке 1819 года она существует как сделанная вещь, а не как событие. Мы знаем примерную дату — май, между «Одой Психее» и «Одой на греческую вазу», — и знаем, что к июлю текст уже был набран.</p>
+
+        <h2><span class="sec-no">02 · Печать</span>Июль 1819-го и книга 1820-го</h2>
+        <p>Впервые ода появилась в «Annals of the Fine Arts» — еженедельнике, который к Китсу был скорее враждебен, — в июльском номере 1819 года. Год спустя она вошла в сборник «Lamia, Isabella, The Eve of St. Agnes, and Other Poems» (издательство Тейлора и Хесси, июль 1820-го), где оды 1819 года стоят рядом: «Ода Психее», «Ода соловью», «Ода на греческую вазу», а сразу за ними — первая книга «Гипериона» и только что дописанное «Введение» к «Падению Гипериона». Расхождения между журнальным и книжным текстом — первое, с чем сталкивается издатель Китса: десятки пунктов, от пунктуации до целых слов.</p>
+
+        <div class="note-card rv">
+          <p class="tag">Текстологическая врезка</p>
+          <p style="margin:.6rem 0 0">В издании 1820 года вторая строка финальной строфы напечатана как <em class="term">«To toil me back from thee to my sole self!»</em> — «toil», тащить с усилием. Многие современные издания читают <em class="term">«toll»</em> — «бить в колокол», чего требует смысл: слово само работает как колокол. Наш текст следует чтению «toll»; вариант «toil» остаётся напоминанием, что «Ода соловью» собрана редакторами из нескольких прижизненных оттисков.</p>
+        </div>
+
+        <h2><span class="sec-no">03 · Соседство</span>Фанни Брон через забор</h2>
+        <p>Летом 1819 года в соседний дом въехала семья Брон — вдова с тремя детьми. Старшей, Фанни, было восемнадцать; она шила платья, играла в волан, знала французский и не собиралась влюбляться в соседа-поэта без гроша. Китс влюбился — и это тоже входит в историю оды: строфа III, где «Красота не может удержать своих блестящих глаз», писалась человеком, который уже понимал, что не имеет права давать обещание.</p>
+
+        <ul>
+          <li><strong>Весна 1820</strong> — помолвка с Фанни при условии, что свадьба откладывается: жениться без денег Китс отказывался.</li>
+          <li><strong>Февраль 1820</strong> — первое кровохарканье; как бывший врач, он узнал симптом раньше, чем успел его испугаться.</li>
+          <li><strong>Сентябрь 1820</strong> — отплытие в Италию на корабле «Титан», в компании художника Джозефа Северна, по врачебному совету.</li>
+          <li><strong>23 февраля 1821</strong> — смерть в доме у Испанской лестницы в Риме; двадцать пять лет и четыре месяца.</li>
+        </ul>
+
+        <div class="split" style="margin-top:3rem">
+          <figure class="fig rv">
+            <div class="kb"><img src="images/plum-tree.jpg" alt="Слива у окна коттеджа ночью" style="aspect-ratio:3/4;object-fit:cover"></div>
+            <figcaption>Сливу в саду Keats House показывают посетителям как «ту самую». Проследить преемственность дерева с 1819 годом нельзя — но окно гостиной выходит именно туда.</figcaption>
+          </figure>
+          <div class="rv rv-d2">
+            <h3>Что именно он слышал</h3>
+            <p>Соловей <span class="ital">Luscinia megarhynchos</span> поёт в английских кронах с апреля по июнь, чаще в сумерках и ночью, сидя низко и скрытно. Песня строится из фраз, идущих без повторов: чистый свист, быстрая трель, нисходящая тирада, затем отрывистый «клик». Отсюда странная точность первой строфы: птица поёт «в полную глотку», а слушающий её человек не видит ни дерева, ни самого себя.</p>
+            <p>У этого есть и практическое следствие: соловьиную песню невозможно описать без звукописи, поэтому в пятой строфе Китс переходит на запахи и осязания. Там, где зрение выключено, язык работает надёжнее.</p>
+            <button class="btn btn--ghost" data-bird><span>Слушать синтезированный напев</span> <i class="fa-solid fa-dove"></i></button>
+          </div>
+        </div>
+
+        <h2><span class="sec-no">04 · После</span>Могила и вода</h2>
+        <p>Надгробие Китс выбрал сам: «Here lies One whose Name was writ in Water» — «Здесь лежит тот, чьё имя написано на воде». Он был уверен, что следа не останется. Друзья — Северн, Шелли, Тейлор — сочли надпись вызовом и добавили к ней объяснение про «злую силу критиков», которые, по убеждению Шелли, убили поэта раньше чахотки. Могила на кладбище у пирамиды Цестия стала местом паломничества поэтов уже в 1820-х; на камень до сих пор кладут записки, монеты и крошки.</p>
+
+        <blockquote class="pull rv">«Fled is that music:—Do I wake or sleep?»<footer>Последняя строка оды, напечатанной в 1819 году, — вероятно, написанной в мае, под деревом, которого больше нет.</footer></blockquote>
+
+        <h2><span class="sec-no">05 · Хроника</span>Шесть лет до соловья</h2>
+        <ul class="tl">
+          <li class="rv"><span class="yr num">31 октября 1795</span><h4>Рождение в Мурфилдсе</h4><p>Лондон; отец держит конюшню на Хой-стрит, позже разоряется и умирает после падения с лошади (1804).</p></li>
+          <li class="rv"><span class="yr num">2 марта 1810</span><h4>Мать умирает от чахотки</h4><p>Джону четырнадцать; опеку над детьми берёт бабушка по материнской линии, Алиса Уортон.</p></li>
+          <li class="rv"><span class="yr num">1811–1815</span><h4>Аптекарское ученичество</h4><p>Практика у Уильяма Сандера в Эндфилде; свободные часы — на «Метаморфозы» Овидия в переводе Голда, Спенсера и шестью годами позже на Chapman's Homer.</p></li>
+          <li class="rv"><span class="yr num">1815–1817</span><h4>Больница Гая</h4><p>Лицензия аптекаря (1816), палаты, анатомический театр — и в том же 1816-м первое напечатанное стихотворение, «O Solitude», в «Examiner» Ли Ханта.</p></li>
+          <li class="rv"><span class="yr num">1818</span><h4>Гром по «Эндимиону», смерть Тома</h4><p>Разгромные рецензии Локхарта и Крокера; пешее путешествие по Шотландии с Рейнольдсом; возвращение в Хемпстед и декабрьская смерть брата.</p></li>
+          <li class="rv"><span class="yr num">май 1819</span><h4>«Ода соловью»</h4><p>Между «Одой Психее» и «Одой на греческую вазу». Восемь строф, десять строк в каждой, восьмая — короткая.</p></li>
+          <li class="rv"><span class="yr num">23 февраля 1821</span><h4>Рим</h4><p>Похороны 26 февраля; Шелли пишет «Адонис» (1821) с эпитафией «He is made one with Nature»; Фанни Брон через шесть лет выходит замуж за генерала Абакромби и сохраняет письма Китса до своей смерти в 1865-м.</p></li>
+        </ul>
+
+        <h2><span class="sec-no">Источники</span>На чём стоит этот рассказ</h2>
+        <div class="wit">
+          <div class="rv"><span class="k">Свидетельство</span><span>Чарлз Армитадж Браун, воспоминания о хемпстедских годах (впервые в печати — в ежегодных альманахах 1840-х, затем в «Life, Letters and Journals of John Keats» (Р. М. Милнс, 1848)).</span></div>
+          <div class="rv"><span class="k">Переписка</span><span>Письма Китса 1817–1821 (Тейлору, Рейнольдсу, Брауну, Фанни Брон) — основной датировочный материал для од 1819 года.</span></div>
+          <div class="rv"><span class="k">Ранние тексты</span><span>Annals of the Fine Arts, июль 1819; Lamia, Isabella, The Eve of St. Agnes, and Other Poems, Taylor & Hessey, 1820.</span></div>
+          <div class="rv"><span class="k">Место</span><span>Keats House, Wentworth Place, Hampstead — домовая летопись и сад.</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="next-strip">
+      <a class="rv" href="analysis.html"><span>Дальше</span><b>Разбор: как работают строфы</b></a>
+      <a class="rv rv-d1" href="keats.html"><span>Дальше</span><b>Джон Китс: короткая жизнь</b></a>
+      <a class="rv rv-d2" href="legacy.html"><span>Дальше</span><b>Что от неё осталось</b></a>
+    </div>
+  </div>
+</main>
+
+<div class="bird-now" aria-hidden="true"></div>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-base" style="border-top:0;margin-top:0;padding-top:0">
+      <span>Исторический раздел издания. Даты и атрибуция свидетельств сверены по ранним печатным текстам и мемуарной литературе.</span>
+      <a href="index.html"><i class="fa-solid fa-arrow-left-long"></i> К содержанию</a>
+    </div>
+  </div>
+</footer>
+
+</div>
+
+<script src="assets/keats.js" defer></script>
+</body>
+</html>

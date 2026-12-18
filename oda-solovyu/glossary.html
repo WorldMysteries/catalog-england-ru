@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="ru" data-theme="night">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Словарь оды: мифы, старинные слова, реалии · Джон Китс</title>
+<meta name="description" content="Справочник к «Ode to a Nightingale»: Лета, Иппокрена, дриада, embalmed darkness, pards, forlorn, Рифа, соловей Luscinia megarhynchos и другие имена, слова и реалии оды Китса.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Spectral:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="assets/keats.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E%F0%9F%8D%82%3C/text%3E%3C/svg%3E">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem("keats:theme"))}catch(e){}document.documentElement.setAttribute("data-theme",t||"night")})();</script>
+<style>
+  .gwrap { display: grid; grid-template-columns: 210px minmax(0,1fr); gap: 3rem; align-items: start; }
+  @media (max-width: 900px) { .gwrap { grid-template-columns: 1fr; gap: 1.6rem; } }
+  .gside { position: sticky; top: 100px; display: grid; gap: 1.6rem; }
+  @media (max-width: 900px) { .gside { position: static; } }
+  .gside h3 { font-size: 1.1rem; margin-bottom: .7rem; }
+  .cats { display: grid; gap: .35rem; }
+  .cats button { display: flex; justify-content: space-between; align-items: center; gap: .6rem; padding: .5rem .7rem; border-radius: var(--r-s); font-family: var(--ff-ui); font-size: .78rem; letter-spacing: .06em; color: var(--muted); text-align: left; transition: .35s; }
+  .cats button:hover { background: var(--surface); color: var(--fg); }
+  .cats button.is-on { background: var(--gold); color: #10201a; }
+  .cats button i { font-family: var(--ff-ui); font-size: .68rem; opacity: .7; font-style: normal; }
+  .gterm { display: grid; }
+  .gterm .ru { font-family: var(--ff-ui); font-size: .74rem; letter-spacing: .1em; color: var(--fg); margin: .35rem 0 .1rem; text-transform: uppercase; }
+  .gterm mark { background: var(--sel); color: inherit; border-radius: 2px; padding: 0 .1em; }
+  .gterm .links { display: flex; gap: .4rem; flex-wrap: wrap; margin-top: .8rem; }
+  .gterm .links a { font-family: var(--ff-ui); font-size: .62rem; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); border: 1px solid var(--line); border-radius: 999px; padding: .22rem .6rem; transition: .3s; }
+  .gterm .links a:hover { border-color: var(--gold); background: var(--surface); }
+  .gterm.flash { animation: flashIn 1.4s var(--ease); }
+  @keyframes flashIn { 0% { border-color: var(--gold); background: var(--surface-2); } }
+  .empty { padding: 3rem 1rem; text-align: center; color: var(--muted); font-family: var(--ff-display); font-size: 1.4rem; font-style: italic; }
+</style>
+</head>
+<body>
+
+<div class="ambient" aria-hidden="true">
+  <div class="amb-moon"></div><div class="amb-verd"></div>
+  <div class="amb-fog f1"></div><canvas class="motes"></canvas>
+  <div class="amb-trees"></div><div class="grain"></div>
+</div>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<div class="page">
+
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="На главную">
+      <svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--gold)">
+        <path d="M9 31c1-9 8-15 17-15 4 0 7 1 9 4l7-3-5 6c2 3 1 6-1 9-3 4-10 6-18 6-5 0-8-2-9-7Z"/>
+        <path d="M20 27c4-4 10-4 13 0"/><path d="M9 31 2 33l8 2"/>
+        <circle cx="31" cy="21" r="1" fill="currentColor" stroke="none"/>
+      </svg>
+      <span class="brand-txt"><b>Ода соловью</b><small>Keats · 1819</small></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="poem.html">Поэма</a>
+      <a href="translation.html">Перевод</a>
+      <a href="background.html">История</a>
+      <a href="analysis.html">Разбор</a>
+      <a href="glossary.html" aria-current="page">Словарь</a>
+      <a href="keats.html">Китс</a>
+      <a href="legacy.html">Наследие</a>
+    </nav>
+    <div class="tools">
+      <button class="tool" data-bird title="Голос соловья" aria-label="Голос соловья"><i class="fa-solid fa-dove"></i></button>
+      <button class="tool" data-theme-toggle title="Сменить тему" aria-label="Сменить тему"><i class="fa-solid fa-moon"></i></button>
+      <button class="tool burger" data-nav-toggle aria-expanded="false" aria-label="Меню"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="banner">
+    <div class="wrap">
+      <p class="crumb"><a href="index.html">Издание</a> · Словарь</p>
+      <h1 class="h-l">Тридцать четыре<br>справки к одному стихотворению</h1>
+      <p class="lede" style="margin-top:1rem;max-width:52ch">Ода короткая, но плотная: в ней пять мифологических имён, три библейских и литературных аллюзии, десяток слов, вышедших из употребления, и один вымышленный Китсом эпитет. Всё это собрано здесь — искать можно по-русски и по-английски.</p>
+      <div class="gsearch" style="margin-top:2rem">
+        <label class="field">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input id="gq" type="search" placeholder="Например: Lethe, forlorn, шиповник, Рифа…  (клавиша «/»)" autocomplete="off" aria-label="Поиск по словарю">
+        </label>
+        <button class="chip" id="grandom"><i class="fa-solid fa-shuffle"></i> Случайная справка</button>
+        <button class="chip" id="gclear"><i class="fa-solid fa-xmark"></i> Сбросить</button>
+        <span class="gcount" id="gcount"></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk" style="padding-top:1rem">
+    <div class="wrap gwrap">
+      <aside class="gside">
+        <div>
+          <h3>Категории</h3>
+          <div class="cats" id="cats"></div>
+        </div>
+        <div class="card" style="padding:1.2rem">
+          <p class="tag-line" style="margin-bottom:.6rem">Как пользоваться</p>
+          <p class="small" style="margin:0">Ссылки внизу каждой справки ведут прямо к нужной строфе подлинника — с раскрытыми примечаниями.</p>
+        </div>
+      </aside>
+
+      <div>
+        <dl class="gloss-grid" id="grid"></dl>
+        <p class="empty" id="empty" hidden>Ничего не нашлось. Попробуйте короче: «rose», «тень», «смерть».</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="next-strip">
+      <a class="rv" href="poem.html"><span>Рядом</span><b>Текст с примечаниями</b></a>
+      <a class="rv rv-d1" href="analysis.html"><span>Дальше</span><b>Разбор строф</b></a>
+      <a class="rv rv-d2" href="keats.html"><span>Дальше</span><b>Джон Китс</b></a>
+    </div>
+  </div>
+</main>
+
+<div class="bird-now" aria-hidden="true"></div>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-base" style="border-top:0;margin-top:0;padding-top:0">
+      <span>Справочный раздел издания. Значения слов даны по употреблению в тексте 1819–1820 годов.</span>
+      <a href="index.html"><i class="fa-solid fa-arrow-left-long"></i> К содержанию</a>
+    </div>
+  </div>
+</footer>
+
+</div>
+
+<script src="assets/keats.js" defer></script>
+<script defer>
+var CATS = { myth: "Миф", bible: "Писание", word: "Слово", thing: "Реалия", sound: "Звук" };
+
+var TERMS = [
+  { t: "Lethe", ru: "Лета", c: "myth", st: [1], d: "Одна из рек подземного мира, вода которой даёт забвение. У Китса направление, а не место: «Lethe-wards had sunk» — провал вниз, в темноту после опиата. Заодно это точное имя для того, что делает ода с памятью: строфа III начинается с «quite forget»." },
+  { t: "Hemlock", ru: "Цикута", c: "thing", st: [1], d: "Conium maculatum, вех ядовитый — растение, которым по приговору казнили Сократа. В 1819 году слово значило и «яд», и «философское самообладание перед смертью» — Китс использует оба смысла, не объясняя ни одного." },
+  { t: "Opiate", ru: "Опиат, снотворное", c: "thing", st: [1], d: "«Dull opiate» — тупое зелье (лауданум, настой опия в спирте, свободно продававшийся в Англии). «Dull» важно: опиат не даёт возвышенного, он отнимает чувствительность." },
+  { t: "Dryad", ru: "Дриада", c: "myth", st: [1], d: "Древесная нимфа. Соловей назван «light-winged Dryad of the trees» — существо, в котором птица и дерево ещё не разделены. В греческом мифе Филомела, превращённая в соловья, — самая прямая параллель: песня как следствие насилия." },
+  { t: "Full-throated ease", ru: "Во всю грудь, свободно", c: "sound", st: [1], d: "Формула пения без усилия — и одновременно то, чего у поэта нет: его строки начинаются с боли. «Ease» — покой, легкость, а также «освобождение»." },
+  { t: "Draught", ru: "Глоток; тяга", c: "word", st: [2], d: "Слово одновременно значит глоток вина и поток воздуха — полезное двойство в оде, где всё решает наветренный свет и уходящее дыхание." },
+  { t: "Vintage", ru: "Выдержанное вино", c: "word", st: [2], d: "Вино определённого года и урожая; в переносе — что-то выдержанное, старинное. Китс просит вино, которое «cool’d a long age», то есть выпивает время, а не напиток." },
+  { t: "Deep-delved earth", ru: "Глубоко врытая земля", c: "thing", st: [2], d: "Винный погреб. Но «delve» — копать, в том числе могилу; уже во второй строфе подземелье двойное: погреб и могила." },
+  { t: "Flora", ru: "Флора", c: "myth", st: [2], d: "Богиня цветов и весны; «tasting of Flora» — вкус не растения, а самого сезона. У Китса Флора стоит рядом с Провансом: природа и поэзия в одном глотке." },
+  { t: "Provençal song", ru: "Провансальская песня", c: "word", st: [2], d: "Песни трубадуров — язык рыцарской любви и первая «романтическая» Италия для англичан. Слово задаёт тон: вино должно быть не просто хмельным, а стихотворным." },
+  { t: "Sunburnt mirth", ru: "Загорелое веселье", c: "sound", st: [2], d: "Редкий случай, когда прилагательное относится к существительному-чувству. В слове — весь «тёплый юг» строфы: солнце, кожа, смех на открытом воздухе." },
+  { t: "Beaker", ru: "Кубок, стеклянный сосуд", c: "thing", st: [2], d: "Старинное слово для широкого питьевого сосуда; в XIX веке также лабораторная мензурка. «The warm South» налито в сосуд — образ географии, которую можно выпить." },
+  { t: "Beaded bubbles winking", ru: "Бусины пузырьков, подмигивающие", c: "sound", st: [2], d: "Самая цитируемая звукописная строка оды: ряд «b», коротких ударов, и открытое «-ing», передающее дрожание. Смысл здесь произносится ртом." },
+  { t: "Fade away", ru: "Растаять, исчезнуть", c: "word", st: [2, 3], d: "В английском XIX века — вежливый способ сказать «умереть» («she faded away that winter»). Китс использует эвфемизм в прямом смысле: уйти в тёмный лес и перестать быть видимым." },
+  { t: "The fever, and the fret", ru: "Жар и тревога", c: "word", st: [3], d: "«Fever» для читателя 1819 года значило лихорадку чахотки; «fret» — раздражение, беспокойство, а также язвы. Три слова на f произносятся как шёпот над постелью больного." },
+  { t: "Palsy", ru: "Паралич, старческая дрожь", c: "word", st: [3], d: "Разговорное название болезни Паркинсона или старческого дрожания. «Shakes a few, sad, last gray hairs» — старость показана чистой механикой, без достоинства." },
+  { t: "Spectre-thin", ru: "Тонкий как призрак", c: "word", st: [3], d: "Эпитет, придуманный Китсом (или, во всяком случае, впервые здесь звучащий как готовый). Истощение при чахотке буквально делает человека призраком ещё до смерти." },
+  { t: "Leaden-eyed despairs", ru: "Свинцовоглазые отчаяния", c: "word", st: [3], d: "Отчаяние, у которого есть вес: свинцом считался металл меланхолии (plumbum = saturnus, Сатурн). Медицинская метафора XIV века, живая ещё в 1819-м." },
+  { t: "Beyond the stage", ru: "За пределами сцены", c: "word", st: [3], d: "«All the world’s a stage» («Как вам это понравится») — и жизненный этап. Новая Любовь не переживает своего выхода за кулисы: образ театра, из которого никто не возвращается." },
+  { t: "Bacchus and his pards", ru: "Вакх и его товарищи", c: "myth", st: [4], d: "Pards — разговорное «приятели»: сатиры, менады, силлены. Китс отказывается лететь на колеснице опьянения — то есть отвергает средство, которое сам просил во второй строфе." },
+  { t: "Viewless wings of Poesy", ru: "Невидимые крылья Поэзии", c: "word", st: [4], d: "Poesy — поэзия как способность, а не как жанр; слово архаичное, с латинским оттенком. «Viewless» — отрицание, которое у Китса всегда работает как усиление: невидимое сильнее видимого." },
+  { t: "Queen-Moon", ru: "Луна-королева", c: "myth", st: [4], d: "Елизаветинский образ: Луна как Цинтия, покровительница дев и ночных снов (Спенсер, Сидни, пасторали). В 1819 году это ещё и отголосок образа Елизаветы." },
+  { t: "Starry Fays", ru: "Звёздные феи", c: "myth", st: [4], d: "Fay — не «фея» в викторианском смысле, а лунная свита, духи звёзд. Слово из романса; Китс им пользуется, чтобы ночь осталась населённой, а не пустой." },
+  { t: "Verdurous glooms", ru: "Зелёные мглы", c: "sound", st: [4], d: "«Verdurous» — редкое прилагательное от verde (зелень); «gloom» в начале XIX века значило и «мрак», и «тенистая роща». Строка описывает лес, в котором темнота имеет цвет." },
+  { t: "Embalmed darkness", ru: "Умащённая тьма", c: "word", st: [5], d: "Бальзамирование: тьма консервирует и пахнет смолой. Одновременно — намёк на египетскую гробницу (ср. оду на вазу) и на благовония, которыми пахнет майский лес." },
+  { t: "Eglantine", ru: "Шиповник, роза-мускатная", c: "thing", st: [5], d: "Смысл — Rosa rubiginosa, «pastoral eglantine» — прямая цитата из «Как вам это понравится» (песня Паса). Пастушеская поэзия входит в оду вместе с запахом." },
+  { t: "White hawthorn", ru: "Белый боярышник", c: "thing", st: [5], d: "Май в Англии — месяц боярышника, «the white thorn of May»; его запах считался тяжёлым, почти погребальным. Строфа, написанная в мае, пахнет именно им." },
+  { t: "Musk-rose", ru: "Мускусная роза", c: "thing", st: [5], d: "Rosa moschata — самая поздняя и самая душистая: «mid-May’s eldest child». «Full of dewy wine» — роса как вино, опьянение как капля." },
+  { t: "Murmurous haunt", ru: "Гудное пристанище", c: "sound", st: [5], d: "Приют мух на летних сумерках: слово-жужжание, в котором согласные m и р дают низкий гул. Рядом с соловьиным свистом — второй голос ночи." },
+  { t: "Darkling", ru: "Во мраке", c: "word", st: [6], d: "Наречие, почти мильтоновское («Darksome and darkling»). Китс делает из темноты обстоятельство действия: слушать можно только на ощупь." },
+  { t: "Easeful Death", ru: "Спокойная Смерть", c: "word", st: [6], d: "«-ful» суффикс у Китса даёт предмету характер, а не количество. Смерть здесь не страшна: она ease, покой, — и в этом вся опасность строфы." },
+  { t: "Requiem", ru: "Заупокойная месса", c: "bible", st: [6], d: "Католическая служба по умершим. Песня соловья названа реквиемом, который поёт по человеку не человек: «to thy high requiem become a sod»." },
+  { t: "Hungry generations", ru: "Голодные поколения", c: "word", st: [7], d: "Человечество как биологический процесс: ест, размножается, умирает, вытаптывает. Птица выведена за скобки этого ряда — и потому названа бессмертной." },
+  { t: "Ruth", ru: "Рифа", c: "bible", st: [7], d: "Моавитянка из Книги Руфь (глава 2), собиравшая колосья в чужом поле после смерти мужа. «Sick for home» — чужачка, вспомнившая свой дом: самый точный образ Китса для себя самого в 1819 году." },
+  { t: "Alien corn", ru: "Чужое поле, чужой хлеб", c: "bible", st: [7], d: "«Corn» в Англии — зерно вообще, не кукуруза. Чужое поле Рифи — юридическое место: там ей позволено только подбирать." },
+  { t: "Magic casements", ru: "Волшебные окна", c: "word", st: [7], d: "Casement — ставня, открывающаяся наружу. Средневековый романс в двух словах: окно, за которым пенное море опасности. Услышанное у Гая и у Спенсера, ставшее формулой чистого звука." },
+  { t: "Faery lands forlorn", ru: "Зачарованные, брошенные края", c: "word", st: [7, 8], d: "«Faery» — архаизм, возрождённый Спенсером; не «страна фей», а страна волшебного как состояния. «Forlorn» — от древнеанглийского forloren, «погибший, покинутый». Это последнее слово строфы VII и обрывает видение в строфе VIII." },
+  { t: "Forlorn", ru: "Покинутый", c: "sound", st: [8], d: "Звон: Китс говорит, что само слово — колокол, вызывающий его обратно к себе. Переход от «forlorn» к «toll» — единственная причинно-следственная связь в оде, которая работает буквально." },
+  { t: "Sole self", ru: "Единственное «я»", c: "word", st: [8], d: "Ср. у Шелли и у самого Китса: «sole self» — оставшийся наедине с собой человек после возвращения из видения. Формула одиночества без жалобы." },
+  { t: "Fancy", ru: "Фантазия, вымысел", c: "word", st: [8], d: "У колриджейских современников — низшая из способностей: умеет складывать готовое, но не создаёт. Китс называет её «deceiving elf» — эльфом-обманщиком; ода как раз проверяет границы её обмана." },
+  { t: "Valley-glades", ru: "Лесные лощины долины", c: "word", st: [8], d: "Glade — поляна в лесу; в соединении со «valley» получается складка местности, за которую прячется звук. Туда же, «buried deep», и музыка закопана." },
+  { t: "Nightingale", ru: "Соловей, Luscinia megarhynchos", c: "thing", st: [1, 2, 3, 4, 5, 6, 7, 8], d: "Перелётная птица, поющая в сумерках и ночью, обычно невидимая в кроне. Песня — цепочка фраз без повторов: свист, трель, нисходящая тирада, отрывистый клик. Ода построена по той же логике: ни одного дословного повтора, кроме слов прощания." }
+];
+
+var grid = document.getElementById("grid");
+var catsBox = document.getElementById("cats");
+var input = document.getElementById("gq");
+var countEl = document.getElementById("gcount");
+var emptyEl = document.getElementById("empty");
+var activeCat = "";
+
+function esc(s) { return s.replace(/[&<>"]/g, function (c) { return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]; }); }
+
+function render() {
+  var q = (input.value || "").trim().toLowerCase();
+  var n = 0;
+  grid.innerHTML = TERMS.map(function (e, i) {
+    var hay = (e.t + " " + e.ru + " " + e.d + " " + CATS[e.c]).toLowerCase();
+    var match = (!activeCat || e.c === activeCat) && (!q || hay.indexOf(q) > -1);
+    if (!match) return "";
+    n++;
+    var d = e.d, t = e.t, ru = e.ru;
+    if (q) {
+      var rx = new RegExp("(" + q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "gi");
+      d = d.replace(rx, "<mark>$1</mark>");
+      t = t.replace(rx, "<mark>$1</mark>");
+      ru = ru.replace(rx, "<mark>$1</mark>");
+    }
+    var links = e.st.map(function (s) {
+      return '<a href="poem.html#s' + s + '">строфа ' + "I II III IV V VI VII VIII".split(" ")[s - 1] + "</a>";
+    }).join("");
+    return '<div class="gterm card" data-i="' + i + '" id="g-' + i + '"><dt>' + t + '</dt>' +
+      '<p class="ru">' + ru + '</p>' +
+      '<span class="cat">' + CATS[e.c] + '</span>' +
+      '<dd>' + d + '<span class="where">' + e.st.length + ' строф' + (e.st.length > 4 ? "" : "ы") + ' · см. в тексте</span></dd>' +
+      '<div class="links">' + links + '</div></div>';
+  }).join("");
+  emptyEl.hidden = n > 0;
+  countEl.textContent = "найдено " + n + " из " + TERMS.length;
+}
+
+function renderCats() {
+  var keys = Object.keys(CATS);
+  catsBox.innerHTML = '<button class="is-on" data-cat="">Все справки <i>' + TERMS.length + '</i></button>' +
+    keys.map(function (k) {
+      var n = TERMS.filter(function (t) { return t.c === k; }).length;
+      return '<button data-cat="' + k + '">' + CATS[k] + " <i>" + n + "</i></button>";
+    }).join("");
+  catsBox.querySelectorAll("button").forEach(function (b) {
+    b.addEventListener("click", function () {
+      activeCat = b.dataset.cat;
+      catsBox.querySelectorAll("button").forEach(function (x) { x.classList.toggle("is-on", x === b); });
+      render();
+    });
+  });
+}
+
+renderCats();
+render();
+
+input.addEventListener("input", render);
+document.getElementById("gclear").addEventListener("click", function () {
+  input.value = ""; activeCat = "";
+  catsBox.querySelectorAll("button").forEach(function (x, i) { x.classList.toggle("is-on", i === 0); });
+  render();
+});
+document.getElementById("grandom").addEventListener("click", function () {
+  var i = Math.floor(Math.random() * TERMS.length);
+  input.value = ""; activeCat = ""; render();
+  var el = document.getElementById("g-" + i);
+  if (el) { el.scrollIntoView({ behavior: "smooth", block: "center" }); el.classList.add("flash"); }
+});
+document.addEventListener("keydown", function (e) {
+  if (e.key === "/" && document.activeElement !== input) { e.preventDefault(); input.focus(); }
+});
+
+/* приход по ссылке ?q= */
+(function () {
+  var p = new URLSearchParams(location.search).get("q");
+  if (p) { input.value = p; render(); setTimeout(function () { input.focus(); }, 200); }
+})();
+</script>
+</body>
+</html>

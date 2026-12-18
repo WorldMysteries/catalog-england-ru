@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="ru" data-theme="night">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Джон Китс: двадцать пять лет · 1795–1821</title>
+<meta name="description" content="Краткая биография Джона Китса: Эндфилд, больница Гая, Хемпстед, Фанни Брон, Рим; список произведений с фильтром по жанру, письма, адреса и могила.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Spectral:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="assets/keats.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E%F0%9F%8D%82%3C/text%3E%3C/svg%3E">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem("keats:theme"))}catch(e){}document.documentElement.setAttribute("data-theme",t||"night")})();</script>
+<style>
+  .bio-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(1.6rem, 4vw, 3.4rem); align-items: start; }
+  @media (max-width: 900px){ .bio-grid { grid-template-columns: 1fr; } }
+  .portrait { position: sticky; top: 100px; }
+  .portrait img { aspect-ratio: 3/4; object-fit: cover; border-radius: var(--r-m); border: 1px solid var(--line); }
+  .facts { display: grid; gap: .8rem; margin-top: 1.4rem; }
+  .facts div { display: grid; grid-template-columns: 1fr auto; gap: 1rem; font-family: var(--ff-ui); font-size: .8rem; color: var(--muted); border-bottom: 1px solid var(--line); padding-bottom: .5rem; }
+  .facts b { color: var(--fg); font-weight: 600; }
+  .letters { display: grid; gap: 1.4rem; grid-template-columns: repeat(auto-fit,minmax(280px,1fr)); }
+  .letter { border: 1px solid var(--line); border-radius: var(--r-l); padding: 1.6rem; background: var(--surface); position: relative; overflow: hidden; transition: .5s var(--ease); }
+  .letter:hover { transform: translateY(-4px) rotate(-.25deg); border-color: var(--line-strong); }
+  .letter::before { content: "“"; position: absolute; right: .4rem; top: -1.4rem; font-family: var(--ff-display); font-size: 8rem; color: var(--gold); opacity: .16; }
+  .letter q { quotes: none; font-family: var(--ff-display); font-size: 1.3rem; line-height: 1.42; font-style: italic; display: block; }
+  .letter cite { display: block; margin-top: 1.1rem; font-family: var(--ff-ui); font-style: normal; font-size: .66rem; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); }
+  .letter p { margin: .9rem 0 0; font-size: .92rem; color: var(--muted); line-height: 1.6; }
+  .filters { display: flex; gap: .5rem; flex-wrap: wrap; margin-bottom: 1.4rem; }
+  table.tab td b { color: var(--fg); font-family: var(--ff-display); font-size: 1.15rem; font-weight: 600; }
+  table.tab tr { transition: background .3s; }
+  table.tab tr[hidden] { display: none; }
+  .epitaph { text-align: center; padding: 3rem 1rem; border-block: 1px solid var(--line); }
+  .epitaph p { font-family: var(--ff-display); font-size: clamp(1.5rem,3.4vw,2.6rem); font-style: italic; line-height: 1.3; max-width: 22ch; margin: 0 auto; }
+  .epitaph span { font-family: var(--ff-ui); font-size: .66rem; letter-spacing: .26em; text-transform: uppercase; color: var(--muted); display: block; margin-top: 1.6rem; }
+  .places { display: grid; gap: 0; counter-reset: pl; }
+  .places li { list-style: none; display: grid; grid-template-columns: 1.5rem 8rem 1fr; gap: 1.2rem; padding: 1.1rem 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+  .places li::before { counter-increment: pl; content: counter(pl); font-family: var(--ff-ui); font-size: .7rem; color: var(--gold); }
+  .places .yr { font-family: var(--ff-ui); font-size: .74rem; letter-spacing: .14em; color: var(--muted); }
+  .places b { font-family: var(--ff-display); font-size: 1.3rem; font-weight: 600; display: block; }
+  .places p { margin: .2rem 0 0; color: var(--muted); font-size: .94rem; }
+  @media (max-width: 640px){ .places li { grid-template-columns: 1.2rem 1fr; } .places .yr { grid-column: 2; } }
+</style>
+</head>
+<body>
+
+<div class="ambient" aria-hidden="true">
+  <div class="amb-moon"></div><div class="amb-verd"></div>
+  <div class="amb-fog f1"></div><canvas class="motes"></canvas>
+  <div class="amb-trees"></div><div class="grain"></div>
+</div>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<div class="page">
+
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="На главную">
+      <svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--gold)">
+        <path d="M9 31c1-9 8-15 17-15 4 0 7 1 9 4l7-3-5 6c2 3 1 6-1 9-3 4-10 6-18 6-5 0-8-2-9-7Z"/>
+        <path d="M20 27c4-4 10-4 13 0"/><path d="M9 31 2 33l8 2"/>
+        <circle cx="31" cy="21" r="1" fill="currentColor" stroke="none"/>
+      </svg>
+      <span class="brand-txt"><b>Ода соловью</b><small>Keats · 1819</small></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="poem.html">Поэма</a>
+      <a href="translation.html">Перевод</a>
+      <a href="background.html">История</a>
+      <a href="analysis.html">Разбор</a>
+      <a href="glossary.html">Словарь</a>
+      <a href="keats.html" aria-current="page">Китс</a>
+      <a href="legacy.html">Наследие</a>
+    </nav>
+    <div class="tools">
+      <button class="tool" data-bird title="Голос соловья" aria-label="Голос соловья"><i class="fa-solid fa-dove"></i></button>
+      <button class="tool" data-theme-toggle title="Сменить тему" aria-label="Сменить тему"><i class="fa-solid fa-moon"></i></button>
+      <button class="tool burger" data-nav-toggle aria-expanded="false" aria-label="Меню"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="banner">
+    <div class="wrap">
+      <p class="crumb"><a href="index.html">Издание</a> · Джон Китс</p>
+      <h1 class="h-xl">Двадцать пять<br>лет и шесть поэм</h1>
+    </div>
+  </section>
+
+  <section class="blk" style="padding-top:1rem">
+    <div class="wrap bio-grid">
+      <div>
+        <figure class="portrait fig">
+          <img src="images/poet.jpg" alt="Условный портрет молодого поэта в духе эпохи романтизма">
+          <figcaption>Условный портрет, написанный для этого издания в манере 1819 года. Подлинный облик Китса известен по акварели Джозефа Северна и маслу Уильяма Хейдона.</figcaption>
+        </figure>
+        <div class="facts">
+          <div><span>Рождение</span><b>31 октября 1795, Лондон</b></div>
+          <div><span>Смерть</span><b>23 февраля 1821, Рим</b></div>
+          <div><span>Первая строка в печати</span><b>«O Solitude», 1816</b></div>
+          <div><span>Книг стихов</span><b>две прижизненных</b></div>
+          <div><span>Ремесло</span><b>аптекарь, помощник хирурга</b></div>
+          <div><span>Язык</span><b>английский</b></div>
+        </div>
+      </div>
+
+      <article class="prose">
+        <p class="dropcap">Джон Китс родился над конюшней. Отец держал почтовую станцию на Хой-стрит, разорился и умер в 1804-м, упав с лошади; мать, Фрэнсис, умерла от чахотки в 1810-м, когда старшему сыну было четырнадцать. Опекунша-бабушка оставила детей в Эндфилде, в школе Джона Кларка — и там четырнадцатилетний Китс познакомился с сыном директора, Чарлзом Коуденом Кларком, который открыл ему Овидия, Спенсера, Шекспира и Сидни. Через несколько лет его самого определили учеником к аптекарю — практично, надолго и без будущего.</p>
+
+        <p>Медицину он не бросил из каприза: в 1815-м он поступил в больницу Гая, в 1816-м получил лицензию аптекаря Society of Apothecaries, работал в палатах, присутствовал при операциях и вскрывал трупы. В том же 1816-м Ли Хант напечатал его сонет «O Solitude». Дальше были два года двойной жизни: лекции, анатомический театр, сонеты — и решение, которое его семья сочла безумием.</p>
+
+        <blockquote class="pull">«if Poetry comes not as naturally as the Leaves to a tree it must not come at all»<footer>Джон Китс — Чарлзу Рейнольдсу, 7 мая 1819</footer></blockquote>
+
+        <h2><span class="sec-no">Ранние книги</span>Провал как метод</h2>
+        <p>Сборник «Poems» (1817) вышел небольшим тиражом и почти не продавался; «Эндимион» (1818) был разгромлен в «Blackwood's Magazine» так, что имя Китса сделали нарицательным для «кокнейской школы поэзии». Ответом была не полемика, а работа: он перерабатывал «Гипериона», читал Мильтона, ходил на лекции Хейдона и писал в письмах теорию поэзии, которая позже станет хрестоматийной.</p>
+
+        <h2><span class="sec-no">1819</span>Весна од</h2>
+        <p>«Ода Психее», «Ода соловью», «Ода на греческую вазу», «Ода меланхолии», наброски «Падения Гипериона», «Ламия», «Изобелла», «Сочельник», «К осени» — почти всё это написано в один год, в доме на краю пустоши, за двадцать с небольшим месяцев до смерти. Оды 1819 года — не зрелое творчество поэта средних лет, а работа человека, который ещё не закончил ни одной длинной поэмы.</p>
+
+        <h2><span class="sec-no">Отъезд</span>Осень 1820 — февраль 1821</h2>
+        <p>Летом 1820-го стало ясно, что чахотка добралась и до Китса: первый припадок кровохарканья был в феврале, к осени он потерял вес и голос. По врачебному совету его отправили в тёплый климат — в Неаполь и Рим, на корабле «Титан», в компании двадцатипятилетнего художника Джозефа Северна, который один не покинул его до конца. Китс умер в комнате на втором этаже дома у Испанской лестницы 23 февраля 1821 года. Похороны были на протестантском кладбище у пирамиды Цестия; камень поставили только летом 1821-го.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="blk">
+    <div class="wrap">
+      <div class="sec-hd rv">
+        <div><p class="eyebrow">Письма</p><h2 class="h-l">Три фразы, которыми его цитируют чаще всего</h2></div>
+        <p class="small" style="max-width:26ch">Переписка Китса — самостоятельный памятник: по ней судят о романтизме как о теории.</p>
+      </div>
+      <div class="letters">
+        <div class="letter rv">
+          <q>when a man is capable of being in uncertainties, Mysteries, doubts, without any irritable reaching after fact &amp; reason</q>
+          <cite>О «negative capability» — Вудхаусу, 21 декабря 1817</cite>
+          <p>Способность оставаться в неведении, не требуя ответа. Ода соловью — учебник этой способности: она кончается вопросом.</p>
+        </div>
+        <div class="letter rv rv-d2">
+          <q>I am certain of nothing but of the holiness of the Heart's affections and the truth of Imagination</q>
+          <cite>Хейдону, 19 марта 1819</cite>
+          <p>За два месяца до соловья. «Truth of Imagination» — не уверенность, а ровно та ставка, которую ода делает и проигрывает в последней строфе.</p>
+        </div>
+        <div class="letter rv rv-d3">
+          <q>the excellence of every Art is its intensity</q>
+          <cite>Вудхаусу, 14 февраля 1819</cite>
+          <p>Интенсивность как критерий: всё, что не доведено до силы, у Китса — добродетель второго сорта. Строфа VI оды написана ровно по этому правилу.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-hd rv">
+        <div><p class="eyebrow">Произведения</p><h2 class="h-m">Что написано вокруг оды</h2></div>
+        <p class="small" style="max-width:22ch">Фильтр по жанру — кликните по метке.</p>
+      </div>
+      <div class="filters" id="wf">
+        <button class="chip is-on" data-genre="">всё</button>
+        <button class="chip" data-genre="ода">оды 1819</button>
+        <button class="chip" data-genre="поэма">поэмы</button>
+        <button class="chip" data-genre="баллада">баллады и сказания</button>
+        <button class="chip" data-genre="сонет">сонеты</button>
+      </div>
+      <div style="overflow-x:auto">
+        <table class="tab" id="works">
+          <thead><tr><th>Произведение</th><th>Год</th><th>Жанр</th><th>Форма</th></tr></thead>
+          <tbody>
+            <tr data-genre="сонет"><td><b>O Solitude</b></td><td class="num">1814/1816</td><td>сонет</td><td>14 строк, елизаветинская схема</td></tr>
+            <tr data-genre="сонет"><td><b>On first looking into Chapman's Homer</b></td><td class="num">1816</td><td>сонет</td><td>петраркистская схема</td></tr>
+            <tr data-genre="сонет"><td><b>When I have Fears that I may cease to be</b></td><td class="num">1818</td><td>сонет</td><td>14 строк; тема — страх недостижения</td></tr>
+            <tr data-genre="сонет"><td><b>Bright star, would I were stedfast as thou art</b></td><td class="num">1819</td><td>сонет</td><td>14 строк; не был напечатан при жизни</td></tr>
+            <tr data-genre="поэма"><td><b>Endymion</b></td><td class="num">1818</td><td>поэма</td><td>четыре книги, 4000+ строк, рифм. двустишия</td></tr>
+            <tr data-genre="поэма"><td><b>Hyperion (A Fragment)</b></td><td class="num">1818–19</td><td>поэма</td><td>белый стих, эпический размах; не закончена</td></tr>
+            <tr data-genre="поэма"><td><b>The Fall of Hyperion (A Dream)</b></td><td class="num">1819</td><td>поэма</td><td>белый стих с рифмованными вставками; фрагмент</td></tr>
+            <tr data-genre="ода"><td><b>Ode to Psyche</b></td><td class="num">1819</td><td>ода</td><td>нерегулярная строфа; самая «личная» из од</td></tr>
+            <tr data-genre="ода"><td><b>Ode to a Nightingale</b></td><td class="num">1819</td><td>ода</td><td>8 строф × 10 строк, ABABCDECDE</td></tr>
+            <tr data-genre="ода"><td><b>Ode on a Grecian Urn</b></td><td class="num">1819</td><td>ода</td><td>4 строфы × 10 строк, та же схема</td></tr>
+            <tr data-genre="ода"><td><b>Ode on Melancholy</b></td><td class="num">1819</td><td>ода</td><td>3 строфы × 8 строк</td></tr>
+            <tr data-genre="ода"><td><b>To Autumn</b></td><td class="num">сентябрь 1819</td><td>ода</td><td>3 строфы × 11 строк</td></tr>
+            <tr data-genre="баллада"><td><b>Lamia</b></td><td class="num">1819</td><td>сказание</td><td>рифм. двустишия, 450+ строк</td></tr>
+            <tr data-genre="баллада"><td><b>Isabella; or, The Pot of Basil</b></td><td class="num">1818</td><td>баллада</td><td>из Бокаччо, октавы</td></tr>
+            <tr data-genre="баллада"><td><b>The Eve of St. Agnes</b></td><td class="num">1819</td><td>баллада</td><td>спенсерианская строфа (9 строк)</td></tr>
+            <tr data-genre="баллада"><td><b>La Belle Dame sans Merci</b></td><td class="num">1819</td><td>баллада</td><td>четырёхстопные катрены, народная схема</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk" style="padding-top:0">
+    <div class="wrap split rev">
+      <div class="rv">
+        <p class="eyebrow">Адреса</p>
+        <h2 class="h-m">Жизнь в восьми местах</h2>
+        <ul class="places" style="margin-top:1.6rem">
+          <li><span class="yr">1795–1804</span><div><b>Мурфилдс, Хой-стрит</b><p>Дом над конюшней; детство среди почтовых лошадей.</p></div></li>
+          <li><span class="yr">1803–1811</span><div><b>Эндфилд</b><p>Школа Кларка и дом аптекаря Сандера; пять лет ученичества.</p></div></li>
+          <li><span class="yr">1815–1817</span><div><b>Больница Гая, Лондон</b><p>Палаты, анатомический театр, лицензия аптекаря.</p></div></li>
+          <li><span class="yr">1816–1818</span><div><b>Уэлс, Норингем, Пик</b><p>Пешие путешествия с Рейнольдсом; «Гиперион» писался в дороге.</p></div></li>
+          <li><span class="yr">1818–1820</span><div><b>Уэнтворт-плейс, Хемпстед</b><p>Половина домика на краю пустоши: оды, слива, Фанни Брон через забор.</p></div></li>
+          <li><span class="yr">1820</span><div><b>Тейнмут и Уайт</b><p>Попытка сменить воздух и заработать лекциями.</p></div></li>
+          <li><span class="yr">1820–21</span><div><b>Неаполь, Рим</b><p>Прибытие в конце ноября; последние три месяца.</p></div></li>
+          <li><span class="yr">1821</span><div><b>Кладбище у пирамиды Цестия</b><p>Похороны — 26 февраля 1821 года, на кладбище, где позже похоронили Шелли.</p></div></li>
+        </ul>
+      </div>
+      <figure class="fig rv rv-d2">
+        <div class="kb"><img src="images/grave.jpg" alt="Кипарисы, лунный свет и каменная плита"></div>
+        <figcaption>Вид на протестантское кладбище в Риме, где похоронен Китс. Рядом — могилы Шелли и его сына, Киллигрю и многих русских художников и дипломатов XIX века.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="blk">
+    <div class="wrap">
+      <div class="epitaph rv">
+        <p>Here lies One<br>whose Name was<br>writ in Water</p>
+        <span>надпись, выбранная Китсом; в камне — с добавлением, которого он не хотел</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="next-strip">
+      <a class="rv" href="legacy.html"><span>Дальше</span><b>Наследие оды</b></a>
+      <a class="rv rv-d1" href="background.html"><span>Рядом</span><b>Как писалась «Ода соловью»</b></a>
+      <a class="rv rv-d2" href="poem.html"><span>Начать сначала</span><b>Текст оды</b></a>
+    </div>
+  </div>
+</main>
+
+<div class="bird-now" aria-hidden="true"></div>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-base" style="border-top:0;margin-top:0;padding-top:0">
+      <span>Биографический раздел издания; даты сверены по собранию писем и ранним изданиям. Точные тиражи и редакции в скобках не приведены.</span>
+      <a href="index.html"><i class="fa-solid fa-arrow-left-long"></i> К содержанию</a>
+    </div>
+  </div>
+</footer>
+
+</div>
+
+<script src="assets/keats.js" defer></script>
+<script defer>
+  window.addEventListener("DOMContentLoaded", function () {
+    var rows = Array.prototype.slice.call(document.querySelectorAll("#works tbody tr"));
+    document.querySelectorAll("#wf .chip").forEach(function (c) {
+      c.addEventListener("click", function () {
+        document.querySelectorAll("#wf .chip").forEach(function (x) { x.classList.toggle("is-on", x === c); });
+        var g = c.dataset.genre;
+        rows.forEach(function (r) { r.hidden = !!g && r.dataset.genre !== g; });
+      });
+    });
+  });
+</script>
+</body>
+</html>

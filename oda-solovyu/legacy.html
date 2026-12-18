@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="ru" data-theme="night">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Наследие «Оды соловью»: оды 1819 года, отголоски, заимствования</title>
+<meta name="description" content="Что случилось с «Ode to a Nightingale» после 1819 года: судьба сборника 1820 года, миф о «убитом критикой» поэте, строка у Фицджеральда, поэзия чистого звука и тест на знание текста.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Spectral:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="assets/keats.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E%F0%9F%8D%82%3C/text%3E%3C/svg%3E">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem("keats:theme"))}catch(e){}document.documentElement.setAttribute("data-theme",t||"night")})();</script>
+<style>
+  .echo-list { display: grid; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--r-l); overflow: hidden; }
+  .echo { background: var(--bg); padding: 1.5rem 1.6rem; display: grid; grid-template-columns: 8rem 1fr; gap: 1.6rem; transition: background .4s; }
+  .echo:hover { background: var(--surface-2); }
+  .echo .yr { font-family: var(--ff-display); font-size: 1.7rem; color: var(--gold); line-height: 1; }
+  .echo b { font-family: var(--ff-display); font-size: 1.32rem; font-weight: 600; display: block; margin-bottom: .3rem; }
+  .echo p { margin: 0; color: var(--fg-2); font-size: .98rem; line-height: 1.65; }
+  .echo .src { display: inline-block; margin-top: .6rem; font-family: var(--ff-ui); font-size: .64rem; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+  @media (max-width: 640px){ .echo { grid-template-columns: 1fr; gap: .4rem; } }
+
+  .quiz { display: grid; gap: 1.4rem; }
+  .q { border: 1px solid var(--line); border-radius: var(--r-l); padding: 1.5rem 1.6rem; background: var(--surface); }
+  .q .qh { font-family: var(--ff-display); font-size: 1.3rem; font-weight: 600; line-height: 1.3; }
+  .q .qn { font-family: var(--ff-ui); font-size: .64rem; letter-spacing: .24em; text-transform: uppercase; color: var(--gold); display: block; margin-bottom: .6rem; }
+  .opts { display: grid; gap: .5rem; margin-top: 1.1rem; }
+  .opts button { text-align: left; padding: .8rem 1rem; border: 1px solid var(--line); border-radius: var(--r-m); font-family: var(--ff-read); font-size: 1rem; color: var(--fg-2); transition: .35s var(--ease); display: flex; gap: .8rem; align-items: baseline; }
+  .opts button:hover:not(:disabled) { border-color: var(--line-strong); background: var(--surface-2); transform: translateX(4px); }
+  .opts button span { font-family: var(--ff-ui); font-size: .7rem; color: var(--muted); }
+  .opts button.good { border-color: var(--gold); background: color-mix(in srgb, var(--gold) 14%, transparent); color: var(--fg); }
+  .opts button.bad { border-color: var(--crimson); color: var(--muted); }
+  .opts button:disabled { cursor: default; }
+  .explain { margin-top: 1rem; font-size: .92rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: .8rem; display: none; }
+  .explain.on { display: block; animation: noteIn .5s var(--ease); }
+  .scorebar { position: sticky; bottom: 0; display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: 1rem 1.3rem; border: 1px solid var(--line-strong); border-radius: 999px; background: color-mix(in srgb, var(--bg-2) 92%, transparent); backdrop-filter: blur(10px); box-shadow: var(--shadow); }
+  .scorebar b { font-family: var(--ff-display); font-size: 1.6rem; color: var(--gold); }
+  .score-line { height: 4px; border-radius: 2px; background: var(--line); width: 100%; overflow: hidden; margin-top: .6rem; }
+  .score-line i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--verd), var(--gold)); transition: width .6s var(--ease); }
+</style>
+</head>
+<body>
+
+<div class="ambient" aria-hidden="true">
+  <div class="amb-moon"></div><div class="amb-verd"></div>
+  <div class="amb-fog f1"></div><canvas class="motes"></canvas>
+  <div class="amb-trees"></div><div class="grain"></div>
+</div>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<div class="page">
+
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="На главную">
+      <svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--gold)">
+        <path d="M9 31c1-9 8-15 17-15 4 0 7 1 9 4l7-3-5 6c2 3 1 6-1 9-3 4-10 6-18 6-5 0-8-2-9-7Z"/>
+        <path d="M20 27c4-4 10-4 13 0"/><path d="M9 31 2 33l8 2"/>
+        <circle cx="31" cy="21" r="1" fill="currentColor" stroke="none"/>
+      </svg>
+      <span class="brand-txt"><b>Ода соловью</b><small>Keats · 1819</small></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="poem.html">Поэма</a>
+      <a href="translation.html">Перевод</a>
+      <a href="background.html">История</a>
+      <a href="analysis.html">Разбор</a>
+      <a href="glossary.html">Словарь</a>
+      <a href="keats.html">Китс</a>
+      <a href="legacy.html" aria-current="page">Наследие</a>
+    </nav>
+    <div class="tools">
+      <button class="tool" data-bird title="Голос соловья" aria-label="Голос соловья"><i class="fa-solid fa-dove"></i></button>
+      <button class="tool" data-theme-toggle title="Сменить тему" aria-label="Сменить тему"><i class="fa-solid fa-moon"></i></button>
+      <button class="tool burger" data-nav-toggle aria-expanded="false" aria-label="Меню"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="banner">
+    <div class="wrap banner-grid">
+      <div>
+        <p class="crumb"><a href="index.html">Издание</a> · Наследие</p>
+        <h1>Двести лет<br>одной <span style="font-style:italic;color:var(--gold-2)">птицы</span></h1>
+        <p class="lede" style="margin-top:1.2rem;max-width:46ch">При жизни Китса ода прочитала горстка подписчиков журнала. Сегодня она — школьная хрестоматия, заглавие романа, цитата в фантастике и аргумент в споре о том, может ли звук значить больше, чем смысл.</p>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.6rem">
+          <a class="btn btn--solid" href="#quiz"><span>Пройти тест</span> <i class="fa-solid fa-list-check"></i></a>
+          <a class="btn btn--ghost" href="#echoes"><span>Отголоски</span> <i class="fa-solid fa-arrow-down"></i></a>
+        </div>
+      </div>
+      <figure class="fig rv">
+        <div class="kb"><img src="images/casements.jpg" alt="Окно, выходящее на лунное море"></div>
+        <figcaption>«Charm'd magic casements, opening on the foam / Of perilous seas, in faery lands forlorn» — две строки, из которых выросла целая линия английской поэзии.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="blk">
+    <div class="wrap">
+      <div class="sec-hd rv">
+        <div><p class="eyebrow">Весна 1819 года</p><h2 class="h-l">Пять од, одна форма</h2></div>
+        <p class="small" style="max-width:28ch">Китс не собирался писать цикл: оды появились подряд, за несколько месяцев.</p>
+      </div>
+      <div style="overflow-x:auto" class="rv">
+        <table class="tab">
+          <thead><tr><th>Ода</th><th>Написана</th><th>Строфа</th><th>Судьба при жизни</th></tr></thead>
+          <tbody>
+            <tr><td><b>To Psyche</b></td><td>апрель–май 1819</td><td>нерегулярная</td><td>напечатана в 1819-м; Китс называл её последней «наивной» одой</td></tr>
+            <tr><td><b>To a Nightingale</b></td><td>май 1819</td><td>8 × 10 строк</td><td>журнал, затем сборник 1820 года</td></tr>
+            <tr><td><b>On a Grecian Urn</b></td><td>1819</td><td>4 × 10 строк</td><td>появилась в печати раньше, чем вошла в книгу</td></tr>
+            <tr><td><b>On Melancholy</b></td><td>1819</td><td>3 × 8 строк</td><td>печаталась в лондонском журнале</td></tr>
+            <tr><td><b>To Autumn</b></td><td>19 сентября 1819</td><td>3 × 11 строк</td><td>замыкала книгу 1820 года</td></tr>
+          </tbody>
+        </table>
+        <p class="small" style="margin-top:1rem">Датировки од условны: они восстановлены по письмам и по порядку рукописей. Первые публикации тоже расходятся с книжным текстом — см. раздел «История».</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk" style="padding-top:0">
+    <div class="wrap split">
+      <article class="prose rv">
+        <h2><span class="sec-no">Приём</span>Убит критикой или чахоткой?</h2>
+        <p>Рецензии на сборник 1820 года были разными по тону — от сочувственных до уничижительных, — но сам Китс читал их и писал о них с тревожным вниманием человека, который знает, что ему нечем платить за квартиру. После его смерти Шелли в «Адонисе» (1821) закрепил версию, в которой поэта убила критика, — «He is made one with Nature: there is heard / His voice in every murmuring element»; и могила, и биография Китса на полтора века получили этот сюжет.</p>
+        <p>Сегодня это считается романтическим преувеличением: причиной смерти был генерализованный туберкулёз. Но миф оказался продуктивнее факта — он превратил оды в завещание, а «Оду соловью» — в стихотворение, написанное человеком, который знал, что не доживёт до тридцати.</p>
+        <h3>Викторианцы, звук и «faery lands»</h3>
+        <p>В середине XIX века строка «in faery lands forlorn» стала образцом поэзии, где значение следует за звуком, а не наоборот. Теннисон, прерафаэлиты, эстеты 1870–1890-х, символисты: вся линия английской поэзии, для которой музыка строфы первична, оглядывается на последние две строки седьмой строфы.</p>
+        <h3>В XX веке — заглавиями</h3>
+        <p>Строка четвёртой строфы дала название роману Фицджеральда «Tender Is the Night» (1934) — книге о красоте, которая не удерживает своих блестящих глаз. С тех пор китсовские формулы живут как цитаты-заглавия: их берут романисты, фантасты, композиторы и авторы песен, часто не указывая источника. Это и есть признак: строка вошла в общий язык.</p>
+      </article>
+      <div class="rv rv-d2">
+        <figure class="fig">
+          <div class="kb"><img src="images/casements.jpg" alt="Волшебное окно над морем" style="aspect-ratio:1/1;object-fit:cover"></div>
+          <figcaption>Образ «окна над бурным морем» — изобретённый Китсом топос: он же шумит в «Сочельнике», он же — у всех, кто после писал про «зачарованные земли».</figcaption>
+        </figure>
+        <div class="note-card">
+          <p class="tag">Русский след</p>
+          <p style="margin:.6rem 0 0">Китс приходил в русскую поэзию через переводы и через подражание: шумовая, «птичья» линия XIX–XX веков обязана ему не меньше, чем английская. Наш перевод сделан заново и не претендует на единственность: он — попытка вернуть оде её медленное движение.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk" style="padding-top:0" id="echoes">
+    <div class="wrap">
+      <div class="sec-hd rv">
+        <div><p class="eyebrow">Отголоски</p><h2 class="h-m">Где ода всплывает дальше</h2></div>
+        <p class="small" style="max-width:28ch">Шесть следов, от заглавий до орнитологии.</p>
+      </div>
+      <div class="echo-list">
+        <div class="echo rv"><span class="yr">1821</span><div><b>«Адонис» Шелли</b><p>Элегия на смерть Китса, в которой поэт назван «one whose name was writ in water» и где спор о критике становится сюжетом всей карьеры Китса посмертно.</p><span class="src">P. B. Shelley, Adonais, 1821</span></div></div>
+        <div class="echo rv"><span class="yr">1848</span><div><b>Письма выходят книгой</b><p>Издание Ричарда Милнса (посмертное собрание) превращает Китса из автора од в теоретика романтизма: «negative capability» начинает жить отдельной жизнью.</p><span class="src">Life, Letters and Journals</span></div></div>
+        <div class="echo rv"><span class="yr">1880-е</span><div><b>Эстетизм и «чистое слово»</b><p>Пэйтер и декаденты берут у Китса саму установку: стихотворение как предмет, а не высказывание. «Ode to a Nightingale» попадает в канон учебника как образец звуковой логики.</p><span class="src">W. Pater, Studies in the History of the Renaissance</span></div></div>
+        <div class="echo rv"><span class="yr">1934</span><div><b>«Tender Is the Night»</b><p>Роман Фицджеральда назван строкой из четвёртой строфы. Сюжет книги — о красоте и истощении — оказался современным пересказом строфы III.</p><span class="src">F. S. Fitzgerald</span></div></div>
+        <div class="echo rv"><span class="yr">1909</span><div><b>Дом-музей в Риме</b><p>В комнате у Испанской лестницы открывают Keats–Shelley Memorial House: книги, рукописи, тот самый портрет Северна и листок с последней надписью.</p><span class="src">Roma, Piazza di Spagna</span></div></div>
+        <div class="echo rv"><span class="yr">сегодня</span><div><b>Птица как партитура</b><p>Реальная песня Luscinia megarhynchos — цепочка фраз, в которой ни одна не повторяется дважды. Ода, в которой восемь строф ни разу не повторяются, случайно совпадает с орнитологическим описанием.</p><span class="src">орнитология · песня соловья</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ТЕСТ -->
+  <section class="blk" style="padding-top:0" id="quiz">
+    <div class="wrap">
+      <div class="sec-hd rv">
+        <div><p class="eyebrow">Проверка</p><h2 class="h-m">Восемь строф наизусть?</h2></div>
+        <p class="small" style="max-width:26ch">Шесть вопросов. После ответа появится объяснение и ссылка на нужную строфу.</p>
+      </div>
+
+      <div class="quiz" id="quizBox"></div>
+
+      <div class="scorebar rv" style="margin-top:1.8rem">
+        <div>
+          <span class="small" style="font-family:var(--ff-ui);letter-spacing:.2em;text-transform:uppercase">правильных ответов</span>
+          <b id="score">0 / 6</b>
+          <div class="score-line"><i id="scoreFill"></i></div>
+        </div>
+        <div style="display:flex;gap:.6rem;flex-wrap:wrap">
+          <button class="chip" id="reset"><i class="fa-solid fa-rotate-left"></i> Заново</button>
+          <a class="chip" href="poem.html"><i class="fa-solid fa-book-open"></i> К тексту</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="next-strip">
+      <a class="rv" href="poem.html"><span>Начать сначала</span><b>Текст оды</b></a>
+      <a class="rv rv-d1" href="analysis.html"><span>Рядом</span><b>Разбор строф</b></a>
+      <a class="rv rv-d2" href="index.html"><span>Издание</span><b>Содержание</b></a>
+    </div>
+  </div>
+</main>
+
+<div class="bird-now" aria-hidden="true"></div>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-base" style="border-top:0;margin-top:0;padding-top:0">
+      <span>Раздел наследия: утверждения о влиянии даны в общем виде; конкретные заимствования требуют библиографии — здесь приведены только документированные.</span>
+      <a href="index.html"><i class="fa-solid fa-arrow-left-long"></i> К содержанию</a>
+    </div>
+  </div>
+</footer>
+
+</div>
+
+<script src="assets/keats.js" defer></script>
+<script defer>
+var Q = [
+  { q: "Сколько строк в одной строфе оды?", o: ["Восемь", "Десять", "Четырнадцать"], a: 1,
+    e: "Десять, и все восемь строф устроены одинаково: восемь пятостопных строк, восьмая — трёхстопная, девятая и десятая снова полные.", l: "poem.html#s1" },
+  { q: "Какая рифменная схема держит строфу?", o: ["ABABCDECDE", "ABABCCDEED", "ABBACCDDCC"], a: 0,
+    e: "ABABCDECDE: секстет строфы рифмуется CDE, повторённым во второй половине, а короткая восьмая строка рифмуется с пятой.", l: "analysis.html" },
+  { q: "Чем Китс объясняет боль в первой строфе?", o: ["Завистью к птице", "Любовью, которая не ответила", "Слишком большой радостью в чужом счастье"], a: 2,
+    e: "«’Tis not through envy of thy happy lot, / But being too happy in thine happiness» — ода начинается с перенасыщения, а не с зависти.", l: "poem.html#s1" },
+  { q: "Что поэт отвергает в четвёртой строфе как средство полёта?", o: ["Вино Вакха", "Музыку", "Воспоминание"], a: 0,
+    e: "«Not charioted by Bacchus and his pards, / But on the viewless wings of Poesy» — то есть второй способ, предложенный самой одой, отвергнут в пользу поэзии.", l: "poem.html#s4" },
+  { q: "Кого вспоминает строфа VII как слушателя той же песни?", o: ["Гомера", "Рифу", "Клеопатру"], a: 1,
+    e: "«…the self-same song that found a path / Through the sad heart of Ruth, when, sick for home…» — библейская жница, собирающая колосья на чужом поле.", l: "glossary.html?q=Ruth" },
+  { q: "Что возвращает поэта к себе в последней строфе?", o: ["Улетевшая птица", "Слово «forlorn»", "Первый луч света"], a: 1,
+    e: "«Forlorn! the very word is like a bell / To toll me back from thee to my sole self!» — видение разрушает собственное слово предыдущей строки.", l: "poem.html#s8" }
+];
+
+(function () {
+  var box = document.getElementById("quizBox");
+  var scoreEl = document.getElementById("score");
+  var fill = document.getElementById("scoreFill");
+  var answered = 0, right = 0;
+
+  box.innerHTML = Q.map(function (q, i) {
+    return '<div class="q rv" data-i="' + i + '">' +
+      '<span class="qn">Вопрос ' + (i + 1) + ' из ' + Q.length + '</span>' +
+      '<div class="qh">' + q.q + '</div>' +
+      '<div class="opts">' + q.o.map(function (o, j) {
+        return '<button data-o="' + j + '"><span>' + "ABC"[j] + '</span>' + o + '</button>';
+      }).join("") + '</div>' +
+      '<div class="explain">' + q.e + ' <a href="' + q.l + '" style="color:var(--gold)">смотреть в тексте →</a></div>' +
+      '</div>';
+  }).join("");
+
+  function paint() {
+    scoreEl.textContent = right + " / " + Q.length;
+    fill.style.width = (right / Q.length * 100) + "%";
+  }
+
+  box.querySelectorAll(".q").forEach(function (card) {
+    card.querySelectorAll(".opts button").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var i = +card.dataset.i, pick = +b.dataset.o;
+        if (card.dataset.done) return;
+        card.dataset.done = "1"; answered++;
+        if (pick === Q[i].a) { right++; b.classList.add("good"); }
+        else {
+          b.classList.add("bad");
+          card.querySelector('[data-o="' + Q[i].a + '"]').classList.add("good");
+        }
+        card.querySelectorAll(".opts button").forEach(function (x) { x.disabled = true; });
+        card.querySelector(".explain").classList.add("on");
+        paint();
+      });
+    });
+  });
+
+  document.getElementById("reset").addEventListener("click", function () {
+    answered = 0; right = 0;
+    box.querySelectorAll(".q").forEach(function (c) {
+      delete c.dataset.done;
+      c.querySelector(".explain").classList.remove("on");
+      c.querySelectorAll(".opts button").forEach(function (b) { b.disabled = false; b.classList.remove("good", "bad"); });
+    });
+    paint();
+    document.getElementById("quiz").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+
+  paint();
+
+  /* включение анимации появления для динамически вставленных блоков */
+  if ("IntersectionObserver" in window && window.Keats) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } });
+    }, { threshold: .1 });
+    box.querySelectorAll(".rv").forEach(function (e) { io.observe(e); });
+  } else {
+    box.querySelectorAll(".rv").forEach(function (e) { e.classList.add("in"); });
+  }
+})();
+</script>
+</body>
+</html>

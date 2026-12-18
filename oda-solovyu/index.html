@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="ru" data-theme="night">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ода соловью · Джон Китс, 1819 — читальное издание</title>
+<meta name="description" content="Полное читальное издание оды Джона Китса «Ode to a Nightingale»: текст подлинника, русский перевод, история создания, пошаговый разбор строф, словарь мифов и старинных слов.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Spectral:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="assets/keats.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E%F0%9F%8D%82%3C/text%3E%3C/svg%3E">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem("keats:theme"))}catch(e){}document.documentElement.setAttribute("data-theme",t||"night")})();</script>
+<style>
+  .hero-formula { display: flex; flex-wrap: wrap; gap: .6rem 1.4rem; font-family: var(--ff-ui); font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
+  .hero-formula b { color: var(--gold); font-weight: 700; }
+  .wave-card { display: grid; gap: 1rem; }
+  .wave { width: 100%; height: 96px; }
+  .wave path { fill: none; stroke: var(--gold); stroke-width: 1.4; vector-effect: non-scaling-stroke; }
+  .wave .ghost { stroke: var(--verd); opacity: .5; stroke-width: 1; }
+  .listen-row { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+  .resume { border: 1px solid var(--line-strong); border-radius: var(--r-m); padding: 1.1rem 1.2rem; display: flex; gap: 1rem; align-items: center; justify-content: space-between; background: var(--surface); }
+  .stanza-teaser { border: 1px solid var(--line); border-radius: var(--r-l); padding: clamp(1.6rem,4vw,3rem); background: var(--surface); position: relative; overflow: hidden; }
+  .stanza-teaser::before { content: "I"; position: absolute; right: -.2em; top: -.3em; font-family: var(--ff-display); font-size: 22rem; color: var(--fg); opacity: .04; line-height: 1; }
+  .stanza-teaser .ln { font-family: var(--ff-display); font-size: clamp(1.2rem, 2.4vw, 1.75rem); font-style: italic; line-height: 1.42; }
+  .howto { counter-reset: h; display: grid; gap: 0; }
+  .howto li { list-style: none; display: grid; grid-template-columns: 3.4rem 1fr; gap: 1.2rem; padding: 1.4rem 0; border-bottom: 1px solid var(--line); counter-increment: h; align-items: start; }
+  .howto li::before { content: counter(h, upper-roman); font-family: var(--ff-display); font-size: 1.9rem; color: var(--gold); opacity: .7; }
+  .howto h4 { font-size: 1.3rem; margin-bottom: .3rem; }
+  .howto p { margin: 0; color: var(--muted); font-size: .96rem; }
+  @media (max-width: 620px){ .howto li { grid-template-columns: 2.2rem 1fr; } }
+</style>
+</head>
+<body>
+
+<div class="ambient" aria-hidden="true">
+  <div class="amb-moon"></div>
+  <div class="amb-verd"></div>
+  <div class="amb-fog f1"></div>
+  <div class="amb-fog f2"></div>
+  <canvas class="motes"></canvas>
+  <div class="amb-trees"></div>
+  <div class="grain"></div>
+</div>
+
+<div class="page">
+
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="На главную">
+      <svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--gold)">
+        <path d="M9 31c1-9 8-15 17-15 4 0 7 1 9 4l7-3-5 6c2 3 1 6-1 9-3 4-10 6-18 6-5 0-8-2-9-7Z"/>
+        <path d="M20 27c4-4 10-4 13 0"/>
+        <path d="M9 31 2 33l8 2"/>
+        <circle cx="31" cy="21" r="1" fill="currentColor" stroke="none"/>
+      </svg>
+      <span class="brand-txt"><b>Ода соловью</b><small>Keats · 1819</small></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="poem.html">Поэма</a>
+      <a href="translation.html">Перевод</a>
+      <a href="background.html">История</a>
+      <a href="analysis.html">Разбор</a>
+      <a href="glossary.html">Словарь</a>
+      <a href="keats.html">Китс</a>
+      <a href="legacy.html">Наследие</a>
+    </nav>
+    <div class="tools">
+      <button class="tool" data-bird title="Голос соловья" aria-label="Голос соловья"><i class="fa-solid fa-dove"></i></button>
+      <button class="tool" data-theme-toggle title="Сменить тему" aria-label="Сменить тему"><i class="fa-solid fa-moon"></i></button>
+      <button class="tool burger" data-nav-toggle aria-expanded="false" aria-label="Меню"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ГЕРОЙ: ночь в Гемпстеде -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="hero-by">Hampstead · май 1819 · под сливой</p>
+        <h1 class="hero-title">Ода<span class="l2"> соловью</span></h1>
+        <p class="hero-excerpt">
+          My heart aches, and a drowsy numbness pains<br>
+          My sense, as though of hemlock I had drunk…
+        </p>
+        <p class="lede">Восемь строф, восемьдесят строк, одна ночь. Китс слушает птицу в темноте и за двадцать строк успевает пожелать смерти, вспорхнуть на «невесомых крылах поэзии», побывать у Рифи на чужом поле и вернуться к себе — <b>«пробуждаюсь я или сплю?»</b></p>
+        <div class="listen-row" style="margin-top:2rem">
+          <a class="btn btn--solid" href="poem.html"><span>Начать чтение</span> <i class="fa-solid fa-arrow-right-long"></i></a>
+          <button class="btn btn--ghost" data-bird><span>Соловей</span> <i class="fa-solid fa-wave-square"></i></button>
+        </div>
+        <div class="hero-formula" style="margin-top:2.2rem">
+          <span>форма: <b>ода</b></span>
+          <span>строфа: <b>10 строк</b></span>
+          <span>размер: <b>5-стопный ямб</b></span>
+          <span>рифма: <b>ABABCDECDE</b></span>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <div class="glow"></div>
+        <div class="frame kb">
+          <img src="images/nightingale-hero.jpg" alt="Соловей на буковой ветви в лунном свете">
+        </div>
+        <div class="stamp">
+          <span>первая публикация</span><b style="font-size:1.05rem;line-height:1.25">Annals of the Fine Arts<br>июль 1819</b>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- бегущая строка -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Fade far away, dissolve, and quite forget</span>
+      <span>tender is the night</span>
+      <span>Where youth grows pale, and spectre-thin, and dies</span>
+      <span>Thou wast not born for death, immortal Bird!</span>
+      <span>in faery lands forlorn</span>
+      <span>Fled is that music:—Do I wake or sleep?</span>
+    </div>
+  </div>
+
+  <!-- СТРОФА I -->
+  <section class="blk">
+    <div class="wrap">
+      <div class="sec-hd rv">
+        <div>
+          <p class="eyebrow">Строфа первая</p>
+          <h2 class="h-l">Отравление благом</h2>
+        </div>
+        <p class="small" style="max-width:26ch">Ода начинается не с восторга, а с онемения: слишком много счастья сразу.</p>
+      </div>
+
+      <div class="split" style="align-items:center">
+        <div class="stanza-teaser rv">
+          <div class="lines" style="font-family:var(--ff-display)">
+            <span class="ln">My heart aches, and a drowsy numbness pains</span>
+            <span class="ln b">My sense, as though of hemlock I had drunk,</span>
+            <span class="ln">Or emptied some dull opiate to the drains</span>
+            <span class="ln b">One minute past, and Lethe-wards had sunk:</span>
+            <span class="ln">’Tis not through envy of thy happy lot,</span>
+            <span class="ln b">But being too happy in thine happiness,—</span>
+            <span class="ln">That thou, light-wingèd Dryad of the trees,</span>
+            <span class="ln c">In some melodious plot</span>
+            <span class="ln">Of beechen green, and shadows numberless,</span>
+            <span class="ln b">Singest of summer in full-throated ease.</span>
+          </div>
+          <div style="margin-top:1.8rem;display:flex;gap:.8rem;flex-wrap:wrap">
+            <a class="chip" href="analysis.html#st-1"><i class="fa-solid fa-magnifying-glass-plus"></i> Разбор строфы</a>
+            <a class="chip" href="glossary.html?q=Lethe">Лета · словарь</a>
+            <a class="chip" href="glossary.html?q=Dryad">Дриада · словарь</a>
+          </div>
+        </div>
+
+        <div class="rv rv-d2">
+          <figure class="fig">
+            <div class="kb"><img src="images/plum-tree.jpg" alt="Слива у окна коттеджа в сумерках" style="aspect-ratio:3/4;object-fit:cover"></div>
+            <figcaption>Сливовое дерево в саду Уэнтворт-плейс, под которым, по свидетельству Чарлза Брауна, Китс любил сидеть в тени. Оно стоит до сих пор.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- РАЗДЕЛЫ -->
+  <section class="blk" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-hd rv">
+        <div>
+          <p class="eyebrow">Содержание издания</p>
+          <h2 class="h-l">Семь комнат одного дома</h2>
+        </div>
+        <p class="small" style="max-width:28ch">Можно идти по порядку — от текста к судьбе поэта. Можно сразу туда, где больнее.</p>
+      </div>
+
+      <div class="grid-cards">
+        <a class="tile c-a rv" href="poem.html">
+          <div class="tile-in">
+            <h3>Поэма</h3>
+            <p>Подлинник целиком, с построчными примечаниями, параллельным переводом, чтением вслух и настройкой колонки.</p>
+            <span class="go">Читать <i class="fa-solid fa-arrow-right-long"></i></span>
+          </div>
+        </a>
+        <a class="tile c-b rv rv-d1" href="translation.html">
+          <div class="tile-in">
+            <h3>Перевод</h3>
+            <p>Русский текст белым стихом, строфа за строфой, с заметками переводчика о том, что пришлось потерять.</p>
+            <span class="go">Читать <i class="fa-solid fa-arrow-right-long"></i></span>
+          </div>
+        </a>
+        <a class="tile c-c rv" href="background.html">
+          <div class="tile-in"><h3>История</h3><p>Лондон, долг, чахотка, Фанни и ночь в мае 1819-го.</p><span class="go">Открыть <i class="fa-solid fa-arrow-right-long"></i></span></div>
+        </a>
+        <a class="tile c-d rv rv-d1" href="analysis.html">
+          <div class="tile-in"><h3>Разбор</h3><p>Строфа за строфой: ритм, звуки, повороты мысли.</p><span class="go">Открыть <i class="fa-solid fa-arrow-right-long"></i></span></div>
+        </a>
+        <a class="tile c-e rv rv-d2" href="glossary.html">
+          <div class="tile-in"><h3>Словарь</h3><p>мифы, слова, реалии — 30 справок.</p><span class="go">Открыть <i class="fa-solid fa-arrow-right-long"></i></span></div>
+        </a>
+        <a class="tile c-a rv" href="keats.html">
+          <div class="tile-in"><h3>Джон Китс</h3><p>Двадцать пять лет: аптекарский ученик, хирург, поэт, могила «написанного на воде».</p><span class="go">Открыть <i class="fa-solid fa-arrow-right-long"></i></span></div>
+        </a>
+        <a class="tile c-b rv rv-d1" href="legacy.html">
+          <div class="tile-in"><h3>Наследие</h3><p>Пять од одной весны, «Tender Is the Night», джаз, космос и соловьиное пение.</p><span class="go">Открыть <i class="fa-solid fa-arrow-right-long"></i></span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- КАК ЧИТАТЬ -->
+  <section class="blk" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-hd rv">
+        <div><p class="eyebrow">Инструкция</p><h2 class="h-l">Как устроено чтение</h2></div>
+      </div>
+      <ul class="howto">
+        <li class="rv"><div><h4>Три режима колонки</h4><p>Только подлинник, только перевод или обе строки рядом — переключаются в шапке читалки, размер шрифта и интерлиньяж тоже.</p></div></li>
+        <li class="rv rv-d1"><div><h4>Заметки на месте</h4><p>Номера при строках раскрывают справку под строфой: миф, этимология, вариант чтения. Ни одного модального окна.</p></div></li>
+        <li class="rv rv-d2"><div><h4>Чтение вслух и голос соловья</h4><p>Кнопка «вслух» ведёт строфу за строфой и подсвечивает строки. Кнопка с птицей воспроизводит синтезированный в браузере соловьиный напев.</p></div></li>
+        <li class="rv rv-d3"><div><h4>Ночь и пергамент</h4><p>Две темы, запоминаемые между страницами. Ночью — лунный фон и взвесь; днём — тёплая бумага и чёрный шрифт.</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ЦИФРЫ + ПРОДОЛЖИТЬ -->
+  <section class="blk" style="padding-top:0">
+    <div class="wrap">
+      <div class="stat-row rv" style="align-items:flex-end">
+        <div class="stat"><b data-count="8">0</b><span>строф</span></div>
+        <div class="stat"><b data-count="80">0</b><span>строк</span></div>
+        <div class="stat"><b data-count="3">0</b><span>стопы в короткой восьмой строке</span></div>
+        <div class="stat"><b data-count="5">0</b><span>ударений в остальных</span></div>
+        <div class="stat"><b>1819</b><span>год создания</span></div>
+        <div class="stat"><b>25</b><span>лет поэту</span></div>
+      </div>
+
+      <div class="split" style="margin-top:3rem;align-items:center">
+        <div class="rv">
+          <p class="eyebrow">Ночь в Гемпстеде</p>
+          <h2 class="h-m">«Он вышел в сад и сел под сливовое дерево…»</h2>
+          <p class="lede" style="margin-top:1rem">Сосед Чарлз Браун позже вспоминал, как Китс, слушавший ночью соловья, долго не мог расстаться с песней и унёс строки домой — буквально, лист за листом, чтобы свести их в одну оду.</p>
+          <a class="btn" style="margin-top:1.4rem" href="background.html"><span>Как это было</span> <i class="fa-solid fa-arrow-right-long"></i></a>
+        </div>
+        <div class="rv rv-d2">
+          <div class="card wave-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem">
+              <span class="tag-line">Осциллограмма напева</span>
+              <span class="small">Luscinia megarhynchos</span>
+            </div>
+            <svg class="wave" viewBox="0 0 300 96" preserveAspectRatio="none" aria-hidden="true">
+              <path class="ghost" id="waveGhost" d=""></path>
+              <path id="waveLive" d=""></path>
+            </svg>
+            <div class="listen-row">
+              <button class="chip" data-bird><i class="fa-solid fa-play"></i> Соловей в браузере</button>
+              <span class="small">синтез: свист + трель + глиссандо</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="resume" class="resume rv" style="margin-top:2.6rem" hidden>
+        <div>
+          <p class="tag-line">Вы остановились на</p>
+          <p style="margin:.3rem 0 0;font-family:var(--ff-display);font-size:1.35rem" id="resumeTxt">—</p>
+        </div>
+        <a class="btn btn--solid" id="resumeLink" href="poem.html"><span>Продолжить</span> <i class="fa-solid fa-bookmark"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="next-strip">
+      <a class="rv" href="poem.html"><span>Раздел 01</span><b>Текст подлинника</b></a>
+      <a class="rv rv-d1" href="translation.html"><span>Раздел 02</span><b>Русский перевод</b></a>
+      <a class="rv rv-d2" href="analysis.html"><span>Раздел 03</span><b>Разбор по строфам</b></a>
+    </div>
+  </div>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>Ода соловью</h4>
+        <p class="small" style="max-width:44ch">Читальное издание стихотворения Джона Китса: подлинник (общественное достояние), русский перевод, комментарий, история текста и судьба поэта.</p>
+      </div>
+      <div>
+        <h4>Разделы</h4>
+        <ul>
+          <li><a href="poem.html">Поэма</a></li>
+          <li><a href="translation.html">Перевод</a></li>
+          <li><a href="background.html">История создания</a></li>
+          <li><a href="analysis.html">Разбор</a></li>
+          <li><a href="glossary.html">Словарь</a></li>
+          <li><a href="keats.html">Джон Китс</a></li>
+          <li><a href="legacy.html">Наследие</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Источники текста</h4>
+        <ul>
+          <li>Annals of the Fine Arts, 1819</li>
+          <li>Lamia, Isabella… , 1820</li>
+          <li>Wikisource · Complete Poetical Works</li>
+          <li>Life, Letters, and Journals (Brown, 1848)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>© Издание подготовлено для чтения. Текст Китса — общественное достояние.</span>
+      <span>«Nothing is real but the word. The word is all we have.» — John Keats, 1819</span>
+    </div>
+  </div>
+</footer>
+
+</div><!-- /page -->
+
+<script src="assets/keats.js" defer></script>
+<script defer>
+  window.addEventListener("DOMContentLoaded", function () {
+    /* волна: статичная + живая */
+    var ghost = document.getElementById("waveGhost");
+    var live = document.getElementById("waveLive");
+    function make(amp, freq, phase, y) {
+      var d = "M0," + y;
+      for (var x = 0; x <= 300; x += 3) {
+        var env = Math.sin((x / 300) * Math.PI);
+        var v = y + Math.sin((x * freq) + phase) * amp * env + Math.sin(x * 0.4 + phase) * amp * 0.25 * env;
+        d += " L" + x + "," + v.toFixed(1);
+      }
+      return d;
+    }
+    if (ghost) ghost.setAttribute("d", make(16, 0.19, 2.1, 48));
+    var t = 0, raf = null;
+    function loop() {
+      t += 0.05;
+      if (live) live.setAttribute("d", make(22, 0.24, t, 48));
+      raf = requestAnimationFrame(loop);
+    }
+    if (live && !window.Keats.reduce) loop(); else if (live) live.setAttribute("d", make(22, 0.24, 0, 48));
+    document.addEventListener("click", function (e) {
+      if (e.target.closest("[data-bird]")) { /* волна усилится сама */ }
+    });
+
+    /* продолжить чтение */
+    var last = window.Keats.store.get("last", null);
+    if (last && last.id) {
+      var box = document.getElementById("resume");
+      var txt = document.getElementById("resumeTxt");
+      var link = document.getElementById("resumeLink");
+      txt.textContent = "строфа " + (last.rn || last.id) + " · " + (last.first || "Ode to a Nightingale");
+      link.href = "poem.html" + (last.id ? "#" + last.id : "");
+      box.hidden = false;
+    }
+  });
+</script>
+</body>
+</html>

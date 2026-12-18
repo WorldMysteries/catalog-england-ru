@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="ru" data-theme="night">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ode to a Nightingale — полный текст с примечаниями · Джон Китс</title>
+<meta name="description" content="«Ода соловью» Джона Китса целиком: восемь строф подлинника, параллельный русский перевод, построчные примечания, чтение вслух, настройка колонки.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Spectral:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="assets/keats.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E%F0%9F%8D%82%3C/text%3E%3C/svg%3E">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem("keats:theme"))}catch(e){}document.documentElement.setAttribute("data-theme",t||"night")})();</script>
+<style>
+  .poem-top { padding: clamp(2.4rem,6vh,4rem) 0 1.4rem; }
+  .poem-top .meta { display: flex; flex-wrap: wrap; gap: 1.6rem 2.4rem; margin-top: 1.6rem; padding-top: 1.4rem; border-top: 1px solid var(--line); }
+  .poem-top .meta div span { display: block; font-family: var(--ff-ui); font-size: .62rem; letter-spacing: .24em; text-transform: uppercase; color: var(--muted); margin-bottom: .3rem; }
+  .poem-top .meta div b { font-family: var(--ff-display); font-size: 1.15rem; font-weight: 600; }
+  .tip {
+    position: fixed; z-index: 90; max-width: 24rem; padding: .85rem 1rem; border-radius: var(--r-m);
+    background: var(--bg-2); border: 1px solid var(--line-strong); box-shadow: var(--shadow);
+    font-size: .9rem; line-height: 1.55; color: var(--fg-2); opacity: 0; transform: translateY(6px);
+    pointer-events: none; transition: opacity .25s, transform .25s var(--ease);
+  }
+  .tip.on { opacity: 1; transform: none; }
+  .tip b { display: block; font-family: var(--ff-ui); font-size: .62rem; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); margin-bottom: .3rem; }
+  .end-mark { display: flex; align-items: center; gap: 1.2rem; margin: 3rem 0; }
+  .end-mark span { font-family: var(--ff-display); font-style: italic; color: var(--muted); white-space: nowrap; }
+  .end-mark i { flex: 1; height: 1px; background: var(--line); }
+  .legend { display: grid; gap: .6rem; grid-template-columns: repeat(auto-fit,minmax(210px,1fr)); font-size: .9rem; color: var(--muted); }
+  .legend b { color: var(--fg); font-family: var(--ff-ui); font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; }
+</style>
+</head>
+<body>
+
+<div class="ambient" aria-hidden="true">
+  <div class="amb-moon"></div><div class="amb-verd"></div>
+  <div class="amb-fog f1"></div><canvas class="motes"></canvas>
+  <div class="amb-trees"></div><div class="grain"></div>
+</div>
+
+<div class="page">
+
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="На главную">
+      <svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--gold)">
+        <path d="M9 31c1-9 8-15 17-15 4 0 7 1 9 4l7-3-5 6c2 3 1 6-1 9-3 4-10 6-18 6-5 0-8-2-9-7Z"/>
+        <path d="M20 27c4-4 10-4 13 0"/><path d="M9 31 2 33l8 2"/>
+        <circle cx="31" cy="21" r="1" fill="currentColor" stroke="none"/>
+      </svg>
+      <span class="brand-txt"><b>Ода соловью</b><small>Keats · 1819</small></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="poem.html" aria-current="page">Поэма</a>
+      <a href="translation.html">Перевод</a>
+      <a href="background.html">История</a>
+      <a href="analysis.html">Разбор</a>
+      <a href="glossary.html">Словарь</a>
+      <a href="keats.html">Китс</a>
+      <a href="legacy.html">Наследие</a>
+    </nav>
+    <div class="tools">
+      <button class="tool" data-bird title="Голос соловья" aria-label="Голос соловья"><i class="fa-solid fa-dove"></i></button>
+      <button class="tool" data-theme-toggle title="Сменить тему" aria-label="Сменить тему"><i class="fa-solid fa-moon"></i></button>
+      <button class="tool burger" data-nav-toggle aria-expanded="false" aria-label="Меню"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<!-- панель читалки -->
+<div class="reader-head">
+  <div class="head-in">
+    <div class="seg" role="group" aria-label="Режим текста">
+      <button data-mode="en" aria-pressed="true">Подлинник</button>
+      <button data-mode="ru" aria-pressed="false">Перевод</button>
+      <button data-mode="parallel" aria-pressed="false">Рядом</button>
+    </div>
+    <div class="reader-tools">
+      <div class="fsctl" role="group" aria-label="Размер шрифта">
+        <button data-fs="-" aria-label="Меньше">A−</button><span id="fsVal">100%</span><button data-fs="+" aria-label="Больше">A+</button>
+      </div>
+      <div class="fsctl" role="group" aria-label="Интервал между строк">
+        <button data-lh="-" aria-label="Плотнее"><i class="fa-solid fa-minus"></i></button><span id="lhVal">1.95</span><button data-lh="+" aria-label="Просторнее"><i class="fa-solid fa-plus"></i></button>
+      </div>
+      <button class="tool" data-notes-all title="Показать все примечания" aria-label="Показать все примечания"><i class="fa-solid fa-circle-info"></i></button>
+      <button class="tool" data-speak-all title="Читать вслух" aria-label="Читать вслух"><i class="fa-solid fa-volume-high"></i></button>
+    </div>
+  </div>
+</div>
+
+<main>
+  <section class="poem-top">
+    <div class="wrap">
+      <p class="crumb"><a href="index.html">Издание</a> · Поэма · Ode to a Nightingale</p>
+      <h1 class="h-l">Ode to a Nightingale</h1>
+      <p class="lede" style="max-width:52ch">Джон Китс, май 1819, Уэнтворт-плейс, Хемпстед. Восемь строф по десять строк; восьмая строка каждой строфы — трёхстопная, она обрывает фразу, как соловья песня обрывает тишину.</p>
+      <div class="meta">
+        <div><span>Автор</span><b>John Keats, 1795–1821</b></div>
+        <div><span>Написано</span><b>май 1819</b></div>
+        <div><span>Впервые</span><b>Annals of the Fine Arts, июль 1819</b></div>
+        <div><span>Книга</span><b>Lamia, Isabella … and Other Poems, 1820</b></div>
+        <div><span>Язык</span><b>английский · перевод: русский</b></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <article class="reader" id="reader" data-mode="en">
+
+      <aside class="rail" aria-label="Указатель строф">
+        <ol>
+          <li><a href="#s1" data-rn="I"><i></i>I</a></li>
+          <li><a href="#s2" data-rn="II"><i></i>II</a></li>
+          <li><a href="#s3" data-rn="III"><i></i>III</a></li>
+          <li><a href="#s4" data-rn="IV"><i></i>IV</a></li>
+          <li><a href="#s5" data-rn="V"><i></i>V</a></li>
+          <li><a href="#s6" data-rn="VI"><i></i>VI</a></li>
+          <li><a href="#s7" data-rn="VII"><i></i>VII</a></li>
+          <li><a href="#s8" data-rn="VIII"><i></i>VIII</a></li>
+        </ol>
+        <p class="small" style="margin-top:1.4rem;font-family:var(--ff-ui);font-size:.62rem;letter-spacing:.2em;text-transform:uppercase">строфа<br>из восьми</p>
+      </aside>
+
+      <div class="stanzas">
+
+        <!-- I -->
+        <section class="stanza rv" id="s1" data-rn="I" data-first="My heart aches">
+          <div class="stanza-hd"><span class="rn">I</span><span class="ttl">Слишком много счастья</span><span class="rule"></span></div>
+          <div class="orig"><div class="lines">
+            <span class="ln">My heart aches, and a drowsy numbness pains<span class="sup" data-note="Ноет не от горя: онемение — телесная цена избытка радости. Китс начинает оду с диагноза, а не с восторга.">1</span></span>
+            <span class="ln b">My sense, as though of hemlock I had drunk,</span>
+            <span class="ln">Or emptied some dull opiate to the drains<span class="sup" data-note="«to the drains» — до осадка, до последней капли; dull — тупой, вялый: наркотик у Китса не возвышает, а оглупляет.">2</span></span>
+            <span class="ln b">One minute past, and Lethe-wards had sunk:<span class="sup" data-note="Лета — река забвения в аиде. Направление движения уже задано: вниз и в темноту.">3</span></span>
+            <span class="ln">’Tis not through envy of thy happy lot,</span>
+            <span class="ln b">But being too happy in thine happiness,—<span class="sup" data-note="Тавтология «happy in thine happiness» — сознательная перегрузка: чувство, которое перестало различать себя.">4</span></span>
+            <span class="ln">That thou, light-wingèd Dryad of the trees,<span class="sup" data-note="Дриада — нимфа дерева; «легкокрылая» смешивает птицу и древесный дух. Заодно вспоминается миф о Филомеле, превращённой в соловья.">5</span></span>
+            <span class="ln c">In some melodious plot</span>
+            <span class="ln">Of beechen green, and shadows numberless,</span>
+            <span class="ln b">Singest of summer in full-throated ease.<span class="sup" data-note="«full-throated ease» — во всю глотку, свободно: единственный в оде образ абсолютно здорового существа.">6</span></span>
+          </div></div>
+          <div class="trans"><div class="lines">
+            <span class="ln">Болит сердце, и дремная истома</span>
+            <span class="ln b">Смысл затуманила — будто я выпил</span>
+            <span class="ln">Цикуты, иль тупого зелья до дна</span>
+            <span class="ln b">Минуту назад — и в Летову мглу канул.</span>
+            <span class="ln">Не от зависти к счастливому жребию —</span>
+            <span class="ln b">Счастьем твоего счастья убитый: ты, дриада,</span>
+            <span class="ln">Легкокрылая, в певучем затоне,</span>
+            <span class="ln c">Где букова зелень,</span>
+            <span class="ln">Где тени без счёта, — летишь и поёшь</span>
+            <span class="ln b">О лете, во всю полную грудь, не таясь.</span>
+          </div></div>
+          <div class="stanza-aside">
+            <button class="chip" data-notes-toggle><i class="fa-solid fa-feather"></i> Примечания · 6</button>
+            <button class="chip" data-speak><i class="fa-solid fa-play"></i> Вслух</button>
+            <a class="chip" href="glossary.html?q=Lethe">Лета</a>
+            <a class="chip" href="analysis.html#st-1">Разбор строфы</a>
+          </div>
+          <div class="note-box" hidden></div>
+        </section>
+
+        <!-- II -->
+        <section class="stanza rv" id="s2" data-rn="II" data-first="O, for a draught">
+          <div class="stanza-hd"><span class="rn">II</span><span class="ttl">Кубок юга</span><span class="rule"></span></div>
+          <div class="orig"><div class="lines">
+            <span class="ln">O, for a draught of vintage! that hath been<span class="sup" data-note="Vintage — выдержанное вино; draught — глоток, а заодно и «тяга», поток воздуха. Вся строфа построена как восклицание желания: «O for…» повторяется дважды.">1</span></span>
+            <span class="ln b">Cool’d a long age in the deep-delved earth,</span>
+            <span class="ln">Tasting of Flora and the country green,</span>
+            <span class="ln b">Dance, and Provençal song, and sunburnt mirth!<span class="sup" data-note="Прованс — страна трубадуров: вино здесь одновременно и книга стихов. «sunburnt mirth» — загорелое веселье, редкий случай, когда прилагательное относится к чувству.">2</span></span>
+            <span class="ln">O for a beaker full of the warm South,</span>
+            <span class="ln b">Full of the true, the blushful Hippocrene,<span class="sup" data-note="Иппокрена — источник на Геликоне, пробитый копытом Пегаса; вода его даёт поэтический дар. Настоящее вино оказывается поэзией.">3</span></span>
+            <span class="ln">With beaded bubbles winking at the brim,<span class="sup" data-note="Знаменитая по звуку строка: ряд коротких ступеней и скопление согласных «b» — пена на краю бокала произнесена ртом, а не описана.">4</span></span>
+            <span class="ln c">And purple-stained mouth;</span>
+            <span class="ln">That I might drink, and leave the world unseen,<span class="sup" data-note="«leave the world unseen» — уйти, не простившись, но и: оставить мир невидимым, т. е. уйти от зрения в слух.">5</span></span>
+            <span class="ln b">And with thee fade away into the forest dim:<span class="sup" data-note="«Fade away» — в английском XIX века вежливый синоним умереть. Желание выпить немедленно граничит с желанием умереть.">6</span></span>
+          </div></div>
+          <div class="trans"><div class="lines">
+            <span class="ln">О, глоток того вина, которое</span>
+            <span class="ln b">Века холодило в глубокой земле,</span>
+            <span class="ln">Со вкусом Флоры, зелёных полей,</span>
+            <span class="ln b">Плясок, провансальских песен и солнца!</span>
+            <span class="ln">О, полный кубок тёплого юга,</span>
+            <span class="ln b">Подлинной, румяной воды Иппокрены,</span>
+            <span class="ln">Где бусины пузырьков подмигивают у края</span>
+            <span class="ln c">И пурпур на устах; —</span>
+            <span class="ln">Чтоб я выпил и мир оставил невидимым</span>
+            <span class="ln b">И с тобой растаял в темнеющем бору.</span>
+          </div></div>
+          <div class="stanza-aside">
+            <button class="chip" data-notes-toggle><i class="fa-solid fa-feather"></i> Примечания · 6</button>
+            <button class="chip" data-speak><i class="fa-solid fa-play"></i> Вслух</button>
+            <a class="chip" href="glossary.html?q=Hippocrene">Иппокрена</a>
+            <a class="chip" href="analysis.html#st-2">Разбор строфы</a>
+          </div>
+          <div class="note-box" hidden></div>
+        </section>
+
+        <!-- III -->
+        <section class="stanza rv" id="s3" data-rn="III" data-first="Fade far away">
+          <div class="stanza-hd"><span class="rn">III</span><span class="ttl">Там, где люди стонут</span><span class="rule"></span></div>
+          <div class="orig"><div class="lines">
+            <span class="ln">Fade far away, dissolve, and quite forget<span class="sup" data-note="Глаголы усиливаются: fade → dissolve → quite forget. «Quite» — до конца, совсем.">1</span></span>
+            <span class="ln b">What thou among the leaves hast never known,</span>
+            <span class="ln">The weariness, the fever, and the fret<span class="sup" data-note="Три «f» подряд — f-аллитерация. «Fever» для читателя 1819 года почти автоматически значило чахотку.">2</span></span>
+            <span class="ln b">Here, where men sit and hear each other groan;</span>
+            <span class="ln">Where palsy shakes a few, sad, last gray hairs,<span class="sup" data-note="Паралич трясёт последние седые волосы: старость показана механикой, почти неприлично.">3</span></span>
+            <span class="ln b">Where youth grows pale, and spectre-thin, and dies;<span class="sup" data-note="Самая автобиографичная строка оды: Китсу 25, брат Том умер в 1818-м от чахотки; болезнь делает юное тело призрачно-тонким.">4</span></span>
+            <span class="ln">Where but to think is to be full of sorrow</span>
+            <span class="ln c">And leaden-eyed despairs,<span class="sup" data-note="«свинцооглазые» отчаяния — взгляд, придавленный собственным весом; мысль здесь не возвышает, а тяжелеет.">5</span></span>
+            <span class="ln">Where Beauty cannot keep her lustrous eyes,</span>
+            <span class="ln b">Or new Love pant them out beyond the stage.<span class="sup" data-note="Красота не удержит своих блестящих глаз, а зарождающейся Любви их не пережить — «beyond the stage»: дальше подмостков жизни.">6</span></span>
+          </div></div>
+          <div class="trans"><div class="lines">
+            <span class="ln">Уйти далеко, растаять, совсем позабыть</span>
+            <span class="ln b">То, чего ты меж листьев не знал никогда:</span>
+            <span class="ln">Усталость, и жар, и напрасную тревогу —</span>
+            <span class="ln b">Там, где люди сидят и слышат стон друг друга;</span>
+            <span class="ln">Где паралич трясёт последние седые волосы,</span>
+            <span class="ln b">Где юноша белеет, худеет тенью и умирает;</span>
+            <span class="ln">Где стоит подумать — и полон печали</span>
+            <span class="ln c">Свинцовоглазой тоски;</span>
+            <span class="ln">Где Красота не сбережёт своих блестящих глаз</span>
+            <span class="ln b">И новой Любви их не пережить за кулисы.</span>
+          </div></div>
+          <div class="stanza-aside">
+            <button class="chip" data-notes-toggle><i class="fa-solid fa-feather"></i> Примечания · 6</button>
+            <button class="chip" data-speak><i class="fa-solid fa-play"></i> Вслух</button>
+            <a class="chip" href="analysis.html#st-3">Разбор строфы</a>
+          </div>
+          <div class="note-box" hidden></div>
+        </section>
+
+        <!-- IV -->
+        <section class="stanza rv" id="s4" data-rn="IV" data-first="Away! away!">
+          <div class="stanza-hd"><span class="rn">IV</span><span class="ttl">Невесомые крылья</span><span class="rule"></span></div>
+          <div class="orig"><div class="lines">
+            <span class="ln">Away! away! for I will fly to thee,<span class="sup" data-note="Повтор глагола — решение принято; раньше были «о, если бы», теперь — «я полечу».">1</span></span>
+            <span class="ln b">Not charioted by Bacchus and his pards,<span class="sup" data-note="Вакх и его «pards» (товарищи, сатиры и менады) — то есть вино, о котором просил во II строфе, отвергнуто.">2</span></span>
+            <span class="ln">But on the viewless wings of Poesy,<span class="sup" data-note="«Viewless» — невидимые: крылья, которых не видно, потому что не видно и полёта. Отрицание зрения становится у Китса способом видеть точнее.">3</span></span>
+            <span class="ln b">Though the dull brain perplexes and retards:</span>
+            <span class="ln">Already with thee! tender is the night,<span class="sup" data-note="Всего два слова — и перелёт состоялся. «Tender is the night» — нежное; заглавие романа Фицджеральда взято именно отсюда.">4</span></span>
+            <span class="ln b">And haply the Queen-Moon is on her throne,<span class="sup" data-note="Луна-королева — елизаветинский образ (Сидни, Спенсер); «haply» — быть может: даже фантазия у Китса сомневается.">5</span></span>
+            <span class="ln">Cluster’d around by all her starry Fays;</span>
+            <span class="ln c">But here there is no light,</span>
+            <span class="ln">Save what from heaven is with the breezes blown<span class="sup" data-note="Единственный свет здесь — тот, что наветрен; зрение отключено, обостряются слух и обоняние.">6</span></span>
+            <span class="ln b">Through verdurous glooms and winding mossy ways.<span class="sup" data-note="«verdurous glooms» — зелёные мглы: редкое слово gloom в значении «роща», а не «уныние».">7</span></span>
+          </div></div>
+          <div class="trans"><div class="lines">
+            <span class="ln">Долой, долой! я полечу к тебе</span>
+            <span class="ln b">Не в колеснице Вакха и его товарищей,</span>
+            <span class="ln">А на невидимых крылах Поэзии, —</span>
+            <span class="ln b">Хотя тупой ум мучит и медлит.</span>
+            <span class="ln">Уже я с тобой! <em class="term" id="liveLine">нежна ночь,</em></span>
+            <span class="ln b">И, может быть, королева-Луна на троне</span>
+            <span class="ln">В окруженьи всех своих звёздных фей;</span>
+            <span class="ln c">Только здесь нет света,</span>
+            <span class="ln">Кроме того, что с неба приносит ветер</span>
+            <span class="ln b">Сквозь зелёные мглы и мох на тропах.</span>
+          </div></div>
+          <div class="stanza-aside">
+            <button class="chip" data-notes-toggle><i class="fa-solid fa-feather"></i> Примечания · 7</button>
+            <button class="chip" data-speak><i class="fa-solid fa-play"></i> Вслух</button>
+            <a class="chip" href="glossary.html?q=Bacchus">Вакх</a>
+            <a class="chip" href="analysis.html#st-4">Разбор строфы</a>
+          </div>
+          <div class="note-box" hidden></div>
+        </section>
+
+        <!-- V -->
+        <section class="stanza rv" id="s5" data-rn="V" data-first="I cannot see">
+          <div class="stanza-hd"><span class="rn">V</span><span class="ttl">Угаданное в темноте</span><span class="rule"></span></div>
+          <div class="orig"><div class="lines">
+            <span class="ln">I cannot see what flowers are at my feet,<span class="sup" data-note="Прямое отрицание зрения: строфа — каталог того, чего не видно.">1</span></span>
+            <span class="ln b">Nor what soft incense hangs upon the boughs,</span>
+            <span class="ln">But, in embalmed darkness, guess each sweet<span class="sup" data-note="«Embalmed» — умащённая, забальзамированная: тьма одновременно сладка и погребальна, как египетская гробница.">2</span></span>
+            <span class="ln b">Wherewith the seasonable month endows</span>
+            <span class="ln">The grass, the thicket, and the fruit-tree wild;</span>
+            <span class="ln b">White hawthorn, and the pastoral eglantine;<span class="sup" data-note="Боярышник и шиповник — май, пастушеская поэзия, «Как вам это понравится»: у Китса Шекспир всегда под рукой.">3</span></span>
+            <span class="ln">Fast fading violets cover’d up in leaves;</span>
+            <span class="ln c">And mid-May’s eldest child,</span>
+            <span class="ln">The coming musk-rose, full of dewy wine,<span class="sup" data-note="Мускусная роза, полная «росного вина» — мёд/опьянение в капле росы; на этом запахе строфа доходит до своей полноты.">4</span></span>
+            <span class="ln b">The murmurous haunt of flies on summer eves.<span class="sup" data-note="«murmurous haunt» — гудное пристанище; та же аллитерация, что в «Гипериионе» и в «Сочельнике».">5</span></span>
+          </div></div>
+          <div class="trans"><div class="lines">
+            <span class="ln">Не вижу, какие цветы у моих ног,</span>
+            <span class="ln b">Ни какое мягкое куренье висит на ветвях,</span>
+            <span class="ln">Но в умащённой тьме угадываю сладость,</span>
+            <span class="ln b">Которой щедрый месяц наделяет</span>
+            <span class="ln">Траву, и куст, и дикое плодовое дерево:</span>
+            <span class="ln b">Белый боярышник, пастушью шиповницу,</span>
+            <span class="ln">Фиалки, быстро вялые под листвой,</span>
+            <span class="ln c">И средины мая первенца —</span>
+            <span class="ln">Грядущую мускусную розу, полную росного вина,</span>
+            <span class="ln b">Гудное пристанище мух летних вечеров.</span>
+          </div></div>
+          <div class="stanza-aside">
+            <button class="chip" data-notes-toggle><i class="fa-solid fa-feather"></i> Примечания · 5</button>
+            <button class="chip" data-speak><i class="fa-solid fa-play"></i> Вслух</button>
+            <a class="chip" href="glossary.html?q=eglantine">Шиповник</a>
+            <a class="chip" href="analysis.html#st-5">Разбор строфы</a>
+          </div>
+          <div class="note-box" hidden></div>
+        </section>
+
+        <!-- VI -->
+        <section class="stanza rv" id="s6" data-rn="VI" data-first="Darkling I listen">
+          <div class="stanza-hd"><span class="rn">VI</span><span class="ttl">Наполовину влюблён в смерть</span><span class="rule"></span></div>
+          <div class="orig"><div class="lines">
+            <span class="ln">Darkling I listen; and, for many a time<span class="sup" data-note="«Darkling» — одним словом: во мраке.наречие Мильтона («Paradise Lost») и Грея.">1</span></span>
+            <span class="ln b">I have been half in love with easeful Death,<span class="sup" data-note="Не «влюблён», а «наполовину»: Китс точно взвешивает собственное желание умереть.">2</span></span>
+            <span class="ln">Call’d him soft names in many a mused rhyme,<span class="sup" data-note="Смерти дают нежные имена в задумчивых стихах — то есть ода продолжает давний поэтический флирт.">3</span></span>
+            <span class="ln b">To take into the air my quiet breath;</span>
+            <span class="ln">Now more than ever seems it rich to die,<span class="sup" data-note="«rich to die» — богато, роскошно умереть: смерть описана как состояние избытка.">4</span></span>
+            <span class="ln b">To cease upon the midnight with no pain,</span>
+            <span class="ln">While thou art pouring forth thy soul abroad<span class="sup" data-note="Птица выливает душу «вовне» — soul и song у Китса взаимозаменяемы.">5</span></span>
+            <span class="ln c">In such an ecstasy!</span>
+            <span class="ln">Still wouldst thou sing, and I have ears in vain—<span class="sup" data-note="Поворот: даже если я умру, ты будешь петь — для мёртвого уха песня бессмысленна.">6</span></span>
+            <span class="ln b">To thy high requiem become a sod.<span class="sup" data-note="Стать дёрном под твою «высокую реквиему» — заупокойную мессу, которую соловей поёт не мне, а ночи.">7</span></span>
+          </div></div>
+          <div class="trans"><div class="lines">
+            <span class="ln">Во мраке я слушаю; и не однажды</span>
+            <span class="ln b">Я был наполовину влюблён в покойную Смерть,</span>
+            <span class="ln">И нежно звал её во многих задумчивых строфах,</span>
+            <span class="ln b">Чтоб растворить в воздухе тихое дыханье;</span>
+            <span class="ln">Ныне пуще когда-либо богато умереть —</span>
+            <span class="ln b">Погаснуть в полночь, без боли,</span>
+            <span class="ln">Пока ты изливаешь душу вовне</span>
+            <span class="ln c">В таком восторге!</span>
+            <span class="ln">Ты б и дальше пел — только уши мне ни к чему:</span>
+            <span class="ln b">Под твоим requiem я стал бы дёрном.</span>
+          </div></div>
+          <div class="stanza-aside">
+            <button class="chip" data-notes-toggle><i class="fa-solid fa-feather"></i> Примечания · 7</button>
+            <button class="chip" data-speak><i class="fa-solid fa-play"></i> Вслух</button>
+            <a class="chip" href="analysis.html#st-6">Разбор строфы</a>
+          </div>
+          <div class="note-box" hidden></div>
+        </section>
+
+        <!-- VII -->
+        <section class="stanza rv" id="s7" data-rn="VII" data-first="Thou wast not born">
+          <div class="stanza-hd"><span class="rn">VII</span><span class="ttl">Голос сквозь века</span><span class="rule"></span></div>
+          <div class="orig"><div class="lines">
+            <span class="ln">Thou wast not born for death, immortal Bird!<span class="sup" data-note="Птица смертна как особь; бессмертна — песня, слышимая всякий раз заново. Китс делает из биологии богословие.">1</span></span>
+            <span class="ln b">No hungry generations tread thee down;<span class="sup" data-note="«Голодные поколения» — человечество, которое ест, плодится и умирает; птица вне этого круга.">2</span></span>
+            <span class="ln">The voice I hear this passing night was heard</span>
+            <span class="ln b">In ancient days by emperor and clown:<span class="sup" data-note="Император и пахарь — старинная пара сословий; время сравнивается не по годам, а по ушам.">3</span></span>
+            <span class="ln">Perhaps the self-same song that found a path<span class="sup" data-note="«Perhaps» — осторожность: вся конструкция держится на допущении, а не на уверенности.">4</span></span>
+            <span class="ln b">Through the sad heart of Ruth, when, sick for home,</span>
+            <span class="ln">She stood in tears amid the alien corn;</span>
+            <span class="ln c">The same that oft-times hath</span>
+            <span class="ln">Charm’d magic casements, opening on the foam<span class="sup" data-note="«Casement» — окно-ставня; волшебные окна над бурным морем — средневековый романс, который Китс читал в версии Гая и Спенса.">5</span></span>
+            <span class="ln b">Of perilous seas, in faery lands forlorn.<span class="sup" data-note="«Faery» — архаизм Спенсера; «forlorn» — покинутый, от древнеанглийского forloren «погибший». Это слово сейчас и остановит оду.">6</span></span>
+          </div></div>
+          <div class="trans"><div class="lines">
+            <span class="ln">Не для смерти создан ты, бессмертная Птица!</span>
+            <span class="ln b">Тебя не сомнут голодные поколенья;</span>
+            <span class="ln">Голос, что слышу я этой ночью, слыхали</span>
+            <span class="ln b">В старинные дни император и пахарь:</span>
+            <span class="ln">Быть может, та песня нашла себе путь</span>
+            <span class="ln b">Через печальное сердце Рифи, когда, заболев по дому,</span>
+            <span class="ln">Она стояла в слезах среди чужого хлеба;</span>
+            <span class="ln c">Та же, что порою</span>
+            <span class="ln">Чаровала волшебные окна над пеной</span>
+            <span class="ln b">Бурных морей, в зачарованных, брошенных краях.</span>
+          </div></div>
+          <div class="stanza-aside">
+            <button class="chip" data-notes-toggle><i class="fa-solid fa-feather"></i> Примечания · 6</button>
+            <button class="chip" data-speak><i class="fa-solid fa-play"></i> Вслух</button>
+            <a class="chip" href="glossary.html?q=Ruth">Рифа</a>
+            <a class="chip" href="analysis.html#st-7">Разбор строфы</a>
+          </div>
+          <div class="note-box" hidden></div>
+        </section>
+
+        <!-- VIII -->
+        <section class="stanza rv" id="s8" data-rn="VIII" data-first="Forlorn! the very word">
+          <div class="stanza-hd"><span class="rn">VIII</span><span class="ttl">Колокол слова</span><span class="rule"></span></div>
+          <div class="orig"><div class="lines">
+            <span class="ln">Forlorn! the very word is like a bell<span class="sup" data-note="Не птица улетает — слово «forlorn» звонит как колокол и возвращает поэта к себе. Магия языка разрушается тем же языком.">1</span></span>
+            <span class="ln b">To toll me back from thee to my sole self!<span class="sup" data-note="«sole self» — единственное, оставшееся себе «я»; возврат из всеобщего времени в частное тело.">2</span></span>
+            <span class="ln">Adieu! the fancy cannot cheat so well<span class="sup" data-note="Fancy — вымысел, фантазия: у Китса (как у Колриджа) низшая способность, умеющая только складывать готовое.">3</span></span>
+            <span class="ln b">As she is fam’d to do, deceiving elf.</span>
+            <span class="ln">Adieu! adieu! thy plaintive anthem fades<span class="sup" data-note="Двойное «adieu»: раньше было «Away! away!» — тот же жест, теперь наоборот.">4</span></span>
+            <span class="ln b">Past the near meadows, over the still stream,</span>
+            <span class="ln">Up the hill-side; and now ’tis buried deep<span class="sup" data-note="Звук уходит в пространстве по трём векторам — луга, поток, склон — и «погребается»: та же лексика смерти, что в VI строфе.">5</span></span>
+            <span class="ln c">In the next valley-glades:</span>
+            <span class="ln">Was it a vision, or a waking dream?<span class="sup" data-note="Классический оборот «бодрствующий сон» — защита поэзии от обвинения во лжи (Сидни, «Защита поэзии»).">6</span></span>
+            <span class="ln b">Fled is that music:—Do I wake or sleep?<span class="sup" data-note="Ода кончается вопросом без ответа; инверсия «Fled is that music» оставляет музыку впереди, а поэта — позади неё.">7</span></span>
+          </div></div>
+          <div class="trans"><div class="lines">
+            <span class="ln">«Брошенный!» — само это слово — как колокол,</span>
+            <span class="ln b">Что вызывает меня от тебя к единственному «я»!</span>
+            <span class="ln">Прощай! Фантазия не умеет обманывать так,</span>
+            <span class="ln b">Как славится: эльф, обманывающий легко.</span>
+            <span class="ln">Прощай, прощай! твой печальный напев стихает</span>
+            <span class="ln b">Мимо ближних лугов, над тихим потоком,</span>
+            <span class="ln">Вверх по склону; и нынче он погребён глубоко</span>
+            <span class="ln c">В ложбинках следующей долины:</span>
+            <span class="ln">Было ли виденье или явью сон?</span>
+            <span class="ln b">Унеслась музыка — проснуться мне или уснуть?</span>
+          </div></div>
+          <div class="stanza-aside">
+            <button class="chip" data-notes-toggle><i class="fa-solid fa-feather"></i> Примечания · 7</button>
+            <button class="chip" data-speak><i class="fa-solid fa-play"></i> Вслух</button>
+            <a class="chip" href="analysis.html#st-8">Разбор строфы</a>
+          </div>
+          <div class="note-box" hidden></div>
+        </section>
+
+        <div class="end-mark"><i></i><span>Fled is that music:—Do I wake or sleep?</span><i></i></div>
+
+        <div class="legend rv">
+          <div><b>Наведение на номер</b><br>краткая справка во всплывающей карточке.</div>
+          <div><b>Клик по номеру</b><br>раскрывает примечание под строфой.</div>
+          <div><b>Клавиши J / K</b><br>переход к следующей и предыдущей строфе.</div>
+          <div><b>Пробел со Shift</b><br>пауза и продолжение чтения вслух.</div>
+        </div>
+
+      </div>
+    </article>
+  </div>
+
+  <div class="wrap" style="margin-top:2rem">
+    <div class="next-strip">
+      <a class="rv" href="translation.html"><span>Дальше</span><b>Русский перевод целиком</b></a>
+      <a class="rv rv-d1" href="background.html"><span>Дальше</span><b>Ночь в Хемпстеде</b></a>
+      <a class="rv rv-d2" href="analysis.html"><span>Дальше</span><b>Разбор: ритм и повороты</b></a>
+    </div>
+  </div>
+</main>
+
+<div class="bird-now" aria-hidden="true"></div>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-base" style="border-top:0;margin-top:0;padding-top:0">
+      <span>Текст оды — по изданию 1820 года (общественное достояние). Перевод выполнен для этого издания.</span>
+      <a href="index.html"><i class="fa-solid fa-arrow-left-long"></i> К содержанию</a>
+    </div>
+  </div>
+</footer>
+
+</div>
+
+<script src="assets/keats.js" defer></script>
+<script src="assets/reader.js" defer></script>
+</body>
+</html>
