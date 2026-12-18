@@ -1,0 +1,310 @@
+:root {
+  --bg: #fbf8f1;
+  --fg: #2b2622;
+  --muted: #7a6f63;
+  --accent: #8a3b12;
+  --line: #e6dccb;
+  --card: #ffffff;
+}
+
+body.theme-sepia {
+  --bg: #f4ecd8;
+  --fg: #3b2f1e;
+  --muted: #8a7756;
+  --accent: #7b4a1c;
+  --line: #dccfae;
+  --card: #efe4c8;
+}
+
+body.theme-dark {
+  --bg: #1c1d21;
+  --fg: #d9d6cf;
+  --muted: #9a9790;
+  --accent: #e0a36a;
+  --line: #34363c;
+  --card: #25272c;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: Georgia, "Times New Roman", "PT Serif", serif;
+  font-size: var(--fs, 19px);
+  line-height: 1.8;
+  transition: background 0.3s, color 0.3s;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- Верхняя панель ---------- */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--card);
+  border-bottom: 1px solid var(--line);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 14px;
+}
+
+.topbar-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-weight: 700;
+  color: var(--accent);
+  text-decoration: none;
+  margin-right: 8px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: var(--fg);
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  opacity: 0.8;
+}
+
+.nav-links a:hover { background: var(--line); opacity: 1; }
+.nav-links a.active { background: var(--accent); color: #fff; opacity: 1; }
+
+.spacer { flex: 1; }
+
+.tools { display: flex; gap: 6px; align-items: center; }
+
+.tools button {
+  background: transparent;
+  color: var(--fg);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 5px 10px;
+  cursor: pointer;
+  font: inherit;
+}
+
+.tools button:hover { background: var(--line); }
+
+.progress {
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  height: 3px;
+  width: 0;
+  background: var(--accent);
+  transition: width 0.1s linear;
+}
+
+/* ---------- Контент ---------- */
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 48px 22px 80px;
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px 40px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 40px;
+}
+
+.hero .kicker {
+  font-family: system-ui, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+h1 {
+  font-size: 2.6em;
+  line-height: 1.2;
+  margin: 0.3em 0 0.2em;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 1.6em;
+  margin: 1.6em 0 0.6em;
+  color: var(--accent);
+}
+
+h3 { font-size: 1.15em; margin: 1.4em 0 0.4em; }
+
+.subtitle {
+  font-style: italic;
+  color: var(--muted);
+  margin: 0;
+}
+
+.act-meta {
+  font-family: system-ui, sans-serif;
+  font-size: 13px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  text-align: center;
+  margin: 0;
+}
+
+.act-title {
+  text-align: center;
+  margin: 0.2em 0 0.2em;
+}
+
+.scene-note {
+  text-align: center;
+  font-style: italic;
+  color: var(--muted);
+  margin: 1.4em 0 1.6em;
+  padding: 12px 16px;
+  border-top: 1px dashed var(--line);
+  border-bottom: 1px dashed var(--line);
+}
+
+.stage {
+  font-style: italic;
+  color: var(--muted);
+  text-align: center;
+  margin: 1.4em 0;
+}
+
+.speech { margin: 1em 0; }
+
+.speaker {
+  display: block;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 0.72em;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 2px;
+}
+
+.speech p { margin: 0; }
+
+.note {
+  font-family: system-ui, sans-serif;
+  font-size: 0.85em;
+  color: var(--muted);
+  background: var(--card);
+  border-left: 3px solid var(--accent);
+  padding: 12px 16px;
+  border-radius: 0 8px 8px 0;
+  margin: 1.5em 0;
+}
+
+/* ---------- Навигация внизу ---------- */
+.pager {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 64px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+  font-family: system-ui, sans-serif;
+}
+
+.pager a {
+  flex: 1;
+  color: var(--fg);
+  text-decoration: none;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--card);
+  max-width: 48%;
+}
+
+.pager a:hover { border-color: var(--accent); }
+.pager .label { display: block; font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
+.pager .title { font-weight: 600; }
+.pager .next { text-align: right; margin-left: auto; }
+
+/* ---------- Карточки ---------- */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.card {
+  display: block;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 20px;
+  color: var(--fg);
+  text-decoration: none;
+  transition: transform 0.15s, border-color 0.15s;
+}
+
+.card:hover { transform: translateY(-2px); border-color: var(--accent); }
+.card .num {
+  font-family: system-ui, sans-serif;
+  font-size: 12px;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+.card h3 { margin: 6px 0 4px; font-size: 1.15em; }
+.card p { margin: 0; font-size: 0.85em; color: var(--muted); line-height: 1.5; }
+
+.char {
+  border-left: 3px solid var(--accent);
+  padding: 4px 0 4px 16px;
+  margin: 18px 0;
+}
+.char h3 { margin-top: 0; }
+.char .role { font-family: system-ui, sans-serif; font-size: 13px; color: var(--muted); }
+
+.lead { font-size: 1.1em; }
+
+.cta {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 10px 18px;
+  background: var(--accent);
+  color: #fff !important;
+  border-radius: 8px;
+  text-decoration: none;
+  font-family: system-ui, sans-serif;
+  font-size: 15px;
+}
+
+footer {
+  text-align: center;
+  font-family: system-ui, sans-serif;
+  font-size: 13px;
+  color: var(--muted);
+  padding: 24px;
+  border-top: 1px solid var(--line);
+}
+
+@media (max-width: 640px) {
+  h1 { font-size: 2em; }
+  .container { padding: 32px 16px 60px; }
+  .pager { flex-direction: column; }
+  .pager a { max-width: 100%; }
+  .pager .next { text-align: left; }
+  .nav-links a { padding: 5px 7px; font-size: 13px; }
+}
