@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Бракосочетание Рая и Ада — Уильям Блейк — читать онлайн</title>
+  <meta name="description" content="Уильям Блейк. «Бракосочетание Рая и Ада» — читать полностью онлайн: Довод, Голос Дьявола, Пословицы Ада, Достопамятные видения, Песнь Свободы." />
+  <link rel="stylesheet" href="style.css" />
+  <script src="reader.js"></script>
+</head>
+<body>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="cover" aria-hidden="true">
+      <div class="cover-author">Уильям Блейк</div>
+      <div class="cover-title">Бракосочетание<em>~ Рая и ~</em>Ада</div>
+      <div class="cover-year">MDCCXC</div>
+    </div>
+    <div class="hero-meta">
+      <div class="kicker">Английская литература · Поэма в прозе</div>
+      <h1>Бракосочетание Рая и Ада</h1>
+      <p class="author">Уильям Блейк</p>
+      <div class="facts">
+        <div><small>Оригинал</small><b>The Marriage of Heaven and Hell</b></div>
+        <div><small>Написано</small><b>1790–1793</b></div>
+        <div><small>Жанр</small><b>Пророческая книга</b></div>
+        <div><small>Время чтения</small><b>≈ 40 минут</b></div>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-primary" id="start-btn" href="dovod.html">Читать</a>
+        <a class="btn btn-ghost" href="#contents">Содержание</a>
+      </div>
+      <div class="continue-note" id="continue-note"></div>
+    </div>
+  </div>
+</section>
+
+<section class="book-section">
+  <h2>О книге</h2>
+  <p>«Бракосочетание Рая и Ада» — самое дерзкое и, пожалуй, самое цитируемое произведение Уильяма Блейка. Он сам гравировал его на медных досках в 1790–1793 годах, оттиснул и раскрасил вручную; до наших дней дошло лишь несколько экземпляров, и все они немного различаются.</p>
+  <p>Книга задумана как ответ шведскому мистику Эмануэлю Сведенборгу и его трактату «О Небесах и об Аде». Там, где Сведенборг чертит строгую границу между добром и злом, Блейк провозглашает: «Без противоположностей нет движения». Добро у него — пассивное, подчиняющееся Разуму; Зло — деятельное, рождающееся из Энергии. И только их союз, «бракосочетание», делает человека живым.</p>
+  <div class="quote-card">«Если бы двери восприятия были очищены, всё предстало бы человеку таким, как оно есть, — бесконечным».<cite>Достопамятное видение III</cite></div>
+  <p>Форма книги так же необычна, как её мысль: стихотворный «Довод», философские тезисы «Голоса Дьявола», семьдесят афоризмов «Пословиц Ада», пять «Достопамятных видений» — пародий на визионерские отчёты Сведенборга — и завершающая всё революционная «Песнь Свободы».</p>
+  <p>Влияние книги огромно: от Олдоса Хаксли, взявшего строку о «дверях восприятия» для названия своего эссе (а вслед за ним — и группы The Doors), до Андре Жида, Аллена Гинзберга и Джима Джармуша.</p>
+</section>
+
+<section class="book-section">
+  <h2>Об авторе</h2>
+  <p><b>Уильям Блейк</b> (1757–1827) — английский поэт, художник и гравёр, сын лондонского чулочника. Он почти не учился в школе, с детства рассказывал о видениях — ангелах на дереве в Пекхэм-Рае, — а ремеслу гравёра выучился в мастерской Джеймса Басайра. Всю жизнь прожил в бедности и при жизни был известен лишь узкому кругу.</p>
+  <p>Блейк изобрёл собственный способ «иллюминированной печати»: текст и рисунок наносились на медь кислотоупорным составом, а остальное вытравливалось — тот самый «адский метод», о котором он пишет в этой книге. Так были созданы «Песни невинности и опыта», «Америка», «Европа», «Мильтон» и «Иерусалим». Признание пришло лишь спустя десятилетия после его смерти; сегодня Блейка называют одним из величайших поэтов английского языка.</p>
+</section>
+
+<section class="book-section" id="contents" style="padding-bottom:70px">
+  <h2>Содержание</h2>
+  <ol class="contents" id="contents-list"></ol>
+</section>
+
+<script>
+  (function () {
+    var M = window.MHH;
+    var list = document.getElementById('contents-list');
+    var read = JSON.parse(M.get('read', '[]'));
+    M.chapters.forEach(function (c, i) {
+      var li = document.createElement('li');
+      li.innerHTML = '<a href="' + M.href(c.file) + '"' + (read.indexOf(c.file) >= 0 ? ' class="read"' : '') + '>' +
+        '<span class="c-num">' + (i + 1) + '</span>' +
+        '<span class="c-title">' + c.title + '<span class="c-desc">' + c.desc + '</span></span>' +
+        '<span class="c-arrow">→</span></a>';
+      list.appendChild(li);
+    });
+    var last = M.get('last', null);
+    if (last) {
+      var ch = M.chapters.filter(function (c) { return c.file === last; })[0];
+      if (ch) {
+        var b = document.getElementById('start-btn');
+        b.textContent = 'Продолжить чтение';
+        b.href = M.href(ch.file);
+        document.getElementById('continue-note').innerHTML = 'Вы остановились на главе «' + ch.title + '» · <a href="dovod.html">начать сначала</a>';
+      }
+    }
+  })();
+</script>
+</body>
+</html>
