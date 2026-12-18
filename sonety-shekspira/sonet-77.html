@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сонет LXXVII (77) — «Ты в зеркале своем увидишь, как ты вянешь» — Уильям Шекспир</title>
+<meta name="description" content="Уильям Шекспир, сонет 77: «Thy glass will show thee how thy beauties wear». Перевод Н. Гербеля и английский оригинал.">
+<meta name="theme-color" content="#f7f3ea">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%238b2c2c'/><text x='32' y='45' font-family='Georgia,serif' font-size='38' text-anchor='middle' fill='%23fff' font-style='italic'>S</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var s=JSON.parse(localStorage.getItem('shk-sonnets:settings')||'{}');document.documentElement.setAttribute('data-theme',s.theme||'light');if(s.size)document.documentElement.style.setProperty('--fs',s.size+'px')}catch(e){}</script>
+</head>
+<body data-page="sonnet" data-n="77">
+
+<div class="progress"><span></span></div>
+<header class="topbar"><div class="topbar-in">
+  <button class="tbtn" data-drawer aria-label="Оглавление"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span class="lbl">Оглавление</span></button>
+  <a class="brand" href="index.html"><span>Сонеты <span class="mark">Шекспира</span></span><small>1609</small></a>
+  <div class="spacer"></div>
+  <div class="tools">
+    <button class="tbtn" id="bmBtn" aria-pressed="false" title="Закладка (B)"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path fill="none" d="M6 3.5h12v17l-6-4.2-6 4.2z"/></svg><span class="lbl">Закладка</span></button>
+    <button class="tbtn" id="copyBtn" title="Скопировать текст"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg><span class="lbl">Копировать</span></button>
+    <a class="tbtn" href="#" data-random title="Случайный сонет"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1" fill="currentColor"/><circle cx="15" cy="15" r="1" fill="currentColor"/><circle cx="15" cy="9" r="1" fill="currentColor"/><circle cx="9" cy="15" r="1" fill="currentColor"/></svg><span class="lbl">Наугад</span></a>
+    <button class="tbtn" id="panelBtn" aria-expanded="false" title="Настройки чтения"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18 8 6l5 12M4.8 14h6.4M15 18l3.5-8 3.5 8M16 15.5h5"/></svg><span class="lbl">Вид</span></button>
+  </div>
+</div></header>
+
+<div class="panel" id="panel" role="dialog" aria-label="Настройки чтения">
+  <div class="row"><h4>Тема оформления</h4>
+    <div class="seg">
+      <button data-set="theme" data-val="light"><span class="swatch" style="background:#fffdf7"></span>Светлая</button>
+      <button data-set="theme" data-val="sepia"><span class="swatch" style="background:#f1e4c8"></span>Сепия</button>
+      <button data-set="theme" data-val="dark"><span class="swatch" style="background:#1f1c16"></span>Тёмная</button>
+    </div></div>
+  <div class="row"><h4>Размер шрифта</h4>
+    <div class="size-row"><button data-size="-1" aria-label="Меньше">A−</button><output id="sizeOut">20 px</output><button data-size="1" aria-label="Больше">A+</button></div></div>
+  <div class="row"><h4>Текст</h4>
+    <div class="seg">
+      <button data-set="mode" data-val="ru">Перевод</button>
+      <button data-set="mode" data-val="en">Оригинал</button>
+      <button data-set="mode" data-val="both">Рядом</button>
+    </div></div>
+  <div class="row"><h4>Нумерация строк</h4>
+    <div class="seg"><button data-set="nums" data-val="false">Скрыть</button><button data-set="nums" data-val="true">Показать</button></div></div>
+  <div class="row kbd-hint">
+    <kbd>←</kbd> <kbd>→</kbd> соседние сонеты · <kbd>B</kbd> закладка · <kbd>O</kbd> язык · <kbd>N</kbd> номера строк<br>
+    <kbd>C</kbd> оглавление · <kbd>T</kbd> тема · <kbd>+</kbd>/<kbd>−</kbd> шрифт
+  </div>
+</div>
+
+<div class="drawer-bg" id="drawerBg"></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Оглавление">
+  <div class="drawer-head"><strong>Оглавление</strong><button class="tbtn" data-drawer aria-label="Закрыть">✕</button></div>
+  <div class="drawer-body">
+    <h5>Издание</h5>
+    <nav class="drawer-links">
+      <a href="index.html">Главная и каталог</a>
+      <a href="o-sonetah.html">О книге: история «Сонетов»</a>
+      <a href="adresaty.html">Адресаты и герои</a>
+      <a href="forma.html">Форма сонета и переводы</a>
+      <a href="index.html#zakladki">Мои закладки</a>
+    </nav>
+    <p id="drawerStat" style="font-size:12px;color:var(--ink-3);margin:14px 0 0"></p>
+    <div id="drawerGrid"></div>
+    <div class="legend"><span><i style="background:var(--accent)"></i>текущий</span><span><i style="background:var(--bg-2)"></i>прочитан</span><span><i style="background:var(--accent-2);border-radius:50%"></i>закладка</span></div>
+  </div>
+</aside>
+<main class="reader">
+  <nav class="crumbs" aria-label="Навигация"><a href="index.html">Сонеты</a><span>/</span><a href="index.html#cycle-drug">Друг: любовь, разлука, время</a><span>/</span>Сонет 77</nav>
+  <article class="sheet">
+    <header class="sheet-head">
+      <a class="cycle-tag" href="index.html#cycle-drug">XVIII–LXXVII · Друг: любовь, разлука, время</a>
+      <div class="roman" aria-hidden="true">LXXVII</div>
+      <h1><span class="sr-only">Сонет 77. </span>Thy glass will show thee how thy beauties wear</h1>
+      <svg class="ornament" viewBox="0 0 120 14" fill="none" stroke="currentColor" stroke-width="1"><path d="M0 7h46M74 7h46"/><path d="M60 1c4 3 4 9 0 12-4-3-4-9 0-12z" fill="currentColor"/><circle cx="52" cy="7" r="1.6" fill="currentColor"/><circle cx="68" cy="7" r="1.6" fill="currentColor"/></svg>
+    </header>
+    <div class="poems" data-mode="ru">
+      <div class="poem ru" lang="ru"><div class="lang">Перевод Н. В. Гербеля</div><p class="stanza"><span class="ln" data-t="Ты в зеркале своем увидишь, как ты вянешь,"><span class="no">1</span>Ты в зеркале своем увидишь, как ты вянешь,</span><span class="ln" data-t="А на часах — как быстр в полете жизни шум;"><span class="no">2</span>А на часах — как быстр в полете жизни шум;</span><span class="ln" data-t="На девственных листках оставит след твой ум."><span class="no">3</span>На девственных листках оставит след твой ум.</span><span class="ln" data-t="Причем из книги той ты многое узнаешь."><span class="no">4</span>Причем из книги той ты многое узнаешь.</span></p>
+<p class="stanza"><span class="ln" data-t="Морщины, что тебе зеркальное стекло"><span class="no">5</span>Морщины, что тебе зеркальное стекло</span><span class="ln" data-t="Покажет, наведут тебя на мысль о гробе,"><span class="no">6</span>Покажет, наведут тебя на мысль о гробе,</span><span class="ln" data-t="А верные часы укажут то русло,"><span class="no">7</span>А верные часы укажут то русло,</span><span class="ln" data-t="Где время тмит свой след у вечности в утробе"><span class="no">8</span>Где время тмит свой след у вечности в утробе</span></p>
+<p class="stanza"><span class="ln" data-t="А то, что память в нас не в силах удержать,"><span class="no">9</span>А то, что память в нас не в силах удержать,</span><span class="ln" data-t="Поверь ты тем листкам — и ты увидишь милы"><span class="no">10</span>Поверь ты тем листкам — и ты увидишь милы</span><span class="ln" data-t="Ряд мыслей, твоего ума рожденных силой,"><span class="no">11</span>Ряд мыслей, твоего ума рожденных силой,</span><span class="ln" data-t="Чтоб снова пред тобой им новыми предстать."><span class="no">12</span>Чтоб снова пред тобой им новыми предстать.</span></p>
+<p class="stanza couplet"><span class="ln" data-t="Когда ж к ним взор себя склониться удосужн"><span class="no">13</span>Когда ж к ним взор себя склониться удосужн</span><span class="ln" data-t="На пользу лишь тебе и книге то послужит."><span class="no">14</span>На пользу лишь тебе и книге то послужит.</span></p></div>
+      <div class="poem en" lang="en"><div class="lang">Оригинал · 1609</div><p class="stanza"><span class="ln" data-t="Thy glass will show thee how thy beauties wear,"><span class="no">1</span>Thy glass will show thee how thy beauties wear,</span><span class="ln" data-t="Thy dial how thy precious minutes waste;"><span class="no">2</span>Thy dial how thy precious minutes waste;</span><span class="ln" data-t="These vacant leaves thy mind’s imprint will bear,"><span class="no">3</span>These vacant leaves thy mind’s imprint will bear,</span><span class="ln" data-t="And of this book, this learning mayst thou taste."><span class="no">4</span>And of this book, this learning mayst thou taste.</span></p>
+<p class="stanza"><span class="ln" data-t="The wrinkles which thy glass will truly show"><span class="no">5</span>The wrinkles which thy glass will truly show</span><span class="ln" data-t="Of mouthed graves will give thee memory;"><span class="no">6</span>Of mouthed graves will give thee memory;</span><span class="ln" data-t="Thou by thy dial’s shady stealth mayst know"><span class="no">7</span>Thou by thy dial’s shady stealth mayst know</span><span class="ln" data-t="Time’s thievish progress to eternity."><span class="no">8</span>Time’s thievish progress to eternity.</span></p>
+<p class="stanza"><span class="ln" data-t="Look! what thy memory cannot contain,"><span class="no">9</span>Look! what thy memory cannot contain,</span><span class="ln" data-t="Commit to these waste blanks, and thou shalt find"><span class="no">10</span>Commit to these waste blanks, and thou shalt find</span><span class="ln" data-t="Those children nursed, deliver’d from thy brain,"><span class="no">11</span>Those children nursed, deliver’d from thy brain,</span><span class="ln" data-t="To take a new acquaintance of thy mind."><span class="no">12</span>To take a new acquaintance of thy mind.</span></p>
+<p class="stanza couplet"><span class="ln" data-t="These offices, so oft as thou wilt look,"><span class="no">13</span>These offices, so oft as thou wilt look,</span><span class="ln" data-t="Shall profit thee and much enrich thy book."><span class="no">14</span>Shall profit thee and much enrich thy book.</span></p></div>
+    </div>
+    <footer class="sheet-foot">
+      <span>Сонет <b>77</b> из 154</span>
+      <span>Цикл: <b>Друг: любовь, разлука, время</b></span>
+      <span>Строк в оригинале: <b>14</b></span>
+      <span>Рифмовка: <b>abab cdcd efef gg</b></span>
+    </footer>
+  </article>
+  
+  <nav class="pager" aria-label="Соседние сонеты">
+    <a class="prev" href="sonet-76.html" rel="prev"><small>← Сонет LXXVI</small><span>Зачем я не ищу тем новых, как бывало</span></a>
+    <a class="mid" href="#" data-drawer onclick="return false">77 / 154</a>
+    <a class="next" href="sonet-78.html" rel="next"><small>Сонет LXXVIII →</small><span>Как часто Муза, друг, моя к тебе взывала</span></a>
+  </nav>
+</main>
+
+<footer class="footer"><div class="footer-in">
+  <div><b>Уильям Шекспир · Сонеты</b><p>154 сонета в стихотворном переводе Николая Гербеля (1880) с английским оригиналом по изданию 1609 года. Оба текста находятся в общественном достоянии. Темы, размер шрифта, закладки и отметки о прочитанном хранятся только в вашем браузере.</p></div>
+  <div><b>Издание</b><a href="index.html">Каталог сонетов</a><a href="sonet-1.html">Начать чтение</a><a href="index.html#zakladki">Закладки</a></div>
+  <div><b>Справка</b><a href="o-sonetah.html">О книге</a><a href="adresaty.html">Адресаты и герои</a><a href="forma.html">Форма и переводы</a></div>
+</div></footer>
+<button class="to-top" aria-label="Наверх"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script src="assets/reader.js"></script>
+</body>
+</html>
