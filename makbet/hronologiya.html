@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Карта и хроника пяти актов — Макбет — Уильям Шекспир</title>
+  <meta name="description" content="Интерактивная карта Шотландии времён Макбета — от Форреса и Инвернесса до Бирнамского леса и Дунсинана — и хронология событий по пяти актам.">
+  <script>(function(){try{var p=JSON.parse(localStorage.getItem('macbeth_edition_prefs_v1'));if(p){if(p.theme&&p.theme!=='paper')document.documentElement.setAttribute('data-theme',p.theme);if(p.fontSize)document.documentElement.style.setProperty('--reader-size',p.fontSize+'px');if(p.font==='sans')document.documentElement.setAttribute('data-font','sans');if(p.width==='narrow'||p.width==='wide')document.documentElement.setAttribute('data-width',p.width);}}catch(e){}})();</script>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="hronologiya.html">
+  <div class="reading-progress" aria-hidden="true"><div class="reading-progress__bar" id="reading-progress-bar"></div></div>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 18h18L19 8l-4 4-3-6-3 6-4-4-2 10Z"/></svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__title">Макбет</span>
+          <span class="brand__author">Уильям Шекспир</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Разделы книги">
+        <a href="index.html">Оглавление</a>
+        <a href="personazhi.html">Герои и места</a>
+        <a href="hronologiya.html" aria-current="page">Карта и хроника</a>
+        <a href="o-tragedii.html">О трагедии</a>
+      </nav>
+      <div class="reader-tools" role="toolbar" aria-label="Инструменты чтения">
+        <div class="tool-group" aria-label="Размер шрифта">
+          <button type="button" class="tool-btn" data-font-step="-1" title="Уменьшить шрифт">А&minus;</button>
+          <button type="button" class="tool-btn" data-font-step="1" title="Увеличить шрифт">А+</button>
+        </div>
+        <div class="tool-group" aria-label="Тема оформления">
+          <button type="button" class="tool-btn theme-swatch" data-set-theme="paper" title="Тема «Бумага»" aria-label="Тема Бумага" aria-pressed="true"></button>
+          <button type="button" class="tool-btn theme-swatch" data-set-theme="sepia" title="Тема «Сепия»" aria-label="Тема Сепия" aria-pressed="false"></button>
+          <button type="button" class="tool-btn theme-swatch" data-set-theme="night" title="Тема «Ночь»" aria-label="Тема Ночь" aria-pressed="false"></button>
+        </div>
+        <button type="button" class="tool-btn tool-btn--icon" id="btn-bookmark" aria-pressed="false" title="Добавить в закладки (B)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1Z"/></svg>
+          <span class="tool-btn__label">Закладка</span>
+        </button>
+        <button type="button" class="tool-btn tool-btn--icon" id="btn-drawer" title="Оглавление, закладки и настройки (M)">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <span class="tool-btn__label">Меню</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <div class="container-wide" style="padding-bottom: 52px;">
+      <header class="page-hero">
+        <p class="page-hero__kicker">География и движение сюжета</p>
+        <h1 class="page-hero__title">Карта Шотландии и хроника пяти актов</h1>
+        <p class="page-hero__lead">Выберите любую точку на карте, чтобы увидеть её роль в трагедии и сразу перейти к соответствующим главам.</p>
+      </header>
+
+      <section class="map-layout" aria-label="Интерактивная карта Шотландии">
+        <div class="map-canvas">
+          <svg viewBox="0 0 600 470" role="img" aria-label="Стилизованная карта Шотландии и северной Англии времён Макбета">
+            <rect width="600" height="470" rx="6" fill="var(--art-sky)"/>
+            <!-- Тонкая картографическая сетка -->
+            <g stroke="var(--border-strong)" stroke-width="0.6" opacity="0.45">
+              <line x1="120" y1="0" x2="120" y2="470"/>
+              <line x1="240" y1="0" x2="240" y2="470"/>
+              <line x1="360" y1="0" x2="360" y2="470"/>
+              <line x1="480" y1="0" x2="480" y2="470"/>
+              <line x1="0" y1="115" x2="600" y2="115"/>
+              <line x1="0" y1="230" x2="600" y2="230"/>
+              <line x1="0" y1="345" x2="600" y2="345"/>
+            </g>
+
+            <!-- Роза ветров -->
+            <g transform="translate(525, 72)" stroke="var(--ink-muted)" fill="none" opacity="0.65">
+              <circle r="24" stroke-width="0.9"/>
+              <path d="M0 -30 L4 -6 L26 0 L4 6 L0 30 L-4 6 L-26 0 L-4 -6 Z" fill="var(--bg-elevated)" stroke-width="1"/>
+              <path d="M0 -30 L4 -6 L0 0 L-4 -6 Z" fill="var(--accent)" stroke="none"/>
+              <text x="0" y="-34" text-anchor="middle" font-size="11" fill="var(--ink-muted)" stroke="none" font-family="PT Sans, sans-serif">С</text>
+            </g>
+
+            <!-- Западные острова -->
+            <path d="M112 72 Q96 95 104 128 Q116 116 122 86 Z" fill="var(--bg-elevated)" stroke="var(--border-strong)" stroke-width="1.3"/>
+            <path d="M126 146 Q106 164 114 190 Q130 182 138 158 Z" fill="var(--bg-elevated)" stroke="var(--border-strong)" stroke-width="1.3"/>
+            <path d="M114 238 Q104 252 114 268 Q126 258 124 242 Z" fill="var(--bg-elevated)" stroke="var(--border-strong)" stroke-width="1.3"/>
+
+            <!-- Силуэт Шотландии и севера Англии -->
+            <path d="M210 38 L272 28 L314 58 L286 98 L332 108 L404 106 L444 134 L434 188 L398 228 L428 242 L434 276 L392 292 L432 314 L466 362 L494 466 L266 466 L252 404 L212 374 L224 332 L180 318 L168 272 L144 226 L160 170 L152 118 L178 72 Z" fill="var(--bg-elevated)" stroke="var(--border-strong)" stroke-width="1.8"/>
+
+            <!-- Условная граница Шотландии и Англии -->
+            <path d="M236 376 Q326 356 446 346" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-dasharray="5 5" opacity="0.65"/>
+
+            <!-- Горные штрихи Нагорья -->
+            <g fill="none" stroke="var(--ink-muted)" stroke-width="1" opacity="0.38">
+              <path d="M196 155 L208 139 L220 155"/>
+              <path d="M214 168 L228 150 L242 168"/>
+              <path d="M188 214 L204 196 L220 214"/>
+              <path d="M258 205 L272 188 L286 205"/>
+              <path d="M294 184 L306 170 L318 184"/>
+            </g>
+
+            <!-- Пути движения героев -->
+            <g fill="none" stroke="var(--gold)" stroke-width="1.6" stroke-dasharray="4 4" opacity="0.75">
+              <path d="M326 116 L284 128 L250 144"/>
+              <path d="M250 144 Q282 200 326 244"/>
+              <path d="M366 410 Q374 328 310 218 L348 228"/>
+            </g>
+
+            <!-- Подписи морей -->
+            <text x="58" y="346" font-family="Cormorant Garamond, serif" font-style="italic" font-size="16" fill="var(--ink-muted)" opacity="0.75">Атлантика</text>
+            <text x="462" y="214" font-family="Cormorant Garamond, serif" font-style="italic" font-size="16" fill="var(--ink-muted)" opacity="0.75">Северное море</text>
+            <text x="278" y="392" font-family="PT Sans, sans-serif" font-size="11" letter-spacing="2" fill="var(--ink-muted)" opacity="0.7">ШОТЛАНДИЯ / АНГЛИЯ</text>
+
+            <!-- Кликабельные точки -->
+            <g class="map-pin" data-map-loc="forres" tabindex="0" role="button" aria-label="Форрес">
+              <circle class="pin-ring" cx="326" cy="116" r="14"/>
+              <circle class="pin-dot" cx="326" cy="116" r="6.5"/>
+              <text x="340" y="114">Форрес</text>
+            </g>
+
+            <g class="map-pin" data-map-loc="heath" tabindex="0" role="button" aria-label="Вересковая пустошь">
+              <circle class="pin-ring" cx="298" cy="134" r="14"/>
+              <circle class="pin-dot" cx="298" cy="134" r="6.5"/>
+              <text x="313" y="142">Пустошь</text>
+            </g>
+
+            <g class="map-pin" data-map-loc="cawdor" tabindex="0" role="button" aria-label="Кавдор">
+              <circle class="pin-ring" cx="276" cy="122" r="13"/>
+              <circle class="pin-dot" cx="276" cy="122" r="6"/>
+              <text x="262" y="106" text-anchor="end">Кавдор</text>
+            </g>
+
+            <g class="map-pin is-active" data-map-loc="inverness" tabindex="0" role="button" aria-label="Инвернесс">
+              <circle class="pin-ring" cx="248" cy="144" r="15"/>
+              <circle class="pin-dot" cx="248" cy="144" r="7"/>
+              <text x="234" y="148" text-anchor="end">Инвернесс</text>
+            </g>
+
+            <g class="map-pin" data-map-loc="birnam" tabindex="0" role="button" aria-label="Бирнамский лес">
+              <circle class="pin-ring" cx="308" cy="218" r="14"/>
+              <circle class="pin-dot" cx="308" cy="218" r="6.5"/>
+              <text x="293" y="216" text-anchor="end">Бирнамский лес</text>
+            </g>
+
+            <g class="map-pin" data-map-loc="dunsinane" tabindex="0" role="button" aria-label="Дунсинан">
+              <circle class="pin-ring" cx="352" cy="226" r="14"/>
+              <circle class="pin-dot" cx="352" cy="226" r="6.5"/>
+              <text x="366" y="224">Дунсинан</text>
+            </g>
+
+            <g class="map-pin" data-map-loc="scone" tabindex="0" role="button" aria-label="Скоун">
+              <circle class="pin-ring" cx="328" cy="248" r="14"/>
+              <circle class="pin-dot" cx="328" cy="248" r="6.5"/>
+              <text x="313" y="256" text-anchor="end">Скоун</text>
+            </g>
+
+            <g class="map-pin" data-map-loc="fife" tabindex="0" role="button" aria-label="Файф">
+              <circle class="pin-ring" cx="394" cy="264" r="14"/>
+              <circle class="pin-dot" cx="394" cy="264" r="6.5"/>
+              <text x="408" y="268">Файф</text>
+            </g>
+
+            <g class="map-pin" data-map-loc="england" tabindex="0" role="button" aria-label="Англия">
+              <circle class="pin-ring" cx="366" cy="414" r="15"/>
+              <circle class="pin-dot" cx="366" cy="414" r="6.5"/>
+              <text x="382" y="418">Англия (двор Эдуарда)</text>
+            </g>
+          </svg>
+
+          <div class="map-quick-list" role="group" aria-label="Быстрый выбор места">
+            <button type="button" class="filter-pill is-active" data-map-loc="inverness">Инвернесс</button>
+            <button type="button" class="filter-pill" data-map-loc="forres">Форрес</button>
+            <button type="button" class="filter-pill" data-map-loc="heath">Пустошь</button>
+            <button type="button" class="filter-pill" data-map-loc="cawdor">Кавдор</button>
+            <button type="button" class="filter-pill" data-map-loc="scone">Скоун</button>
+            <button type="button" class="filter-pill" data-map-loc="fife">Файф</button>
+            <button type="button" class="filter-pill" data-map-loc="birnam">Бирнамский лес</button>
+            <button type="button" class="filter-pill" data-map-loc="dunsinane">Дунсинан</button>
+            <button type="button" class="filter-pill" data-map-loc="england">Англия</button>
+          </div>
+        </div>
+
+        <aside class="map-panel" aria-live="polite">
+          <p class="map-panel__kicker" id="map-panel-kicker">Замок Макбета · Нагорье</p>
+          <h2 class="map-panel__title" id="map-panel-title">Инвернесс</h2>
+          <p class="map-panel__desc" id="map-panel-desc">Родовая крепость Макбета, окружённая чистым воздухом и гнёздами ласточек. Под кровлей гостеприимного дома совершается цареубийство.</p>
+          <div class="map-panel__links" id="map-panel-links">
+            <a href="inverness.html"><span>Акт I.5–7 · Приезд короля Дункана</span><span>&rarr;</span></a>
+            <a href="kinzhal.html"><span>Акт II.1–2 · Призрачный кинжал</span><span>&rarr;</span></a>
+            <a href="priuratnik.html"><span>Акт II.3–4 · Стук в ворота</span><span>&rarr;</span></a>
+          </div>
+        </aside>
+      </section>
+
+      <h2 class="glossary-section__title" style="margin-bottom:22px;">Хроника пяти актов</h2>
+
+      <div class="timeline">
+        <article class="timeline-item">
+          <p class="timeline-item__act">Акт I · Завязка и искушение</p>
+          <h3 class="timeline-item__title">От триумфа на поле боя к замыслу в Инвернессе</h3>
+          <p class="timeline-item__text">Макбет побеждает мятежника Макдонвальда и норвежцев. На пустоши три ведьмы пророчат ему титул Кавдора и корону, а Банко — королевское потомство. Едва первый титул сбывается, Дункан объявляет наследником Малкольма и едет в гости в Инвернесс, где леди Макбет окончательно сломит колебания мужа.</p>
+          <div class="person-card__links">
+            <a href="vedmy-i-bitva.html">Сцены 1–2</a>
+            <a href="prorochestvo.html">Сцены 3–4</a>
+            <a href="inverness.html">Сцены 5–7</a>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <p class="timeline-item__act">Акт II · Преступление</p>
+          <h3 class="timeline-item__title">Ночь цареубийства и венчание в Скоуне</h3>
+          <p class="timeline-item__text">Ведомый призрачным кинжалом, Макбет убивает спящего Дункана и слышит голос о «зарезанном сне». Хмельной привратник открывает ворота Макдуфу; принцы Малкольм и Дональбайн тайно бегут, оставляя Макбету путь к короне в Скоуне.</p>
+          <div class="person-card__links">
+            <a href="kinzhal.html">Сцены 1–2</a>
+            <a href="priuratnik.html">Сцены 3–4</a>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <p class="timeline-item__act">Акт III · Кульминация</p>
+          <h3 class="timeline-item__title">Гибель Банко и сорванный королевский пир</h3>
+          <p class="timeline-item__text">Не зная покоя из-за пророчества о роде Банко, Макбет тайно от жены подсылает убийц. Банко гибнет, но Флинс спасается во тьме. На торжественном пиру в Форресе на стуле короля возникает окровавленный призрак Банко, разоблачая безумие правителя перед знатью.</p>
+          <div class="person-card__links">
+            <a href="banko.html">Сцены 1–3</a>
+            <a href="pir-i-prizrak.html">Сцены 4–6</a>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <p class="timeline-item__act">Акт IV · Бездна террора и рождение отпора</p>
+          <h3 class="timeline-item__title">Три видения из котла, Файф и союз в Англии</h3>
+          <p class="timeline-item__text">Ведьмы убаюкивают Макбета двусмысленными оракулами о «не рождённом женщиной» и «Бирнамском лесе», но показывают череду королей из рода Банко. Узнав о бегстве Макдуфа, Макбет приказывает вырезать его семью в Файфе. В Англии Малкольм испытывает Макдуфа и собирает освободительное войско.</p>
+          <div class="person-card__links">
+            <a href="kotel-vedm.html">Сцена 1</a>
+            <a href="fajf-i-angliya.html">Сцены 2–3</a>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <p class="timeline-item__act">Акт V · Развязка</p>
+          <h3 class="timeline-item__title">Свеча в ночи, движущийся лес и последний бой</h3>
+          <p class="timeline-item__text">Леди Макбет, сломленная виной, бродит во сне и погибает в осаждённом Дунсинане. Макбет произносит монолог «Завтра, и завтра, и завтра», видит идущие ветви Бирнамского леса, узнаёт тайну рождения Макдуфа и гибнет с мечом в руках. Малкольм зовёт Шотландию на коронацию в Скоун.</p>
+          <div class="person-card__links">
+            <a href="lunatizm.html">Сцена 1</a>
+            <a href="zavtra.html">Сцены 2–5</a>
+            <a href="dunsinan.html">Сцены 6–8</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div>
+        <p class="site-footer__title">Уильям Шекспир · «Макбет»</p>
+        <p style="margin:0;">Литературное издание трагедии (ок. 1606) в двенадцати главах с ключевыми драматическими сценами, комментариями и картой Шотландии. Настройки чтения и закладки сохраняются локально в вашем браузере.</p>
+      </div>
+      <div class="site-footer__links">
+        <a href="index.html">Оглавление</a>
+        <a href="vedmy-i-bitva.html">Начало чтения</a>
+        <a href="personazhi.html">Герои и места</a>
+        <a href="hronologiya.html">Карта и хроника</a>
+        <a href="o-tragedii.html">О трагедии</a>
+        <a href="epilog.html">Послесловие</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/reader.js" defer></script>
+</body>
+</html>

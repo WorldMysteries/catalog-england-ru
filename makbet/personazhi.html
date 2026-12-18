@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Герои и места — Макбет — Уильям Шекспир</title>
+  <meta name="description" content="Словарь всех действующих лиц трагедии «Макбет» и ключевых земель и замков Шотландии с быстрым поиском и переходами к сценам.">
+  <script>(function(){try{var p=JSON.parse(localStorage.getItem('macbeth_edition_prefs_v1'));if(p){if(p.theme&&p.theme!=='paper')document.documentElement.setAttribute('data-theme',p.theme);if(p.fontSize)document.documentElement.style.setProperty('--reader-size',p.fontSize+'px');if(p.font==='sans')document.documentElement.setAttribute('data-font','sans');if(p.width==='narrow'||p.width==='wide')document.documentElement.setAttribute('data-width',p.width);}}catch(e){}})();</script>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="personazhi.html">
+  <div class="reading-progress" aria-hidden="true"><div class="reading-progress__bar" id="reading-progress-bar"></div></div>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 18h18L19 8l-4 4-3-6-3 6-4-4-2 10Z"/></svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__title">Макбет</span>
+          <span class="brand__author">Уильям Шекспир</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Разделы книги">
+        <a href="index.html">Оглавление</a>
+        <a href="personazhi.html" aria-current="page">Герои и места</a>
+        <a href="hronologiya.html">Карта и хроника</a>
+        <a href="o-tragedii.html">О трагедии</a>
+      </nav>
+      <div class="reader-tools" role="toolbar" aria-label="Инструменты чтения">
+        <div class="tool-group" aria-label="Размер шрифта">
+          <button type="button" class="tool-btn" data-font-step="-1" title="Уменьшить шрифт">А&minus;</button>
+          <button type="button" class="tool-btn" data-font-step="1" title="Увеличить шрифт">А+</button>
+        </div>
+        <div class="tool-group" aria-label="Тема оформления">
+          <button type="button" class="tool-btn theme-swatch" data-set-theme="paper" title="Тема «Бумага»" aria-label="Тема Бумага" aria-pressed="true"></button>
+          <button type="button" class="tool-btn theme-swatch" data-set-theme="sepia" title="Тема «Сепия»" aria-label="Тема Сепия" aria-pressed="false"></button>
+          <button type="button" class="tool-btn theme-swatch" data-set-theme="night" title="Тема «Ночь»" aria-label="Тема Ночь" aria-pressed="false"></button>
+        </div>
+        <button type="button" class="tool-btn tool-btn--icon" id="btn-bookmark" aria-pressed="false" title="Добавить в закладки (B)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1Z"/></svg>
+          <span class="tool-btn__label">Закладка</span>
+        </button>
+        <button type="button" class="tool-btn tool-btn--icon" id="btn-drawer" title="Оглавление, закладки и настройки (M)">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <span class="tool-btn__label">Меню</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <div class="container-wide" style="padding-bottom: 52px;">
+      <header class="page-hero">
+        <p class="page-hero__kicker">Справочник издания</p>
+        <h1 class="page-hero__title">Действующие лица и места</h1>
+        <p class="page-hero__lead">Полный путеводитель по героям трагедии и географии средневековой Шотландии с быстрым отбором по группам и прямыми ссылками на ключевые сцены.</p>
+      </header>
+
+      <div class="filter-bar">
+        <div class="filter-pills" role="group" aria-label="Фильтр по группам">
+          <button type="button" class="filter-pill is-active" data-filter-group="all">Все записи</button>
+          <button type="button" class="filter-pill" data-filter-group="inverness">Дом Макбета</button>
+          <button type="button" class="filter-pill" data-filter-group="court">Королевский дом и таны</button>
+          <button type="button" class="filter-pill" data-filter-group="dark">Силы тьмы и свидетели</button>
+          <button type="button" class="filter-pill" data-filter-group="places">Замки и земли</button>
+        </div>
+        <input type="search" id="character-search" class="search-input" placeholder="Поиск героя или места…" aria-label="Поиск героя или места">
+      </div>
+
+      <section class="glossary-section" data-group="inverness">
+        <h2 class="glossary-section__title">Замок Инвернесс и Дунсинан</h2>
+        <div class="glossary-grid">
+          <article class="person-card" id="macbeth">
+            <p class="person-card__role">Тан Гламисский, тан Кавдорский, затем король Шотландии</p>
+            <h3 class="person-card__name">Макбет</h3>
+            <p class="person-card__desc">Отважнейший полководец и родич короля Дункана, сломивший мятеж Макдонвальда и норвежцев. Пророчество ведьм и настойчивость жены пробуждают в нём гибельное честолюбие: от мучительных колебаний перед первым преступлением он скатывается к одинокой тирании, бессоннице, резне в Файфе и горькому прозрению у стен Дунсинана.</p>
+            <div class="person-card__links">
+              <a href="prorochestvo.html">I.3–4 Пророчество</a>
+              <a href="kinzhal.html">II.1–2 Кинжал</a>
+              <a href="pir-i-prizrak.html">III.4 Пир</a>
+              <a href="zavtra.html">V.5 «Завтра»</a>
+              <a href="dunsinan.html">V.8 Поединок</a>
+            </div>
+          </article>
+
+          <article class="person-card" id="lady-macbeth">
+            <p class="person-card__role">Супруга Макбета, королева Шотландии</p>
+            <h3 class="person-card__name">Леди Макбет</h3>
+            <p class="person-card__desc">Женщина стальной воли и жгучего честолюбия. Опасаясь мягкости мужа, она заклинает тёмных духов заглушить в себе жалость, разрабатывает план убийства Дункана и сама относит окровавленные кинжалы. Но после восшествия на трон остаётся в одиночестве, а подавленная совесть обрушивает её рассудок в ночном лунатизме.</p>
+            <div class="person-card__links">
+              <a href="inverness.html">I.5–7 Инвернесс</a>
+              <a href="kinzhal.html">II.2 После убийства</a>
+              <a href="pir-i-prizrak.html">III.4 Пир</a>
+              <a href="lunatizm.html">V.1 Лунатизм</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="glossary-section" data-group="court">
+        <h2 class="glossary-section__title">Королевский дом и шотландские таны</h2>
+        <div class="glossary-grid">
+          <article class="person-card" id="duncan">
+            <p class="person-card__role">Король Шотландии</p>
+            <h3 class="person-card__name">Король Дункан</h3>
+            <p class="person-card__desc">Благородный, милосердный и доверчивый старый монарх — нравственный центр пьесы. Его гибель под гостеприимным кровом Инвернесса воспринимается как святотатство, потрясающее сам строй природы.</p>
+            <div class="person-card__links">
+              <a href="vedmy-i-bitva.html">I.2 Лагерь</a>
+              <a href="prorochestvo.html">I.4 Форрес</a>
+              <a href="inverness.html">I.6 Приезд</a>
+            </div>
+          </article>
+
+          <article class="person-card" id="malcolm">
+            <p class="person-card__role">Старший сын Дункана, принц Камберлендский</p>
+            <h3 class="person-card__name">Малкольм</h3>
+            <p class="person-card__desc">Законный наследник короны. После убийства отца бежит в Англию; в четвёртом акте проявляет не по годам зрелую государственную мудрость, испытывая верность Макдуфа, а в пятом отдаёт остроумный приказ о ветвях Бирнамского леса и возвращает Шотландии законный порядок.</p>
+            <div class="person-card__links">
+              <a href="prorochestvo.html">I.4 Наследник</a>
+              <a href="priuratnik.html">II.3 Бегство</a>
+              <a href="fajf-i-angliya.html">IV.3 Испытание</a>
+              <a href="dunsinan.html">V.8 Король</a>
+            </div>
+          </article>
+
+          <article class="person-card" id="donalbain">
+            <p class="person-card__role">Младший сын короля Дункана</p>
+            <h3 class="person-card__name">Дональбайн</h3>
+            <p class="person-card__desc">Проницательный юный принц, первым угадавший, что в Инвернессе «в улыбках людей — кинжалы». Бежит в Ирландию, разделяя судьбу с братом, чтобы обезопасить династию.</p>
+            <div class="person-card__links">
+              <a href="priuratnik.html">II.3 Бегство в Ирландию</a>
+            </div>
+          </article>
+
+          <article class="person-card" id="banquo">
+            <p class="person-card__role">Полководец королевского войска</p>
+            <h3 class="person-card__name">Банко</h3>
+            <p class="person-card__desc">Боевой товарищ Макбета и его нравственный двойник. Слышит обещание ведьм, что станет «отцом королей», но сохраняет чистую совесть и трезвое недоверие к тёмным дарам. Погибает от рук наёмников Макбета, но возвращается окровавленным призраком на королевский пир.</p>
+            <div class="person-card__links">
+              <a href="prorochestvo.html">I.3 Пустошь</a>
+              <a href="banko.html">III.1–3 Засада</a>
+              <a href="pir-i-prizrak.html">III.4 Призрак</a>
+            </div>
+          </article>
+
+          <article class="person-card" id="fleance">
+            <p class="person-card__role">Юный сын Банко</p>
+            <h3 class="person-card__name">Флинс</h3>
+            <p class="person-card__desc">Спасшись в темноте во время нападения убийц на отца, Флинс становится живым воплощением неистребимости пророчества и будущего королевского рода Стюартов.</p>
+            <div class="person-card__links">
+              <a href="kinzhal.html">II.1 Ночной двор</a>
+              <a href="banko.html">III.3 Бегство</a>
+            </div>
+          </article>
+
+          <article class="person-card" id="macduff">
+            <p class="person-card__role">Тан Файфский</p>
+            <h3 class="person-card__name">Макдуф</h3>
+            <p class="person-card__desc">Прямой, честный и непреклонный вельможа. Он первым находит убитого Дункана, отказывается ехать на коронацию в Скоун и отправляется в Англию за помощью. Пережив чудовищную гибель жены и детей в Файфе, именно он — «не рождённый женщиной» — карает тирана в последнем поединке.</p>
+            <div class="person-card__links">
+              <a href="priuratnik.html">II.3–4 Инвернесс</a>
+              <a href="fajf-i-angliya.html">IV.3 Горе в Англии</a>
+              <a href="dunsinan.html">V.8 Поединок</a>
+            </div>
+          </article>
+
+          <article class="person-card" id="lady-macduff">
+            <p class="person-card__role">Супруга Макдуфа и их маленький сын</p>
+            <h3 class="person-card__name">Леди Макдуф</h3>
+            <p class="person-card__desc">Живая, любящая мать, олицетворяющая естественную семейную теплоту — прямой контраст суровому миру Инвернесса. Бессмысленная гибель её семьи в Файфе становится вершиной жестокости Макбета.</p>
+            <div class="person-card__links">
+              <a href="fajf-i-angliya.html">IV.2 Замок в Файфе</a>
+            </div>
+          </article>
+
+          <article class="person-card" id="ross">
+            <p class="person-card__role">Шотландский тан, родич леди Макдуф</p>
+            <h3 class="person-card__name">Тан Росс</h3>
+            <p class="person-card__desc">Своеобразный вестник трагедии: приносит Макбету весть о титуле Кавдора, рассказывает о знамениях в природе, навещает обречённую леди Макдуф, доставляет страшную весть в Англию и сообщает Сиварду о доблестной гибели сына.</p>
+            <div class="person-card__links">
+              <a href="vedmy-i-bitva.html">I.2 Весть</a>
+              <a href="priuratnik.html">II.4 Знамения</a>
+              <a href="fajf-i-angliya.html">IV.2–3 Весть из Файфа</a>
+            </div>
+          </article>
+
+          <article class="person-card" id="lennox">
+            <p class="person-card__role">Шотландский лорд</p>
+            <h3 class="person-card__name">Леннокс</h3>
+            <p class="person-card__desc">Молодой дворянин, свидетельствующий о бурной ночи убийства, а в третьем акте язвительно и осторожно вскрывающий ложь официальных версий Макбета; в финале переходит в войско освободителей.</p>
+            <div class="person-card__links">
+              <a href="priuratnik.html">II.3 Ночная буря</a>
+              <a href="pir-i-prizrak.html">III.6 Ирония лорда</a>
+            </div>
+          </article>
+
+          <article class="person-card" id="angus">
+            <p class="person-card__role">Шотландский лорд</p>
+            <h3 class="person-card__name">Ангус</h3>
+            <p class="person-card__desc">Вместе с Россом приветствует Макбета новым титулом Кавдора, а в пятом акте ведёт шотландских мятежников к Бирнамскому лесу, произнося знаменитые слова о «мантии великана на карлике-воре».</p>
+            <div class="person-card__links">
+              <a href="prorochestvo.html">I.3 Посланец</a>
+              <a href="zavtra.html">V.2 Поход к Бирнаму</a>
+            </div>
+          </article>
+
+          <article class="person-card" id="siward">
+            <p class="person-card__role">Граф Нортумберлендский и его сын</p>
+            <h3 class="person-card__name">Сивард и юный Сивард</h3>
+            <p class="person-card__desc">Прославленный английский полководец, возглавляющий десятитысячную армию короля Эдуарда. Его юный сын храбро гибнет в бою с Макбетом, получив раны в грудь — «как воин Божий».</p>
+            <div class="person-card__links">
+              <a href="zavtra.html">V.4 Бирнамский лес</a>
+              <a href="dunsinan.html">V.7–8 Штурм</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="glossary-section" data-group="dark">
+        <h2 class="glossary-section__title">Силы тьмы и голоса со стороны</h2>
+        <div class="glossary-grid">
+          <article class="person-card" id="witches">
+            <p class="person-card__role">Вещие сёстры (Weird Sisters)</p>
+            <h3 class="person-card__name">Три ведьмы</h3>
+            <p class="person-card__desc">Загадочные бородатые существа пустоши и пещеры — не то воплощённые духи рока, не то искусительницы, говорящие обманчивой полуправдой. Они не принуждают Макбета к убийству, но пробуждают дремлющую в нём тьму и убаюкивают его ложной уверенностью.</p>
+            <div class="person-card__links">
+              <a href="vedmy-i-bitva.html">I.1 Гроза</a>
+              <a href="prorochestvo.html">I.3 Три титула</a>
+              <a href="kotel-vedm.html">IV.1 Котёл</a>
+            </div>
+          </article>
+
+          <article class="person-card" id="hecate">
+            <p class="person-card__role">Повелительница чародейства</p>
+            <h3 class="person-card__name">Геката</h3>
+            <p class="person-card__desc">Античная богиня ночного колдовства, являющаяся в третьем акте, чтобы отчитать сестёр за самоволие и подготовить ловушку «ложной уверенности» у пещерного котла.</p>
+            <div class="person-card__links">
+              <a href="pir-i-prizrak.html">III.5 Пустошь</a>
+            </div>
+          </article>
+
+          <article class="person-card" id="porter">
+            <p class="person-card__role">Слуга в замке Инвернесс</p>
+            <h3 class="person-card__name">Привратник</h3>
+            <p class="person-card__desc">Единственный комический персонаж трагедии — и одновременно её самый точный невольный пророк: в хмельной игре он называет замок Инвернесс адом и высмеивает «эквивокаторов», предвосхищая судьбу самого Макбета.</p>
+            <div class="person-card__links">
+              <a href="priuratnik.html">II.3 Врата ада</a>
+            </div>
+          </article>
+
+          <article class="person-card" id="doctor">
+            <p class="person-card__role">Свидетели упадка Дунсинана</p>
+            <h3 class="person-card__name">Придворный врач и Фрейлина</h3>
+            <p class="person-card__desc">Трезвые наблюдатели ночного лунатизма королевы. Врач выносит главный диагноз всей трагедии: больную совесть не исцелит ни одно лекарство — «ей нужнее духовник, чем лекарь».</p>
+            <div class="person-card__links">
+              <a href="lunatizm.html">V.1 Лунатизм</a>
+              <a href="zavtra.html">V.3 Разговор с Макбетом</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="glossary-section" data-group="places">
+        <h2 class="glossary-section__title">Земли и замки Шотландии</h2>
+        <div class="glossary-grid">
+          <article class="person-card" id="place-inverness">
+            <p class="person-card__role">Замок Макбета · Северное нагорье</p>
+            <h3 class="person-card__name">Инвернесс</h3>
+            <p class="person-card__desc">Приветливая крепость в чистом горном воздухе, увитая гнёздами ласточек, — и место цареубийства, названное привратником «вратами ада».</p>
+            <div class="person-card__links">
+              <a href="inverness.html">I.5–7</a>
+              <a href="kinzhal.html">II.1–2</a>
+              <a href="priuratnik.html">II.3</a>
+              <a href="hronologiya.html">На карте</a>
+            </div>
+          </article>
+
+          <article class="person-card" id="place-forres">
+            <p class="person-card__role">Королевский дворец · Мори</p>
+            <h3 class="person-card__name">Форрес</h3>
+            <p class="person-card__desc">Резиденция Дункана, где Малкольм объявляется наследником, и позднее — зал торжественного пира Макбета, сорванного явлением призрака Банко.</p>
+            <div class="person-card__links">
+              <a href="vedmy-i-bitva.html">I.2</a>
+              <a href="prorochestvo.html">I.4</a>
+              <a href="banko.html">III.1</a>
+              <a href="pir-i-prizrak.html">III.4</a>
+            </div>
+          </article>
+
+          <article class="person-card" id="place-dunsinane">
+            <p class="person-card__role">Укреплённый холм · Пертшир</p>
+            <h3 class="person-card__name">Дунсинан и Бирнамский лес</h3>
+            <p class="person-card__desc">Последняя твердыня осаждённого Макбета и древний лес в двенадцати милях от неё, чьи срубленные ветви воплощают самое загадочное пророчество пьесы.</p>
+            <div class="person-card__links">
+              <a href="kotel-vedm.html">IV.1 Оракул</a>
+              <a href="lunatizm.html">V.1</a>
+              <a href="zavtra.html">V.2–5</a>
+              <a href="dunsinan.html">V.6–8</a>
+            </div>
+          </article>
+
+          <article class="person-card" id="place-scone">
+            <p class="person-card__role">Место коронации и владение Макдуфа</p>
+            <h3 class="person-card__name">Скоун и Файф</h3>
+            <p class="person-card__desc">Скоун — древнее аббатство, где на Камне Судьбы венчают королей Шотландии (сперва Макбета, а в финале Малкольма). Файф — восточное владение Макдуфа, ставшее жертвой карательного набега.</p>
+            <div class="person-card__links">
+              <a href="priuratnik.html">II.4 Скоун</a>
+              <a href="fajf-i-angliya.html">IV.2 Файф</a>
+              <a href="dunsinan.html">V.8 Финал</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <div class="empty-state" id="character-empty" style="display:none;">
+        По вашему запросу ничего не найдено. Попробуйте очистить строку поиска или выбрать категорию «Все записи».
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div>
+        <p class="site-footer__title">Уильям Шекспир · «Макбет»</p>
+        <p style="margin:0;">Литературное издание трагедии (ок. 1606) в двенадцати главах с ключевыми драматическими сценами, комментариями и картой Шотландии. Настройки чтения и закладки сохраняются локально в вашем браузере.</p>
+      </div>
+      <div class="site-footer__links">
+        <a href="index.html">Оглавление</a>
+        <a href="vedmy-i-bitva.html">Начало чтения</a>
+        <a href="personazhi.html">Герои и места</a>
+        <a href="hronologiya.html">Карта и хроника</a>
+        <a href="o-tragedii.html">О трагедии</a>
+        <a href="epilog.html">Послесловие</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/reader.js" defer></script>
+</body>
+</html>
