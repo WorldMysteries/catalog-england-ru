@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0c0b0a" />
+    <title>Глоссарий — Пруфрок</title>
+    <meta name="description" content="Глоссарий поэмы Т. С. Элиота «Любовная песнь Дж. Альфреда Пруфрока»: драматический монолог, интертекст, рефрен, эпиграф, первигилий и другие термины." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600&family=Literata:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../assets/style.css" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("prufrock-theme") || "dark";
+          document.documentElement.setAttribute("data-theme", t);
+          var s = parseInt(localStorage.getItem("prufrock-fontsize") || "1", 10);
+          if (!isNaN(s)) { document.documentElement.style.fontSize = [15.04, 16, 17.12][s] + "px"; }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="progress"></div>
+
+    <header class="topbar">
+      <div class="wrap topbar__inner">
+        <a class="brand" href="../index.html">
+          <span class="brand__mark">Prufrock</span>
+          <span class="brand__sub">Элиот · 1915</span>
+        </a>
+        <nav class="nav">
+          <a href="../index.html">Оглавление</a>
+          <a href="part-1.html">Чтение</a>
+          <a href="analiz.html">Анализ</a>
+          <a href="personazhi.html">Образы</a>
+          <a href="alluzii.html">Интертекст</a>
+          <a href="glossarii.html">Глоссарий</a>
+          <a href="viktorina.html">Викторина</a>
+        </nav>
+        <div class="tools">
+          <div class="font-size">
+            <button data-font-step="-1" aria-label="Меньше шрифт">A−</button>
+            <button data-font-step="1" aria-label="Больше шрифт">A+</button>
+          </div>
+          <div class="theme-menu">
+            <button data-theme-set="dark" aria-label="Тёмная тема"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg></button>
+            <button data-theme-set="light" aria-label="Светлая тема"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg></button>
+            <button data-theme-set="sepia" aria-label="Тема сепия"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h7v14H4zM13 5h7v14h-7z"/></svg></button>
+          </div>
+          <button class="nav-toggle" aria-label="Открыть меню" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap section-tight">
+      <article class="article article--narrow">
+        <header class="article-head">
+          <span class="kicker">Справка · глоссарий</span>
+          <h1>Глоссарий</h1>
+          <p>Термины, без которых поэма не читается. Поле поиска фильтрует список по тексту — можно начать с любого слова.</p>
+          <div class="reading-meta">
+            <span data-reading-time>≈ 4 мин чтения</span>
+            <span>·</span>
+            <span>Справка</span>
+            <span>·</span>
+            <span>15 терминов</span>
+          </div>
+        </header>
+
+        <div class="filter-bar">
+          <input class="input" type="search" data-filter="#terms" placeholder="Найти термин: монолог, рифма, эпиграф…" aria-label="Поиск по глоссарию" />
+        </div>
+
+        <dl class="article-body" id="terms">
+          <div class="term" data-term>
+            <dt>Драматический монолог <span>форма</span></dt>
+            <dd>Форма, в которой один говорящий обращается к воображаемому слушателю. В «Пруфроке» слушатель почти не имеет голоса, поэтому весь смысл держится на речи героя.</dd>
+          </div>
+          <div class="term" data-term>
+            <dt>Интертекст <span>связи</span></dt>
+            <dd>Сеть связей текста с другими произведениями. Поэма слышится как разговор с Данте, Шекспиром, Джоном Донном и Браунингом.</dd>
+          </div>
+          <div class="term" data-term>
+            <dt>Аллюзия <span>отсылка</span></dt>
+            <dd>Несообщённая, но узнаваемая отсылка к известному тексту, событию или образу. В поэме это особенно заметно в самоопределении героя через Гамлета.</dd>
+          </div>
+          <div class="term" data-term>
+            <dt>Свободный стих <span>метр</span></dt>
+            <dd>Стих без строгой метрической схемы. В «Пруфроке» рифма есть, но не следует регулярной системе: она появляется парами, тройками и на большом расстоянии.</dd>
+          </div>
+          <div class="term" data-term>
+            <dt>Рефрен <span>повтор</span></dt>
+            <dd>Строка или строфа, которая повторяется. В поэме это строка о женщинах, которые приходят и уходят, говоря о Микеланджело.</dd>
+          </div>
+          <div class="term" data-term>
+            <dt>Эпиграф <span>цитата</span></dt>
+            <dd>Цитата в начале произведения, которая задаёт тон. У Элиота это Данте, «Ад», песнь XXXVII, где голос говорит только потому, что уверен: никто не повторит сказанное.</dd>
+          </div>
+          <div class="term" data-term>
+            <dt>Модерне <span>эпоха</span></dt>
+            <dd>Современная поэзия XX века: фрагментарность, субъективность, внимание к речевой форме. «Пруфрок» считается одним из её начал.</dd>
+          </div>
+          <div class="term" data-term>
+            <dt>Поток сознания <span>речь</span></dt>
+            <dd>Способ передачи мыслей без строгой последовательности. В поэме он оформлен как речь героя: мысли прерываются, повторяются и уходят в сторону.</dd>
+          </div>
+          <div class="term" data-term>
+            <dt>Первигилий <span>латин.</span></dt>
+            <dd>Латинское слово, обозначающее ночное бдение. Так называлась часть поэмы <em>Prufrock's Pervigilium</em>, которую в правке сократили с 32 строк до трёх.</dd>
+          </div>
+          <div class="term" data-term>
+            <dt>Риторический вопрос <span>речь</span></dt>
+            <dd>Вопрос, на который не ждут ответа. В «Пруфроке» вопрос не задан: герой спрашивает самого себя, но не решается его произнести.</dd>
+          </div>
+          <div class="term" data-term>
+            <dt>Символ <span>образ</span></dt>
+            <dd>Образ, который имеет значение помимо буквального. Туман, море, клешни и лестница работают как символы состояния героя.</dd>
+          </div>
+          <div class="term" data-term>
+            <dt>Персонификация <span>образ</span></dt>
+            <dd>Наделение неодушевлённого человеческими свойствами. Жёлтый туман чешет спину о стёкла и облизывает углы вечера — город становится живым существом.</dd>
+          </div>
+          <div class="term" data-term>
+            <dt>Ирония <span>тон</span></dt>
+            <dd>Намеренное расхождение между словами и смыслом. Герой смеётся над собой, но это смех человека, который не может действовать.</dd>
+          </div>
+          <div class="term" data-term>
+            <dt>Обращение «вы» <span>речь</span></dt>
+            <dd>Обращение к воображаемому собеседнику. В поэме оно открывает монолог: «вы и я», хотя собеседника не существует.</dd>
+          </div>
+          <div class="term" data-term>
+            <dt>Лейтмотив <span>мотив</span></dt>
+            <dd>Повторяющийся мотив. В поэме это время, море и лестница: три образа, из которых складывается вся поэма.</dd>
+          </div>
+        </dl>
+        <p class="empty-note">Ничего не найдено. Попробуйте другое слово — например, «речь» или «образ».</p>
+
+        <nav class="pager">
+          <a href="hronika.html">
+            <span class="meta">Назад</span>
+            <span class="pager__title">Хроника жизни Элиота</span>
+          </a>
+          <a class="next" href="viktorina.html">
+            <span class="meta">Дальше</span>
+            <span class="pager__title">Викторина</span>
+          </a>
+        </nav>
+      </article>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer__grid">
+          <div class="footer__about">
+            <h4>О издании</h4>
+            <p>«Любовная песнь Дж. Альфреда Пруфрока» — многостраничное редакционное издание: пересказ по частям, анализ формы и интертекста. Не содержит полного текста поэмы.</p>
+          </div>
+          <div>
+            <h4>Чтение</h4>
+            <ul>
+              <li><a href="part-1.html">I. Приглашение</a></li>
+              <li><a href="part-2.html">II. Улицы и женщины</a></li>
+              <li><a href="part-3.html">III. Вопрос</a></li>
+              <li><a href="part-4.html">IV. Финал</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Справка</h4>
+            <ul>
+              <li><a href="analiz.html">Анализ</a></li>
+              <li><a href="personazhi.html">Образы и персонажи</a></li>
+              <li><a href="alluzii.html">Интертекст</a></li>
+              <li><a href="hronika.html">Хроника</a></li>
+              <li><a href="glossarii.html">Глоссарий</a></li>
+              <li><a href="viktorina.html">Викторина</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <span>Т. С. Элиот · 1915–1917</span>
+          <span>Редакционный пересказ и комментарии</span>
+        </div>
+      </div>
+    </footer>
+
+    <button class="to-top" aria-label="Наверх"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+    <script src="../assets/site.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0c0b0a" />
+    <title>Часть I. Приглашение и вечерний стол — Пруфрок</title>
+    <meta name="description" content="Первая часть издания поэмы Т. С. Элиота «Любовная песнь Дж. Альфреда Пруфрока»: приглашение, вечер как пациент, улицы, эпиграф Данте и первый вопрос." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600&family=Literata:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../assets/style.css" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("prufrock-theme") || "dark";
+          document.documentElement.setAttribute("data-theme", t);
+          var s = parseInt(localStorage.getItem("prufrock-fontsize") || "1", 10);
+          if (!isNaN(s)) { document.documentElement.style.fontSize = [15.04, 16, 17.12][s] + "px"; }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="progress"></div>
+
+    <header class="topbar">
+      <div class="wrap topbar__inner">
+        <a class="brand" href="../index.html">
+          <span class="brand__mark">Prufrock</span>
+          <span class="brand__sub">Элиот · 1915</span>
+        </a>
+        <nav class="nav">
+          <a href="../index.html">Оглавление</a>
+          <a href="part-1.html">Чтение</a>
+          <a href="analiz.html">Анализ</a>
+          <a href="personazhi.html">Образы</a>
+          <a href="alluzii.html">Интертекст</a>
+          <a href="glossarii.html">Глоссарий</a>
+          <a href="viktorina.html">Викторина</a>
+        </nav>
+        <div class="tools">
+          <div class="font-size">
+            <button data-font-step="-1" aria-label="Меньше шрифт">A−</button>
+            <button data-font-step="1" aria-label="Больше шрифт">A+</button>
+          </div>
+          <div class="theme-menu">
+            <button data-theme-set="dark" aria-label="Тёмная тема"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg></button>
+            <button data-theme-set="light" aria-label="Светлая тема"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg></button>
+            <button data-theme-set="sepia" aria-label="Тема сепия"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h7v14H4zM13 5h7v14h-7z"/></svg></button>
+          </div>
+          <button class="nav-toggle" aria-label="Открыть меню" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap section-tight">
+      <article class="article">
+        <header class="article-head">
+          <span class="kicker">Часть I · пересказ</span>
+          <h1>Приглашение и вечерний стол</h1>
+          <p>Поэма начинается не с истории, а с предложения: «идёмте, вы и я». Идём куда — к свиданию, к ответу, к вечеру? Элиот сразу забирает у нас место действия: вместо романтического заката читатель получает образ пациента, которого усыпили на операционном столе.</p>
+          <div class="reading-meta">
+            <span data-reading-time>≈ 5 мин чтения</span>
+            <span>·</span>
+            <span>Часть I из IV</span>
+            <span>·</span>
+            <span>Пересказ</span>
+          </div>
+        </header>
+
+        <div class="reading-layout">
+          <div class="article-body">
+            <p class="lede dropcap">Герой зовёт собеседника пройтись с ним по вечерним улицам. Дальше поэмы мы узнаем, что это не прогулка к свиданию, а попытка добраться до вопроса, который он боится назвать. Уже в первых строках Элиот объявляет правило игры: не ждите сюжета, ждите речи.</p>
+
+            <h2 id="otkrytie">Приглашение к молчаливому собеседнику</h2>
+            <p>Обращение к «вы» появляется с самого начала: «Let us go then, you and I». Это не героиня — женщина в комнате останется фоном. Обращение к неизвестному собеседнику делает героя и читателя почти равными: мы идём с Пруфроком по улицам, а потом он говорит, будто знаем его мысли лучше него самого.</p>
+            <p>Так устроен <strong>драматический монолог</strong>: один говорит, второй почти не имеет реплик. Пруфрок отвечает на вопросы, которые задать никто не может, — и потому его речь похожа на внутренний спор. Он спорит сам с собой, но оформляет это как разговор.</p>
+            <blockquote>«Let us go then, you and I»<cite>Строка 1</cite></blockquote>
+
+            <h2 id="vecher">Вечер как пациент</h2>
+            <p>Второе движение строфы переводит нас из света в медицину. Вечер, расстелившийся против неба, похож на пациента, которого усыпили на операционном столе. Сравнение приносит клиническое слово в строфу о любви: мир не ждёт героя, он уже неподвижен. Герой тоже не движется — он лежит внутри этого образа.</p>
+            <p>Слово <em>etherised</em> — «усыплённый», от наркоза. Элиот ставит его в самое начало поэмы, где речь должна была бы звучать о любви. Это первый сбой тона, и он задаёт весь монолог: Пруфрок не поёт, а констатирует.</p>
+            <div class="callout">
+              <span class="callout__label">На что обратить внимание</span>
+              <p>Сравнение с операционным столом работает как предчувствие: герой собирается в путь, но его тело уже в состоянии неподвижности. Любовь здесь оказывается похожа на вмешательство, а не на событие.</p>
+            </div>
+
+            <h2 id="ulicy">Улицы, отели и столовые</h2>
+            <p>Дальше герой ведёт нас через улицы с редкими прохожими, дешёвые отели на одну ночь и столовые, где на полу опилки и раковины. Речь становится похожей на вялотекущий спор: улицы «следуют», как аргумент, который ведёт не к ответу, а к вопросу — <em>к огромному вопросу</em>.</p>
+            <p>Обратите внимание на ритм: в этой строфе ещё слышны рифмы. Читатель слышит регулярность там, где герою её не хватает. Элиот намеренно ставит ровную форму рядом с неровной речью.</p>
+
+            <h2 id="epigraf">Эпиграф: Данте</h2>
+            <p>Перед поэмой стоит эпиграф на итальянском — Данте, «Ад», песнь XXXVII. Гвидо да Монтефельтро, осуждённый за лживый совет, говорит Данте, что ответит без страха, потому что никто не возвращался из ада и не сможет повторить сказанное. Элиот ставит этот голос перед монологом Пруфрока: герой тоже говорит только потому, что верит, будто никто не услышит. Разница в том, что мы слушаем.</p>
+            <p>В примечаниях к изданию 1917 года и в современных комментариях эпиграф читают как ключ ко всему стихотворению: исповедь возможна там, где не ждут ответа. Подробнее — в разделе <a href="alluzii.html">«Интертекст»</a>.</p>
+
+            <h2 id="vopros">Первый вопрос</h2>
+            <p>В середине первой строфы Пруфрок просит собеседника: не спрашивай, что это такое. Вопрос обещан, но не назван. Это главное устройство поэмы: мы знаем, что вопрос «великий», но мы так и не узнаём, какой. Читатель остаётся с той же просьбой, с которой начал.</p>
+
+            <h2 id="refren">Рефрен: Микеланджело</h2>
+            <p>Потом появляется комната, где женщины приходят и уходят, говоря о Микеланджело. Это <strong>рефрен</strong>, который повторится позже. В нём слышен пустой, почти музыкальный ритм: самый ровный размер поэмы принадлежит болтовне. Элиот смеётся над ней, но и использует её как меру — рядом с пустым разговором Пруфрок выглядит ещё тише.</p>
+
+            <h2 id="stroki">Ключевые строки поэмы</h2>
+            <ul>
+              <li><strong>Строка 1.</strong> «Let us go then, you and I» — приглашение, которое оказывается отказом.</li>
+              <li><strong>Строка 3.</strong> Вечер «как пациент, усыплённый на столе» — клинический тон любовной лирики.</li>
+              <li><strong>Строка 45.</strong> «Do I dare» — пауза, в которой должно было прозвучать решение.</li>
+              <li><strong>Строки 49–51.</strong> «I have measured out my life with coffee spoons» — жизнь, измеренная маленькими мерами.</li>
+              <li><strong>Строки 111–112.</strong> «No! I am not Prince Hamlet» — самоопределение через театральный образ.</li>
+              <li><strong>Строка 131.</strong> «Till human voices wake us, and we drown» — финал, где «я» становится «мы».</li>
+            </ul>
+
+            <h2 id="voprosy">Вопросы для размышления</h2>
+            <ol>
+              <li>Кто на самом деле является «вы» — женщина, друг или читатель?</li>
+              <li>Почему сравнение вечера с операционным столом появляется именно в первой строфе?</li>
+              <li>Как эпиграф меняет смысл монолога, если помнить, что Данте всё-таки вернулся на землю?</li>
+            </ol>
+          </div>
+
+          <aside class="sidebar">
+            <div class="toc">
+              <span class="toc__label">В этой части</span>
+              <a href="#otkrytie">Приглашение</a>
+              <a href="#vecher">Вечер как пациент</a>
+              <a href="#ulicy">Улицы и отели</a>
+              <a href="#epigraf">Эпиграф: Данте</a>
+              <a href="#vopros">Первый вопрос</a>
+              <a href="#refren">Рефрен: Микеланджело</a>
+              <a href="#stroki">Ключевые строки</a>
+              <a href="#voprosy">Вопросы</a>
+            </div>
+            <div class="callout">
+              <span class="callout__label">Дальше</span>
+              <p>В части II Пруфрок покидает улицу и оказывается в комнате, где женщины говорят о Микеланджело.</p>
+            </div>
+          </aside>
+        </div>
+
+        <nav class="pager">
+          <a href="../index.html">
+            <span class="meta">Назад</span>
+            <span class="pager__title">Оглавление</span>
+          </a>
+          <a class="next" href="part-2.html">
+            <span class="meta">Дальше</span>
+            <span class="pager__title">II. Улицы, женщины и Микеланджело</span>
+          </a>
+        </nav>
+      </article>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer__grid">
+          <div class="footer__about">
+            <h4>О издании</h4>
+            <p>«Любовная песнь Дж. Альфреда Пруфрока» — многостраничное редакционное издание: пересказ по частям, анализ формы и интертекста. Не содержит полного текста поэмы.</p>
+          </div>
+          <div>
+            <h4>Чтение</h4>
+            <ul>
+              <li><a href="part-1.html">I. Приглашение</a></li>
+              <li><a href="part-2.html">II. Улицы и женщины</a></li>
+              <li><a href="part-3.html">III. Вопрос</a></li>
+              <li><a href="part-4.html">IV. Финал</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Справка</h4>
+            <ul>
+              <li><a href="analiz.html">Анализ</a></li>
+              <li><a href="personazhi.html">Образы и персонажи</a></li>
+              <li><a href="alluzii.html">Интертекст</a></li>
+              <li><a href="hronika.html">Хроника</a></li>
+              <li><a href="glossarii.html">Глоссарий</a></li>
+              <li><a href="viktorina.html">Викторина</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <span>Т. С. Элиот · 1915–1917</span>
+          <span>Редакционный пересказ и комментарии</span>
+        </div>
+      </div>
+    </footer>
+
+    <button class="to-top" aria-label="Наверх"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+    <script src="../assets/site.js" defer></script>
+  </body>
+</html>

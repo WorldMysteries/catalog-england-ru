@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0c0b0a" />
+    <title>Любовная песнь Дж. Альфреда Пруфрока — Т. С. Элиот</title>
+    <meta name="description" content="Многостраничное редакционное издание поэмы Т. С. Элиота «Любовная песнь Дж. Альфреда Пруфрока»: подробный пересказ по частям, анализ формы, образы, интертекст, хроника и глоссарий." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600&family=Literata:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/style.css" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("prufrock-theme") || "dark";
+          document.documentElement.setAttribute("data-theme", t);
+          var s = parseInt(localStorage.getItem("prufrock-fontsize") || "1", 10);
+          if (!isNaN(s)) { document.documentElement.style.fontSize = [15.04, 16, 17.12][s] + "px"; }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="progress"></div>
+
+    <header class="topbar">
+      <div class="wrap topbar__inner">
+        <a class="brand" href="index.html">
+          <span class="brand__mark">Prufrock</span>
+          <span class="brand__sub">Элиот · 1915</span>
+        </a>
+        <nav class="nav">
+          <a href="index.html">Оглавление</a>
+          <a href="prufrock/part-1.html">Чтение</a>
+          <a href="prufrock/analiz.html">Анализ</a>
+          <a href="prufrock/personazhi.html">Образы</a>
+          <a href="prufrock/alluzii.html">Интертекст</a>
+          <a href="prufrock/glossarii.html">Глоссарий</a>
+          <a href="prufrock/viktorina.html">Викторина</a>
+        </nav>
+        <div class="tools">
+          <div class="font-size">
+            <button data-font-step="-1" aria-label="Меньше шрифт">A−</button>
+            <button data-font-step="1" aria-label="Больше шрифт">A+</button>
+          </div>
+          <div class="theme-menu">
+            <button data-theme-set="dark" aria-label="Тёмная тема"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg></button>
+            <button data-theme-set="light" aria-label="Светлая тема"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg></button>
+            <button data-theme-set="sepia" aria-label="Тема сепия"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h7v14H4zM13 5h7v14h-7z"/></svg></button>
+          </div>
+          <button class="nav-toggle" aria-label="Открыть меню" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="wrap">
+          <div class="hero__grid">
+            <div>
+              <span class="kicker">Т. С. Элиот · 1915</span>
+              <h1 class="display hero__title">Любовная песнь<em class="hero__title-em">Дж. Альфреда Пруфрока</em></h1>
+              <p class="hero__author">Томас Стернз Элиот. Драматический монолог в <b>131 строку</b>. Впервые опубликован в журнале <i>Poetry</i>, июнь 1915.</p>
+              <div class="reading-meta">
+                <a class="btn btn--solid" href="prufrock/part-1.html">Начать чтение</a>
+                <a class="btn" href="#contents">Оглавление</a>
+              </div>
+            </div>
+            <aside class="hero__side">
+              <dl class="fact"><dt>Год</dt><dd>1915 · книга — 1917</dd></dl>
+              <dl class="fact"><dt>Форма</dt><dd>Драматический монолог, свободный стих</dd></dl>
+              <dl class="fact"><dt>Объём</dt><dd>131 строка, 18 строф</dd></dl>
+              <dl class="fact"><dt>Эпиграф</dt><dd>Данте, «Ад», XXXVII</dd></dl>
+              <dl class="fact"><dt>Оригинал</dt><dd>«The Love Song of J. Alfred Prufrock»</dd></dl>
+            </aside>
+          </div>
+
+          <figure class="quote">
+            <blockquote>«Let us go then, you and I»</blockquote>
+            <figcaption>Первая строка поэмы · «Идёмте же, вы и я»</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section-tight">
+        <div class="wrap narrow">
+          <div class="article-body">
+            <p class="lede dropcap" style="margin-bottom:1.2em">Пруфрок — одно из самых цитируемых стихотворений XX века и одно из самых не прочитанных: его знают по первой строке, а вот финал вспомнить трудно. Поэма начинается с приглашения пройтись вечером по улицам и заканчивается отказом — герою не удаётся задать тот самый вопрос.</p>
+            <p>Это монолог человека, который разговаривает не с женщиной, а с собой — и с читателем. Элиот превращает любовную лирику в исповедь беспомощности: герой боится быть неправильно понятым сильнее, чем быть отвергнутым. Поэтому «любовная песнь» здесь звучит как отчёт о невозможности сказать.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-tight">
+        <div class="wrap">
+          <figure class="hero-figure reveal">
+            <img src="images/hero.jpg" alt="Вечерний туман над пустой улицей, золотые фонари и тёмные силуэты домов" loading="lazy" />
+            <figcaption>Редакционный образ · вечерний туман над городом</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="contents">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <span class="kicker">Содержание</span>
+              <h2>Десять страниц издания</h2>
+              <p>Четыре части пересказа поэмы, анализ формы, образы, интертекст, хроника, глоссарий и викторина.</p>
+            </div>
+            <span class="badge">≈ 45 минут чтения</span>
+          </div>
+
+          <div class="contents">
+            <a class="content-item" href="prufrock/part-1.html">
+              <span class="content-item__num">01</span>
+              <span>
+                <span class="content-item__title">Часть I. Приглашение и вечерний стол</span>
+                <span class="content-item__desc">Улицы, дешёвые отели, вечер как пациент на операционном столе и первый вопрос, который так и не назван.</span>
+              </span>
+              <span class="content-item__arrow">→</span>
+            </a>
+            <a class="content-item" href="prufrock/part-2.html">
+              <span class="content-item__num">02</span>
+              <span>
+                <span class="content-item__title">Часть II. Улицы, женщины и Микеланджело</span>
+                <span class="content-item__desc">Жёлтый туман, комната с занавесами, «кофейные ложечки» и две души, две мысли.</span>
+              </span>
+              <span class="content-item__arrow">→</span>
+            </a>
+            <a class="content-item" href="prufrock/part-3.html">
+              <span class="content-item__num">03</span>
+              <span>
+                <span class="content-item__title">Часть III. Вопрос, который не задан</span>
+                <span class="content-item__desc">Страх «беспокоить Вселенную», воображаемый отказ, Гамлет и сирены.</span>
+              </span>
+              <span class="content-item__arrow">→</span>
+            </a>
+            <a class="content-item" href="prufrock/part-4.html">
+              <span class="content-item__num">04</span>
+              <span>
+                <span class="content-item__title">Часть IV. Время, отступление и финал</span>
+                <span class="content-item__desc">Сто отложенных решений, лестница, море и «мы тонем».</span>
+              </span>
+              <span class="content-item__arrow">→</span>
+            </a>
+            <a class="content-item" href="prufrock/analiz.html">
+              <span class="content-item__num">05</span>
+              <span>
+                <span class="content-item__title">Анализ. Форма, рифма и три движения</span>
+                <span class="content-item__desc">Почему поэма не встаёт в размер и как неровный стих становится монологом.</span>
+              </span>
+              <span class="content-item__arrow">→</span>
+            </a>
+            <a class="content-item" href="prufrock/personazhi.html">
+              <span class="content-item__num">06</span>
+              <span>
+                <span class="content-item__title">Образы и персонажи</span>
+                <span class="content-item__desc">Пруфрок и его собеседник, женщины, туман, клешни рака, Гамлет и сирены.</span>
+              </span>
+              <span class="content-item__arrow">→</span>
+            </a>
+            <a class="content-item" href="prufrock/alluzii.html">
+              <span class="content-item__num">07</span>
+              <span>
+                <span class="content-item__title">Интертекст</span>
+                <span class="content-item__desc">Данте и эпиграф, Гамлет, Джон Донн, Микеланджело, Браунинг и история публикации.</span>
+              </span>
+              <span class="content-item__arrow">→</span>
+            </a>
+            <a class="content-item" href="prufrock/hronika.html">
+              <span class="content-item__num">08</span>
+              <span>
+                <span class="content-item__title">Хроника жизни Элиота</span>
+                <span class="content-item__desc">От Сент-Луиса до Нобелевской премии: семь дат вокруг поэмы.</span>
+              </span>
+              <span class="content-item__arrow">→</span>
+            </a>
+            <a class="content-item" href="prufrock/glossarii.html">
+              <span class="content-item__num">09</span>
+              <span>
+                <span class="content-item__title">Глоссарий</span>
+                <span class="content-item__desc">Термины, без которых поэма не читается: от драматического монолога до рефрена.</span>
+              </span>
+              <span class="content-item__arrow">→</span>
+            </a>
+            <a class="content-item" href="prufrock/viktorina.html">
+              <span class="content-item__num">10</span>
+              <span>
+                <span class="content-item__title">Викторина</span>
+                <span class="content-item__desc">Семь вопросов о поэме и о том, как мы её читаем. Есть объяснения к каждому ответу.</span>
+              </span>
+              <span class="content-item__arrow">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <span class="kicker">Как это устроено</span>
+              <h2>Три способа войти в поэму</h2>
+            </div>
+          </div>
+          <div class="grid grid-3">
+            <div class="card reveal">
+              <span class="kicker">01</span>
+              <h3>Чтение по частям</h3>
+              <p>Каждая часть — отдельная страница с подборкой строк, комментарием и вопросами для размышления.</p>
+              <a class="card__link" href="prufrock/part-1.html">Начать с первой части →</a>
+            </div>
+            <div class="card reveal">
+              <span class="kicker">02</span>
+              <h3>Справочные страницы</h3>
+              <p>Анализ формы, образы, интертекст и хроника — всё, что помогает вернуться к поэме и увидеть её целиком.</p>
+              <a class="card__link" href="prufrock/analiz.html">К анализу →</a>
+            </div>
+            <div class="card reveal">
+              <span class="kicker">03</span>
+              <h3>Комфорт чтения</h3>
+              <p>Три темы оформления, размер шрифта и полоса прогресса сохраняются в браузере и работают без интернета.</p>
+              <a class="card__link" href="prufrock/glossarii.html">Открыть глоссарий →</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <span class="kicker">Образы</span>
+              <h2>Шесть предметов, из которых сделана поэма</h2>
+              <p>Пруфрок не рассказывает историю — он перечисляет вещи, которые не дают ему заговорить.</p>
+            </div>
+          </div>
+          <div class="grid grid-3">
+            <div class="card reveal">
+              <span class="meta">01 · погода</span>
+              <h3>Жёлтый туман</h3>
+              <p>Он чешет спину об оконные стёкла и облизывает языком углы вечера — городской мир как живое существо.</p>
+            </div>
+            <div class="card reveal">
+              <span class="meta">02 · вечер</span>
+              <h3>Усыплённый стол</h3>
+              <p>Вечер, расстелившийся против неба, похож на пациента, которого усыпили на операционном столе.</p>
+            </div>
+            <div class="card reveal">
+              <span class="meta">03 · быт</span>
+              <h3>Кофейные ложечки</h3>
+              <p>Герой измерил жизнь маленькими мерами: вечера, утра, дневные часы и кофейные ложечки.</p>
+            </div>
+            <div class="card reveal">
+              <span class="meta">04 · тело</span>
+              <h3>Клешни рака</h3>
+              <p>Он хотел бы быть парой клешней, снующих по дну тихих морей, — чуждым и безмолвным существом.</p>
+            </div>
+            <div class="card reveal">
+              <span class="meta">05 · архитектура</span>
+              <h3>Лестница и занавес</h3>
+              <p>Есть время повернуть назад и спуститься по лестнице — и время поглядеть на руки, которые ждут.</p>
+            </div>
+            <div class="card reveal">
+              <span class="meta">06 · море</span>
+              <h3>Сирены</h3>
+              <p>Они поют друг другу, а не ему. В финале «мы» оказываются в морских палатах, и нас будят голоса — и мы тонем.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-tight">
+        <div class="wrap narrow">
+          <div class="callout">
+            <span class="callout__label">О тексте</span>
+            <p>Это редакционное издание: подробный пересказ по частям и комментарии, а не текст оригинала и не русский перевод. Полный текст поэмы на английском можно прочитать в <a href="https://rpo.library.utoronto.ca/content/love-song-j-alfred-prufrock" target="_blank" rel="noopener">библиотеке РПО</a> и на <a href="https://en.wikipedia.org/wiki/The_Love_Song_of_J._Alfred_Prufrock" target="_blank" rel="noopener">странице поэмы</a>.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer__grid">
+          <div class="footer__about">
+            <h4>О издании</h4>
+            <p>«Любовная песнь Дж. Альфреда Пруфрока» — многостраничное редакционное издание: пересказ по частям, анализ формы и интертекста. Не содержит полного текста поэмы.</p>
+          </div>
+          <div>
+            <h4>Чтение</h4>
+            <ul>
+              <li><a href="prufrock/part-1.html">I. Приглашение</a></li>
+              <li><a href="prufrock/part-2.html">II. Улицы и женщины</a></li>
+              <li><a href="prufrock/part-3.html">III. Вопрос</a></li>
+              <li><a href="prufrock/part-4.html">IV. Финал</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Справка</h4>
+            <ul>
+              <li><a href="prufrock/analiz.html">Анализ</a></li>
+              <li><a href="prufrock/personazhi.html">Образы и персонажи</a></li>
+              <li><a href="prufrock/alluzii.html">Интертекст</a></li>
+              <li><a href="prufrock/hronika.html">Хроника</a></li>
+              <li><a href="prufrock/glossarii.html">Глоссарий</a></li>
+              <li><a href="prufrock/viktorina.html">Викторина</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <span>Т. С. Элиот · 1915–1917</span>
+          <span>Редакционный пересказ и комментарии</span>
+        </div>
+      </div>
+    </footer>
+
+    <button class="to-top" aria-label="Наверх"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+    <script src="assets/site.js" defer></script>
+  </body>
+</html>
