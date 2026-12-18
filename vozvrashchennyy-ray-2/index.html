@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Джон Мильтон — Возвращённый рай</title>
+<meta name="description" content="Джон Мильтон, «Возвращённый рай». Поэма в переводе А. Н. Шульговской (1896) с удобной читалкой.">
+<style>
+  :root {
+    --bg: #fbf8f1;
+    --fg: #2b2620;
+    --muted: #7d7467;
+    --accent: #8a5a2b;
+    --panel: #f3eee3;
+    --border: #e4dccb;
+    --fs: 19px;
+    --lh: 1.85;
+    --col: 720px;
+  }
+  body.sepia {
+    --bg: #f4ecd8; --fg: #3b2f1e; --muted: #8a7a5e; --accent: #7a4a1e;
+    --panel: #ebe1c8; --border: #d8cba9;
+  }
+  body.dark {
+    --bg: #1b1a18; --fg: #e4ded2; --muted: #9b9485; --accent: #d9a86c;
+    --panel: #242320; --border: #3a3832;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: Georgia, "Times New Roman", "PT Serif", serif;
+    font-size: var(--fs);
+    line-height: var(--lh);
+    transition: background .3s, color .3s;
+  }
+  a { color: var(--accent); }
+
+  /* Progress bar */
+  #progress {
+    position: fixed; top: 0; left: 0; height: 3px; width: 0;
+    background: var(--accent); z-index: 100; transition: width .1s;
+  }
+
+  /* Header */
+  header.top {
+    position: sticky; top: 0; z-index: 50;
+    background: var(--bg);
+    border-bottom: 1px solid var(--border);
+    display: flex; align-items: center; gap: 12px;
+    padding: 10px 18px;
+  }
+  header.top .brand { flex: 1; min-width: 0; }
+  header.top .brand b {
+    display: block; font-size: 16px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  header.top .brand span { font-size: 13px; color: var(--muted); }
+  .tools { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  button, .btn {
+    font: inherit; font-size: 14px; line-height: 1;
+    background: var(--panel); color: var(--fg);
+    border: 1px solid var(--border); border-radius: 8px;
+    padding: 8px 11px; cursor: pointer;
+  }
+  button:hover { border-color: var(--accent); color: var(--accent); }
+  button.active { border-color: var(--accent); color: var(--accent); font-weight: bold; }
+  button:disabled { opacity: .4; cursor: default; }
+  .menu-toggle { display: none; }
+
+  /* Layout */
+  .layout { display: flex; min-height: calc(100vh - 60px); }
+  aside.toc {
+    width: 280px; flex-shrink: 0;
+    border-right: 1px solid var(--border);
+    padding: 22px 16px;
+    position: sticky; top: 61px; align-self: flex-start;
+    max-height: calc(100vh - 61px); overflow-y: auto;
+    background: var(--panel);
+  }
+  aside.toc h2 {
+    font-size: 13px; text-transform: uppercase; letter-spacing: .08em;
+    color: var(--muted); margin: 0 0 12px;
+  }
+  aside.toc ol { list-style: none; padding: 0; margin: 0; }
+  aside.toc li { margin: 0 0 2px; }
+  aside.toc a {
+    display: block; text-decoration: none; color: var(--fg);
+    padding: 7px 10px; border-radius: 6px; font-size: 15px; line-height: 1.35;
+  }
+  aside.toc a:hover { background: var(--bg); color: var(--accent); }
+  aside.toc a.current { background: var(--bg); color: var(--accent); font-weight: bold; }
+  aside.toc a small { display: block; color: var(--muted); font-size: 12px; font-weight: normal; }
+  aside.toc a.missing { color: var(--muted); }
+
+  main { flex: 1; min-width: 0; padding: 40px 20px 60px; }
+  article {
+    max-width: var(--col); margin: 0 auto;
+  }
+  body.w-narrow { --col: 600px; }
+  body.w-wide { --col: 900px; }
+
+  .crumbs { font-size: 13px; color: var(--muted); margin-bottom: 14px; letter-spacing: .04em; }
+  h1.book-title {
+    font-size: 2em; font-weight: normal; margin: 0 0 6px; line-height: 1.2;
+  }
+  .author { color: var(--muted); font-style: italic; margin: 0 0 30px; }
+  .divider { text-align: center; color: var(--muted); letter-spacing: .6em; margin: 28px 0; }
+
+  .argument {
+    background: var(--panel); border-left: 3px solid var(--accent);
+    border-radius: 6px; padding: 16px 20px; margin: 0 0 32px;
+    font-size: calc(var(--fs) - 2px); line-height: 1.7;
+  }
+  .argument h3 {
+    margin: 0 0 6px; font-size: 13px; text-transform: uppercase;
+    letter-spacing: .08em; color: var(--accent); font-weight: bold;
+  }
+  .argument p { margin: 0; text-indent: 0; text-align: left; }
+
+  .text p {
+    font-size: var(--fs); line-height: var(--lh);
+    text-indent: 1.6em; margin: 0 0 1.05em; text-align: justify; hyphens: auto;
+  }
+  .text p.noindent { text-indent: 0; }
+
+  .notice {
+    border: 1px dashed var(--border); border-radius: 10px;
+    padding: 22px; text-align: center; color: var(--muted);
+    font-size: 16px; line-height: 1.6;
+  }
+  .notice a { color: var(--accent); }
+
+  details.summary {
+    background: var(--panel); border-radius: 8px; padding: 12px 18px; margin: 0 0 30px;
+    font-size: calc(var(--fs) - 2px); line-height: 1.7;
+  }
+  details.summary summary { cursor: pointer; color: var(--accent); font-weight: bold; }
+  details.summary p { margin: 10px 0 0; text-align: justify; }
+
+  nav.pager {
+    display: flex; justify-content: space-between; align-items: stretch; gap: 12px;
+    margin: 48px auto 0; max-width: var(--col); border-top: 1px solid var(--border); padding-top: 24px;
+  }
+  nav.pager button { flex: 1; text-align: left; padding: 12px 14px; font-size: 15px; }
+  nav.pager button span { display: block; font-size: 12px; color: var(--muted); margin-bottom: 3px; }
+  nav.pager button.next { text-align: right; }
+
+  footer.site {
+    text-align: center; color: var(--muted); font-size: 13px;
+    padding: 20px; border-top: 1px solid var(--border);
+  }
+
+  /* Mobile */
+  @media (max-width: 900px) {
+    .menu-toggle { display: inline-block; }
+    aside.toc {
+      position: fixed; top: 0; left: 0; bottom: 0; z-index: 60;
+      width: 290px; max-height: none; transform: translateX(-105%);
+      transition: transform .25s; box-shadow: 0 0 30px rgba(0,0,0,.2);
+    }
+    aside.toc.open { transform: translateX(0); }
+    main { padding: 26px 16px 50px; }
+    header.top .brand span { display: none; }
+    .hide-sm { display: none; }
+  }
+  @media (max-width: 560px) {
+    :root { --fs: 17px; }
+    header.top { padding: 8px 10px; }
+  }
+</style>
+</head>
+<body>
+
+<div id="progress"></div>
+
+<header class="top">
+  <button class="menu-toggle" id="menuBtn" aria-label="Оглавление">☰</button>
+  <div class="brand">
+    <b>Джон Мильтон. Возвращённый рай</b>
+    <span>Перевод А. Н. Шульговской, 1896</span>
+  </div>
+  <div class="tools">
+    <button id="fontDown" title="Уменьшить шрифт" aria-label="Уменьшить шрифт">A−</button>
+    <button id="fontUp" title="Увеличить шрифт" aria-label="Увеличить шрифт">A+</button>
+    <button id="widthBtn" class="hide-sm" title="Ширина колонки">Ширина</button>
+    <button id="themeBtn" title="Тема оформления">Тема</button>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="toc" id="toc">
+    <h2>Содержание</h2>
+    <ol id="tocList"></ol>
+  </aside>
+
+  <main>
+    <article id="reader"></article>
+    <nav class="pager" id="pager"></nav>
+    <footer class="site">
+      Текст: Джон Мильтон, «Возвращённый рай», перевод А. Н. Шульговской (1896), по данным
+      <a href="https://ru.wikisource.org/wiki/%D0%92%D0%BE%D0%B7%D0%B2%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%80%D0%B0%D0%B9_(%D0%9C%D0%B8%D0%BB%D1%8C%D1%82%D0%BE%D0%BD;_%D0%A8%D1%83%D0%BB%D1%8C%D0%B3%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F)" target="_blank" rel="noopener">Викитеки</a>.
+    </footer>
+  </main>
+</div>
+
+<script>
+(function () {
+  // ---------- Данные ----------
+  var BOOKS = [
+    {
+      id: "vstuplenie",
+      title: "Вступление",
+      short: "Вступление",
+      subtitle: "Воззвание к Святому Духу",
+      argument: "",
+      paras: [
+        "Воспев в недавнем времени блаженный Сад, потерянный ослушанием одного человека, я воспеваю ныне Рай, возвращенный человечеству твердым послушанием другого Человека, послушанием, которое было подвергнуто всевозможным искушениям. Но искуситель был посрамлен, все козни его победоносно отражены, и в дикой пустыне был возрожден Эдем.",
+        "Ты, Дух Святой, приведший Божественного подвижника в пустыню, Его победное поле, где Он сразил тьмы, и выведший его оттуда, как несомненного Сына Божия, вдохнови, как Ты всегда это делал, мою усердную песнь, не раздававшуюся доныне; вознеси ее всей мощью Твоих благодатных крыл, дай ей проникнуть до высочайших и глубочайших пределов естества, чтобы могла она поведать о деяниях, превосходящих всякое геройство, хотя они были совершены втайне, и многие века умалчивалось о них, тогда как они достойны высочайших песнопений."
+      ],
+      summary: "Поэма начинается крещением Иоанна на реке Иордан. Иисус приходит туда и получает крещение. Сошествие Святого Духа, и голос с Неба свидетельствует о том, что Он есть Сын Божий. Присутствовавший при этом Сатана, услышав это свидетельство, немедленно улетает в воздушные страны: там, созвав адский совет, он высказывает перед ним свои опасения, что Иисус есть то Семя Жены, которому предназначено уничтожить всю их силу. Бог-Отец в собрании Святых Ангелов предоставляет Своего Сына на искушение Сатаны, предсказывая, что все козни искусителя будут побеждены. Иисус побуждением Божественного Духа идет в пустыню. Спаситель сорок дней постится; дикие звери становятся кротки. Сатана является к Нему в образе престарелого земледельца. Иисус отвечает коротко. Сатана предлагает превратить камни в хлеб. Сатана исчезает; песнь заканчивается кратким описанием наступающей ночи."
+    },
+    {
+      id: "kniga-1",
+      title: "Книга первая",
+      short: "Книга первая",
+      subtitle: "Крещение на Иордане и совет в Аду",
+      argument: "Крещение Иисуса на Иордане и свидетельство Небес. Сатана, услышав его, созывает адский совет и предлагает хитростью противостоять Иисусу. Бог-Отец объявляет, что предоставляет Сына на искушение, и предсказывает победу. Ангелы поют гимн.",
+      paras: [
+        "Великий Предтеча, голосом, потрясавшим сильнее звука трубного, взывал к покаянию, обещая всем крещеным царство небесное. Народы со всех окрестных стран с благоговением стекались к его великому крещению; с ними, из Назарета, пришел к потоку Иорданскому Тот, Кого люди считали сыном Иосифовым, пришел еще неизвестный, незаметный, неведомый; но Креститель, получивший Божественное откровение, сейчас же узнал Его, засвидетельствовал о Его превосходстве над собою и хотел передать Ему свою Божественную обязанность. Свидетельство его было скоро подтверждено: едва Спаситель восприял крещение, как небеса разверзлись и Дух Святой сошел на Него в виде голубя, а голос Бога-Отца, раздавшийся с Неба, наименовал Его Своим возлюбленным Сыном.",
+        "Враг, постоянно пробегающий вселенную и бывший не последним в том славном сборище, услышал эти слова. Как громом поразил его Божественный голос. Сначала он с изумлением смотрит на Человека, так высоко превознесенного свидетельством Всевышнего, потом, снедаемый завистью и злобою, летит в свое царство и среди воздуха созывает на совет всех своих могучих владык. В густом черном облаке, окружившем его десятеричной стеною, собирается мрачный совет. Сатана, с отчаянными, блуждающими взорами, взывает к нему так:",
+        "«О, древние Силы воздушные! Мне приятнее называть нашим царством этот обширный воздушный мир, завоеванный нами издревле, чем вспоминать Ад, наше ненавистное жилище, — вы знаете, много веков, по людскому счислению, владели мы миром и по своей воле управляли земными делами, с тех пор, как Адам и его подруга, Ева, потеряли Рай, обманутые мною, хотя я с трепетом ждал рокового удара, которым потомок Евы должен был сразить мою голову… Долго не совершаются определения Небес: самое долгое время для них коротко. Но, увы! Слишком быстро для нас обошли часы круг того страшного времени, когда мы должны перенести так давно грозивший нам удар. Но возможно ли это? С поражением головы не будет ли уничтожена вся наша сила, свобода, наше существование в этом прекрасном царстве, завоеванном нами на Земле и в Воздухе? Я принес дурные вести: Тот, Кто предназначен совершить это и Кого называли Семенем Жены, уже рожден женою: рождение Его должно вселять в нас трепет; но теперь, когда Он вступил в возраст мужа и в полном цвете сил сияет всеми добродетелями, когда Его премудрость, благость готовят Его к высоким, славным подвигам, мой ужас возрастает. Возвестить Его пришествие Предтечей Его послан великий пророк; он призывает всех и в священной реке, по уверению его, омывает их от грехов, дабы, очищенные, они достойны были принять Мессию или воздать Ему почести как своему Царю. Все идут, и Сам Он среди народа принял крещение не для того, чтобы очиститься, но для того, чтобы получить небесное свидетельство, которое уничтожило бы в народах всякое сомнение о том, Кто Он. Я видел благоговение пред Ним пророка; когда же Он вышел из воды, надоблачные Небеса отверзли свои хрустальные врата, оттуда снизошел на Его главу чистейший голубь (что бы это значило?), и с Небес услышал я голос Всевышнего: „Это Сын Мой возлюбленный, в Нем мое благоволение!“ Итак, Мать Его смертная, но Отец Его есть Сам Вседержитель Небес, и чего не сделает Он для возвеличения Своего Сына? Хорошо мы знаем Первородного, на нас отозвались Его громоносные удары, гнавшие нас в бездну. Мы должны узнать Сына. По всем наружным признакам Он человек, хотя в лице Его сияет отблеск Отчего величия. Вы видите, опасность близка; мы стоим на краю пропасти. Теперь не место долгим словопрениям; нам надо оказать внезапное сопротивление, не силой, нет, но искусной хитростью. Мы тонкой сетью опутаем Его, прежде чем Он появится в главе народов, царем их, их вождем, владыкой вселенной. Когда никто другой не отважился на это, я один предпринял страшный путь, чтобы найти и погубить Адама, и подвиг этот совершил успешно; путешествие, предстоящее теперь, спокойнее; путь, раз оказавшийся благоприятным, дает надежду на столь же полную удачу.»",
+        "Он окончил; слова его привели в смятение все адское сонмище; с недоумением и глубоким ужасом внимало оно печальным вестям. Но не было времени предаваться страху или печали: все единогласно препоручают важное предприятие своему великому властелину, первая попытка которого против человеческого рода увенчалась таким успехом в падении Адама, властелину, который вывел их из мрачных сводов Ада на свет, где они владеют теперь не одной обширною областью и прекрасным царством — где они властители, цари, даже боги.",
+        "Сатана направляет легкие стопы к берегам Иордана; вооружаясь змеиной хитростью, он надеется найти там нового Избранника, этого Человека Человеков, этого признанного Сына Божия; он намерен испробовать все соблазны, все козни против Того, Кто казался ему рожденным, чтобы положить конец его долговременному владычеству на земле. Но, наоборот, он невольно послужил лишь орудием для исполнения непреложных, предвечных судеб Всевышнего, Который, будучи окружен светозарным блеском, в полном собрании Ангелов, так с улыбкою изрек Гавриилу:",
+        "«Гавриил, ныне ты и все Ангелы, бодрствующие на Земле над людьми и людскими делами, вы увидите, как Я приступлю к выполнению того торжественного посольства, с каким Я послал тебя к чистой Деве Галилеи для возвещения Ей, что Она зачнет Сына, и будет славно имя Его, и наречется Он Сыном Божиим. На Ее сомнение, как может это случиться с Нею, Девою, ты сказал Ей тогда, что Дух Святой сойдет на Нее и сила Вышнего осенит Ее. Рожденного Ею Сына, уже достигшего ныне совершенных лет, предаю Я на искушение Сатаны, дабы Он мог оправдать Свое божественное рождение и пророчество о нем; пусть искушает Его всеми ухищрениями коварства, — он величается и хвалится своею хитростью перед нечестивыми своими сонмищами. Мог бы он научиться смирению, после того, как был посрамлен Иовом, постоянной верностью преодолевшим все, что могла придумать его жестокая злоба. Он познает ныне, что Я могу из семени жены воздвигнуть Человека еще сильнейшего, Который поборет все его хитрости и, лишив его наконец всей могучей силы, повлечет назад в Ад, возвратив Своей победой то, что потерял первый человек, внезапно обольщенный обманом. Но Я намерен испытать Его прежде в пустыне; пусть положит там начало великой борьбы, прежде чем Я пошлю Его сразить Грех и Смерть, этих двух великих врагов, над которыми Он восторжествует смирением и тяжким страданием: так Его слабость победит сатанинскую силу и весь мир, и греховную плоть, да познают ныне все Ангелы и все Небесные Силы, а в грядущие века — люди, какой высокой добродетели исполнен был этот совершенный Человек, достойно именуемый Моим Сыном, Которого Я избрал быть Спасителем человеческого рода.»",
+        "Так изрек предвечный Отец. Безмолвны были Небеса, потом вдруг разнеслись в них радостные гимны; под небесную гармонию ангельские хоры с песнопениями кружились вокруг трона Господня. Они пели: «Победа, слава Сыну Всевышнего! Слава вступающему в великое единоборство, не вооруженной рукой, но премудростью побеждающему адские козни! Отец ведает Сына и не страшится подвергнуть Его Сыновнюю добродетель, хотя и не испытанную всем искушениям врага, коварной злобе, устрашениям. Сгиньте вы, козни адские, рассейся в прах, сатанинская злоба!» Так раздавались в Небесах их хвалебные песни."
+      ]
+    },
+    {
+      id: "kniga-2",
+      title: "Книга вторая",
+      short: "Книга вторая",
+      subtitle: "В пустыне",
+      argument: "Иисус уходит в пустыню, размышляет о Своём призвании и о словах Матери. Сорок дней поста; дикие звери становятся кротки. Сатана является в образе престарелого земледельца и предлагает превратить камни в хлеб. Иисус отвечает; Сатана защищает себя, Сын Божий опровергает его доводы. Сатана исчезает; наступает ночь.",
+      paras: []
+    },
+    {
+      id: "kniga-3",
+      title: "Книга третья",
+      short: "Книга третья",
+      subtitle: "Царства мира",
+      argument: "Сатана предлагает Иисусу власть и славу царств мира. Иисус отвечает мудро и отвергает богатство и почести. Сатана показывает Ему великие царства и города, их величие и слабость.",
+      paras: []
+    },
+    {
+      id: "kniga-4",
+      title: "Книга четвёртая",
+      short: "Книга четвёртая",
+      subtitle: "Храм и поражение Сатаны",
+      argument: "Сатана ведёт Иисуса на вершину храма в Иерусалиме и предлагает броситься вниз. Иисус отвечает словами Писания. Сатана низвергается. Ангелы приносят пищу и воспевают победу Сына Божия.",
+      paras: [
+        "Сказал и, подняв Спасителя, понесся с Ним по воздуху, высоко над пустынею и над равниною; вот под ними уже гордо возвышаются к небесам башни великолепного Иерусалима, священного города; еще выше белеет стройная громада славного храма; издали она кажется алебастровой горой с золотозубчатым венцом. Там он поставил Сына Божия на самой крайней вершине храма и молвил с насмешкою: «Стой здесь, если устоишь, — устоять здесь потребует от Тебя большого искусства. Я принес Тебя к дому Твоего Отца и поставил на высочайшее место: высочайшее — самое лучшее. Теперь покажи Твое происхождение; если не хочешь стоять здесь, бросься вниз. Чего Тебе страшиться, если Ты Сын Божий! Написано, что Господь даст о Тебе повеление Ангелам небесным; они примут Тебя на руки свои, дабы Ты не преткнул ноги Твоей о камень.»",
+        "Иисус ответил: «Написано также: „не искушай Господа Бога твоего.“» Сказал и встал, Сатана же пал, пораженный изумлением: так (если сравнивать малые вещи с величайшими) сын Земли Антей боролся в Ирассе с зевсовым сыном Алкидом и, часто побеждаемый, снова поднимался, получая от своей матери Земли новую силу; падение его освежало, он схватывался с врагом еще яростнее, пока не был задушен в воздухе, и тогда умер и пал. Так надменный Искуситель, после многих поражений, возобновлял свои приступы, и в своей гордыне пал оттуда, где надеялся увидеть падение своего Победителя, подобно тому чудовищу в Фивах, что задавало всем загадку, пожирая всякого, кто не разгадывал ее, и когда она была разгадана, с горя и злости само бросилось вниз с Исмерийского утеса. Так, пораженный ужасом и печалью, пал Враг, чтобы принести своему войску, заседавшему в совете, не радостное торжество успеха, а весть о гибели, отчаянии и посрамлении дерзнувшего в своей гордыне искушать Сына Божия.",
+        "Так пал Сатана. Мгновенно светозарный сонм Ангелов спустился к Спасителю, тихо принял Его с опасного места на свои нежные крылья и, как на мягком ложе, плавно понес Его в сияющем воздухе и, спустившись в цветущие долины, положил Его на зеленый дерн. Там раскинулся перед Спасителем стол с небесными яствами, с божественными амврозийскими плодами, собранными с дерева жизни, с амврозийским напитком из источника жизни, которые скоро подкрепили Его и восстановили иссякшие от голода силы. И, пока он вкушал, ангельские хоры воспевали небесные гимны во славу Его победы над искушением и гордым Искусителем: «Истинный образ Отца, восседаешь ли Ты в лоне блаженства и в свете Света, или, вдали от Неба, облеченный смертною плотию, в человеческом образе ходишь в пустыне. Где бы Ты ни был, Твои деяния, Твой вид, движения, все обличает в Тебе Сына Божия, одаренного божественною силою для сокрушения врага, похитителя Рая, посягнувшего на престол Твоего Отца! Ты победил его и низринул с Небес со всем его воинством, теперь Ты отомщаешь за изгнанного Адама, и, восторжествовав над искушением, возвратил потерянный Рай, исторгнув у врага завоевание, приобретенное обманом: отныне никогда не дерзнет он ступить ногою в Рай со своим искушением! Уничтожены его козни! Он погубил то место земного блаженства, но ныне для Адама и избранных сынов его воздвигнут Рай прекраснее прежнего, и Ты, Спаситель их, сошел на Землю, дабы водворить их в этом жилище, где, когда настанет время, они будут жить в безопасности от Искусителя и искушений.",
+        "А ты, адский Змей, не долго будешь царствовать в облаках; подобно осенней звезде или молнии, падешь ты с Небес и будешь попран ногами твоего Победителя: ты предчувствуешь уже удар; однако, он не последний еще и не самый смертельный, но только учит Ад не торжествовать преждевременно; у всех его врат Абаддон раскаивается в твоей дерзкой попытке. Поэтому научись с благоговейным страхом чтить Сына Божия; без всякого оружия, одним страхом Своего голоса изгонит Он тебя и твои полчища из демонского царства, твоего мерзостного владения. С воплями бросятся они в бегство, моля скрыть их в свином стаде, чтобы раньше времени не быть сверженными в бездну на жестокие муки.",
+        "Слава Тебе, Сыну Всевышнего, Наследнику обоих миров, Победителю Сатаны! Пора настала, приступай к Твоему великому делу, начинай избавление человечества!»",
+        "Долго Ангелы воспевали Победителя, Сына Божия, нашего Благого Спасителя, и, когда Он освежился небесною трапезою, с радостью привели Его на дорогу. Однако, никем не замеченный, Он возвратился в дом Своей Матери."
+      ]
+    }
+  ];
+
+  var WIKI = "https://ru.wikisource.org/wiki/%D0%92%D0%BE%D0%B7%D0%B2%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%80%D0%B0%D0%B9_(%D0%9C%D0%B8%D0%BB%D1%8C%D1%82%D0%BE%D0%BD;_%D0%A8%D1%83%D0%BB%D1%8C%D0%B3%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F)";
+
+  var reader = document.getElementById("reader");
+  var tocList = document.getElementById("tocList");
+  var pager = document.getElementById("pager");
+  var toc = document.getElementById("toc");
+  var progress = document.getElementById("progress");
+  var body = document.body;
+
+  // ---------- Настройки ----------
+  var settings = { fs: 19, theme: "light", width: "normal" };
+  try {
+    var saved = JSON.parse(localStorage.getItem("milton-settings") || "null");
+    if (saved) settings = Object.assign(settings, saved);
+  } catch (e) {}
+
+  var THEMES = ["light", "sepia", "dark"];
+  var THEME_NAMES = { light: "Светлая", sepia: "Сепия", dark: "Тёмная" };
+  var WIDTHS = ["narrow", "normal", "wide"];
+  var WIDTH_NAMES = { narrow: "Узкая", normal: "Обычная", wide: "Широкая" };
+
+  function applySettings() {
+    document.documentElement.style.setProperty("--fs", settings.fs + "px");
+    body.classList.remove("sepia", "dark", "w-narrow", "w-wide");
+    if (settings.theme !== "light") body.classList.add(settings.theme);
+    if (settings.width !== "normal") body.classList.add("w-" + settings.width);
+    document.getElementById("themeBtn").textContent = "Тема: " + THEME_NAMES[settings.theme];
+    document.getElementById("widthBtn").textContent = "Ширина: " + WIDTH_NAMES[settings.width];
+    localStorage.setItem("milton-settings", JSON.stringify(settings));
+  }
+
+  document.getElementById("fontUp").onclick = function () {
+    settings.fs = Math.min(28, settings.fs + 1); applySettings();
+  };
+  document.getElementById("fontDown").onclick = function () {
+    settings.fs = Math.max(15, settings.fs - 1); applySettings();
+  };
+  document.getElementById("themeBtn").onclick = function () {
+    settings.theme = THEMES[(THEMES.indexOf(settings.theme) + 1) % THEMES.length];
+    applySettings();
+  };
+  document.getElementById("widthBtn").onclick = function () {
+    settings.width = WIDTHS[(WIDTHS.indexOf(settings.width) + 1) % WIDTHS.length];
+    applySettings();
+  };
+
+  // ---------- Оглавление ----------
+  function buildToc() {
+    tocList.innerHTML = "";
+    BOOKS.forEach(function (b, i) {
+      var li = document.createElement("li");
+      var a = document.createElement("a");
+      a.href = "#" + b.id;
+      a.dataset.id = b.id;
+      a.textContent = b.title;
+      if (b.subtitle) {
+        var s = document.createElement("small");
+        s.textContent = b.subtitle;
+        a.appendChild(s);
+      }
+      if (!b.paras.length) a.classList.add("missing");
+      a.addEventListener("click", function () { toc.classList.remove("open"); });
+      li.appendChild(a);
+      tocList.appendChild(li);
+    });
+  }
+
+  // ---------- Рендер страницы ----------
+  function indexOfId(id) {
+    for (var i = 0; i < BOOKS.length; i++) if (BOOKS[i].id === id) return i;
+    return -1;
+  }
+
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = text;
+    return n;
+  }
+
+  function render(i) {
+    var b = BOOKS[i];
+    var art = document.createDocumentFragment();
+
+    art.appendChild(el("div", "crumbs", "Джон Мильтон · Возвращённый рай · " + (i + 1) + " / " + BOOKS.length));
+    art.appendChild(el("h1", "book-title", b.title));
+    if (b.subtitle) art.appendChild(el("p", "author", b.subtitle));
+
+    if (i === 0) {
+      var det = document.createElement("details");
+      det.className = "summary";
+      det.open = true;
+      det.appendChild(el("summary", null, "Содержание поэмы"));
+      var sp = el("p", null, "Поэма охватывает четыре книги. Первая книга: крещение Иисуса на Иордане и адский совет. Вторая: искушение в пустыне. Третья: царства мира и их слава. Четвёртая: храм, поражение Сатаны и служение Ангелов.");
+      det.appendChild(sp);
+      art.appendChild(det);
+      art.appendChild(el("div", "divider", "⁂"));
+    }
+
+    if (b.argument || (i === 0 && b.summary)) {
+      var box = el("div", "argument");
+      box.appendChild(el("h3", null, "Аргумент"));
+      box.appendChild(el("p", null, b.argument || b.summary));
+      art.appendChild(box);
+    }
+
+    var textDiv = el("div", "text");
+    if (b.paras.length) {
+      b.paras.forEach(function (t) { textDiv.appendChild(el("p", null, t)); });
+    } else {
+      var n = el("div", "notice");
+      n.innerHTML = "Текст этой книги ещё не добавлен в читалку. Полный текст поэмы можно прочитать на " +
+        '<a href="' + WIKI + '" target="_blank" rel="noopener">Викитеке</a>.';
+      textDiv.appendChild(n);
+    }
+    art.appendChild(textDiv);
+
+    reader.innerHTML = "";
+    reader.appendChild(art);
+
+    // Ссылки в оглавлении
+    Array.prototype.forEach.call(tocList.querySelectorAll("a"), function (a) {
+      a.classList.toggle("current", a.dataset.id === b.id);
+    });
+
+    // Пейджер
+    pager.innerHTML = "";
+    var prev = BOOKS[i - 1], next = BOOKS[i + 1];
+    var pb = document.createElement("button");
+    pb.disabled = !prev;
+    pb.innerHTML = "<span>← Назад</span>" + (prev ? prev.title : "");
+    if (prev) pb.onclick = function () { location.hash = prev.id; };
+    var nb = document.createElement("button");
+    nb.className = "next";
+    nb.disabled = !next;
+    nb.innerHTML = "<span>Далее →</span>" + (next ? next.title : "");
+    if (next) nb.onclick = function () { location.hash = next.id; };
+    pager.appendChild(pb);
+    pager.appendChild(nb);
+
+    window.scrollTo({ top: 0, behavior: "instant" in window ? "instant" : "auto" });
+    try { localStorage.setItem("milton-last", b.id); } catch (e) {}
+    document.title = b.title + " — Джон Мильтон, Возвращённый рай";
+    updateProgress();
+  }
+
+  function route() {
+    var id = decodeURIComponent((location.hash || "").replace("#", ""));
+    var i = indexOfId(id);
+    if (i === -1) {
+      var last = null;
+      try { last = localStorage.getItem("milton-last"); } catch (e) {}
+      i = indexOfId(last);
+      if (i === -1) i = 0;
+      if (!location.hash) {
+        history.replaceState(null, "", "#" + BOOKS[i].id);
+      }
+    }
+    render(i);
+  }
+
+  window.addEventListener("hashchange", route);
+
+  // ---------- Прогресс чтения ----------
+  function updateProgress() {
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? (h.scrollTop / max) * 100 : 0;
+    progress.style.width = p + "%";
+  }
+  window.addEventListener("scroll", updateProgress, { passive: true });
+
+  // ---------- Мобильное меню ----------
+  document.getElementById("menuBtn").onclick = function () {
+    toc.classList.toggle("open");
+  };
+
+  // ---------- Клавиатура ----------
+  document.addEventListener("keydown", function (e) {
+    if (e.target.tagName === "INPUT" || e.altKey || e.ctrlKey || e.metaKey) return;
+    var i = indexOfId((location.hash || "").replace("#", ""));
+    if (e.key === "ArrowRight" && BOOKS[i + 1]) location.hash = BOOKS[i + 1].id;
+    if (e.key === "ArrowLeft" && BOOKS[i - 1]) location.hash = BOOKS[i - 1].id;
+  });
+
+  // ---------- Старт ----------
+  buildToc();
+  applySettings();
+  route();
+})();
+</script>
+</body>
+</html>
