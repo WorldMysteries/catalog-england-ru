@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Герои и места — «Как важно быть серьёзным»</title>
+<meta name="description" content="Словарь действующих лиц и мест комедии Оскара Уайльда: восемь героев, два дома, один ручной чемодан. Поиск по именам и ролям.">
+<meta name="theme-color" content="#f5f0e6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,300..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="personazhi" data-page-title="Герои и места" data-page-act="Справочник">
+<a class="skip" href="#main">К тексту</a>
+<div class="progressbar" aria-hidden="true"><span id="progressBar"></span></div>
+
+<header class="site-head">
+  <div class="head-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">W</span>
+      <span class="brand-text"><strong>Как важно быть серьёзным</strong><small>Оскар Уайльд · 1895</small></span>
+    </a>
+    <nav class="head-nav" aria-label="Разделы издания">
+      <a href="index.html">Оглавление</a>
+      <a href="o-knige.html">О пьесе</a>
+      <a href="personazhi.html" aria-current="page">Герои</a>
+      <a href="tsitaty.html">Цитаты</a>
+    </nav>
+    <div class="head-tools">
+      <button class="icon-btn" data-font-down aria-label="Уменьшить размер текста">A−</button>
+      <button class="icon-btn" data-font-up aria-label="Увеличить размер текста">A+</button>
+      <div class="themes" role="group" aria-label="Тема оформления">
+        <button class="theme-dot" data-theme-set="paper" aria-pressed="true" aria-label="Тема: бумага" title="Бумага"></button>
+        <button class="theme-dot" data-theme-set="sepia" aria-pressed="false" aria-label="Тема: сепия" title="Сепия"></button>
+        <button class="theme-dot" data-theme-set="night" aria-pressed="false" aria-label="Тема: ночь" title="Ночь"></button>
+      </div>
+      <button class="icon-btn" data-bookmark aria-pressed="false" aria-label="Поставить закладку"><span class="star" aria-hidden="true">☆</span></button>
+      <a class="icon-btn menu-btn" href="index.html#contents" aria-label="К оглавлению">☰</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="shell" style="padding-top:clamp(24px,4vw,48px);padding-bottom:clamp(48px,7vw,96px)">
+    <nav class="crumbs" aria-label="Хлебные крошки">
+      <a href="index.html">Оглавление</a><span aria-hidden="true">/</span><span>Герои и места</span>
+    </nav>
+
+    <header style="max-width:70ch">
+      <p class="eyebrow">Справочник · словарь</p>
+      <h1>Восемь имён и три дома</h1>
+      <p class="lede">В пьесе занято немного людей, но почти у каждого есть второе имя, вымышленный родственник или тайна двадцативосьмилетней давности. Ниже — все, кто выходит на сцену, и все места, где это происходит.</p>
+    </header>
+
+    <div class="searchbar" style="max-width:520px;margin-top:2rem">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.6-3.6"></path></svg>
+      <label class="skip" for="q">Поиск по словарю</label>
+      <input id="q" type="search" placeholder="Найти героя или место: Призм, Вултон, чемодан…" data-search-input data-search-scope="castGrid" autocomplete="off">
+    </div>
+
+    <div class="filters" data-filter-group data-filter-scope="castGrid" role="group" aria-label="Фильтр по типу">
+      <button class="filter-btn" data-filter="all" aria-pressed="true">Все</button>
+      <button class="filter-btn" data-filter="hero" aria-pressed="false">Герои</button>
+      <button class="filter-btn" data-filter="place" aria-pressed="false">Места</button>
+      <button class="filter-btn" data-filter="cut" aria-pressed="false">Из вырезанной сцены</button>
+    </div>
+    <p class="search-count" data-search-count></p>
+
+    <div class="grid" id="castGrid" style="margin-top:1rem">
+
+      <article class="card" data-tags="hero джек э рнест опекун" data-search="джон уординг джек э рнест уординг опекун сесили мировой судья монкрифф чемодан">
+        <p class="role">Герой · главный</p>
+        <h3>Джон (Джек) Уординг</h3>
+        <p class="en">John Worthing, J.P. · в городе — «Эрнест»</p>
+        <p>Воспитанник филантропа мистера Кардью, найденный младенцем в ручном чемодане на вокзале Виктория. В деревне — опекун Сесили и мировой судья, в городе — легкомысленный Эрнест с вымышленным прошлым. В финале оказывается Эрнестом Монкриффом, старшим братом Алджернона.</p>
+        <div class="tags"><span class="tag">двойная жизнь</span><span class="tag">Вултон</span><span class="tag">финал</span></div>
+      </article>
+
+      <article class="card" data-tags="hero алджернон банбери" data-search="алджернон монкрифф банбери бенберизм племянник леди брэкнелл сесили помолвка">
+        <p class="role">Герой · второй</p>
+        <h3>Алджернон Монкрифф</h3>
+        <p class="en">Algernon Moncrieff</p>
+        <p>Племянник леди Брэкнелл, человек без занятия и без угрызений совести. Изобретатель «Банбери» — вечно больного друга, к которому нужно срочно ехать. В Вултоне выдаёт себя за Эрнеста и влюбляется в Сесили по-настоящему — единственный, кто в пьесе говорит о чувствах без иронии, хотя и в самых высокопарных выражениях.</p>
+        <div class="tags"><span class="tag">бенберизм</span><span class="tag">Сесили</span></div>
+      </article>
+
+      <article class="card" data-tags="hero леди брэкнелл мать" data-search="леди брэкнелл бракнелл мать гвендолен тётя алджернона анкета происхождение профиль приданое фонды">
+        <p class="role">Героиня · антагонист</p>
+        <h3>Леди Брэкнелл</h3>
+        <p class="en">Lady Bracknell</p>
+        <p>Вдова, мать Гвендолен, тётя Алджернона и Джека. Проводит смотр женихов и невест по единой анкете: доход, земля, политические взгляды, происхождение. Автор самых известных реплик пьесы — от «потерять обоих родителей — это небрежность» до суждения о профиле и подбородке.</p>
+        <div class="tags"><span class="tag">анкета</span><span class="tag">происхождение</span></div>
+      </article>
+
+      <article class="card" data-tags="hero гвендолен невеста" data-search="гвендолен ферфакс невеста джека дневник имя э рнест идеал город хаф-мун-стрит">
+        <p class="role">Героиня</p>
+        <h3>Гвендолен Ферфакс</h3>
+        <p class="en">Gwendolen Fairfax</p>
+        <p>Дочь леди Брэкнелл, девушка с безупречными манерами и очень определённым идеалом: полюбить человека по имени Эрнест. Путешествует с дневником, в который записывает события, ещё не происшедшие. Единственная, кто решается спорить с матерью.</p>
+        <div class="tags"><span class="tag">имя Эрнест</span><span class="tag">дневник</span></div>
+      </article>
+
+      <article class="card" data-tags="hero сесили воспитанница" data-search="сесили кардью воспитанница джека вултон дневник воображение помолвка уроки немецкая грамматика">
+        <p class="role">Героиня</p>
+        <h3>Сесили Кардью</h3>
+        <p class="en">Cecily Cardew</p>
+        <p>Восемнадцатилетняя воспитанница Джека, живёт в Вултоне под надзором гувернантки. Воспитана на романах, поэтому воспринимает жизнь как сюжет: когда появляется «Эрнест», выясняется, что она помолвлена с ним уже несколько месяцев — по собственному дневнику.</p>
+        <div class="tags"><span class="tag">дневник</span><span class="tag">фантазия</span></div>
+      </article>
+
+      <article class="card" data-tags="hero мисс призм гувернантка" data-search="мисс призм призм гувернантка роман три тома рукопись младенец чемодан вокзал виктория тайна чезьюбл">
+        <p class="role">Героиня · ключ к финалу</p>
+        <h3>Мисс Призм</h3>
+        <p class="en">Miss Prism</p>
+        <p>Гувернантка Сесили, автор романа в трёх томах «более чем обычно сентиментального свойства». Двадцать восемь лет назад, будучи в услужении у сестры леди Брэкнелл, перепутала рукопись с младенцем и оставила ребёнка в ручном чемодане в гардеробе вокзала Виктория. Флиртует с викарием и в финале получает предложение.</p>
+        <div class="tags"><span class="tag">тайна</span><span class="tag">чемодан</span></div>
+      </article>
+
+      <article class="card" data-tags="hero чезьюбл викарий" data-search="доктор чезьюбл чезьюбл викарий каноник проповедь манна небесная крещение мисс призм пчёлы">
+        <p class="role">Герой</p>
+        <h3>Доктор Чезьюбл</h3>
+        <p class="en">Rev. Canon Chasuble, D.D.</p>
+        <p>Викарий прихода в Вултоне, учёный богослов и автор проповеди о манне небесной, которую можно приспособить к любому случаю — от крестин до дня покаяния. Галантен с мисс Призм в той особой церковной манере, что позволяет говорить о чувствах, оставаясь в рамках.</p>
+        <div class="tags"><span class="tag">церковь</span><span class="tag">крещение</span></div>
+      </article>
+
+      <article class="card" data-tags="hero лэйн лакей слуга" data-search="лэйн лэйн лакей слуга шампанское брак холостяцкая квартира хаф-мун-стрит">
+        <p class="role">Герой · слуга</p>
+        <h3>Лэйн</h3>
+        <p class="en">Lane</p>
+        <p>Лакей Алджернона. Различает шампанское по качеству, был женат один раз — «в результате недоразумения с одной молодой особой» — и знает о семейной жизни достаточно, чтобы его взгляды казались хозяину слишком вольными.</p>
+        <div class="tags"><span class="tag">слуги</span><span class="tag">шампанское</span></div>
+      </article>
+
+      <article class="card" data-tags="hero мерримен дворецкий" data-search="мерримен мерримен дворецкий вултон доклад гость чай">
+        <p class="role">Герой · слуга</p>
+        <h3>Мерримен</h3>
+        <p class="en">Merriman</p>
+        <p>Дворецкий в поместье Джека. Появляется в самые неудобные моменты — с докладом о приезде гостей, — и делает это с безупречной невозмутимостью. Именно он объявляет о появлении «Эрнеста» и о приезде леди Брэкнелл.</p>
+        <div class="tags"><span class="tag">слуги</span><span class="tag">Вултон</span></div>
+      </article>
+
+      <article class="card" data-tags="cut мистер грибзби стряпчий" data-search="мистер грибзби грибзби стряпчий счёт савой долг арест холлоуэй вырезанная сцена четырёхактная версия">
+        <p class="role">Из вырезанной сцены</p>
+        <h3>Мистер Грибзби</h3>
+        <p class="en">Mr. Gribsby</p>
+        <p>Стряпчий из выброшенного фрагмента четырёхактной редакции. Приезжает в Вултон арестовать «Эрнеста Уординга» за неоплаченный счёт в ресторане «Савой» — 176 фунтов 14 шиллингов 2 пенса — и утешает должника тем, что тюрьма Холлоуэй «хорошо проветривается». В трёхактной версии персонажа нет.</p>
+        <div class="tags"><span class="tag">четыре акта</span><span class="tag">долг</span></div>
+      </article>
+
+      <article class="card" data-tags="place хаф-мун-стрит лондон" data-search="хаф-мун-стрит half moon street мейфэр лондон квартира алджернона гостиная первое действие">
+        <p class="role">Место · действие I</p>
+        <h3>Хаф-Мун-стрит</h3>
+        <p class="en">Half-Moon Street, W.</p>
+        <p>Улица в Мейфэре, где находится квартира Алджернона. Здесь всё начинается: фортепьяно, чай, сандвичи с огурцом, восемь бутылок шампанского и анкета леди Брэкнелл.</p>
+        <div class="tags"><span class="tag">Лондон</span><span class="tag">город</span></div>
+      </article>
+
+      <article class="card" data-tags="place вултон хартфордшир" data-search="вултон woolton хартфордшир хартфордшир поместье manor house сад деревня второе третье действие">
+        <p class="role">Место · действия II–III</p>
+        <h3>Вултон, Хартфордшир</h3>
+        <p class="en">The Manor House, Woolton, Hertfordshire</p>
+        <p>Поместье, в котором Джек живёт как опекун Сесили. Здесь происходит всё остальное: сад с розами, чай под открытым небом, два чаепития, маффины и развязка в гостиной.</p>
+        <div class="tags"><span class="tag">деревня</span><span class="tag">сад</span></div>
+      </article>
+
+      <article class="card" data-tags="place вокзал виктория чемодан" data-search="вокзал виктория victoria station гардероб брайтонская линия brighton чемодан ручной чемодан происхождение">
+        <p class="role">Место · улика</p>
+        <h3>Вокзал Виктория, Брайтонская линия</h3>
+        <p class="en">The cloak-room at Victoria Station, the Brighton line</p>
+        <p>Гардероб, в котором мистер Кардью получил по ошибке чужой ручной чемодан — с младенцем внутри. Самая важная географическая точка пьесы: именно она определяет происхождение героя и потому становится препятствием к браку.</p>
+        <div class="tags"><span class="tag">происхождение</span><span class="tag">чемодан</span></div>
+      </article>
+
+      <article class="card" data-tags="place уэртинг сассекс" data-search="уэртинг worthing сассекс sussex имя уординг курорт уайльд лето 1894">
+        <p class="role">Место · за пределами сцены</p>
+        <h3>Уэртинг, Сассекс</h3>
+        <p class="en">Worthing, Sussex</p>
+        <p>Приморский город, откуда фамилия героя: мистер Кардью дал найдёнышу имя Уординг, потому что в кармане у него был билет первого класса до Уэртинга. Сам Уайльд писал пьесу летом 1894 года в настоящем Уэртинге.</p>
+        <div class="tags"><span class="tag">имя</span><span class="tag">биография</span></div>
+      </article>
+
+      <article class="card" data-tags="place олбани шропшир" data-search="олбани albany шропшир shropshire банбери вымышленный брат больной друг">
+        <p class="role">Место · вымышленное</p>
+        <h3>Олбани и Шропшир</h3>
+        <p class="en">Albany · Shropshire</p>
+        <p>Два адреса, по которым никто никогда не приезжает. В Олбани живёт вымышленный брат Джека Эрнест, в Шропшире — вечно больной друг Алджернона Банбери. Оба адреса существуют ровно настолько, чтобы оправдать отъезд.</p>
+        <div class="tags"><span class="tag">легенда</span><span class="tag">бенберизм</span></div>
+      </article>
+
+    </div>
+    <p class="search-count" data-search-empty hidden>Ничего не найдено. Попробуйте «дневник», «Вултон» или «Брэкнелл».</p>
+
+    <section aria-labelledby="scheme" style="margin-top:clamp(36px,6vw,64px)">
+      <div class="section-head">
+        <h2 id="scheme">Кто кому кем приходится</h2>
+        <p>Схема родства, которая выясняется только в финале.</p>
+      </div>
+      <div class="prose" style="max-width:70ch">
+        <ul>
+          <li><strong>Леди Брэкнелл</strong> — мать Гвендолен, тётя Алджернона и Джека, сестра покойной миссис Монкрифф.</li>
+          <li><strong>Джек и Алджернон</strong> — братья: Джек старший, сын миссис Монкрифф, крещённый Эрнестом Джоном в честь отца.</li>
+          <li><strong>Джек и Сесили</strong> — опекун и воспитанница: Сесили — внучка мистера Кардью, который нашёл и усыновил Джека.</li>
+          <li><strong>Гвендолен и Джек</strong>, <strong>Сесили и Алджернон</strong>, <strong>мисс Призм и Чезьюбл</strong> — три пары, которые к финалу помолвлены.</li>
+          <li><strong>Мисс Призм</strong> — гувернантка Сесили и виновница того, что Джек вырос в ручном чемодане.</li>
+        </ul>
+      </div>
+    </section>
+
+    <nav class="pager" aria-label="Навигация по разделам">
+      <a class="prev" href="biografiya.html"><span>Назад</span><strong>Уайльд в 1895 году</strong></a>
+      <a class="next" href="tsitaty.html"><span>Далее · цитатник</span><strong>Афоризмы по действиям</strong></a>
+    </nav>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-inner">
+    <div>
+      <h4>«Как важно быть серьёзным»</h4>
+      <p>Оскар Уайльд, 1895. Многостраничное издание-путеводитель по комедии: одиннадцать страниц чтения по трём действиям, словарь героев и мест, цитатник, история текста и послесловие.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Разделы издания">
+      <a href="index.html">Оглавление</a>
+      <a href="deystvie-1-1.html">Начать чтение</a>
+      <a href="o-knige.html">О пьесе</a>
+      <a href="biografiya.html">Уайльд в 1895</a>
+      <a href="tsitaty.html">Цитатник</a>
+      <a href="posleslovie.html">Послесловие</a>
+    </nav>
+  </div>
+  <p class="foot-fine">Английский текст пьесы 1895 года находится в общественном достоянии. Страницы издания — редакционный пересказ сцен и подстрочные переводы коротких фрагментов, а не полный текст пьесы и не текст существующих русских переводов. Тема, размер шрифта, закладки и прогресс сохраняются в вашем браузере.</p>
+</footer>
+
+<script src="assets/reader.js"></script>
+</body>
+</html>
