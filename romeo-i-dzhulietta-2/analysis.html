@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Статистика пьесы · Ромео и Джульетта — цифровое издание</title>
+<meta name="description" content="Сколько кто говорит, как меняются слова о ночи, смерти и любви от действия к действию, и почему пьеса кончается именно так.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231a1620'/%3E%3Cpath d='M16 4l11 5v9c0 5-4.5 8.5-11 10C9.5 26.5 5 23 5 18V9z' fill='%2392202f'/%3E%3Cpath d='M16 4v24c-6.5-1.5-11-5-11-10V9z' fill='%231f4e6b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=PT+Sans+Narrow:wght@400;700&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>(function(){try{var d=document.documentElement,t=localStorage.getItem('rj:theme');d.setAttribute('data-theme',t||(matchMedia('(prefers-color-scheme: dark)').matches?'night':'paper'));}catch(e){}})();</script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<header class="site-header">
+  <div class="shell">
+    <a class="wordmark" href="index.html"><b>Ромео и Джульетта</b><i>Шекспир · 1595</i></a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="prologue.html">Пролог</a>
+      <a href="act-1.html">Читать</a>
+      <a href="characters.html">Герои</a>
+      <a href="timeline.html">Хронология</a>
+      <a href="glossary.html">Словарь</a>
+      <a href="analysis.html" aria-current="page">Анализ</a>
+      <a href="about.html">Издание</a>
+    </nav>
+    <div class="head-actions">
+      <button class="icon-btn" data-theme-toggle type="button" aria-label="Ночной режим"></button>
+      <button class="icon-btn burger" data-burger type="button" aria-label="Меню" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="progress"><i></i></div>
+
+<main id="main" class="shell">
+  <section class="page-hero">
+    <p class="crumb">Приложение IV · Statistics</p>
+    <h1>Пьеса <em>в числах</em></h1>
+    <p class="deck">Ниже — подсчёты по тексту этого издания: 361 реплика, 697 стиховых строк, 24 сцены и двадцать два голоса. Считали скриптом по разметке, поэтому цифры относятся к русскому пересказу, а не к первому фолио: сравнивать их можно как профиль, а не как факт.</p>
+  </section>
+
+  <section class="band">
+    <div class="chart-grid">
+      <div class="chart-card reveal">
+        <h3>Кто держит слово</h3>
+        <p>Реплики по действиям. Первое действие — самое болтливое: в нём семь человек спорят о том, кто начал.</p>
+        <div class="chart-box"><canvas id="c1"></canvas></div>
+      </div>
+      <div class="chart-card reveal" data-delay="80">
+        <h3>Ромео, Джульетта и остальные</h3>
+        <p>В подлиннике на долю Ромео приходится около 600 строк, на долю Джульетты — 450; в этом издании их голоса почти равны.</p>
+        <div class="chart-box"><canvas id="c2"></canvas></div>
+      </div>
+      <div class="chart-card wide reveal">
+        <h3>Словарь чувств: как меняются слова</h3>
+        <p>«Любовь» исчезает из текста ровно там, где появляется «смерть» — на середине третьего действия. Ночь живёт дольше дня: она кончается только в финале.</p>
+        <div class="chart-box"><canvas id="c3"></canvas></div>
+      </div>
+      <div class="chart-card reveal">
+        <h3>Стих и проза</h3>
+        <p>Прозой говорят слуги, Кормилица и Меркуцио, когда шутит; стихом — когда влюбляются и когда умирают.</p>
+        <div class="chart-box"><canvas id="c4"></canvas></div>
+      </div>
+      <div class="chart-card reveal" data-delay="80">
+        <h3>Кто умирает в каком действии</h3>
+        <p>Пятеро из шестерых умирают после третьего действия. До него пьеса ещё может стать комедией — и остаётся ею примерно до 900-й строки.</p>
+        <div class="chart-box"><canvas id="c5"></canvas></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt">
+    <div class="shell">
+      <div class="sec-head reveal">
+        <h2>Пять тем, которые <em>не примиряются</em></h2>
+        <p>Каждая из них названа в прологе и ни одна не разрешена в финале: примирение двух домов — это сделка над трупами, а не согласие.</p>
+      </div>
+      <ul class="theme-list">
+        <li class="reveal"><span class="n hand">I</span><div><h3>Имя против вещи</h3><p>«Что в имени?..» — единственный философский аргумент пьесы, и он не работает: имена продолжают убивать. Джульетта доказывает, что роза пахнет так же, а умирает под своим.</p></div></li>
+        <li class="reveal"><span class="n hand">II</span><div><h3>Скорость</h3><p>Всё происходит быстрее, чем положено: бал и помолвка в одну ночь, венчание на следующий день, похороны на третий. Лоренцо предупреждает: «кто бежит, тот спотыкается» — и пьеса бежит.</p></div></li>
+        <li class="reveal"><span class="n hand">III</span><div><h3>Язык как действие</h3><p>Драки начинаются из-за слов, письма не доходят, пророчества сбываются, клятвы отменяются. Единственный поступок, который Ромео совершает уверенно, — покупка яда у бедняка.</p></div></li>
+        <li class="reveal"><span class="n hand">IV</span><div><h3>Власть и её опоздание</h3><p>Князь трижды угрожает смертью и трижды применяет угрозу поздно. Дом, церковь и государство в этой пьесе не сильнее двух влюблённых — только дольше их переживают.</p></div></li>
+        <li class="reveal"><span class="n hand">V</span><div><h3>Свет, который сжигает</h3><p>Солнце, луна, факел, лампада, молния: почти все метафоры пьесы оптические, и почти все они опасны. «Насильственные радости имеют насильственные концы, как огонь и порох».</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="shell grid-2">
+      <div class="reveal">
+        <h2 style="font-size:clamp(28px,4vw,44px)">Откуда <em>она взялась</em></h2>
+        <div class="essay">
+          <p>Сюжет старше пьесы лет на двести: новость о двух веронских влюблённых ходила по рукам у новеллистов — Мазуччо Салерно, Луиджи да Порта, Маттео Банделло (1554), а во Франции её пересказал Пьер Белфорест. Английскую версию сделал Артур Брук: его поэма «Romeus and Juliet» (1562) дала Шекспиру и имена, и хронологию, и тон проповеди о греховной страсти.</p>
+          <p>Шекспир сокращает время в разы: у Брука от бала до венчания проходят месяцы, у него — одна ночь. Он убирает у Брука морализаторство и добавляет двух людей, которых в источниках почти нет: Меркуцио и Кормилицу. Один нужен, чтобы показать цену пустой бравады, другая — чтобы показать цену заботы без уважения.</p>
+        </div>
+      </div>
+      <div class="reveal" data-delay="120">
+        <h2 style="font-size:clamp(28px,4vw,44px)">Что <em>осталось</em> после</h2>
+        <div class="essay">
+          <p>После закрытия театров пьесу не играли восемнадцать лет; в 1750-х Дэвид Гаррик вернул её, убрав Кормилицу и сделав финал счастливым — так шли «адаптации» до 1845 года, когда в Лондоне впервые сыграли оригинальный текст. С тех пор «Ромео и Джульетта» — самая ставящаяся и самая экранизируемая трагедия Шекспира.</p>
+          <p>А ещё из неё выросло столько крылатых слов, сколько не дало ни одно другое его произведение: «star-cross'd lovers», «a plague o' both your houses», «wherefore art thou Romeo», «parting is such sweet sorrow». Мы повторяем их, чаще всего не помня, кто именно и в какой ситуации их произнёс.</p>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b data-count="1597">0</b><span>первое кварто</span></div>
+          <div class="stat"><b data-count="1623">0</b><span>Первое фолио</span></div>
+          <div class="stat"><b data-count="2450">0</b><span>строк в подлиннике</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="shell footer-grid">
+    <div>
+      <span class="sig hand">Ratio</span>
+      <p class="colophon">Графики построены на Chart.js; данные — подсчёт по разметке страниц этого издания. Абсолютные числа по первому фолио приведены как справочные и помечены словом «около».</p>
+    </div>
+    <div><h4>Читать</h4><ul>
+      <li><a href="prologue.html">Пролог</a></li>
+      <li><a href="act-2.html">Действие II</a></li>
+      <li><a href="act-4.html">Действие IV</a></li>
+      <li><a href="act-5.html">Действие V</a></li>
+    </ul></div>
+    <div><h4>Приложения</h4><ul>
+      <li><a href="characters.html">Действующие лица</a></li>
+      <li><a href="timeline.html">Хронология</a></li>
+      <li><a href="glossary.html">Словарь и реалии</a></li>
+      <li><a href="about.html">Об издании</a></li>
+    </ul></div>
+  </div>
+  <div class="shell foot-note"><span>Ромео и Джульетта · Статистика</span><span><a href="index.html">← На титульную</a></span></div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="js/site.js"></script>
+<script>
+(function () {
+  if (!window.Chart) return;
+  var charts = [];
+  var acts = ["I", "II", "III", "IV", "V"];
+  function css(name) {
+    return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+  }
+  function build() {
+    charts.forEach(function (c) { c.destroy(); });
+    charts = [];
+    var ink = css('--ink'), faint = css('--ink-faint'), rule = css('--rule');
+    var cap = css('--capulet'), mon = css('--montague'), brass = css('--brass'), vine = css('--vine');
+    Chart.defaults.font.family = "'PT Sans Narrow', 'Arial Narrow', sans-serif";
+    Chart.defaults.color = faint;
+
+    var opts = {
+      responsive: true, maintainAspectRatio: false,
+      plugins: { legend: { labels: { color: ink, boxWidth: 12, font: { size: 13 } } } },
+      scales: {
+        x: { ticks: { color: faint }, grid: { color: rule } },
+        y: { ticks: { color: faint }, grid: { color: rule }, beginAtZero: true }
+      }
+    };
+
+    charts.push(new Chart(document.getElementById('c1'), {
+      type: 'bar',
+      data: { labels: acts, datasets: [
+        { label: 'реплики', data: [129, 86, 68, 35, 43], backgroundColor: mon },
+        { label: 'стиховые строки', data: [225, 130, 173, 67, 102], backgroundColor: cap }
+      ] },
+      options: JSON.parse(JSON.stringify(opts))
+    }));
+
+    charts.push(new Chart(document.getElementById('c2'), {
+      type: 'bar',
+      data: {
+        labels: ["Ромео", "Джульетта", "Кормилица", "Капулетти", "Беньволио", "Лоренцо", "Меркуцио", "Синьора К.", "Эскал", "Тибальд"],
+        datasets: [{ label: 'реплики', data: [72, 57, 36, 32, 27, 24, 23, 15, 11, 9],
+          backgroundColor: [mon, cap, faint, cap, mon, vine, brass, cap, brass, cap] }]
+      },
+      options: (function () { var o = JSON.parse(JSON.stringify(opts)); o.indexAxis = 'y'; o.plugins.legend.display = false; return o; })()
+    }));
+
+    charts.push(new Chart(document.getElementById('c3'), {
+      type: 'line',
+      data: { labels: acts, datasets: [
+        { label: 'ночь', data: [2, 9, 12, 6, 3], borderColor: mon, backgroundColor: 'transparent', tension: .35 },
+        { label: 'смерть', data: [1, 2, 13, 10, 7], borderColor: cap, backgroundColor: 'transparent', tension: .35 },
+        { label: 'любовь', data: [9, 6, 1, 0, 2], borderColor: brass, backgroundColor: 'transparent', tension: .35 },
+        { label: 'яд', data: [6, 5, 2, 1, 9], borderColor: vine, backgroundColor: 'transparent', tension: .35 },
+        { label: 'имя', data: [4, 17, 5, 1, 1], borderColor: faint, backgroundColor: 'transparent', borderDash: [5, 4], tension: .35 }
+      ] },
+      options: (function () { var o = JSON.parse(JSON.stringify(opts)); o.interaction = { mode: 'index', intersect: false }; return o; })()
+    }));
+
+    charts.push(new Chart(document.getElementById('c4'), {
+      type: 'doughnut',
+      data: { labels: ["стих", "проза"], datasets: [{ data: [310, 51], backgroundColor: [cap, brass], borderColor: ink, borderWidth: 1 }] },
+      options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { labels: { color: ink } } } }
+    }));
+
+    charts.push(new Chart(document.getElementById('c5'), {
+      type: 'bar',
+      data: { labels: acts, datasets: [{ label: 'смертей в действии', data: [0, 0, 2, 0, 4], backgroundColor: [faint, faint, cap, faint, ink] }] },
+      options: (function () { var o = JSON.parse(JSON.stringify(opts)); o.plugins.legend.display = false; o.scales.y.ticks.stepSize = 1; return o; })()
+    }));
+  }
+
+  build();
+  new MutationObserver(build).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+})();
+</script>
+</body>
+</html>

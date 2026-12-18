@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Об издании · Ромео и Джульетта</title>
+<meta name="description" content="Как сделано это издание: принципы пересказа, оформление, шрифты, источники текста, горячие клавиши и ограничения.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231a1620'/%3E%3Cpath d='M16 4l11 5v9c0 5-4.5 8.5-11 10C9.5 26.5 5 23 5 18V9z' fill='%2392202f'/%3E%3Cpath d='M16 4v24c-6.5-1.5-11-5-11-10V9z' fill='%231f4e6b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=PT+Sans+Narrow:wght@400;700&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>(function(){try{var d=document.documentElement,t=localStorage.getItem('rj:theme');d.setAttribute('data-theme',t||(matchMedia('(prefers-color-scheme: dark)').matches?'night':'paper'));}catch(e){}})();</script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<header class="site-header">
+  <div class="shell">
+    <a class="wordmark" href="index.html"><b>Ромео и Джульетта</b><i>Шекспир · 1595</i></a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="prologue.html">Пролог</a>
+      <a href="act-1.html">Читать</a>
+      <a href="characters.html">Герои</a>
+      <a href="timeline.html">Хронология</a>
+      <a href="glossary.html">Словарь</a>
+      <a href="analysis.html">Анализ</a>
+      <a href="about.html" aria-current="page">Издание</a>
+    </nav>
+    <div class="head-actions">
+      <button class="icon-btn" data-theme-toggle type="button" aria-label="Ночной режим"></button>
+      <button class="icon-btn burger" data-burger type="button" aria-label="Меню" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="progress"><i></i></div>
+
+<main id="main" class="shell">
+  <section class="page-hero">
+    <p class="crumb">Colophon · О том, что перед вами</p>
+    <h1>Как сделано <em>это издание</em></h1>
+    <p class="deck">Читальный текст трагедии, справочные приложения и инструменты чтения. Всё — отдельными страницами, без установки, без регистрации, работает офлайн после первой загрузки.</p>
+  </section>
+
+  <section class="band">
+    <div class="shell grid-2">
+      <div class="reveal">
+        <h2 style="font-size:clamp(26px,3.6vw,40px)">Главное честным словом</h2>
+        <div class="essay">
+          <p>Русская часть текста — художественный пересказ, сделанный для этого издания, а не опубликованный перевод. Он следует порядку сцен, реплик и ремарок первого фолио, сохраняет куплеты, сонеты и монологи, но не претендует на филологическую точность: где Шекспир груб, здесь грубо, где он играет словом — играет, где строка не поддаётся — смысл отдан близко, но не дословно.</p>
+          <p>Английские строки под русскими — подлинник, общественное достояние. Они набраны курсивом и помечены атрибутом языка, чтобы страница различала цитату и пересказ. Номера строк в цитатах указаны по фолио и могут на одну-две строки расходиться с конкордансами.</p>
+          <p>События, имена и порядок сцен соответствуют тексту пьесы. Хронология в приложении восстановлена по упоминаниям времени суток и опирается на ремарки, а не на догадки издателей.</p>
+        </div>
+      </div>
+      <div class="reveal" data-delay="120">
+        <h2 style="font-size:clamp(26px,3.6vw,40px)">Что внутри</h2>
+        <dl class="kv">
+          <dt>Страниц</dt><dd>12: титул, пролог, пять действий, четыре приложения.</dd>
+          <dt>Текст</dt><dd>5 действий · 23 сцены · 361 реплика · 697 стиховых строк.</dd>
+          <dt>Хранение</dt><dd>Тема, кегль, ширина полосы, закладка и отметки «прочитано» лежат в localStorage вашего браузера и никуда не отправляются.</dd>
+          <dt>Страницы</dt><dd>Каждая открывается как отдельный файл: страницу можно сохранить, распечатать или дочитать офлайн после первой загрузки шрифтов.</dd>
+          <dt>Печать</dt><dd>Страницы действий печатаются без панелей и подвалов: файл → печать.</dd>
+          <dt>Доступность</dt><dd>Семантическая разметка, пропускаемая ссылка, видимый фокус, поддержка prefers-reduced-motion, контраст не ниже 4.5:1.</dd>
+        </dl>
+        <div class="notice"><b>Клавиши</b>
+          ← и → — переход между действиями · T — ночь и день · A− и A+ в панели чтения — кегль · «Номера стихов» — нумерация по всему действию.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt">
+    <div class="shell">
+      <div class="sec-head reveal">
+        <h2>Оформление и <em>шрифты</em></h2>
+        <p>Верстка сделана по образцу читальных изданий: узкая полоса, висячие имена говорящих, ремарки отдельным блоком, выносная цитата вместо сноски.</p>
+      </div>
+      <div class="grid-2">
+        <div class="reveal">
+          <h3 style="font-size:26px">Три гарнитуры</h3>
+          <p style="font-family:var(--display);font-size:34px;line-height:1.1">Prata <span style="font-size:16px;font-family:var(--ui);color:var(--ink-faint)">— заголовки, номера действий, крупные реплики</span></p>
+          <p style="font-family:var(--body);font-size:20px;line-height:1.6">Old Standard TT <span style="font-size:14px;font-family:var(--ui);color:var(--ink-faint)">— читаемый корпус: стихи, проза, примечания</span></p>
+          <p style="font-family:var(--ui);font-size:15px;letter-spacing:.14em;text-transform:uppercase">PT Sans Narrow <span style="text-transform:none;letter-spacing:0;font-family:var(--body)">— имена говорящих, панель, подписи</span></p>
+          <p class="hand" style="font-size:30px;color:var(--capulet)">UnifrakturMaguntia</p>
+          <p style="font-size:15.5px;color:var(--ink-soft)">Готический шрифт используется только для английских библиографических строк — он повторяет титул кварто 1597 года и не участвует в наборе основного текста.</p>
+        </div>
+        <div class="reveal" data-delay="100">
+          <h3 style="font-size:26px">Палитра дома</h3>
+          <div class="motifs">
+            <div class="motif" style="border-color:var(--capulet)"><b style="color:var(--capulet)">#92202F</b><span>Капулетти</span><p>Красный: площадь, бал, плач, склеп.</p></div>
+            <div class="motif" style="border-color:var(--montague)"><b style="color:var(--montague)">#1F4E6B</b><span>Монтеки</span><p>Синий: сад, Мантуя, дорога.</p></div>
+            <div class="motif" style="border-color:var(--brass)"><b style="color:var(--brass)">#B0862F</b><span>Латунь</span><p>Князь, свет, выносные цитаты.</p></div>
+            <div class="motif" style="border-color:var(--vine)"><b style="color:var(--vine)">#2F5D46</b><span>Лоренцо</span><p>Травы, чаша, венчание.</p></div>
+          </div>
+          <p style="margin-top:18px;font-size:15.5px;color:var(--ink-soft)">Ночной режим — тот же набор, обращённый: тёплый свет на тёмной бумаге, без чистого белого и без чистого чёрного, чтобы длинный стих не резал глаза.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="shell">
+      <div class="sec-head reveal">
+        <h2>Источники, на которые <em>опирается</em> текст</h2>
+        <p>Ни один из них не цитируется дословно — это отсылки для того, кто хочет проверить и прочитать дальше.</p>
+      </div>
+      <ul class="theme-list">
+        <li class="reveal"><span class="n hand">1</span><div><h3>First Folio, 1623</h3><p>Основная рукописная основа: «The Tragedie of Romeo and Iuliet», набранная, по-видимому, с утраченной черновой рукописи и с Q2.</p></div></li>
+        <li class="reveal"><span class="n hand">2</span><div><h3>Q1, 1597 · John Danter</h3><p>«Плохое кварто»: неполное, путаное в именах слуг, но датированное и дающее нам понятие о том, как пьеса шла на подмостках.</p></div></li>
+        <li class="reveal"><span class="n hand">3</span><div><h3>Arthur Brooke, «The Tragicall Historye of Romeus and Iuliet», 1562</h3><p>Поэма в 20 000 строк, из которой Шекспир взял почти всё: имена, хронологию, дуэль, яд. И почти всё переделал.</p></div></li>
+        <li class="reveal"><span class="n hand">4</span><div><h3>Matteo Bandello, Novelle II.9, 1554</h3><p>Новелла, через французский пересказ Белфореста ставшая источником сюжета; у Банделло влюблённые живут месяц, а не три дня.</p></div></li>
+        <li class="reveal"><span class="n hand">5</span><div><h3>Комментарии современных изданий</h3><p>Пояснения к реалиям, фехтовальным терминам и слову «star-cross'd» сверялись с академическими комментариями к пьесе; там, где версии расходятся, в словаре указано напрямую.</p></div></li>
+      </ul>
+      <div class="notice"><b>Чего в этом издании нет</b>
+        Нет критического аппарата по рукописям, разночтений Q1/F1, фонетики елизаветинского произношения и аудиоверсии. Нет и купюр: там, где текст двусмыслен, двусмысленность оставлена — с пояснением в сноске.
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="shell footer-grid">
+    <div>
+      <span class="sig hand">Colophon</span>
+      <p class="colophon">Издание собрано как читательское: сначала текст, потом справка. Если что-то в нём неудобно читать — это ошибка оформления, а не автора.</p>
+    </div>
+    <div><h4>Начать</h4><ul>
+      <li><a href="prologue.html">Пролог</a></li>
+      <li><a href="act-1.html">Действие I</a></li>
+      <li><a href="act-5.html">Действие V</a></li>
+    </ul></div>
+    <div><h4>Приложения</h4><ul>
+      <li><a href="characters.html">Действующие лица</a></li>
+      <li><a href="timeline.html">Хронология</a></li>
+      <li><a href="glossary.html">Словарь и реалии</a></li>
+      <li><a href="analysis.html">Статистика пьесы</a></li>
+    </ul></div>
+  </div>
+  <div class="shell foot-note"><span>Ромео и Джульетта · Об издании</span><span><a href="index.html">← На титульную</a></span></div>
+</footer>
+<script src="js/site.js"></script>
+</body>
+</html>
