@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Саломея — Оскар Уайльд · трагедия в одном действии</title>
+    <meta name="description" content="Оскар Уайльд. «Саломея» (1891): удобное чтение в шести эпизодах, словарь персонажей, цитаты из оригинала и история самой скандальной пьесы fin de siècle." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2316120e'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='%23c9a44a' font-family='Georgia,serif'%3ES%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="css/style.css" />
+	<script>
+      try {
+        var t = localStorage.getItem("salome.theme");
+        if (t) document.documentElement.setAttribute("data-theme", t);
+        var f = localStorage.getItem("salome.fs");
+        if (f) document.documentElement.style.setProperty("--read-scale", f);
+      } catch (e) {}
+    </script>
+    <script type="module" src="src/main.js"></script>
+  </head>
+  <body>
+    <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-orn" aria-hidden="true">❦</span>
+          <span class="brand-name">Саломея</span>
+          <span class="brand-author">Оскар Уайльд</span>
+        </a>
+        <nav class="site-nav" id="siteNav" aria-label="Разделы издания">
+          <a href="index.html" data-nav="index" class="active">Оглавление</a>
+          <a href="istoriya.html" data-nav="istoriya">О пьесе</a>
+          <a href="personazhi.html" data-nav="personazhi">Персонажи</a>
+          <a href="tsitaty.html" data-nav="tsitaty">Цитаты</a>
+        </nav>
+        <button class="nav-toggle" id="navToggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero container">
+        <div class="veils big" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <p class="kicker">Оскар Уайльд · написано в Париже, 1891</p>
+        <h1>Саломея</h1>
+        <p class="subtitle">Трагедия в одном действии</p>
+        <p class="hero-lede">
+          Царевна Иудеи, узник в колодце под террасой дворца и поцелуй, которого не было.
+          Самая скандальная пьеса конца XIX века — здесь собрана для удобного чтения:
+          действие разбито на шесть эпизодов, есть словарь персонажей, цитаты из оригинала
+          и история о том, как пьесу запрещали, а потом поставили на все сцены мира.
+        </p>
+        <div class="chips">
+          <span class="chip">Париж, 1891</span>
+          <span class="chip">написана по-французски</span>
+          <span class="chip">премьера — 11 февраля 1896, Париж</span>
+          <span class="chip" data-reading-time>≈ … мин чтения</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn primary" id="startBtn" href="terrasa.html">Начать чтение</a>
+          <a class="btn" id="continueBtn" href="terrasa.html" hidden>Продолжить чтение</a>
+          <a class="btn" href="istoriya.html">История пьесы</a>
+        </div>
+        <div class="book-progress" aria-live="polite">
+          <div class="bp-row">
+            <span id="bpText">Прочитано эпизодов: <strong>0 из 6</strong></span>
+            <span id="bpPct">0%</span>
+          </div>
+          <div class="bar"><span id="bpBar"></span></div>
+        </div>
+      </section>
+
+      <section class="container" aria-labelledby="toc">
+        <h2 class="sec-title" id="toc">Оглавление</h2>
+        <p class="sec-lede">
+          В оригинале «Саломея» — одно действие без антракта. Деление на шесть эпизодов —
+          редакционное, сделано для удобства чтения: так легче следить за нарастанием.
+        </p>
+        <div class="cards" id="tocCards">
+          <a class="card" href="terrasa.html" data-ep="terrasa">
+            <span class="num">Эпизод 1</span>
+            <span class="done" hidden>✓ прочитано</span>
+            <h3>Терраса дворца</h3>
+            <p>Ночь, луна и колодец: первая встреча Саломеи с пророком и её обещание — «поцеловать его уста».</p>
+            <span class="go">Читать →</span>
+          </a>
+          <a class="card" href="pir.html" data-ep="pir">
+            <span class="num">Эпизод 2</span>
+            <span class="done" hidden>✓ прочитано</span>
+            <h3>Пир у тетрарха</h3>
+            <p>За столом — гости и пророчества из глубины. Ирод трижды просит Саломею остаться и получает отказ: «Танцуй для меня».</p>
+            <span class="go">Читать →</span>
+          </a>
+          <a class="card" href="tanets.html" data-ep="tanets">
+            <span class="num">Эпизод 3</span>
+            <span class="done" hidden>✓ прочитано</span>
+            <h3>Танец семи покровов</h3>
+            <p>Саломея соглашается — и танцует, сбрасывая семь покровов один за другим к ногам тетрарха.</p>
+            <span class="go">Читать →</span>
+          </a>
+          <a class="card" href="golova.html" data-ep="golova">
+            <span class="num">Эпизод 4</span>
+            <span class="done" hidden>✓ прочитано</span>
+            <h3>Голова пророка</h3>
+            <p>Награда за танец: «голову Иоканаана на серебряном блюде». Ирод торгуется — и уступает клятве.</p>
+            <span class="go">Читать →</span>
+          </a>
+          <a class="card" href="potseluy.html" data-ep="potseluy">
+            <span class="num">Эпизод 5</span>
+            <span class="done" hidden>✓ прочитано</span>
+            <h3>Поцелуй</h3>
+            <p>Саломея берёт голову в руки и целует мёртвые уста: «На твоих губах был горький вкус. Вкус любви».</p>
+            <span class="go">Читать →</span>
+          </a>
+          <a class="card" href="smert.html" data-ep="smert">
+            <span class="num">Эпизод 6</span>
+            <span class="done" hidden>✓ прочитано</span>
+            <h3>Смерть Саломеи</h3>
+            <p>Ирод видит поцелуй в луче луны: «Убейте эту женщину!» — и воины сокрушают её щитами.</p>
+            <span class="go">Читать →</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="container" aria-labelledby="refs">
+        <h2 class="sec-title" id="refs">Справочники</h2>
+        <p class="sec-lede">Кто есть кто в пьесе, самые известные реплики и судьба «Саломеи» после премьеры.</p>
+        <div class="cards">
+          <a class="card" href="personazhi.html">
+            <span class="num">Словарь</span>
+            <h3>Персонажи</h3>
+            <p>Саломея, Ирод, Иродиада, Иоканаан, молодой сириец, палач Нааман и все, кто стоит на террасе.</p>
+            <span class="go">Открыть →</span>
+          </a>
+          <a class="card" href="tsitaty.html">
+            <span class="num">Подборка</span>
+            <h3>Цитаты</h3>
+            <p>Знаменитые реплики пьесы — в оригинале и в переводе, с кнопкой копирования.</p>
+            <span class="go">Открыть →</span>
+          </a>
+          <a class="card" href="istoriya.html">
+            <span class="num">Послесловие</span>
+            <h3>О пьесе</h3>
+            <p>Как Уайльд писал её по-французски, запрет в Англии 1892 года, премьера в Париже 1896-го, рисунки Бёрдсли и опера Штрауса.</p>
+            <span class="go">Открыть →</span>
+          </a>
+        </div>
+      </section>
+
+      <div class="container">
+        <div class="note-block">
+          <strong>Об этом издании.</strong> Оскар Уайльд написал «Саломею» по-французски в Париже
+          в 1891 году; впервые она была опубликована в 1893-м, а английский перевод Лорда Альфреда
+          Дугласа с рисунками Обри Бёрдсли вышел в 1894-м. Тексты Уайльда находятся в общественном
+          достоянии, поэтому здесь приводятся цитаты из оригинала (в переводе Лорда Альфреда Дугласа)
+          в сопровождении вольного русского перевода, а действие — в подробном пересказе по эпизодам.
+          Тема оформления, размер шрифта, прогресс чтения и закладки сохраняются в вашем браузере.
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="veils" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <p class="foot-title">Оскар Уайльд · «Саломея» · 1891</p>
+        <nav class="foot-nav" aria-label="Подвал">
+          <a href="index.html">Оглавление</a>
+          <a href="terrasa.html">Эпизод 1</a>
+          <a href="smert.html">Эпизод 6</a>
+          <a href="personazhi.html">Персонажи</a>
+          <a href="tsitaty.html">Цитаты</a>
+          <a href="istoriya.html">О пьесе</a>
+        </nav>
+        <p class="foot-note">
+          Действие пьесы и переводы 1893–1894 годов — общественное достояние. На страницах этого издания —
+          вольный пересказ и цитаты из оригинала. Кнопки справа внизу меняют тему и размер шрифта,
+          ставят закладки: всё хранится только у вас в браузере.
+        </p>
+      </div>
+    </footer>
+
+    <div class="reader-bar" role="toolbar" aria-label="Настройки чтения">
+      <button class="rbtn" id="fontDown" title="Уменьшить шрифт" aria-label="Уменьшить шрифт"><span class="lbl">A−</span></button>
+      <button class="rbtn" id="fontUp" title="Увеличить шрифт" aria-label="Увеличить шрифт"><span class="lbl">A+</span></button>
+      <button class="rbtn" id="themeBtn" title="Сменить тему оформления" aria-label="Сменить тему оформления"><span id="themeIcon">☀</span></button>
+      <button class="rbtn" id="bmAdd" title="Поставить закладку на этом месте" aria-label="Поставить закладку на этом месте">⚑</button>
+      <button class="rbtn" id="bmToggle" title="Закладки" aria-label="Закладки">≡<span class="badge" id="bmCount" hidden>0</span></button>
+    </div>
+
+    <div class="scrim" id="scrim"></div>
+    <aside class="bm-panel" id="bmPanel" aria-label="Закладки" aria-hidden="true">
+      <div class="bm-head">
+        <h2>Закладки</h2>
+        <button class="rbtn" id="bmClose" aria-label="Закрыть панель закладок">✕</button>
+      </div>
+      <p class="bm-hint">Отмечайте места кнопкой ⚑ — они появятся здесь. Закладки хранятся только в вашем браузере.</p>
+      <ul class="bm-list" id="bmList"></ul>
+      <p class="bm-empty" id="bmEmpty">Закладок пока нет. Пролистайте текст и нажмите ⚑ внизу экрана.</p>
+    </aside>
+
+    <button class="to-top" id="toTop" aria-label="Наверх" title="Наверх">↑</button>
+  </body>
+</html>
