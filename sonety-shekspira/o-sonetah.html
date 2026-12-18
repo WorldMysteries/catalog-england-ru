@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>О книге — история «Сонетов» Шекспира</title>
+<meta name="description" content="История сонетов Шекспира: кварто 1609 года, посвящение мистеру W. H., издатель Томас Торп, датировка и судьба текста.">
+<meta name="theme-color" content="#f7f3ea">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%238b2c2c'/><text x='32' y='45' font-family='Georgia,serif' font-size='38' text-anchor='middle' fill='%23fff' font-style='italic'>S</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var s=JSON.parse(localStorage.getItem('shk-sonnets:settings')||'{}');document.documentElement.setAttribute('data-theme',s.theme||'light');if(s.size)document.documentElement.style.setProperty('--fs',s.size+'px')}catch(e){}</script>
+</head>
+<body data-page="article">
+
+<div class="progress"><span></span></div>
+<header class="topbar"><div class="topbar-in">
+  <button class="tbtn" data-drawer aria-label="Оглавление"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span class="lbl">Оглавление</span></button>
+  <a class="brand" href="index.html"><span>Сонеты <span class="mark">Шекспира</span></span><small>1609</small></a>
+  <div class="spacer"></div>
+  <div class="tools">
+    
+    <a class="tbtn" href="#" data-random title="Случайный сонет"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1" fill="currentColor"/><circle cx="15" cy="15" r="1" fill="currentColor"/><circle cx="15" cy="9" r="1" fill="currentColor"/><circle cx="9" cy="15" r="1" fill="currentColor"/></svg><span class="lbl">Наугад</span></a>
+    <button class="tbtn" id="panelBtn" aria-expanded="false" title="Настройки чтения"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18 8 6l5 12M4.8 14h6.4M15 18l3.5-8 3.5 8M16 15.5h5"/></svg><span class="lbl">Вид</span></button>
+  </div>
+</div></header>
+
+<div class="panel" id="panel" role="dialog" aria-label="Настройки чтения">
+  <div class="row"><h4>Тема оформления</h4>
+    <div class="seg">
+      <button data-set="theme" data-val="light"><span class="swatch" style="background:#fffdf7"></span>Светлая</button>
+      <button data-set="theme" data-val="sepia"><span class="swatch" style="background:#f1e4c8"></span>Сепия</button>
+      <button data-set="theme" data-val="dark"><span class="swatch" style="background:#1f1c16"></span>Тёмная</button>
+    </div></div>
+  <div class="row"><h4>Размер шрифта</h4>
+    <div class="size-row"><button data-size="-1" aria-label="Меньше">A−</button><output id="sizeOut">20 px</output><button data-size="1" aria-label="Больше">A+</button></div></div>
+  
+  <div class="row kbd-hint">
+    
+    <kbd>C</kbd> оглавление · <kbd>T</kbd> тема · <kbd>+</kbd>/<kbd>−</kbd> шрифт
+  </div>
+</div>
+
+<div class="drawer-bg" id="drawerBg"></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Оглавление">
+  <div class="drawer-head"><strong>Оглавление</strong><button class="tbtn" data-drawer aria-label="Закрыть">✕</button></div>
+  <div class="drawer-body">
+    <h5>Издание</h5>
+    <nav class="drawer-links">
+      <a href="index.html">Главная и каталог</a>
+      <a href="o-sonetah.html">О книге: история «Сонетов»</a>
+      <a href="adresaty.html">Адресаты и герои</a>
+      <a href="forma.html">Форма сонета и переводы</a>
+      <a href="index.html#zakladki">Мои закладки</a>
+    </nav>
+    <p id="drawerStat" style="font-size:12px;color:var(--ink-3);margin:14px 0 0"></p>
+    <div id="drawerGrid"></div>
+    <div class="legend"><span><i style="background:var(--accent)"></i>текущий</span><span><i style="background:var(--bg-2)"></i>прочитан</span><span><i style="background:var(--accent-2);border-radius:50%"></i>закладка</span></div>
+  </div>
+</aside>
+<main class="article">
+  <nav class="crumbs"><a href="index.html">Сонеты</a><span>/</span>О книге</nav>
+  <div class="eyebrow">О книге</div>
+  <h1>История «Сонетов»</h1>
+  <p class="lead">В мае 1609 года лондонский книгопродавец Томас Торп зарегистрировал в Палате печатников «книгу под названием Сонеты Шекспира». Так вышло в свет самое загадочное произведение величайшего драматурга эпохи.</p>
+  <div class="toc-box"><b>Содержание</b><ol><li><a href="#napisanie">Когда были написаны сонеты</a></li><li><a href="#kvarto">Кварто 1609 года</a></li><li><a href="#wh">Загадка «мистера W. H.»</a></li><li><a href="#poryadok">Порядок и композиция</a></li><li><a href="#sudba">Судьба книги</a></li><li><a href="#izdanie">Об этом издании</a></li></ol></div>
+  
+<h2 id="napisanie">Когда были написаны сонеты</h2>
+<p>Мода на сонетные циклы охватила Англию в 1590-е годы после посмертной публикации «Астрофила и Стеллы» Филипа Сидни (1591). Сонеты писали Сэмюэл Дэниел, Майкл Дрейтон, Эдмунд Спенсер — и Шекспир, к тому времени уже автор поэм «Венера и Адонис» и «Лукреция».</p>
+<p>Первое упоминание сонетов Шекспира относится к 1598 году: Фрэнсис Мерез в книге «Сокровищница умов» хвалит его «сладостные сонеты, известные среди его близких друзей». Значит, стихи ходили в рукописях задолго до печати. В 1599 году два сонета — <a href="sonet-138.html">138-й</a> и <a href="sonet-144.html">144-й</a> — без разрешения автора попали в сборник «Страстный пилигрим».</p>
+<p>Большинство исследователей считает, что основная часть цикла создана между 1592 и 1599 годами, но отдельные сонеты могли дорабатываться вплоть до 1600-х. <a href="sonet-145.html">Сонет 145</a>, написанный четырёхстопником, иногда считают юношеским стихотворением, а <a href="sonet-107.html">сонет 107</a> — откликом на смерть Елизаветы I в 1603 году.</p>
+
+<h2 id="kvarto">Кварто 1609 года</h2>
+<p>Книга вышла в формате in-quarto под заглавием <i>Shake-speares Sonnets. Never before Imprinted</i> — «Сонеты Шекспира. Никогда прежде не напечатанные». Набор делал печатник Джордж Элд, продавали её Уильям Эспли и Джон Райт. Вслед за 154 сонетами шла поэма «Жалоба влюблённой».</p>
+<p>Принимал ли Шекспир участие в издании, неизвестно. Текст содержит опечатки, которые автор, вероятно, исправил бы; повторного издания при его жизни не последовало. Некоторые учёные полагают, что Торп получил рукопись без ведома поэта.</p>
+<blockquote>TO.THE.ONLIE.BEGETTER.OF.<br>THESE.INSVING.SONNETS.<br>M<sup>r</sup>.W.H. ALL.HAPPINESSE.<br>AND.THAT.ETERNITIE.<br>PROMISED.<br>BY.<br>OVR.EVER-LIVING.POET.<br>WISHETH.<br>THE.WELL-WISHING.<br>ADVENTVRER.IN.<br>SETTING.<br>FORTH.<footer>Посвящение кварто 1609 года, подписанное «T. T.» — Томасом Торпом</footer></blockquote>
+
+<h2 id="wh">Загадка «мистера W. H.»</h2>
+<p>«Единственному виновнику (begetter) нижеследующих сонетов мистеру W. H. всякого счастья и той вечности, что обещана нашим бессмертным поэтом, желает доброжелательный, решившийся издать их…» — эти слова породили целую библиотеку догадок.</p>
+<p>Кто такой W. H.? Если «begetter» значит «вдохновитель», то это, вероятно, адресат сонетов — прекрасный Друг. Главные кандидаты: <b>Уильям Херберт, граф Пембрук</b> (William Herbert), которому позже посвятили Первое фолио, и <b>Генри Ризли, граф Саутгемптон</b> (Henry Wriothesley) — с переставленными инициалами. Если же «begetter» — «добывший» рукопись, им мог быть посредник, например, некий Уильям Холл. Подробнее — на странице <a href="adresaty.html">«Адресаты и герои»</a>.</p>
+
+<h2 id="poryadok">Порядок и композиция</h2>
+<p>Принятая нумерация следует кварто 1609 года. Хотя споры о том, авторский ли это порядок, не утихают, в нём ясно видны две большие части:</p>
+<ul>
+  <li><b>Сонеты 1–126</b> обращены к молодому человеку — Другу. Открываются они семнадцатью «сонетами о продолжении рода», а внутри выделяется группа о Поэте-сопернике (<a href="sonet-78.html">78</a>–<a href="sonet-86.html">86</a>). Завершает часть <a href="sonet-126.html">сонет 126</a> из шести двустиший.</li>
+  <li><b>Сонеты 127–152</b> посвящены Смуглой леди — темноволосой, неверной и неотразимой возлюбленной.</li>
+  <li><b>Сонеты 153–154</b> — две вариации греческой эпиграммы о Купидоне, своего рода эпилог.</li>
+</ul>
+<p>Разделение на шесть разделов в нашем каталоге — редакционное и служит удобству навигации; в оригинале сонеты идут подряд, без заголовков.</p>
+
+<h2 id="sudba">Судьба книги</h2>
+<p>При жизни Шекспира сонеты не переиздавались и, по-видимому, не имели большого успеха. В 1640 году Джон Бенсон выпустил «Стихотворения» Шекспира, перетасовав сонеты, объединив их в стихотворения с заглавиями и изменив местоимения так, чтобы многие стихи, обращённые к юноше, казались обращёнными к женщине.</p>
+<p>Только в 1780 году Эдмонд Мэлоун вернул текст кварто и первым подробно его прокомментировал. В XIX веке романтики увидели в сонетах ключ к личности автора: «этим ключом Шекспир отпер своё сердце», — писал Вордсворт. Сегодня это один из самых читаемых, переводимых и исследуемых поэтических циклов мира.</p>
+
+<h2 id="izdanie">Об этом издании</h2>
+<p>Каждый сонет помещён на отдельную страницу. Русский текст — стихотворный перевод <b>Николая Васильевича Гербеля</b> (1827–1883), первый полный перевод сонетов на русский язык, опубликованный в 1880 году; орфография современная. Английский текст следует кварто 1609 года в модернизированной орфографии. Оба текста находятся в общественном достоянии.</p>
+<p>Переключиться между переводом, оригиналом и параллельным чтением можно в меню «Вид». Там же — три темы оформления и размер шрифта. Закладки и отметки о прочитанном сохраняются в вашем браузере.</p>
+
+  <nav class="pager" style="margin-top:44px">
+    <a class="prev" href="index.html"><small>← Назад</small><span>Каталог сонетов</span></a>
+    <span class="mid"></span>
+    <a class="next" href="adresaty.html"><small>Далее →</small><span>Адресаты и герои</span></a>
+  </nav>
+</main>
+
+<footer class="footer"><div class="footer-in">
+  <div><b>Уильям Шекспир · Сонеты</b><p>154 сонета в стихотворном переводе Николая Гербеля (1880) с английским оригиналом по изданию 1609 года. Оба текста находятся в общественном достоянии. Темы, размер шрифта, закладки и отметки о прочитанном хранятся только в вашем браузере.</p></div>
+  <div><b>Издание</b><a href="index.html">Каталог сонетов</a><a href="sonet-1.html">Начать чтение</a><a href="index.html#zakladki">Закладки</a></div>
+  <div><b>Справка</b><a href="o-sonetah.html">О книге</a><a href="adresaty.html">Адресаты и герои</a><a href="forma.html">Форма и переводы</a></div>
+</div></footer>
+<button class="to-top" aria-label="Наверх"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script src="assets/reader.js"></script>
+</body>
+</html>

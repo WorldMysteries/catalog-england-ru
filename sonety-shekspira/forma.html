@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Форма сонета и русские переводы — Сонеты Шекспира</title>
+<meta name="description" content="Как устроен шекспировский сонет: три катрена и двустишие, пятистопный ямб, рифмовка abab cdcd efef gg. История русских переводов.">
+<meta name="theme-color" content="#f7f3ea">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%238b2c2c'/><text x='32' y='45' font-family='Georgia,serif' font-size='38' text-anchor='middle' fill='%23fff' font-style='italic'>S</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var s=JSON.parse(localStorage.getItem('shk-sonnets:settings')||'{}');document.documentElement.setAttribute('data-theme',s.theme||'light');if(s.size)document.documentElement.style.setProperty('--fs',s.size+'px')}catch(e){}</script>
+</head>
+<body data-page="article">
+
+<div class="progress"><span></span></div>
+<header class="topbar"><div class="topbar-in">
+  <button class="tbtn" data-drawer aria-label="Оглавление"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span class="lbl">Оглавление</span></button>
+  <a class="brand" href="index.html"><span>Сонеты <span class="mark">Шекспира</span></span><small>1609</small></a>
+  <div class="spacer"></div>
+  <div class="tools">
+    
+    <a class="tbtn" href="#" data-random title="Случайный сонет"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1" fill="currentColor"/><circle cx="15" cy="15" r="1" fill="currentColor"/><circle cx="15" cy="9" r="1" fill="currentColor"/><circle cx="9" cy="15" r="1" fill="currentColor"/></svg><span class="lbl">Наугад</span></a>
+    <button class="tbtn" id="panelBtn" aria-expanded="false" title="Настройки чтения"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18 8 6l5 12M4.8 14h6.4M15 18l3.5-8 3.5 8M16 15.5h5"/></svg><span class="lbl">Вид</span></button>
+  </div>
+</div></header>
+
+<div class="panel" id="panel" role="dialog" aria-label="Настройки чтения">
+  <div class="row"><h4>Тема оформления</h4>
+    <div class="seg">
+      <button data-set="theme" data-val="light"><span class="swatch" style="background:#fffdf7"></span>Светлая</button>
+      <button data-set="theme" data-val="sepia"><span class="swatch" style="background:#f1e4c8"></span>Сепия</button>
+      <button data-set="theme" data-val="dark"><span class="swatch" style="background:#1f1c16"></span>Тёмная</button>
+    </div></div>
+  <div class="row"><h4>Размер шрифта</h4>
+    <div class="size-row"><button data-size="-1" aria-label="Меньше">A−</button><output id="sizeOut">20 px</output><button data-size="1" aria-label="Больше">A+</button></div></div>
+  
+  <div class="row kbd-hint">
+    
+    <kbd>C</kbd> оглавление · <kbd>T</kbd> тема · <kbd>+</kbd>/<kbd>−</kbd> шрифт
+  </div>
+</div>
+
+<div class="drawer-bg" id="drawerBg"></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Оглавление">
+  <div class="drawer-head"><strong>Оглавление</strong><button class="tbtn" data-drawer aria-label="Закрыть">✕</button></div>
+  <div class="drawer-body">
+    <h5>Издание</h5>
+    <nav class="drawer-links">
+      <a href="index.html">Главная и каталог</a>
+      <a href="o-sonetah.html">О книге: история «Сонетов»</a>
+      <a href="adresaty.html">Адресаты и герои</a>
+      <a href="forma.html">Форма сонета и переводы</a>
+      <a href="index.html#zakladki">Мои закладки</a>
+    </nav>
+    <p id="drawerStat" style="font-size:12px;color:var(--ink-3);margin:14px 0 0"></p>
+    <div id="drawerGrid"></div>
+    <div class="legend"><span><i style="background:var(--accent)"></i>текущий</span><span><i style="background:var(--bg-2)"></i>прочитан</span><span><i style="background:var(--accent-2);border-radius:50%"></i>закладка</span></div>
+  </div>
+</aside>
+<main class="article">
+  <nav class="crumbs"><a href="index.html">Сонеты</a><span>/</span>Поэтика</nav>
+  <div class="eyebrow">Поэтика</div>
+  <h1>Форма и переводы</h1>
+  <p class="lead">Четырнадцать строк, пятистопный ямб и неожиданный поворот в финальном двустишии. Форма, которую англичане назовут «шекспировской», и её долгий путь в русскую поэзию.</p>
+  <div class="toc-box"><b>Содержание</b><ol><li><a href="#forma">Как устроен сонет</a></li><li><a href="#primer">Разбор: сонет XVIII</a></li><li><a href="#isklyucheniya">Исключения из правил</a></li><li><a href="#perevody">Сонеты по-русски</a></li><li><a href="#kak-chitat">Как читать на этом сайте</a></li></ol></div>
+  
+<h2 id="forma">Как устроен сонет</h2>
+<p>Сонет родился в Италии XIII века и прославился благодаря Петрарке: 14 строк, разделённых на октаву (8) и секстет (6). В Англию форму в 1530-е годы принесли Томас Уайетт и граф Суррей, и именно Суррей придумал вариант, который позже назовут шекспировским:</p>
+<ul>
+  <li><b>три катрена</b> (четверостишия) с перекрёстной рифмой развивают мысль, каждый — новым образом или доводом;</li>
+  <li><b>заключительное двустишие</b> (couplet) подводит итог, переворачивает сказанное или ставит точку, как эпиграмма;</li>
+  <li><b>пятистопный ямб</b> — десять слогов с ударением на каждом втором: da-DUM da-DUM da-DUM da-DUM da-DUM;</li>
+  <li><b>рифмовка</b> abab cdcd efef gg — семь рифм, что гораздо легче для бедного рифмами английского языка, чем итальянская схема.</li>
+</ul>
+<p>Важнейший момент сонета — <b>вольта</b>, смысловой поворот. У Шекспира он часто приходится на 9-ю строку («Yet», «But») или откладывается до двустишия.</p>
+
+<h2 id="primer">Разбор: сонет XVIII</h2>
+<p>Буквы слева показывают рифмовку. Обратите внимание на поворот в 9-й строке — «But thy eternal summer shall not fade» — и на двустишие, где стихи объявляют себя залогом бессмертия.</p>
+<div class="scheme"><b>a</b><span>Shall I compare thee to a summer’s day?</span><b>b</b><span>Thou art more lovely and more temperate:</span><b>a</b><span>Rough winds do shake the darling buds of May,</span><b>b</b><span>And summer’s lease hath all too short a date:</span><b>c</b><span>Sometime too hot the eye of heaven shines,</span><b>d</b><span>And often is his gold complexion dimm’d,</span><b>c</b><span>And every fair from fair sometime declines,</span><b>d</b><span>By chance, or nature’s changing course untrimm’d:</span><b>e</b><span>But thy eternal summer shall not fade,</span><b>f</b><span>Nor lose possession of that fair thou ow’st,</span><b>e</b><span>Nor shall death brag thou wander’st in his shade,</span><b>f</b><span>When in eternal lines to time thou grow’st,</span><b>g</b><span style="padding-left:1.5em">So long as men can breathe, or eyes can see,</span><b>g</b><span style="padding-left:1.5em">So long lives this, and this gives life to thee.</span></div>
+<p style="margin-top:14px">Читайте <a href="sonet-18.html">сонет XVIII</a> целиком с переводом.</p>
+
+<h2 id="isklyucheniya">Исключения из правил</h2>
+<ul>
+  <li><a href="sonet-99.html">Сонет 99</a> — 15 строк: первая строфа — пятистишие.</li>
+  <li><a href="sonet-126.html">Сонет 126</a> — 12 строк, шесть парных двустиший; в кварто вместо недостающих строк стоят пустые скобки.</li>
+  <li><a href="sonet-145.html">Сонет 145</a> написан четырёхстопным, а не пятистопным ямбом.</li>
+  <li><a href="sonet-20.html">Сонет 20</a> целиком построен на «женских» рифмах, <a href="sonet-87.html">сонет 87</a> — почти целиком.</li>
+</ul>
+
+<h2 id="perevody">Сонеты по-русски</h2>
+<p>Первые переводы отдельных сонетов появились в 1850–1860-е годы. В 1880 году <b>Николай Гербель</b>, издатель первого русского собрания сочинений Шекспира, опубликовал первый полный перевод всех 154 сонетов — его текст и приведён на этом сайте. Гербель часто менял строфику, расширял образы и пользовался шестистопным ямбом, создавая сонеты в духе русской лирики своего времени.</p>
+<p>В 1904 году сонеты вошли в собрание Шекспира под редакцией С. А. Венгерова; в 1914 году вышел полный перевод <b>Модеста Чайковского</b>, брата композитора. В 1948 году появились переводы <b>Самуила Маршака</b>, ставшие для нескольких поколений хрестоматийными. Отдельные сонеты переводили Борис Пастернак, Валерий Брюсов, Осип Румер; полные переводы позднее выполнили А. Финкель, И. Фрадкин, В. Микушевич и многие другие.</p>
+
+<h2 id="kak-chitat">Как читать на этом сайте</h2>
+<ul>
+  <li>Меню <b>«Вид»</b> — тема (светлая, сепия, тёмная), размер шрифта, режим «Перевод / Оригинал / Рядом», нумерация строк.</li>
+  <li><b>Оглавление</b> слева — сетка всех 154 сонетов с отметками прочитанных и закладок.</li>
+  <li>Клавиши: <kbd>←</kbd> <kbd>→</kbd> — соседние сонеты, <kbd>B</kbd> — закладка, <kbd>O</kbd> — язык, <kbd>T</kbd> — тема, <kbd>C</kbd> — оглавление.</li>
+  <li>Тонкая полоса вверху экрана показывает, какую часть книги вы уже прошли.</li>
+</ul>
+
+  <nav class="pager" style="margin-top:44px">
+    <a class="prev" href="adresaty.html"><small>← Назад</small><span>Адресаты и герои</span></a>
+    <span class="mid"></span>
+    <a class="next" href="sonet-1.html"><small>Далее →</small><span>Сонет I</span></a>
+  </nav>
+</main>
+
+<footer class="footer"><div class="footer-in">
+  <div><b>Уильям Шекспир · Сонеты</b><p>154 сонета в стихотворном переводе Николая Гербеля (1880) с английским оригиналом по изданию 1609 года. Оба текста находятся в общественном достоянии. Темы, размер шрифта, закладки и отметки о прочитанном хранятся только в вашем браузере.</p></div>
+  <div><b>Издание</b><a href="index.html">Каталог сонетов</a><a href="sonet-1.html">Начать чтение</a><a href="index.html#zakladki">Закладки</a></div>
+  <div><b>Справка</b><a href="o-sonetah.html">О книге</a><a href="adresaty.html">Адресаты и герои</a><a href="forma.html">Форма и переводы</a></div>
+</div></footer>
+<button class="to-top" aria-label="Наверх"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script src="assets/reader.js"></script>
+</body>
+</html>

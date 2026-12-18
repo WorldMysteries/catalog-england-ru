@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Адресаты и герои сонетов Шекспира</title>
+<meta name="description" content="Прекрасный Друг, Смуглая леди, Поэт-соперник, Время и Купидон — главные герои сонетов Шекспира и версии об их прототипах.">
+<meta name="theme-color" content="#f7f3ea">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%238b2c2c'/><text x='32' y='45' font-family='Georgia,serif' font-size='38' text-anchor='middle' fill='%23fff' font-style='italic'>S</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var s=JSON.parse(localStorage.getItem('shk-sonnets:settings')||'{}');document.documentElement.setAttribute('data-theme',s.theme||'light');if(s.size)document.documentElement.style.setProperty('--fs',s.size+'px')}catch(e){}</script>
+</head>
+<body data-page="article">
+
+<div class="progress"><span></span></div>
+<header class="topbar"><div class="topbar-in">
+  <button class="tbtn" data-drawer aria-label="Оглавление"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span class="lbl">Оглавление</span></button>
+  <a class="brand" href="index.html"><span>Сонеты <span class="mark">Шекспира</span></span><small>1609</small></a>
+  <div class="spacer"></div>
+  <div class="tools">
+    
+    <a class="tbtn" href="#" data-random title="Случайный сонет"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1" fill="currentColor"/><circle cx="15" cy="15" r="1" fill="currentColor"/><circle cx="15" cy="9" r="1" fill="currentColor"/><circle cx="9" cy="15" r="1" fill="currentColor"/></svg><span class="lbl">Наугад</span></a>
+    <button class="tbtn" id="panelBtn" aria-expanded="false" title="Настройки чтения"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18 8 6l5 12M4.8 14h6.4M15 18l3.5-8 3.5 8M16 15.5h5"/></svg><span class="lbl">Вид</span></button>
+  </div>
+</div></header>
+
+<div class="panel" id="panel" role="dialog" aria-label="Настройки чтения">
+  <div class="row"><h4>Тема оформления</h4>
+    <div class="seg">
+      <button data-set="theme" data-val="light"><span class="swatch" style="background:#fffdf7"></span>Светлая</button>
+      <button data-set="theme" data-val="sepia"><span class="swatch" style="background:#f1e4c8"></span>Сепия</button>
+      <button data-set="theme" data-val="dark"><span class="swatch" style="background:#1f1c16"></span>Тёмная</button>
+    </div></div>
+  <div class="row"><h4>Размер шрифта</h4>
+    <div class="size-row"><button data-size="-1" aria-label="Меньше">A−</button><output id="sizeOut">20 px</output><button data-size="1" aria-label="Больше">A+</button></div></div>
+  
+  <div class="row kbd-hint">
+    
+    <kbd>C</kbd> оглавление · <kbd>T</kbd> тема · <kbd>+</kbd>/<kbd>−</kbd> шрифт
+  </div>
+</div>
+
+<div class="drawer-bg" id="drawerBg"></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Оглавление">
+  <div class="drawer-head"><strong>Оглавление</strong><button class="tbtn" data-drawer aria-label="Закрыть">✕</button></div>
+  <div class="drawer-body">
+    <h5>Издание</h5>
+    <nav class="drawer-links">
+      <a href="index.html">Главная и каталог</a>
+      <a href="o-sonetah.html">О книге: история «Сонетов»</a>
+      <a href="adresaty.html">Адресаты и герои</a>
+      <a href="forma.html">Форма сонета и переводы</a>
+      <a href="index.html#zakladki">Мои закладки</a>
+    </nav>
+    <p id="drawerStat" style="font-size:12px;color:var(--ink-3);margin:14px 0 0"></p>
+    <div id="drawerGrid"></div>
+    <div class="legend"><span><i style="background:var(--accent)"></i>текущий</span><span><i style="background:var(--bg-2)"></i>прочитан</span><span><i style="background:var(--accent-2);border-radius:50%"></i>закладка</span></div>
+  </div>
+</aside>
+<main class="article">
+  <nav class="crumbs"><a href="index.html">Сонеты</a><span>/</span>Герои</nav>
+  <div class="eyebrow">Герои</div>
+  <h1>Адресаты и герои</h1>
+  <p class="lead">Сонеты похожи на роман в стихах без сюжета: в них есть поэт, его молодой друг, темноволосая возлюбленная и соперник. Мы никогда не узнаем наверняка, кто они, — но можем внимательно прочитать, какими они предстают в стихах.</p>
+  <div class="toc-box"><b>Содержание</b><ol><li><a href="#poet">Поэт</a></li><li><a href="#drug">Прекрасный Друг</a></li><li><a href="#ledi">Смуглая леди</a></li><li><a href="#sopernik">Поэт-соперник</a></li><li><a href="#vremya">Время</a></li><li><a href="#kupidon">Купидон</a></li></ol></div>
+  
+<div class="person" id="poet">
+  <h3>Поэт</h3>
+  <div class="meta">Лирический герой · говорит от первого лица во всех сонетах</div>
+  <p>Немолодой (или чувствующий себя немолодым) человек, чьё ремесло связано с публикой: в <a href="sonet-110.html">сонете 110</a> он признаётся, что «был шутом на виду у всех», в <a href="sonet-111.html">111-м</a> — что его природа въелась в ремесло, «как рука красильщика». Он скромен до самоуничижения и вместе с тем уверен в бессмертии своих стихов. В сонетах <a href="sonet-135.html">135</a> и <a href="sonet-136.html">136</a> он прямо говорит: «моё имя — Will».</p>
+  <div class="tags"><a href="sonet-23.html">23</a><a href="sonet-29.html">29</a><a href="sonet-62.html">62</a><a href="sonet-73.html">73</a><a href="sonet-76.html">76</a><a href="sonet-110.html">110</a><a href="sonet-111.html">111</a><a href="sonet-135.html">135</a><a href="sonet-136.html">136</a></div>
+</div>
+
+<div class="person" id="drug">
+  <h3>Прекрасный Друг</h3>
+  <div class="meta">Fair Youth · сонеты 1–126</div>
+  <p>Юноша знатного рода и поразительной красоты, «господин-госпожа» страсти поэта (<a href="sonet-20.html">сонет 20</a>). Сначала поэт уговаривает его жениться и продолжить род, затем обещает ему бессмертие в стихах. Друг бывает ветрен и неверен: он отнимает у поэта возлюбленную (<a href="sonet-40.html">40</a>–<a href="sonet-42.html">42</a>), принимает похвалы соперника, охладевает. Но любовь поэта выдерживает всё — «любовь не любовь, если меняется» (<a href="sonet-116.html">116</a>).</p>
+  <p><b>Кандидаты:</b> Генри Ризли, 3-й граф Саутгемптон — покровитель Шекспира, которому посвящены поэмы «Венера и Адонис» и «Лукреция»; Уильям Херберт, 3-й граф Пембрук — один из адресатов Первого фолио 1623 года, которого в 1590-х родные уговаривали жениться. Обе версии согласуются с загадочными инициалами «W. H.».</p>
+  <div class="tags"><a href="sonet-1.html">1</a><a href="sonet-3.html">3</a><a href="sonet-15.html">15</a><a href="sonet-18.html">18</a><a href="sonet-19.html">19</a><a href="sonet-20.html">20</a><a href="sonet-33.html">33</a><a href="sonet-53.html">53</a><a href="sonet-55.html">55</a><a href="sonet-87.html">87</a><a href="sonet-104.html">104</a><a href="sonet-106.html">106</a><a href="sonet-116.html">116</a><a href="sonet-126.html">126</a></div>
+</div>
+
+<div class="person" id="ledi">
+  <h3>Смуглая леди</h3>
+  <div class="meta">Dark Lady · сонеты 127–152</div>
+  <p>Её волосы и глаза черны, и это само по себе вызов поэтической моде: красавицы Петрарки были златовласы и светлооки (<a href="sonet-127.html">127</a>, <a href="sonet-130.html">130</a>). Она музыкальна (<a href="sonet-128.html">128</a>), чувственна, неверна; она соблазняет друга поэта (<a href="sonet-144.html">144</a>). Чувство к ней — не возвышенная любовь, а лихорадка (<a href="sonet-147.html">147</a>), в которой разум бессилен.</p>
+  <p><b>Кандидаты:</b> Мэри Фиттон, фрейлина королевы и возлюбленная Пембрука; поэтесса Эмилия Ланьер (урождённая Бассано), дочь придворного музыканта венецианского происхождения; хозяйка лондонского заведения Люси Морган, известная как «Черная Люси». Ни одна гипотеза не доказана.</p>
+  <div class="tags"><a href="sonet-127.html">127</a><a href="sonet-128.html">128</a><a href="sonet-129.html">129</a><a href="sonet-130.html">130</a><a href="sonet-131.html">131</a><a href="sonet-135.html">135</a><a href="sonet-138.html">138</a><a href="sonet-141.html">141</a><a href="sonet-144.html">144</a><a href="sonet-147.html">147</a><a href="sonet-152.html">152</a></div>
+</div>
+
+<div class="person" id="sopernik">
+  <h3>Поэт-соперник</h3>
+  <div class="meta">Rival Poet · сонеты 78–86</div>
+  <p>Учёный и красноречивый поэт, чей «гордый парус великого стиха» (<a href="sonet-86.html">86</a>) затмевает «дерзкую лодочку» самого автора (<a href="sonet-80.html">80</a>). Ему по ночам помогают «духи» и «приветливый призрак» — деталь, которая наводит на мысли о конкретном человеке.</p>
+  <p><b>Кандидаты:</b> Джордж Чапмен, переводчик Гомера, утверждавший, что дух Гомера вдохновлял его; Кристофер Марло, автор «Доктора Фауста» и поэмы «Геро и Леандр» (умер в 1593 году); реже называют Бена Джонсона, Сэмюэла Дэниела и Барнаби Барнса.</p>
+  <div class="tags"><a href="sonet-78.html">78</a><a href="sonet-79.html">79</a><a href="sonet-80.html">80</a><a href="sonet-82.html">82</a><a href="sonet-83.html">83</a><a href="sonet-85.html">85</a><a href="sonet-86.html">86</a></div>
+</div>
+
+<div class="person" id="vremya">
+  <h3>Время</h3>
+  <div class="meta">Главный антагонист цикла</div>
+  <p>Если у сонетов есть злодей, то это Время — «прожорливое» (<a href="sonet-19.html">19</a>), «кровавый тиран» (<a href="sonet-16.html">16</a>), вооружённое косой (<a href="sonet-60.html">60</a>, <a href="sonet-116.html">116</a>) и песочными часами (<a href="sonet-126.html">126</a>). Против него поэт выставляет три защиты: потомство, стихи и любовь, которая не подвластна переменам.</p>
+  <div class="tags"><a href="sonet-12.html">12</a><a href="sonet-15.html">15</a><a href="sonet-16.html">16</a><a href="sonet-19.html">19</a><a href="sonet-55.html">55</a><a href="sonet-60.html">60</a><a href="sonet-63.html">63</a><a href="sonet-64.html">64</a><a href="sonet-65.html">65</a><a href="sonet-100.html">100</a><a href="sonet-115.html">115</a><a href="sonet-116.html">116</a><a href="sonet-123.html">123</a><a href="sonet-126.html">126</a></div>
+</div>
+
+<div class="person" id="kupidon">
+  <h3>Купидон</h3>
+  <div class="meta">Сонеты 153–154</div>
+  <p>Бог любви появляется лишь в двух завершающих сонетах — вариациях эпиграммы византийского поэта Мариана Схоластика. Пока он спит, нимфа Дианы гасит его факел в источнике; вода становится вечно горячей, целебной для всех, кроме влюблённых.</p>
+  <div class="tags"><a href="sonet-153.html">153</a><a href="sonet-154.html">154</a></div>
+</div>
+
+  <nav class="pager" style="margin-top:44px">
+    <a class="prev" href="o-sonetah.html"><small>← Назад</small><span>История «Сонетов»</span></a>
+    <span class="mid"></span>
+    <a class="next" href="forma.html"><small>Далее →</small><span>Форма и переводы</span></a>
+  </nav>
+</main>
+
+<footer class="footer"><div class="footer-in">
+  <div><b>Уильям Шекспир · Сонеты</b><p>154 сонета в стихотворном переводе Николая Гербеля (1880) с английским оригиналом по изданию 1609 года. Оба текста находятся в общественном достоянии. Темы, размер шрифта, закладки и отметки о прочитанном хранятся только в вашем браузере.</p></div>
+  <div><b>Издание</b><a href="index.html">Каталог сонетов</a><a href="sonet-1.html">Начать чтение</a><a href="index.html#zakladki">Закладки</a></div>
+  <div><b>Справка</b><a href="o-sonetah.html">О книге</a><a href="adresaty.html">Адресаты и герои</a><a href="forma.html">Форма и переводы</a></div>
+</div></footer>
+<button class="to-top" aria-label="Наверх"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script src="assets/reader.js"></script>
+</body>
+</html>
