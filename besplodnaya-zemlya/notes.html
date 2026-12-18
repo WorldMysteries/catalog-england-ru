@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Примечания и комментарии — Бесплодная земля</title>
+    <meta name="description" content="Полный свод авторских заметок Т. С. Элиота (1922) и редакционных примечаний ко всем пяти частям поэмы «Бесплодная земля»." />
+    <script>try{var t=localStorage.getItem('wl_theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/notes-data.js" defer></script>
+    <script src="js/reader.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="brand-mark">Бесплодная земля</a>
+        <nav class="main-nav" aria-label="Основная навигация">
+          <a href="index.html" class="nav-link">Оглавление</a>
+          <a href="notes.html" class="nav-link active">Примечания</a>
+          <a href="themes.html" class="nav-link">Путеводитель</a>
+          <a href="glossary.html" class="nav-link">Словарь</a>
+          <a href="author.html" class="nav-link">Об авторе</a>
+        </nav>
+        <div class="header-actions">
+          <a href="part-1.html" class="btn-primary">Читать</a>
+          <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Открыть меню">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <nav class="mobile-nav-list" aria-label="Мобильное меню">
+        <a href="index.html">Оглавление</a>
+        <a href="notes.html" class="active">Примечания</a>
+        <a href="themes.html">Путеводитель</a>
+        <a href="glossary.html">Словарь</a>
+        <a href="author.html">Об авторе</a>
+        <span class="mobile-nav-section-label">Части поэмы</span>
+        <a href="part-1.html">I. Погребение мертвого</a>
+        <a href="part-2.html">II. Игра в шахматы</a>
+        <a href="part-3.html">III. Огненная проповедь</a>
+        <a href="part-4.html">IV. Смерть от воды</a>
+        <a href="part-5.html">V. Что сказал гром</a>
+      </nav>
+    </div>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <p class="page-kicker">Справочный аппарат издания</p>
+          <h1 class="page-title">Примечания и комментарии</h1>
+          <p class="page-lead">
+            Когда в декабре 1922 года поэма вышла отдельной книгой, Т. С. Элиот добавил в конец краткие примечания — отчасти чтобы прояснить источники, отчасти чтобы заполнить оставшиеся страницы. Ниже собраны пересказы авторских заметок и пояснения редакции с удобным поиском и фильтром по частям.
+          </p>
+        </div>
+      </section>
+
+      <section class="container" style="padding-bottom: 72px;">
+        <div class="filter-bar">
+          <div class="segmented" role="group" aria-label="Фильтр по частям">
+            <button type="button" class="seg-btn active" data-notes-part="all">Все</button>
+            <button type="button" class="seg-btn" data-notes-part="1">Часть I</button>
+            <button type="button" class="seg-btn" data-notes-part="2">Часть II</button>
+            <button type="button" class="seg-btn" data-notes-part="3">Часть III</button>
+            <button type="button" class="seg-btn" data-notes-part="4">Часть IV</button>
+            <button type="button" class="seg-btn" data-notes-part="5">Часть V</button>
+          </div>
+          <input type="search" id="notes-search" class="search-input" placeholder="Поиск по имени, автору или строке..." aria-label="Поиск по примечаниям" />
+        </div>
+
+        <div class="notes-list" id="notes-list"></div>
+        <p class="empty-state" id="notes-empty">По вашему запросу примечаний не найдено.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <p class="footer-brand">Бесплодная земля</p>
+          <p class="footer-copy">Читательское издание поэмы Томаса Стернза Элиота (1922).</p>
+        </div>
+        <div>
+          <p class="footer-col-title">Части поэмы</p>
+          <ul class="footer-links">
+            <li><a href="part-1.html">I. Погребение мертвого</a></li>
+            <li><a href="part-2.html">II. Игра в шахматы</a></li>
+            <li><a href="part-3.html">III. Огненная проповедь</a></li>
+            <li><a href="part-4.html">IV. Смерть от воды</a></li>
+            <li><a href="part-5.html">V. Что сказал гром</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-col-title">Издание</p>
+          <ul class="footer-links">
+            <li><a href="notes.html">Примечания и комментарии</a></li>
+            <li><a href="themes.html">Путеводитель по мотивам</a></li>
+            <li><a href="glossary.html">Словарь цитат и имён</a></li>
+            <li><a href="author.html">Т. С. Элиот и 1922 год</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

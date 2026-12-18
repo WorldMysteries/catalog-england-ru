@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Часть II. Игра в шахматы — Бесплодная земля</title>
+    <meta name="description" content="Вторая часть поэмы Т. С. Элиота «Бесплодная земля» — «Игра в шахматы» (строки 77–172) с параллельным оригиналом 1922 года и примечаниями." />
+    <script>try{var t=localStorage.getItem('wl_theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/notes-data.js" defer></script>
+    <script src="js/reader.js" defer></script>
+  </head>
+  <body class="mode-ru">
+    <div class="reading-progress" aria-hidden="true"><div class="reading-progress-fill" id="progress-fill"></div></div>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="brand-mark">Бесплодная земля</a>
+        <nav class="main-nav" aria-label="Основная навигация">
+          <a href="index.html" class="nav-link">Оглавление</a>
+          <a href="notes.html" class="nav-link">Примечания</a>
+          <a href="themes.html" class="nav-link">Путеводитель</a>
+          <a href="glossary.html" class="nav-link">Словарь</a>
+          <a href="author.html" class="nav-link">Об авторе</a>
+        </nav>
+        <div class="header-actions">
+          <a href="part-3.html" class="btn-primary">Часть III</a>
+          <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Открыть меню">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <nav class="mobile-nav-list" aria-label="Мобильное меню">
+        <a href="index.html">Оглавление</a>
+        <a href="notes.html">Примечания</a>
+        <a href="themes.html">Путеводитель</a>
+        <a href="glossary.html">Словарь</a>
+        <a href="author.html">Об авторе</a>
+        <span class="mobile-nav-section-label">Части поэмы</span>
+        <a href="part-1.html">I. Погребение мертвого</a>
+        <a href="part-2.html" class="active">II. Игра в шахматы</a>
+        <a href="part-3.html">III. Огненная проповедь</a>
+        <a href="part-4.html">IV. Смерть от воды</a>
+        <a href="part-5.html">V. Что сказал гром</a>
+      </nav>
+    </div>
+
+    <div class="reader-toolbar-wrap">
+      <div class="reader-toolbar" role="region" aria-label="Настройки чтения">
+        <div class="toolbar-group">
+          <div class="segmented" role="group" aria-label="Язык текста">
+            <button type="button" class="seg-btn active" data-set-mode="ru" aria-pressed="true">Русский</button>
+            <button type="button" class="seg-btn" data-set-mode="parallel" aria-pressed="false">Параллельно</button>
+            <button type="button" class="seg-btn" data-set-mode="en" aria-pressed="false">Оригинал</button>
+          </div>
+        </div>
+        <div class="toolbar-group">
+          <button type="button" class="tool-btn tool-btn-square" id="font-dec" aria-label="Уменьшить шрифт">A−</button>
+          <span class="size-readout" id="size-readout">2/4</span>
+          <button type="button" class="tool-btn tool-btn-square" id="font-inc" aria-label="Увеличить шрифт">A+</button>
+          <button type="button" class="tool-btn active" id="toggle-lines" aria-pressed="true">Строки</button>
+          <button type="button" class="tool-btn active" id="toggle-notes" aria-pressed="true">Сноски</button>
+          <div class="segmented" role="group" aria-label="Тема страницы">
+            <button type="button" class="seg-btn active" data-set-theme="paper" aria-pressed="true">Бумага</button>
+            <button type="button" class="seg-btn" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+            <button type="button" class="seg-btn" data-set-theme="night" aria-pressed="false">Ночь</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <main>
+      <header class="chapter-header">
+        <p class="chapter-roman">Часть II</p>
+        <h1 class="chapter-title">Игра в шахматы</h1>
+        <p class="chapter-subtitle-en">A Game of Chess</p>
+        <p class="chapter-meta">Строки 77–172 · около 5 минут чтения · 4 примечания</p>
+      </header>
+
+      <figure class="chapter-plate">
+        <div class="plate-frame" style="border: none; background: transparent;">
+          <img src="src/assets/images/plate_part2_chess_1797610995190.jpg" alt="Гравюра: мраморный камин, зеркало, семисвечник и шахматная доска в тихой комнате" data-fallback="true" />
+          <div class="plate-fallback">Иллюстрация к части II · «Игра в шахматы»</div>
+        </div>
+        <figcaption class="plate-caption">К строкам 77–97 и 135–138: будуар, канделябр и партия без слов</figcaption>
+      </figure>
+
+      <div class="reading-stage">
+        <article class="poem-body" aria-label="Текст части II">
+          <div class="parallel-header" aria-hidden="true">
+            <span>Русский текст (новый перевод)</span>
+            <span>Оригинал (1922)</span>
+          </div>
+
+          <!-- Строфа 1: строки 77-93 -->
+          <section class="stanza" id="p2-s1">
+            <button type="button" class="stanza-bookmark" data-bookmark-label="строки 77–93" aria-label="Поставить закладку на строки 77–93" aria-pressed="false" title="Сохранить закладку">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 4h12v16l-6-4-6 4V4z"></path></svg>
+            </button>
+            <div class="stanza-grid">
+              <div class="lang-ru">
+                <p class="poem-line"><span class="line-num">77</span><span class="line-text line-dropcap">Кресло, где сидела она, точно сияющий трон,<button type="button" class="fn-ref" data-note-id="n10" aria-expanded="false">1</button></span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Горело на мраморе, где зеркало</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">В стойках, увенчанных лозой и плодами,</span></p>
+                <p class="poem-line"><span class="line-num">80</span><span class="line-text">Из-за которых выглядывал золотой Амур</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">(Другой же крылом закрывал глаза),</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Удваивало пламя семисвечного канделябра,</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Отбрасывая свет на стол, навстречу ему</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Поднималось сияние её самоцветов,</span></p>
+                <p class="poem-line"><span class="line-num">85</span><span class="line-text">Что льются обильно из атласных ларцов;</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">В откупоренных склянках из слоновой кости и цветного стекла</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Таились её диковинные пряные духи —</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Мази, порошки и жидкости — смущая,</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Дурманя и топя рассудок в ароматах;</span></p>
+                <p class="poem-line"><span class="line-num">90</span><span class="line-text">Сквозняк, освежавший окно,</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Вздымал их кверху, вытягивал</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Длинные языки свечного огня и гнал</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Дым к кессонам, мутя узор потолка.</span></p>
+              </div>
+              <div class="lang-en" lang="en">
+                <p class="poem-line"><span class="line-num">77</span><span class="line-text">The Chair she sat in, like a burnished throne,</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Glowed on the marble, where the glass</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Held up by standards wrought with fruited vines</span></p>
+                <p class="poem-line"><span class="line-num">80</span><span class="line-text">From which a golden Cupidon peeped out</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">(Another hid his eyes behind his wing)</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Doubled the flames of sevenbranched candelabra</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Reflecting light upon the table as</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">The glitter of her jewels rose to meet it,</span></p>
+                <p class="poem-line"><span class="line-num">85</span><span class="line-text">From satin cases poured in rich profusion;</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">In vials of ivory and coloured glass</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Unstoppered, lurked her strange synthetic perfumes,</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Unguent, powdered, or liquid—troubled, confused</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">And drowned the sense in odours; stirred by the air</span></p>
+                <p class="poem-line"><span class="line-num">90</span><span class="line-text">That freshened from the window, these ascended</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">In fattening the prolonged candle-flames,</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Flung their smoke into the laquearia,</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Stirring the pattern on the coffered ceiling.</span></p>
+              </div>
+            </div>
+            <div class="inline-note-drawer"></div>
+          </section>
+
+          <!-- Строфа 2: строки 94-110 -->
+          <section class="stanza" id="p2-s2">
+            <button type="button" class="stanza-bookmark" data-bookmark-label="строки 94–110" aria-label="Поставить закладку на строки 94–110" aria-pressed="false" title="Сохранить закладку">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 4h12v16l-6-4-6 4V4z"></path></svg>
+            </button>
+            <div class="stanza-grid">
+              <div class="lang-ru">
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Огромный морёный плавник в меди</span></p>
+                <p class="poem-line"><span class="line-num">95</span><span class="line-text">Пылал зелёным и оранжевым огнём в резном камне,</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">И в этом грустном свете плыл резной дельфин.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Над старинным камином, будто из окна,</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Являлась лесная сцена — превращенье Филомелы,<button type="button" class="fn-ref" data-note-id="n11" aria-expanded="false">2</button></span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Так грубо принуждённой диким царём;</span></p>
+                <p class="poem-line"><span class="line-num">100</span><span class="line-text">Но там соловей наполнял всю пустыню</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Нетленным голосом, и крик её всё ещё звенит,</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">И мир всё ещё преследует: «Юг-юг» в глухие уши.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">И прочие иссохшие пни времени</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Тянулись по стенам; замерли, наклонясь,</span></p>
+                <p class="poem-line"><span class="line-num">105</span><span class="line-text">Глядя, как смолкшая комната застыла.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Шаги прошуршали на лестнице.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">В свете огня, под щёткой, её волосы</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Рассыпались искрами,</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Сверкнули словами, и снова замолкли в диком покое.</span></p>
+              </div>
+              <div class="lang-en" lang="en">
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Huge sea-wood fed with copper</span></p>
+                <p class="poem-line"><span class="line-num">95</span><span class="line-text">Burned green and orange, framed by the coloured stone,</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">In which sad light a carvèd dolphin swam.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Above the antique mantel was displayed</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">As though a window gave upon the sylvan scene</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">The change of Philomel, by the barbarous king</span></p>
+                <p class="poem-line"><span class="line-num">100</span><span class="line-text">So rudely forced; yet there the nightingale</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Filled all the desert with inviolable voice</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">And still she cried, and still the world pursues,</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">“Jug Jug” to dirty ears.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">And other withered stumps of time</span></p>
+                <p class="poem-line"><span class="line-num">105</span><span class="line-text">Were told upon the walls; staring forms</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Leaned out, leaning, hushing the room enclosed.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Footsteps shuffled on the stair.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Under the firelight, under the brush, her hair</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Spread out in fiery points</span></p>
+                <p class="poem-line"><span class="line-num">110</span><span class="line-text">Glowed into words, then would be savagely still.</span></p>
+              </div>
+            </div>
+            <div class="inline-note-drawer"></div>
+          </section>
+
+          <!-- Строфа 3: строки 111-138 -->
+          <section class="stanza" id="p2-s3">
+            <button type="button" class="stanza-bookmark" data-bookmark-label="строки 111–138" aria-label="Поставить закладку на строки 111–138" aria-pressed="false" title="Сохранить закладку">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 4h12v16l-6-4-6 4V4z"></path></svg>
+            </button>
+            <div class="stanza-grid">
+              <div class="lang-ru">
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">«Нервы мои сегодня расстроены. Да, расстроены. Побудь со мной.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Поговори со мной. Почему ты всё молчишь? Говори же.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">О чём ты думаешь? О чём? О чём?</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Я никогда не знаю, о чём ты думаешь. Думай!»</span></p>
+                <p class="poem-line"><span class="line-num">115</span><span class="line-text">Я думаю, мы в крысином переулке,<button type="button" class="fn-ref" data-note-id="n12" aria-expanded="false">3</button></span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Где мертвецы утратили свои кости.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">«Что это за шум?»</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text line-indent-2">Ветер под дверью.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">«А что это за шум теперь? Что делает ветер?»</span></p>
+                <p class="poem-line"><span class="line-num">120</span><span class="line-text line-indent-2">Ничего, опять ничего.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">«Ты ничего не знаешь? Ничего не видишь? Ничего</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Не помнишь?»</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text line-indent-1">Я помню</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Жемчужины вместо глаз его.</span></p>
+                <p class="poem-line"><span class="line-num">125</span><span class="line-text">«Ты жив или нет? Есть ли хоть что-то в твоей голове?»</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Но:</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">О, О, О, О, этот шекспировский рэгтайм —</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">До чего изыскан</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">И до чего умён.</span></p>
+                <p class="poem-line"><span class="line-num">130</span><span class="line-text">«Что же мне теперь делать? Что мне делать?»</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Я выйду так, как есть, и пойду по улице</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">С распущенными волосами. «Что мы будем делать завтра?</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Что вообще мы будем делать?»</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text line-indent-1">Горячая вода в десять.</span></p>
+                <p class="poem-line"><span class="line-num">135</span><span class="line-text">И если пойдёт дождь — закрытый автомобиль в четыре.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">И мы сыграем партию в шахматы,</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Нажимая на глаза без век и ожидая</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Стука в дверь.</span></p>
+              </div>
+              <div class="lang-en" lang="en">
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">“My nerves are bad to-night. Yes, bad. Stay with me.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">“Speak to me. Why do you never speak. Speak.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">“What are you thinking of? What thinking? What?</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">“I never know what you are thinking. Think.”</span></p>
+                <p class="poem-line"><span class="line-num">115</span><span class="line-text">I think we are in rats’ alley</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Where the dead men lost their bones.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">“What is that noise?”</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text line-indent-2">The wind under the door.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">“What is that noise now? What is the wind doing?”</span></p>
+                <p class="poem-line"><span class="line-num">120</span><span class="line-text line-indent-2">Nothing again nothing.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text line-indent-2">“Do</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">“You know nothing? Do you see nothing? Do you remember</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">“Nothing?”</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text line-indent-1">I remember</span></p>
+                <p class="poem-line"><span class="line-num">125</span><span class="line-text">Those are pearls that were his eyes.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">“Are you alive, or not? Is there nothing in your head?”</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text line-indent-2">But</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">O O O O that Shakespeherian Rag—</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">It’s so elegant</span></p>
+                <p class="poem-line"><span class="line-num">130</span><span class="line-text">So intelligent</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">“What shall I do now? What shall I do?”</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">“I shall rush out as I am, and walk the street</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">“With my hair down, so. What shall we do to-morrow?</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">“What shall we ever do?”</span></p>
+                <p class="poem-line"><span class="line-num">135</span><span class="line-text line-indent-1">The hot water at ten.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">And if it rains, a closed car at four.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">And we shall play a game of chess,</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Pressing lidless eyes and waiting for a knock upon the door.</span></p>
+              </div>
+            </div>
+            <div class="inline-note-drawer"></div>
+          </section>
+
+          <div class="poem-section-break">В лондонском пабе</div>
+
+          <!-- Строфа 4: строки 139-172 -->
+          <section class="stanza" id="p2-s4">
+            <button type="button" class="stanza-bookmark" data-bookmark-label="строки 139–172" aria-label="Поставить закладку на строки 139–172" aria-pressed="false" title="Сохранить закладку">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 4h12v16l-6-4-6 4V4z"></path></svg>
+            </button>
+            <div class="stanza-grid">
+              <div class="lang-ru">
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Когда муж Лил демобилизовался, я ей сказала —<button type="button" class="fn-ref" data-note-id="n13" aria-expanded="false">4</button></span></p>
+                <p class="poem-line"><span class="line-num">140</span><span class="line-text">Уж я не стеснялась, так прямо ей и сказала:</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">ПОРА, ПОЖАЛУЙСТА, ПОРА.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Раз Альберт возвращается, наведи-ка лоск.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Он спросит, куда делись деньги, что он тебе дал</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">На новые зубы. Дал ведь, я сама была рядом.</span></p>
+                <p class="poem-line"><span class="line-num">145</span><span class="line-text">Вырви все, Лил, и вставь себе приличные,</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Сказал он, клянусь, видеть тебя не могу.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">И я не могу, говорю я, подумай о бедном Альберте,</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Четыре года в армии, он хочет повеселиться,</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">А если ты не дашь, найдутся другие, говорю.</span></p>
+                <p class="poem-line"><span class="line-num">150</span><span class="line-text">Ах так? сказала она. Вроде того, говорю.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Тогда буду знать, кого благодарить, и глянула на меня зло.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">ПОРА, ПОЖАЛУЙСТА, ПОРА.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Коли тебе не нравится, можешь и не терпеть, сказала я.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Другие подхватят, если ты не сумеешь.</span></p>
+                <p class="poem-line"><span class="line-num">155</span><span class="line-text">Но если Альберт сбежит — не говори, что я не предупреждала.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Тебе бы стыдиться, говорю, выглядеть такой старой.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">(А ей ведь всего тридцать один.)</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Не могу ничего поделать, сказала она, вытянув лицо,</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Это те пилюли, что я брала, чтобы избавиться, говорит.</span></p>
+                <p class="poem-line"><span class="line-num">160</span><span class="line-text">(У неё уже было пятеро, и чуть не умерла на последнем, Джордже.)</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Аптекарь твердил, всё пройдёт, но я уж не та.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Вот дурочка ты, говорю я.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">И если Альберт не отстанет, так и выйдет, говорю:</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Зачем выходила замуж, коли не хотела детей?</span></p>
+                <p class="poem-line"><span class="line-num">165</span><span class="line-text">ПОРА, ПОЖАЛУЙСТА, ПОРА.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Ну, в то воскресенье Альберт был дома, они запекли окорок</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">И позвали меня к обеду, пока он горяч —</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">ПОРА, ПОЖАЛУЙСТА, ПОРА.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">ПОРА, ПОЖАЛУЙСТА, ПОРА.</span></p>
+                <p class="poem-line"><span class="line-num">170</span><span class="line-text">Доброй ночи, Билл. Доброй ночи, Лу. Доброй ночи, Мэй. Доброй ночи.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Та-та. Доброй ночи. Доброй ночи.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Доброй ночи, дамы, доброй ночи, милые дамы, доброй ночи, доброй ночи.</span></p>
+              </div>
+              <div class="lang-en" lang="en">
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">When Lil’s husband got demobbed, I said—</span></p>
+                <p class="poem-line"><span class="line-num">140</span><span class="line-text">I didn’t mince my words, I said to her myself,</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">HURRY UP PLEASE ITS TIME</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Now Albert’s coming back, make yourself a bit smart.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">He’ll want to know what you done with that money he gave you</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">To get yourself some teeth. He did, I was there.</span></p>
+                <p class="poem-line"><span class="line-num">145</span><span class="line-text">You have them all out, Lil, and get a nice set,</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">He said, I swear, I can’t bear to look at you.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">And no more can’t I, I said, and think of poor Albert,</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">He’s been in the army four years, he wants a good time,</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">And if you don’t give it him, there’s others will, I said.</span></p>
+                <p class="poem-line"><span class="line-num">150</span><span class="line-text">Oh is there, she said. Something o’ that, I said.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Then I’ll know who to thank, she said, and give me a straight look.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">HURRY UP PLEASE ITS TIME</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">If you don’t like it you can get on with it, I said.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Others can pick and choose if you can’t.</span></p>
+                <p class="poem-line"><span class="line-num">155</span><span class="line-text">But if Albert makes off, it won’t be for lack of telling.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">You ought to be ashamed, I said, to look so antique.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">(And her only thirty-one.)</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">I can’t help it, she said, pulling a long face,</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">It’s them pills I took, to bring it off, she said.</span></p>
+                <p class="poem-line"><span class="line-num">160</span><span class="line-text">(She’s had five already, and nearly died of young George.)</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">The chemist said it would be all right, but I’ve never been the same.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">You are a proper fool, I said.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Well, if Albert won’t leave you alone, there it is, I said,</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">What you get married for if you don’t want children?</span></p>
+                <p class="poem-line"><span class="line-num">165</span><span class="line-text">HURRY UP PLEASE ITS TIME</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Well, that Sunday Albert was home, they had a hot gammon,</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">And they asked me in to dinner, to get the beauty of it hot—</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">HURRY UP PLEASE ITS TIME</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">HURRY UP PLEASE ITS TIME</span></p>
+                <p class="poem-line"><span class="line-num">170</span><span class="line-text">Goonight Bill. Goonight Lou. Goonight May. Goonight.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Ta ta. Goonight. Goonight.</span></p>
+                <p class="poem-line"><span class="line-num"></span><span class="line-text">Good night, ladies, good night, sweet ladies, good night, good night.</span></p>
+              </div>
+            </div>
+            <div class="inline-note-drawer"></div>
+          </section>
+        </article>
+
+        <aside class="margin-rail" aria-label="Примечания на полях">
+          <h3 class="margin-rail-heading">Примечания к части II</h3>
+          <div id="margin-active-note" hidden></div>
+          <p class="margin-empty" id="margin-empty">Нажмите на цифру сноски в тексте или выберите тему ниже, чтобы открыть комментарий на полях.</p>
+          <div class="margin-chapter-notes">
+            <ul class="margin-quick-list">
+              <li><button type="button" class="margin-quick-btn" data-note-id="n10"><span>1</span>Кресло и баржа Клеопатры</button></li>
+              <li><button type="button" class="margin-quick-btn" data-note-id="n11"><span>2</span>Превращение Филомелы</button></li>
+              <li><button type="button" class="margin-quick-btn" data-note-id="n12"><span>3</span>«Игра в шахматы» Мидлтона</button></li>
+              <li><button type="button" class="margin-quick-btn" data-note-id="n13"><span>4</span>Лондонский паб и Офелия</button></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+
+      <div class="chapter-pager-wrap">
+        <div class="chapter-end-mark">Конец части II</div>
+        <div class="chapter-footer-actions">
+          <span>Навигация: ← и → на клавиатуре</span>
+          <button type="button" class="tool-btn" id="mark-read-btn">Отметить часть прочитанной</button>
+        </div>
+        <nav class="chapter-pager" aria-label="Переход между частями">
+          <a href="part-1.html" class="pager-link prev">
+            <span class="pager-dir">← Назад</span>
+            <span class="pager-title">I. Погребение мертвого</span>
+            <span class="pager-sub">The Burial of the Dead · стр. 1–76</span>
+          </a>
+          <a href="part-3.html" class="pager-link next">
+            <span class="pager-dir">Далее →</span>
+            <span class="pager-title">III. Огненная проповедь</span>
+            <span class="pager-sub">The Fire Sermon · стр. 173–311</span>
+          </a>
+        </nav>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <p class="footer-brand">Бесплодная земля</p>
+          <p class="footer-copy">Читательское издание поэмы Томаса Стернза Элиота (1922).</p>
+        </div>
+        <div>
+          <p class="footer-col-title">Части поэмы</p>
+          <ul class="footer-links">
+            <li><a href="part-1.html">I. Погребение мертвого</a></li>
+            <li><a href="part-2.html">II. Игра в шахматы</a></li>
+            <li><a href="part-3.html">III. Огненная проповедь</a></li>
+            <li><a href="part-4.html">IV. Смерть от воды</a></li>
+            <li><a href="part-5.html">V. Что сказал гром</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-col-title">Издание</p>
+          <ul class="footer-links">
+            <li><a href="notes.html">Примечания и комментарии</a></li>
+            <li><a href="themes.html">Путеводитель по мотивам</a></li>
+            <li><a href="glossary.html">Словарь цитат и имён</a></li>
+            <li><a href="author.html">Т. С. Элиот и 1922 год</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
