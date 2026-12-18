@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сонет CXXVI (126) — «О, мальчик, в власти чьей — как это каждый знает» — Уильям Шекспир</title>
+<meta name="description" content="Уильям Шекспир, сонет 126: «O thou, my lovely boy, who in thy power». Перевод Н. Гербеля и английский оригинал.">
+<meta name="theme-color" content="#f7f3ea">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%238b2c2c'/><text x='32' y='45' font-family='Georgia,serif' font-size='38' text-anchor='middle' fill='%23fff' font-style='italic'>S</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var s=JSON.parse(localStorage.getItem('shk-sonnets:settings')||'{}');document.documentElement.setAttribute('data-theme',s.theme||'light');if(s.size)document.documentElement.style.setProperty('--fs',s.size+'px')}catch(e){}</script>
+</head>
+<body data-page="sonnet" data-n="126">
+
+<div class="progress"><span></span></div>
+<header class="topbar"><div class="topbar-in">
+  <button class="tbtn" data-drawer aria-label="Оглавление"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span class="lbl">Оглавление</span></button>
+  <a class="brand" href="index.html"><span>Сонеты <span class="mark">Шекспира</span></span><small>1609</small></a>
+  <div class="spacer"></div>
+  <div class="tools">
+    <button class="tbtn" id="bmBtn" aria-pressed="false" title="Закладка (B)"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path fill="none" d="M6 3.5h12v17l-6-4.2-6 4.2z"/></svg><span class="lbl">Закладка</span></button>
+    <button class="tbtn" id="copyBtn" title="Скопировать текст"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg><span class="lbl">Копировать</span></button>
+    <a class="tbtn" href="#" data-random title="Случайный сонет"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1" fill="currentColor"/><circle cx="15" cy="15" r="1" fill="currentColor"/><circle cx="15" cy="9" r="1" fill="currentColor"/><circle cx="9" cy="15" r="1" fill="currentColor"/></svg><span class="lbl">Наугад</span></a>
+    <button class="tbtn" id="panelBtn" aria-expanded="false" title="Настройки чтения"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18 8 6l5 12M4.8 14h6.4M15 18l3.5-8 3.5 8M16 15.5h5"/></svg><span class="lbl">Вид</span></button>
+  </div>
+</div></header>
+
+<div class="panel" id="panel" role="dialog" aria-label="Настройки чтения">
+  <div class="row"><h4>Тема оформления</h4>
+    <div class="seg">
+      <button data-set="theme" data-val="light"><span class="swatch" style="background:#fffdf7"></span>Светлая</button>
+      <button data-set="theme" data-val="sepia"><span class="swatch" style="background:#f1e4c8"></span>Сепия</button>
+      <button data-set="theme" data-val="dark"><span class="swatch" style="background:#1f1c16"></span>Тёмная</button>
+    </div></div>
+  <div class="row"><h4>Размер шрифта</h4>
+    <div class="size-row"><button data-size="-1" aria-label="Меньше">A−</button><output id="sizeOut">20 px</output><button data-size="1" aria-label="Больше">A+</button></div></div>
+  <div class="row"><h4>Текст</h4>
+    <div class="seg">
+      <button data-set="mode" data-val="ru">Перевод</button>
+      <button data-set="mode" data-val="en">Оригинал</button>
+      <button data-set="mode" data-val="both">Рядом</button>
+    </div></div>
+  <div class="row"><h4>Нумерация строк</h4>
+    <div class="seg"><button data-set="nums" data-val="false">Скрыть</button><button data-set="nums" data-val="true">Показать</button></div></div>
+  <div class="row kbd-hint">
+    <kbd>←</kbd> <kbd>→</kbd> соседние сонеты · <kbd>B</kbd> закладка · <kbd>O</kbd> язык · <kbd>N</kbd> номера строк<br>
+    <kbd>C</kbd> оглавление · <kbd>T</kbd> тема · <kbd>+</kbd>/<kbd>−</kbd> шрифт
+  </div>
+</div>
+
+<div class="drawer-bg" id="drawerBg"></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Оглавление">
+  <div class="drawer-head"><strong>Оглавление</strong><button class="tbtn" data-drawer aria-label="Закрыть">✕</button></div>
+  <div class="drawer-body">
+    <h5>Издание</h5>
+    <nav class="drawer-links">
+      <a href="index.html">Главная и каталог</a>
+      <a href="o-sonetah.html">О книге: история «Сонетов»</a>
+      <a href="adresaty.html">Адресаты и герои</a>
+      <a href="forma.html">Форма сонета и переводы</a>
+      <a href="index.html#zakladki">Мои закладки</a>
+    </nav>
+    <p id="drawerStat" style="font-size:12px;color:var(--ink-3);margin:14px 0 0"></p>
+    <div id="drawerGrid"></div>
+    <div class="legend"><span><i style="background:var(--accent)"></i>текущий</span><span><i style="background:var(--bg-2)"></i>прочитан</span><span><i style="background:var(--accent-2);border-radius:50%"></i>закладка</span></div>
+  </div>
+</aside>
+<main class="reader">
+  <nav class="crumbs" aria-label="Навигация"><a href="index.html">Сонеты</a><span>/</span><a href="index.html#cycle-vernost">Друг: охлаждение и верность</a><span>/</span>Сонет 126</nav>
+  <article class="sheet">
+    <header class="sheet-head">
+      <a class="cycle-tag" href="index.html#cycle-vernost">LXXXVII–CXXVI · Друг: охлаждение и верность</a>
+      <div class="roman" aria-hidden="true">CXXVI</div>
+      <h1><span class="sr-only">Сонет 126. </span>O thou, my lovely boy, who in thy power</h1>
+      <svg class="ornament" viewBox="0 0 120 14" fill="none" stroke="currentColor" stroke-width="1"><path d="M0 7h46M74 7h46"/><path d="M60 1c4 3 4 9 0 12-4-3-4-9 0-12z" fill="currentColor"/><circle cx="52" cy="7" r="1.6" fill="currentColor"/><circle cx="68" cy="7" r="1.6" fill="currentColor"/></svg>
+    </header>
+    <div class="poems" data-mode="ru">
+      <div class="poem ru" lang="ru"><div class="lang">Перевод Н. В. Гербеля</div><p class="stanza"><span class="ln" data-t="О, мальчик, в власти чьей — как это каждый знает —"><span class="no">1</span>О, мальчик, в власти чьей — как это каждый знает —</span><span class="ln" data-t="И зеркало любви, и Времени коса,"><span class="no">2</span>И зеркало любви, и Времени коса,</span><span class="ln" data-t="Ты все растешь, тогда как сверстников краса,"><span class="no">3</span>Ты все растешь, тогда как сверстников краса,</span><span class="ln" data-t="Тускнея с каждым днем, все больше увядает."><span class="no">4</span>Тускнея с каждым днем, все больше увядает.</span></p>
+<p class="stanza"><span class="ln" data-t="Когда природа — царь живущего всего —"><span class="no">5</span>Когда природа — царь живущего всего —</span><span class="ln" data-t="Тебя в пути своем удерживает властно,"><span class="no">6</span>Тебя в пути своем удерживает властно,</span><span class="ln" data-t="То делает она все это для того,"><span class="no">7</span>То делает она все это для того,</span><span class="ln" data-t="Чтоб Время знало, что спешит оно напрасно."><span class="no">8</span>Чтоб Время знало, что спешит оно напрасно.</span></p>
+<p class="stanza"><span class="ln" data-t="О, бойся ты ее, способную сгубить"><span class="no">9</span>О, бойся ты ее, способную сгубить</span><span class="ln" data-t="И задержать в пути, а не с любовью встретить,"><span class="no">10</span>И задержать в пути, а не с любовью встретить,</span><span class="ln" data-t="Но на призыв ее придется все ж ответить,"><span class="no">11</span>Но на призыв ее придется все ж ответить,</span><span class="ln" data-t="Она ж должна свое подобье сотворитьИ в подлиннике здесь недостает двух стихов. — Прим. Н. В. Гербеля.."><span class="no">12</span>Она ж должна свое подобье сотворитьИ в подлиннике здесь недостает двух стихов. — Прим. Н. В. Гербеля..</span></p></div>
+      <div class="poem en" lang="en"><div class="lang">Оригинал · 1609</div><p class="stanza"><span class="ln" data-t="O thou, my lovely boy, who in thy power"><span class="no">1</span>O thou, my lovely boy, who in thy power</span><span class="ln" data-t="Dost hold Time’s fickle glass, his fickle hour;"><span class="no">2</span>Dost hold Time’s fickle glass, his fickle hour;</span></p>
+<p class="stanza"><span class="ln" data-t="Who hast by waning grown, and therein show’st"><span class="no">3</span>Who hast by waning grown, and therein show’st</span><span class="ln" data-t="Thy lovers withering, as thy sweet self grow’st."><span class="no">4</span>Thy lovers withering, as thy sweet self grow’st.</span></p>
+<p class="stanza"><span class="ln" data-t="If Nature, sovereign mistress over wrack,"><span class="no">5</span>If Nature, sovereign mistress over wrack,</span><span class="ln" data-t="As thou goest onwards, still will pluck thee back,"><span class="no">6</span>As thou goest onwards, still will pluck thee back,</span></p>
+<p class="stanza"><span class="ln" data-t="She keeps thee to this purpose, that her skill"><span class="no">7</span>She keeps thee to this purpose, that her skill</span><span class="ln" data-t="May time disgrace and wretched minutes kill."><span class="no">8</span>May time disgrace and wretched minutes kill.</span></p>
+<p class="stanza"><span class="ln" data-t="Yet fear her, O thou minion of her pleasure!"><span class="no">9</span>Yet fear her, O thou minion of her pleasure!</span><span class="ln" data-t="She may detain, but not still keep, her treasure:"><span class="no">10</span>She may detain, but not still keep, her treasure:</span></p>
+<p class="stanza"><span class="ln" data-t="Her audit (though delayed) answered must be,"><span class="no">11</span>Her audit (though delayed) answered must be,</span><span class="ln" data-t="And her quietus is to render thee."><span class="no">12</span>And her quietus is to render thee.</span></p></div>
+    </div>
+    <footer class="sheet-foot">
+      <span>Сонет <b>126</b> из 154</span>
+      <span>Цикл: <b>Друг: охлаждение и верность</b></span>
+      <span>Строк в оригинале: <b>12</b></span>
+      <span>Рифмовка: <b>aa bb cc dd ee ff</b></span>
+    </footer>
+  </article>
+  <aside class="note"><h3>Комментарий</h3><p>Завершение цикла к Другу. Это не сонет, а шесть рифмованных двустиший; в кварто 1609 года после 12-й строки напечатаны две пустые пары скобок — словно отмеряя недостающие строки. Природа может лишь отсрочить расплату с Временем.</p></aside>
+  <nav class="pager" aria-label="Соседние сонеты">
+    <a class="prev" href="sonet-125.html" rel="prev"><small>← Сонет CXXV</small><span>Скажи, к чему носить мне внешние отличья</span></a>
+    <a class="mid" href="#" data-drawer onclick="return false">126 / 154</a>
+    <a class="next" href="sonet-127.html" rel="next"><small>Сонет CXXVII →</small><span>Кто б черное посмел прекрасным встарь считать</span></a>
+  </nav>
+</main>
+
+<footer class="footer"><div class="footer-in">
+  <div><b>Уильям Шекспир · Сонеты</b><p>154 сонета в стихотворном переводе Николая Гербеля (1880) с английским оригиналом по изданию 1609 года. Оба текста находятся в общественном достоянии. Темы, размер шрифта, закладки и отметки о прочитанном хранятся только в вашем браузере.</p></div>
+  <div><b>Издание</b><a href="index.html">Каталог сонетов</a><a href="sonet-1.html">Начать чтение</a><a href="index.html#zakladki">Закладки</a></div>
+  <div><b>Справка</b><a href="o-sonetah.html">О книге</a><a href="adresaty.html">Адресаты и герои</a><a href="forma.html">Форма и переводы</a></div>
+</div></footer>
+<button class="to-top" aria-label="Наверх"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script src="assets/reader.js"></script>
+</body>
+</html>

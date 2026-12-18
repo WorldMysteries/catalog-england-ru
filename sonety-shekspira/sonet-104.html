@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сонет CIV (104) — «Ты для меня, мой друг, не можешь быть стара» — Уильям Шекспир</title>
+<meta name="description" content="Уильям Шекспир, сонет 104: «To me, fair friend, you never can be old». Перевод Н. Гербеля и английский оригинал.">
+<meta name="theme-color" content="#f7f3ea">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%238b2c2c'/><text x='32' y='45' font-family='Georgia,serif' font-size='38' text-anchor='middle' fill='%23fff' font-style='italic'>S</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var s=JSON.parse(localStorage.getItem('shk-sonnets:settings')||'{}');document.documentElement.setAttribute('data-theme',s.theme||'light');if(s.size)document.documentElement.style.setProperty('--fs',s.size+'px')}catch(e){}</script>
+</head>
+<body data-page="sonnet" data-n="104">
+
+<div class="progress"><span></span></div>
+<header class="topbar"><div class="topbar-in">
+  <button class="tbtn" data-drawer aria-label="Оглавление"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span class="lbl">Оглавление</span></button>
+  <a class="brand" href="index.html"><span>Сонеты <span class="mark">Шекспира</span></span><small>1609</small></a>
+  <div class="spacer"></div>
+  <div class="tools">
+    <button class="tbtn" id="bmBtn" aria-pressed="false" title="Закладка (B)"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path fill="none" d="M6 3.5h12v17l-6-4.2-6 4.2z"/></svg><span class="lbl">Закладка</span></button>
+    <button class="tbtn" id="copyBtn" title="Скопировать текст"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg><span class="lbl">Копировать</span></button>
+    <a class="tbtn" href="#" data-random title="Случайный сонет"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1" fill="currentColor"/><circle cx="15" cy="15" r="1" fill="currentColor"/><circle cx="15" cy="9" r="1" fill="currentColor"/><circle cx="9" cy="15" r="1" fill="currentColor"/></svg><span class="lbl">Наугад</span></a>
+    <button class="tbtn" id="panelBtn" aria-expanded="false" title="Настройки чтения"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18 8 6l5 12M4.8 14h6.4M15 18l3.5-8 3.5 8M16 15.5h5"/></svg><span class="lbl">Вид</span></button>
+  </div>
+</div></header>
+
+<div class="panel" id="panel" role="dialog" aria-label="Настройки чтения">
+  <div class="row"><h4>Тема оформления</h4>
+    <div class="seg">
+      <button data-set="theme" data-val="light"><span class="swatch" style="background:#fffdf7"></span>Светлая</button>
+      <button data-set="theme" data-val="sepia"><span class="swatch" style="background:#f1e4c8"></span>Сепия</button>
+      <button data-set="theme" data-val="dark"><span class="swatch" style="background:#1f1c16"></span>Тёмная</button>
+    </div></div>
+  <div class="row"><h4>Размер шрифта</h4>
+    <div class="size-row"><button data-size="-1" aria-label="Меньше">A−</button><output id="sizeOut">20 px</output><button data-size="1" aria-label="Больше">A+</button></div></div>
+  <div class="row"><h4>Текст</h4>
+    <div class="seg">
+      <button data-set="mode" data-val="ru">Перевод</button>
+      <button data-set="mode" data-val="en">Оригинал</button>
+      <button data-set="mode" data-val="both">Рядом</button>
+    </div></div>
+  <div class="row"><h4>Нумерация строк</h4>
+    <div class="seg"><button data-set="nums" data-val="false">Скрыть</button><button data-set="nums" data-val="true">Показать</button></div></div>
+  <div class="row kbd-hint">
+    <kbd>←</kbd> <kbd>→</kbd> соседние сонеты · <kbd>B</kbd> закладка · <kbd>O</kbd> язык · <kbd>N</kbd> номера строк<br>
+    <kbd>C</kbd> оглавление · <kbd>T</kbd> тема · <kbd>+</kbd>/<kbd>−</kbd> шрифт
+  </div>
+</div>
+
+<div class="drawer-bg" id="drawerBg"></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Оглавление">
+  <div class="drawer-head"><strong>Оглавление</strong><button class="tbtn" data-drawer aria-label="Закрыть">✕</button></div>
+  <div class="drawer-body">
+    <h5>Издание</h5>
+    <nav class="drawer-links">
+      <a href="index.html">Главная и каталог</a>
+      <a href="o-sonetah.html">О книге: история «Сонетов»</a>
+      <a href="adresaty.html">Адресаты и герои</a>
+      <a href="forma.html">Форма сонета и переводы</a>
+      <a href="index.html#zakladki">Мои закладки</a>
+    </nav>
+    <p id="drawerStat" style="font-size:12px;color:var(--ink-3);margin:14px 0 0"></p>
+    <div id="drawerGrid"></div>
+    <div class="legend"><span><i style="background:var(--accent)"></i>текущий</span><span><i style="background:var(--bg-2)"></i>прочитан</span><span><i style="background:var(--accent-2);border-radius:50%"></i>закладка</span></div>
+  </div>
+</aside>
+<main class="reader">
+  <nav class="crumbs" aria-label="Навигация"><a href="index.html">Сонеты</a><span>/</span><a href="index.html#cycle-vernost">Друг: охлаждение и верность</a><span>/</span>Сонет 104</nav>
+  <article class="sheet">
+    <header class="sheet-head">
+      <a class="cycle-tag" href="index.html#cycle-vernost">LXXXVII–CXXVI · Друг: охлаждение и верность</a>
+      <div class="roman" aria-hidden="true">CIV</div>
+      <h1><span class="sr-only">Сонет 104. </span>To me, fair friend, you never can be old</h1>
+      <svg class="ornament" viewBox="0 0 120 14" fill="none" stroke="currentColor" stroke-width="1"><path d="M0 7h46M74 7h46"/><path d="M60 1c4 3 4 9 0 12-4-3-4-9 0-12z" fill="currentColor"/><circle cx="52" cy="7" r="1.6" fill="currentColor"/><circle cx="68" cy="7" r="1.6" fill="currentColor"/></svg>
+    </header>
+    <div class="poems" data-mode="ru">
+      <div class="poem ru" lang="ru"><div class="lang">Перевод Н. В. Гербеля</div><p class="stanza"><span class="ln" data-t="Ты для меня, мой друг, не можешь быть стара:"><span class="no">1</span>Ты для меня, мой друг, не можешь быть стара:</span><span class="ln" data-t="Какою в первый раз явилась ты для взора,"><span class="no">2</span>Какою в первый раз явилась ты для взора,</span><span class="ln" data-t="Такой же блещешь мне и нынче, как вчера."><span class="no">3</span>Такой же блещешь мне и нынче, как вчера.</span><span class="ln" data-t="Холодных три зимы лишили лес убора,"><span class="no">4</span>Холодных три зимы лишили лес убора,</span></p>
+<p class="stanza"><span class="ln" data-t="Три недные весны сплелися в хоровод"><span class="no">5</span>Три недные весны сплелися в хоровод</span><span class="ln" data-t="И в осень перешли, сменяясь каждый год,"><span class="no">6</span>И в осень перешли, сменяясь каждый год,</span><span class="ln" data-t="И трижды цвет весны сожжен был зноем лета"><span class="no">7</span>И трижды цвет весны сожжен был зноем лета</span><span class="ln" data-t="С тех пор, как ты мой пыл почла лучом привета."><span class="no">8</span>С тех пор, как ты мой пыл почла лучом привета.</span></p>
+<p class="stanza"><span class="ln" data-t="Но красота идет как стрелка часовая,"><span class="no">9</span>Но красота идет как стрелка часовая,</span><span class="ln" data-t="Идет себе вперед, свой мерный путь свершая —"><span class="no">10</span>Идет себе вперед, свой мерный путь свершая —</span><span class="ln" data-t="И цвет лица, что взор мой радовал не раз,"><span class="no">11</span>И цвет лица, что взор мой радовал не раз,</span><span class="ln" data-t="Быть может, уж не тот, обманывая глаз."><span class="no">12</span>Быть может, уж не тот, обманывая глаз.</span></p>
+<p class="stanza couplet"><span class="ln" data-t="Так пусть же знает, друг, невежливое время,"><span class="no">13</span>Так пусть же знает, друг, невежливое время,</span><span class="ln" data-t="Что с дня твоих родин ее не страшно бремя."><span class="no">14</span>Что с дня твоих родин ее не страшно бремя.</span></p></div>
+      <div class="poem en" lang="en"><div class="lang">Оригинал · 1609</div><p class="stanza"><span class="ln" data-t="To me, fair friend, you never can be old,"><span class="no">1</span>To me, fair friend, you never can be old,</span><span class="ln" data-t="For as you were when first your eye I ey’d,"><span class="no">2</span>For as you were when first your eye I ey’d,</span><span class="ln" data-t="Such seems your beauty still. Three winters cold,"><span class="no">3</span>Such seems your beauty still. Three winters cold,</span><span class="ln" data-t="Have from the forests shook three summers’ pride,"><span class="no">4</span>Have from the forests shook three summers’ pride,</span></p>
+<p class="stanza"><span class="ln" data-t="Three beauteous springs to yellow autumn turn’d,"><span class="no">5</span>Three beauteous springs to yellow autumn turn’d,</span><span class="ln" data-t="In process of the seasons have I seen,"><span class="no">6</span>In process of the seasons have I seen,</span><span class="ln" data-t="Three April perfumes in three hot Junes burn’d,"><span class="no">7</span>Three April perfumes in three hot Junes burn’d,</span><span class="ln" data-t="Since first I saw you fresh, which yet are green."><span class="no">8</span>Since first I saw you fresh, which yet are green.</span></p>
+<p class="stanza"><span class="ln" data-t="Ah! yet doth beauty like a dial-hand,"><span class="no">9</span>Ah! yet doth beauty like a dial-hand,</span><span class="ln" data-t="Steal from his figure, and no pace perceiv’d;"><span class="no">10</span>Steal from his figure, and no pace perceiv’d;</span><span class="ln" data-t="So your sweet hue, which methinks still doth stand,"><span class="no">11</span>So your sweet hue, which methinks still doth stand,</span><span class="ln" data-t="Hath motion, and mine eye may be deceiv’d:"><span class="no">12</span>Hath motion, and mine eye may be deceiv’d:</span></p>
+<p class="stanza couplet"><span class="ln" data-t="For fear of which, hear this thou age unbred:"><span class="no">13</span>For fear of which, hear this thou age unbred:</span><span class="ln" data-t="Ere you were born was beauty’s summer dead."><span class="no">14</span>Ere you were born was beauty’s summer dead.</span></p></div>
+    </div>
+    <footer class="sheet-foot">
+      <span>Сонет <b>104</b> из 154</span>
+      <span>Цикл: <b>Друг: охлаждение и верность</b></span>
+      <span>Строк в оригинале: <b>14</b></span>
+      <span>Рифмовка: <b>abab cdcd efef gg</b></span>
+    </footer>
+  </article>
+  <aside class="note"><h3>Комментарий</h3><p>«Для меня, прекрасный друг, ты никогда не будешь стар». Здесь указан срок знакомства — три весны и три зимы, что породило множество попыток датировать цикл.</p></aside>
+  <nav class="pager" aria-label="Соседние сонеты">
+    <a class="prev" href="sonet-103.html" rel="prev"><small>← Сонет CIII</small><span>Как ты бедна, моя задумчивая Муза</span></a>
+    <a class="mid" href="#" data-drawer onclick="return false">104 / 154</a>
+    <a class="next" href="sonet-105.html" rel="next"><small>Сонет CV →</small><span>Не называй мой пыл каждением кумиру</span></a>
+  </nav>
+</main>
+
+<footer class="footer"><div class="footer-in">
+  <div><b>Уильям Шекспир · Сонеты</b><p>154 сонета в стихотворном переводе Николая Гербеля (1880) с английским оригиналом по изданию 1609 года. Оба текста находятся в общественном достоянии. Темы, размер шрифта, закладки и отметки о прочитанном хранятся только в вашем браузере.</p></div>
+  <div><b>Издание</b><a href="index.html">Каталог сонетов</a><a href="sonet-1.html">Начать чтение</a><a href="index.html#zakladki">Закладки</a></div>
+  <div><b>Справка</b><a href="o-sonetah.html">О книге</a><a href="adresaty.html">Адресаты и герои</a><a href="forma.html">Форма и переводы</a></div>
+</div></footer>
+<button class="to-top" aria-label="Наверх"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script src="assets/reader.js"></script>
+</body>
+</html>
