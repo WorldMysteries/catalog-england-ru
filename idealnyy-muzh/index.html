@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Идеальный муж — Оскар Уайльд · издание для чтения</title>
+  <meta name="description" content="«Идеальный муж» Оскара Уайльда: двенадцать глав по сценам комедии, ключевые реплики, комментарии, герои и история пьесы. Удобное чтение с оглавлением, темами и закладками.">
+  <meta name="theme-color" content="#10281f">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>
+    (function () {
+      try {
+        var d = document.documentElement;
+        var t = localStorage.getItem('im-theme');
+        if (t === 'day' || t === 'sepia' || t === 'night') d.dataset.theme = t;
+        var r = localStorage.getItem('im-read');
+        if (r === '0' || r === '1' || r === '2' || r === '3') d.dataset.read = r;
+      } catch (e) {}
+    })();
+  </script>
+  <script src="assets/app.js" defer></script>
+</head>
+<body data-page="home">
+  <div id="siteHeader"></div>
+
+  <main id="main">
+    <section class="home-hero" aria-labelledby="heroTitle">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Оскар Уайльд · комедия в четырёх действиях</p>
+          <h1 class="hero-title" id="heroTitle">
+            <span>Идеальный</span>
+            <em>муж</em>
+          </h1>
+          <p class="hero-lead">О том, как легко любить идеал — и как трудно любить человека.</p>
+          <p class="hero-desc">Двенадцать коротких глав по сценам пьесы: события, ключевые реплики, подсказки о том, что осталось между строк. Можно читать подряд или выбрать нужное действие.</p>
+          <div class="hero-actions">
+            <a class="btn btn--solid" href="act-1-1.html">Читать с первой сцены <span class="btn__arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost" href="#scenes">Оглавление</a>
+          </div>
+          <ul class="hero-stats" aria-label="Издание в цифрах">
+            <li><span class="stat-num">4</span><span class="stat-label">действия</span></li>
+            <li><span class="stat-num">12</span><span class="stat-label">глав</span></li>
+            <li><span class="stat-num">≈ 70</span><span class="stat-label">минут чтения</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="playbill">
+            <p class="playbill-top">Лондон · сезон 1895</p>
+            <svg class="playbill-emblem" viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+              <circle cx="60" cy="60" r="56" fill="none" stroke="currentColor" stroke-width="0.7"/>
+              <circle cx="60" cy="60" r="50" fill="none" stroke="currentColor" stroke-width="0.45"/>
+              <g fill="none" stroke="currentColor" stroke-width="0.75" stroke-linecap="round">
+                <path d="M8 64 A60 60 0 0 1 112 64"/>
+                <path d="M60 94 L8 64"/>
+                <path d="M60 94 L17.6 51.6"/>
+                <path d="M60 94 L30 42"/>
+                <path d="M60 94 L44.5 36"/>
+                <path d="M60 94 L60 34"/>
+                <path d="M60 94 L75.5 36"/>
+                <path d="M60 94 L90 42"/>
+                <path d="M60 94 L102.4 51.6"/>
+                <path d="M60 94 L112 64"/>
+              </g>
+              <circle cx="60" cy="94" r="3.4" fill="currentColor"/>
+              <circle cx="60" cy="94" r="7" fill="none" stroke="currentColor" stroke-width="0.6"/>
+              <path d="M60 24l1.6 4.2 4.4.3-3.4 2.8 1.1 4.2-3.7-2.4-3.7 2.4 1.1-4.2-3.4-2.8 4.4-.3z" fill="currentColor" opacity="0.8"/>
+            </svg>
+            <h2>Гровенор-сквер</h2>
+            <p class="playbill-sub">Комедия нравов в четырёх действиях</p>
+            <div class="playbill-rule"></div>
+            <p class="playbill-where">Гостиная, где всё говорят о чести,<br>и ночь, когда за честь приходится платить</p>
+            <p class="playbill-bottom">Премьера · 3 января 1895 · театр Хеймаркет</p>
+          </div>
+          <p class="hero-note">Четыре действия · два дома · одна тайна</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-band" aria-label="Цитата из пьесы">
+      <div class="container quote-band__inner">
+        <p>«Рано или поздно всем нам приходится платить за то, что мы сделали».</p>
+        <cite>Миссис Чивли · действие I</cite>
+      </div>
+    </section>
+
+    <section class="home-section" id="continueSection" hidden aria-labelledby="continueTitle">
+      <div class="container">
+        <div class="continue-card">
+          <div class="continue-card__text">
+            <span class="continue-card__eyebrow">Вы остановились здесь</span>
+            <a class="continue-card__title" id="continueTitle" href="act-1-1.html"></a>
+            <span class="continue-card__meta" id="continueMeta"></span>
+          </div>
+          <a class="btn btn--solid" id="continueLink" href="act-1-1.html">Продолжить <span class="btn__arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-section" aria-labelledby="aboutTitle">
+      <div class="container">
+        <div class="intro-grid">
+          <div class="intro-copy">
+            <p class="eyebrow">Зачем читать</p>
+            <h2 class="section-title" id="aboutTitle">Блестящая комедия о людях, которые слишком хорошо выглядят</h2>
+            <p class="intro-first">Оскар Уайльд написал историю о человеке, которого слишком долго любили за то, каким он должен был быть. Сэр Роберт Чилтерн — восходящая звезда британской политики, образец чести и предмет обожания собственной жены. Однажды вечером на Гровенор-сквер приезжает женщина с письмом из его прошлого — и выясняется, что цена безупречной репутации давно назначена.</p>
+            <p>Снаружи это изящный светский фарс: приёмы, парадоксы, брошь, забытая на диване, и джентльмен с безупречным пробором. Внутри — жёсткий разговор о том, как общество делает из людей идолов, а потом требует, чтобы идолы не ошибались. Уайльд не оправдывает героя и не спешит его судить: рядом с ним лорд Горинг, денди, который прячет здравый смысл за шуткой, и Мейбл, предпочитающая живого человека идеальной формуле.</p>
+          </div>
+          <aside class="intro-aside" aria-label="Афоризм">
+            <div class="eyebrow">Афоризм</div>
+            <p>«Нравственность — это просто отношение к людям, которые нам лично не нравятся».</p>
+            <p class="intro-aside-note">Так говорит миссис Чивли. Уайльд отдаёт самые опасные остроты тем, кому не стоит верить на слово, — и в этом весь его метод.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-section" id="scenes" aria-labelledby="tocTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Оглавление</p>
+            <h2 id="tocTitle">Четыре действия — двенадцать глав</h2>
+          </div>
+          <p>Деление на главы редакционное: так удобнее следить за сценой и возвращаться к нужному разговору. Каждая глава читается за несколько минут.</p>
+        </div>
+
+        <div class="toc-grid">
+          <article class="act-card" id="act-1" aria-labelledby="act1Title">
+            <div class="act-head">
+              <span class="act-num" aria-hidden="true">I</span>
+              <div>
+                <span class="act-kicker">Действие первое</span>
+                <span class="act-title" id="act1Title">Вечер на Гровенор-сквер</span>
+              </div>
+            </div>
+            <p class="act-place">Приём в доме Чилтернов. Гости, разговоры о политике и женщина, которую здесь никто не ждал.</p>
+            <a class="chapter-link" href="act-1-1.html"><span class="ch-num">01</span><span class="ch-title">Светская комедия</span><span class="ch-arrow" aria-hidden="true">→</span></a>
+            <a class="chapter-link" href="act-1-2.html"><span class="ch-num">02</span><span class="ch-title">Тень из Вены</span><span class="ch-arrow" aria-hidden="true">→</span></a>
+            <a class="chapter-link" href="act-1-3.html"><span class="ch-num">03</span><span class="ch-title">Цена тайны</span><span class="ch-arrow" aria-hidden="true">→</span></a>
+            <div class="act-foot"><a href="act-1-1.html">Начать действие →</a></div>
+          </article>
+
+          <article class="act-card" id="act-2" aria-labelledby="act2Title">
+            <div class="act-head">
+              <span class="act-num" aria-hidden="true">II</span>
+              <div>
+                <span class="act-kicker">Действие второе</span>
+                <span class="act-title" id="act2Title">День признаний</span>
+              </div>
+            </div>
+            <p class="act-place">Дом Чилтернов днём. Разговор, который следовало начать восемнадцать лет назад, и гостья, которой лучше было бы не приезжать.</p>
+            <a class="chapter-link" href="act-2-1.html"><span class="ch-num">04</span><span class="ch-title">Мужской разговор</span><span class="ch-arrow" aria-hidden="true">→</span></a>
+            <a class="chapter-link" href="act-2-2.html"><span class="ch-num">05</span><span class="ch-title">Гостья, которой не ждали</span><span class="ch-arrow" aria-hidden="true">→</span></a>
+            <a class="chapter-link" href="act-2-3.html"><span class="ch-num">06</span><span class="ch-title">Слова, которые ранят</span><span class="ch-arrow" aria-hidden="true">→</span></a>
+            <div class="act-foot"><a href="act-2-1.html">Начать действие →</a></div>
+          </article>
+
+          <article class="act-card" id="act-3" aria-labelledby="act3Title">
+            <div class="act-head">
+              <span class="act-num" aria-hidden="true">III</span>
+              <div>
+                <span class="act-kicker">Действие третье</span>
+                <span class="act-title" id="act3Title">Ночь на Керзон-стрит</span>
+              </div>
+            </div>
+            <p class="act-place">Библиотека лорда Горинга. Розовая записка, незваная гостья и змея, свернувшаяся вокруг запястья.</p>
+            <a class="chapter-link" href="act-3-1.html"><span class="ch-num">07</span><span class="ch-title">Идеальный дворецкий</span><span class="ch-arrow" aria-hidden="true">→</span></a>
+            <a class="chapter-link" href="act-3-2.html"><span class="ch-num">08</span><span class="ch-title">Не та женщина</span><span class="ch-arrow" aria-hidden="true">→</span></a>
+            <a class="chapter-link" href="act-3-3.html"><span class="ch-num">09</span><span class="ch-title">Змея в браслете</span><span class="ch-arrow" aria-hidden="true">→</span></a>
+            <div class="act-foot"><a href="act-3-1.html">Начать действие →</a></div>
+          </article>
+
+          <article class="act-card" id="act-4" aria-labelledby="act4Title">
+            <div class="act-head">
+              <span class="act-num" aria-hidden="true">IV</span>
+              <div>
+                <span class="act-kicker">Действие четвёртое</span>
+                <span class="act-title" id="act4Title">Утро истины</span>
+              </div>
+            </div>
+            <p class="act-place">Снова гостиная Чилтернов. Письмо без адреса, предложение руки и сердца и вопрос о том, что значит быть настоящей женой.</p>
+            <a class="chapter-link" href="act-4-1.html"><span class="ch-num">10</span><span class="ch-title">Согласие</span><span class="ch-arrow" aria-hidden="true">→</span></a>
+            <a class="chapter-link" href="act-4-2.html"><span class="ch-num">11</span><span class="ch-title">Письмо без адреса</span><span class="ch-arrow" aria-hidden="true">→</span></a>
+            <a class="chapter-link" href="act-4-3.html"><span class="ch-num">12</span><span class="ch-title">Настоящая жена</span><span class="ch-arrow" aria-hidden="true">→</span></a>
+            <div class="act-foot"><a href="act-4-1.html">Начать действие →</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-section home-section--paper" aria-labelledby="themesTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Три поворота</p>
+            <h2 id="themesTitle">О чём эта пьеса на самом деле</h2>
+          </div>
+          <p>На поверхности — история о шантаже. Под ней — разговор о том, что мы требуем от других и что готовы простить себе.</p>
+        </div>
+        <div class="themes-grid">
+          <section class="theme-item">
+            <span class="theme-num">I.</span>
+            <h3>Идеал как идол</h3>
+            <p>Леди Чилтерн любит не человека, а образцового супруга. Комедия показывает, чем оборачивается такая любовь: тот, кого поставили на пьедестал, начинает бояться собственной тени.</p>
+          </section>
+          <section class="theme-item">
+            <span class="theme-num">II.</span>
+            <h3>Молчание как соучастие</h3>
+            <p>Сэр Роберт полжизни молчит о юношеской сделке — и платит за молчание сначала деньгами, потом страхом, а затем и правом на голос. Пока тайна хранится, её владелец может делать с вами всё, что угодно.</p>
+          </section>
+          <section class="theme-item">
+            <span class="theme-num">III.</span>
+            <h3>Прощение как поступок</h3>
+            <p>В финале Уайльд не отменяет мораль, а усложняет её. Простить — не значит забыть или позволить судить себя. Это значит выбрать человека, а не его безупречную версию.</p>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-section" aria-labelledby="peopleTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Кто есть кто</p>
+            <h2 id="peopleTitle">Люди на сцене</h2>
+          </div>
+          <a class="text-link" href="persons.html">Все герои и места →</a>
+        </div>
+        <div class="people-strip" aria-label="Основные персонажи">
+          <a class="person-chip" href="persons.html#sir-robert"><small>Политик</small> Сэр Роберт Чилтерн</a>
+          <a class="person-chip" href="persons.html#lady-chiltern"><small>Его жена</small> Леди Гертруда Чилтерн</a>
+          <a class="person-chip" href="persons.html#mrs-cheveley"><small>Шантажистка</small> Миссис Чивли</a>
+          <a class="person-chip" href="persons.html#lord-goring"><small>Денди</small> Лорд Горинг</a>
+          <a class="person-chip" href="persons.html#mabel"><small>Сестра Роберта</small> Мейбл Чилтерн</a>
+          <a class="person-chip" href="persons.html#lord-caversham"><small>Отец Горинга</small> Лорд Кавершем</a>
+        </div>
+
+        <aside class="home-cta" aria-labelledby="ctaTitle">
+          <div>
+            <p class="eyebrow">Об издании</p>
+            <h2 id="ctaTitle">Страницы — приглашение к пьесе, а не её замена</h2>
+            <p>Здесь нет полного перевода: главы — это редакционный пересказ по сценам с краткими репликами и комментариями. Для первого знакомства этого достаточно, а для работы с текстом в конце есть история пьесы, судьба её первых постановок и переводов.</p>
+            <div class="home-cta__links">
+              <a class="btn btn--solid" href="about.html">О пьесе и переводе <span class="btn__arrow" aria-hidden="true">→</span></a>
+              <a class="text-link" href="afterword.html">Послесловие</a>
+            </div>
+          </div>
+          <div class="home-cta__art" aria-hidden="true">
+            <svg viewBox="0 0 240 180" role="presentation" focusable="false">
+              <g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round">
+                <path d="M22 150 A98 98 0 0 1 218 150"/>
+                <path d="M40 150 A80 80 0 0 1 200 150"/>
+                <path d="M60 150 A60 60 0 0 1 180 150"/>
+                <path d="M120 150 V70"/>
+                <path d="M120 150 L80 92"/>
+                <path d="M120 150 L160 92"/>
+                <path d="M120 150 L65 114"/>
+                <path d="M120 150 L175 114"/>
+                <path d="M20 164 H220"/>
+              </g>
+              <circle cx="120" cy="150" r="4" fill="currentColor"/>
+              <path d="M120 48l2.3 6 6.2.5-4.8 4 1.5 6-5.2-3.4-5.2 3.4 1.5-6-4.8-4 6.2-.5z" fill="currentColor"/>
+            </svg>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
