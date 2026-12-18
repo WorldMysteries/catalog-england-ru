@@ -1,0 +1,113 @@
+:root {
+  --bg: #faf7f2;
+  --text: #2b2622;
+  --muted: #6e655c;
+  --accent: #7a2e1d;
+  --line: #e5ddd1;
+  --card: #ffffff;
+  --font-size: 19px;
+}
+[data-theme="dark"] {
+  --bg: #1c1a18;
+  --text: #e8e2d8;
+  --muted: #a39a8e;
+  --accent: #e0a07f;
+  --line: #3a3530;
+  --card: #25221f;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Georgia, "PT Serif", "Times New Roman", serif;
+  font-size: var(--font-size);
+  line-height: 1.85;
+  transition: background .3s, color .3s;
+}
+#progress {
+  position: fixed; top: 0; left: 0; height: 3px; width: 0;
+  background: var(--accent); z-index: 100;
+}
+header.top {
+  position: sticky; top: 0; z-index: 50;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+  padding: 10px 20px;
+  display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; justify-content: space-between;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 14px;
+}
+header.top nav { display: flex; flex-wrap: wrap; gap: 6px 14px; }
+header.top a { color: var(--muted); text-decoration: none; padding: 4px 2px; }
+header.top a:hover, header.top a.active { color: var(--accent); }
+.tools { display: flex; gap: 6px; }
+.tools button {
+  background: var(--card); color: var(--text);
+  border: 1px solid var(--line); border-radius: 6px;
+  padding: 4px 10px; cursor: pointer; font-size: 14px;
+}
+.tools button:hover { border-color: var(--accent); }
+
+main.reader {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 48px 22px 80px;
+}
+.reader h1 {
+  font-size: 2.1em; line-height: 1.2; margin: 0 0 6px; color: var(--accent); font-weight: normal;
+}
+.reader .subtitle { color: var(--muted); font-style: italic; margin: 0 0 40px; }
+.reader h2 {
+  font-size: 1.45em; margin: 2.2em 0 .6em; font-weight: normal; color: var(--accent);
+  border-bottom: 1px solid var(--line); padding-bottom: .3em;
+}
+.reader h3 { font-size: 1.1em; margin: 1.6em 0 .4em; }
+.reader p { margin: 0 0 1.1em; text-align: left; hyphens: auto; }
+.reader .lead { font-size: 1.08em; }
+.reader blockquote {
+  margin: 1.4em 0; padding: 4px 0 4px 18px;
+  border-left: 3px solid var(--accent); color: var(--muted); font-style: italic;
+}
+.reader .stage {
+  font-family: "Segoe UI", Arial, sans-serif; font-size: .85em; color: var(--muted);
+  text-align: center; margin: 1.2em 0; letter-spacing: .02em;
+}
+.reader .dramatis { list-style: none; padding: 0; }
+.reader .dramatis li {
+  padding: 10px 0; border-bottom: 1px dotted var(--line);
+}
+.reader .dramatis b { color: var(--accent); font-weight: normal; }
+.reader .cards {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; margin-top: 24px;
+}
+.reader .card {
+  display: block; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 18px; color: var(--text); text-decoration: none;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+.reader .card:hover { border-color: var(--accent); transform: translateY(-2px); }
+.reader .card small { color: var(--muted); display: block; margin-bottom: 6px; }
+.reader .card span { font-size: 1.1em; color: var(--accent); font-family: Georgia, serif; }
+
+.pager {
+  display: flex; justify-content: space-between; gap: 12px; margin-top: 64px;
+  padding-top: 24px; border-top: 1px solid var(--line);
+  font-family: "Segoe UI", Arial, sans-serif; font-size: 14px;
+}
+.pager a {
+  color: var(--accent); text-decoration: none; border: 1px solid var(--line);
+  border-radius: 8px; padding: 10px 14px; max-width: 48%; background: var(--card);
+}
+.pager a:hover { border-color: var(--accent); }
+.pager .next { text-align: right; margin-left: auto; }
+footer.foot {
+  text-align: center; color: var(--muted); font-size: 13px; padding: 24px;
+  font-family: "Segoe UI", Arial, sans-serif; border-top: 1px solid var(--line);
+}
+@media (max-width: 600px) {
+  :root { --font-size: 17px; }
+  main.reader { padding: 28px 16px 60px; }
+  .reader h1 { font-size: 1.7em; }
+}
