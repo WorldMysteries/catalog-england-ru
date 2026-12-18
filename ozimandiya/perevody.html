@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="ru" data-theme="sand">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Четыре голоса — переводы «Озимандии» · издание</title>
+<meta name="description" content="«Озимандия» Шелли по-русски: Барыкова (1886), Бальмонт (1893), Брюсов (1916) и английский оригинал. Стенд сравнения любых двух текстов, разбор потерь и находок переводчиков.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23e9dcc4'/%3E%3Cpath d='M6 25h20M10 25V13l6-6 6 6v12' stroke='%23a85c14' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./styles.css">
+<script>
+  (function () {
+    try {
+      var p = JSON.parse(localStorage.getItem('ozymandias.reader.v1') || '{}');
+      var r = document.documentElement;
+      r.setAttribute('data-theme', p.theme || 'sand');
+      if (p.size) r.style.setProperty('--read-size', p.size + 'px');
+      if (p.leading) r.style.setProperty('--read-leading', p.leading);
+      if (p.measure) r.style.setProperty('--read-measure', p.measure + 'ch');
+      var faces = { literata: "'Literata', Georgia, serif", cormorant: "'Cormorant Garamond', Georgia, serif", manrope: "'Manrope', system-ui, sans-serif" };
+      if (p.face && faces[p.face]) r.style.setProperty('--face', faces[p.face]);
+    } catch (e) {}
+  })();
+</script>
+<script src="./reader.js" defer></script>
+</head>
+<body data-page="perevody">
+<a class="skip" href="#stend">Перейти к сравнению переводов</a>
+
+<header class="topbar">
+  <a class="brand" href="./index.html"><b>ОЗИМАНДИЯ</b><span>издание</span></a>
+  <nav class="nav" aria-label="Разделы издания">
+    <a href="./index.html">Сонет</a>
+    <a href="./perevody.html" aria-current="page">Переводы</a>
+    <a href="./razbor.html">Разбор</a>
+    <a href="./shelley.html">Шелли</a>
+    <a href="./ramzes.html">Рамсес</a>
+    <a href="./eho.html">Эхо</a>
+    <a href="./slovar.html">Словарь</a>
+  </nav>
+  <div class="top-tools">
+    <button class="icon-btn" id="soundBtn" type="button" aria-pressed="true" title="Ветер пустыни">
+      <span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="lbl">Ветер</span>
+    </button>
+    <button class="icon-btn" id="themeBtn" type="button" title="Тема оформления">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4v16"/><path d="M12 4a8 8 0 0 1 0 16" fill="currentColor" stroke="none" opacity=".55"/></svg>
+      <span class="lbl">Песок</span>
+    </button>
+    <button class="icon-btn burger" type="button" aria-expanded="false" aria-label="Меню разделов">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+<div class="progress-track" aria-hidden="true"><div class="progress-bar"></div></div>
+
+<main class="page" id="main">
+  <div class="page-head">
+    <div class="wrap">
+      <p class="crumbs"><a href="./index.html">Издание</a> · <span>Страница 02</span></p>
+      <h1>Четыре голоса</h1>
+      <p class="lede">Один сонет, четыре несхожих текста. Барыкова пересказывает, Бальмонт поёт, Брюсов чеканит, Шелли обрывает фразу на середине. Поставьте любые два рядом — разница слышна построчно.</p>
+      <div class="hero-meta"><span>Оригинал <b>1818</b></span><span>Барыкова <b>1886</b></span><span>Бальмонт <b>1893</b></span><span>Брюсов <b>1916</b></span></div>
+    </div>
+  </div>
+  <div class="head-strip"><div class="bg" data-parallax="0.05" style="background-image:url('images/manuscript.jpg')" role="img" aria-label="Рукописная страница с поправками"></div></div>
+
+  <div class="shell">
+    <div class="col">
+
+      <section class="section" id="stend">
+        <p class="eyebrow">I · Стенд сравнения</p>
+        <h2>Поставьте тексты рядом</h2>
+        <div class="compare" id="compare">
+          <div>
+            <label class="ctrl-label" for="cmpA">Слева</label>
+            <select id="cmpA">
+              <option value="t-balmont" selected>Бальмонт, 1893</option>
+              <option value="t-bryusov">Брюсов, 1916</option>
+              <option value="t-barykova">Барыкова, 1886</option>
+              <option value="t-en">Шелли, оригинал</option>
+            </select>
+            <div id="colA" style="margin-top:22px"></div>
+          </div>
+          <div>
+            <label class="ctrl-label" for="cmpB">Справа</label>
+            <select id="cmpB">
+              <option value="t-en" selected>Шелли, оригинал</option>
+              <option value="t-balmont">Бальмонт, 1893</option>
+              <option value="t-bryusov">Брюсов, 1916</option>
+              <option value="t-barykova">Барыкова, 1886</option>
+            </select>
+            <div id="colB" style="margin-top:22px"></div>
+          </div>
+        </div>
+        <div class="btn-row" style="margin-top:20px;max-width:420px">
+          <button class="btn" id="cmpSwap" type="button">Поменять колонки</button>
+          <a class="btn" href="./razbor.html">Построчный разбор</a>
+        </div>
+        <p class="small" style="margin-top:14px">Схема рифм включается в панели чтения и показывается для каждого текста отдельно: у Шелли она своя, у переводчиков — своя.</p>
+      </section>
+
+      <section class="section measure reveal" id="balmont">
+        <p class="eyebrow">II · Голос первый</p>
+        <h2>Бальмонт, 1893: песня вместо надписи</h2>
+        <div class="prose">
+          <p class="dropcap no-indent">Самый известный русский «Озимандия» — самый вольный. Бальмонт переводит пятистопный ямб шестистопным, отчего строка становится длиннее на целое дыхание и начинает петь. Там, где у Шелли сухая точность — «две огромных каменных ноги без туловища», — у Бальмонта «вечность сторожит пустыни тишину». Там, где оригинал показывает сморщенную губу, переводчик называет чувство: «надменный пламень».</p>
+          <p>Главная потеря — поза руины. У Шелли ноги стоят, а лежит только лицо; это неуютное сочетание и есть образ. У Бальмонта «обломок статуи распавшейся лежит» — статуя падает целиком, и странность исчезает. Вторая потеря — «despair»: короткое «отчайтесь!» растворяется в пышном обращении к владыкам всех времён, стран и морей.</p>
+          <p>И всё же именно этот текст живёт в памяти. Корней Чуковский язвил, что Бальмонт заменил Шелли неким «Шельмонтом», — но упрёк работает и как похвала: переводчик сделал не копию, а самостоятельное русское стихотворение с собственной музыкой. Романсы на эти слова писали Спендиаров, Лятошинский, Акименко — композиторы выбирали слух, а не буквальность.</p>
+        </div>
+        <div class="aside-note"><b>Что слушать.</b> Четыре многоточия в последних двух строках. Бальмонт превращает финальную пустоту в затухание голоса — приём, которого у Шелли нет: там фраза просто уходит за горизонт.</div>
+      </section>
+
+      <section class="section measure reveal" id="bryusov">
+        <p class="eyebrow">III · Голос второй</p>
+        <h2>Брюсов, 1916: строгость и точный удар</h2>
+        <div class="prose">
+          <p class="dropcap no-indent">Брюсов продолжает шестистопную традицию, но убирает из неё музыку символистского томления. Его строка суше, синтаксис ближе к оригиналу, а ключевое слово наконец передано: «Мои дела, цари, узрите — и отчайтесь!» Слово «отчайтесь» — архаичная, почти церковная форма, и она страшнее нейтрального «отчаивайтесь».</p>
+          <p>Брюсов сохраняет и композицию: сначала руина, потом надпись, потом пустота. Он даже оставляет скобку — «(Что пережили ряд столетий в груде тленной)», — передавая знаменитую вставную конструкцию оригинала «stamped on these lifeless things». Финал у него честнее бальмонтовского: «Лишь ровные пески, куда ни глянет око» — та же бесконечность, что и в «lone and level sands».</p>
+        </div>
+        <blockquote class="pull">Мои дела, цари, узрите — и отчайтесь!<cite>Брюсов, строка 11</cite></blockquote>
+      </section>
+
+      <section class="section measure reveal" id="barykova">
+        <p class="eyebrow">IV · Голос третий</p>
+        <h2>Барыкова, 1886: первый, ещё не сонет</h2>
+        <div class="prose">
+          <p class="dropcap no-indent">Первым русским переводчиком «Озимандии» была Анна Барыкова — поэтесса, близкая к «Народной воле», родственница Толстых. Её текст вышел в 1886 году и не был сонетом вовсе: шестнадцать строк парной рифмовки, подробный, почти протокольный пересказ.</p>
+          <p>Зато Барыкова единственная из троих сохраняет политический нерв: у неё прямо сказано про «торжество несокрушимой власти» и «жестокое сердце». Для революционерки это была не археология, а разговор о самодержавии. Позднейшие переводчики уберут эту прямоту — и выиграют в форме, проиграв в гневе.</p>
+          <p>Финал у неё неожиданно точен по смыслу: «Пустыня стелется немая, / Осколки прошлого песками засыпая». Песок здесь действует — засыпает, стирает, — как и у Шелли, где «sands stretch far away».</p>
+        </div>
+      </section>
+
+      <section class="section reveal" id="formy">
+        <p class="eyebrow">V · Форма</p>
+        <h2>Что каждый сохранил и что потерял</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Текст</th><th>Строк</th><th>Размер</th><th>Рифмовка</th><th>«Despair»</th><th>Ноги стоят?</th></tr></thead>
+            <tbody>
+              <tr><td><b>Шелли, 1818</b></td><td>14</td><td>5-стопный ямб</td><td>ABAB ACDC EDE FEF</td><td>«and despair!»</td><td>да, лежит лицо</td></tr>
+              <tr><td>Барыкова, 1886</td><td>16</td><td>6-стопный ямб</td><td>парная, AABB…</td><td>«Завидуйте, владыки!»</td><td>да, «истукан» упал</td></tr>
+              <tr><td>Бальмонт, 1893</td><td>14</td><td>6-стопный ямб</td><td>ABAB CDCD EFEFEF</td><td>обращение к владыкам</td><td>нет, всё лежит</td></tr>
+              <tr><td>Брюсов, 1916</td><td>14</td><td>6-стопный ямб</td><td>ABAB CDCD EFEF GG</td><td>«узрите — и отчайтесь!»</td><td>да, «обломок» рядом</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>14</b><span>строк в оригинале — и ни одной лишней</span></div>
+          <div class="stat"><b>6</b><span>рифменных звуков вместо привычных семи</span></div>
+          <div class="stat"><b>3</b><span>голоса между читателем и царём</span></div>
+          <div class="stat"><b>1</b><span>слово, которого нет у Бальмонта: отчаяние</span></div>
+        </div>
+        <div class="aside-note warn"><b>О поздних переводах.</b> Владимир Микушевич (1975) и Вильгельм Левик (1977) ближе всех подошли к форме оригинала — пятистопному ямбу и сквозной рифмовке. Их тексты охраняются правом, поэтому здесь они названы, но не воспроизведены: издание печатает только то, что перешло в общественное достояние.</div>
+      </section>
+
+      <section class="section measure reveal" id="kak-chitat">
+        <p class="eyebrow">VI · Практика</p>
+        <h2>Как читать перевод рядом с оригиналом</h2>
+        <div class="prose">
+          <p class="no-indent">Начните с оригинала — даже если английский у вас школьный. Сонет устроен так, что почти каждое слово узнаваемо: <em>stone, sand, frown, lip, king, works, sands</em>. Дальше прочтите Бальмонта вслух: вы услышите, как русский текст ускоряется и напевает. Затем поставьте рядом Брюсова — и заметите, где он тормозит строку, чтобы сохранить смысл.</p>
+          <p>Полезнее всего смотреть на три места: строку 4 (что именно лежит), строку 8 (что значит «mocked») и строку 12 (где обрывается голос царя). По этим трём точкам видно всё, что переводчик решил принести в жертву.</p>
+          <p><a href="./razbor.html">Дальше — анатомия сонета: рифмы, вольта, звук →</a></p>
+        </div>
+      </section>
+
+      <nav class="pager" aria-label="Соседние страницы">
+        <a class="prev" href="./index.html"><span>← Назад</span><b>Сонет</b></a>
+        <a class="next" href="./razbor.html"><span>Дальше →</span><b>Анатомия сонета</b></a>
+      </nav>
+    </div>
+
+    <aside class="rail" id="rail" aria-label="Настройки чтения"></aside>
+  </div>
+</main>
+
+<!-- Полные тексты для стенда сравнения -->
+<div class="text-src" id="t-en" hidden data-title="Ozymandias" data-meta="P. B. Shelley · The Examiner, 11 января 1818" data-stats="14 строк · пятистопный ямб · ABAB ACDC EDE FEF">
+  <div class="poem" lang="en">
+    <div class="ln" data-rhyme="A"><span class="n">1</span><span class="t">I met a traveller from an antique land</span><span class="r">A</span></div>
+    <div class="ln" data-rhyme="B"><span class="n">2</span><span class="t">Who said: Two vast and trunkless legs of stone</span><span class="r">B</span></div>
+    <div class="ln" data-rhyme="A"><span class="n">3</span><span class="t">Stand in the desart. Near them, on the sand,</span><span class="r">A</span></div>
+    <div class="ln" data-rhyme="B"><span class="n">4</span><span class="t">Half sunk, a shattered visage lies, whose frown,</span><span class="r">B</span></div>
+    <div class="ln" data-rhyme="A"><span class="n">5</span><span class="t">And wrinkled lip, and sneer of cold command,</span><span class="r">A</span></div>
+    <div class="ln" data-rhyme="C"><span class="n">6</span><span class="t">Tell that its sculptor well those passions read</span><span class="r">C</span></div>
+    <div class="ln" data-rhyme="D"><span class="n">7</span><span class="t">Which yet survive, stamped on these lifeless things,</span><span class="r">D</span></div>
+    <div class="ln" data-rhyme="C"><span class="n">8</span><span class="t">The hand that mocked them, and the heart that fed:</span><span class="r">C</span></div>
+    <div class="ln" data-rhyme="E"><span class="n">9</span><span class="t">And on the pedestal these words appear:</span><span class="r">E</span></div>
+    <div class="ln" data-rhyme="D"><span class="n">10</span><span class="t">“My name is Ozymandias, king of kings:</span><span class="r">D</span></div>
+    <div class="ln" data-rhyme="E"><span class="n">11</span><span class="t">Look on my works, ye Mighty, and despair!”</span><span class="r">E</span></div>
+    <div class="ln" data-rhyme="F"><span class="n">12</span><span class="t">Nothing beside remains. Round the decay</span><span class="r">F</span></div>
+    <div class="ln" data-rhyme="E"><span class="n">13</span><span class="t">Of that colossal Wreck, boundless and bare</span><span class="r">E</span></div>
+    <div class="ln" data-rhyme="F"><span class="n">14</span><span class="t">The lone and level sands stretch far away.</span><span class="r">F</span></div>
+  </div>
+</div>
+
+<div class="text-src" id="t-balmont" hidden data-title="Озимандия" data-meta="Перевод К. Д. Бальмонта · 1893" data-stats="14 строк · шестистопный ямб · ABAB CDCD EFEFEF">
+  <div class="poem" lang="ru">
+    <div class="ln" data-rhyme="A"><span class="n">1</span><span class="t">Я встретил путника; он шёл из стран далёких</span><span class="r">A</span></div>
+    <div class="ln" data-rhyme="B"><span class="n">2</span><span class="t">И мне сказал: вдали, где вечность сторожит</span><span class="r">B</span></div>
+    <div class="ln" data-rhyme="A"><span class="n">3</span><span class="t">Пустыни тишину, среди песков глубоких</span><span class="r">A</span></div>
+    <div class="ln" data-rhyme="B"><span class="n">4</span><span class="t">Обломок статуи распавшейся лежит.</span><span class="r">B</span></div>
+    <div class="ln" data-rhyme="C"><span class="n">5</span><span class="t">Из полустёртых черт сквозит надменный пламень —</span><span class="r">C</span></div>
+    <div class="ln" data-rhyme="D"><span class="n">6</span><span class="t">Желанье заставлять весь мир себе служить;</span><span class="r">D</span></div>
+    <div class="ln" data-rhyme="C"><span class="n">7</span><span class="t">Ваятель опытный вложил в бездушный камень</span><span class="r">C</span></div>
+    <div class="ln" data-rhyme="D"><span class="n">8</span><span class="t">Те страсти, что могли столетья пережить.</span><span class="r">D</span></div>
+    <div class="ln" data-rhyme="E"><span class="n">9</span><span class="t">И сохранил слова обломок изваянья:</span><span class="r">E</span></div>
+    <div class="ln" data-rhyme="F"><span class="n">10</span><span class="t">«Я — Озимандия, я — мощный царь царей!</span><span class="r">F</span></div>
+    <div class="ln" data-rhyme="E"><span class="n">11</span><span class="t">Взгляните на мои великие деянья,</span><span class="r">E</span></div>
+    <div class="ln" data-rhyme="F"><span class="n">12</span><span class="t">Владыки всех времён, всех стран и всех морей!»</span><span class="r">F</span></div>
+    <div class="ln" data-rhyme="E"><span class="n">13</span><span class="t">Кругом нет ничего… Глубокое молчанье…</span><span class="r">E</span></div>
+    <div class="ln" data-rhyme="F"><span class="n">14</span><span class="t">Пустыня мёртвая… И небеса над ней…</span><span class="r">F</span></div>
+  </div>
+</div>
+
+<div class="text-src" id="t-bryusov" hidden data-title="Озимандия" data-meta="Перевод В. Я. Брюсова · 1916" data-stats="14 строк · шестистопный ямб · рифмовка с завершающим двустишием">
+  <div class="poem" lang="ru">
+    <div class="ln" data-rhyme="A"><span class="n">1</span><span class="t">Мне путник встретился, из древних стран прибывший.</span><span class="r">A</span></div>
+    <div class="ln" data-rhyme="B"><span class="n">2</span><span class="t">«В пустыне, — он сказал, — две каменных ноги</span><span class="r">B</span></div>
+    <div class="ln" data-rhyme="A"><span class="n">3</span><span class="t">Стоят, а подле них обломок, сохранивший</span><span class="r">A</span></div>
+    <div class="ln" data-rhyme="B"><span class="n">4</span><span class="t">Черты лица, лежит, зарывшийся в пески.</span><span class="r">B</span></div>
+    <div class="ln" data-rhyme="C"><span class="n">5</span><span class="t">Чело и складка губ, изогнутых надменно,</span><span class="r">C</span></div>
+    <div class="ln" data-rhyme="D"><span class="n">6</span><span class="t">Гласят, что их творец знал глубь страстей и дум</span><span class="r">D</span></div>
+    <div class="ln" data-rhyme="C"><span class="n">7</span><span class="t">(Что пережили ряд столетий в груде тленной),</span><span class="r">C</span></div>
+    <div class="ln" data-rhyme="D"><span class="n">8</span><span class="t">Ту руку двигавших, тот направлявших ум.</span><span class="r">D</span></div>
+    <div class="ln" data-rhyme="E"><span class="n">9</span><span class="t">На пьедестале есть ещё слова: «Склоняйтесь!</span><span class="r">E</span></div>
+    <div class="ln" data-rhyme="F"><span class="n">10</span><span class="t">Се — Озимандия, кто назван Царь Царей.</span><span class="r">F</span></div>
+    <div class="ln" data-rhyme="E"><span class="n">11</span><span class="t">Мои дела, цари, узрите — и отчайтесь!»</span><span class="r">E</span></div>
+    <div class="ln" data-rhyme="F"><span class="n">12</span><span class="t">Нет больше ничего. Вокруг больших камней</span><span class="r">F</span></div>
+    <div class="ln" data-rhyme="G"><span class="n">13</span><span class="t">Безбрежность, пустота, и тянутся далёко</span><span class="r">G</span></div>
+    <div class="ln" data-rhyme="G"><span class="n">14</span><span class="t">Лишь ровные пески, куда ни глянет око.</span><span class="r">G</span></div>
+  </div>
+</div>
+
+<div class="text-src" id="t-barykova" hidden data-title="Озимандия" data-meta="Перевод А. П. Барыковой · 1886" data-stats="16 строк · шестистопный ямб · парная рифмовка, сонетная форма не сохранена">
+  <div class="poem" lang="ru">
+    <div class="ln" data-rhyme="A"><span class="n">1</span><span class="t">Громадный памятник, былых времён святыня,</span><span class="r">A</span></div>
+    <div class="ln" data-rhyme="A"><span class="n">2</span><span class="t">Стоит в волнах песков безбрежной пустыни:</span><span class="r">A</span></div>
+    <div class="ln" data-rhyme="B"><span class="n">3</span><span class="t">Две каменных ноги, высокий пьедестал,</span><span class="r">B</span></div>
+    <div class="ln" data-rhyme="B"><span class="n">4</span><span class="t">Полуразрушенный; а рядом в прах упал</span><span class="r">B</span></div>
+    <div class="ln" data-rhyme="C"><span class="n">5</span><span class="t">Безногий истукан с разбитой головою.</span><span class="r">C</span></div>
+    <div class="ln" data-rhyme="C"><span class="n">6</span><span class="t">В лице, воссозданном искусною рукою,</span><span class="r">C</span></div>
+    <div class="ln" data-rhyme="D"><span class="n">7</span><span class="t">В холодных, дышащих презрением чертах,</span><span class="r">D</span></div>
+    <div class="ln" data-rhyme="D"><span class="n">8</span><span class="t">В усмешке злобной и надменной на устах,</span><span class="r">D</span></div>
+    <div class="ln" data-rhyme="E"><span class="n">9</span><span class="t">Застыли жившие в жестоком сердце страсти,</span><span class="r">E</span></div>
+    <div class="ln" data-rhyme="E"><span class="n">10</span><span class="t">Сияет торжество несокрушимой власти.</span><span class="r">E</span></div>
+    <div class="ln" data-rhyme="F"><span class="n">11</span><span class="t">На пьедестале надпись гордая гласит:</span><span class="r">F</span></div>
+    <div class="ln" data-rhyme="G"><span class="n">12</span><span class="t">«Я — Озимандия. Я — царь царей. — Великий.</span><span class="r">G</span></div>
+    <div class="ln" data-rhyme="G"><span class="n">13</span><span class="t">Вот рук моих дела! Завидуйте, владыки!»</span><span class="r">G</span></div>
+    <div class="ln" data-rhyme="F"><span class="n">14</span><span class="t">И всё безжизненно, всё пусто, всё молчит</span><span class="r">F</span></div>
+    <div class="ln" data-rhyme="G"><span class="n">15</span><span class="t">Кругом него. Пустыня стелется немая,</span><span class="r">G</span></div>
+    <div class="ln" data-rhyme="G"><span class="n">16</span><span class="t">Осколки прошлого песками засыпая.</span><span class="r">G</span></div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div>
+      <h5>Об издании</h5>
+      <p>«Озимандия» Перси Биша Шелли: сонет 1818 года, четыре русских текста, построчный разбор и история камня, который его породил.</p>
+      <p>Настройки чтения, закладки и прогресс хранятся только в вашем браузере.</p>
+    </div>
+    <div>
+      <h5>Разделы</h5>
+      <ul>
+        <li><a href="./index.html">Сонет</a></li>
+        <li><a href="./perevody.html">Четыре голоса</a></li>
+        <li><a href="./razbor.html">Анатомия сонета</a></li>
+        <li><a href="./shelley.html">Перси Биш Шелли</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Дальше</h5>
+      <ul>
+        <li><a href="./ramzes.html">Царь царей</a></li>
+        <li><a href="./eho.html">Эхо в культуре</a></li>
+        <li><a href="./slovar.html">Словарь и источники</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="colophon"><span>Озимандия · читальня</span><span>Страница 02 · Четыре голоса</span></div>
+</footer>
+</body>
+</html>

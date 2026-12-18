@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Страница не найдена — «Озимандия»</title>
+  <meta name="description" content="Такой страницы в издании нет.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#f4efe6">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./css/style.css">
+  <script>
+    (function (d) {
+      d.className = 'js';
+      try {
+        var s = (JSON.parse(localStorage.getItem('ozymandias:v1')) || {}).settings || {};
+        d.dataset.theme = s.theme || (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'night' : 'paper');
+        d.dataset.font = s.font || 'serif';
+        d.dataset.size = s.size || 3;
+        d.dataset.lh = s.lh || 2;
+        d.dataset.width = s.width || 2;
+      } catch (e) { d.dataset.theme = 'paper'; }
+    })(document.documentElement);
+  </script>
+</head>
+<body data-page="404">
+<a class="skip" href="#main">Перейти к тексту</a>
+
+<header class="site-header">
+  <a class="brand" href="./index.html">
+    <span class="brand__name">Озимандия</span>
+    <span class="brand__meta">Перси Биш Шелли · 1817</span>
+  </a>
+  <div class="header-tools">
+    <button class="tool" type="button" data-open="search" aria-label="Поиск" title="Поиск — клавиша /">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+    </button>
+    <button class="tool" type="button" data-open="settings" aria-label="Настройки чтения" title="Настройки чтения">
+      <span class="tool__aa" aria-hidden="true">Аа</span>
+    </button>
+    <button class="tool" type="button" data-open="bookmarks" aria-label="Закладки" title="Закладки">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 4h11v16l-5.5-4-5.5 4z"/></svg>
+      <span class="tool__badge" data-bookmark-count hidden></span>
+    </button>
+  </div>
+</header>
+
+<main class="notfound" id="main">
+  <h1>Страница не найдена</h1>
+  <p>Такой страницы в издании нет — возможно, ссылка устарела или в адресе опечатка.</p>
+  <p class="verse" lang="en">Nothing beside remains. Round the decay
+Of that colossal Wreck, boundless and bare
+The lone and level sands stretch far away.</p>
+  <p>
+    <a class="btn btn--primary" href="./index.html">К оглавлению</a>
+    <a class="btn" href="./ozymandias.html">К тексту</a>
+  </p>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <div>
+      <p class="footer-title">Озимандия</p>
+      <p>Перси Биш Шелли. «Ozymandias» (1817). Издание для чтения: оригинальный текст, русские переводы XIX — начала XX века, разбор, история и контекст.</p>
+    </div>
+    <nav aria-label="Разделы">
+      <p class="footer-title">Разделы</p>
+      <ul>
+        <li><a href="./index.html">Оглавление</a></li>
+        <li><a href="./ozymandias.html">Текст</a></li>
+        <li><a href="./razbor.html">Разбор</a></li>
+        <li><a href="./perevody.html">Переводы</a></li>
+        <li><a href="./slovar.html">Словарь</a></li>
+        <li><a href="./istochniki.html">Источники</a></li>
+      </ul>
+    </nav>
+    <div>
+      <p class="footer-title">О сайте</p>
+      <p>Оригинал и старые переводы — в общественном достоянии. Тема, размер шрифта, закладки и прогресс чтения сохраняются только в вашем браузере.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="./js/search-data.js" defer></script>
+<script src="./js/site.js" defer></script>
+</body>
+</html>
