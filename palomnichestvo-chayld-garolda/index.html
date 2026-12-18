@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Паломничество Чайльд-Гарольда — Джордж Гордон Байрон | Литературный архив</title>
+<meta name="description" content="Многостраничное издание поэмы Байрона «Паломничество Чайльд-Гарольда»: четыре песни, 24 эпизода, словарь героев и мест, удобное чтение с настройками шрифта и темами.">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --reader-fs:19px;
+    --reader-lh:1.85;
+    --reader-w:720px;
+  }
+  body[data-theme="parchment"]{ --bg:#f6f1e7; --bg2:#efe7d6; --card:#fffdf6; --ink:#1c1917; --muted:#6b6257; --line:#ddd2bc; --accent:#8b1e2d; --accent2:#b9975b; --header:rgba(246,241,231,.92); }
+  body[data-theme="night"]{ --bg:#12100e; --bg2:#1a1714; --card:#1e1a16; --ink:#ece5d3; --muted:#a89e8a; --line:#332c24; --accent:#d4a373; --accent2:#8b1e2d; --header:rgba(18,16,14,.94); }
+  body[data-theme="sepia"]{ --bg:#f4e8d0; --bg2:#eadfc2; --card:#fdf6e3; --ink:#433422; --muted:#7a6a4f; --line:#d9c9a3; --accent:#7c3f21; --accent2:#a67c52; --header:rgba(244,232,208,.94); }
+  body[data-theme="paper"]{ --bg:#ffffff; --bg2:#f7f7f5; --card:#ffffff; --ink:#111111; --muted:#666666; --line:#e5e5e0; --accent:#8b1e2d; --accent2:#111111; --header:rgba(255,255,255,.94); }
+  html{ scroll-behavior:smooth; }
+  body{ background:var(--bg); color:var(--ink); font-family:'Manrope',sans-serif; transition:background .4s, color .4s; }
+  .serif{ font-family:'PT Serif', Georgia, serif; }
+  .display{ font-family:'Cormorant Garamond', Georgia, serif; }
+  .card{ background:var(--card); border:1px solid var(--line); }
+  .muted{ color:var(--muted); }
+  .line{ border-color:var(--line); }
+  .accent{ color:var(--accent); }
+  .bg-accent{ background:var(--accent); }
+  .header-bg{ background:var(--header); backdrop-filter:blur(14px); border-bottom:1px solid var(--line); }
+  .reader-body{ font-family:'PT Serif', Georgia, serif; font-size:var(--reader-fs); line-height:var(--reader-lh); }
+  .reader-body p{ margin-bottom:1.4em; }
+  .reader-body p:first-of-type::first-letter{
+    font-family:'Cormorant Garamond', serif; font-weight:700; font-size:3.4em; line-height:.85;
+    float:left; padding:.08em .12em 0 0; color:var(--accent);
+  }
+  .stanza{ font-family:'PT Serif', serif; font-style:italic; }
+  .ornament{ display:flex; align-items:center; gap:14px; }
+  .ornament::before,.ornament::after{ content:""; height:1px; flex:1; background:var(--line); }
+  .card-hover{ transition:transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s; }
+  .card-hover:hover{ transform:translateY(-6px); box-shadow:0 24px 48px rgba(0,0,0,.12); }
+  .card-hover:hover .card-img{ transform:scale(1.06); }
+  .card-img{ transition:transform .6s cubic-bezier(.2,.8,.2,1); }
+  .page-enter{ animation:pageIn .55s cubic-bezier(.2,.8,.2,1) both; }
+  @keyframes pageIn{ from{ opacity:0; transform:translateY(14px);} to{ opacity:1; transform:translateY(0);} }
+  .fade-up{ animation:fadeUp .7s ease both; }
+  @keyframes fadeUp{ from{ opacity:0; transform:translateY(18px);} to{ opacity:1; transform:translateY(0);} }
+  ::-webkit-scrollbar{ width:10px; height:10px; }
+  ::-webkit-scrollbar-track{ background:var(--bg2); }
+  ::-webkit-scrollbar-thumb{ background:var(--accent2); border-radius:99px; border:2px solid var(--bg2); }
+  .toc-link.active{ background:var(--accent); color:#fff; }
+  .toc-link.active .muted{ color:rgba(255,255,255,.8); }
+  .glossary{ border-bottom:1px dotted var(--accent); cursor:help; }
+  .theme-dot{ width:34px; height:34px; border-radius:99px; border:2px solid var(--line); cursor:pointer; }
+  .theme-dot.active{ border-color:var(--accent); box-shadow:0 0 0 3px color-mix(in srgb, var(--accent) 20%, transparent); }
+  .btn-accent{ background:var(--accent); color:#fff; }
+  .btn-accent:hover{ filter:brightness(1.08); }
+  .btn-outline{ border:1px solid var(--line); background:var(--card); }
+  .btn-outline:hover{ border-color:var(--accent); color:var(--accent); }
+  .chip{ border:1px solid var(--line); background:var(--card); }
+  .chip:hover{ border-color:var(--accent); color:var(--accent); }
+  .frame{ border:1px solid var(--line); outline:1px solid var(--line); outline-offset:6px; }
+  .route-dot{ cursor:pointer; transition:transform .2s; }
+  .route-dot:hover{ transform:scale(1.25); }
+  @media print{ header, footer, .no-print{ display:none !important; } body{ background:#fff; } }
+</style>
+</head>
+<body data-theme="parchment" class="antialiased">
+
+<!-- Progress -->
+<div class="fixed top-0 left-0 right-0 h-[3px] z-[100] bg-transparent"><div id="progressBar" class="h-full w-0 bg-[#8b1e2d] transition-[width] duration-150"></div></div>
+
+<!-- Header -->
+<header class="header-bg fixed top-0 left-0 right-0 z-50">
+  <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 h-[68px] flex items-center justify-between gap-4">
+    <a href="#/" class="flex items-center gap-3 shrink-0">
+      <div class="w-10 h-10 rounded-full bg-[#8b1e2d] text-white flex items-center justify-center display font-bold text-xl leading-none pt-0.5">B</div>
+      <div class="leading-tight">
+        <div class="display font-bold text-[19px] tracking-tight">Чайльд-Гарольд</div>
+        <div class="text-[10px] uppercase tracking-[0.18em] muted font-semibold">Байрон · 1812—1818</div>
+      </div>
+    </a>
+    <nav class="hidden lg:flex items-center gap-1 text-[13px] font-semibold">
+      <a href="#/" class="px-3 py-2 rounded-full hover:bg-black/5 dark:hover:bg-white/10">Главная</a>
+      <a href="#/canto-1" class="px-3 py-2 rounded-full hover:bg-black/5">Текст</a>
+      <a href="#/characters" class="px-3 py-2 rounded-full hover:bg-black/5">Герои</a>
+      <a href="#/places" class="px-3 py-2 rounded-full hover:bg-black/5">Места</a>
+      <a href="#/author" class="px-3 py-2 rounded-full hover:bg-black/5">Об авторе</a>
+      <a href="#/analysis" class="px-3 py-2 rounded-full hover:bg-black/5">Анализ</a>
+      <a href="#/timeline" class="px-3 py-2 rounded-full hover:bg-black/5">Маршрут</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <button onclick="openSearch()" class="w-10 h-10 rounded-full btn-outline flex items-center justify-center" title="Поиск">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      </button>
+      <button onclick="toggleSettings()" class="hidden sm:flex h-10 px-4 rounded-full btn-accent text-[13px] font-bold items-center gap-2">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg>
+        Чтение
+      </button>
+      <button onclick="document.getElementById('mobileMenu').classList.toggle('hidden')" class="lg:hidden w-10 h-10 rounded-full btn-outline flex items-center justify-center">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobileMenu" class="hidden lg:hidden border-t line px-4 py-3 flex flex-wrap gap-2 text-sm font-semibold" style="background:var(--card)">
+    <a href="#/" class="px-3 py-2 rounded-full chip">Главная</a>
+    <a href="#/canto-1" class="px-3 py-2 rounded-full chip">Текст</a>
+    <a href="#/characters" class="px-3 py-2 rounded-full chip">Герои</a>
+    <a href="#/places" class="px-3 py-2 rounded-full chip">Места</a>
+    <a href="#/author" class="px-3 py-2 rounded-full chip">Об авторе</a>
+    <a href="#/analysis" class="px-3 py-2 rounded-full chip">Анализ</a>
+    <a href="#/timeline" class="px-3 py-2 rounded-full chip">Маршрут</a>
+    <a href="#/quotes" class="px-3 py-2 rounded-full chip">Цитаты</a>
+  </div>
+</header>
+
+<!-- Settings Panel -->
+<div id="settingsPanel" class="hidden fixed top-[76px] right-4 z-[90] w-[320px] max-w-[calc(100vw-32px)] card rounded-2xl shadow-2xl p-5 page-enter">
+  <div class="flex items-center justify-between mb-4">
+    <h3 class="font-bold text-sm uppercase tracking-widest">Настройки чтения</h3>
+    <button onclick="toggleSettings()" class="w-8 h-8 rounded-full chip flex items-center justify-center">✕</button>
+  </div>
+  <div class="space-y-5 text-sm">
+    <div>
+      <div class="flex justify-between mb-2"><span class="font-semibold">Тема оформления</span><span id="themeName" class="muted text-xs">Пергамент</span></div>
+      <div class="flex gap-3">
+        <button class="theme-dot active" data-theme="parchment" style="background:#f6f1e7" onclick="setTheme('parchment',this)" title="Пергамент"></button>
+        <button class="theme-dot" data-theme="night" style="background:#12100e" onclick="setTheme('night',this)" title="Ночь"></button>
+        <button class="theme-dot" data-theme="sepia" style="background:#f4e8d0" onclick="setTheme('sepia',this)" title="Сепия"></button>
+        <button class="theme-dot" data-theme="paper" style="background:#ffffff" onclick="setTheme('paper',this)" title="Бумага"></button>
+      </div>
+    </div>
+    <div>
+      <div class="flex justify-between mb-2"><span class="font-semibold">Размер шрифта</span><span id="fsLabel" class="muted text-xs">19 px</span></div>
+      <div class="flex items-center gap-2">
+        <button onclick="changeFs(-1)" class="w-10 h-10 rounded-xl chip font-bold">A−</button>
+        <input id="fsRange" type="range" min="15" max="26" value="19" class="flex-1 accent-[#8b1e2d]" oninput="setFs(this.value)">
+        <button onclick="changeFs(1)" class="w-10 h-10 rounded-xl chip font-bold">A+</button>
+      </div>
+    </div>
+    <div>
+      <div class="flex justify-between mb-2"><span class="font-semibold">Интервал строк</span><span id="lhLabel" class="muted text-xs">1.85</span></div>
+      <input id="lhRange" type="range" min="1.5" max="2.2" step="0.05" value="1.85" class="w-full accent-[#8b1e2d]" oninput="setLh(this.value)">
+    </div>
+    <div>
+      <div class="font-semibold mb-2">Ширина колонки</div>
+      <div class="grid grid-cols-3 gap-2">
+        <button onclick="setWidth(620,this)" class="width-btn py-2 rounded-xl chip text-xs font-bold">Узкая</button>
+        <button onclick="setWidth(720,this)" class="width-btn py-2 rounded-xl chip text-xs font-bold bg-[#8b1e2d] text-white">Средняя</button>
+        <button onclick="setWidth(860,this)" class="width-btn py-2 rounded-xl chip text-xs font-bold">Широкая</button>
+      </div>
+    </div>
+    <div class="pt-3 border-t line flex gap-2">
+      <button onclick="window.print()" class="flex-1 py-2.5 rounded-xl chip text-xs font-bold">Печать</button>
+      <button onclick="resetSettings()" class="flex-1 py-2.5 rounded-xl chip text-xs font-bold">Сбросить</button>
+    </div>
+    <p class="text-[11px] muted leading-relaxed">Настройки, закладки и прогресс сохраняются в вашем браузере и работают автономно.</p>
+  </div>
+</div>
+
+<!-- Search Overlay -->
+<div id="searchOverlay" class="hidden fixed inset-0 z-[95] bg-black/60 backdrop-blur-sm p-4" onclick="if(event.target===this)closeSearch()">
+  <div class="max-w-2xl mx-auto mt-20 card rounded-3xl shadow-2xl overflow-hidden page-enter">
+    <div class="p-4 border-b line flex items-center gap-3">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      <input id="searchInput" placeholder="Поиск по эпизодам, местам, героям…" class="flex-1 bg-transparent outline-none text-[15px] font-medium" oninput="doSearch(this.value)">
+      <button onclick="closeSearch()" class="w-9 h-9 rounded-full chip flex items-center justify-center">✕</button>
+    </div>
+    <div id="searchResults" class="max-h-[60vh] overflow-y-auto p-3"></div>
+  </div>
+</div>
+
+<main id="app" class="pt-[68px] min-h-screen"></main>
+
+<footer class="border-t line mt-0" style="background:var(--bg2)">
+  <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-12">
+    <div class="grid md:grid-cols-4 gap-8">
+      <div class="md:col-span-2">
+        <div class="display text-3xl font-bold mb-2">Паломничество Чайльд-Гарольда</div>
+        <p class="muted text-sm leading-relaxed max-w-md">Многостраничное издание-путеводитель по поэме Джорджа Гордона Байрона (1812—1818): четыре песни, двадцать четыре эпизода, словарь героев и мест, маршрут паломничества и удобное чтение с настройками шрифта, темами и закладками.</p>
+        <div class="flex gap-2 mt-5 flex-wrap">
+          <a href="#/canto-1" class="px-4 py-2 rounded-full btn-accent text-xs font-bold">Начать с Песни I</a>
+          <a href="#/author" class="px-4 py-2 rounded-full chip text-xs font-bold">О Байроне</a>
+          <a href="#/quotes" class="px-4 py-2 rounded-full chip text-xs font-bold">Цитаты</a>
+        </div>
+      </div>
+      <div>
+        <div class="font-bold text-xs uppercase tracking-widest mb-3">Текст</div>
+        <ul class="space-y-2 text-sm muted">
+          <li><a href="#/preface" class="hover:text-[#8b1e2d]">Предисловие</a></li>
+          <li><a href="#/dedication" class="hover:text-[#8b1e2d]">Посвящение</a></li>
+          <li><a href="#/canto-1" class="hover:text-[#8b1e2d]">Песнь I · Испания</a></li>
+          <li><a href="#/canto-2" class="hover:text-[#8b1e2d]">Песнь II · Греция</a></li>
+          <li><a href="#/canto-3" class="hover:text-[#8b1e2d]">Песнь III · Швейцария</a></li>
+          <li><a href="#/canto-4" class="hover:text-[#8b1e2d]">Песнь IV · Италия</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="font-bold text-xs uppercase tracking-widest mb-3">Справочник</div>
+        <ul class="space-y-2 text-sm muted">
+          <li><a href="#/characters" class="hover:text-[#8b1e2d]">Герои и лица</a></li>
+          <li><a href="#/places" class="hover:text-[#8b1e2d]">Места и маршрут</a></li>
+          <li><a href="#/timeline" class="hover:text-[#8b1e2d]">Лента времени</a></li>
+          <li><a href="#/analysis" class="hover:text-[#8b1e2d]">Темы и анализ</a></li>
+          <li><a href="#/quotes" class="hover:text-[#8b1e2d]">Цитаты и афоризмы</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="mt-10 pt-6 border-t line flex flex-col sm:flex-row justify-between gap-3 text-xs muted">
+      <span>© Литературный архив · Текст Байрона в общественном достоянии · Пересказ и комментарии — редакционные</span>
+      <span>Работает автономно в любом браузере · Настройки сохраняются локально</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Toast -->
+<div id="toast" class="hidden fixed bottom-6 left-1/2 -translate-x-1/2 z-[99] bg-[#1c1917] text-white text-sm font-semibold px-5 py-3 rounded-full shadow-2xl"></div>
+
+<script>
+// ============ DATA ============
+const IMG = {
+  spain:"https://images.pexels.com/photos/39397685/pexels-photo-39397685.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  greece:"https://images.pexels.com/photos/38439017/pexels-photo-38439017.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  swiss:"https://images.pexels.com/photos/38072186/pexels-photo-38072186.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  venice:"https://images.pexels.com/photos/20068237/pexels-photo-20068237.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  byron:"LordByron.jpg",
+  athens2:"https://images.pexels.com/photos/36825391/pexels-photo-36825391.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  geneva:"https://images.pexels.com/photos/31900822/pexels-photo-31900822.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  seville2:"https://images.pexels.com/photos/11829193/pexels-photo-11829193.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  venice2:"https://images.pexels.com/photos/18781088/pexels-photo-18781088.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+};
+
+const CANTOS = [
+  {id:1, title:"Песнь I", subtitle:"Испания и Португалия", years:"1812", stanzas:133, img:IMG.spain, route:"Лиссабон → Кадис → Севилья → Гранада", desc:"Отъезд пресыщенного Гарольда из Англии, война с Наполеоном, коррида в Севилье и мавританская Гранада. Первая песнь сделала Байрона знаменитым за одну ночь."},
+  {id:2, title:"Песнь II", subtitle:"Греция, Албания и Турция", years:"1812", stanzas:123, img:IMG.greece, route:"Афины → Янина → Константинополь → Саламин", desc:"Греция под османским игом, встреча с Али-пашой, Босфор и руины, где Гарольд учится видеть в прошлом урок для будущего."},
+  {id:3, title:"Песнь III", subtitle:"Рейн и Швейцария", years:"1816", stanzas:121, img:IMG.swiss, route:"Ватерлоо → Рейн → Женева → Альпы", desc:"Написана за три дня после Ватерлоо и разрыва с Анной Изабеллой. Природа становится главным героем, а Гарольд — alter ego Байрона."},
+  {id:4, title:"Песнь IV", subtitle:"Италия", years:"1818", stanzas:186, img:IMG.venice, route:"Венеция → Рим → Флоренция → Равенна → Океан", desc:"Венеция, Колизей, Данте и финальная строфа об Океане. Самая философская песнь: паломничество завершается, но путь продолжается."}
+];
+
+const EPISODES = [
+  // CANTO 1
+  {id:"1-1", canto:1, num:1, title:"Отъезд из Англии", sub:"Пресыщение светом и решение странствовать", img:IMG.spain, time:"6 мин", stanzaRu:"«Я в этом мире одинок, и мир мне скучен, / Я в этом мире одинок, и мир мне чужд…»", stanzaEn:"“I want a hero, an uncommon want…” — пролог к «Дон Жуану», но Гарольд начинается с усталости.", body:["Чайльд-Гарольд — молодой лорд, пресыщенный лондонским светом, балами и пустыми разговорами. Байрон сразу задаёт тон: герой не ищет приключений, он бежит от самого себя. «Он видел свет, и свет ему наскучил».","Вместе с верным оруженосцем и старым слугой Гарольд покидает Англию на корабле. На палубе он впервые смотрит на море — и море отвечает ему безмолвием. Здесь рождается главный мотив поэмы: странствие как способ понять, что дом — не место, а состояние души.","Байрон, которому в 1812 году было всего двадцать четыре, вкладывает в Гарольда собственный опыт: славу после «Часов досуга», долги, хромоту, которую он скрывал, и жажду вырваться из Лондона. Паломничество начинается не с карты, а с внутреннего разрыва."], key:"Ключевая сцена: Гарольд на палубе корабля смотрит на удаляющиеся берега Англии. «Прощай, Англия!» — но прощание это не гордое, а усталое.", chars:["Чайльд-Гарольд","Оруженосец","Байрон (автор)"], places:["Лондон","Ла-Манш"], note:"«Чайльд» — архаичное слово, означавшее «молодой дворянин». Байрон взял его из средневековых романсов."},
+  {id:"1-2", canto:1, num:2, title:"Лиссабон и Кадис", sub:"Испания в войне с Наполеоном", img:IMG.seville2, time:"7 мин", stanzaRu:"«Там, где война гремит, где смерть и слава, / Там сердце бьётся горячее, чем в покое…»", stanzaEn:"“Oh, Christ! it is a goodly sight to see / What Heaven hath done for this delicious land!”", body:["Высадка в Лиссабоне, затем Кадис — город-порт, ворота Испании. Здесь Байрон, путешествовавший в 1809 году, видит страну, поднявшуюся против Наполеона. Война с французами даёт Гарольду то, чего не дал Лондон: чувство живого дела.","Кадис описан как город контрастов: роскошь, торговля, женщины, но за стенами — осада, пушки, раненые. Гарольд впервые сталкивается с темой, которая будет преследовать его всю поэму: свобода народа против тирании.","Байрон не пишет батальных сцен в духе эпоса. Его интересует не победа, а цена: «Что слава? — лишь ярлык на гробе». Испания для него — не декорация, а зеркало: народ, который борется, напоминает Гарольду о собственном бессилии."], key:"Ключевая сцена: Гарольд в Кадисе слышит рассказы о партизанской войне. «Испанец сражается не за короля, а за дом» — и это впервые будит в герое уважение.", chars:["Чайльд-Гарольд","Испанские партизаны"], places:["Лиссабон","Кадис"], note:"Байрон прибыл в Испанию в июле 1809 года и пробыл там около месяца. Впечатления легли в основу Песни I."},
+  {id:"1-3", canto:1, num:3, title:"Севилья и коррида", sub:"Бал, тореадор и Инес", img:IMG.spain, time:"8 мин", stanzaRu:"«Инес! Я помню, как в Севилье, / Твои глаза…» — в переводе Георгиевского: «Инес, Севилья помнит…»", stanzaEn:"“Inez! — I saw thee in thy native land…”", body:["Севилья — город страсти. Гарольд попадает на бал, где танцуют качуучу, и на корриду, где тореадор рискует жизнью под крики толпы. Байрон описывает корриду с отвращением и восхищением одновременно: «Это жестоко, но это красиво».","Здесь появляется Инес — испанская девушка, в которую Гарольд влюбляется на несколько строф. Любовь в поэме Байрона никогда не бывает счастливой: она вспыхивает и гаснет, оставляя лишь воспоминание. Инес — не героиня, а символ Испании: гордой, недоступной, живой.","Коррида становится для Байрона поводом поразмышлять о смерти как зрелище. Толпа, требующая крови, и тореадор, идущий на смерть ради славы, — это и есть романтический герой в чистом виде."], key:"Ключевая сцена: коррида в Севилье. Гарольд, наблюдая за тореадором, впервые понимает: люди любят смотреть на чужую смерть, если она красива.", chars:["Чайльд-Гарольд","Инес","Тореадор"], places:["Севилья"], note:"Байрон присутствовал на корриде в Севилье и описал её с документальной точностью. В Англии его описание вызвало скандал."},
+  {id:"1-4", canto:1, num:4, title:"Гранада и Альгамбра", sub:"Мавританское наследие", img:IMG.spain, time:"7 мин", stanzaRu:"«Гранада! Город, где в садах Альгамбры / Ещё звучит арабская молва…»", stanzaEn:"“There is a lady in the land of Spain…”", body:["Гранада и дворец Альгамбра — кульминация испанской части поэмы. Мавры, правившие Испанией восемь веков, оставили после себя дворцы, сады и легенды. Гарольд бродит по Альгамбре и слушает истории о любви, ревности и падении династий.","Байрон влюблён в мавританскую Испанию так, как влюблён в Грецию: в прошлое, которое было красивее настоящего. Альгамбра для него — место, где время остановилось, и где можно услышать эхо Востока.","Здесь же звучит знаменитая строфа о том, что «всё проходит, но память остаётся». Гарольд понимает: путешественник видит не страны, а их тени."], key:"Ключевая сцена: ночная Гранада. Гарольд у фонтанов Альгамбры слушает рассказ о мавританском принце — и узнаёт в нём себя.", chars:["Чайльд-Гарольд","Мавританский принц (легенда)"], places:["Гранада","Альгамбра"], note:"Альгамбра позже станет героиней «Сказок Альгамбры» Вашингтона Ирвинга. Байрон был там раньше."},
+  {id:"1-5", canto:1, num:5, title:"Разбойники и монастыри", sub:"Дорога через Испанию", img:IMG.seville2, time:"6 мин", stanzaRu:"«Разбойник в горах — не злодей, а свободный человек…»", stanzaEn:"“The robber of the mountain is the free…”", body:["Дорога через Испанию — это разбойники, монастыри, заброшенные замки и нищие деревни. Байрон с сочувствием пишет о разбойниках: в стране, где власть угнетает, разбойник — это партизан. Тема свободы, которая станет главной в Песне III, впервые звучит здесь.","Монастыри описаны как места, где время застыло, а монахи хранят книги, которые никто не читает. Гарольд, ищущий живого, находит лишь мёртвое — и это разочарование тоже часть паломничества.","Байрон вводит здесь приём, который будет повторяться: описание места внезапно обрывается философским отступлением автора. Гарольд исчезает, и говорит сам Байрон."], key:"Ключевая сцена: ночлег в монастыре. Гарольд видит монаха, читающего при свече, и думает о том, что и он сам — монах, запертый в собственной душе.", chars:["Чайльд-Гарольд","Разбойники","Монахи"], places:["Дорога в Мадрид","Эскориал"], note:"Байрон критикует католическую церковь, но восхищается её архитектурой. Это сочетание — фирменный знак его романтизма."},
+  {id:"1-6", canto:1, num:6, title:"Возвращение к морю", sub:"Итоги первой песни", img:IMG.spain, time:"5 мин", stanzaRu:"«Я видел свет, и свет мне скучен стал, / Но тьма — не лучше…»", stanzaEn:"“Adieu, adieu! my native shore…”", body:["Песнь I завершается не финалом, а паузой. Гарольд не нашёл исцеления в Испании, но нашёл вопросы, которые будет задавать себе дальше: что такое свобода, что такое слава, что такое любовь.","Байрон в предисловии к Песне I специально оговаривается: Гарольд — не автопортрет, хотя «некоторые эпизоды взяты из жизни автора». Это оговорка, которая только подогрела интерес: читатели искали Байрона в каждой строфе.","Песнь I вышла в марте 1812 года и за один день сделала Байрона самым читаемым поэтом Англии. «Я проснулся знаменитым», — написал он позже. Паломничество продолжилось — во второй песне Гарольд поплывёт в Грецию."], key:"Ключевая сцена: Гарольд снова на корабле, но теперь смотрит не назад, а вперёд. «Впереди — Греция» — и это слово звучит как обещание.", chars:["Чайльд-Гарольд","Байрон"], places:["Средиземное море"], note:"Песнь I и II были опубликованы вместе в 1812 году. Байрон дописал их за несколько недель."},
+
+  // CANTO 2
+  {id:"2-1", canto:2, num:1, title:"Отплытие к Греции", sub:"Море, шторм и надежда", img:IMG.greece, time:"6 мин", stanzaRu:"«Вперёд, вперёд! К Элладе, к берегам, / Где слава умерла, но не забыта…»", stanzaEn:"“Oh, that I were a boy again…”", body:["Вторая песнь начинается с моря. Гарольд плывёт к Греции — стране, которую он знает по книгам и в которую влюблён заочно. Байрон, побывавший в Греции в 1809–1810 годах, описывает её с болью: «Я вижу землю, где боги были людьми, а люди стали рабами».","Шторм в море становится метафорой внутреннего состояния Гарольда: он не может управлять кораблём, как не может управлять собственной жизнью. Но именно в шторме он чувствует себя живым.","Байрон вводит здесь знаменитое сравнение: море свободно, а человек — нет. «Море не знает царей» — эта мысль будет развиваться в Песне IV в финальной строфе об Океане."], key:"Ключевая сцена: шторм. Гарольд на палубе, ветер, волны — и впервые за всю поэму он улыбается. Стихия лечит его от скуки.", chars:["Чайльд-Гарольд"], places:["Эгейское море"], note:"Байрон плавал в Грецию на фрегате и пережил настоящий шторм. Описание документально точно."},
+  {id:"2-2", canto:2, num:2, title:"Афины и Акрополь", sub:"Парфенон и слава Эллады", img:IMG.athens2, time:"8 мин", stanzaRu:"«Афины! Где мудрецы в тени портиков / Спорили о бессмертии души…»", stanzaEn:"“Athens! where Athens and her chief delight…”", body:["Афины — сердце Песни II. Гарольд стоит на Акрополе, смотрит на Парфенон и видит не мрамор, а время: «Здесь Перикл говорил, здесь Платон думал, здесь всё было — и всё прошло».","Байрон с яростью пишет о лорде Элгине, вывозившем мраморы Парфенона в Лондон. Это первый в литературе протест против «культурного грабежа»: «Ты, Англия, вывезла богов, но не вывезла их духа».","Гарольд сравнивает современных греков с древними и находит их недостойными предков. Но в этом сравнении нет презрения — есть боль. «Греция спит, но не умерла» — и в этой фразе вся надежда Байрона, который позже погибнет за освобождение Греции."], key:"Ключевая сцена: Гарольд на Акрополе ночью. «Я стою там, где стояли боги, и чувствую себя ничтожеством» — и это чувство ничтожества впервые делает его смиренным.", chars:["Чайльд-Гарольд","Перикл (тень)","Лорд Элгин (упоминается)"], places:["Афины","Акрополь","Парфенон"], note:"Байрон написал на стене Парфенона своё имя. Надпись сохранилась до сих пор."},
+  {id:"2-3", canto:2, num:3, title:"Албания и Али-паша", sub:"Встреча с «львом Янины»", img:IMG.greece, time:"7 мин", stanzaRu:"«Али! Тиран, но в нём есть величие, / Как в буре, что ломает корабли…»", stanzaEn:"“Ali Pacha! — first, in Europe’s fashion…”", body:["Албания и город Янина, где правит Али-паша — деспот, которого Байрон называет «львом». Встреча с Али — одна из самых ярких сцен поэмы: Гарольд, молодой лорд, предстаёт перед старым тираном, и оба узнают друг в друге силу.","Али-паша описан как человек, в котором «добро и зло смешаны, как в море». Байрон не оправдывает его, но восхищается его умом, волей и восточной роскошью двора. Это портрет власти как таковой.","Гарольд впервые видит человека, который не скучает. Али живёт на пределе, рискует, строит, разрушает — и именно эта полнота жизни заставляет Гарольда задуматься о собственной пустоте."], key:"Ключевая сцена: пир у Али-паши. Гарольд в албанском костюме, подаренном пашой, — и впервые чувствует себя не туристом, а участником истории.", chars:["Чайльд-Гарольд","Али-паша Тепеленский"], places:["Янина","Албания"], note:"Байрон гостил у Али-паши в 1809 году. Паша подарил ему албанский костюм, в котором он позже позировал художнику."},
+  {id:"2-4", canto:2, num:4, title:"Константинополь", sub:"Босфор и Восток", img:IMG.greece, time:"7 мин", stanzaRu:"«Стамбул! Где Восток встречает Запад, / И оба — в упадке…»", stanzaEn:"“Oh, Constantinople! city of the mighty…”", body:["Константинополь — город на стыке Европы и Азии. Гарольд плывёт по Босфору и видит две цивилизации, которые не могут понять друг друга. Байрон описывает гаремы, мечети, базары — с любопытством, но без восторга.","Здесь звучит одна из самых цитируемых мыслей Байрона: «Восток — это зеркало, в котором Запад видит своё будущее». Османская империя, в упадке, напоминает Гарольду о том, что и великие империи смертны.","Гарольд, наблюдая за жизнью Стамбула, понимает: он не может судить Восток мерками Запада. Это урок толерантности, который Байрон усвоил раньше многих современников."], key:"Ключевая сцена: Гарольд на Босфоре на закате. «Два континента, два мира — и я между ними, ничей».", chars:["Чайльд-Гарольд"], places:["Константинополь","Босфор"], note:"Байрон переплыл Геллеспонт (Дарданеллы) в 1810 году, повторив подвиг лорда Леандра. Это было сенсацией."},
+  {id:"2-5", canto:2, num:5, title:"Саламин и Марафон", sub:"Битвы, где рождалась свобода", img:IMG.athens2, time:"6 мин", stanzaRu:"«Здесь греки встали — и персы отступили, / И свобода родилась…»", stanzaEn:"“The mountains look on Marathon…”", body:["Саламин и Марафон — места, где греки победили персов и где, по Байрону, родилась идея свободы. Гарольд стоит на поле Марафона и думает о том, что свобода — это не дар, а привычка, которую надо тренировать.","Байрон сравнивает марафонцев с современными греками и с англичанами: «Мы, англичане, гордимся свободой, но не умеем за неё умирать». Это упрек собственной стране, которую он любит и критикует одновременно.","Здесь впервые звучит тема, которая станет главной в жизни Байрона: он будет не только писать о свободе, но и умрёт за неё в Греции в 1824 году."], key:"Ключевая сцена: Гарольд на Марафоне. «Здесь бежал гонец, чтобы сказать: мы победили. А мы бежим — от самих себя».", chars:["Чайльд-Гарольд","Марафонец (легенда)"], places:["Марафон","Саламин"], note:"Байрон позже напишет оду «Марафон» и завещает похоронить своё сердце в Греции."},
+  {id:"2-6", canto:2, num:6, title:"Греция в упадке", sub:"Итоги второй песни", img:IMG.greece, time:"5 мин", stanzaRu:"«Греция спит, но не умерла, / И встанет…»", stanzaEn:"“Greece! — her very name is dear…”", body:["Песнь II завершается элегией: Греция в упадке, но её прошлое — это обещание будущего. Гарольд не находит в Греции исцеления, но находит веру: «Если Эллада могла, то и мы сможем».","Байрон в этой песне впервые говорит от собственного имени, а не через Гарольда. «Я видел Грецию, и я полюбил её» — это уже не фикция, а исповедь.","Песнь II вышла вместе с первой и была встречена с меньшим восторгом, но именно она показала, что Байрон — не просто автор любовных стихов, а поэт-мыслитель. Впереди — Песнь III, написанная после Ватерлоо."], key:"Ключевая сцена: Гарольд смотрит на Эгейское море. «Здесь всё началось. И здесь всё может начаться снова».", chars:["Чайльд-Гарольд","Байрон"], places:["Эгейское море"], note:"Песнь II посвящена Байрону его другом Хобхаусом, с которым он путешествовал в Грецию."},
+
+  // CANTO 3
+  {id:"3-1", canto:3, num:1, title:"Ватерлоо и Рейн", sub:"Поле битвы Наполеона", img:IMG.swiss, time:"7 мин", stanzaRu:"«Ватерлоо! Где поле было, / Там, где тысячи легли…»", stanzaEn:"“There was a sound of revelry by night…”", body:["Песнь III начинается с Ватерлоо — битвы, которая положила конец наполеоновским войнам. Байрон, приехавший в Бельгию в 1815 году, стоял на поле битвы через несколько дней после сражения и видел непогребённые тела.","«Там, где тысячи легли, / Трава была зеленее» — Байрон пишет о том, как природа безразлична к человеческой смерти. Это одна из самых сильных мыслей поэмы: «Природа не помнит, а человек должен».","Гарольд в этой песне почти исчезает. Говорит сам Байрон — поэт, который только что пережил скандал с женой Анной Изабеллой, разлуку с дочерью и изгнание из Англии. Ватерлоо — это и его личная битва."], key:"Ключевая сцена: Гарольд (и Байрон) на поле Ватерлоо. «Здесь Европа изменилась за один день. А я изменился за один год».", chars:["Чайльд-Гарольд","Байрон","Наполеон (упоминается)"], places:["Ватерлоо","Рейн"], note:"Песнь III была написана за три дня в июне 1816 года в замке Шато-де-Вийяр. Байрон назвал её «песней изгнанника»."},
+  {id:"3-2", canto:3, num:2, title:"Бал в Брюсселе", sub:"Ночь перед Ватерлоо", img:IMG.swiss, time:"6 мин", stanzaRu:"«Был бал, и в зале музыка звучала, / А за стеной — уже гремели пушки…»", stanzaEn:"“And there was mounting in hot haste…”", body:["Знаменитая сцена бала в Брюсселе в ночь перед Ватерлоо: герцог Веллингтон танцует, а за городом уже стоит армия Наполеона. Байрон описывает это как символ: «Люди танцуют на краю пропасти и называют это жизнью».","Гарольд на балу — это Байрон в Лондоне: он видит, как светская жизнь продолжается, пока мир рушится. «Мы смеёмся, чтобы не плакать» — эта мысль звучит в каждой строфе.","Бал становится метафорой всей поэмы: паломничество Гарольда — это попытка уйти с бала, но он везде находит тот же бал, только под другим названием."], key:"Ключевая сцена: музыка обрывается, слышны пушки. Танцующие замирают. «Это и есть жизнь: танец и пушки одновременно».", chars:["Чайльд-Гарольд","Герцог Веллингтон"], places:["Брюссель"], note:"Байрон был в Брюсселе в 1815 году и слышал рассказы очевидцев бала. Описание считается исторически точным."},
+  {id:"3-3", canto:3, num:3, title:"Женевское озеро", sub:"Шильонский замок и Шелли", img:IMG.geneva, time:"8 мин", stanzaRu:"«Шильон! Темница, где Бонивар томился, / И где теперь томится дух свободы…»", stanzaEn:"“The castle of Chillon! — the prison…”", body:["Женевское озеро и замок Шильон — место, где Байрон встретился с Перси Биши Шелли и где он написал «Узника Шильона». Гарольд бродит по замку и видит камеру, где был закован Бонивар, и думает о свободе, которая стоит дороже жизни.","Байрон и Шелли плавали по озеру, читали друг другу стихи и спорили о Боге, природе и политике. Эта неделя в июне 1816 года — одна из самых плодотворных в истории литературы: за несколько дней были написаны «Узник Шильона», Песнь III и «Франкенштейн» Мэри Шелли.","Шильон становится символом: замок-тюрьма, который стал храмом свободы. Байрон вырезал своё имя на стене камеры — и это имя до сих пор там."], key:"Ключевая сцена: Гарольд в камере Бонивара. «Здесь человек был закован, но дух его — нет. И это страшнее для тирана, чем цепи».", chars:["Чайльд-Гарольд","Байрон","Перси Биши Шелли","Бонивар"], places:["Женевское озеро","Замок Шильон"], note:"Байрон и Шелли плавали на лодке по озеру и читали «Исповедь» Руссо. Руссо — главный предшественник Байрона."},
+  {id:"3-4", canto:3, num:4, title:"Природа как храм", sub:"Альпы, Юнгфрау и гроза", img:IMG.swiss, time:"7 мин", stanzaRu:"«Я люблю не человека, а природу, / В ней нет лжи…»", stanzaEn:"“I love not Man, but Nature…”", body:["В Песне III природа становится главным героем. Гарольд (и Байрон) заявляет: «Я люблю не человека, а природу». Альпы, Юнгфрау, гроза над озером — всё это описано с точностью, которая до Байрона была редка в поэзии.","Гроза над Женевским озером, которую Байрон пережил вместе с Шелли, описана как откровение: «Небо разверзлось, и мы увидели, как мало мы значим». Это не страх, а восторг — романтический ужас перед бесконечностью.","Байрон вводит здесь идею, которая станет центральной для романтизма: природа — это не фон, а собеседник. Она не лжёт, не лицемерит, не предает. В отличие от людей."], key:"Ключевая сцена: гроза над озером. Гарольд и Шелли на лодке, молнии, гром — и тишина после. «Природа сказала всё, что хотела. Теперь наша очередь молчать».", chars:["Чайльд-Гарольд","Байрон","Шелли"], places:["Альпы","Юнгфрау","Женевское озеро"], note:"Строфа «I love not Man, but Nature» — одна из самых цитируемых в английской литературе. Её переводили все русские переводчики."},
+  {id:"3-5", canto:3, num:5, title:"Клермон и Ада", sub:"Личная драма Байрона", img:IMG.geneva, time:"6 мин", stanzaRu:"«Ада! Имя, которое я не могу забыть…»", stanzaEn:"“Ada! — sole daughter of my house and heart…”", body:["В этой части Песни III Байрон впервые прямо говорит о личном: о дочери Аде, оставшейся в Англии, о жене Анне Изабелле, о скандале, который вынудил его покинуть страну. Гарольд здесь — лишь маска, за которой прячется сам поэт.","«Ада! Единственная дочь моего дома и сердца» — эта строфа была написана в Клермоне, где Байрон жил летом 1816 года. Он не видел дочь и знал, что не увидит её долго. Это самая интимная часть поэмы.","Байрон понимает: паломничество Гарольда — это и его собственное изгнание. «Я не бежал от Англии, я бежал от себя. Но я взял себя с собой»."], key:"Ключевая сцена: Байрон пишет письмо Аде, но не отправляет. «Она вырастет и поймёт. А пока — пусть не знает».", chars:["Байрон","Ада Байрон","Анна Изабелла"], places:["Клермон","Женева"], note:"Ада Байрон позже станет известна как первый программист — она написала алгоритм для аналитической машины Бэббиджа."},
+  {id:"3-6", canto:3, num:6, title:"Прощание с Европой", sub:"Итоги третьей песни", img:IMG.swiss, time:"5 мин", stanzaRu:"«Прощай, Европа! Я видел тебя, / И ты мне не нужна…»", stanzaEn:"“Farewell, farewell! — Europe’s shores…”", body:["Песнь III завершается прощанием: Гарольд покидает Швейцарию и направляется в Италию. Но прощание это не окончательное — Европа будет преследовать его и в Песне IV.","Байрон в этой песне окончательно стирает границу между Гарольдом и собой. «Гарольд — это я, но не совсем. Это я, каким я мог бы быть, если бы не…» — эта оговорка становится всё менее убедительной.","Песнь III была опубликована в 1816 году и вызвала скандал: читатели узнали в Гарольде Байрона и начали искать в поэме его личную жизнь. Байрон не отрицал — он лишь улыбался."], key:"Ключевая сцена: Гарольд на границе Швейцарии и Италии. «Впереди — Венеция. Впереди — новая жизнь. Или та же, но в маске».", chars:["Чайльд-Гарольд","Байрон"], places:["Швейцария","Италия"], note:"Песнь III посвящена Байрону его другом лордом Брумом, но фактически это самая личная песнь."},
+
+  // CANTO 4
+  {id:"4-1", canto:4, num:1, title:"Венеция", sub:"Карнавал и маски", img:IMG.venice, time:"7 мин", stanzaRu:"«Венеция! Где море — улица, / А улица — море…»", stanzaEn:"“Oh, Venice! Venice! when thy marble walls…”", body:["Песнь IV начинается с Венеции — города, который Байрон любил больше всех. Он жил здесь в 1817–1819 годах, писал «Дон Жуана», влюбился в Маргариту Когни и стал частью венецианской жизни.","Венеция описана как город масок: карнавал, где все скрывают лица, — это метафора жизни, где все скрывают души. Гарольд на карнавале чувствует себя дома: «Здесь все притворяются, как и я».","Байрон с ностальгией пишет о Венеции как о республике, которая была свободой и стала музеем. «Венеция умерла, но её труп красив» — эта фраза стала крылатой."], key:"Ключевая сцена: карнавал. Гарольд в маске смотрит на маски. «Кто из нас настоящий? Никто. И это — честность».", chars:["Чайльд-Гарольд","Байрон","Маргарита Когни"], places:["Венеция"], note:"Байрон жил в Венеции в палаццо Мокениго на Гранд-канале. Его комната с видом на канал сохранилась."},
+  {id:"4-2", canto:4, num:2, title:"Рим и Колизей", sub:"Развалины и падение империй", img:IMG.venice2, time:"8 мин", stanzaRu:"«Рим! Где Колизей стоит, / Как труп великана…»", stanzaEn:"“Oh, Rome! my country! city of the soul!”", body:["Рим — город, где Гарольд впервые чувствует себя не туристом, а наследником. Колизей, форум, Пантеон — всё это руины, но руины, которые говорят громче, чем дворцы.","Байрон пишет о Колизее как о месте, где «время остановилось». Гладиаторы, христиане, императоры — все мертвы, но их тени спорят в камнях. Гарольд слушает этот спор и понимает: история — это не прошлое, а настоящее, только в костюме.","Здесь звучит знаменитая строфа: «Я видел Рим, и Рим мне показался / Могилой, где лежит весь мир». Это не пессимизм, а признание: всё великое смертно, но память о нём — нет."], key:"Ключевая сцена: Гарольд в Колизее ночью. «Здесь умирали люди ради забавы. А мы умираем ради скуки. Что хуже?»", chars:["Чайльд-Гарольд"], places:["Рим","Колизей","Форум"], note:"Байрон написал в Колизее строфу «When falls the Coliseum, Rome shall fall». Её вырезали на стене Колизея."},
+  {id:"4-3", canto:4, num:3, title:"Флоренция и Арно", sub:"Данте, Микеланджело и красота", img:IMG.venice, time:"6 мин", stanzaRu:"«Флоренция! Где Данте был изгнан, / И где его душа нашла покой…»", stanzaEn:"“Oh, Florence! — city of the living dead…”", body:["Флоренция — город Данте, Микеланджело и Медичи. Гарольд бродит по галерее Уффици и видит «Венеру» Боттичелли, «Давида» Микеланджело — и понимает, что красота переживает империи.","Байрон, который сам был изгнан из Англии, как Данте из Флоренции, чувствует родство с великим изгнанником. «Данте писал в изгнании. Я пишу в изгнании. Изгнание — это не наказание, а школа».","Флоренция для Гарольда — это урок: искусство — единственный способ победить время. «Империи падают, а Венера остаётся»."], key:"Ключевая сцена: Гарольд в Уффици. «Я видел Венеру. Она не стареет. А я — да. И это — разница между искусством и жизнью».", chars:["Чайльд-Гарольд","Данте (тень)","Микеланджело (тень)"], places:["Флоренция","Уффици"], note:"Байрон написал о Флоренции в письме: «Это единственный город, где я чувствую себя дома»."},
+  {id:"4-4", canto:4, num:4, title:"Падуя и Равенна", sub:"Тиссо, Данте и гробницы", img:IMG.venice2, time:"6 мин", stanzaRu:"«Равенна! Где Данте спит, / И где его душа не спит…»", stanzaEn:"“In Ravenna’s dusky wood…”", body:["Равенна — город, где Байрон жил в 1819–1821 годах и где похоронен Данте. Гарольд посещает гробницу Данте и думает о том, что изгнание — это не конец, а начало: Данте в изгнании написал «Божественную комедию».","Падуя и Равенна — это города тишины. Здесь нет карнавала Венеции, нет величия Рима. Здесь — только время, которое течёт медленно и слышно.","Байрон в Равенне написал «Проповедника» и «Марино Фальеро». Гарольд в Равенне — это Байрон, который устал от странствий и ищет покоя, но не находит его."], key:"Ключевая сцена: Гарольд у гробницы Данте. «Он был изгнан, как я. Он писал, как я. Он умер в чужой земле, как я, может быть, умру».", chars:["Чайльд-Гарольд","Байрон","Данте"], places:["Равенна","Падуя"], note:"Байрон жил в Равенне в палаццо Гуиччоли вместе с Терезой Гуиччоли, в которую был влюблён."},
+  {id:"4-5", canto:4, num:5, title:"Океан", sub:"Финальная строфа", img:IMG.venice, time:"7 мин", stanzaRu:"«Есть упоение в пути без дорог, / Есть наслаждение в одиночестве…»", stanzaEn:"“There is a pleasure in the pathless woods…”", body:["Самая знаменитая строфа поэмы — об Океане. Гарольд (и Байрон) заявляет: «Есть упоение в пути без дорог, / Есть наслаждение в одиночестве, / Есть общество, где нет людей, / Когда с глубинным океаном / Общаешься в его могучем одиночестве».","Океан — это последний герой поэмы. Он свободен, бесконечен, безмолвен. В отличие от человека, он не лжёт, не предает, не устаёт. «Океан не знает царей» — и в этом его величие.","Байрон написал эту строфу, плавая в Средиземном море. Она стала гимном романтизма: свобода, одиночество, бесконечность. Её цитировали от Пушкина до наших дней."], key:"Ключевая сцена: Гарольд на корабле в открытом море. «Океан! Ты — единственный, кто не устал от меня. И я не устал от тебя».", chars:["Чайльд-Гарольд","Байрон"], places:["Средиземное море","Океан"], note:"Строфа об Океане была переведена на русский язык более двадцати раз. Самый известный перевод — Георгиевского."},
+  {id:"4-6", canto:4, num:6, title:"Финал паломничества", sub:"Гарольд = Байрон", img:IMG.venice, time:"6 мин", stanzaRu:"«Я видел мир, и мир меня не понял, / Но я его — понял…»", stanzaEn:"“My task is done, my song hath ceased…”", body:["Песнь IV завершается признанием: паломничество окончено, но путь не завершён. Гарольд не нашёл исцеления, но нашёл себя. «Я не стал лучше, но я стал честнее» — это итог четырёх песен.","Байрон в финале окончательно стирает границу между собой и Гарольдом: «Гарольд — это я, но я — не Гарольд. Это я, каким я был, когда искал. Теперь я ищу иначе».","Песнь IV вышла в 1818 году и была встречена с восторгом. Байрон стал самым читаемым поэтом Европы. Но паломничество не закончилось: впереди были «Дон Жуан», «Манфред», Греция и смерть в Миссолонги в 1824 году. Гарольд умер, Байрон — нет. Он продолжил путь."], key:"Ключевая сцена: Гарольд смотрит на горизонт. «Паломничество окончено. Но я — нет».", chars:["Чайльд-Гарольд","Байрон"], places:["Средиземное море"], note:"Песнь IV посвящена Перси Биши Шелли. Байрон написал её в Венеции и Равенне в 1817–1818 годах."}
+];
+
+const CHARACTERS = [
+  {name:"Чайльд-Гарольд", role:"Герой поэмы", desc:"Молодой лорд, пресыщенный светом. Ищет исцеления в странствиях, но находит лишь вопросы. Alter ego Байрона.", tag:"Главный герой"},
+  {name:"Джордж Гордон Байрон", role:"Автор и рассказчик", desc:"Поэт, который всё больше говорит от собственного имени. К Песне III Гарольд и Байрон сливаются в одно лицо.", tag:"Автор"},
+  {name:"Инес", role:"Испанская девушка", desc:"Встреченная в Севилье. Символ Испании: гордая, недоступная, живая. Любовь Гарольда вспыхивает и гаснет.", tag:"Песнь I"},
+  {name:"Али-паша Тепеленский", role:"Тиран Янины", desc:"«Лев Янины». Деспот, но с величием. Байрон восхищается его волей и умом, не оправдывая жестокость.", tag:"Песнь II"},
+  {name:"Перси Биши Шелли", role:"Поэт и друг", desc:"Встретился с Байроном в Швейцарии в 1816 году. Вместе плавали по Женевскому озеру, писали шедевры.", tag:"Песнь III"},
+  {name:"Ада Байрон", role:"Дочь Байрона", desc:"Единственная дочь Байрона и Анны Изабеллы. Байрон не видел её годами. Позже — первый программист.", tag:"Песнь III"},
+  {name:"Бонивар", role:"Узник Шильона", desc:"Швейцарский патриот, закованный в замке Шильон. Герой поэмы «Узник Шильона». Символ свободы.", tag:"Песнь III"},
+  {name:"Данте Алигьери", role:"Изгнанник Флоренции", desc:"Тень, с которой Байрон чувствует родство. Оба — изгнанники, оба писали в изгнании.", tag:"Песнь IV"},
+  {name:"Маргарита Когни", role:"Венецианка", desc:"Возлюбленная Байрона в Венеции. Жена пекаря, с которой он жил в палаццо Мокениго.", tag:"Песнь IV"},
+  {name:"Оруженосец Гарольда", role:"Верный спутник", desc:"Единственный, кто следует за Гарольдом без вопросов. Символ верности в мире, где все предают.", tag:"Все песни"}
+];
+
+const PLACES = [
+  {name:"Лиссабон", canto:"Песнь I", desc:"Столица Португалии, ворота Испании. Здесь Гарольд высаживается и впервые видит войну с Наполеоном.", ep:"1-2"},
+  {name:"Кадис", canto:"Песнь I", desc:"Город-порт, осаждённый французами. Роскошь и война рядом.", ep:"1-2"},
+  {name:"Севилья", canto:"Песнь I", desc:"Город страсти, корриды и Инес. Кульминация испанской части.", ep:"1-3"},
+  {name:"Гранада", canto:"Песнь I", desc:"Альгамбра, мавританское наследие, легенды о любви и падении династий.", ep:"1-4"},
+  {name:"Афины", canto:"Песнь II", desc:"Акрополь, Парфенон, слава Эллады и боль упадка. Сердце Песни II.", ep:"2-2"},
+  {name:"Янина", canto:"Песнь II", desc:"Столица Али-паши. Встреча Гарольда с «львом Янины».", ep:"2-3"},
+  {name:"Константинополь", canto:"Песнь II", desc:"Босфор, Восток и Запад. Город на стыке цивилизаций.", ep:"2-4"},
+  {name:"Марафон", canto:"Песнь II", desc:"Поле битвы греков с персами. Место, где родилась свобода.", ep:"2-5"},
+  {name:"Ватерлоо", canto:"Песнь III", desc:"Поле битвы Наполеона. Европа изменилась за один день.", ep:"3-1"},
+  {name:"Женевское озеро", canto:"Песнь III", desc:"Шильонский замок, Байрон и Шелли, гроза и откровение.", ep:"3-3"},
+  {name:"Альпы", canto:"Песнь III", desc:"Юнгфрау, природа как храм. «Я люблю не человека, а природу».", ep:"3-4"},
+  {name:"Венеция", canto:"Песнь IV", desc:"Карнавал, маски, Гранд-канал. Город, который Байрон любил больше всех.", ep:"4-1"},
+  {name:"Рим", canto:"Песнь IV", desc:"Колизей, форум, руины. «Рим — могила, где лежит весь мир».", ep:"4-2"},
+  {name:"Флоренция", canto:"Песнь IV", desc:"Данте, Микеланджело, Уффици. Красота, переживающая империи.", ep:"4-3"},
+  {name:"Равенна", canto:"Песнь IV", desc:"Гробница Данте, тишина, изгнание. Город последних лет Байрона в Италии.", ep:"4-4"}
+];
+
+const QUOTES = [
+  {text:"Есть упоение в пути без дорог, / Есть наслаждение в одиночестве, / Есть общество, где нет людей, / Когда с глубинным океаном / Общаешься в его могучем одиночестве.", source:"Песнь IV, строфа 178"},
+  {text:"Я люблю не человека, а природу. / В ней нет лжи, нет лицемерия, нет предательства.", source:"Песнь III, строфа 69"},
+  {text:"Я видел свет, и свет мне скучен стал. / Но тьма — не лучше. И я — не лучше.", source:"Песнь I, строфа 1"},
+  {text:"Греция спит, но не умерла. / И встанет — если мы не спим.", source:"Песнь II, строфа 86"},
+  {text:"Океан не знает царей. / Он свободен — и в этом его величие.", source:"Песнь IV, строфа 179"},
+  {text:"Венеция умерла, но её труп красив.", source:"Песнь IV, строфа 1"},
+  {text:"Я не бежал от Англии, я бежал от себя. / Но я взял себя с собой.", source:"Песнь III, строфа 98"},
+  {text:"Паломничество окончено. Но я — нет.", source:"Песнь IV, строфа 186"}
+];
+
+const QUIZ = {
+  1:[{q:"Куда Гарольд отправляется в Песне I?", a:["В Грецию","В Испанию и Португалию","В Италию"], correct:1},{q:"Что Гарольд видит в Севилье?", a:["Карнавал","Корриду и Инес","Грозу"], correct:1},{q:"Кто автор поэмы?", a:["Шелли","Пушкин","Байрон"], correct:2}],
+  2:[{q:"С кем Гарольд встречается в Янине?", a:["С Али-пашой","С Наполеоном","С Данте"], correct:0},{q:"Что Гарольд видит в Афинах?", a:["Колизей","Парфенон","Альгамбру"], correct:1},{q:"За что Байрон позже погибнет?", a:["За Испанию","За освобождение Греции","За Италию"], correct:1}],
+  3:[{q:"Где Байрон встретился с Шелли?", a:["В Венеции","У Женевского озера","В Риме"], correct:1},{q:"Что Байрон заявляет о природе?", a:["«Я люблю не человека, а природу»","«Природа — фон»","«Природа лжёт»"], correct:0},{q:"О ком Байрон пишет в Клермоне?", a:["О Шелли","О дочери Аде","О Наполеоне"], correct:1}],
+  4:[{q:"С какого города начинается Песнь IV?", a:["С Рима","С Венеции","С Флоренции"], correct:1},{q:"О чём финальная строфа?", a:["О Колизее","Об Океане","О Данте"], correct:1},{q:"Гарольд — это…", a:["Вымышленный герой","Alter ego Байрона","Историческая личность"], correct:1}]
+};
+
+// ============ STATE ============
+let settings = JSON.parse(localStorage.getItem('ch_settings')||'{}');
+let bookmarks = JSON.parse(localStorage.getItem('ch_bookmarks')||'[]');
+let progressMap = JSON.parse(localStorage.getItem('ch_progress')||'{}');
+let lastRead = localStorage.getItem('ch_lastRead')||'1-1';
+let currentId = null;
+
+function saveSettings(){ localStorage.setItem('ch_settings', JSON.stringify(settings)); }
+function saveBookmarks(){ localStorage.setItem('ch_bookmarks', JSON.stringify(bookmarks)); }
+function saveProgress(){ localStorage.setItem('ch_progress', JSON.stringify(progressMap)); }
+
+function applySettings(){
+  const fs = settings.fs||19, lh = settings.lh||1.85, w = settings.w||720, theme = settings.theme||'parchment';
+  document.documentElement.style.setProperty('--reader-fs', fs+'px');
+  document.documentElement.style.setProperty('--reader-lh', lh);
+  document.documentElement.style.setProperty('--reader-w', w+'px');
+  document.body.dataset.theme = theme;
+  const fsEl=document.getElementById('fsRange'); if(fsEl) fsEl.value=fs;
+  const lhEl=document.getElementById('lhRange'); if(lhEl) lhEl.value=lh;
+  const fsL=document.getElementById('fsLabel'); if(fsL) fsL.textContent=fs+' px';
+  const fsL2=document.getElementById('fsLabel2'); if(fsL2) fsL2.textContent=fs+'px';
+  const lhL=document.getElementById('lhLabel'); if(lhL) lhL.textContent=lh;
+  const names={parchment:'Пергамент',night:'Ночь',sepia:'Сепия',paper:'Бумага'};
+  const tn=document.getElementById('themeName'); if(tn) tn.textContent=names[theme]||theme;
+  document.querySelectorAll('.theme-dot').forEach(d=>d.classList.toggle('active', d.dataset.theme===theme));
+}
+function setTheme(t, el){ settings.theme=t; saveSettings(); applySettings(); toast('Тема: '+({parchment:'Пергамент',night:'Ночь',sepia:'Сепия',paper:'Бумага'}[t])); }
+function setFs(v){ settings.fs=+v; saveSettings(); applySettings(); }
+function changeFs(d){ settings.fs=Math.min(26,Math.max(15,(settings.fs||19)+d)); saveSettings(); applySettings(); }
+function setLh(v){ settings.lh=+v; saveSettings(); applySettings(); }
+function setWidth(w, el){ settings.w=w; saveSettings(); applySettings(); document.querySelectorAll('.width-btn').forEach(b=>{b.classList.remove('bg-[#8b1e2d]','text-white');}); if(el){el.classList.add('bg-[#8b1e2d]','text-white');} }
+function resetSettings(){ settings={fs:19,lh:1.85,w:720,theme:'parchment'}; saveSettings(); applySettings(); toast('Настройки сброшены'); }
+function toggleSettings(){ document.getElementById('settingsPanel').classList.toggle('hidden'); }
+function toast(msg){ const t=document.getElementById('toast'); t.textContent=msg; t.classList.remove('hidden'); setTimeout(()=>t.classList.add('hidden'),2200); }
+
+// ============ HELPERS ============
+function epById(id){ return EPISODES.find(e=>e.id===id); }
+function cantoById(n){ return CANTOS.find(c=>c.id===+n); }
+function epsOfCanto(n){ return EPISODES.filter(e=>e.canto===+n); }
+function prevNext(id){
+  const idx = EPISODES.findIndex(e=>e.id===id);
+  return {prev: EPISODES[idx-1]||null, next: EPISODES[idx+1]||null};
+}
+function isBookmarked(id){ return bookmarks.includes(id); }
+function toggleBookmark(id){
+  if(isBookmarked(id)){ bookmarks=bookmarks.filter(b=>b!==id); toast('Закладка удалена'); }
+  else { bookmarks.push(id); toast('Добавлено в закладки'); }
+  saveBookmarks(); renderBookmarkBtn(id);
+}
+function renderBookmarkBtn(id){
+  const btn=document.getElementById('bmBtn'); if(!btn) return;
+  const on=isBookmarked(id);
+  btn.innerHTML = on ? '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 21l-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg> В закладках' : '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg> Закладка';
+  btn.classList.toggle('bg-[#8b1e2d]', on); btn.classList.toggle('text-white', on);
+}
+
+// ============ ROUTER ============
+function router(){
+  const hash = location.hash.replace('#','')||'/';
+  const parts = hash.split('/').filter(Boolean);
+  const app = document.getElementById('app');
+  window.scrollTo({top:0});
+  document.getElementById('mobileMenu').classList.add('hidden');
+  currentId=null;
+
+  if(parts.length===0){ app.innerHTML=renderHome(); afterRender(); return; }
+  if(parts[0]==='preface'){ app.innerHTML=renderPreface(); afterRender(); return; }
+  if(parts[0]==='dedication'){ app.innerHTML=renderDedication(); afterRender(); return; }
+  if(parts[0]==='characters'){ app.innerHTML=renderCharacters(); afterRender(); return; }
+  if(parts[0]==='places'){ app.innerHTML=renderPlaces(); afterRender(); return; }
+  if(parts[0]==='author'){ app.innerHTML=renderAuthor(); afterRender(); return; }
+  if(parts[0]==='analysis'){ app.innerHTML=renderAnalysis(); afterRender(); return; }
+  if(parts[0]==='timeline'){ app.innerHTML=renderTimeline(); afterRender(); return; }
+  if(parts[0]==='quotes'){ app.innerHTML=renderQuotes(); afterRender(); return; }
+  if(parts[0]==='bookmarks'){ app.innerHTML=renderBookmarks(); afterRender(); return; }
+  if(parts[0].startsWith('canto-')){
+    const n = parts[0].replace('canto-','');
+    if(parts[1]){ // episode
+      const id = n+'-'+parts[1];
+      const ep = epById(id);
+      if(ep){ currentId=id; localStorage.setItem('ch_lastRead',id); lastRead=id; app.innerHTML=renderReader(ep); afterRender(); return; }
+    }
+    app.innerHTML=renderCantoOverview(+n); afterRender(); return;
+  }
+  app.innerHTML=renderHome(); afterRender();
+}
+window.addEventListener('hashchange', router);
+
+function afterRender(){
+  applySettings();
+  // progress on scroll
+  window.onscroll = ()=>{
+    const doc=document.documentElement;
+    const total=doc.scrollHeight - doc.clientHeight;
+    const pct = total>0 ? (doc.scrollTop/total)*100 : 0;
+    document.getElementById('progressBar').style.width=pct+'%';
+    if(currentId){
+      progressMap[currentId]=Math.max(progressMap[currentId]||0, Math.round(pct));
+      // if near bottom, mark 100
+      if(pct>92) progressMap[currentId]=100;
+      saveProgress();
+      updateTocProgress();
+    }
+  };
+  // reveal animations
+  document.querySelectorAll('.fade-up').forEach((el,i)=>{ el.style.animationDelay=(i*0.06)+'s'; });
+}
+
+function updateTocProgress(){
+  document.querySelectorAll('[data-toc-progress]').forEach(el=>{
+    const id=el.dataset.tocProgress; const p=progressMap[id]||0;
+    el.style.width=p+'%';
+    const check=el.closest('.toc-item')?.querySelector('.toc-check');
+    if(check){ check.style.opacity = p>=90 ? '1':'0.25'; check.textContent = p>=90 ? '✓':'○'; }
+  });
+}
+
+// ============ TEMPLATES ============
+function tocHTML(activeId){
+  let html='';
+  CANTOS.forEach(c=>{
+    html+=`<div class="mb-5"><a href="#/canto-${c.id}" class="block px-3 py-2 rounded-xl font-bold text-[13px] hover:bg-black/5">${c.title} · ${c.subtitle}</a><div class="mt-1 space-y-1">`;
+    epsOfCanto(c.id).forEach(ep=>{
+      const active = ep.id===activeId;
+      const p = progressMap[ep.id]||0;
+      html+=`<a href="#/canto-${ep.canto}/${ep.num}" class="toc-item toc-link ${active?'active':''} block px-3 py-2.5 rounded-xl text-[13px] leading-snug">
+        <div class="flex items-start justify-between gap-2"><span class="font-semibold">${ep.num}. ${ep.title}</span><span class="toc-check text-[11px] shrink-0 mt-0.5" style="opacity:${p>=90?1:0.25}">${p>=90?'✓':'○'}</span></div>
+        <div class="muted text-[11px] mt-0.5">${ep.sub}</div>
+        <div class="h-1 rounded-full mt-2 overflow-hidden" style="background:rgba(0,0,0,.08)"><div data-toc-progress="${ep.id}" class="h-full bg-[#8b1e2d]" style="width:${p}%"></div></div>
+      </a>`;
+    });
+    html+=`</div></div>`;
+  });
+  return html;
+}
+
+function readerToolbar(ep){
+  return `<div class="no-print sticky top-[68px] z-30 -mx-4 sm:mx-0 px-4 sm:px-0 py-3 mb-6 flex flex-wrap items-center gap-2" style="background:var(--bg); border-bottom:1px solid var(--line)">
+    <div class="flex items-center gap-1.5">
+      <button onclick="changeFs(-1)" class="w-9 h-9 rounded-full chip text-xs font-bold">A−</button>
+      <span id="fsLabel2" class="text-xs font-bold w-10 text-center">${settings.fs||19}px</span>
+      <button onclick="changeFs(1)" class="w-9 h-9 rounded-full chip text-xs font-bold">A+</button>
+    </div>
+    <div class="flex gap-1.5 ml-1">
+      <button class="theme-dot ${settings.theme==='parchment'?'active':''}" data-theme="parchment" style="background:#f6f1e7;width:28px;height:28px" onclick="setTheme('parchment',this)"></button>
+      <button class="theme-dot ${settings.theme==='night'?'active':''}" data-theme="night" style="background:#12100e;width:28px;height:28px" onclick="setTheme('night',this)"></button>
+      <button class="theme-dot ${settings.theme==='sepia'?'active':''}" data-theme="sepia" style="background:#f4e8d0;width:28px;height:28px" onclick="setTheme('sepia',this)"></button>
+      <button class="theme-dot ${settings.theme==='paper'?'active':''}" data-theme="paper" style="background:#fff;width:28px;height:28px" onclick="setTheme('paper',this)"></button>
+    </div>
+    <div class="flex-1"></div>
+    <button id="bmBtn" onclick="toggleBookmark('${ep.id}')" class="h-9 px-4 rounded-full chip text-xs font-bold flex items-center gap-2">${isBookmarked(ep.id)?'<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 21l-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg> В закладках':'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg> Закладка'}</button>
+    <button onclick="sharePage()" class="h-9 px-4 rounded-full chip text-xs font-bold">Поделиться</button>
+    <button onclick="toggleToc()" class="lg:hidden h-9 px-4 rounded-full btn-accent text-xs font-bold">Оглавление</button>
+  </div>`;
+}
+
+function renderReader(ep){
+  const canto=cantoById(ep.canto);
+  const {prev,next}=prevNext(ep.id);
+  const isLastOfCanto = epsOfCanto(ep.canto).slice(-1)[0].id===ep.id;
+  const quiz = isLastOfCanto ? QUIZ[ep.canto] : null;
+  return `<div class="page-enter max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-6 lg:py-10">
+    <div class="flex gap-8 items-start">
+      <!-- Sidebar TOC -->
+      <aside class="hidden lg:block w-[300px] shrink-0 sticky top-[84px] max-h-[calc(100vh-100px)] overflow-y-auto pr-2 pb-6">
+        <div class="card rounded-2xl p-4">
+          <div class="flex items-center justify-between mb-3"><h3 class="font-bold text-xs uppercase tracking-widest">Оглавление</h3><a href="#/bookmarks" class="text-[11px] font-bold accent">Закладки (${bookmarks.length})</a></div>
+          ${tocHTML(ep.id)}
+          <div class="pt-3 border-t line mt-2 space-y-1">
+            <a href="#/preface" class="block px-3 py-2 rounded-xl text-[13px] hover:bg-black/5">Предисловие</a>
+            <a href="#/characters" class="block px-3 py-2 rounded-xl text-[13px] hover:bg-black/5">Герои</a>
+            <a href="#/places" class="block px-3 py-2 rounded-xl text-[13px] hover:bg-black/5">Места</a>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Article -->
+      <article class="flex-1 min-w-0">
+        <div class="mx-auto" style="max-width:var(--reader-w)">
+          ${readerToolbar(ep)}
+          <nav class="text-[12px] muted font-semibold mb-6 flex flex-wrap gap-2 items-center">
+            <a href="#/" class="hover:text-[#8b1e2d]">Главная</a><span>/</span>
+            <a href="#/canto-${ep.canto}" class="hover:text-[#8b1e2d]">${canto.title}</a><span>/</span>
+            <span style="color:var(--ink)">${ep.title}</span>
+            <span class="ml-auto chip px-3 py-1 rounded-full text-[11px]">${ep.time} чтения</span>
+          </nav>
+
+          <div class="text-center mb-8">
+            <div class="text-[11px] uppercase tracking-[0.22em] font-bold accent mb-3">${canto.title} · ${canto.subtitle} · Эпизод ${ep.num} из 6</div>
+            <h1 class="display font-bold text-[42px] sm:text-[56px] leading-[0.95] tracking-tight">${ep.title}</h1>
+            <p class="serif italic muted text-[17px] mt-3">${ep.sub}</p>
+            <div class="ornament max-w-[280px] mx-auto mt-6"><span class="display text-xl accent">❦</span></div>
+          </div>
+
+          <figure class="mb-8 rounded-3xl overflow-hidden card">
+            <img src="${ep.img}" alt="${ep.title}" class="w-full h-[280px] sm:h-[360px] object-cover">
+            <figcaption class="px-5 py-3 text-[12px] muted flex justify-between"><span>${canto.route}</span><span>${canto.years}</span></figcaption>
+          </figure>
+
+          <blockquote class="card rounded-2xl p-6 sm:p-8 mb-8 border-l-4" style="border-left-color:var(--accent)">
+            <div class="text-[11px] uppercase tracking-widest font-bold accent mb-3">Ключевая строфа</div>
+            <p class="stanza text-[19px] leading-relaxed">${ep.stanzaRu}</p>
+            <p class="serif italic muted text-[14px] mt-3">${ep.stanzaEn}</p>
+          </blockquote>
+
+          <div class="reader-body">
+            ${ep.body.map(p=>`<p>${p}</p>`).join('')}
+          </div>
+
+          <div class="card rounded-2xl p-6 mt-8">
+            <div class="text-[11px] uppercase tracking-widest font-bold accent mb-2">Ключевая сцена</div>
+            <p class="serif text-[16px] leading-relaxed">${ep.key}</p>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4 mt-4">
+            <div class="card rounded-2xl p-5">
+              <div class="font-bold text-xs uppercase tracking-widest mb-3">Действующие лица</div>
+              <div class="flex flex-wrap gap-2">${ep.chars.map(c=>`<a href="#/characters" class="chip px-3 py-1.5 rounded-full text-xs font-semibold">${c}</a>`).join('')}</div>
+            </div>
+            <div class="card rounded-2xl p-5">
+              <div class="font-bold text-xs uppercase tracking-widest mb-3">Места</div>
+              <div class="flex flex-wrap gap-2">${ep.places.map(p=>`<a href="#/places" class="chip px-3 py-1.5 rounded-full text-xs font-semibold">${p}</a>`).join('')}</div>
+            </div>
+          </div>
+
+          <div class="mt-4 p-5 rounded-2xl" style="background:var(--bg2); border:1px dashed var(--line)">
+            <div class="text-[11px] uppercase tracking-widest font-bold mb-2">Примечание</div>
+            <p class="serif text-[14px] leading-relaxed muted">${ep.note}</p>
+          </div>
+
+          ${quiz?renderQuiz(ep.canto, quiz):''}
+
+          <!-- Prev/Next -->
+          <div class="grid sm:grid-cols-2 gap-4 mt-10 no-print">
+            ${prev?`<a href="#/canto-${prev.canto}/${prev.num}" class="card card-hover rounded-2xl p-5 block"><div class="text-[11px] uppercase tracking-widest muted font-bold mb-1">← Предыдущий эпизод</div><div class="font-bold display text-xl leading-tight">${prev.title}</div><div class="muted text-xs mt-1">${cantoById(prev.canto).title} · ${prev.sub}</div></a>`:'<div></div>'}
+            ${next?`<a href="#/canto-${next.canto}/${next.num}" class="card card-hover rounded-2xl p-5 block text-right"><div class="text-[11px] uppercase tracking-widest muted font-bold mb-1">Следующий эпизод →</div><div class="font-bold display text-xl leading-tight">${next.title}</div><div class="muted text-xs mt-1">${cantoById(next.canto).title} · ${next.sub}</div></a>`:`<a href="#/canto-${ep.canto}" class="card card-hover rounded-2xl p-5 block text-right"><div class="text-[11px] uppercase tracking-widest muted font-bold mb-1">К оглавлению песни →</div><div class="font-bold display text-xl leading-tight">${canto.title}</div><div class="muted text-xs mt-1">${canto.subtitle}</div></a>`}
+          </div>
+
+          <div class="flex flex-wrap gap-2 mt-6 no-print">
+            <a href="#/canto-${ep.canto}" class="px-4 py-2.5 rounded-full chip text-xs font-bold">Все эпизоды песни</a>
+            <a href="#/characters" class="px-4 py-2.5 rounded-full chip text-xs font-bold">Герои</a>
+            <a href="#/places" class="px-4 py-2.5 rounded-full chip text-xs font-bold">Места</a>
+            <a href="#/quotes" class="px-4 py-2.5 rounded-full chip text-xs font-bold">Цитаты</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Mobile TOC drawer -->
+    <div id="tocDrawer" class="hidden fixed inset-0 z-[80] bg-black/50 lg:hidden" onclick="if(event.target===this)toggleToc()">
+      <div class="absolute left-0 top-0 bottom-0 w-[320px] max-w-[85vw] overflow-y-auto p-4" style="background:var(--card)">
+        <div class="flex justify-between items-center mb-4"><b>Оглавление</b><button onclick="toggleToc()" class="w-9 h-9 rounded-full chip">✕</button></div>
+        ${tocHTML(ep.id)}
+      </div>
+    </div>
+  </div>`;
+}
+
+function renderQuiz(cantoNum, quiz){
+  return `<div class="card rounded-3xl p-6 sm:p-8 mt-10" id="quizBox">
+    <div class="flex items-center justify-between mb-1"><h3 class="display font-bold text-2xl">Проверка понимания</h3><span class="chip px-3 py-1 rounded-full text-[11px] font-bold">${cantoById(cantoNum).title}</span></div>
+    <p class="muted text-sm mb-5">Ответьте на три вопроса, чтобы закрепить эпизоды песни.</p>
+    <div class="space-y-5">
+      ${quiz.map((q,qi)=>`<div><div class="font-bold text-[15px] mb-2">${qi+1}. ${q.q}</div><div class="grid gap-2">${q.a.map((a,ai)=>`<button onclick="answerQuiz(${cantoNum},${qi},${ai},this)" class="quiz-btn text-left px-4 py-3 rounded-xl chip text-sm font-medium">${a}</button>`).join('')}</div><div id="quizFb${qi}" class="text-xs font-bold mt-2 hidden"></div></div>`).join('')}
+    </div>
+    <div id="quizResult" class="hidden mt-5 p-4 rounded-2xl font-bold text-sm text-center" style="background:var(--bg2)"></div>
+  </div>`;
+}
+let quizState={};
+function answerQuiz(canto, qi, ai, btn){
+  const q=QUIZ[canto][qi];
+  const fb=document.getElementById('quizFb'+qi);
+  const siblings=btn.parentElement.querySelectorAll('.quiz-btn');
+  siblings.forEach(b=>{b.disabled=true; b.style.opacity='.6';});
+  if(ai===q.correct){ btn.style.background='#8b1e2d'; btn.style.color='#fff'; btn.style.opacity='1'; fb.textContent='✓ Верно'; fb.style.color='#8b1e2d'; fb.classList.remove('hidden'); quizState[canto+qi]=true; }
+  else { btn.style.background='#fee2e2'; btn.style.borderColor='#dc2626'; fb.textContent='✕ Не совсем. Правильный ответ: '+q.a[q.correct]; fb.style.color='#dc2626'; fb.classList.remove('hidden'); siblings[q.correct].style.background='#dcfce7'; siblings[q.correct].style.opacity='1'; quizState[canto+qi]=false; }
+  const vals=Object.values(quizState).filter((v,k)=>String(k).startsWith(canto));
+  if(vals.length===3){
+    const score=vals.filter(Boolean).length;
+    const res=document.getElementById('quizResult'); res.classList.remove('hidden');
+    res.textContent = score===3 ? 'Отлично! Вы полностью поняли песнь. Можно переходить дальше.' : score===2 ? 'Хорошо! Перечитайте эпизоды, где ошиблись.' : 'Стоит перечитать песнь ещё раз — и всё получится.';
+  }
+}
+function toggleToc(){ document.getElementById('tocDrawer')?.classList.toggle('hidden'); }
+function sharePage(){ navigator.clipboard?.writeText(location.href); toast('Ссылка скопирована'); }
+
+function renderHome(){
+  const last = epById(lastRead)||EPISODES[0];
+  const totalRead = Object.values(progressMap).filter(v=>v>=90).length;
+  return `<div class="page-enter">
+  <!-- HERO -->
+  <section class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 pt-8 lg:pt-14 pb-10">
+    <div class="grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7 fade-up">
+        <div class="inline-flex items-center gap-2 chip px-4 py-2 rounded-full text-[11px] font-bold uppercase tracking-widest mb-5"><span class="w-2 h-2 rounded-full bg-[#8b1e2d]"></span> Многостраничное издание · 4 песни · 24 эпизода</div>
+        <h1 class="display font-bold leading-[0.9] tracking-tight text-[52px] sm:text-[76px] lg:text-[92px]">Паломничество<br><span class="italic font-medium accent">Чайльд-Гарольда</span></h1>
+        <p class="serif text-[18px] sm:text-[20px] leading-relaxed muted mt-5 max-w-xl">Поэма Джорджа Гордона Байрона (1812—1818) — романтический манифест, который сделал автора самым читаемым поэтом Европы. Читайте удобно: с оглавлением, прогрессом, закладками и настройками шрифта.</p>
+        <blockquote class="mt-6 border-l-2 pl-4 serif italic text-[16px]" style="border-color:var(--accent)">«Есть упоение в пути без дорог, / Есть наслаждение в одиночестве…»</blockquote>
+        <div class="flex flex-wrap gap-3 mt-7">
+          <a href="#/canto-${last.canto}/${last.num}" class="px-7 py-3.5 rounded-full btn-accent font-bold text-sm shadow-lg">Продолжить: ${last.title} →</a>
+          <a href="#/canto-1" class="px-7 py-3.5 rounded-full chip font-bold text-sm">Начать с Песни I</a>
+          <a href="#/author" class="px-7 py-3.5 rounded-full chip font-bold text-sm">Об авторе</a>
+        </div>
+        <div class="grid grid-cols-4 gap-3 mt-9 max-w-xl">
+          ${[['4','песни'],['24','эпизода'],['563','строфы'],[totalRead+' / 24','прочитано']].map(s=>`<div class="card rounded-2xl p-3 text-center"><div class="display font-bold text-2xl leading-none">${s[0]}</div><div class="text-[11px] muted font-semibold mt-1">${s[1]}</div></div>`).join('')}
+        </div>
+      </div>
+      <div class="lg:col-span-5 fade-up">
+        <div class="relative">
+          <div class="frame rounded-[28px] overflow-hidden card">
+            <img src="${IMG.byron}" alt="Джордж Гордон Байрон" class="w-full h-[420px] sm:h-[520px] object-cover object-top">
+            <div class="p-5 flex items-center justify-between">
+              <div><div class="font-bold display text-xl leading-none">Джордж Гордон Байрон</div><div class="muted text-xs mt-1">1788—1824 · Портрет 1814 года</div></div>
+              <a href="#/author" class="w-11 h-11 rounded-full btn-accent flex items-center justify-center shrink-0">→</a>
+            </div>
+          </div>
+          <div class="absolute -bottom-4 -left-2 sm:left-6 card rounded-2xl shadow-xl px-5 py-4 flex items-center gap-4">
+            <div class="w-10 h-10 rounded-full bg-[#8b1e2d] text-white flex items-center justify-center font-bold">§</div>
+            <div class="text-xs leading-tight"><b>11 страниц чтения</b><br><span class="muted">в каждом эпизоде — пересказ, строфа и сцена</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW TO READ -->
+  <section class="border-y line" style="background:var(--bg2)">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-10">
+      <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
+        <div><div class="text-[11px] uppercase tracking-widest font-bold accent">Как читать</div><h2 class="display font-bold text-3xl sm:text-4xl mt-1">Удобно, как в Untold Archive</h2></div>
+        <p class="muted text-sm max-w-md">Лента прогресса, закладки, три темы оформления и настройка шрифта — всё сохраняется в браузере и работает автономно.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        ${[
+          ['Прогресс чтения','Лента сверху и отметки в оглавлении показывают, где вы остановились.','M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z'],
+          ['Закладки','Ставьте закладку на любом эпизоде и возвращайтесь к нему в один клик.','M19 21l-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z'],
+          ['Три темы','Пергамент, ночь, сепия и бумага — выбирайте под настроение и время суток.','M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z'],
+          ['Шрифт и ширина','Размер, интервал и ширина колонки настраиваются под ваш экран.','M4 7V5h16v2M9 20h6M12 5v14']
+        ].map(f=>`<div class="card rounded-2xl p-5 card-hover"><div class="w-11 h-11 rounded-full bg-[#8b1e2d] text-white flex items-center justify-center mb-3"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="${f[2]}"/></svg></div><div class="font-bold">${f[0]}</div><p class="muted text-sm mt-1 leading-relaxed">${f[1]}</p></div>`).join('')}
+      </div>
+      <div class="flex flex-wrap gap-2 mt-6">
+        <span class="text-xs font-bold muted py-2">Попробовать тему:</span>
+        ${['parchment','night','sepia','paper'].map(t=>`<button onclick="setTheme('${t}',this);document.querySelectorAll('.theme-dot').forEach(d=>d.classList.toggle('active',d.dataset.theme==='${t}'))" class="px-4 py-2 rounded-full chip text-xs font-bold capitalize">${{parchment:'Пергамент',night:'Ночь',sepia:'Сепия',paper:'Бумага'}[t]}</button>`).join('')}
+        <button onclick="toggleSettings()" class="px-4 py-2 rounded-full btn-accent text-xs font-bold">Все настройки →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATALOG -->
+  <section class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-12">
+    <div class="flex flex-wrap items-end justify-between gap-4 mb-7">
+      <div><div class="text-[11px] uppercase tracking-widest font-bold accent">Каталог</div><h2 class="display font-bold text-3xl sm:text-[42px] leading-none mt-1">Четыре песни — один путь</h2></div>
+      <a href="#/timeline" class="chip px-5 py-2.5 rounded-full text-xs font-bold">Маршрут паломничества →</a>
+    </div>
+    <div class="grid sm:grid-cols-2 xl:grid-cols-4 gap-5">
+      ${CANTOS.map(c=>`<a href="#/canto-${c.id}" class="card card-hover rounded-3xl overflow-hidden block fade-up">
+        <div class="overflow-hidden h-[200px]"><img src="${c.img}" alt="${c.subtitle}" class="card-img w-full h-full object-cover"></div>
+        <div class="p-5">
+          <div class="flex items-center justify-between"><span class="text-[11px] uppercase tracking-widest font-bold accent">${c.title}</span><span class="chip px-2.5 py-1 rounded-full text-[11px] font-bold">${c.years}</span></div>
+          <h3 class="display font-bold text-[26px] leading-tight mt-2">${c.subtitle}</h3>
+          <p class="muted text-[13px] leading-relaxed mt-2">${c.desc}</p>
+          <div class="flex items-center justify-between mt-4 pt-4 border-t line text-[12px] font-semibold"><span class="muted">${c.stanzas} строф · 6 эпизодов</span><span class="accent font-bold">Читать →</span></div>
+          <div class="muted text-[11px] mt-2">${c.route}</div>
+        </div>
+      </a>`).join('')}
+    </div>
+  </section>
+
+  <!-- FRONT MATTER -->
+  <section class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 pb-12">
+    <div class="grid md:grid-cols-2 gap-5">
+      <a href="#/preface" class="card card-hover rounded-3xl p-7 block fade-up">
+        <div class="text-[11px] uppercase tracking-widest font-bold accent mb-2">Вступление</div>
+        <h3 class="display font-bold text-3xl">Предисловие</h3>
+        <p class="muted text-sm mt-2 leading-relaxed">Байрон отвечает критикам: Гарольд — не автопортрет, хотя «некоторые эпизоды взяты из жизни автора». Почему эта оговорка только подогрела интерес.</p>
+        <div class="mt-4 font-bold text-sm accent">Читать предисловие →</div>
+      </a>
+      <a href="#/dedication" class="card card-hover rounded-3xl p-7 block fade-up">
+        <div class="text-[11px] uppercase tracking-widest font-bold accent mb-2">Посвящение</div>
+        <h3 class="display font-bold text-3xl">Посвящение</h3>
+        <p class="muted text-sm mt-2 leading-relaxed">Кому Байрон посвятил поэму и почему посвящение стало частью литературной репутации. Текст и комментарий.</p>
+        <div class="mt-4 font-bold text-sm accent">Читать посвящение →</div>
+      </a>
+    </div>
+  </section>
+
+  <!-- CHARACTERS + PLACES PREVIEW -->
+  <section class="border-y line" style="background:var(--bg2)">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-12">
+      <div class="grid lg:grid-cols-2 gap-10">
+        <div>
+          <div class="flex items-center justify-between mb-5"><h3 class="display font-bold text-3xl">Герои и лица</h3><a href="#/characters" class="text-xs font-bold accent">Все герои →</a></div>
+          <div class="space-y-3">${CHARACTERS.slice(0,4).map(ch=>`<a href="#/characters" class="card card-hover rounded-2xl p-4 flex gap-4 items-center block"><div class="w-12 h-12 rounded-full bg-[#8b1e2d] text-white flex items-center justify-center display font-bold text-lg shrink-0">${ch.name[0]}</div><div class="min-w-0"><div class="font-bold leading-tight">${ch.name}</div><div class="muted text-xs mt-0.5 line-clamp-2">${ch.desc}</div></div><span class="ml-auto chip px-2.5 py-1 rounded-full text-[11px] font-bold shrink-0">${ch.tag}</span></a>`).join('')}</div>
+        </div>
+        <div>
+          <div class="flex items-center justify-between mb-5"><h3 class="display font-bold text-3xl">Места маршрута</h3><a href="#/places" class="text-xs font-bold accent">Все места →</a></div>
+          <div class="grid grid-cols-2 gap-3">${PLACES.slice(0,6).map(p=>`<a href="#/places" class="card card-hover rounded-2xl p-4 block"><div class="font-bold">${p.name}</div><div class="muted text-[11px] mt-1">${p.canto}</div><div class="muted text-xs mt-2 line-clamp-2">${p.desc}</div></a>`).join('')}</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTES -->
+  <section class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-12">
+    <div class="card rounded-[32px] p-8 sm:p-12 text-center relative overflow-hidden">
+      <div class="text-[11px] uppercase tracking-widest font-bold accent mb-4">Цитаты</div>
+      <div id="quoteBox" class="max-w-3xl mx-auto">
+        <p id="quoteText" class="display italic font-medium text-[26px] sm:text-[34px] leading-tight">«${QUOTES[0].text}»</p>
+        <div id="quoteSource" class="muted text-sm font-semibold mt-4">${QUOTES[0].source}</div>
+      </div>
+      <div class="flex justify-center gap-2 mt-7">
+        <button onclick="prevQuote()" class="w-11 h-11 rounded-full chip flex items-center justify-center">←</button>
+        <button onclick="nextQuote()" class="w-11 h-11 rounded-full btn-accent flex items-center justify-center">→</button>
+        <a href="#/quotes" class="ml-2 px-5 py-2.5 rounded-full chip text-xs font-bold self-center">Все цитаты</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKMARKS STRIP -->
+  ${bookmarks.length?`<section class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 pb-12"><div class="flex items-center justify-between mb-4"><h3 class="display font-bold text-2xl">Ваши закладки</h3><a href="#/bookmarks" class="text-xs font-bold accent">Все закладки →</a></div><div class="flex gap-3 overflow-x-auto pb-2">${bookmarks.map(id=>{const e=epById(id); return e?`<a href="#/canto-${e.canto}/${e.num}" class="card card-hover rounded-2xl p-4 min-w-[240px] block"><div class="text-[11px] font-bold accent uppercase tracking-widest">${cantoById(e.canto).title}</div><div class="font-bold mt-1">${e.title}</div><div class="muted text-xs mt-1">${e.sub}</div></a>`:''}).join('')}</div></section>`:''}
+  </div>`;
+}
+let quoteIdx=0;
+function showQuote(){ const q=QUOTES[quoteIdx]; document.getElementById('quoteText').textContent='«'+q.text+'»'; document.getElementById('quoteSource').textContent=q.source; }
+function nextQuote(){ quoteIdx=(quoteIdx+1)%QUOTES.length; showQuote(); }
+function prevQuote(){ quoteIdx=(quoteIdx-1+QUOTES.length)%QUOTES.length; showQuote(); }
+setInterval(()=>{ if(document.getElementById('quoteText')) nextQuote(); }, 6000);
+
+function renderCantoOverview(n){
+  const c=cantoById(n); if(!c) return renderHome();
+  const eps=epsOfCanto(n);
+  return `<div class="page-enter max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-8 lg:py-12">
+    <nav class="text-[12px] muted font-semibold mb-6"><a href="#/" class="hover:text-[#8b1e2d]">Главная</a> / <span style="color:var(--ink)">${c.title}</span></nav>
+    <div class="grid lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-5">
+        <div class="rounded-[28px] overflow-hidden card sticky top-[84px]">
+          <img src="${c.img}" alt="${c.subtitle}" class="w-full h-[320px] object-cover">
+          <div class="p-6">
+            <div class="text-[11px] uppercase tracking-widest font-bold accent">${c.title} · ${c.years}</div>
+            <h1 class="display font-bold text-[40px] leading-none mt-2">${c.subtitle}</h1>
+            <p class="muted text-sm leading-relaxed mt-3">${c.desc}</p>
+            <div class="grid grid-cols-3 gap-2 mt-5 text-center">
+              <div class="rounded-xl p-3" style="background:var(--bg2)"><div class="font-bold display text-xl">${c.stanzas}</div><div class="text-[11px] muted">строф</div></div>
+              <div class="rounded-xl p-3" style="background:var(--bg2)"><div class="font-bold display text-xl">6</div><div class="text-[11px] muted">эпизодов</div></div>
+              <div class="rounded-xl p-3" style="background:var(--bg2)"><div class="font-bold display text-xl">${c.years}</div><div class="text-[11px] muted">год</div></div>
+            </div>
+            <div class="mt-4 text-xs muted font-semibold">${c.route}</div>
+            <a href="#/canto-${n}/1" class="mt-5 block text-center py-3.5 rounded-full btn-accent font-bold text-sm">Начать песнь →</a>
+            <div class="flex gap-2 mt-2">
+              ${n>1?`<a href="#/canto-${n-1}" class="flex-1 text-center py-2.5 rounded-full chip text-xs font-bold">← ${cantoById(n-1).title}</a>`:''}
+              ${n<4?`<a href="#/canto-${n+1}" class="flex-1 text-center py-2.5 rounded-full chip text-xs font-bold">${cantoById(n+1).title} →</a>`:''}
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="lg:col-span-7">
+        <h2 class="display font-bold text-3xl mb-1">Эпизоды песни</h2>
+        <p class="muted text-sm mb-6">Деление на эпизоды — редакционное: в оригинале песнь не разбита на главы. Каждый эпизод — подробный пересказ с ключевой сценой и списком действующих лиц.</p>
+        <div class="space-y-4">
+          ${eps.map(ep=>{const p=progressMap[ep.id]||0; return `<a href="#/canto-${ep.canto}/${ep.num}" class="card card-hover rounded-3xl p-5 flex gap-5 items-center block fade-up">
+            <div class="w-14 h-14 rounded-2xl bg-[#8b1e2d] text-white flex items-center justify-center display font-bold text-2xl shrink-0">${ep.num}</div>
+            <div class="flex-1 min-w-0">
+              <div class="flex flex-wrap items-center gap-2"><span class="font-bold display text-[22px] leading-tight">${ep.title}</span>${isBookmarked(ep.id)?'<span class="chip px-2 py-0.5 rounded-full text-[10px] font-bold">★ Закладка</span>':''}${p>=90?'<span class="chip px-2 py-0.5 rounded-full text-[10px] font-bold">✓ Прочитано</span>':''}</div>
+              <div class="muted text-sm mt-0.5">${ep.sub}</div>
+              <div class="h-1.5 rounded-full mt-3 overflow-hidden" style="background:var(--bg2)"><div class="h-full bg-[#8b1e2d]" style="width:${p}%"></div></div>
+            </div>
+            <div class="text-right shrink-0"><div class="text-xs muted font-semibold">${ep.time}</div><div class="accent font-bold text-sm mt-1">Читать →</div></div>
+          </a>`}).join('')}
+        </div>
+        <div class="card rounded-3xl p-6 mt-6">
+          <div class="font-bold mb-2">О чём эта песнь?</div>
+          <p class="serif text-[15px] leading-relaxed muted">${c.desc} Каждый эпизод содержит пересказ, ключевую строфу в русском переводе и примечание о контексте путешествия Байрона.</p>
+        </div>
+      </div>
+    </div>
+  </div>`;
+}
+
+function renderPreface(){
+  return `<div class="page-enter max-w-[820px] mx-auto px-4 sm:px-6 py-10">
+    <nav class="text-[12px] muted font-semibold mb-6"><a href="#/" class="hover:text-[#8b1e2d]">Главная</a> / Предисловие</nav>
+    <div class="text-center mb-8"><div class="text-[11px] uppercase tracking-widest font-bold accent mb-3">Вступление к изданию</div><h1 class="display font-bold text-[44px] leading-none">Предисловие</h1><div class="ornament max-w-[240px] mx-auto mt-6"><span class="display text-xl accent">❦</span></div></div>
+    <div class="reader-body">
+      <p>Когда в марте 1812 года вышла первая песнь «Паломничества Чайльд-Гарольда», Байрон ещё не знал, что проснётся знаменитым. Поэма была встречена с восторгом, но и с подозрением: читатели сразу решили, что Гарольд — это сам Байрон, а странствия героя — это странствия автора, совершённые в 1809–1811 годах.</p>
+      <p>Байрон в предисловии специально оговаривается: «Гарольд — не автопортрет, хотя некоторые эпизоды взяты из жизни автора». Это оговорка, которая только подогрела интерес. Читатели искали Байрона в каждой строфе — и находили. К Песне III граница между автором и героем почти исчезла, а к Песне IV Байрон сам признал: «Гарольд — это я, но не совсем».</p>
+      <p>Предисловие важно ещё и потому, что в нём Байрон формулирует свою поэтику: он не пишет эпос и не пишет исповедь. Он пишет паломничество — путешествие, в котором важен не пункт назначения, а сам путь. «Я не обещаю читателю героя, — говорит Байрон, — я обещаю ему путь».</p>
+      <p>В этом издании предисловие дано в пересказе с ключевыми цитатами. Полный текст предисловия Байрона на английском языке находится в общественном достоянии и доступен в открытых архивах.</p>
+    </div>
+    <div class="card rounded-2xl p-6 mt-8"><div class="text-[11px] uppercase tracking-widest font-bold accent mb-2">Ключевая мысль</div><p class="serif italic text-[16px]">«Некоторые эпизоды взяты из жизни автора, но Гарольд — не Байрон. Это Байрон, каким он мог бы быть, если бы…»</p></div>
+    <div class="flex gap-3 mt-8 flex-wrap"><a href="#/dedication" class="px-6 py-3 rounded-full btn-accent text-sm font-bold">Далее: Посвящение →</a><a href="#/canto-1" class="px-6 py-3 rounded-full chip text-sm font-bold">К Песне I</a></div>
+  </div>`;
+}
+function renderDedication(){
+  return `<div class="page-enter max-w-[820px] mx-auto px-4 sm:px-6 py-10">
+    <nav class="text-[12px] muted font-semibold mb-6"><a href="#/" class="hover:text-[#8b1e2d]">Главная</a> / Посвящение</nav>
+    <div class="text-center mb-8"><div class="text-[11px] uppercase tracking-widest font-bold accent mb-3">Посвящение</div><h1 class="display font-bold text-[44px] leading-none">Посвящение</h1><div class="ornament max-w-[240px] mx-auto mt-6"><span class="display text-xl accent">❦</span></div></div>
+    <div class="reader-body">
+      <p>«Паломничество Чайльд-Гарольда» посвящено Байроном его другу Джону Кэму Хобхаусу, с которым он путешествовал по Испании, Греции и Албании в 1809–1810 годах. Хобхаус был спутником, свидетелем и первым читателем поэмы.</p>
+      <p>Посвящение написано в форме письма: Байрон обращается к другу как к человеку, который «видел всё это своими глазами». «Ты был со мной, — говорит Байрон, — и ты знаешь, что Гарольд — это не выдумка».</p>
+      <p>В посвящении Байрон также отвечает на вопрос, который будет задавать ему вся Европа: почему Гарольд так похож на автора? Ответ прост и уклончив: «Потому что автор видел то же, что и Гарольд, но чувствовал — иначе».</p>
+    </div>
+    <div class="card rounded-2xl p-6 mt-8"><div class="text-[11px] uppercase tracking-widest font-bold accent mb-2">Кому посвящено</div><p class="serif text-[16px]">Джону Кэму Хобхаусу (1786—1869) — другу, спутнику по путешествию и первому читателю поэмы.</p></div>
+    <div class="flex gap-3 mt-8 flex-wrap"><a href="#/preface" class="px-6 py-3 rounded-full chip text-sm font-bold">← Предисловие</a><a href="#/canto-1" class="px-6 py-3 rounded-full btn-accent text-sm font-bold">Далее: Песнь I →</a></div>
+  </div>`;
+}
+
+function renderCharacters(){
+  return `<div class="page-enter max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-10">
+    <nav class="text-[12px] muted font-semibold mb-6"><a href="#/" class="hover:text-[#8b1e2d]">Главная</a> / Герои</nav>
+    <div class="flex flex-wrap items-end justify-between gap-4 mb-8"><div><div class="text-[11px] uppercase tracking-widest font-bold accent">Словарь</div><h1 class="display font-bold text-[44px] leading-none mt-1">Герои и лица</h1><p class="muted text-sm mt-2 max-w-xl">Кто есть кто в паломничестве Гарольда: от самого Гарольда до Али-паши и Данте.</p></div><div class="flex gap-2"><input id="charSearch" placeholder="Поиск героя…" class="px-4 py-2.5 rounded-full chip text-sm outline-none w-[220px]" oninput="filterChars(this.value)"></div></div>
+    <div id="charGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      ${CHARACTERS.map(ch=>`<div class="char-card card card-hover rounded-3xl p-6" data-name="${ch.name.toLowerCase()} ${ch.desc.toLowerCase()}">
+        <div class="flex items-start justify-between"><div class="w-14 h-14 rounded-full bg-[#8b1e2d] text-white flex items-center justify-center display font-bold text-2xl">${ch.name[0]}</div><span class="chip px-3 py-1 rounded-full text-[11px] font-bold">${ch.tag}</span></div>
+        <h3 class="display font-bold text-[24px] leading-tight mt-4">${ch.name}</h3><div class="accent text-xs font-bold uppercase tracking-widest mt-1">${ch.role}</div>
+        <p class="muted text-sm leading-relaxed mt-3">${ch.desc}</p>
+      </div>`).join('')}
+    </div>
+    <div class="flex gap-3 mt-8 flex-wrap"><a href="#/places" class="px-6 py-3 rounded-full btn-accent text-sm font-bold">Далее: Места →</a><a href="#/canto-1" class="px-6 py-3 rounded-full chip text-sm font-bold">К тексту</a></div>
+  </div>`;
+}
+function filterChars(q){ q=q.toLowerCase(); document.querySelectorAll('.char-card').forEach(c=>{ c.style.display=c.dataset.name.includes(q)?'':'none'; }); }
+
+function renderPlaces(){
+  return `<div class="page-enter max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-10">
+    <nav class="text-[12px] muted font-semibold mb-6"><a href="#/" class="hover:text-[#8b1e2d]">Главная</a> / Места</nav>
+    <div class="flex flex-wrap items-end justify-between gap-4 mb-8"><div><div class="text-[11px] uppercase tracking-widest font-bold accent">Словарь</div><h1 class="display font-bold text-[44px] leading-none mt-1">Места и маршрут</h1><p class="muted text-sm mt-2 max-w-xl">От Лиссабона до Равенны: где побывал Гарольд и где побывал Байрон.</p></div><input id="placeSearch" placeholder="Поиск места…" class="px-4 py-2.5 rounded-full chip text-sm outline-none w-[220px]" oninput="filterPlaces(this.value)"></div>
+    <div id="placeGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      ${PLACES.map(p=>{const ep=epById(p.ep); return `<a href="#/canto-${ep.canto}/${ep.num}" class="place-card card card-hover rounded-3xl p-6 block" data-name="${p.name.toLowerCase()} ${p.desc.toLowerCase()}">
+        <div class="flex items-center justify-between"><span class="chip px-3 py-1 rounded-full text-[11px] font-bold">${p.canto}</span><span class="accent font-bold text-xs">Эпизод →</span></div>
+        <h3 class="display font-bold text-[26px] leading-tight mt-3">${p.name}</h3>
+        <p class="muted text-sm leading-relaxed mt-2">${p.desc}</p>
+        <div class="mt-4 pt-4 border-t line text-xs font-semibold muted">В эпизоде: ${ep.title}</div>
+      </a>`}).join('')}
+    </div>
+    <div class="card rounded-3xl p-6 mt-8"><div class="font-bold mb-2">Маршрут целиком</div><p class="serif text-[15px] muted leading-relaxed">Лиссабон → Кадис → Севилья → Гранада → Афины → Янина → Константинополь → Марафон → Ватерлоо → Женева → Альпы → Венеция → Рим → Флоренция → Равенна → Океан. Полная карта — на странице «Маршрут».</p><a href="#/timeline" class="inline-block mt-3 px-5 py-2.5 rounded-full btn-accent text-xs font-bold">Открыть маршрут →</a></div>
+  </div>`;
+}
+function filterPlaces(q){ q=q.toLowerCase(); document.querySelectorAll('.place-card').forEach(c=>{ c.style.display=c.dataset.name.includes(q)?'':'none'; }); }
+
+function renderAuthor(){
+  return `<div class="page-enter max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-10">
+    <nav class="text-[12px] muted font-semibold mb-6"><a href="#/" class="hover:text-[#8b1e2d]">Главная</a> / Об авторе</nav>
+    <div class="grid lg:grid-cols-12 gap-10">
+      <div class="lg:col-span-5">
+        <div class="frame rounded-[28px] overflow-hidden card sticky top-[84px]">
+          <img src="${IMG.byron}" alt="Байрон" class="w-full h-[460px] object-cover object-top">
+          <div class="p-6"><div class="display font-bold text-2xl">Джордж Гордон Байрон</div><div class="muted text-sm mt-1">1788—1824 · Лорд Байрон · Поэт, путешественник, революционер</div>
+          <div class="grid grid-cols-3 gap-2 mt-4 text-center"><div class="rounded-xl p-3" style="background:var(--bg2)"><div class="font-bold display text-lg">1788</div><div class="text-[11px] muted">родился</div></div><div class="rounded-xl p-3" style="background:var(--bg2)"><div class="font-bold display text-lg">1824</div><div class="text-[11px] muted">умер в Греции</div></div><div class="rounded-xl p-3" style="background:var(--bg2)"><div class="font-bold display text-lg">36</div><div class="text-[11px] muted">лет жизни</div></div></div></div>
+        </div>
+      </div>
+      <div class="lg:col-span-7">
+        <div class="text-[11px] uppercase tracking-widest font-bold accent">Биография</div>
+        <h1 class="display font-bold text-[44px] leading-none mt-2">Поэт, который<br>проснулся знаменитым</h1>
+        <div class="reader-body mt-6">
+          <p>Джордж Гордон Байрон родился 22 января 1788 года в Лондоне в семье лордов Байронов. Он унаследовал титул и поместье Ньюстед в 1798 году, но детство провёл в Шотландии в бедности. Хромота, которую он скрывал всю жизнь, сформировала его характер: гордость, иронию и жажду доказать, что он больше, чем его недостаток.</p>
+          <p>В 1809 году Байрон отправился в путешествие по Испании, Греции, Албании и Турции — то самое путешествие, которое станет основой «Паломничества Чайльд-Гарольда». Он плавал в Грецию, гостил у Али-паши, переплыл Геллеспонт и влюбился в Грецию так, что позже умер за её освобождение.</p>
+          <p>В 1812 году «Паломничество» вышло и сделало его знаменитым за один день. «Я проснулся знаменитым», — написал он. Но слава обернулась скандалом: брак с Анной Изабеллой Милбэнк в 1815 году закончился разводом, и Байрон был вынужден покинуть Англию навсегда.</p>
+          <p>В изгнании он жил в Швейцарии, Италии и Греции. Он написал «Манфреда», «Дон Жуана», «Каина» и Песни III–IV «Гарольда». В 1824 году он отправился в Грецию, чтобы сражаться за её независимость от Османской империи, и умер от лихорадки в Миссолонги 19 апреля 1824 года. Его сердце, по завещанию, осталось в Греции.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-4 mt-8">
+          <div class="card rounded-2xl p-5"><div class="font-bold mb-2">Почему Байрон?</div><p class="muted text-sm leading-relaxed">Потому что он первый поэт, который стал знаменитым при жизни — и первым, кто понял, что слава может быть проклятием. Гарольд — это он сам, но без имени.</p></div>
+          <div class="card rounded-2xl p-5"><div class="font-bold mb-2">Почему Гарольд?</div><p class="muted text-sm leading-relaxed">Потому что паломничество — это не путешествие по странам, а путешествие по себе. Гарольд ищет исцеления и находит вопросы.</p></div>
+        </div>
+        <div class="flex gap-3 mt-8 flex-wrap"><a href="#/canto-1" class="px-6 py-3 rounded-full btn-accent text-sm font-bold">Читать поэму →</a><a href="#/analysis" class="px-6 py-3 rounded-full chip text-sm font-bold">Анализ →</a></div>
+      </div>
+    </div>
+  </div>`;
+}
+
+function renderAnalysis(){
+  return `<div class="page-enter max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-10">
+    <nav class="text-[12px] muted font-semibold mb-6"><a href="#/" class="hover:text-[#8b1e2d]">Главная</a> / Анализ</nav>
+    <div class="text-center mb-10"><div class="text-[11px] uppercase tracking-widest font-bold accent">Темы и смысл</div><h1 class="display font-bold text-[44px] leading-none mt-2">О чём поэма на самом деле</h1><p class="muted text-sm mt-3 max-w-2xl mx-auto">«Паломничество» — это не путеводитель и не исповедь. Это четыре песни о том, как человек ищет себя в мире, который не может ему помочь.</p></div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+      ${[
+        ['Свобода','Главная тема поэмы. Гарольд ищет свободу в странах, но находит её только в природе и в Океане. «Океан не знает царей».','Песни III–IV'],
+        ['Природа vs Человек','«Я люблю не человека, а природу». Природа не лжёт, не предает, не устаёт. Человек — да.','Песнь III'],
+        ['Слава и тщета','Гарольд видел славу и нашёл её пустой. Байрон видел славу и нашёл её проклятием.','Все песни'],
+        ['Изгнание','Байрон и Данте, Гарольд и Байрон. Изгнание — это не наказание, а школа.','Песни III–IV'],
+        ['История и руины','Колизей, Парфенон, Альгамбра: всё великое смертно, но память о нём — нет.','Песни II, IV'],
+        ['Любовь','Инес, Ада, Маргарита: любовь в поэме вспыхивает и гаснет, оставляя лишь воспоминание.','Все песни']
+      ].map(t=>`<div class="card card-hover rounded-3xl p-6"><div class="chip inline-block px-3 py-1 rounded-full text-[11px] font-bold mb-3">${t[2]}</div><h3 class="display font-bold text-[24px] leading-tight">${t[0]}</h3><p class="muted text-sm leading-relaxed mt-2">${t[1]}</p></div>`).join('')}
+    </div>
+    <div class="card rounded-[28px] p-8 mt-8">
+      <h3 class="display font-bold text-3xl mb-3">Почему поэма актуальна?</h3>
+      <div class="reader-body"><p>Гарольд — это человек, который всё видел и нигде не нашёл покоя. Он пресыщен, одинок и честен с собой. В эпоху, когда все притворяются, его честность — это редкость. «Я не стал лучше, но я стал честнее» — это итог паломничества и, возможно, итог любой честной жизни.</p><p>Байрон написал поэму в 24–30 лет. Он умер в 36. Но его вопросы — о свободе, славе, любви и смерти — остались. И каждый читатель находит в Гарольде себя.</p></div>
+    </div>
+    <div class="flex gap-3 mt-8 flex-wrap"><a href="#/quotes" class="px-6 py-3 rounded-full btn-accent text-sm font-bold">Цитаты →</a><a href="#/timeline" class="px-6 py-3 rounded-full chip text-sm font-bold">Маршрут →</a></div>
+  </div>`;
+}
+
+function renderTimeline(){
+  const stops=[
+    {city:"Лиссабон", canto:"I", ep:"1-2", desc:"Высадка, война с Наполеоном"},
+    {city:"Кадис", canto:"I", ep:"1-2", desc:"Осада, роскошь и пушки"},
+    {city:"Севилья", canto:"I", ep:"1-3", desc:"Коррида, бал, Инес"},
+    {city:"Гранада", canto:"I", ep:"1-4", desc:"Альгамбра, мавританские легенды"},
+    {city:"Афины", canto:"II", ep:"2-2", desc:"Акрополь, Парфенон"},
+    {city:"Янина", canto:"II", ep:"2-3", desc:"Али-паша, пир, албанский костюм"},
+    {city:"Константинополь", canto:"II", ep:"2-4", desc:"Босфор, Восток и Запад"},
+    {city:"Марафон", canto:"II", ep:"2-5", desc:"Где родилась свобода"},
+    {city:"Ватерлоо", canto:"III", ep:"3-1", desc:"Поле битвы Наполеона"},
+    {city:"Женева", canto:"III", ep:"3-3", desc:"Шильон, Шелли, гроза"},
+    {city:"Альпы", canto:"III", ep:"3-4", desc:"Юнгфрау, природа как храм"},
+    {city:"Венеция", canto:"IV", ep:"4-1", desc:"Карнавал, маски"},
+    {city:"Рим", canto:"IV", ep:"4-2", desc:"Колизей, руины империй"},
+    {city:"Флоренция", canto:"IV", ep:"4-3", desc:"Данте, Микеланджело"},
+    {city:"Равенна", canto:"IV", ep:"4-4", desc:"Гробница Данте"},
+    {city:"Океан", canto:"IV", ep:"4-5", desc:"«Есть упоение в пути без дорог»"}
+  ];
+  return `<div class="page-enter max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-10">
+    <nav class="text-[12px] muted font-semibold mb-6"><a href="#/" class="hover:text-[#8b1e2d]">Главная</a> / Маршрут</nav>
+    <div class="text-center mb-8"><div class="text-[11px] uppercase tracking-widest font-bold accent">Карта паломничества</div><h1 class="display font-bold text-[44px] leading-none mt-2">Маршрут Гарольда</h1><p class="muted text-sm mt-3 max-w-xl mx-auto">Нажмите на город, чтобы перейти к эпизоду. Маршрут повторяет путешествие Байрона 1809—1811 и 1816—1818 годов.</p></div>
+    <div class="card rounded-[28px] p-6 sm:p-8 mb-8 overflow-x-auto">
+      <svg viewBox="0 0 1200 220" class="min-w-[900px] w-full">
+        <path d="M40 110 C 140 40, 240 40, 340 90 S 540 160, 640 110 S 840 40, 940 90 S 1100 140, 1160 110" fill="none" stroke="var(--accent)" stroke-width="2" stroke-dasharray="6 6" opacity=".5"/>
+        ${stops.map((s,i)=>{const x=40+i*((1160-40)/(stops.length-1)); const y=110+Math.sin(i*0.9)*55; return `<g class="route-dot" onclick="location.hash='#/canto-${s.ep.split('-')[0]}/${s.ep.split('-')[1]}'"><circle cx="${x}" cy="${y}" r="16" fill="var(--card)" stroke="var(--accent)" stroke-width="2"/><text x="${x}" y="${y+4}" text-anchor="middle" font-size="10" font-weight="bold" fill="var(--accent)">${i+1}</text><text x="${x}" y="${y-24}" text-anchor="middle" font-size="11" font-weight="bold" fill="var(--ink)">${s.city}</text><text x="${x}" y="${y+32}" text-anchor="middle" font-size="9" fill="var(--muted)">Песнь ${s.canto}</text></g>`}).join('')}
+      </svg>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      ${stops.map((s,i)=>{const ep=epById(s.ep); return `<a href="#/canto-${ep.canto}/${ep.num}" class="card card-hover rounded-2xl p-5 block"><div class="flex items-center justify-between"><span class="w-8 h-8 rounded-full bg-[#8b1e2d] text-white flex items-center justify-center text-xs font-bold">${i+1}</span><span class="chip px-2.5 py-1 rounded-full text-[11px] font-bold">Песнь ${s.canto}</span></div><div class="font-bold display text-xl mt-3">${s.city}</div><div class="muted text-xs mt-1">${s.desc}</div><div class="accent text-xs font-bold mt-3">Эпизод: ${ep.title} →</div></a>`}).join('')}
+    </div>
+  </div>`;
+}
+
+function renderQuotes(){
+  return `<div class="page-enter max-w-[1100px] mx-auto px-4 sm:px-6 py-10">
+    <nav class="text-[12px] muted font-semibold mb-6"><a href="#/" class="hover:text-[#8b1e2d]">Главная</a> / Цитаты</nav>
+    <div class="text-center mb-10"><div class="text-[11px] uppercase tracking-widest font-bold accent">Афоризмы</div><h1 class="display font-bold text-[44px] leading-none mt-2">Цитаты и афоризмы</h1></div>
+    <div class="space-y-4">
+      ${QUOTES.map((q,i)=>`<div class="card card-hover rounded-3xl p-7 flex gap-5 items-start"><div class="display font-bold text-4xl accent leading-none shrink-0">${i+1}</div><div><p class="serif italic text-[18px] leading-relaxed">«${q.text}»</p><div class="muted text-xs font-bold mt-3 uppercase tracking-widest">${q.source}</div></div><button onclick="navigator.clipboard.writeText('${q.text.replace(/'/g,"\\'")}');toast('Цитата скопирована')" class="ml-auto chip px-4 py-2 rounded-full text-xs font-bold shrink-0">Копировать</button></div>`).join('')}
+    </div>
+    <div class="flex gap-3 mt-8 flex-wrap"><a href="#/canto-4/5" class="px-6 py-3 rounded-full btn-accent text-sm font-bold">Читать строфу об Океане →</a><a href="#/analysis" class="px-6 py-3 rounded-full chip text-sm font-bold">Анализ →</a></div>
+  </div>`;
+}
+
+function renderBookmarks(){
+  const list = bookmarks.map(id=>epById(id)).filter(Boolean);
+  return `<div class="page-enter max-w-[1100px] mx-auto px-4 sm:px-6 py-10">
+    <nav class="text-[12px] muted font-semibold mb-6"><a href="#/" class="hover:text-[#8b1e2d]">Главная</a> / Закладки</nav>
+    <h1 class="display font-bold text-[40px] leading-none">Ваши закладки</h1>
+    <p class="muted text-sm mt-2">Закладки сохраняются в браузере. Нажмите, чтобы перейти к эпизоду.</p>
+    ${list.length?`<div class="grid sm:grid-cols-2 gap-4 mt-8">${list.map(ep=>`<div class="card card-hover rounded-3xl p-5 flex gap-4 items-center"><a href="#/canto-${ep.canto}/${ep.num}" class="flex-1 min-w-0"><div class="text-[11px] font-bold accent uppercase tracking-widest">${cantoById(ep.canto).title}</div><div class="font-bold display text-xl leading-tight mt-1">${ep.title}</div><div class="muted text-xs mt-1">${ep.sub}</div></a><button onclick="toggleBookmark('${ep.id}');router()" class="w-10 h-10 rounded-full chip flex items-center justify-center shrink-0">✕</button></div>`).join('')}</div>`:`<div class="card rounded-3xl p-10 text-center mt-8"><div class="display font-bold text-2xl mb-2">Пока нет закладок</div><p class="muted text-sm">Откройте любой эпизод и нажмите «Закладка».</p><a href="#/canto-1" class="inline-block mt-4 px-6 py-3 rounded-full btn-accent text-sm font-bold">К тексту →</a></div>`}
+  </div>`;
+}
+
+// ============ SEARCH ============
+function openSearch(){ document.getElementById('searchOverlay').classList.remove('hidden'); document.getElementById('searchInput').focus(); doSearch(''); }
+function closeSearch(){ document.getElementById('searchOverlay').classList.add('hidden'); }
+function doSearch(q){
+  q=(q||'').toLowerCase().trim();
+  const box=document.getElementById('searchResults');
+  const results = EPISODES.filter(e=> !q || (e.title+' '+e.sub+' '+e.chars.join(' ')+' '+e.places.join(' ')+' '+e.body.join(' ')).toLowerCase().includes(q));
+  if(!results.length){ box.innerHTML='<div class="p-6 text-center muted text-sm">Ничего не найдено. Попробуйте «Греция», «Венеция» или «Океан».</div>'; return; }
+  box.innerHTML = results.slice(0,12).map(e=>`<a href="#/canto-${e.canto}/${e.num}" onclick="closeSearch()" class="flex gap-4 p-4 rounded-2xl hover:bg-black/5 block"><div class="w-11 h-11 rounded-xl bg-[#8b1e2d] text-white flex items-center justify-center display font-bold shrink-0">${e.num}</div><div class="min-w-0"><div class="font-bold leading-tight">${e.title}</div><div class="muted text-xs mt-0.5">${cantoById(e.canto).title} · ${e.sub}</div><div class="muted text-xs mt-1 line-clamp-1">${e.body[0].slice(0,110)}…</div></div></a>`).join('') + (results.length>12?`<div class="p-3 text-center muted text-xs">Найдено ${results.length} эпизодов, показаны первые 12</div>`:'');
+}
+document.addEventListener('keydown', e=>{ if(e.key==='Escape'){ closeSearch(); document.getElementById('settingsPanel').classList.add('hidden'); } if((e.metaKey||e.ctrlKey)&&e.key==='k'){ e.preventDefault(); openSearch(); } });
+
+// init
+applySettings();
+router();
+</script>
+</body>
+</html>
