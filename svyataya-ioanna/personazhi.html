@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Герои и места — Святая Иоанна — Бернард Шоу</title>
+<script>(function(){try{var t=localStorage.getItem('stjoan:theme');if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'night':'paper'}document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('stjoan:fs');if(f)document.documentElement.setAttribute('data-fs',f);}catch(e){document.documentElement.setAttribute('data-theme','paper')}})();</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="page-persons">
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+<header class="top">
+  <a class="brand" href="index.html">Святая Иоанна</a>
+  <nav class="links" aria-label="Разделы издания">
+    <a href="index.html">Оглавление</a>
+    <a href="predislovie-1.html">Предисловие</a>
+    <a href="scena-1.html">Читать с Картины I</a>
+    <a href="personazhi.html" aria-current="page">Герои и места</a>
+    <a href="tsitaty.html">Диалоги</a>
+    <a href="o-piese.html">О пьесе</a>
+  </nav>
+  <div class="tools">
+    <div class="seg" role="group" aria-label="Тема оформления">
+      <button type="button" data-set-theme="paper" aria-pressed="true">Бумага</button>
+      <button type="button" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+      <button type="button" data-set-theme="night" aria-pressed="false">Ночь</button>
+    </div>
+    <div class="seg" role="group" aria-label="Размер шрифта">
+      <button type="button" id="fs-down" aria-label="Уменьшить шрифт">А−</button>
+      <button type="button" id="fs-up" aria-label="Увеличить шрифт">А+</button>
+    </div>
+  </div>
+</header>
+
+<main class="wide-page">
+  <header class="page-header">
+    <p class="author">Справочник издания</p>
+    <h1>Действующие лица и география хроники</h1>
+    <p>Почти все персонажи «Святой Иоанны» — подлинные исторические лица Столетней войны, чьи характеры и реплики Бернард Шоу выстроил по документам обвинительного (1431) и реабилитационного (1456) процессов.</p>
+  </header>
+
+  <div class="filter-bar">
+    <input type="search" id="person-search" class="search-input" placeholder="Поиск по имени, титулу или городу…" aria-label="Поиск по героям и местам">
+    <div class="chips" role="group" aria-label="Фильтр лагерей и мест">
+      <button type="button" class="chip" data-pfilter="all" aria-pressed="true">Все</button>
+      <button type="button" class="chip" data-pfilter="vaucouleurs" aria-pressed="false">Жанна и Вокулёр</button>
+      <button type="button" class="chip" data-pfilter="france" aria-pressed="false">Двор и войско Франции</button>
+      <button type="button" class="chip" data-pfilter="england" aria-pressed="false">Английский стан</button>
+      <button type="button" class="chip" data-pfilter="rouen" aria-pressed="false">Трибунал и Эпилог</button>
+      <button type="button" class="chip" data-pfilter="places" aria-pressed="false">Места хроники</button>
+    </div>
+  </div>
+
+  <p id="person-empty" class="note-about" hidden>По вашему запросу ничего не найдено. Попробуйте изменить строку поиска или сбросить фильтр.</p>
+
+  <section class="ref-group" data-pgroup="vaucouleurs">
+    <h2>Дева и крепость Вокулёр</h2>
+    <div class="cards-grid">
+      <article class="p-card" id="joan">
+        <span class="p-role">Главная героиня · ок. 1412–1431</span>
+        <h3>Жанна д’Арк, по прозвищу Дева</h3>
+        <p>Дочь зажиточного крестьянина из лотарингской деревни Домреми. У Шоу лишена всякой сентиментальной мистики: здоровая, прямодушная, одарённая молниеносным стратегическим здравым смыслом, чья собственная совесть и воображение говорят с ней голосами святой Екатерины, святой Маргариты и архангела Михаила.</p>
+        <div class="p-links">
+          <a href="scena-1.html">Картина I</a>
+          <a href="scena-2.html">Картина II</a>
+          <a href="scena-3.html">Картина III</a>
+          <a href="scena-5.html">Картина V</a>
+          <a href="scena-6.html">Картина VI</a>
+          <a href="epilog.html">Эпилог</a>
+        </div>
+      </article>
+
+      <article class="p-card" id="baudricourt">
+        <span class="p-role">Комендант крепости Вокулёр</span>
+        <h3>Робер де Бодрикур</h3>
+        <p>Красивый, громогласный и ограниченный провинциальный капитан, привыкший прикрывать растерянность солдатским криком. Первым пытается прогнать Жанну, первым уступает её неукротимой деловитости и первым усматривает «чудо Божие» в корзине куриных яиц.</p>
+        <div class="p-links"><a href="scena-1.html">Картина I</a></div>
+      </article>
+
+      <article class="p-card" id="poulengey">
+        <span class="p-role">Оруженосец · страж Вокулёра</span>
+        <h3>Бертран де Пуланжи («Полли»)</h3>
+        <p>Немногословный, серьёзный ветеран французской пограничной службы. Понимая безнадёжность прежних методов ведения войны, без колебаний ставит жизнь на карту ради поездки с девушкой в Шинон через земли, кишащие бургундцами.</p>
+        <div class="p-links"><a href="scena-1.html">Картина I</a></div>
+      </article>
+
+      <article class="p-card" id="steward">
+        <span class="p-role">Служитель замка</span>
+        <h3>Эконом Бодрикура</h3>
+        <p>Боязливый старик-управитель, чьё простодушное суеверие обрамляет первую картину: задержка яйцекладки кажется ему проклятием за отказ Деве, а исправный курятник — печатью небесного избранничества.</p>
+        <div class="p-links"><a href="scena-1.html">Картина I</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="ref-group" data-pgroup="france">
+    <h2>Французский двор и армия</h2>
+    <div class="cards-grid">
+      <article class="p-card" id="charles">
+        <span class="p-role">Дофин, затем король Карл VII (1403–1461)</span>
+        <h3>Карл («Чарли»)</h3>
+        <p>Щуплый, недоверчивый, вечно погружённый в долги наследник, третируемый собственной свитой. Не герой меча, но расчётливый переговорщик: Жанна силой своей веры делает из него помазанника Божия, однако сразу после Реймса он предпочитает дипломатический торг риску похода на Париж.</p>
+        <div class="p-links">
+          <a href="scena-2.html">Картина II</a>
+          <a href="scena-5.html">Картина V</a>
+          <a href="epilog.html">Эпилог</a>
+        </div>
+      </article>
+
+      <article class="p-card" id="dunois">
+        <span class="p-role">Бастард Орлеанский · полководец</span>
+        <h3>Жан де Дюнуа («Джек»)</h3>
+        <p>Самый светлый и рыцарственный из соратников Жанны: талантливый военачальник, тонко чувствующий природу и солдатское ремесло. Горячо любит Деву как сестру по оружию, но честно предупреждает её в Реймсе, что без трезвого расчёта армия не пойдёт выручать пленницу из рук англичан.</p>
+        <div class="p-links">
+          <a href="scena-3.html">Картина III</a>
+          <a href="scena-5.html">Картина V</a>
+          <a href="epilog.html">Эпилог</a>
+        </div>
+      </article>
+
+      <article class="p-card" id="archbishop">
+        <span class="p-role">Канцлер и прелат двора</span>
+        <h3>Рено де Шартр, архиепископ Реймсский</h3>
+        <p>Утончённый князь Церкви и государственный политик. Охотно пользуется воодушевлением вокруг Девы, пока она служит укреплению престола («чудо — это событие, порождающее веру»), но в Реймсском соборе первым сурово грозит ей отлучением за непокорность иерархам.</p>
+        <div class="p-links">
+          <a href="scena-2.html">Картина II</a>
+          <a href="scena-5.html">Картина V</a>
+          <a href="epilog.html">Эпилог</a>
+        </div>
+      </article>
+
+      <article class="p-card" id="tremouille">
+        <span class="p-role">Обер-камергер короля</span>
+        <h3>Жорж де Ла Тремуй</h3>
+        <p>Высокомерный, тучный фаворит и главный кредитор Карла. Воплощает тупое самодовольство придворной камарильи, более всего боящейся потерять монополию на слабую волю государя.</p>
+        <div class="p-links"><a href="scena-2.html">Картина II</a></div>
+      </article>
+
+      <article class="p-card" id="gilles">
+        <span class="p-role">Маршал Франции · придворный щёголь</span>
+        <h3>Жиль де Ре («Синяя борода»)</h3>
+        <p>Молодой аристократ с театральной иссиня-чёрной бородкой, занимающий место дофина во время проверки в Шиноне. У Шоу показан ещё задолго до своих позднейших мрачных преступлений — как легкомысленный поклонник блеска и воинской славы.</p>
+        <div class="p-links">
+          <a href="scena-2.html">Картина II</a>
+          <a href="scena-5.html">Картина V</a>
+        </div>
+      </article>
+
+      <article class="p-card" id="lahire">
+        <span class="p-role">Гасконский капитан</span>
+        <h3>Этьен де Виньоль, по прозвищу Ла Гир</h3>
+        <p>Отчаянный лагерный рубака, не способный связать двух слов без солдатской брани, но рядом с Жанной робеющий как школьник и верящий в неё безоглядно даже тогда, когда весь королевский совет поворачивается к ней спиной.</p>
+        <div class="p-links">
+          <a href="scena-2.html">Картина II</a>
+          <a href="scena-5.html">Картина V</a>
+          <a href="epilog.html">Эпилог</a>
+        </div>
+      </article>
+
+      <article class="p-card" id="page-dunois">
+        <span class="p-role">Оруженосец на Луаре</span>
+        <h3>Паж Дюнуа</h3>
+        <p>Юноша, высматривающий голубого зимородка в прибрежных камышах и первым замечающий мгновенный поворот вымпела под западным ветром.</p>
+        <div class="p-links"><a href="scena-3.html">Картина III</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="ref-group" data-pgroup="england">
+    <h2>Английский стан</h2>
+    <div class="cards-grid">
+      <article class="p-card" id="warwick">
+        <span class="p-role">Английский наместник и военачальник</span>
+        <h3>Ричард де Бошан, граф Уорик</h3>
+        <p>Блестящий вельможа, безупречный знаток этикета и хладнокровный реальный политик. Чужд суеверий и личной злобы: покупает и отправляет Жанну на костёр исключительно потому, что её призыв к национальной королевской власти грозит уничтожить привилегии феодального сословия.</p>
+        <div class="p-links">
+          <a href="scena-4.html">Картина IV</a>
+          <a href="scena-6.html">Картина VI</a>
+          <a href="epilog.html">Эпилог</a>
+        </div>
+      </article>
+
+      <article class="p-card" id="stogumber">
+        <span class="p-role">Английский капеллан</span>
+        <h3>Джон де Стогэмбер</h3>
+        <p>Собирательный образ простодушного, упрямого шовиниста, лишённого воображения. С пеной у рта требует сжечь «французскую ведьму» — но, увидев собственными глазами её мучения в пламени, переживает нравственное потрясение и превращается в кроткого деревенского пастыря.</p>
+        <div class="p-links">
+          <a href="scena-4.html">Картина IV</a>
+          <a href="scena-6.html">Картина VI</a>
+          <a href="epilog.html">Эпилог</a>
+        </div>
+      </article>
+
+      <article class="p-card" id="soldier">
+        <span class="p-role">Рядовой английского гарнизона</span>
+        <h3>Английский солдат с деревянным крестом</h3>
+        <p>Грубоватый наёмник, связавший две щепки и подавший их умирающей девушке на костре. В Эпилоге получает за этот единственный милосердный поступок ежегодный суточный отпуск из преисподней.</p>
+        <div class="p-links">
+          <a href="scena-6.html">Картина VI</a>
+          <a href="epilog.html">Эпилог</a>
+        </div>
+      </article>
+
+      <article class="p-card" id="page-warwick">
+        <span class="p-role">Прислужник шатра</span>
+        <h3>Паж графа Уорика</h3>
+        <p>Безмолвный исполнитель распоряжений графа в походном лагере и в Руанском замке.</p>
+        <div class="p-links"><a href="scena-4.html">Картина IV</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="ref-group" data-pgroup="rouen">
+    <h2>Трибунал в Руане и гости Эпилога</h2>
+    <div class="cards-grid">
+      <article class="p-card" id="cauchon">
+        <span class="p-role">Председатель суда · епископ Бове</span>
+        <h3>Пьер Кошон</h3>
+        <p>Вопреки чёрной легенде, у Шоу — честный, глубоко убеждённый защитник вселенского единства Церкви. Ненавидит попытки Уорика превратить суд в политическую расправу, отчаянно борется за душу Жанны и ужасается грядущему веку религиозного индивидуализма.</p>
+        <div class="p-links">
+          <a href="scena-4.html">Картина IV</a>
+          <a href="scena-6.html">Картина VI</a>
+          <a href="epilog.html">Эпилог</a>
+        </div>
+      </article>
+
+      <article class="p-card" id="inquisitor">
+        <span class="p-role">Вице-инквизитор Франции · доминиканец</span>
+        <h3>Брат Джон (Жан) Леметр</h3>
+        <p>Мягкий, безукоризненно рассудительный старец-законник. Его большая речь перед вводом подсудимой раскрывает страшную мощь безличного института, осуждающего человека не из жестокости, а из педантичной заботы об общественном спасении.</p>
+        <div class="p-links">
+          <a href="scena-6.html">Картина VI</a>
+          <a href="epilog.html">Эпилог</a>
+        </div>
+      </article>
+
+      <article class="p-card" id="ladvenu">
+        <span class="p-role">Молодой монах-доминиканец</span>
+        <h3>Брат Мартен Ладвеню</h3>
+        <p>Искренний заступник Жанны на процессе, пытающийся спасти её жизнь ценой покаянной грамоты, сопровождающий её с распятием к эшафоту и спустя двадцать пять лет приносящий королю Карлу весть о полной реабилитации Девы.</p>
+        <div class="p-links">
+          <a href="scena-6.html">Картина VI</a>
+          <a href="epilog.html">Эпилог</a>
+        </div>
+      </article>
+
+      <article class="p-card" id="courcelles">
+        <span class="p-role">Богослов Парижского университета</span>
+        <h3>Каноник Тома де Курсель</h3>
+        <p>Молодой педант-схоласт, уязвлённый тем, что трибунал сократил его шестьдесят четыре учёных пункта обвинения до двенадцати, и озабоченный буквальной казуистикой допроса.</p>
+        <div class="p-links"><a href="scena-6.html">Картина VI</a></div>
+      </article>
+
+      <article class="p-card" id="estivet">
+        <span class="p-role">Каноник Бове · обвинитель</span>
+        <h3>Жан д’Эстиве («Бенедикте»)</h3>
+        <p>Крикливый прокурор процесса, чью грубость постоянно одёргивают председатель Кошон и инквизитор Леметр.</p>
+        <div class="p-links"><a href="scena-6.html">Картина VI</a></div>
+      </article>
+
+      <article class="p-card" id="executioner">
+        <span class="p-role">Мастер заплечных дел Руана</span>
+        <h3>Руанский палач (Жоффруа Тераж)</h3>
+        <p>Угрюмый ремесленник смерти, докладывающий Уорику о том, что ремесло исполнено чисто, но сердце сожжённой девушки уцелело среди углей.</p>
+        <div class="p-links">
+          <a href="scena-6.html">Картина VI</a>
+          <a href="epilog.html">Эпилог</a>
+        </div>
+      </article>
+
+      <article class="p-card" id="gentleman1920">
+        <span class="p-role">Посланец XX столетия</span>
+        <h3>Господин в костюме 1920 года</h3>
+        <p>Чиновный прелат в современном сюртуке и цилиндре, появляющийся в сновидении Карла VII, чтобы официальным слогом возвестить канонизацию святой Иоанны — и тут же вместе со всеми отшатнуться от живой святой.</p>
+        <div class="p-links"><a href="epilog.html">Эпилог</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="ref-group" data-pgroup="places">
+    <h2>География хроники</h2>
+    <div class="cards-grid">
+      <article class="p-card" id="place-vaucouleurs">
+        <span class="p-role">Лотарингия · Картина I</span>
+        <h3>Домреми и крепость Вокулёр</h3>
+        <p>Пограничный уголок на реке Маас, сохранявший верность французской короне среди бургундских и английских владений. Отсюда в феврале — марте 1429 года восемнадцатилетняя крестьянка начинает одиннадцатидневный конный переход к дофину.</p>
+        <div class="p-links"><a href="scena-1.html">Картина I</a></div>
+      </article>
+
+      <article class="p-card" id="place-chinon">
+        <span class="p-role">Турень · Картина II</span>
+        <h3>Замок Шинон</h3>
+        <p>Временная резиденция теснимого англичанами «буржского королька» Карла к югу от Луары — место первой встречи Девы с наследником престола и передачи ей военного полномочия.</p>
+        <div class="p-links"><a href="scena-2.html">Картина II</a></div>
+      </article>
+
+      <article class="p-card" id="place-orleans">
+        <span class="p-role">Река Луара · Картина III</span>
+        <h3>Орлеан</h3>
+        <p>Стратегический ключ к южной Франции, осаждённый английскими фортами с осени 1428 года. Перемена ветра 29 апреля и стремительный штурм бастионов Турели за девять дней переломили ход Столетней войны.</p>
+        <div class="p-links"><a href="scena-3.html">Картина III</a></div>
+      </article>
+
+      <article class="p-card" id="place-reims">
+        <span class="p-role">Шампань · Картина V</span>
+        <h3>Реймсский собор</h3>
+        <p>Древняя усыпальница святынь французской монархии, где короновались государи со времён Хлодвига. Коронация Карла VII 17 июля 1429 года становится высшим торжеством Жанны и одновременно часом её политического сиротства.</p>
+        <div class="p-links"><a href="scena-5.html">Картина V</a></div>
+      </article>
+
+      <article class="p-card" id="place-rouen">
+        <span class="p-role">Нормандия · Картина VI</span>
+        <h3>Руан и площадь Старого Рынка</h3>
+        <p>Столица английского управления в Северной Франции. Здесь в башне замка Филиппа Августа с января по май 1431 года шёл церковный суд, и здесь 30 мая 1431 года вспыхнул костёр, пепел которого был сброшен с моста в воды Сены.</p>
+        <div class="p-links"><a href="scena-6.html">Картина VI</a></div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>«Святая Иоанна» (Saint Joan: A Chronicle Play in Six Scenes and an Epilogue) — Джордж Бернард Шоу, 1923. Издание-путеводитель по хронике и авторскому предисловию: десять глав от Вокулёра до пророческого сна Карла VII и истории первых постановок.</p>
+  <p>Страницы содержат подробный литературно-исторический разбор картин и ключевые сценические узлы, сверенные с английским оригиналом и традицией классического русского перевода О. П. Холмской и Н. Л. Рахмановой. Выбранная тема оформления, кегль и закладки сохраняются между сеансами чтения. Навигация: <a href="index.html">оглавление</a>, <a href="scena-1.html">первая картина</a>, <a href="personazhi.html">герои и места</a>, <a href="tsitaty.html">диалоги</a>, <a href="o-piese.html">о пьесе</a>.</p>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

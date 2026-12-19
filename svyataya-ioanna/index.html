@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Святая Иоанна — Бернард Шоу</title>
+<script>(function(){try{var t=localStorage.getItem('stjoan:theme');if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'night':'paper'}document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('stjoan:fs');if(f)document.documentElement.setAttribute('data-fs',f);}catch(e){document.documentElement.setAttribute('data-theme','paper')}})();</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="page-home">
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+<header class="top">
+  <a class="brand" href="index.html">Святая Иоанна</a>
+  <nav class="links" aria-label="Разделы издания">
+    <a href="index.html" aria-current="page">Оглавление</a>
+    <a href="predislovie-1.html">Предисловие</a>
+    <a href="scena-1.html">Читать с Картины I</a>
+    <a href="personazhi.html">Герои и места</a>
+    <a href="tsitaty.html">Диалоги</a>
+    <a href="o-piese.html">О пьесе</a>
+  </nav>
+  <div class="tools">
+    <div class="seg" role="group" aria-label="Тема оформления">
+      <button type="button" data-set-theme="paper" aria-pressed="true">Бумага</button>
+      <button type="button" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+      <button type="button" data-set-theme="night" aria-pressed="false">Ночь</button>
+    </div>
+    <div class="seg" role="group" aria-label="Размер шрифта">
+      <button type="button" id="fs-down" aria-label="Уменьшить шрифт">А−</button>
+      <button type="button" id="fs-up" aria-label="Увеличить шрифт">А+</button>
+    </div>
+  </div>
+</header>
+
+<main class="home">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="author">Джордж Бернард Шоу</p>
+      <h1>Святая Иоанна</h1>
+      <p class="hero-sub">Хроника в шести картинах с эпилогом (1923)</p>
+      <p class="lead">Путеводитель по вершинной исторической драме Бернарда Шоу: от весеннего утра в замке Вокулёр и перемены ветра над Луарой до инквизиционного зала в Руане и пророческого сна короля Карла VII четверть века спустя. Десять глав последовательного чтения с разбором знаменитого авторского предисловия, справочник действующих лиц и географии, узловые диалоги, закладки и настройка полосы набора.</p>
+      <blockquote class="epi">
+        <p>О Боже, создавший эту прекрасную землю, когда же будет она готова принять Твоих святых? Доколе, о Господи, доколе?</p>
+        <footer>финальная реплика Иоанны · Эпилог, июнь 1456 года</footer>
+      </blockquote>
+      <div class="cta">
+        <a class="btn main" href="scena-1.html">Читать с Картины I</a>
+        <a class="btn" href="predislovie-1.html">С предисловия Шоу</a>
+        <a class="btn" href="#toc">К оглавлению</a>
+        <a class="btn" href="personazhi.html">Герои и места</a>
+      </div>
+      <p id="resume" class="resume" hidden></p>
+    </div>
+
+    <div class="emblem-wrap">
+      <svg class="herald-svg" viewBox="0 0 380 280" role="img" aria-label="Стрельчатая арка собора, воды Луары, знамя и меч Орлеанской Девы">
+        <rect width="380" height="280" fill="var(--svg-bg)"/>
+        <!-- Готическая стрельчатая арка Реймса и Руана -->
+        <path d="M52 248 V126 Q52 44 190 22 Q328 44 328 126 V248 Z" fill="var(--svg-arch)" stroke="var(--svg-stone)" stroke-width="2"/>
+        <path d="M74 248 V132 Q74 64 190 44 Q306 64 306 132 V248 Z" fill="var(--svg-bg)" stroke="var(--svg-stone)" stroke-width="1.4"/>
+        <!-- Окно-роза и солнечный нимб -->
+        <circle cx="190" cy="96" r="34" fill="var(--svg-sun)" opacity="0.26"/>
+        <circle cx="190" cy="96" r="23" fill="none" stroke="var(--svg-sun)" stroke-width="2.2"/>
+        <circle cx="190" cy="96" r="8" fill="var(--svg-sun)"/>
+        <!-- Лучи розы -->
+        <g stroke="var(--svg-stone)" stroke-width="1.1" opacity="0.55">
+          <line x1="190" y1="62" x2="190" y2="130"/>
+          <line x1="156" y1="96" x2="224" y2="96"/>
+          <line x1="166" y1="72" x2="214" y2="120"/>
+          <line x1="214" y1="72" x2="166" y2="120"/>
+        </g>
+        <!-- Силуэты башен Орлеана на горизонте -->
+        <path d="M75 194 H118 V164 L128 152 L138 164 V194 H242 V168 L254 154 L266 168 V194 H305 V212 H75 Z" fill="var(--svg-arch)"/>
+        <!-- Течение Луары под западным ветром -->
+        <path d="M75 206 Q132 197 190 206 T305 204 V248 H75 Z" fill="var(--svg-river)" opacity="0.72"/>
+        <path d="M92 222 Q145 215 195 223 T290 220" fill="none" stroke="var(--svg-bg)" stroke-width="1.8" opacity="0.75"/>
+        <path d="M108 235 Q160 229 212 236 T282 233" fill="none" stroke="var(--svg-bg)" stroke-width="1.5" opacity="0.6"/>
+        <!-- Вымпел, летящий на восток под западным ветром -->
+        <path d="M190 68 L254 78 L236 90 L256 101 L190 106 Z" fill="var(--svg-crimson)" opacity="0.9"/>
+        <!-- Вертикаль меча и древка знамени -->
+        <line x1="190" y1="54" x2="190" y2="236" stroke="var(--svg-stone)" stroke-width="3.2" stroke-linecap="round"/>
+        <line x1="168" y1="146" x2="212" y2="146" stroke="var(--svg-stone)" stroke-width="3.2" stroke-linecap="round"/>
+        <circle cx="190" cy="52" r="4.5" fill="var(--svg-crimson)"/>
+        <!-- Птица зимородок над Луарой -->
+        <path d="M126 138 Q138 128 150 136 Q140 136 134 143 Z" fill="var(--svg-stone)"/>
+        <!-- Нижний каменный цоколь -->
+        <line x1="36" y1="248" x2="344" y2="248" stroke="var(--svg-stone)" stroke-width="2"/>
+      </svg>
+      <span class="herald-caption">Арка Реймса, знамя под западным ветром и воды Луары</span>
+    </div>
+  </section>
+
+  <section class="mine" id="mine" hidden>
+    <h2>Ваши закладки</h2>
+    <ul id="bm-list"></ul>
+  </section>
+
+  <section id="toc" class="toc">
+    <div class="toc-head">
+      <h2>Оглавление (10 глав чтения)</h2>
+      <div class="chips" role="group" aria-label="Фильтр разделов оглавления">
+        <button type="button" class="chip" data-filter="all" aria-pressed="true">Всё</button>
+        <button type="button" class="chip" data-filter="pref" aria-pressed="false">Предисловие Шоу</button>
+        <button type="button" class="chip" data-filter="play" aria-pressed="false">Шесть картин</button>
+        <button type="button" class="chip" data-filter="fin" aria-pressed="false">Эпилог и послесловие</button>
+      </div>
+    </div>
+
+    <section class="toc-group" data-group="pref">
+      <h3>Авторское предисловие — философия истории по Бернарду Шоу</h3>
+      <ol>
+        <li>
+          <a href="predislovie-1.html">
+            <span class="t-row"><span class="t">Предисловие, часть I. Дева в истории и в легенде: здравый смысл и «голоса»</span></span>
+            <span class="s">Почему Шоу отвергает карикатуру Вольтера и романтический глянец Шиллера и Марка Твена, сближает крестьянку из Домреми с Сократом и Наполеоном и объясняет её видения работой стремительного воображения.</span>
+            <span class="meta-row"><span class="k">авторское предисловие</span><span class="loc">Эйот-Сент-Лоренс, май 1924</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="predislovie-2.html">
+            <span class="t-row"><span class="t">Предисловие, часть II. Первая протестантка, апостол нации и трагедия без злодеев</span></span>
+            <span class="s">Защита руанских судей от мелодраматической клеветы: почему столкновение личного откровения со средневековым порядком неизбежно рождает высокую трагедию, в которой правы обе стороны.</span>
+            <span class="meta-row"><span class="k">авторское предисловие</span><span class="loc">теория трагедии</span></span>
+          </a>
+        </li>
+      </ol>
+    </section>
+
+    <section class="toc-group" data-group="play">
+      <h3>Хроника в шести картинах — от Вокулёра до костра в Руане (1429–1431)</h3>
+      <ol>
+        <li>
+          <a href="scena-1.html">
+            <span class="t-row"><span class="t">Картина первая. Замок Вокулёр: конь, латы и корзина яиц</span></span>
+            <span class="s">Весеннее утро на Маасе: куры коменданта Бодрикура перестали нестись, восемнадцатилетняя девушка в красном платье требует доспехи и конвой к дофину — и гарнизон верит ей раньше командира.</span>
+            <span class="meta-row"><span class="k">картина I</span><span class="loc">Лотарингия · весна 1429</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="scena-2.html">
+            <span class="t-row"><span class="t">Картина вторая. Замок Шинон: испытание двора и бессильный дофин</span></span>
+            <span class="s">Придворный маскарад с «Синей бородой» на троне, насмешливое определение чуда у архиепископа Реймсского и разговор с глазу на глаз, в котором Жанна вдыхает мужество в изверившегося Карла.</span>
+            <span class="meta-row"><span class="k">картина II</span><span class="loc">Турень · 8 марта 1429</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="scena-3.html">
+            <span class="t-row"><span class="t">Картина третья. Берег Луары под Орлеаном: зимородок и западный ветер</span></span>
+            <span class="s">Полководец Дюнуа ждёт попутного ветра для плотов с провиантом и беседует с речной птицей; появляется нетерпеливая Дева — и вымпел на копье разворачивается к осаждённому городу.</span>
+            <span class="meta-row"><span class="k">картина III</span><span class="loc">река Луара · 29 апреля 1429</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="scena-4.html">
+            <span class="t-row"><span class="t">Картина четвёртая. Английский шатёр: сговор феодала и епископа</span></span>
+            <span class="s">Граф Уорик, епископ Пьер Кошон и капеллан Стогэмбер обсуждают катастрофу английского оружия; в споре аристократа и пастыря впервые звучат слова «протестантизм» и «национализм».</span>
+            <span class="meta-row"><span class="k">картина IV</span><span class="loc">английский лагерь · июнь 1429</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="scena-5.html">
+            <span class="t-row"><span class="t">Картина пятая. Реймсский собор: венец коронации и одиночество среди своих</span></span>
+            <span class="s">Под гул колоколов только что помазанный Карл VII мечтает о перемирии, полководцы устали от риска, архиепископ грозит отлучением — и Жанна понимает, что осталась совсем одна.</span>
+            <span class="meta-row"><span class="k">картина V</span><span class="loc">Реймс · 17 июля 1429</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="scena-6.html">
+            <span class="t-row"><span class="t">Картина шестая. Руанский замок: суд инквизиции, отречение и костёр</span></span>
+            <span class="s">Тихая и страшная речь инквизитора Леметра, поединок простодушной логики с учёным трибуналом, разорванная грамота при вести о пожизненной темнице и прозрение палачей у площади Старого Рынка.</span>
+            <span class="meta-row"><span class="k">картина VI</span><span class="loc">Руан · 30 мая 1431</span></span>
+          </a>
+        </li>
+      </ol>
+    </section>
+
+    <section class="toc-group" data-group="fin">
+      <h3>Эпилог и судьба пьесы</h3>
+      <ol>
+        <li>
+          <a href="epilog.html">
+            <span class="t-row"><span class="t">Эпилог. Июньская ночь 1456 года: суд памяти и гость из двадцатого века</span></span>
+            <span class="s">В беспокойном сне стареющего Карла VII встречаются судьи, соратники, солдат из преисподней и посланец Ватикана 1920 года: мир славит святую — но пугается её обещания воскреснуть.</span>
+            <span class="meta-row"><span class="k">эпилог хроники</span><span class="loc">июнь 1456 — май 1920</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="posleslovie.html">
+            <span class="t-row"><span class="t">Послесловие. Судьба хроники: от премьеры 1923 года до Нобелевской премии</span></span>
+            <span class="s">Как канонизация Жанны д’Арк вернула семидесятилетнему Шоу прежнюю мощь, почему критики просили отрезать эпилог и как пьеса завоевала Бродвей, Лондон и русскую сцену.</span>
+            <span class="meta-row"><span class="k">послесловие издания</span><span class="loc">1920–1925 и далее</span></span>
+          </a>
+        </li>
+      </ol>
+    </section>
+
+    <p class="note-about">В оригинале Бернарда Шоу пьесе предпослано обширное философско-историческое предисловие (разделённое здесь для удобства чтения на две главы), за которым следуют шесть хроникальных картин и эпилог. Каждая страница включает разбор драматургического построения, узловую реплику и перечень действующих лиц со ссылками на справочник.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>«Святая Иоанна» (Saint Joan: A Chronicle Play in Six Scenes and an Epilogue) — Джордж Бернард Шоу, 1923. Издание-путеводитель по хронике и авторскому предисловию: десять глав от Вокулёра до пророческого сна Карла VII и истории первых постановок.</p>
+  <p>Страницы содержат подробный литературно-исторический разбор картин и ключевые сценические узлы, сверенные с английским оригиналом и традицией классического русского перевода О. П. Холмской и Н. Л. Рахмановой. Выбранная тема оформления, кегль и закладки сохраняются между сеансами чтения. Навигация: <a href="index.html">оглавление</a>, <a href="scena-1.html">первая картина</a>, <a href="personazhi.html">герои и места</a>, <a href="tsitaty.html">диалоги</a>, <a href="o-piese.html">о пьесе</a>.</p>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
